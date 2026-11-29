@@ -179,7 +179,10 @@ import {
 // 2.77.0: 2026 HSC papers: Health and Movement Science (12, the course's first paper) and Business Studies (16, with 3 printed figures), Legal Studies (14).
 // 2.78.0: 2026 HSC papers: Biology (15, with 4 printed figures), Modern History (45).
 // 2.79.0: 2026 HSC papers: Physics (19, with 4 printed figures), Chemistry (15, with 8 printed figures).
-export const DATA_VERSION = '2.79.0';
+// 2.80.0: 13 calculation-only 2026 Physics and Chemistry questions removed (science stays written only).
+// 2.81.0: Health and Movement Science gains 18 extended-response questions (7, 8 and 12 marks) in the style of its first HSC paper.
+// 2.82.0: 2026 HSC papers: Economics (14, with 1 printed figure), English Standard (3) and English Advanced (3).
+export const DATA_VERSION = '2.82.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

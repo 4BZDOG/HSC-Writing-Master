@@ -24211,6 +24211,67 @@
                       "src": "courseData/images/eco-2023-26.png"
                     },
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-24c",
+                    "question": "Discuss how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government.",
+                    "totalMarks": 5,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "ECO-12-06",
+                      "ECO-12-04",
+                      "ECO-12-07",
+                      "ECO-12-02"
+                    ],
+                    "markerNotes": [
+                      "Reward a discussion that links the minimum wage to at least two objectives, identifies the conflict, and gives the mechanism for each conflict.",
+                      "The NESA answer says higher minimum wages raise derived labour demand. The usual argument is that higher labour costs reduce labour demand for a given output; any rise in demand comes only through extra spending and output. Students should show that chain rather than assert it.",
+                      "Full marks need a judgement on the size of the conflict under the stated conditions, not only a list of conflicts."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the objectives without showing a conflict between two of them.",
+                      "Stating that a higher minimum wage reduces unemployment without a mechanism.",
+                      "Writing only about the benefits of the minimum wage to low-paid workers."
+                    ],
+                    "keywords": [
+                      "minimum wage",
+                      "economic growth",
+                      "price stability",
+                      "full employment",
+                      "aggregate demand",
+                      "cost push inflation"
+                    ],
+                    "markingCriteria": "5 marks: Provides a clear and comprehensive discussion of how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government\n4 marks: Provides a sound discussion of the how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government\n3 marks: Provides some discussion on how increasing the minimum wage in Australia may cause potential conflict(s) in achieving the economic objectives of the government\n2 marks: Provides some understanding of the minimum wage and/or potential conflicts in achieving the economic objectives of the government\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-24c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Increasing the minimum wage may cause conflict between achieving the government objective of economic growth and price stability. Due to the higher levels of consumption by lower income earners, increased aggregate demand will promote economic growth. However, the objective of price stability will worsen due to the greater cost push inflation from higher labour costs. An increase in the minimum wage will also produce a conflict in achieving the government objective of full employment. On one hand higher minimum wages lead to greater consumption and higher derived labour demand and employment, whereas higher minimum wages increase labour costs – thus increasing capital substitution for labour, causing increasing unemployment.",
+                        "feedback": "Meets the top row: it discusses the conflict between economic growth and price stability through aggregate demand and cost push inflation, then the conflict with full employment, giving the mechanism for each.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-24c-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Increasing the minimum wage may make price stability harder to achieve. Higher labour costs can push up prices, so inflation may rise, which conflicts with the objective. It may also affect full employment, since firms can respond by hiring fewer workers.",
+                        "feedback": "Meets the three-mark row: it discusses one conflict, with a cost push mechanism, and names a second. The employment conflict is asserted rather than discussed. Developing both conflicts with their conditions would move it to the four-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-24c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Australia has a minimum wage, which many workers are paid.",
+                        "feedback": "Provides some relevant information only: it states a fact about the minimum wage but discusses no objective or conflict. Stating that higher labour costs can conflict with price stability would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(c)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               }
@@ -26988,6 +27049,58 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "23(b)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-23a",
+                    "question": "Outline how this will affect the level of consumption in the Australian economy.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "ECO-12-03",
+                      "ECO-12-02",
+                      "ECO-12-04"
+                    ],
+                    "markerNotes": [
+                      "The answer must trace a lower cash rate to lower loan repayments and therefore to more spending; stating that consumption rises earns nothing on its own.",
+                      "Full marks need the direction stated: lower rates raise consumption, not reduce it.",
+                      "The cash-flow channel is the mechanism the sample uses; naming it without saying what changes for borrowers is the common gap."
+                    ],
+                    "commonStudentErrors": [
+                      "Reversing the direction, such as saying that consumption falls when rates fall.",
+                      "Describing the effect on investment or the exchange rate, which does not answer the consumption question."
+                    ],
+                    "keywords": [
+                      "cash rate",
+                      "level of consumption",
+                      "consumer income",
+                      "debt obligations",
+                      "lower repayments",
+                      "interest rates"
+                    ],
+                    "markingCriteria": "2 marks: Outlines how the decreased cash rate will affect the level of consumption in the Australian economy\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-23a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "A lower cash rate increases the level of consumption in the economy. This is because consumers with debt obligations will have lower repayments as interest rates have fallen. As a result, a greater proportion of consumer income can now be allocated to consumption.",
+                        "feedback": "Meets the top row: the rise in consumption is outlined through the cash-flow effect, with lower repayments freeing income for spending. The answer is brief and clear, which an outline asks for.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-23a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A lower cash rate means interest rates fall, which affects the economy.",
+                        "feedback": "Provides some relevant information: it correctly says the cash rate changes interest rates, but does not say what happens to consumption. Explaining that lower repayments leave more income for spending would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The Reserve Bank of Australia has decided to decrease the cash rate.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23(a)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -27522,6 +27635,67 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "24(c)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-23c",
+                    "question": "Explain the limitations of using monetary policy to reduce unemployment in Australia.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-04",
+                      "ECO-12-06",
+                      "ECO-12-02"
+                    ],
+                    "markerNotes": [
+                      "Reward a limitation developed through the mechanism: monetary policy works through aggregate demand and so reaches cyclical unemployment, but not structural causes.",
+                      "The NESA answer lists minimum wages among measures that would lower structural unemployment; a higher minimum wage is more often argued to raise it, so students should qualify any example of this kind.",
+                      "Comprehensive answers name at least two limitations, such as the mismatch of skills and jobs and the lags before a rate change affects employment, and explain each."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying monetary policy cannot affect unemployment at all, rather than explaining its limits.",
+                      "Describing the cash rate mechanism without saying which type of unemployment it cannot reduce.",
+                      "Treating NAIRU as a fixed number, rather than a rate that shifts with structural conditions."
+                    ],
+                    "keywords": [
+                      "monetary policy",
+                      "cash rate",
+                      "aggregate demand",
+                      "cyclical unemployment",
+                      "structural unemployment",
+                      "NAIRU"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a clear and comprehensive understanding of the limitations of using monetary policy in reducing unemployment in Australia\n4 marks: Demonstrates a thorough understanding of the limitations of using monetary policy in reducing unemployment in Australia\n3 marks: Demonstrates some understanding of the limitations of monetary policy in reducing unemployment in Australia; OR; Demonstrates a thorough understanding of a limitation of using monetary policy in reducing unemployment in Australia\n2 marks: Outlines a role of monetary policy in reducing unemployment in Australia\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-23c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Monetary policy in Australia is limited to implementing changes to the official cash rate, which affects the level of interest rates. This affects the level of aggregate demand in the Australian economy, which influences the derived demand for labour and cyclical unemployment. However, monetary policy does not address NAIRU or structural unemployment in the economy. In order for NAIRU or structural unemployment to fall, the government must implement non-monetary, policy-related initiatives such as minimum wages, promote skills development and greater efficiency in the country.",
+                        "feedback": "Meets the top row: it explains how the cash rate works through aggregate demand and derived labour demand, then why structural unemployment and NAIRU are beyond its reach, and names the non-monetary policies needed instead.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-23c-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Monetary policy works through interest rates and aggregate demand, so it mainly reduces cyclical unemployment. It cannot reduce structural unemployment, which comes from a mismatch between workers' skills or locations and available jobs. Lower interest rates do not retrain workers or move them to new regions, so that unemployment remains.",
+                        "feedback": "Meets the three-mark row: a thorough explanation of one limitation, that monetary policy cannot address structural unemployment, with its reason. A second limitation, such as the lag before a rate change affects employment, explained in depth would move it toward the four-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-23c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The cash rate changes interest rates, and this can affect unemployment in the economy.",
+                        "feedback": "Provides some relevant information: it names the cash rate and its effect on interest rates, but does not say how unemployment changes or give any limitation. Outlining the demand channel, lower rates raising spending and hiring, would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The Reserve Bank of Australia has decided to decrease the cash rate.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23(c)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               }
@@ -28731,6 +28905,63 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "24(b)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-24b",
+                    "question": "Explain ONE advantage of a centralised labour market policy.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-06",
+                      "ECO-12-04"
+                    ],
+                    "markerNotes": [
+                      "A complete answer shows the mechanism: one minimum wage set for many workers lifts the lowest incomes together, which narrows the spread of income.",
+                      "The Commission's annual wage review sets the national minimum wage each year, effective 1 July; naming the annual review gives the detail the sample uses.",
+                      "An advantage about equity is the one the sample gives; an advantage about efficiency needs its own mechanism."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a disadvantage, such as job losses, instead of an advantage.",
+                      "Describing the wage-setting process without stating its effect on income distribution."
+                    ],
+                    "keywords": [
+                      "centralised labour market policy",
+                      "minimum wage",
+                      "Fair Work Commission",
+                      "distribution of income",
+                      "greater equality"
+                    ],
+                    "markingCriteria": "3 marks: Explains ONE advantage of a centralised labour market policy\n2 marks: Outlines ONE advantage of a centralised labour market policy\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-24b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "One advantage of a centralised labour market policy is that minimum wage levels can be uniformly increased annually by Fair Work Commission to promote greater equality in the distribution of income.",
+                        "feedback": "Meets the top row: it explains one advantage, uniform annual increases in minimum wages, and links it to a more equal distribution of income. The mechanism is stated, not just the advantage.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-24b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A centralised system sets minimum wages for many workers at once, so low-paid workers are protected from very low pay.",
+                        "feedback": "Meets the two-mark row: it outlines one advantage, protection of low-paid workers. It does not explain how a uniform minimum affects the distribution of income. Showing that uniform annual increases raise the lowest incomes together would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-24b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A centralised labour market policy is set by the Fair Work Commission for the workforce.",
+                        "feedback": "Provides some relevant information: it names the body that sets the policy but states no advantage. Naming one advantage, such as protection of low-paid workers, would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(b)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -28959,6 +29190,56 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-24a",
+                    "question": "Distinguish between awards and minimum employment standards.",
+                    "totalMarks": 2,
+                    "verb": "DISTINGUISH",
+                    "linkedOutcomes": [
+                      "ECO-12-02",
+                      "ECO-12-01"
+                    ],
+                    "markerNotes": [
+                      "The distinction is one of coverage: awards apply to a specific industry or occupation, while minimum employment standards apply to all national system employees.",
+                      "The NESA answer is accurate. The extract lists the minimum employment standards as set by the Commission; in fact the ten National Employment Standards sit in Part 2-2 of the Fair Work Act 2009, while the Commission makes modern awards and runs the annual wage review.",
+                      "Credit answers that say the standards set a floor that awards cannot fall below."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing features of awards without saying how the standards differ.",
+                      "Saying minimum employment standards cover only wages."
+                    ],
+                    "keywords": [
+                      "Awards",
+                      "minimum employment standards",
+                      "working conditions",
+                      "industry or occupation",
+                      "minimum level of income",
+                      "all employees"
+                    ],
+                    "markingCriteria": "2 marks: Distinguishes between awards and minimum employment standards\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-24a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "Awards set the minimum level of income and working conditions in a specific industry or occupation whereas minimum employment standards are the basic conditions that apply across all employees irrespective of their occupation or industry.",
+                        "feedback": "Meets the top row: awards are distinguished by industry or occupation from the standards that apply to all employees, which is the difference the question asks for.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-24a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Awards and minimum employment standards both set conditions for workers in Australia.",
+                        "feedback": "Provides some relevant information: both are minimum conditions for workers, but no difference is stated. Saying that awards apply to one industry or occupation while the standards apply to all employees would earn the two-mark row.",
+                        "band": 3
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(a)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -30897,6 +31178,68 @@
                       "updatedAt": 0,
                       "src": "courseData/images/eco-2020-26.png"
                     },
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-28",
+                    "question": "Assess the influence of domestic and global policies in promoting environmental sustainability in Australia.",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "ECO-12-06",
+                      "ECO-12-08",
+                      "ECO-12-07"
+                    ],
+                    "markerNotes": [
+                      "Reward answers that assess domestic instruments against global agreements, showing whether targets are being met and whether the agreements change domestic action.",
+                      "The 2030 target (43 per cent below 2005 levels) and the 2035 target (62 to 70 per cent) are separate; a student who mixes the two dates loses precision.",
+                      "Credit the mechanism of each instrument: command-and-control standards set a limit, while market-based instruments price emissions or create tradeable credits."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing policies by name, such as the Safeguard Mechanism or the EPBC Act, without assessing their effect.",
+                      "Stating that Australia has reached net zero, when 2050 is a future target.",
+                      "Describing the Paris Agreement as domestic law rather than an international commitment that Australia implements through its own legislation."
+                    ],
+                    "keywords": [
+                      "environmental sustainability",
+                      "Climate Change Act 2022",
+                      "Paris Agreement",
+                      "Safeguard Mechanism",
+                      "market-based instruments",
+                      "command-and-control"
+                    ],
+                    "markingCriteria": "17-20 marks: Demonstrates a clear and comprehensive understanding of the influence of domestic and global policies in promoting environmental sustainability in Australia; Presents a sustained, logical and cohesive response that integrates relevant economic terms, concepts, relationships and theories; Provides a well-informed assessment of the domestic and global factors on Australia’s external stability\n13-16 marks: Demonstrates a sound understanding of the influence of domestic and global policies in promoting environmental sustainability in Australia; Presents a logical and cohesive response that applies relevant economic terms, concepts, relationships and theories; Provides some assessment of the domestic and global policies in promoting environmental sustainability in Australia\n9-12 marks: Demonstrates some understanding of the influence of domestic and/or global policies in promoting environmental sustainability in Australia; Presents a coherent response that uses relevant economic terms, concepts and relationships; Provides a description of the domestic and/or global policies in promoting environmental sustainability in Australia\n5-8 marks: Demonstrates some understanding of policies promoting environmental sustainability in Australia; Provides a generalised response that uses some economic terms and concepts\n1-4 marks: Identifies some relevant information; Presents a limited response that uses some economic terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-28-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Environmental sustainability requires policies that limit emissions, conserve natural resources and protect ecosystems. Policy in Australia is shaped by domestic legislation and by global commitments. Domestic law sets the targets that government must pursue, while international agreements provide the framework, the reputational pressure and the market conditions that influence Australian settings. The assessment therefore turns on whether the instruments in use are delivering the targets, and whether global commitments are changing domestic action.\n\nThe Climate Change Act 2022 legislates two targets: a 43 per cent reduction in net emissions below 2005 levels by 2030, and net zero by 2050. It also requires an annual climate change statement. Australia's commitments under the Paris Agreement provide the international framework, and its 2035 target, lodged in September 2025, is a 62 to 70 per cent reduction in net emissions below 2005 levels. Modelling by the Climate Action Tracker finds that current policies would meet the 2030 target but largely miss the 2035 target. That gap means the global commitment requires policy change that domestic settings have not yet delivered.\n\nInternational negotiations have limited power to compel action. International climate negotiations, such as the annual United Nations climate conferences, set direction but leave each country to choose its own pathway. Australia's influence over those outcomes is limited, so domestic policy remains the main instrument of environmental sustainability.\n\nThe New Vehicle Efficiency Standard is a command-and-control instrument. It has applied to new vehicles since 1 January 2025, and it requires manufacturers to meet fleet-average CO2 targets, with credits and penalties applying from 1 July 2025. Such standards cut transport emissions where the technology is available, but they do not put a price on carbon, so they may be a costly way of achieving reductions. The Environment Protection Reform Act 2025, assented to on 1 December 2025, reforms the EPBC Act and provides for National Environmental Standards. Whether it improves environmental outcomes depends on how those standards are applied.\n\nThe Safeguard Mechanism and the Cheaper Home Batteries Program are two examples of market-based instruments. The Safeguard Mechanism requires large emitters to keep net emissions within baselines that decline by 4.9 per cent each year through 2030, and facilities that beat their baseline earn credits. This gives firms flexibility in how they comply, but some analysts argue that much of the reduction is achieved through offsets rather than onsite abatement, so its effectiveness depends on the integrity of the credits. The Cheaper Home Batteries Program, which began on 1 July 2025, subsidises household batteries. It lowers the upfront cost of storage and supports renewable generation, but it is funded from the budget, and its emissions benefit depends on how the batteries are used.\n\nThe Nature Repair Act 2023, assented to on 14 December 2023, extends the market approach to biodiversity by creating a voluntary national market modelled on the carbon credits scheme. Its contribution to environmental sustainability depends on the operational rules and methodologies made under it. Together these instruments show a policy mix that combines regulation, prices and voluntary markets.\n\nAssessing the overall influence, domestic policy has been more consequential than global agreements for Australia's emissions and sustainability outcomes. Global commitments provide the targets and the legitimacy, but Australian law gives them effect: the Climate Change Act 2022 writes the targets into domestic law and requires annual reporting. Policy effectiveness is limited by policy lags, since the effects of standards and subsidies take years to appear in emissions data, and by political considerations, because settings change with government. Carbon leakage and global free riding also limit domestic action when competitors do not match it.\n\nOn balance, domestic instruments are the more decisive influence, because they set enforceable limits, prices and subsidies that change the behaviour of firms and households. Global agreements shape ambition and trade conditions, and the gap between current projections and the 2035 target shows that domestic settings must tighten if commitments are to be met. The most effective approach is a coordinated mix in which regulation, market instruments and international commitments reinforce one another.",
+                        "feedback": "Meets the top row: it integrates the Climate Change Act targets, the Paris framework, command-and-control and market-based instruments, and weighs their effectiveness against the 2035 target. Its judgement that domestic instruments matter more is supported by reasons. A sharper test would address the lags between policy and emissions data.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-28-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Australia has several domestic policies that promote environmental sustainability. The Climate Change Act 2022 sets a target of a 43 per cent reduction in net emissions below 2005 levels by 2030 and net zero by 2050. The New Vehicle Efficiency Standard came into effect on 1 January 2025 and sets fleet-average CO2 targets for car makers. The Safeguard Mechanism sets baselines for large emitters that decline each year, and facilities below their baseline earn credits.\n\nThe Cheaper Home Batteries Program started on 1 July 2025 and provides discounts on household batteries. The Nature Repair Act 2023 creates a voluntary market for biodiversity. The Environment Protection Reform Act 2025 changes the EPBC Act.\n\nAustralia also takes part in global agreements, such as the Paris Agreement, and its 2035 target is 62 to 70 per cent below 2005 levels. International meetings such as the United Nations climate conferences discuss these issues.\n\nOverall, Australia has a range of policies for sustainability, and they are designed to reduce emissions and protect the environment. Australia is aiming for net zero by 2050.",
+                        "feedback": "Meets the 9–12 row: it describes several domestic policies, including the New Vehicle Efficiency Standard and the Safeguard Mechanism, and mentions the Paris framework. It describes instruments rather than assessing their effect on emissions, so it does not reach the assessment row. Stating whether Safeguard reductions come from onsite abatement or offsets, and judging that, would move it to the 13–16 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-28-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Australia has policies to promote environmental sustainability, such as emissions targets and laws on the environment. Global agreements such as the Paris Agreement influence these policies. Some policies are regulations, and others use markets. These policies help the environment, but there are still environmental problems in Australia, so more policy is needed.",
+                        "feedback": "Meets the 5–8 row at its lower end: it shows some understanding of policies promoting sustainability in general terms. It names instruments without describing how they work or assessing them, and its conclusion is an unsupported claim. Naming one instrument and explaining how it changes behaviour, such as a fleet-average limit on car makers, would lift it to the 9–12 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply relevant economic information, terms, concepts, relationships and theory\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28",
+                    "hscSection": "Section IV (20 marks). Attempt either Question 27 or Question 28. Allow about 35 minutes for this section.",
                     "bandCeiling": 6
                   }
                 ]
@@ -32913,6 +33256,126 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "21(c)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-21b",
+                    "question": "Explain the disadvantages of providing protection for domestic industries.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-06",
+                      "ECO-12-04",
+                      "ECO-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward disadvantages explained as a chain, such as protection, then weaker incentives, then lower efficiency, then the effect on the wider economy, rather than a list of nouns.",
+                      "A thorough answer develops more than one disadvantage; the NESA answer covers inefficiency and the misallocation of resources.",
+                      "Opportunity cost is the consequence to note, so the answer should say what the resources could otherwise have produced."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing disadvantages such as higher prices or retaliation without linking them to the domestic industry or to the use of resources.",
+                      "Writing about the advantages of protection, which earns no credit in a question about disadvantages.",
+                      "Treating one disadvantage stated in two sentences as a thorough understanding of several."
+                    ],
+                    "keywords": [
+                      "protection",
+                      "less efficient",
+                      "incentives to innovate",
+                      "technical efficiency",
+                      "misallocation of resources",
+                      "opportunity cost"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the disadvantages of providing protection for domestic industries\n3 marks: Demonstrates a sound understanding of the disadvantages of providing protection for domestic industries\n2 marks: Demonstrates some understanding of the disadvantages of providing protection for domestic industries; OR; Demonstrates a thorough understanding of ONE disadvantage of providing protection for domestic industries\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-21b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Protection provides businesses with an artificial advantage over foreign competitors. However, the domestic industry may become reliant on the forms of protection and become less efficient, reducing the incentives to innovate, reduce costs of production or achieve technical efficiency. Protection could also lead to a misallocation of resources in the economy. Resources may not shift to industries that have the capacity to operate efficiently, reducing the resource allocation efficiency in the economy. This increases opportunity cost in the economy.",
+                        "feedback": "Meets the top row: two disadvantages are developed, reduced efficiency from reliance on protection and misallocation of resources, each traced to its effect on the economy. Nothing more is needed for this four-mark part.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-21b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Protection can make a domestic industry less efficient. Without foreign competition, firms have weaker incentives to cut costs or innovate, so the industry becomes a higher-cost producer over time.",
+                        "feedback": "Meets the two-mark row: one disadvantage, lower efficiency from weaker incentives, is explained thoroughly. A second disadvantage, such as the misallocation of resources, explained with its effect on the economy would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-21b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Protection gives domestic businesses an advantage over foreign competitors, which can have negative consequences.",
+                        "feedback": "Provides some relevant information: it describes the purpose of protection, but names no disadvantage and explains none. Naming one disadvantage, such as reduced efficiency, and explaining how it happens would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(b)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-21c",
+                    "question": "The government of a hypothetical economy is considering the implementation of tariffs in place of subsidies for all industries receiving protection. Compare the impacts of tariffs and subsidies on consumers of this economy.",
+                    "totalMarks": 4,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "ECO-12-06",
+                      "ECO-12-04",
+                      "ECO-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward a comparison that sets the tariff and the subsidy against the same consumer outcome, such as the price paid, choice or government spending, rather than two separate descriptions.",
+                      "The second sentence of the NESA answer is loose: a tariff raises the price of imports, so consumers normally buy fewer imports rather than spend a greater share of income on them. Students should not repeat that link.",
+                      "A subsidy works on the domestic producer, so its effect on consumers comes indirectly through the price of domestic goods."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing tariffs and subsidies in separate paragraphs without a comparison.",
+                      "Saying subsidies make imported goods cheaper, when a subsidy lowers the cost of domestic production.",
+                      "Writing about the profits of domestic firms, which is not an impact on consumers."
+                    ],
+                    "keywords": [
+                      "tariff",
+                      "subsidy",
+                      "imported goods",
+                      "domestically produced goods",
+                      "public goods and services",
+                      "lower price"
+                    ],
+                    "markingCriteria": "4 marks: Provides a thorough comparison of the impacts of tariffs and subsidies on consumers in this economy\n3 marks: Provides a sound comparison of the impacts of tariffs and subsidies on consumers in this economy\n2 marks: Demonstrates some understanding of the impacts of tariffs and subsidies in this economy\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-21c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "A tariff is a tax on imported goods, raising the price consumers will pay to purchase the good. As a result of this, consumers will use a greater proportion of their income to purchase imported goods. This may encourage consumers to purchase domestically produced goods, leading to increased employment opportunities. Subsidies artificially lower the cost of production and allow consumers to purchase a good at a lower price. However, as the subsidy is provided by the government, there may be a reduction in expenditure on public goods and services.",
+                        "feedback": "Meets the top row: each policy is traced to its effect on the prices consumers pay, and the answer draws out a second consequence for government spending. Both policies are compared on the same outcome.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-21c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A tariff raises the price of imported goods, so consumers pay more for them. A subsidy lowers the price of domestically produced goods, so consumers may pay less for those.",
+                        "feedback": "Meets the two-mark row: the price effect of each policy is outlined, which shows some understanding of both. It does not compare the two directly or follow a consequence for consumers, such as choice or government spending. A direct comparison of those would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-21c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Tariffs and subsidies both affect consumers and the government in this economy.",
+                        "feedback": "Provides some relevant information: it names both policies and says they affect consumers, but gives no impact. Stating whether each policy raises or lowers the price consumers pay would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(c)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -33317,6 +33780,62 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-21a",
+                    "question": "Calculate the total cost of this subsidy to the government in this economy. Show all working.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "ECO-12-08",
+                      "ECO-12-09"
+                    ],
+                    "markerNotes": [
+                      "Credit the total only when the subsidy per unit ($20, the vertical gap between S and S + Subsidy) and the quantity at the world price (250 000 units) are both identified and multiplied.",
+                      "The stimulus gives approximate points only, so the answer should show that the quantity is where S + Subsidy meets the world price, not where S meets demand without the subsidy.",
+                      "Units matter: the axis is in thousands, so 250 000 units times $20 is $5 million, not $500 000."
+                    ],
+                    "commonStudentErrors": [
+                      "Using the no-subsidy equilibrium quantity of 200 000 units, where S meets demand.",
+                      "Reading $40 as the subsidy, when $40 is the world price and the subsidy is the gap between the two supply curves.",
+                      "Dropping the thousands scale, so that 250 000 units times $20 becomes $500 000."
+                    ],
+                    "keywords": [
+                      "subsidy",
+                      "total cost",
+                      "government",
+                      "$5 million"
+                    ],
+                    "markingCriteria": "2 marks: Calculates the total cost of the subsidy to the government and shows working\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-21a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The total cost of the subsidy to the government is $5 million 250 000 × 20 = $5 million.",
+                        "feedback": "Meets the top row: the total is calculated as 250 000 × 20 with the working shown, giving $5 million. There is no higher row for a two-mark part, so a correct product with its inputs is all that is needed.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-21a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Subsidy is $20 per unit. Total cost is 250 000 × 20 = $500 000.",
+                        "feedback": "Provides some relevant information: the $20 per unit subsidy is right, but 250 000 × 20 is $5 million, so the total contains a slip by a factor of ten. It also does not show where 250 000 comes from, the quantity where subsidised supply meets the world price. Correct arithmetic with that quantity identified would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "In a hypothetical economy, a government has provided a subsidy to the domestic production of a particular good. This is shown below. The world price is $40.\nStimulus: Graph. Vertical axis: Price ($), 0 to 70, labelled every 10. Horizontal axis: Quantity (’000), 0 to 350, labelled every 50. Upward-sloping curves labelled S and S + Subsidy, with S + Subsidy to the right of S. Downward-sloping curve labelled D. Horizontal line labelled World price at 40 on the price axis. S and D cross at about 50 and 200; S + Subsidy and D cross at about 40 and 250.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(a)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-eco-hsc-2026-21a",
+                      "alt": "Graph of a domestic market showing supply S, supply with a subsidy S + Subsidy, demand D and a horizontal world price line at $40, with price on the vertical axis and quantity in thousands on the horizontal axis.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/eco-2026-21a.png"
+                    }
                   }
                 ]
               },
@@ -35602,6 +36121,68 @@
                       "src": "courseData/images/eco-2022-25.png"
                     },
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-23b",
+                    "question": "Explain ONE possible reason why Australia’s Trade Weighted Index may increase after a decrease in its cash rate.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-04",
+                      "ECO-12-02",
+                      "ECO-12-08",
+                      "ECO-12-01"
+                    ],
+                    "markerNotes": [
+                      "The index rises only if the Australian dollar appreciates against the basket, so the reason must show a change in the value of the dollar, not only a change in trade.",
+                      "The NESA answer says the differential will widen without stating that Australia ends up with the higher rate; a student must state that direction explicitly.",
+                      "Credit the full exchange rate chain: relative cash rates, capital inflows, demand for the dollar, and a higher index."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying that a cash rate cut always lowers the index, without comparing with the rates of trading partners.",
+                      "Naming only one trading partner, when the index is a weighted basket of currencies.",
+                      "Confusing the index with the cash rate or the inflation rate."
+                    ],
+                    "keywords": [
+                      "Trade Weighted Index",
+                      "cash rate",
+                      "interest rate differential",
+                      "major trading partners",
+                      "speculative investment",
+                      "financial inflows"
+                    ],
+                    "markingCriteria": "3 marks: Explains ONE possible reason why Australia’s Trade Weighted Index may increase after a decrease in the cash rate\n2 marks: Outlines ONE possible reason why a Trade Weighted Index may increase after a decrease in the cash rate\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-23b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The Trade Weighted Index may increase after a decrease in the cash rate because of changes in the cash rate of Australia’s major trading partners. If the major trading partners decrease their cash rates more than Australia, then the interest rate differential with Australia will widen. As a result, Australia’s Trade Weighted Index will increase due to greater foreign speculative investment and financial inflows.",
+                        "feedback": "Meets the top row: the reason is explained through relative cash rates, the resulting capital inflows and the higher value of the dollar against the basket. The direction of the differential is implied rather than stated, so a student should state it.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-23b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Trade Weighted Index may rise if partner countries cut rates by more than Australia does, because Australian rates then look higher to investors.",
+                        "feedback": "Meets the two-mark row: it outlines the reason through relative interest rates. It stops before the effect on the currency, so it does not show why the index rises. Adding that higher returns attract capital inflows and lift demand for the dollar would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-23b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Trade Weighted Index is affected by interest rates in Australia and overseas.",
+                        "feedback": "Provides some relevant information: it names the index and the rates involved, but does not say which way the index moves or why. Stating the direction and a reason, such as the interest rate differential, would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The Reserve Bank of Australia has decided to decrease the cash rate.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23(b)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -36725,6 +37306,128 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "24(c)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-22b",
+                    "question": "Consider an economy other than Australia. Explain ONE effect of globalisation on the quality of life in this economy.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-04",
+                      "ECO-12-05",
+                      "ECO-12-01",
+                      "ECO-12-03"
+                    ],
+                    "markerNotes": [
+                      "Globalisation needs a stated mechanism, such as trade-driven industrialisation, and an effect on quality of life, such as health or the environment.",
+                      "The NESA answer begins with the word China as a heading residue; the explanation itself starts with globalisation, and naming China meets the other-economy condition.",
+                      "Pollution is an effect, not a measure of quality of life, so the explanation must link it to health, life expectancy or wellbeing."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about Australia or leaving the economy unnamed, which fails the condition.",
+                      "Listing effects of globalisation without linking any of them to quality of life.",
+                      "Describing only benefits, such as higher GDP, without showing their effect on living conditions."
+                    ],
+                    "keywords": [
+                      "Globalisation",
+                      "industrialisation",
+                      "air pollution",
+                      "quality of life",
+                      "life expectancy",
+                      "environmental issues"
+                    ],
+                    "markingCriteria": "3 marks: Explains an effect of globalisation on quality of life in an economy other than Australia\n2 marks: Outlines an effect of globalisation on quality of life in an economy other than Australia\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-22b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "China Globalisation, through increased trade, has led to rapid industrialisation in China. This has led to environmental issues such as air pollution and water contamination. Residents of manufacturing dominated cities across China tend to experience higher than average air and water pollution levels, adversely impacting on their quality of life. These negative health impacts are likely to lead to lower life expectancy.",
+                        "feedback": "Meets the top row: the chain runs from trade to industrialisation to pollution, then to health and life expectancy, and the answer names an economy other than Australia.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-22b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Globalisation has increased trade in China, which has led to more industrial activity and more pollution. Pollution lowers the quality of life of people who live near it.",
+                        "feedback": "Meets the two-mark row: it outlines the chain from trade to industry to pollution and then to quality of life. It does not explain how pollution affects wellbeing, such as through health or life expectancy. A link of that kind would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-22b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Globalisation has affected many economies, including China, and people's quality of life in different ways.",
+                        "feedback": "Provides some relevant information: it names an economy and a general link, but no specific effect and no mechanism. Choosing one effect, such as pollution from industrialisation, and outlining its impact on quality of life would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(b)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-22c",
+                    "question": "Explain why increases in gross world product may not always lead to improvements in global economic development.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-04",
+                      "ECO-12-05",
+                      "ECO-12-01",
+                      "ECO-12-03"
+                    ],
+                    "markerNotes": [
+                      "The core idea is that gross world product measures output, not who benefits, so the explanation must give a reason why the gap between output and development exists.",
+                      "The NESA answer draws on trade, investment and environmental costs; a student who covers only one of these explains one mechanism.",
+                      "Economic growth and economic development are different concepts, and a top answer keeps them separate."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating economic growth and economic development as the same thing.",
+                      "Arguing that growth always improves development, when the question asks why it may not.",
+                      "Describing world output figures without explaining why development lags."
+                    ],
+                    "keywords": [
+                      "gross world product",
+                      "economic development",
+                      "emerging economies",
+                      "developing countries",
+                      "environmental sustainability",
+                      "overuse of resources"
+                    ],
+                    "markingCriteria": "4 marks: Provides a thorough explanation why increases in gross world product may not always lead to improvements in global economic development\n3 marks: Provides a sound explanation why increases in gross world product may not always lead to improvements in global economic development\n2 marks: Demonstrates some understanding of why increases in gross world product may not always lead to improvement in global economic development\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-22c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "As gross world product increases, this output may not be centred around trade between advanced and emerging economies and the benefits this brings, such as improvement in employment and government revenue. This will restrict development opportunities related to education and health care across developing countries. Gross world product could also increase through greater trade and investment opportunities with emerging and developing countries. This could result in issues related to environmental sustainability such as pollution and overuse of resources, adversely impacting on global economic development.",
+                        "feedback": "Meets the top row: it explains why output growth may not reach developing economies, through uneven benefits and limits on education and health care, and it adds environmental costs that reduce development.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-22c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Growth in gross world product can be concentrated in rich economies, and the gains may not reach developing countries.",
+                        "feedback": "Meets the two-mark row: it shows some understanding that world growth may not reach developing economies. It gives no mechanism for why, such as limited access to education and health care. Explaining that mechanism would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-22c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gross world product can increase. Developing countries may not benefit.",
+                        "feedback": "Provides some relevant information: both statements are accurate, but the second is asserted without reasons. Stating a mechanism, such as unequal access to education and health care, would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(c)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -36841,6 +37544,66 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-22a",
+                    "question": "In a hypothetical economy, the level of GDP per capita has remained unchanged and the Human Development Index (HDI) has changed from 0.71 to 0.75. Explain ONE government policy that could have contributed to the change in the HDI.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "ECO-12-08",
+                      "ECO-12-01",
+                      "ECO-12-09"
+                    ],
+                    "markerNotes": [
+                      "The HDI combines life expectancy, schooling and income, so a strong answer names one policy and traces it to the component it changes.",
+                      "The question holds GDP per capita unchanged, so an answer that relies on income growth has missed the point of the question.",
+                      "The NESA answer is a complete chain from policy to health outcomes to life expectancy to the HDI; a policy named without its channel earns only the outline row."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a broad area such as the economy or the government without a specific policy.",
+                      "Explaining a rise in GDP per capita, which the stem rules out.",
+                      "Describing the HDI as a measure without linking the policy to one of its components."
+                    ],
+                    "keywords": [
+                      "government policy",
+                      "health care",
+                      "life expectancy",
+                      "quality of life",
+                      "HDI",
+                      "health outcomes"
+                    ],
+                    "markingCriteria": "3 marks: Explains ONE government policy that could have contributed to the change in the HDI\n2 marks: Outlines ONE government policy that could have contributed to the change in the HDI\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-22a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "One government policy that could have contributed to the increase in the HDI is increased expenditure on health care. The provision of medical services to a greater proportion of the population allows for improved health outcomes, leading to higher life expectancy. As a result of this, quality of life will improve leading to an increase in the HDI.",
+                        "feedback": "Meets the top row: it names one policy, increased health expenditure, and explains the chain through health outcomes and life expectancy to the HDI, without relying on income growth.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-22a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "One policy is more government funding for public schools. Better schooling raises the education part of the HDI, so the index rises.",
+                        "feedback": "Meets the two-mark row: it outlines one policy and names education as the channel. It does not explain how schooling changes the index, such as through expected years of schooling or better skills. An explanation of that link would move it to the three-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-22a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Governments spend money on health and education, which can help the HDI.",
+                        "feedback": "Provides some relevant information: it refers to spending in two areas but names no single policy and does not say how the index changes. Naming one policy and outlining its link to life expectancy or schooling would earn the two-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(a)",
+                    "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -38353,6 +39116,70 @@
                       "updatedAt": 0,
                       "src": "courseData/images/eco-2023-25.png"
                     },
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-eco-hsc-2026-27",
+                    "question": "Assess the influence of domestic and global factors on Australia’s external stability.",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "ECO-12-04",
+                      "ECO-12-02",
+                      "ECO-12-05"
+                    ],
+                    "markerNotes": [
+                      "Reward answers that weigh domestic against global factors, for example by identifying which dominates the trend and which dominates short-run swings.",
+                      "A current account deficit is not in itself instability; the answer must explain when the deficit and the liability position become a concern.",
+                      "Dated ABS data earns credit only when it supports a mechanism, such as the June quarter 2026 deficit of $27.2 billion, rather than appearing as a list of figures."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing domestic and global factors in separate paragraphs without assessing how they combine.",
+                      "Treating any current account deficit as a crisis rather than explaining the conditions that make it unsustainable.",
+                      "Listing the terms of trade and the exchange rate without showing how they move the current account."
+                    ],
+                    "keywords": [
+                      "external stability",
+                      "current account",
+                      "terms of trade",
+                      "floating exchange rate",
+                      "net international investment liability",
+                      "external shocks",
+                      "interest rate differential",
+                      "business cycle"
+                    ],
+                    "markingCriteria": "17-20 marks: Demonstrates a clear and comprehensive understanding of the influence of domestic and global factors on Australia’s external stability; Presents a sustained, logical and cohesive response that integrates relevant economic terms, concepts, relationships and theories; Provides a well-informed assessment of the domestic and global factors on Australia’s external stability\n13-16 marks: Demonstrates a sound understanding of the influence of domestic and global factors on Australia’s external stability; Presents a logical and cohesive response that applies relevant economic terms, concepts, relationships and theories; Provides some assessment of the domestic and global factors on Australia’s external stability\n9-12 marks: Demonstrates some understanding of the influence of domestic and/or global factors on Australia’s external stability; Presents a coherent response that uses relevant economic terms, concepts and relationships; Provides a description of the domestic and/or global factors on Australia’s external stability\n5-8 marks: Demonstrates some understanding of Australia’s external stability; Provides a generalised response that uses some economic terms and concepts\n1-4 marks: Identifies some relevant information; Presents a limited response that uses some economic terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-eco-hsc-2026-27-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "External stability describes a position in which Australia's dealings with the rest of the world can be sustained without a crisis. The current account should not require ever-larger foreign borrowing, the exchange rate should not move in ways that disrupt trade and investment, and foreign liabilities should remain manageable. Domestic and global factors both shape these conditions, so the assessment depends on which factors dominate the external accounts and how well the economy can absorb the shocks that reach it.\n\nThe current account is the clearest measure of the external position. In the June quarter 2026 it recorded a seasonally adjusted deficit of $27.2 billion, an increase of $1.8 billion on the March quarter, according to the Australian Bureau of Statistics. A deficit is not in itself a sign of instability, because it reflects foreign saving that finances domestic investment. The concern arises when a deficit is persistent and large relative to the economy. Australia's net international investment liability position was $638.9 billion at 30 June 2026, and a persistent deficit adds to it. Income paid on that liability flows out through the current account, so a larger liability makes the deficit harder to close.\n\nDomestic factors work mainly through demand, saving and competitiveness. Monetary policy changes the cash rate, and a rise in interest rates above those abroad attracts financial inflows that appreciate the exchange rate. A stronger dollar reduces net exports, while slower domestic spending reduces imports, so the net effect on the current account is not straightforward. Fiscal policy matters because a budget deficit reduces national saving; if private saving is also weak, the gap between saving and investment must be financed from overseas. Productivity matters because export income pays for foreign liabilities, and only internationally competitive firms can keep that income growing.\n\nGlobal factors are largely beyond Australian control but often drive short-run volatility. Australia's terms of trade, the ratio of export prices to import prices, have been a major source of external shocks because the economy exports commodities and imports manufactured goods. A fall in commodity prices lowers export receipts and national income, and the current account weakens with it. The global business cycle affects demand for Australian exports, and a slowdown among trading partners reduces export volumes. Interest rates set abroad shape the interest rate differential and so the flow of capital. Protectionism overseas restricts market access and reduces the export earnings on which external stability depends.\n\nThe floating exchange rate, which has operated since 12 December 1983 according to the Reserve Bank of Australia, cushions part of this exposure. When commodity prices fall, the dollar typically depreciates, which raises the local price of imports and supports exporters and import-competing producers. A depreciation also increases the cost of any debt denominated in foreign currency. A floating currency therefore moves some of the adjustment onto the exchange rate rather than entirely onto output and employment.\n\nWeighing these influences, global factors usually determine the timing and size of shocks, while domestic factors determine the underlying trend. A commodity boom can produce a temporary surplus or a narrower deficit, but the trend is set by domestic saving, investment and productivity. A large and growing liability position means that adjustment must eventually come through lower domestic spending or a weaker currency. That adjustment is costly when the economy is already near full employment, because reduced spending raises unemployment and a weaker dollar raises the price of imports.\n\nPolicy can narrow the gap between domestic and global influences. Fiscal surpluses reduce national dissaving, productivity reforms raise returns to investment and export capacity, and diversifying exports reduces exposure to commodity cycles. A credible monetary framework, built on an inflation target, keeps inflation expectations anchored so that the exchange rate can adjust without a damaging price spiral. On balance, domestic saving and investment decisions shape the long-run stability of the external accounts more than any single global shock, although global conditions determine when instability becomes visible and how sharply it is felt.",
+                        "feedback": "Meets the top row: it weighs domestic factors such as monetary policy and saving against global factors such as the terms of trade and the business cycle, and reaches a judgement on which dominates. The judgement would be stronger with evidence from a specific period, such as a commodity boom.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-27-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Australia's external stability depends on several domestic and global factors. Domestic factors include monetary policy, which uses the cash rate to influence interest rates and the exchange rate, and fiscal policy, where a budget deficit adds to government borrowing. Saving and investment are also important, because a gap between domestic saving and investment is financed by foreign capital.\n\nGlobal factors include the terms of trade, which measure export prices relative to import prices. Commodity prices are a major influence on Australia's export income. Changes in the global economy affect demand for Australian exports, and changes in interest rates overseas affect the interest rate differential and the flow of capital. Protectionism overseas restricts exports.\n\nThe current account was in deficit in the June quarter 2026, and the net international investment liability position was $638.9 billion at 30 June 2026. These figures show that Australia has a large external liability. The Australian dollar has floated since December 1983, so the exchange rate moves with market conditions.\n\nMonetary policy can influence the exchange rate, and fiscal policy can influence national saving. Global conditions such as commodity prices and global growth can change export income. Each of these factors affects external stability in some way.",
+                        "feedback": "Meets the 9–12 row: it describes domestic and global factors with correct terms, such as the terms of trade and the interest rate differential. It makes almost no assessment of which factor matters or how they combine. Explaining one mechanism in full, such as a rate rise drawing in capital and lifting the dollar, and weighing its effect would move it to the 13–16 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-eco-hsc-2026-27-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Australia's external stability depends on the current account and the exchange rate. Domestic factors such as interest rates and government spending influence these, and global factors such as commodity prices and world economic conditions also affect Australia. The current account was in deficit in the June quarter 2026, and the floating exchange rate helps the economy adjust. Many factors affect external stability, and they interact in complicated ways.",
+                        "feedback": "Meets the 5–8 row at its lower end: it shows some understanding of external stability and uses some economic terms. It is generalised, names factors without explaining how any of them moves the current account, and makes no judgement. Explaining one mechanism, such as falling export income from a lower terms of trade, would lift it to the 9–12 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply relevant economic information, terms, concepts, relationships and theory\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27",
+                    "hscSection": "Section IV (20 marks). Attempt either Question 27 or Question 28. Allow about 35 minutes for this section.",
                     "bandCeiling": 6
                   }
                 ]

@@ -1,8 +1,61 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Economics, English Standard, English Advanced)
+
+- **Added (DATA_VERSION 2.82.0).**
+  - **Economics: 14 questions** (2009-syllabus paper on the 2025 dot points): Section II (21–24, NESA's sample
+    answers verbatim; 21(a)'s supply-and-demand graph ships as `scenarioImage`) and both Section IV essays (27, 28),
+    each with a written answer of about 650–700 words stated as at late 2026 (ABS June quarter 2026 current account,
+    the Climate Change Act 2022 targets, the Safeguard Mechanism, the New Vehicle Efficiency Standard). Section III
+    (25, 26) is left out: NESA withheld its stimulus for copyright. Marker notes flag slips in NESA's samples (24(a)'s
+    guidelines credit the Fair Work Commission with the National Employment Standards, which are in the Fair Work
+    Act). 21(a)'s sample prints the multiplication sign as a Symbol-font "´"; it is written ×.
+  - **English Standard: 3 questions**: Paper 1 Section II (Texts and Human Experiences) and Paper 2 Modules A and B,
+    each on "your prescribed text", with 20/12/5 exemplars labelled by text (The Merchant of Venice, Pygmalion, A
+    Midsummer Night's Dream). Module C is left out: NESA withheld 3(a)'s stimulus, and 3(b) reflects on the 3(a)
+    piece.
+  - **English Advanced: 3 questions**: Paper 1 Section II and Paper 2 Modules A (King Richard III and Looking for
+    Richard) and B (Emma). Module C is left out (stimulus withheld).
+  - Every quotation in the English exemplars (29, all 8 words or fewer) was checked word for word against a full
+    text (Folger Shakespeare Library, Standard Ebooks).
+  - Extracts in `data/referencePapers/` (`economics-2026-…`, `english-standard-2026-papers-…`,
+    `english-advanced-2026-papers-…`).
+- **Changed.** `build_past.py` carries an exemplar's `prescribedText` through and refuses an image path that is not a
+  bare file name.
+
+## [Unreleased] - 2026-11-29 (Health and Movement Science: extended responses in the style of its first paper)
+
+- **Reviewed.** The 138 app-written HMS questions against the 2026 HSC paper, the course's first. They are consistent
+  with each other but not with the paper:
+  - every question was 3–6 marks, where the paper gives 36 of its 80 written marks to 7-, 8- and 12-mark parts;
+  - every question opened with a "Hypothetical:" scenario (2 of the paper's 12 have a stimulus), many of them
+    decoration the stem never uses;
+  - "Provide examples to support your answer" was in 2 of 138 stems (6 of the paper's 12).
+- **Added (DATA_VERSION 2.81.0).** 18 extended-response questions on the Year 12 topics, two per sub-topic: one 7- or
+  8-mark Section II-style question (EXPLAIN, ANALYSE, COMPARE) and one 12-mark Section III-style question ("To what
+  extent…" stored as ASSESS or EVALUATE; ANALYSE; JUSTIFY). Direct stems with no scenario, ladders in NESA's
+  register ("Provides a comprehensive judgement…; Presents a logical and cohesive response"), and full-mark answers
+  near NESA's length. Current program names are used: the Support at Home program (which replaced Home Care Packages
+  from 1 November 2025) and GP chronic condition management plans (from 1 July 2025).
+- **Fixed.** Three Year 11 HMS exemplars now use the term their question names ("United Nations", "aerobic
+  training"), so no HMS full-mark answer lacks a must-use term.
+- **Not done (recommendation).** The 138 existing questions keep their scenarios; removing the decorative ones means
+  rewriting their exemplars, which is a larger pass.
+
+## [Unreleased] - 2026-11-29 (Science stays written only: 13 calculation questions out again)
+
+- **Removed (DATA_VERSION 2.80.0).** 13 calculation-only questions that the 2026 Physics (9) and Chemistry (4)
+  papers put back through the past-paper pipeline (#536), against the standing rule that science courses hold
+  written answers only (the 34 removed earlier in November). Physics keeps 10 questions from 2026 and Chemistry 11;
+  three with a single numeric step inside a mainly written answer stay (Physics 32 and 33(c), Chemistry 25(b)). Two
+  images no longer used are removed.
+- **Added.** `tests/unit/scienceWrittenOnly.test.ts` holds Biology, Chemistry, Physics, Earth and Environmental
+  Science and Investigating Science to no CALCULATE question, so a past-paper round cannot reintroduce one. The
+  extraction and writer briefs now skip calculation-only science parts.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Physics, Chemistry)
 
-- **Added (DATA_VERSION 2.79.0).** 19 past HSC questions from the 2026 Physics paper (2017 syllabus), each mapped
+- **Added (DATA_VERSION 2.79.0).** 19 past HSC questions (10 after 2.80.0) from the 2026 Physics paper (2017 syllabus), each mapped
   to the 2025 dot point that covers it. Four printed figures ship as `scenarioImage` (21, 26, the 27 binding-energy
   table, 31), each with a text version. NESA's sample answers are the full-mark exemplars, verbatim; lower samples
   show a named slip (unit not converted, wrong angle function, rounding too early), each checked by calculation.
@@ -12,7 +65,7 @@
     surface"; 32 calls the ISS orbit elliptical while using a circular-orbit relation; 33(c) rounds 66 h ÷ 6.0 h to
     10).
   - Extract: `data/referencePapers/physics-2026-paper-and-guidelines.json`.
-- **Added.** 15 past HSC questions from the 2026 Chemistry paper (2017 syllabus), mapped onto the 2025 dot points
+- **Added.** 15 past HSC questions (11 after 2.80.0) from the 2026 Chemistry paper (2017 syllabus), mapped onto the 2025 dot points
   (21, 22 and 31(b) to Year 11). Eight printed figures and tables ship as `scenarioImage`. NESA's sample answers are
   the full-mark exemplars; 32 and 35 get a written answer. Every number in a written answer was recomputed.
   - Left out: multiple choice; parts answered by drawing a structure or diagram (23, 26(a), 28(a), 36) or a graph

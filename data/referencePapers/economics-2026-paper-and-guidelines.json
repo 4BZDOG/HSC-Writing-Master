@@ -1,0 +1,555 @@
+{
+  "year": 2026,
+  "course": "Economics",
+  "papers": [
+    "2026-hsc-economics.pdf",
+    "2026-hsc-economics-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    },
+    {
+      "number": "25",
+      "reason": "Stimulus withheld for copyright: the paper prints “Due to copyright restrictions, this material cannot be displayed until permission has been obtained.” in place of both sources"
+    },
+    {
+      "number": "26",
+      "reason": "Stimulus withheld for copyright: the paper prints “Due to copyright restrictions, this material cannot be displayed until permission has been obtained.” in place of both sources"
+    }
+  ],
+  "edits": [
+    "21(a): the PDF prints the multiplication sign as ´ (a Symbol-font glyph); written as ×"
+  ],
+  "images": {
+    "21(a)": {
+      "page": 14,
+      "alt": "Graph of a domestic market showing supply S, supply with a subsidy S + Subsidy, demand D and a horizontal world price line at $40, with price on the vertical axis and quantity in thousands on the horizontal axis.",
+      "file": "eco-2026-21a.png"
+    }
+  },
+  "questions": [
+    {
+      "number": "21(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Calculate the total cost of this subsidy to the government in this economy. Show all working.",
+      "stimulus": "In a hypothetical economy, a government has provided a subsidy to the domestic production of a particular good. This is shown below. The world price is $40.\nStimulus: Graph. Vertical axis: Price ($), 0 to 70, labelled every 10. Horizontal axis: Quantity (’000), 0 to 350, labelled every 50. Upward-sloping curves labelled S and S + Subsidy, with S + Subsidy to the right of S. Downward-sloping curve labelled D. Horizontal line labelled World price at 40 on the price axis. S and D cross at about 50 and 200; S + Subsidy and D cross at about 40 and 250.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates the total cost of the subsidy to the government and shows working"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The total cost of the subsidy to the government is $5 million 250 000 × 20 = $5 million.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the disadvantages of providing protection for domestic industries.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the disadvantages of providing protection for domestic industries"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the disadvantages of providing protection for domestic industries"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of the disadvantages of providing protection for domestic industries ; OR ; Demonstrates a thorough understanding of ONE disadvantage of providing protection for domestic industries"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Protection provides businesses with an artificial advantage over foreign competitors. However, the domestic industry may become reliant on the forms of protection and become less efficient, reducing the incentives to innovate, reduce costs of production or achieve technical efficiency. Protection could also lead to a misallocation of resources in the economy. Resources may not shift to industries that have the capacity to operate efficiently, reducing the resource allocation efficiency in the economy. This increases opportunity cost in the economy.",
+      "answersCouldInclude": [
+        "Over reliance on forms of protection",
+        "Greater inefficiencies",
+        "Misallocation of resources",
+        "Reduced economies of scale",
+        "Decline in international competitiveness",
+        "Higher opportunity cost."
+      ]
+    },
+    {
+      "number": "21(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "The government of a hypothetical economy is considering the implementation of tariffs in place of subsidies for all industries receiving protection. Compare the impacts of tariffs and subsidies on consumers of this economy.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a thorough comparison of the impacts of tariffs and subsidies on consumers in this economy"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a sound comparison of the impacts of tariffs and subsidies on consumers in this economy"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of the impacts of tariffs and subsidies in this economy"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "A tariff is a tax on imported goods, raising the price consumers will pay to purchase the good. As a result of this, consumers will use a greater proportion of their income to purchase imported goods. This may encourage consumers to purchase domestically produced goods, leading to increased employment opportunities. Subsidies artificially lower the cost of production and allow consumers to purchase a good at a lower price. However, as the subsidy is provided by the government, there may be a reduction in expenditure on public goods and services.",
+      "answersCouldInclude": [
+        "Tariffs",
+        "Increased prices",
+        "Reduced consumer choice",
+        "Improved employment opportunities",
+        "Subsidies",
+        "Reallocation of government spending",
+        "Lower prices",
+        "Improved employment opportunities."
+      ]
+    },
+    {
+      "number": "22(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "In a hypothetical economy, the level of GDP per capita has remained unchanged and the Human Development Index (HDI) has changed from 0.71 to 0.75. Explain ONE government policy that could have contributed to the change in the HDI.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains ONE government policy that could have contributed to the change in the HDI"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE government policy that could have contributed to the change in the HDI"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "One government policy that could have contributed to the increase in the HDI is increased expenditure on health care. The provision of medical services to a greater proportion of the population allows for improved health outcomes, leading to higher life expectancy. As a result of this, quality of life will improve leading to an increase in the HDI.",
+      "answersCouldInclude": [
+        "Increased funding to education and training",
+        "Greater provision of health care services",
+        "Improved environment sustainability measures."
+      ]
+    },
+    {
+      "number": "22(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Consider an economy other than Australia. Explain ONE effect of globalisation on the quality of life in this economy.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains an effect of globalisation on quality of life in an economy other than Australia"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines an effect of globalisation on quality of life in an economy other than Australia"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "China Globalisation, through increased trade, has led to rapid industrialisation in China. This has led to environmental issues such as air pollution and water contamination. Residents of manufacturing dominated cities across China tend to experience higher than average air and water pollution levels, adversely impacting on their quality of life. These negative health impacts are likely to lead to lower life expectancy.",
+      "answersCouldInclude": [
+        "Positive implications",
+        "Greater employment opportunities",
+        "Higher GDP per capita",
+        "Increased provision of government services",
+        "Negative implications",
+        "Reduced environmental sustainability",
+        "More unequal distribution of income between rural and urban regions",
+        "Exploitation of labour."
+      ]
+    },
+    {
+      "number": "22(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain why increases in gross world product may not always lead to improvements in global economic development.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a thorough explanation why increases in gross world product may not always lead to improvements in global economic development"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a sound explanation why increases in gross world product may not always lead to improvements in global economic development"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of why increases in gross world product may not always lead to improvement in global economic development"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "As gross world product increases, this output may not be centred around trade between advanced and emerging economies and the benefits this brings, such as improvement in employment and government revenue. This will restrict development opportunities related to education and health care across developing countries. Gross world product could also increase through greater trade and investment opportunities with emerging and developing countries. This could result in issues related to environmental sustainability such as pollution and overuse of resources, adversely impacting on global economic development.",
+      "answersCouldInclude": [
+        "Differences between economic growth and economic development",
+        "Trade diversion at the global trade system",
+        "Lack of global aid",
+        "Regional trading blocks",
+        "Role of multinational corporations",
+        "Inequitable distribution of financial and technological resources",
+        "Political institutions and instability."
+      ]
+    },
+    {
+      "number": "23(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline how this will affect the level of consumption in the Australian economy.",
+      "stimulus": "The Reserve Bank of Australia has decided to decrease the cash rate.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines how the decreased cash rate will affect the level of consumption in the Australian economy"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "A lower cash rate increases the level of consumption in the economy. This is because consumers with debt obligations will have lower repayments as interest rates have fallen. As a result, a greater proportion of consumer income can now be allocated to consumption.",
+      "answersCouldInclude": [
+        "Reduced repayments of existing debt",
+        "Higher disposable income to use in consumption",
+        "Greater borrowing for consumption."
+      ]
+    },
+    {
+      "number": "23(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain ONE possible reason why Australia’s Trade Weighted Index may increase after a decrease in its cash rate.",
+      "stimulus": "The Reserve Bank of Australia has decided to decrease the cash rate.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains ONE possible reason why Australia’s Trade Weighted Index may increase after a decrease in the cash rate"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE possible reason why a Trade Weighted Index may increase after a decrease in the cash rate"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The Trade Weighted Index may increase after a decrease in the cash rate because of changes in the cash rate of Australia’s major trading partners. If the major trading partners decrease their cash rates more than Australia, then the interest rate differential with Australia will widen. As a result, Australia’s Trade Weighted Index will increase due to greater foreign speculative investment and financial inflows.",
+      "answersCouldInclude": [
+        "Interest rate differential with major trading partners",
+        "Higher demand for Australian exports",
+        "Greater foreign direct and speculative investment into Australia."
+      ]
+    },
+    {
+      "number": "23(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the limitations of using monetary policy to reduce unemployment in Australia.",
+      "stimulus": "The Reserve Bank of Australia has decided to decrease the cash rate.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Demonstrates a clear and comprehensive understanding of the limitations of using monetary policy in reducing unemployment in Australia"
+        },
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the limitations of using monetary policy in reducing unemployment in Australia"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding of the limitations of monetary policy in reducing unemployment in Australia ; OR ; Demonstrates a thorough understanding of a limitation of using monetary policy in reducing unemployment in Australia"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines a role of monetary policy in reducing unemployment in Australia"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Monetary policy in Australia is limited to implementing changes to the official cash rate, which affects the level of interest rates. This affects the level of aggregate demand in the Australian economy, which influences the derived demand for labour and cyclical unemployment. However, monetary policy does not address NAIRU or structural unemployment in the economy. In order for NAIRU or structural unemployment to fall, the government must implement non-monetary, policy-related initiatives such as minimum wages, promote skills development and greater efficiency in the country.",
+      "answersCouldInclude": [
+        "Demand based investment (aggregate demand)",
+        "Limited effectiveness in addressing structural unemployment",
+        "No impact of NAIRU",
+        "Does not address non-cyclical causes of unemployment",
+        "Conflicting economic objectives between price stability and full employment."
+      ]
+    },
+    {
+      "number": "24(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Distinguish between awards and minimum employment standards.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Distinguishes between awards and minimum employment standards"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Awards set the minimum level of income and working conditions in a specific industry or occupation whereas minimum employment standards are the basic conditions that apply across all employees irrespective of their occupation or industry.",
+      "answersCouldInclude": [
+        "Award",
+        "Minimum wages and working conditions for occupations",
+        "Set by Fair Work Commission.",
+        "Minimum employment standards",
+        "Minimum employee entitlements across all occupations in Australia",
+        "Set by Fair Work Commission."
+      ]
+    },
+    {
+      "number": "24(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain ONE advantage of a centralised labour market policy.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains ONE advantage of a centralised labour market policy"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE advantage of a centralised labour market policy"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "One advantage of a centralised labour market policy is that minimum wage levels can be uniformly increased annually by Fair Work Commission to promote greater equality in the distribution of income.",
+      "answersCouldInclude": [
+        "Reduces income inequality",
+        "Improves protection of unskilled employees with little or no bargaining power",
+        "Protection of employee entitlements",
+        "Effective tool in managing other government economic objectives."
+      ]
+    },
+    {
+      "number": "24(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Discuss how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear and comprehensive discussion of how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound discussion of the how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some discussion on how increasing the minimum wage in Australia may cause potential conflict(s) in achieving the economic objectives of the government"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some understanding of the minimum wage and/or potential conflicts in achieving the economic objectives of the government"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Increasing the minimum wage may cause conflict between achieving the government objective of economic growth and price stability. Due to the higher levels of consumption by lower income earners, increased aggregate demand will promote economic growth. However, the objective of price stability will worsen due to the greater cost push inflation from higher labour costs. An increase in the minimum wage will also produce a conflict in achieving the government objective of full employment. On one hand higher minimum wages lead to greater consumption and higher derived labour demand and employment, whereas higher minimum wages increase labour costs – thus increasing capital substitution for labour, causing increasing unemployment.",
+      "answersCouldInclude": [
+        "More equitable distribution of income and price stability",
+        "More equitable distribution of income and full employment",
+        "Economic growth and price stability (high labour costs)",
+        "Economic growth and full employment (less demand for labour)",
+        "Conflict in achieving specific objectives such as full employment, economic growth and price stability."
+      ]
+    },
+    {
+      "number": "27",
+      "section": "IV",
+      "sectionHeading": "Section IV (20 marks). Attempt either Question 27 or Question 28. Allow about 35 minutes for this section.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the influence of domestic and global factors on Australia’s external stability.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply relevant economic information, terms, concepts, relationships and theory",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Demonstrates a clear and comprehensive understanding of the influence of domestic and global factors on Australia’s external stability ; Presents a sustained, logical and cohesive response that integrates relevant economic terms, concepts, relationships and theories ; Provides a well-informed assessment of the domestic and global factors on Australia’s external stability"
+        },
+        {
+          "marks": "13–16",
+          "text": "Demonstrates a sound understanding of the influence of domestic and global factors on Australia’s external stability ; Presents a logical and cohesive response that applies relevant economic terms, concepts, relationships and theories ; Provides some assessment of the domestic and global factors on Australia’s external stability"
+        },
+        {
+          "marks": "9–12",
+          "text": "Demonstrates some understanding of the influence of domestic and/or global factors on Australia’s external stability ; Presents a coherent response that uses relevant economic terms, concepts and relationships ; Provides a description of the domestic and/or global factors on Australia’s external stability"
+        },
+        {
+          "marks": "5–8",
+          "text": "Demonstrates some understanding of Australia’s external stability ; Provides a generalised response that uses some economic terms and concepts"
+        },
+        {
+          "marks": "1–4",
+          "text": "Identifies some relevant information ; Presents a limited response that uses some economic terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "External stability",
+        "Balance of payments",
+        "Cyclical factors (demand for exports and imports, terms of trade, exchange rate, domestic, global interest rates, trade policies)",
+        "Resource prices",
+        "Structural factors (international competitiveness, foreign investment flow, savings and investment gap, financial flows)",
+        "Government debt",
+        "Exchange rate (demand and supply of AUD)",
+        "Interest rate differential",
+        "Foreign debt",
+        "Debt servicing costs",
+        "Global interest rates."
+      ]
+    },
+    {
+      "number": "28",
+      "section": "IV",
+      "sectionHeading": "Section IV (20 marks). Attempt either Question 27 or Question 28. Allow about 35 minutes for this section.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the influence of domestic and global policies in promoting environmental sustainability in Australia.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply relevant economic information, terms, concepts, relationships and theory",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Demonstrates a clear and comprehensive understanding of the influence of domestic and global policies in promoting environmental sustainability in Australia ; Presents a sustained, logical and cohesive response that integrates relevant economic terms, concepts, relationships and theories ; Provides a well-informed assessment of the domestic and global factors on Australia’s external stability"
+        },
+        {
+          "marks": "13–16",
+          "text": "Demonstrates a sound understanding of the influence of domestic and global policies in promoting environmental sustainability in Australia ; Presents a logical and cohesive response that applies relevant economic terms, concepts, relationships and theories ; Provides some assessment of the domestic and global policies in promoting environmental sustainability in Australia"
+        },
+        {
+          "marks": "9–12",
+          "text": "Demonstrates some understanding of the influence of domestic and/or global policies in promoting environmental sustainability in Australia ; Presents a coherent response that uses relevant economic terms, concepts and relationships ; Provides a description of the domestic and/or global policies in promoting environmental sustainability in Australia"
+        },
+        {
+          "marks": "5–8",
+          "text": "Demonstrates some understanding of policies promoting environmental sustainability in Australia ; Provides a generalised response that uses some economic terms and concepts"
+        },
+        {
+          "marks": "1–4",
+          "text": "Identifies some relevant information ; Presents a limited response that uses some economic terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Regulations",
+        "Market based policies",
+        "Targets",
+        "International agreements (participation and non-participation)",
+        "Net zero 2050",
+        "Federal budget",
+        "Carbon tax, carbon credits",
+        "New vehicle efficiency standard",
+        "Environment Protection and Bio Diversity Conservation Act 1999 (EPBC Act)",
+        "Nature Repair Act",
+        "Paris Climate Change",
+        "Kyoto Protocol",
+        "COP30",
+        "Renewable energy grid",
+        "Impact of foreign environmental policies",
+        "Geopolitical factors",
+        "Depletion of natural resources",
+        "Overuse of resources",
+        "Fuel emission standards",
+        "Home battery scheme",
+        "Solar rebates."
+      ]
+    }
+  ]
+}

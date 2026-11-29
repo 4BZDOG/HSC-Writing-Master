@@ -11,7 +11,11 @@ reason:
 
 - multiple-choice (Section I) — one entry, `{"number": "1–20", "reason": "Section I multiple-choice"}`;
 - parts answered by drawing, plotting, labelling, completing a table, flow chart, Punnett square or diagram;
-- parts whose stimulus NESA withheld for copyright (the paper says so, or the stimulus is blank).
+- parts whose stimulus NESA withheld for copyright (the paper says so, or the stimulus is blank);
+- in a **science course** (Biology, Chemistry, Physics, Earth and Environmental Science, Investigating Science),
+  calculation-only parts ("Calculate…", "Determine the value…", "Show that…", "Use calculations to…"). The
+  owner does not want calculation questions in this app; a part with one numeric step inside a mainly written
+  answer is kept. `tests/unit/scienceWrittenOnly.test.ts` holds the line.
 
 A part with a printed figure, graph, table or photograph is **kept**: set `"kind": "visual"`, `"needsStimulus": true`,
 and in `stimulus` write a plain description of the figure (axes, units, values read off it, labels, rows), never

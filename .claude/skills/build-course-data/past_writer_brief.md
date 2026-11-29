@@ -39,7 +39,8 @@ One entry per extract part, keyed by its `key` if it has one, otherwise its `num
 
 1. **dpId**: the dot point the part assesses. Prefer the most specific statement; match what the part asks the
    student to _do_, not a word in the stimulus. Use a Year 11 dot point only if nothing in Year 12 covers it.
-   If no dot point covers the part at all, write `{"skip": "…"}` instead of forcing a match.
+   If no dot point covers the part at all, write `{"skip": "…"}` instead of forcing a match. In a science course,
+   skip a calculation-only part the same way; never store CALCULATE there.
 2. **verb**: a canonical command term in capitals from `data/commandTerms.ts`. Use the stem's own verb when it is
    one. Exam-form stems store the nearest: EXPLAIN for How/Why, OUTLINE for "What is the purpose of…", INTERPRET
    for "What does … indicate", ASSESS or DISCUSS for "To what extent". Floors by length: 7–9 marks need Tier 3 or
@@ -50,7 +51,8 @@ One entry per extract part, keyed by its `key` if it has one, otherwise its `num
 4. **keywords** (4–10): the syllabus terms a top answer uses. Include the key terms of the dot point and stem.
    Every keyword must appear in the full-mark answer, word for word, or it will be flagged as missing.
    A bare generic word ("development", "technique", "change") is dropped by the app's off-syllabus term filter
-   and fails `tests/unit/shippedSyllabusTerms.test.ts`; use the syllabus phrase ("training and development").
+   and fails `tests/unit/shippedSyllabusTerms.test.ts`; use the syllabus phrase ("training and development"). Task wording ("close reference", "to what extent")
+   is not a term either.
 5. **markerNotes** (2–4) and **commonStudentErrors** (2–4): short, specific to this part, in the voice of a senior
    marker. If NESA's sample answer has a factual slip, say so in a marker note.
 6. **samples**: a full-mark answer, then lower ones at distinct whole marks. For 1–2 mark parts two samples
