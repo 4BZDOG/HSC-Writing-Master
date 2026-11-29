@@ -4393,7 +4393,9 @@
                       "phospholipid bilayer",
                       "cell membrane",
                       "structure",
-                      "integral proteins"
+                      "integral proteins",
+                      "protein channels",
+                      "peripheral proteins"
                     ],
                     "linkedOutcomes": [
                       "BI-11-01"
@@ -4448,7 +4450,9 @@
                       "cell membrane",
                       "protein channel",
                       "phospholipid",
-                      "cell recognition"
+                      "cell recognition",
+                      "peripheral proteins",
+                      "integral proteins"
                     ],
                     "linkedOutcomes": [
                       "BI-11-01"
@@ -5853,7 +5857,8 @@
                       "optimum pH",
                       "active site",
                       "denaturation",
-                      "tertiary structure"
+                      "tertiary structure",
+                      "substrate concentration"
                     ],
                     "linkedOutcomes": [
                       "BI-11-01"
@@ -6653,7 +6658,8 @@
                       "gap 2",
                       "interphase",
                       "mitosis",
-                      "DNA replication"
+                      "DNA replication",
+                      "cell cycle"
                     ],
                     "linkedOutcomes": [
                       "BI-11-01"
@@ -8972,7 +8978,8 @@
                       "liver",
                       "kidneys",
                       "glucose",
-                      "urea"
+                      "urea",
+                      "small intestine"
                     ],
                     "linkedOutcomes": [
                       "BI-11-02"
@@ -9146,7 +9153,8 @@
                       "haemoglobin",
                       "oxygen",
                       "biconcave",
-                      "surface area"
+                      "surface area",
+                      "white blood cells"
                     ],
                     "linkedOutcomes": [
                       "BI-11-02"
@@ -12887,7 +12895,8 @@
                       "palaeontological evidence",
                       "geological evidence",
                       "relative dating",
-                      "fossil assemblages"
+                      "fossil assemblages",
+                      "life forms"
                     ],
                     "linkedOutcomes": [
                       "BI-11-03"
@@ -12941,7 +12950,8 @@
                       "relative dating",
                       "palaeontological evidence",
                       "geological evidence",
-                      "rock layers"
+                      "rock layers",
+                      "life forms"
                     ],
                     "linkedOutcomes": [
                       "BI-11-03"
@@ -14283,7 +14293,8 @@
                       "accuracy",
                       "sampling data",
                       "abundance",
-                      "quadrat"
+                      "quadrat",
+                      "drawing conclusions"
                     ],
                     "linkedOutcomes": [
                       "BI-11-03"
@@ -17915,7 +17926,8 @@
                       "free-floating RNA nucleotides",
                       "mRNA",
                       "uracil",
-                      "base pairing"
+                      "base pairing",
+                      "polypeptide synthesis"
                     ],
                     "linkedOutcomes": [
                       "BI-12-01"
@@ -21876,7 +21888,8 @@
                       "association",
                       "population",
                       "genotype",
-                      "limitation"
+                      "limitation",
+                      "genetic disease"
                     ],
                     "markerNotes": [
                       "The top row needs the allele counts converted to a frequency out of the same 400 alleles in each group.",
@@ -26520,7 +26533,8 @@
                       "selection error",
                       "follow-up",
                       "sample size",
-                      "epidemiological method"
+                      "epidemiological method",
+                      "epidemiological study"
                     ],
                     "markingCriteria": "4 marks: Demonstrates a thorough understanding of the features of the methodology used; Provides a suitable judgement\n3 marks: Demonstrates a sound understanding of the features of the methodology used; Provides a suitable judgement\n2 marks: Demonstrates an understanding of the methodology used\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -26586,7 +26600,8 @@
                       "socioeconomic status",
                       "age",
                       "sex",
-                      "arsenic exposure"
+                      "arsenic exposure",
+                      "epidemiological study"
                     ],
                     "markingCriteria": "2 marks: Identifies TWO features that contribute to the validity of the study\n1 mark: Identifies ONE feature that contributes to the validity of this study",
                     "sampleAnswers": [
@@ -30894,7 +30909,8 @@
                       "biotechnology",
                       "candidate gene",
                       "gene sequence",
-                      "database"
+                      "database",
+                      "genetic engineering"
                     ],
                     "linkedOutcomes": [
                       "BI-12-04"

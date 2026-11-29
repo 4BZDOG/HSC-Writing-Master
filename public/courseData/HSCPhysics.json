@@ -8140,7 +8140,8 @@
                       "trolley",
                       "level track",
                       "momentum",
-                      "velocity"
+                      "velocity",
+                      "practical investigation"
                     ],
                     "linkedOutcomes": [
                       "PY-11-01"
@@ -24052,7 +24053,8 @@
                       "satellite",
                       "orbital features",
                       "altitude",
-                      "uses"
+                      "uses",
+                      "secondary-source investigation"
                     ],
                     "linkedOutcomes": [
                       "PY-12-01"
@@ -24831,7 +24833,8 @@
                       "q₂",
                       "potential difference",
                       "electric field",
-                      "voltage"
+                      "voltage",
+                      "charged particle"
                     ],
                     "markingCriteria": "3 marks: Correctly compares the work done on q₁ and q₂\n2 marks: Shows some relevant calculation on the work done on q₁ and/or q₂\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -26209,7 +26212,8 @@
                       "current-carrying conductor",
                       "force",
                       "magnitude",
-                      "directly proportional"
+                      "directly proportional",
+                      "conductor length"
                     ],
                     "linkedOutcomes": [
                       "PY-12-02"
@@ -36094,7 +36098,8 @@
                       "magnetic field",
                       "deflection",
                       "negative charge",
-                      "electrons"
+                      "electrons",
+                      "low-pressure tube"
                     ],
                     "linkedOutcomes": [
                       "PY-12-04"
@@ -41155,7 +41160,8 @@
                       "energy",
                       "mass",
                       "store",
-                      "rest energy"
+                      "rest energy",
+                      "equivalence relationship"
                     ],
                     "linkedOutcomes": [
                       "PY-12-04"

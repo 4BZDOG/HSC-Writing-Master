@@ -497,7 +497,8 @@
                       "communication",
                       "enterprises",
                       "notification",
-                      "drop-off"
+                      "drop-off",
+                      "online training"
                     ],
                     "linkedOutcomes": [
                       "EC-11-01",
@@ -676,7 +677,8 @@
                       "workstation",
                       "graphics card",
                       "real-time rendering",
-                      "RAM"
+                      "RAM",
+                      "interactive media projects"
                     ],
                     "linkedOutcomes": [
                       "EC-11-08",
@@ -2308,7 +2310,8 @@
                       "web-based",
                       "search bar",
                       "sort menu",
-                      "selection"
+                      "selection",
+                      "online retail"
                     ],
                     "linkedOutcomes": [
                       "EC-11-01",
@@ -3274,7 +3277,8 @@
                       "biometrics",
                       "encryption",
                       "firewall",
-                      "password protection"
+                      "password protection",
+                      "software strategies"
                     ],
                     "linkedOutcomes": [
                       "EC-11-03",
@@ -3330,7 +3334,8 @@
                       "antivirus",
                       "backup",
                       "budget",
-                      "ransomware"
+                      "ransomware",
+                      "software strategies"
                     ],
                     "linkedOutcomes": [
                       "EC-11-03",
@@ -6145,7 +6150,8 @@
                       "trusted Platform Module",
                       "TPM",
                       "cryptographic keys",
-                      "startup measurements"
+                      "startup measurements",
+                      "control access"
                     ],
                     "linkedOutcomes": [
                       "EC-11-03",
@@ -6201,7 +6207,8 @@
                       "access to networks",
                       "convenience",
                       "fingerprint readers",
-                      "phishing"
+                      "phishing",
+                      "control access"
                     ],
                     "linkedOutcomes": [
                       "EC-11-03",
@@ -11180,7 +11187,8 @@
                       "unstructured data",
                       "data integration",
                       "big data",
-                      "trend analysis"
+                      "trend analysis",
+                      "data warehousing"
                     ],
                     "markingCriteria": "3 marks: Explains how the use of data warehousing could benefit the coffee shop chain\n2 marks: Outlines how the use of data warehousing could benefit the coffee shop chain OR Identifies features of data warehousing\n1 mark: Identifies a feature of data warehousing",
                     "scenario": "A coffee shop chain has branches in all major cities in Australia. It collects a large volume of sales data as well as geographic and demographic data from each of its coffee shop branches.\n\nThe chain plans to use a cloud-based data warehouse for storage and for future analysis.",
@@ -17170,7 +17178,8 @@
                       "criteria",
                       "working collaboratively",
                       "informatics",
-                      "data definitions"
+                      "data definitions",
+                      "client needs"
                     ],
                     "linkedOutcomes": [
                       "EC-12-08",

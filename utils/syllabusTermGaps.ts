@@ -69,7 +69,7 @@ const NOT_SUBJECT_MATTER = new Set(
     'effectiveness reflect show shows showing relevant intended local associated potential ongoing able ' +
     'across after before between during through while with without own same each every some many few ' +
     'against around away along outside inside towards toward above below beyond at have has had made make take taken give given get being been ' +
-    'among amongst via per together makes takes gives having'
+    'among amongst via per together makes takes gives having his her him he she we our us my me'
   ).split(/\s+/)
 );
 
@@ -261,6 +261,76 @@ const MODIFIER_STOPS = new Set(
   )
 );
 
+/**
+ * Words that cannot open a proposed phrase: evaluative or relative adjectives that sit in front of the syllabus's
+ * noun without being part of its name. Observed over the shipped library in November 2026: "key concern", "possible
+ * effects", "higher quality", "greater access", "lower prices", "good tax", "high level", "future revenue", "past
+ * changes", "actual businesses", "greatest significance", "prominent individuals". The phrase without the word is
+ * still a candidate, so "Key workplace legislation" offers "workplace legislation".
+ *
+ * Left out on purpose, because they begin real terms: "current" (current account), "national" (national income),
+ * "standard" (standard deviation), "relative" (relative humidity), "optimal" (optimal pH), "social", "natural".
+ */
+const NOT_A_TERM_START = new Set(
+  (
+    'key possible higher greater wider lower good high greatest prominent significant actual future past ' +
+    'identified evolving real-world changing completed communicated adopt assist motivate overcoming'
+  ).split(' ')
+);
+
+/**
+ * Words that cannot close a proposed phrase: a participle or adverb the dot point writes after its noun, which
+ * leaves the phrase dangling. Observed: "damage due", "skills required", "services available", "Challenges facing",
+ * "Challenges faced", "group formed", "weapons testing conducted", "law operates", "metal present", "natural gas
+ * fired", "change effectively", "function efficiently".
+ */
+const NOT_A_TERM_END = new Set(
+  (
+    'due required available facing faced formed conducted operates present fired effectively efficiently ' +
+    'studied operating acting adjusted online worked positive assist'
+  ).split(' ')
+);
+
+/**
+ * Fragments no rule above reaches, each observed over the shipped library in November 2026 and read by a person:
+ * the front of a name the dot point goes on to finish ("International Bill" of Rights, "Torres Strait Islander
+ * advisory" bodies, "theoretical black" body), a possessive cut short ("Australia's short-term", "Earth's
+ * geological"), or words the dot point happens to put side by side ("ways texts", "people's quality"). Keys are
+ * compared without apostrophes.
+ */
+const NOT_A_TERM = new Set([
+  '21st centuries',
+  'peoples quality',
+  'international bill',
+  'torres strait islander advisory',
+  'theoretical black',
+  'ways texts',
+  'logical task',
+  'australias short-term',
+  'earths geological',
+  'indonesias relations',
+  'cations barium',
+  'continental divergent',
+  'access sources',
+  'focus study',
+  'national levels',
+  'global scale',
+  'governments ability',
+  'individuals access',
+  'current trends',
+  'relative amount',
+  'relative peak',
+  'relative size',
+  'optimal size',
+  'standard data',
+  'social significance',
+  'digital creative commons',
+  'south african',
+  'design approach',
+  'school laboratory',
+  'economic implications',
+]);
+
 const isNeighbour = (word: string, kind: WordKind | undefined): boolean =>
   !!word && (kind === 'content' || MODIFIER_STOPS.has(word));
 
@@ -314,6 +384,9 @@ const candidateTerms = (dotPointText: string): Candidate[] => {
         if (!key) continue;
         if (!isPhrase && key.length < 4) continue;
         if (isPhrase && words.some((w) => w.length < 3)) continue;
+        if (isPhrase && (NOT_A_TERM_START.has(lows[start]) || NOT_A_TERM_END.has(lows[last])))
+          continue;
+        if (NOT_A_TERM.has(key.replace(/['’]/g, ''))) continue;
         const after =
           last < runEnd
             ? lows[last + 1]

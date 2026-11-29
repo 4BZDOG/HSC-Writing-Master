@@ -4271,7 +4271,8 @@
                       "filtration",
                       "plant fibres",
                       "solubility",
-                      "separating mixtures"
+                      "separating mixtures",
+                      "Aboriginal methods"
                     ],
                     "linkedOutcomes": [
                       "CH-11-01"
@@ -6998,7 +6999,8 @@
                       "Group 16",
                       "oxygen",
                       "Period 3",
-                      "shielding"
+                      "shielding",
+                      "periodic table"
                     ],
                     "linkedOutcomes": [
                       "CH-11-01"
@@ -7406,7 +7408,8 @@
                       "delocalised electrons",
                       "electrostatic attraction",
                       "valence electrons",
-                      "metal cations"
+                      "metal cations",
+                      "metallic elements"
                     ],
                     "linkedOutcomes": [
                       "CH-11-01"
@@ -17890,7 +17893,8 @@
                       "atomic model",
                       "further inquiry",
                       "prediction",
-                      "evidence"
+                      "evidence",
+                      "scientific knowledge"
                     ],
                     "linkedOutcomes": [
                       "CH-12WS-01",
@@ -20770,7 +20774,8 @@
                       "absorbance",
                       "equilibrium concentration",
                       "standard solution",
-                      "iron(III) thiocyanate"
+                      "iron(III) thiocyanate",
+                      "thiocyanate equilibrium"
                     ],
                     "linkedOutcomes": [
                       "CH-12-01"
@@ -20823,7 +20828,8 @@
                       "excess",
                       "calibration",
                       "absorbance",
-                      "control"
+                      "control",
+                      "thiocyanate equilibrium"
                     ],
                     "linkedOutcomes": [
                       "CH-12-01"
@@ -22706,7 +22712,8 @@
                       "acids and bases",
                       "hydroxide ions",
                       "ammonia",
-                      "bases"
+                      "bases",
+                      "Arrhenius’s theory"
                     ],
                     "linkedOutcomes": [
                       "CH-12-02"
@@ -34402,7 +34409,8 @@
                       "¹H NMR spectrum",
                       "¹³C NMR spectrum",
                       "COOH group",
-                      "proton environments"
+                      "proton environments",
+                      "NMR spectra"
                     ],
                     "markingCriteria": "5 marks: Gives correct structure and justifies using reactivity and at least three spectra\n4 marks: Gives substantially correct structure and justifies using reactivity and at least two spectra OR Gives a correct structure and justifies using at least three spectra\n2-3 marks: Gives substantially correct structure and some correct analyses OR Gives substantially correct analyses with incorrect structure\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -35792,7 +35800,8 @@
                       "voltmeter",
                       "electrode",
                       "salt bridge",
-                      "electrolyte"
+                      "electrolyte",
+                      "practical investigation"
                     ],
                     "linkedOutcomes": [
                       "CH-12-04"

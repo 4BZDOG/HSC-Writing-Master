@@ -1181,7 +1181,8 @@
                       "help-seeking behaviours",
                       "connectedness",
                       "peer support",
-                      "stress management"
+                      "stress management",
+                      "health issue"
                     ],
                     "linkedOutcomes": [
                       "HM-11-01",
@@ -1236,7 +1237,8 @@
                       "connectedness",
                       "peer support",
                       "sleep hygiene",
-                      "wellbeing"
+                      "wellbeing",
+                      "health issue"
                     ],
                     "linkedOutcomes": [
                       "HM-11-06",
@@ -4037,7 +4039,8 @@
                       "major causes",
                       "cardiovascular disease",
                       "mental health conditions",
-                      "burden of disease"
+                      "burden of disease",
+                      "current health status"
                     ],
                     "linkedOutcomes": [
                       "HM-12-01",
@@ -4510,7 +4513,8 @@
                       "cancer",
                       "protective factors",
                       "physical activity",
-                      "chronic condition"
+                      "chronic condition",
+                      "health reports"
                     ],
                     "linkedOutcomes": [
                       "HM-12-01",
@@ -4628,7 +4632,9 @@
                       "functional ability",
                       "well-being",
                       "chronic disease",
-                      "aged care"
+                      "aged care",
+                      "Australia’s health",
+                      "non-government agencies"
                     ],
                     "linkedOutcomes": [
                       "HM-12-01"
@@ -8144,7 +8150,8 @@
                       "pre-season",
                       "in-season",
                       "off-season",
-                      "training volume"
+                      "training volume",
+                      "yearly training program"
                     ],
                     "linkedOutcomes": [
                       "HM-12-05"

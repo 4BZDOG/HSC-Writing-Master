@@ -8434,7 +8434,8 @@
                       "Fault tolerance",
                       "Data integrity",
                       "Performance",
-                      "efficient execution"
+                      "efficient execution",
+                      "exception management"
                     ],
                     "markingCriteria": "4 marks: Compares the roles of session management and exception management for efficient execution, with an example\n3 marks: Describes the roles of session management and exception management, with an example for each\n2 marks: Describes the role of ONE OR BOTH processes\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -10664,7 +10665,8 @@
                       "Storage",
                       "distributed file system",
                       "data ingestion",
-                      "horizontal scaling"
+                      "horizontal scaling",
+                      "streaming service"
                     ],
                     "sampleAnswers": [
                       {
@@ -11016,7 +11018,8 @@
                       "Internationalisation",
                       "Character Sets",
                       "Text Direction",
-                      "Protocols"
+                      "Protocols",
+                      "World Wide Web Consortium"
                     ],
                     "sampleAnswers": [
                       {
@@ -11330,7 +11333,8 @@
                       "Relational database",
                       "Data model",
                       "Schema",
-                      "Scalability"
+                      "Scalability",
+                      "Structured Query Language"
                     ],
                     "markingCriteria": "4 marks: Distinguishes SQL and NoSQL in data model and scalability, linking both to the social media application\n3 marks: Distinguishes SQL and NoSQL in data model and in scalability\n2 marks: Identifies one difference between SQL and NoSQL\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -11447,7 +11451,8 @@
                       "database",
                       "web request",
                       "stored data",
-                      "validation"
+                      "validation",
+                      "web programming"
                     ],
                     "markingCriteria": "3 marks: Explains why server-side web programming is needed to develop the website with examples from the scenario\n2 marks: Outlines some features of server-side web programming for developing the website with examples from the scenario\n1 mark: Identifies a feature of server-side web programming and/or providing relevant examples from the scenario",
                     "scenario": "A food delivery service offers prepackaged meals tailored to different dietary preferences, for example, vegetarian and gluten-free. It has developed a website for customers to place orders. The website is ready for testing and feedback.\n\nThe website includes:\n- a menu that dynamically updates based on meal availability\n- user accounts where customers can track deliveries and manage subscriptions\n- a backend that processes orders and payments, updates stock and communicates with the delivery team.",
@@ -12563,7 +12568,8 @@
                       "Placeholders",
                       "HTML document",
                       "back-end",
-                      "database"
+                      "database",
+                      "web development"
                     ],
                     "markingCriteria": "3 marks: Describes how a server-side template engine combines HTML templates with dynamic back-end data to generate pages, and the benefit of separating presentation from logic\n2 marks: Describes what a template engine does, with one benefit\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -13290,7 +13296,8 @@
                       "User Experience (UX)",
                       "Scalability",
                       "Database",
-                      "API"
+                      "API",
+                      "web application"
                     ],
                     "sampleAnswers": [
                       {
@@ -13420,7 +13427,7 @@
                       "Web Server",
                       "HTTP Request",
                       "HTTP Response",
-                      "Database",
+                      "web request",
                       "back-end"
                     ],
                     "markingCriteria": "6 marks: Describes the full lifecycle of a request in sequence, from the web server through routing, controller logic and database access to the response\n5 marks: Describes the lifecycle in correct sequence, with most stages named and explained\n4 marks: Describes the main stages, including routing and the controller, with some accurate detail\n3 marks: Describes some stages of the request in general terms, with at least one correct role\n2 marks: Identifies TWO components involved in a web request\n1 mark: Provides some relevant information",
