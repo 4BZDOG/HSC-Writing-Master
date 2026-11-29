@@ -27,6 +27,7 @@ import { useScrollLock } from '../../hooks/useScrollLock';
 import type { PromptVerb } from '../../types';
 import DataLoading from '../DataLoading';
 import { TOOL_CLOSE, TOOL_HEAD, toolIconTile } from '../../utils/adminChrome';
+import { marksLabel } from '../../utils/marksLabel';
 
 interface StudentProgressModalProps {
   isOpen: boolean;
@@ -185,7 +186,7 @@ const BandTrend: React.FC<{ points: TrendPoint[] }> = ({ points }) => {
               <title>
                 {`Attempt ${i + 1} of ${bands.length} · ${formatAttemptDate(scored[i].at)} · Band ${
                   bands[i]
-                }${scored[i].mark != null ? ` · ${scored[i].mark} marks` : ''}`}
+                }${scored[i].mark != null ? ` · ${marksLabel(scored[i].mark)}` : ''}`}
               </title>
             </circle>
           </g>

@@ -66,11 +66,13 @@ describe('editing both years of outcomes', () => {
   it('opens on the navigator’s year but keeps the other one a tab away', () => {
     openEditor('year11');
 
-    expect(screen.getByRole('tab', { name: /Year 11/ })).toHaveProperty('ariaSelected', 'true');
+    expect(screen.getByRole('button', { name: /^Year 11/ }).getAttribute('aria-pressed')).toBe(
+      'true'
+    );
     // Unlabelled outcomes are Year 12, so Year 11 starts empty…
     expect(codeBoxes()).toEqual(['']);
 
-    fireEvent.click(screen.getByRole('tab', { name: /Year 12/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Year 12/ }));
     // …and they are exactly one click away, not gone.
     expect(codeBoxes()).toEqual(['BI-12-01', 'BI-12-02']);
   });
@@ -112,7 +114,7 @@ describe('editing both years of outcomes', () => {
     // A bare domain is normalised rather than refused.
     expect(fetchSyllabusPage).toHaveBeenCalledWith('https://curriculum.nsw.edu.au/biology');
 
-    fireEvent.click(screen.getByRole('tab', { name: /Year 12/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Year 12/ }));
     expect(codeBoxes()).toEqual(['BIO12-12']);
   });
 
@@ -196,7 +198,7 @@ describe('editing both years of outcomes', () => {
     fireEvent.click(screen.getByRole('button', { name: /Fetch/ }));
 
     await waitFor(() => expect(codeBoxes()).toEqual(['HM-12-01']));
-    fireEvent.click(screen.getByRole('tab', { name: /Year 11/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Year 11/ }));
     expect(codeBoxes()).toEqual(['HM-11-01']);
     expect(parseOutcomesFromText).not.toHaveBeenCalled();
   });

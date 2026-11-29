@@ -25,6 +25,7 @@
  * axis for the reader who is really choosing by how long they have.
  */
 import { tierShortLabel } from '../data/commandTerms';
+import { marksLabel } from './marksLabel';
 
 /** The filterable facets of one question, as the picker already derives them. */
 export interface QuestionFacet {
@@ -195,7 +196,7 @@ export const summariseFilter = (filter: QuestionFilter, bounds: QuestionBounds):
 
   const [markLo, markHi] = filter.marks;
   if (markLo > bounds.marks[0] || markHi < bounds.marks[1]) {
-    parts.push(markLo === markHi ? `${markLo} marks` : `${markLo}–${markHi} marks`);
+    parts.push(markLo === markHi ? marksLabel(markLo) : `${markLo}–${markHi} marks`);
   }
 
   if (filter.pastHscOnly) parts.push('Past HSC only');

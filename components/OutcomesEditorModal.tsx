@@ -385,11 +385,11 @@ const OutcomesEditorModal: React.FC<OutcomesEditorModalProps> = ({
             </div>
           </div>
 
-          {/* Manual editor, one tab per year */}
+          {/* Manual editor, one year at a time */}
           <div className="flex-1 flex flex-col min-h-0 md:overflow-hidden">
             <div className="px-5 pt-5 pb-3 flex-shrink-0 border-b border-slate-200 dark:border-white/10 space-y-3">
               <div
-                role="tablist"
+                role="group"
                 aria-label="Outcome year"
                 className="flex items-center gap-1 p-1 rounded-xl bg-slate-100 dark:bg-[rgb(var(--color-bg-surface-inset))]/50"
               >
@@ -400,9 +400,7 @@ const OutcomesEditorModal: React.FC<OutcomesEditorModalProps> = ({
                     <button
                       key={y.id}
                       type="button"
-                      role="tab"
-                      id={`outcomes-editor-tab-${y.id}`}
-                      aria-selected={selected}
+                      aria-pressed={selected}
                       aria-controls="outcomes-editor-panel"
                       onClick={() => setActiveYear(y.id)}
                       className={`min-h-11 sm:min-h-0 flex-1 flex items-center justify-center gap-2 py-2 px-3 rounded-lg text-sm font-semibold border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
@@ -441,12 +439,7 @@ const OutcomesEditorModal: React.FC<OutcomesEditorModalProps> = ({
               </p>
             </div>
 
-            <div
-              role="tabpanel"
-              id="outcomes-editor-panel"
-              aria-labelledby={`outcomes-editor-tab-${activeYear}`}
-              className="flex-1 min-h-0 overflow-y-auto px-5 py-4"
-            >
+            <div id="outcomes-editor-panel" className="flex-1 min-h-0 overflow-y-auto px-5 py-4">
               <div className="space-y-3">
                 {outcomes.map((outcome, index) => (
                   <div

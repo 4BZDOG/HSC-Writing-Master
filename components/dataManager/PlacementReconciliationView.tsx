@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Course } from '../../types';
 import { OrphanedGroup, PlacementMap } from '../../utils/dataManagerUtils';
+import { marksLabel } from '../../utils/marksLabel';
 import { ActionButtons } from './common';
 import {
   AlertTriangle,
@@ -432,7 +433,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                               : prompt.question}
                             {prompt.totalMarks > 0 && (
                               <span className="ml-2 text-[10px] font-bold text-[rgb(var(--color-accent))]">
-                                ({prompt.totalMarks} marks)
+                                ({marksLabel(prompt.totalMarks)})
                               </span>
                             )}
                           </li>

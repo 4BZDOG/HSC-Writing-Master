@@ -29,6 +29,7 @@ import {
 } from './ReferencePanelHeader';
 import { useSupportResource } from '../hooks/useSupportResource';
 import type { SupportResourceId } from '../utils/supportEngagement';
+import { marksLabel } from '../utils/marksLabel';
 
 interface AccordionSectionProps {
   title: string;
@@ -224,7 +225,7 @@ export const MarkingGuidePanel: React.FC<MarkingGuidePanelProps> = ({
       // The marks lead, so the header says what the guide is FOR before it says
       // where it is written to. It used to say "Top level: Band 2" over an empty
       // panel, as though a guide existed and topped out there.
-      subtitle={`${prompt.totalMarks} marks · ${written ? `Written to Band ${ceilingBand}` : 'Not written yet'}`}
+      subtitle={`${marksLabel(prompt.totalMarks)} · ${written ? `Written to Band ${ceilingBand}` : 'Not written yet'}`}
       icon={<ListChecks />}
       band={ceilingBand}
       hero

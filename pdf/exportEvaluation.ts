@@ -66,6 +66,7 @@ import { drawIcon } from './icons';
 import { bandRgb, drawBrandStrip, drawCaret } from './brand';
 import { FontSource, loadInterFont, loadJsPdf, FONT_FAMILY } from './fontLoader';
 import { domToast } from './toast';
+import { marksLabel } from '../utils/marksLabel';
 
 export interface ExportEvaluationOptions {
   data: EvaluationExportData;
@@ -1025,7 +1026,7 @@ export const exportEvaluationPdf = async (
   const subtitle = opts.subtitle ?? 'Marking Feedback Report';
   const runningContext =
     opts.instruction ??
-    `${opts.data.verb} · ${opts.data.totalMarks} marks · Band ${opts.data.overallBand}`;
+    `${opts.data.verb} · ${marksLabel(opts.data.totalMarks)} · Band ${opts.data.overallBand}`;
   const accent = bandColor(opts.data.overallBand);
 
   // Document metadata (shown in the viewer title bar / file properties).

@@ -2,6 +2,7 @@ import React from 'react';
 import { Award, Target, Trophy } from 'lucide-react';
 import { getBandConfig, getBandName } from '../../utils/renderUtils';
 import { LADDER_SOLID } from '../../utils/ladderChrome';
+import { marksLabel } from '../../utils/marksLabel';
 import { ladderBandVars } from '../LadderRow';
 
 interface ScorePlacardProps {
@@ -86,7 +87,7 @@ const ScorePlacard: React.FC<ScorePlacardProps> = ({ band, mark, total, atCeilin
           <div
             className="h-1.5 w-full rounded-full bg-slate-900/10 dark:bg-white/15 overflow-hidden"
             role="img"
-            aria-label={`${mark} of ${total} marks awarded`}
+            aria-label={`${mark} of ${marksLabel(total)} awarded`}
           >
             <div
               className={`h-full rounded-full transition-all duration-700 ${LADDER_SOLID}`}

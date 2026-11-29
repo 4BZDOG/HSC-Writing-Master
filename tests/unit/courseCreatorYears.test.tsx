@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { render, screen, fireEvent, cleanup } from '@testing-library/react';
+import { render, screen, fireEvent, cleanup, within } from '@testing-library/react';
 import CourseCreatorModal from '../../components/CourseCreatorModal';
 import type { CourseOutcome } from '../../types';
 
@@ -35,10 +35,12 @@ describe('creating a course with two years of outcomes', () => {
     fireEvent.change(screen.getByLabelText('Course name'), { target: { value: 'HSC Physics' } });
 
     // Year 12 is the tab on open — it is what creating a course usually means.
-    expect(screen.getByRole('tab', { name: /Year 12/ })).toHaveProperty('ariaSelected', 'true');
+    expect(screen.getByRole('button', { name: /^Year 12/ }).getAttribute('aria-pressed')).toBe(
+      'true'
+    );
     fillRow('PH-12-01', 'HSC one');
 
-    fireEvent.click(screen.getByRole('tab', { name: /Year 11/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Year 11/ }));
     // Switching tabs must not carry the other year's rows across.
     expect(screen.queryByDisplayValue('PH-12-01')).toBeNull();
     fillRow('PH-11-01', 'Prelim one');
@@ -58,7 +60,7 @@ describe('creating a course with two years of outcomes', () => {
 
     fireEvent.change(screen.getByLabelText('Course name'), { target: { value: 'HSC Physics' } });
     fillRow('PH-12-01', 'HSC one');
-    fireEvent.click(screen.getByRole('tab', { name: /Year 11/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Year 11/ }));
     fillRow('PH-11-01', 'Prelim one');
 
     expect(screen.getByText('2 added')).toBeTruthy();
@@ -68,7 +70,7 @@ describe('creating a course with two years of outcomes', () => {
     openCreator(vi.fn());
     expect(screen.getByPlaceholderText('e.g. SE-12-01')).toBeTruthy();
 
-    fireEvent.click(screen.getByRole('tab', { name: /Year 11/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Year 11/ }));
     expect(screen.getByPlaceholderText('e.g. SE-11-01')).toBeTruthy();
   });
 
@@ -103,6 +105,24 @@ describe('creating a course with two years of outcomes', () => {
 
     // A blank row on each tab is not an outcome.
     expect(created[0]).toEqual([]);
+  });
+});
+
+describe('choosing the year of outcomes', () => {
+  it('is a labelled group of toggle buttons, as the other pressed controls are, with no tab roles', () => {
+    openCreator(vi.fn());
+    const group = screen.getByRole('group', { name: 'Outcome year' });
+    expect(screen.queryByRole('tablist')).toBeNull();
+    expect(screen.queryByRole('tab')).toBeNull();
+
+    const year12 = within(group).getByRole('button', { name: /^Year 12/ });
+    const year11 = within(group).getByRole('button', { name: /^Year 11/ });
+    expect(year12.getAttribute('aria-pressed')).toBe('true');
+    expect(year11.getAttribute('aria-pressed')).toBe('false');
+
+    fireEvent.click(year11);
+    expect(year11.getAttribute('aria-pressed')).toBe('true');
+    expect(year12.getAttribute('aria-pressed')).toBe('false');
   });
 });
 

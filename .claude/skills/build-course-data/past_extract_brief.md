@@ -69,7 +69,8 @@ minutes for this section."`. Keep the course's earlier form where one exists (lo
    last bullets of a band drift into the band below. Read each long guide (7+ marks) against the PDF page
    (`pdftotext -f N -l N` without `-layout`, or `-raw`) and make sure every bullet is in the right band. A typical
    long guide has 3–4 bullets in the top bands and 1–2 in the bottom one.
-7. **Rows open with a third-person verb.** The app requires each criteria row to start with a capitalised
+7. **Rows open with a third-person verb.** Only a row's _first_ bullet: a later bullet such as "; May provide an
+   example" stays exactly as printed (rewording it to "Provides an example" changes what the row demands). The app requires each criteria row to start with a capitalised
    third-person verb ("Explains", "Provides", "Demonstrates"). If NESA's row does not ("Any relevant information",
    "Demonstrate some…"), reword only the opening word or two and record it in `edits`:
    `"22: row 1 'Any relevant information' -> 'Provides any relevant information'"`.
