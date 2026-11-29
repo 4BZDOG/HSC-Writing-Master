@@ -11,7 +11,7 @@ Related: `docs/hsc-exam-profiles.md` (what a real paper looks like per course),
 
 ## 1. Where the seed stands
 
-### Snapshot, 29 November 2026 (after the first 2026 papers, PRs #534–#535)
+### Snapshot, 29 November 2026 (after the first 2026 papers, PRs #534–#536)
 
 Counted from `public/courseData/` (dot points with at least one question / all dot points). The detailed table below is the October record and is not kept up to date.
 
@@ -23,11 +23,11 @@ Counted from `public/courseData/` (dot points with at least one question / all d
 | Biology                         | 554       | 146      | 2019–2026   | 260/272                   |
 | Earth and Environmental Science | 627       | 131      | 2019–2025   | 265/265                   |
 | Community and Family Studies    | 432       | 130      | 2019–2025   | 210/210                   |
+| Physics                         | 768       | 118      | 2019–2026   | 349/397                   |
 | Legal Studies                   | 707       | 114      | 2019–2026   | 290/290                   |
 | Economics                       | 659       | 107      | 2019–2025   | 276/276                   |
 | English Advanced                | 232       | 104      | 2019–2025   | 64/64                     |
-| Physics                         | 749       | 99       | 2019–2025   | 344/397                   |
-| Chemistry                       | 601       | 81       | 2019–2025   | 276/303                   |
+| Chemistry                       | 616       | 96       | 2019–2026   | 277/303                   |
 | Society and Culture             | 360       | 70       | 2019–2025   | 177/177                   |
 | English Standard                | 203       | 64       | 2019–2025   | 64/64                     |
 | Geography                       | 353       | 20       | 2024–2025   | 162/216                   |
