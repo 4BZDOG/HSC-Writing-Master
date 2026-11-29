@@ -21298,7 +21298,8 @@
                       "relative dating",
                       "radiometrically dating",
                       "rock layers",
-                      "families per million years"
+                      "families per million years",
+                      "dating techniques"
                     ],
                     "markingCriteria": "4 marks: Demonstrates a thorough understanding of the use of fossil evidence AND dating techniques to identify extinction rates over geological time; Refers to a component of the graph\n3 marks: Demonstrates a sound understanding of fossil evidence AND a dating technique to identify extinction rates over geological time; Refers to the graph\n2 marks: Demonstrates a sound understanding of fossil evidence OR a dating technique\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -24026,7 +24027,8 @@
                       "greenhouse gases",
                       "global warming",
                       "sea levels",
-                      "five continents"
+                      "five continents",
+                      "plate tectonic supercycle"
                     ],
                     "markingCriteria": "4 marks: Thoroughly explains the relationship between the plate tectonic supercycle and climate OR evolution; Provides evidence in the form of data from the graph\n3 marks: Explains the relationship between the plate tectonic supercycle and climate OR evolution; Refers to the graph\n2 marks: Describes the relationship between the plate tectonic supercycle and climate OR evolution\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -26361,7 +26363,8 @@
                       "divergent boundary",
                       "shallow focused earthquakes",
                       "deep focused earthquakes",
-                      "subducts"
+                      "subducts",
+                      "earthquakes"
                     ],
                     "markingCriteria": "5 marks: Accounts for a similarity AND a difference in the depth of earthquake foci with reference to the boundary types at the two locations\n4 marks: Accounts for a similarity OR a difference in the depth of earthquake foci with reference to the boundary types at the two locations\n3 marks: Describes a similarity OR a difference in earthquakes at the two locations and identifies the boundary types at the two locations\n2 marks: Identifies the boundary type at both location X and Y OR Identifies a similarity OR a difference in earthquakes at the two locations\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -27592,7 +27595,8 @@
                       "early warnings",
                       "evacuate",
                       "seafloor",
-                      "coastal areas"
+                      "coastal areas",
+                      "earthquakes"
                     ],
                     "markingCriteria": "4 marks: Justifies how a suitable technology minimises an impact of earthquakes at location X\n3 marks: Justifies the use of a technology AND Outlines an impact of earthquakes OR Outlines how a suitable technology minimises an impact of earthquakes at location X\n2 marks: Outlines a technology associated with earthquakes\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -27608,8 +27612,8 @@
                         "id": "sa-ees-hsc-2026-31a-2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Seismometers detect earthquakes, which gives warning before shaking reaches coastal areas.",
-                        "feedback": "Meets the middle row: it justifies a technology and outlines a hazard, but does not say how the warning minimises the impact at location X.",
+                        "answer": "Tsunami buoys are suitable at location X because earthquakes there can generate tsunami waves that inundate coastal areas. The buoys detect changes in pressure on the seafloor and give early warning of these waves.",
+                        "feedback": "Meets the 3-mark row: it justifies tsunami buoys at location X and outlines the tsunami waves they warn of. Explaining how the early warning gives people time to evacuate, and so reduces harm, would lift it to the 4-mark row.",
                         "band": 4
                       },
                       {
@@ -36014,8 +36018,8 @@
                         "id": "sa-ees-hsc-2026-27b-2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Reusable cups would cut the 29% of disposable coffee cups going to landfill. Recycling bins for paper and cans would also reduce general waste, but staff may not sort them properly.",
-                        "feedback": "Meets the 4–5 row: two options with sound knowledge and a judgement, but the judgements are not clearly based on sustainability criteria and the second option is not explained.",
+                        "answer": "Reusable coffee cups would be a sustainable option for this office. Disposable coffee cups make up 29% of the waste audited, so replacing them would reduce landfill. The option depends on staff bringing their own cups, which limits how much waste it removes.\n\nClearly marked recycling bins for paper and aluminium drink containers would also be sustainable. Recycling these items reduces the general waste going to landfill and reduces the need for raw materials.",
+                        "feedback": "Meets the 4–5 mark row: sound knowledge of two options, each with a judgement on sustainability, and the coffee cups are tied to the 29% audit figure. Using the 31% paper and 10% aluminium shares to show how much the bins would divert from landfill, and naming a limit such as staff sorting, would lift it to the 6-mark row.",
                         "band": 4
                       },
                       {

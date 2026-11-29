@@ -24239,7 +24239,8 @@
                       "price stability",
                       "full employment",
                       "aggregate demand",
-                      "cost push inflation"
+                      "cost push inflation",
+                      "economic objectives"
                     ],
                     "markingCriteria": "5 marks: Provides a clear and comprehensive discussion of how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government\n4 marks: Provides a sound discussion of the how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government\n3 marks: Provides some discussion on how increasing the minimum wage in Australia may cause potential conflict(s) in achieving the economic objectives of the government\n2 marks: Provides some understanding of the minimum wage and/or potential conflicts in achieving the economic objectives of the government\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -26066,7 +26067,7 @@
                     "id": "prompt-eco-hsc-2021-25",
                     "question": "Evaluate the effectiveness of Australia’s fiscal policy in managing unemployment, income distribution and external stability. In your answer, refer to the information provided.",
                     "totalMarks": 20,
-                    "verb": "ASSESS",
+                    "verb": "EVALUATE",
                     "linkedOutcomes": [
                       "ECO-12-06",
                       "ECO-12-08"
@@ -26127,8 +26128,7 @@
                       "alt": "Australian Government Budget Balance column chart, percent of nominal GDP, 07/08 to 23/24 (estimate), with the Reserve Bank of Australia source line.",
                       "updatedAt": 0,
                       "src": "courseData/images/eco-2021-25.png"
-                    },
-                    "bandCeiling": 6
+                    }
                   }
                 ]
               },
@@ -27399,7 +27399,7 @@
                     "id": "prompt-eco-hsc-2021-26",
                     "question": "Evaluate the effectiveness of Australia’s monetary policy in managing economic growth, income distribution and external stability. In your answer, refer to the information provided.",
                     "totalMarks": 20,
-                    "verb": "ASSESS",
+                    "verb": "EVALUATE",
                     "linkedOutcomes": [
                       "ECO-12-06",
                       "ECO-12-08"
@@ -27460,8 +27460,7 @@
                       "alt": "Australian Cash Rate Target line chart, cash rate (%), 2005 to 2020, with the Reserve Bank of Australia source lines.",
                       "updatedAt": 0,
                       "src": "courseData/images/eco-2021-26.png"
-                    },
-                    "bandCeiling": 6
+                    }
                   }
                 ]
               },
@@ -31791,7 +31790,7 @@
                     "id": "prompt-eco-hsc-2023-28",
                     "question": "Evaluate the effectiveness of Australia’s macroeconomic policies in achieving economic growth and price stability.",
                     "totalMarks": 20,
-                    "verb": "ASSESS",
+                    "verb": "EVALUATE",
                     "linkedOutcomes": [
                       "ECO-12-07",
                       "ECO-12-06"
@@ -31845,8 +31844,7 @@
                     "isPastHSC": true,
                     "hscYear": 2023,
                     "hscQuestionNumber": "28",
-                    "hscSection": "Section IV 20 marks Attempt either Question 27 or Question 28 Allow about 35 minutes for this section",
-                    "bandCeiling": 6
+                    "hscSection": "Section IV 20 marks Attempt either Question 27 or Question 28 Allow about 35 minutes for this section"
                   },
                   {
                     "id": "prompt-eco-hsc-2024-26",
@@ -37192,7 +37190,7 @@
                     "id": "prompt-eco-hsc-2023-27",
                     "question": "Evaluate the impact of globalisation in achieving economic growth and development on an economy other than Australia.",
                     "totalMarks": 20,
-                    "verb": "ASSESS",
+                    "verb": "EVALUATE",
                     "linkedOutcomes": [
                       "ECO-12-04",
                       "ECO-12-05"
@@ -37245,8 +37243,7 @@
                     "isPastHSC": true,
                     "hscYear": 2023,
                     "hscQuestionNumber": "27",
-                    "hscSection": "Section IV 20 marks Attempt either Question 27 or Question 28 Allow about 35 minutes for this section",
-                    "bandCeiling": 6
+                    "hscSection": "Section IV 20 marks Attempt either Question 27 or Question 28 Allow about 35 minutes for this section"
                   },
                   {
                     "id": "prompt-eco-hsc-2024-24c",
@@ -37571,7 +37568,8 @@
                       "life expectancy",
                       "quality of life",
                       "HDI",
-                      "health outcomes"
+                      "health outcomes",
+                      "Human Development Index"
                     ],
                     "markingCriteria": "3 marks: Explains ONE government policy that could have contributed to the change in the HDI\n2 marks: Outlines ONE government policy that could have contributed to the change in the HDI\n1 mark: Provides some relevant information",
                     "sampleAnswers": [

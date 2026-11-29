@@ -21701,7 +21701,8 @@
                       "precipitate",
                       "flame test",
                       "carbonate",
-                      "hydroxide"
+                      "hydroxide",
+                      "unknown ions"
                     ],
                     "markingCriteria": "8 marks: Identifies all ions for which tests are conclusive; Provides sufficient justifications; Recommends a necessary alternative test\n6-7 marks: Identifies most ions for which tests are conclusive; Provides most relevant justifications; Recommends a necessary alternative test\n4-5 marks: Identifies most ions for which tests are conclusive; Provides some justifications\n2-3 marks: Identifies some ions for which tests are conclusive; Provides reason(s)\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -21709,7 +21710,7 @@
                         "id": "sa-chem-hsc-2026-35-1",
                         "source": "AI",
                         "mark": 8,
-                        "answer": "A is carbonate. Its solution is basic, and it releases carbon dioxide bubbles with HCl. It gives a white precipitate with barium nitrate, as carbonates do. B is iodide. Its solution is neutral, which rules out carbonate and phosphate, and it gives a yellow precipitate with silver nitrate, which a chloride would not give, because silver chloride is white. C is phosphate. Its solution is strongly basic, and it gives a yellow precipitate with silver nitrate and a white precipitate with barium nitrate, consistent with the solubility rules for phosphates. D is Cu²⁺. Its pale blue precipitate with ammonia, formed from hydroxide ions, dissolves in excess ammonia to a deep blue solution. E is Pb²⁺. It gives a white precipitate with HCl, and lead(II) chloride is the only one of the remaining cations to do so. F and G give identical results, so they are Mg²⁺ and Ba²⁺ in some order, and these tests cannot tell them apart. An additional test is a flame test: Ba²⁺ gives an apple-green flame, while Mg²⁺ gives no visible colour.",
+                        "answer": "Each of the seven unknown ions is identified from its tests. A is carbonate. Its solution is basic, and it releases carbon dioxide bubbles with HCl. It gives a white precipitate with barium nitrate, as carbonates do. B is iodide. Its solution is neutral, which rules out carbonate and phosphate, and it gives a yellow precipitate with silver nitrate, which a chloride would not give, because silver chloride is white. C is phosphate. Its solution is strongly basic, and it gives a yellow precipitate with silver nitrate and a white precipitate with barium nitrate, consistent with the solubility rules for phosphates. D is Cu²⁺. Its pale blue precipitate with ammonia, formed from hydroxide ions, dissolves in excess ammonia to a deep blue solution. E is Pb²⁺. It gives a white precipitate with HCl, and lead(II) chloride is the only one of the remaining cations to do so. F and G give identical results, so they are Mg²⁺ and Ba²⁺ in some order, and these tests cannot tell them apart. An additional test is a flame test: Ba²⁺ gives an apple-green flame, while Mg²⁺ gives no visible colour.",
                         "feedback": "Meets the top row: identifies every ion the tests settle, justifies each one from the test results, and recommends the flame test that separates F from G.",
                         "band": 5
                       },

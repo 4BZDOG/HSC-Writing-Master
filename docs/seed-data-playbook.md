@@ -268,8 +268,6 @@ Fix these when a course is rebuilt on a new syllabus, not before.
   extract and a draft writer file were made, and the paper is worth rechecking for a copyright-cleared reissue. The briefs are `past_extract_brief.md` and
   `past_writer_brief.md` in `.claude/skills/build-course-data/`; the PDFs are on
   `nsw.gov.au/…/hsc-exam-papers/<subject>/2026`.
-- **Modern History essays and `check_past_questions.py`.** The checker matches Section II–III essays against the
-  wrong section's shared criteria table, so their LADDER and NO-TABLE reports are noise; teach it the section.
 - **New-syllabus courses (Legal Studies, Economics, Modern History, Ancient History):**
   rebuild when the first papers or NESA samples exist. Use the Legal 2011 papers
   (`data/referencePapers/legal-studies-2020-2025-past-papers.json`) for question shape,

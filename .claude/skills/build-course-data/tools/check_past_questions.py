@@ -17,28 +17,44 @@ For every past question it reports:
   table cell by cell with pdfplumber, so a bullet that drifts into the next band is caught;
 - NO-TABLE: no criteria table found for the question.
 
+History papers print one table for a range of questions ("Questions 5–12", narrowed by "Part (b)"), and a
+question is matched to its own table first, then its part's, then the range's.
 English papers share one criteria table per module, so a Module A or B question, or Paper 1
 Section II, is matched to its module's 20-mark table. Exit code 1 when anything is reported.
 """
 import glob, json, os, re, sys
 import pdfplumber
 
-QRE = re.compile(r'^Question\s+(\d+)\s*(\([a-z]\))?\s*(\([iv]+\))?', re.I)
+# A table's heading: "Question 21", "Question 21 (a)", "Question 21 (a) (i)", or a range "Questions 5–12" that one
+# shared table covers (History papers print one per section). "Part (b)" narrows the questions in scope to one part.
+QRE = re.compile(r'^Questions?\s+(\d+)(?:\s*[–−-]\s*(\d+))?\s*(\([a-z]\))?\s*(\([iv]+\))?\s*$', re.I)
+PRE = re.compile(r'^Part\s+\(([a-z])\)\s*$', re.I)
 
 
 def tables(path):
-    """Every criteria table in a marking-guidelines PDF, as (question label, [(marks, [bullets])])."""
+    """Every criteria table in a marking-guidelines PDF, as (scope, [(marks, [bullets])]). A scope is
+    (first question, last question, part letter or None, sub-part or None): (21, 21, 'a', None) for a table under
+    "Question 21 (a)"; (5, 12, None, None) for one under "Questions 5–12"; (5, 12, 'b', None) after "Part (b)"."""
     out, cur = [], None
     for pg in pdfplumber.open(path).pages:
-        heads = []
+        events = []
         for line in pg.extract_text_lines():
-            m = QRE.match(line['text'].strip())
+            text = line['text'].strip()
+            m, part = QRE.match(text), PRE.match(text)
             if m:
-                heads.append((line['top'], (m.group(1) + (m.group(2) or '') + (m.group(3) or '')).replace(' ', '')))
-        events = [(y, 'h', lab) for y, lab in heads] + [(t.bbox[1], 't', t) for t in pg.find_tables()]
+                lo = int(m.group(1))
+                hi = int(m.group(2)) if m.group(2) else lo
+                events.append((line['top'], 'h', (lo, hi, (m.group(3) or '')[1:-1] or None, (m.group(4) or '')[1:-1] or None)))
+            elif part:
+                events.append((line['top'], 'p', part.group(1).lower()))
+        events += [(t.bbox[1], 't', t) for t in pg.find_tables()]
         for _, kind, obj in sorted(events, key=lambda e: e[0]):
             if kind == 'h':
                 cur = obj
+                continue
+            if kind == 'p':
+                if cur:
+                    cur = (cur[0], cur[1], obj, None)
                 continue
             rows = obj.extract()
             if not rows or not rows[0] or 'Criteria' not in (rows[0][0] or ''):
@@ -49,6 +65,20 @@ def tables(path):
                 body.append((mk, [re.sub(r'\s+', ' ', b).strip() for b in crit.split('•') if b.strip()]))
             out.append((cur, body))
     return out
+
+
+def tables_for(tabs, q):
+    """The criteria tables that mark question q ("21", "21(a)", "21(a)(i)"): its own table if NESA prints one, else
+    the table for its part across a range of questions, else the range's shared table. Narrowest range first."""
+    m = re.match(r'(\d+)(?:\(([a-z])\))?(?:\(([iv]+)\))?', q.replace(' ', ''))
+    n, part, sub = int(m.group(1)), m.group(2), m.group(3)
+    scoped = [(sc, b) for sc, b in tabs if sc and sc[0] <= n <= sc[1]]
+    for want in ((part, sub), (part, None), (None, None)):
+        hits = [(sc, b) for sc, b in scoped if (sc[2], sc[3]) == want]
+        if hits:
+            width = min(sc[1] - sc[0] for sc, _ in hits)
+            return [b for sc, b in hits if sc[1] - sc[0] == width]
+    return []
 
 
 def norm(s):
@@ -142,13 +172,7 @@ def main():
         if mg not in cache:
             cache[mg] = tables(mg)
         tabs = cache[mg]
-        base = re.match(r'\d+', q).group(0)
-        first = re.sub(r'(\d+)\(([a-z])\).*', r'\1(\2)', q.replace(' ', ''))
-        hits = []
-        for cand in (q.replace(' ', ''), first, base):
-            hits = [b for lab, b in tabs if lab == cand]
-            if hits:
-                break
+        hits = tables_for(tabs, q)
         sec = p.get('hscSection') or ''
         if slug.startswith('english') and ('Module A' in sec or 'Module B' in sec or sec.startswith('Paper 1')):
             twenty = [b for _, b in tabs if b and b[0][0].startswith('17')]

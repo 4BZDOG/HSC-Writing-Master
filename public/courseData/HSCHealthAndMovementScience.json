@@ -4281,7 +4281,9 @@
                       "National Agreement",
                       "health inequities",
                       "life expectancy",
-                      "partnerships"
+                      "partnerships",
+                      "Torres Strait Islander Peoples",
+                      "health status"
                     ],
                     "markingCriteria": "5 marks: Provides a thorough explanation of an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples; Provides a relevant example\n4 marks: Explains an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples; Provides an example\n3 marks: Describes an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples; May provide an example\n2 marks: Outlines an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -5621,7 +5623,8 @@
                       "misinformation",
                       "personal safety",
                       "reputable sources",
-                      "clinical studies"
+                      "clinical studies",
+                      "critical health consumer"
                     ],
                     "markingCriteria": "3 marks: Outlines the importance of being a critical health consumer; Provides a relevant example\n2 marks: Provides some information of the importance of being a critical health consumer\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -7555,7 +7558,8 @@
                       "explosive",
                       "maximum force",
                       "vertical jump",
-                      "rebounding"
+                      "rebounding",
+                      "training methods"
                     ],
                     "markingCriteria": "5 marks: Explains how plyometric training methods influence performance in TWO different sports; Provides relevant examples\n4 marks: Describes how plyometric training methods influence performance in TWO different sports; Provides examples\n3 marks: Describes plyometric training method(s) in TWO different sports; Provides example(s)\n2 marks: Identifies the influence of plyometric training methods\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -8264,7 +8268,10 @@
                       "Skill requirements",
                       "stroke mechanics",
                       "tactical awareness",
-                      "small-sided games"
+                      "small-sided games",
+                      "yearly training program",
+                      "group sport",
+                      "sport-specific attributes"
                     ],
                     "markingCriteria": "7 marks: Provides a detailed comparison of the sport-specific attributes of a yearly training program for an individual and a group sport; Provides relevant examples\n6 marks: Provides a comparison of the sport-specific attributes of a yearly training program for an individual and a group sport; Provides examples\n4-5 marks: Provides a description of the sport-specific attributes of a yearly training program for an individual and a group sport; Provides example(s)\n2-3 marks: Provides an outline of sport-specific attribute(s) of a yearly training program for an individual and/or group sport\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -8741,7 +8748,8 @@
                       "post-performance",
                       "sweat loss",
                       "sports drink",
-                      "endurance athlete"
+                      "endurance athlete",
+                      "post performance"
                     ],
                     "markingCriteria": "11-12 marks: Provides a well-informed and supported analysis about the dietary and fluid intake requirements for pre, during and post performance of athletes from different sports; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n8-10 marks: Provides a sound analysis of the dietary and/or fluid intake requirements for pre, during and post performance of athletes from different sports; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s), and term(s)\n5-7 marks: Provides a description of the dietary and/or fluid intake requirements for pre, during and/or post performance of athletes from different sports; May use relevant example(s) and/or concepts and/or terms\n3-4 marks: Outlines the dietary and/or fluid intake requirements of athletes for performance\n1-2 marks: Provides some relevant information",
                     "sampleAnswers": [
@@ -8749,7 +8757,7 @@
                         "id": "sa-hms-hsc-2026-32-1",
                         "source": "AI",
                         "mark": 12,
-                        "answer": "Athletes' dietary and fluid needs depend on the length and intensity of their sport, so the requirements before, during and after performance differ between athletes. This analysis compares an endurance athlete, a team sport athlete and a strength athlete. It finds that carbohydrate and fluid needs rise with the length and intensity of the effort, and that timing matters for all three.\n\nBefore performance, carbohydrate is the main fuel. Better Health advises a high-carbohydrate meal three to four hours before exercise, with a small snack one to two hours before. The endurance athlete, such as a marathon runner, has the highest need: Better Health gives 6 to 10 grams of carbohydrate per kilogram of body weight a day for endurance exercise of one to three hours, compared with 5 to 7 grams for moderate exercise of about an hour. The strength athlete, such as a weightlifter, has a lower carbohydrate need, but still needs a pre-performance meal that gives energy for the session.\n\nThe need during performance depends on how long the effort lasts. The Australian Institute of Sport recommends 30 to 60 grams of carbohydrate per hour for endurance and stop-start sports lasting one to two and a half hours, and advises that carbohydrate is not needed for sessions under 45 minutes. A team sport athlete playing a match longer than 45 minutes may therefore take small amounts of carbohydrate, such as a sports drink. For events beyond two and a half to three hours, the AIS recommends up to 90 grams per hour of mixed carbohydrates, which suits a marathon runner. Sports drinks with about 4 to 8 per cent carbohydrate supply fuel and fluid together.\n\nFluid needs are tied to sweat loss. Better Health advises drinking 1.25 to 1.5 litres of non-alcoholic fluid for every kilogram of body weight lost during exercise. A marathon runner who loses a large volume of sweat must replace it, so the fluid target matters as much as the carbohydrate target. A weightlifter's shorter session needs less fluid, but the same per-kilogram rule applies.\n\nAfter performance the priority is to refuel and repair. Better Health advises carbohydrate and fluids in the first one to two hours after exercise, and says that when a second session is less than eight hours away, a high-glycaemic-index carbohydrate should be eaten in the first half hour. Protein also aids recovery, with around 20 to 25 grams, such as a serve of milk, soon after exercise. The team sport athlete needs a smaller post-match meal with carbohydrate and protein, because a single match depletes less fuel than an endurance event.\n\nOverall, the requirements for each phase are set by the length, intensity and sweat loss of each sport. The endurance athlete has the highest needs at every phase, the team sport athlete needs a moderate plan built around match length, and the strength athlete relies mostly on the pre- and post-performance meals. Guidance is most useful when planned around each sport.",
+                        "answer": "Athletes' dietary and fluid needs depend on the length and intensity of their sport, so the requirements pre, during and post performance differ between athletes. This analysis compares an endurance athlete, a team sport athlete and a strength athlete. It finds that carbohydrate and fluid needs rise with the length and intensity of the effort, and that timing matters for all three.\n\nBefore performance, carbohydrate is the main fuel. Better Health advises a high-carbohydrate meal three to four hours before exercise, with a small snack one to two hours before. The endurance athlete, such as a marathon runner, has the highest need: Better Health gives 6 to 10 grams of carbohydrate per kilogram of body weight a day for endurance exercise of one to three hours, compared with 5 to 7 grams for moderate exercise of about an hour. The strength athlete, such as a weightlifter, has a lower carbohydrate need, but still needs a pre-performance meal that gives energy for the session.\n\nThe need during performance depends on how long the effort lasts. The Australian Institute of Sport recommends 30 to 60 grams of carbohydrate per hour for endurance and stop-start sports lasting one to two and a half hours, and advises that carbohydrate is not needed for sessions under 45 minutes. A team sport athlete playing a match longer than 45 minutes may therefore take small amounts of carbohydrate, such as a sports drink. For events beyond two and a half to three hours, the AIS recommends up to 90 grams per hour of mixed carbohydrates, which suits a marathon runner. Sports drinks with about 4 to 8 per cent carbohydrate supply fuel and fluid together.\n\nFluid needs are tied to sweat loss. Better Health advises drinking 1.25 to 1.5 litres of non-alcoholic fluid for every kilogram of body weight lost during exercise. A marathon runner who loses a large volume of sweat must replace it, so the fluid target matters as much as the carbohydrate target. A weightlifter's shorter session needs less fluid, but the same per-kilogram rule applies.\n\nAfter performance the priority is to refuel and repair. Better Health advises carbohydrate and fluids in the first one to two hours after exercise, and says that when a second session is less than eight hours away, a high-glycaemic-index carbohydrate should be eaten in the first half hour. Protein also aids recovery, with around 20 to 25 grams, such as a serve of milk, soon after exercise. The team sport athlete needs a smaller post-match meal with carbohydrate and protein, because a single match depletes less fuel than an endurance event.\n\nOverall, the requirements for each phase are set by the length, intensity and sweat loss of each sport. The endurance athlete has the highest needs at every phase, the team sport athlete needs a moderate plan built around match length, and the strength athlete relies mostly on the pre- and post-performance meals. Guidance is most useful when planned around each sport.",
                         "feedback": "Model answer for the top row. It analyses requirements for pre, during and post performance across three sports, links each need to the length of the effort, and uses Australian guidance for amounts.",
                         "band": 4
                       },
@@ -9092,7 +9100,8 @@
                       "high-intensity exercise",
                       "muscle mass",
                       "power output",
-                      "supplement"
+                      "supplement",
+                      "creatine products"
                     ],
                     "markingCriteria": "3 marks: Describes why an athlete may decide to supplement their diet with creatine products; Provides a relevant example\n2 marks: Outlines why an athlete may decide to supplement their diet with creatine products; May include an example\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
