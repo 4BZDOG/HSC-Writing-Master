@@ -168,6 +168,8 @@ for q in ext['questions']:
     img = (ext.get('images') or {}).get(key) or (ext.get('images') or {}).get(num)
     if img and img.get('file'):
         import os
+        if os.path.basename(img['file']) != img['file']:
+            problems.append(f'{num}: image file must be a bare name in public/courseData/images/, not {img["file"]}')
         path = os.path.join(os.path.dirname(os.path.abspath(a.course)), 'images', img['file'])
         if not os.path.exists(path):
             problems.append(f'{num}: image {img["file"]} not in public/courseData/images/')
