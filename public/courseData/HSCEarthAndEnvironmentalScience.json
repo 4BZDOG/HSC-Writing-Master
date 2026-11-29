@@ -8179,6 +8179,62 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "31",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-23",
+                    "question": "Justify the need to involve traditional owners in the planning procedures of a mine.",
+                    "totalMarks": 3,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "EES-11-03",
+                      "EES-11-02"
+                    ],
+                    "markerNotes": [
+                      "Full marks justify a reason for involving traditional owners: identifying culturally significant sites before planning is finalised, and avoiding irreversible damage.",
+                      "Accept a justification in terms of cultural heritage, environmental protection or the company benefiting from consultation, but it must give a reason."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing how consultation happens rather than why it is needed.",
+                      "Treating traditional owners as general stakeholders without naming cultural sites or heritage."
+                    ],
+                    "keywords": [
+                      "traditional owners",
+                      "planning stage",
+                      "culturally significant sites",
+                      "irreversible damage",
+                      "consulting"
+                    ],
+                    "markingCriteria": "3 marks: Justifies a reason for involving traditional owners in the planning procedures of a mine\n2 marks: Outlines how traditional owners may be involved in the planning procedures of a mine\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-23-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Mining companies would benefit from consulting with the local traditional owners during the planning stage to identify culturally significant sites and prevent any irreversible damage from occurring.",
+                        "feedback": "Mining companies would benefit from consulting with the local traditional owners during the planning stage to identify culturally significant sites and prevent any irreversible damage from occurring.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-23-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Consulting traditional owners during planning helps mining companies work with local communities.",
+                        "feedback": "Meets the middle row: it outlines how traditional owners may be involved, but gives no reason why this is needed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-23-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mining companies should talk to local people.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information about who to consult, with no reason and no role for traditional owners.",
+                        "band": 3
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -16948,6 +17004,60 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2022-29a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-27a",
+                    "question": "Justify the type of graph chosen to display the data.",
+                    "totalMarks": 2,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "EES-12WS-04",
+                      "EES-12WS-07"
+                    ],
+                    "markerNotes": [
+                      "Full marks give a valid reason tied to the data: the waste types are categories, and percentages show each part of a whole.",
+                      "Accept a reason naming both the categorical data and the part-whole percentages."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying a pie graph is easy to read without linking it to the data type.",
+                      "Justifying the pie graph by its colours or labels rather than the type of data."
+                    ],
+                    "keywords": [
+                      "categorical",
+                      "proportion of a whole",
+                      "percentages",
+                      "types of waste"
+                    ],
+                    "markingCriteria": "2 marks: Gives a valid reason to represent this type of data with a pie graph\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-27a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The types of waste are categorical and percentages are as a proportion of a whole.",
+                        "feedback": "The types of waste are categorical and percentages are as a proportion of a whole.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-27a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A pie graph looks clear.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but no valid reason linked to the data.",
+                        "band": 4
+                      }
+                    ],
+                    "scenario": "An organisation conducted an audit of the types of solid waste in their office at the end of a week. The results are shown in the pie graph.\nStimulus: Pie graph titled 'Percentage of each waste type'. Four slices, clockwise from 12 o'clock: Paper 31%; Disposable coffee cups 29%; Aluminium drink cans 10%; General waste 30%. Key: Paper (dotted fill), Disposable coffee cups (wavy-line fill), Aluminium drink cans (vertical-line fill), General waste (solid grey fill).",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-27a",
+                      "alt": "Pie graph of the percentages of four office waste types: paper 31%, disposable coffee cups 29%, aluminium drink cans 10% and general waste 30%.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-waste-pie-graph.png"
+                    }
                   }
                 ]
               },
@@ -17662,6 +17772,60 @@
                       "alt": "Two composite images of Earth, Figure 1 during the day and Figure 2 at night.",
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2023-35.png"
+                    }
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-28c",
+                    "question": "Explain the trend in rainfall inferred by the anomaly data.",
+                    "totalMarks": 2,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EES-12WS-05",
+                      "EES-12WS-06"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain the trend: the anomaly becomes more negative over the years, which indicates that rainfall has decreased over time.",
+                      "Read the trend across 1900–2025 from the overall shape of the bars, not individual years."
+                    ],
+                    "commonStudentErrors": [
+                      "Reading individual bars instead of the overall trend over 1900–2025.",
+                      "Describing the graph's colours or axes without stating what the trend means for rainfall."
+                    ],
+                    "keywords": [
+                      "anomaly",
+                      "more negative",
+                      "amount of rainfall",
+                      "decreased over time"
+                    ],
+                    "markingCriteria": "2 marks: Explains the trend in the rainfall\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-28c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The anomaly has become more negative which indicates that the amount of rainfall has decreased over time.",
+                        "feedback": "The anomaly has become more negative which indicates that the amount of rainfall has decreased over time.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-28c-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Rainfall went down.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but does not explain the trend from the anomaly data.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "The graph shows rainfall anomaly changes over the years 1900–2025. Rainfall anomaly refers to the difference between observed and average rainfall.\nStimulus: Bar chart titled 'Annual rainfall anomaly* Southwestern Australia (1900 to 2025)'. One bar per year from 1900 to 2025. Y-axis: Rainfall anomaly (mm), from −200 to 400 in steps of 100. X-axis: Year, labelled 1900 to 2020 in steps of 10. Bars above 0 are light grey and bars below 0 are dark grey. The tallest bar is about +380 mm in 1918; the lowest is about −215 mm in 1941; the 2021 bar, labelled with an arrow, is about +125 mm. Footnote: *Rainfall anomaly based on average rainfall (1961–1990) of 651.0 mm.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28(c)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-28c",
+                      "alt": "Bar chart of annual rainfall anomaly in millimetres for Southwestern Australia from 1900 to 2025, with bars above zero light grey and bars below zero dark grey.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-rainfall-anomaly.png"
                     }
                   }
                 ]
@@ -19880,6 +20044,59 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–34. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-33a",
+                    "question": "What is the relationship between these major mass extinction events and the structure of the Geological Time Scale?",
+                    "totalMarks": 1,
+                    "verb": "STATE",
+                    "linkedOutcomes": [
+                      "EES-12-01"
+                    ],
+                    "markerNotes": [
+                      "Full marks state the relationship: the mass extinction events occur at boundaries on the Geological Time Scale.",
+                      "Accept the wording that the events coincide with boundaries between periods, provided it names boundaries on the scale."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the extinction rate graph rather than stating the relationship to the time scale.",
+                      "Naming an extinction event without linking it to a boundary on the scale."
+                    ],
+                    "keywords": [
+                      "mass extinction events",
+                      "boundaries",
+                      "Geological Time Scale",
+                      "occur at the boundaries"
+                    ],
+                    "markingCriteria": "1 mark: States the relationship between major mass extinction events and the structure of the Geological Time Scale",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-33a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 1,
+                        "answer": "These mass extinction events occur at the boundaries on the Geological Time Scale.",
+                        "feedback": "These mass extinction events occur at the boundaries on the Geological Time Scale.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-33a-2",
+                        "source": "AI",
+                        "mark": 0,
+                        "answer": "Mass extinctions happened in the past.",
+                        "feedback": "Scores no marks: it is true but does not state a relationship to the structure of the Geological Time Scale.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Mass extinction events are a feature of the geological record. The graph identifies five major mass extinction events during the Phanerozoic eon.\nStimulus: Line graph of extinction rate (families per million years) on the y-axis, 0 to 20, against millions of years ago (Mya) on the x-axis, from 500 on the left to 0 on the right. Key: Background extinctions (grey band up to about 5 families per million years). Five boxed peaks: 1 about 19 at about 440 Mya; 2 about 10 at about 360 Mya; 3 about 16 at about 250 Mya; 4 about 11 at about 200 Mya; 5 about 16 at about 65 Mya. Boxes for Geological Time Scale periods sit under the x-axis, in order from left: Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous, Paleogene, Neogene.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "33(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-33a",
+                      "alt": "Line graph of extinction rate in families per million years against millions of years ago, with five labelled peaks and the Geological Time Scale periods beneath.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-mass-extinction-graph.png"
+                    }
                   }
                 ]
               },
@@ -21057,6 +21274,70 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2024-29.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-33b",
+                    "question": "How have scientists used fossil evidence and dating techniques to identify extinction rates over geological time? Refer to the graph in your answer.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EES-12-01",
+                      "EES-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Full marks use fossil evidence and dating techniques together and refer to the graph: the background rate of about 5 families per million years and a peak of about 19 at the End-Ordovician.",
+                      "Read the peak from the graph rather than quoting memorised figures."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing dating techniques without linking them to extinction rates.",
+                      "Quoting an extinction rate without reading it from the graph."
+                    ],
+                    "keywords": [
+                      "extinction rate",
+                      "background rate",
+                      "relative dating",
+                      "radiometrically dating",
+                      "rock layers",
+                      "families per million years"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the use of fossil evidence AND dating techniques to identify extinction rates over geological time; Refers to a component of the graph\n3 marks: Demonstrates a sound understanding of fossil evidence AND a dating technique to identify extinction rates over geological time; Refers to the graph\n2 marks: Demonstrates a sound understanding of fossil evidence OR a dating technique\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-33b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Scientists use changes in the number and type of fossils within rock strata over time to identify extinction rates. Mass extinctions are identified when the extinction rate increases above the background rate of 5 families per million years, for example at the End-Ordovician (445 mya) when the rate rose to ~19 families per million years. The timing of these events can be dated using relative dating, determined by the position of fossils in rock layers, and absolute dating techniques through radiometrically dating rock layers to produce a numerical age.",
+                        "feedback": "Scientists use changes in the number and type of fossils within rock strata over time to identify extinction rates. Mass extinctions are identified when the extinction rate increases above the background rate of 5 families per million years, for example at the End-Ordovician (445 mya) when the rate rose to ~19 families per million years. The timing of these events can be dated using relative dating, determined by the position of fossils in rock layers, and absolute dating techniques through radiometrically dating rock layers to produce a numerical age.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-33b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Fossils in rock layers show when species disappeared, and relative dating puts those layers in order.",
+                        "feedback": "Meets the middle row: it shows a sound understanding of fossil evidence and a dating technique, but does not refer to the graph.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-33b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Fossils show that many species died out at some times.",
+                        "feedback": "Meets the bottom middle row: it shows a sound understanding of fossil evidence only, with no dating technique and no graph.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Mass extinction events are a feature of the geological record. The graph identifies five major mass extinction events during the Phanerozoic eon.\nStimulus: Line graph of extinction rate (families per million years) on the y-axis, 0 to 20, against millions of years ago (Mya) on the x-axis, from 500 on the left to 0 on the right. Key: Background extinctions (grey band up to about 5 families per million years). Five boxed peaks: 1 about 19 at about 440 Mya; 2 about 10 at about 360 Mya; 3 about 16 at about 250 Mya; 4 about 11 at about 200 Mya; 5 about 16 at about 65 Mya. Boxes for Geological Time Scale periods sit under the x-axis, in order from left: Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous, Paleogene, Neogene.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "33(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-33b",
+                      "alt": "Line graph of extinction rate in families per million years against millions of years ago, with five labelled peaks and the Geological Time Scale periods beneath.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-mass-extinction-graph.png"
+                    }
                   }
                 ]
               },
@@ -21951,6 +22232,61 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-29",
+                    "question": "Explain how a change in the geosphere allowed scientists to determine when photosynthesis first developed.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EES-12-01"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain the mechanism: banded iron formations form when oxygen reacts with iron in the ocean, so their presence shows that oxygen from photosynthesis was already available.",
+                      "The geosphere change is the deposition of banded iron formations; the answer should name the rock evidence, not just oxygen."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming stromatolites or fossils without explaining how they show when photosynthesis developed.",
+                      "Describing photosynthesis itself rather than the geological change that dates it."
+                    ],
+                    "keywords": [
+                      "banded iron formations",
+                      "oxygen",
+                      "photosynthesis",
+                      "iron oxide",
+                      "evidence"
+                    ],
+                    "markingCriteria": "3 marks: Explains how a change in the geosphere allowed scientists to determine when photosynthesis first developed\n2 marks: Describes how a change in the geosphere allowed scientists to determine when photosynthesis first developed\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-29-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Banded iron formations (BIFs) are formed from the reactions in the ocean between oxygen and iron forming iron oxide. Oxygen is produced by photosynthesis, therefore scientists can use these formations as evidence that photosynthetic life had developed before BIFs began forming.",
+                        "feedback": "Banded iron formations (BIFs) are formed from the reactions in the ocean between oxygen and iron forming iron oxide. Oxygen is produced by photosynthesis, therefore scientists can use these formations as evidence that photosynthetic life had developed before BIFs began forming.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-29-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Banded iron formations contain iron oxide, which shows oxygen was present.",
+                        "feedback": "Meets the middle row: it describes what banded iron formations show, but does not explain how oxygen from photosynthesis produced them.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-29-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Rocks show the Earth has changed.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but no geological change and no link to photosynthesis.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -22751,6 +23087,61 @@
                     ],
                     "isPastHSC": true,
                     "hscYear": 2020,
+                    "hscQuestionNumber": "25",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-25",
+                    "question": "Explain TWO changes to plants that allowed them to conquer the land.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EES-12-01"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain two changes, each with a mechanism: xylem strengthens stems so plants stay upright against gravity, and a root system lets plants absorb water once no longer surrounded by water.",
+                      "Accept other plant adaptations only with an explanation of how each allowed plants to live on land."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a change without saying how it allowed plants to conquer land.",
+                      "Describing animal adaptations instead of changes to plants."
+                    ],
+                    "keywords": [
+                      "xylem",
+                      "root system",
+                      "absorb water",
+                      "upright",
+                      "gravity"
+                    ],
+                    "markingCriteria": "4 marks: Explains how TWO changes to plants allowed them to conquer the land\n3 marks: Explains how ONE change to plants allowed them to conquer the land AND describes another\n2 marks: Explains how ONE change to plants allowed them to conquer the land OR Outlines TWO changes of plants\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-25-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "The development of xylem cells strengthened the stems of plants, which hold them upright against the force of gravity. The development of a root system provides a way for plants to absorb water from soil, since they are no longer surrounded by water.",
+                        "feedback": "The development of xylem cells strengthened the stems of plants, which hold them upright against the force of gravity. The development of a root system provides a way for plants to absorb water from soil, since they are no longer surrounded by water.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Xylem cells allowed plants to grow taller, so they could reach light.",
+                        "feedback": "Meets the middle row: it explains one change, but the second change is missing for the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Plants changed over time.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but no specific change and no explanation.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "25",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
@@ -23611,6 +24002,70 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "34",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-35",
+                    "question": "Explain the relationship between the plate tectonic supercycle and climate OR evolution. Refer to data from the graph to support your answer.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EES-12-01",
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain the link through a mechanism: supercontinent break-up released greenhouse gases, which warmed the climate and melted ice, and the graph shows sea levels rising with five continents.",
+                      "Refer to the data on the graph (sea level up to 500 m, five continents) to support the explanation."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the stages of the cycle without explaining how they relate to climate.",
+                      "Reading graph values without linking them to a cause."
+                    ],
+                    "keywords": [
+                      "supercontinent",
+                      "break-up",
+                      "greenhouse gases",
+                      "global warming",
+                      "sea levels",
+                      "five continents"
+                    ],
+                    "markingCriteria": "4 marks: Thoroughly explains the relationship between the plate tectonic supercycle and climate OR evolution; Provides evidence in the form of data from the graph\n3 marks: Explains the relationship between the plate tectonic supercycle and climate OR evolution; Refers to the graph\n2 marks: Describes the relationship between the plate tectonic supercycle and climate OR evolution\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-35-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "The break-up of a supercontinent was associated with increased volcanic activity and the release of greenhouse gases which led to global warming and the melting of ice caps. This resulted in rising sea levels of up to 500 m once the supercontinent reached its maximum break-up with five continents.",
+                        "feedback": "The break-up of a supercontinent was associated with increased volcanic activity and the release of greenhouse gases which led to global warming and the melting of ice caps. This resulted in rising sea levels of up to 500 m once the supercontinent reached its maximum break-up with five continents.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-35-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Break-up of a supercontinent released greenhouse gases, which warmed the climate. The graph shows sea levels rising at that time.",
+                        "feedback": "Meets the middle row: it explains the relationship and refers to the graph, but the mechanism is brief.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-35-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The supercontinent break-up changed the climate.",
+                        "feedback": "Meets the bottom middle row: it describes the relationship only, with no mechanism and no graph reference.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "The graph shows changes to the depth of seawater and number of continents during stages of the plate tectonic supercycle.\nStimulus: Line graph titled 'The supercontinent cycle'. X-axis: Millions of years ago (Mya), from 600 on the left to 0 on the right. Left y-axis: Depth of seawater on continental shelf (metres), from −100 to 500 in steps of 100. Right y-axis: Number of continents, 1 to 5. Solid line (depth of seawater): about −50 m at 600 Mya, about 480 m near 520 Mya, about 370 m near 450 Mya, about 400 m near 410 Mya, about 340 m between 370 and 340 Mya, falling steeply to about 0 m near 300 Mya, about −40 m from 280 to 180 Mya, about 80 m near 150 Mya, about 470 m near 80 Mya, and about 250 m at 0 Mya. Dashed line (number of continents): 5 from about 530 to 480 Mya, 4 from about 430 to 370 Mya, 3 near 330 Mya, 1 by about 280 Mya and until about 160 Mya, 5 from about 100 to 60 Mya, and 4 from about 40 Mya to 0. Phase labels above the graph, with arrows: Break-up (about 600 to 430 Mya), Assembly (about 430 to 280 Mya), Supercontinent (about 280 to 160 Mya), Break-up (about 160 to 0 Mya).",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "35",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-35",
+                      "alt": "Line graph of seawater depth on the continental shelf and the number of continents over 600 million years, with the stages of the supercontinent cycle labelled above.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-supercontinent-cycle.png"
+                    }
                   }
                 ]
               },
@@ -25884,6 +26339,68 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-31b",
+                    "question": "Account for a similarity and a difference in the depth of the focus of earthquakes at X and Y.",
+                    "totalMarks": 5,
+                    "verb": "ACCOUNT",
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Full marks account for a similarity (both locations have shallow earthquakes) and a difference (only X has deep earthquakes), each tied to the boundary type.",
+                      "The reason is the boundary type: X is convergent, where one plate subducts into the mantle; Y is divergent."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating the boundary types without linking them to the depth of focus.",
+                      "Saying all earthquakes at a boundary are the same depth, which ignores the difference at X."
+                    ],
+                    "keywords": [
+                      "convergent boundary",
+                      "divergent boundary",
+                      "shallow focused earthquakes",
+                      "deep focused earthquakes",
+                      "subducts"
+                    ],
+                    "markingCriteria": "5 marks: Accounts for a similarity AND a difference in the depth of earthquake foci with reference to the boundary types at the two locations\n4 marks: Accounts for a similarity OR a difference in the depth of earthquake foci with reference to the boundary types at the two locations\n3 marks: Describes a similarity OR a difference in earthquakes at the two locations and identifies the boundary types at the two locations\n2 marks: Identifies the boundary type at both location X and Y OR Identifies a similarity OR a difference in earthquakes at the two locations\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-31b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Location X is at a convergent boundary and location Y is at a divergent boundary. Because stress is built up at these boundary types, they both experience shallow focused earthquakes. However, deep focused earthquakes will only occur at location X because one plate subducts beneath another into the mantle, causing friction along the length of the subducting plate.",
+                        "feedback": "Location X is at a convergent boundary and location Y is at a divergent boundary. Because stress is built up at these boundary types, they both experience shallow focused earthquakes. However, deep focused earthquakes will only occur at location X because one plate subducts beneath another into the mantle, causing friction along the length of the subducting plate.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-31b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Location X is convergent and Y is divergent, and both have shallow earthquakes.",
+                        "feedback": "Meets the middle row: it describes a similarity and identifies both boundary types, but does not account for the difference in depth.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-31b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Earthquakes happen at boundaries.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but no boundary type and no similarity or difference.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The map identifies two areas, X and Y, that experience frequent earthquakes.\nStimulus: Map of the Indo-Australian region. Land is grey. Thick black lines mark plate boundaries, dashed lines mark other boundaries, and small arrows along the boundaries show direction of movement (key: Direction of movement). Plate labels: Eurasian Plate (north), Philippine Plate (north-east), Pacific Plate (east), African Plate (west), Indo–Australian Plate (centre, over Australia), Antarctic Plate (south). Two boxed points: X, in the sea north of Australia beside the thick boundary near Java; Y, south of Australia on the thick boundary.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-31b",
+                      "alt": "Map of the Indo-Australian region showing plate boundaries, plate names and the direction of plate movement, with points X and Y marked.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-earthquake-map.png"
+                    }
                   }
                 ]
               },
@@ -27053,6 +27570,68 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "32(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-31a",
+                    "question": "Justify how a suitable technology can minimise an impact of earthquakes at location X.",
+                    "totalMarks": 4,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Full marks justify how a technology reduces the harm of an earthquake-related hazard at location X: detection gives people time to evacuate, which the sample ties to the tsunami impact.",
+                      "NESA's answers-could-include list (mass dampers, base isolators, automated shut-off systems) are building technologies; accept them if the answer justifies how they reduce damage."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a technology without saying how it minimises an impact at location X.",
+                      "Describing how the technology works rather than justifying why it reduces the impact."
+                    ],
+                    "keywords": [
+                      "tsunami buoys",
+                      "early warnings",
+                      "evacuate",
+                      "seafloor",
+                      "coastal areas"
+                    ],
+                    "markingCriteria": "4 marks: Justifies how a suitable technology minimises an impact of earthquakes at location X\n3 marks: Justifies the use of a technology AND Outlines an impact of earthquakes OR Outlines how a suitable technology minimises an impact of earthquakes at location X\n2 marks: Outlines a technology associated with earthquakes\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-31a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Tsunami buoys detect changes in pressure on the seafloor and provide early warnings of impending tsunami waves to coastal areas. This technology can provide citizens with enough time to evacuate areas that would be inundated by the waves and save lives.",
+                        "feedback": "Tsunami buoys detect changes in pressure on the seafloor and provide early warnings of impending tsunami waves to coastal areas. This technology can provide citizens with enough time to evacuate areas that would be inundated by the waves and save lives.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-31a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Seismometers detect earthquakes, which gives warning before shaking reaches coastal areas.",
+                        "feedback": "Meets the middle row: it justifies a technology and outlines a hazard, but does not say how the warning minimises the impact at location X.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-31a-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Tsunami buoys are a technology used near the coast.",
+                        "feedback": "Meets the bottom middle row: it outlines a technology associated with earthquakes, but gives no justification of how it minimises an impact.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "The map identifies two areas, X and Y, that experience frequent earthquakes.\nStimulus: Map of the Indo-Australian region. Land is grey. Thick black lines mark plate boundaries, dashed lines mark other boundaries, and small arrows along the boundaries show direction of movement (key: Direction of movement). Plate labels: Eurasian Plate (north), Philippine Plate (north-east), Pacific Plate (east), African Plate (west), Indo–Australian Plate (centre, over Australia), Antarctic Plate (south). Two boxed points: X, in the sea north of Australia beside the thick boundary near Java; Y, south of Australia on the thick boundary.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-31a",
+                      "alt": "Map of the Indo-Australian region showing plate boundaries, plate names and the direction of plate movement, with points X and Y marked.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-earthquake-map.png"
+                    }
                   }
                 ]
               },
@@ -27332,6 +27911,52 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-21",
+                    "question": "Outline ONE physical impact of hailstorms on an ecosystem.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Full marks outline one physical impact of hailstorms on an ecosystem: falling ice physically strips fruit from trees.",
+                      "Accept any one physical effect on a named part of the ecosystem, such as plants or soil, if it is outlined."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a chemical or biological impact, which does not answer a physical-impact question.",
+                      "Describing hail itself (its size or speed) rather than its effect on the ecosystem."
+                    ],
+                    "keywords": [
+                      "ice chunks",
+                      "fruit",
+                      "trees",
+                      "falling"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE physical impact of hailstorms on an ecosystem\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-21-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "Falling ice chunks strips fruit from trees.",
+                        "feedback": "Falling ice chunks strips fruit from trees.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-21-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hail hurts plants.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but does not outline a physical impact. Saying what the impact physically does would lift it.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -27863,6 +28488,62 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "32(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–34. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-22",
+                    "question": "Explain how ONE human activity can affect the frequency of landslides.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Full marks name one human activity and explain the mechanism by which it changes how often landslides happen, such as planting roots that hold soil in place.",
+                      "The clearing of vegetation, cutting of slopes and altered drainage listed by GA are also human activities that change landslide frequency; a clear mechanism earns the top row."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing what a landslide is rather than how the activity affects how often they occur.",
+                      "Naming a natural trigger such as rainfall instead of a human activity."
+                    ],
+                    "keywords": [
+                      "landslides",
+                      "hillside",
+                      "roots",
+                      "soil",
+                      "slope",
+                      "trees"
+                    ],
+                    "markingCriteria": "3 marks: Explains how ONE human activity affects the frequency of landslides\n2 marks: Describes how ONE human activity affects landslides\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-22-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Planting trees along a hillside will stabilise the slope as the roots hold the soil in place, reducing the number of landslides that occur.",
+                        "feedback": "Planting trees along a hillside will stabilise the slope as the roots hold the soil in place, reducing the number of landslides that occur.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-22-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Clearing trees from a hillside can make landslides more likely in that area.",
+                        "feedback": "Meets the middle row: it describes how the activity affects landslides but gives no mechanism, such as roots or soil no longer holding the slope.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-22-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Building houses can cause landslides.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but does not describe how the activity changes landslides.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -29618,6 +30299,62 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-24",
+                    "question": "Describe TWO ways in which the cryosphere will change due to this rapid warming.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Full marks describe two separate changes to the cryosphere due to rapid warming: sea ice melting faster than it is replaced, and glaciers retreating more quickly.",
+                      "Two changes must be distinct; two kinds of sea ice loss earn only the middle row."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing one change twice, such as two kinds of sea ice loss.",
+                      "Giving a change to the atmosphere or oceans rather than to the cryosphere."
+                    ],
+                    "keywords": [
+                      "sea ice",
+                      "glaciers",
+                      "retreating",
+                      "melting",
+                      "previous years"
+                    ],
+                    "markingCriteria": "3 marks: Describes TWO changes to the cryosphere due to rapid warming\n2 marks: Describes ONE change to the cryosphere due to rapid warming OR Identifies TWO changes to the cryosphere\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-24-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Each year, sea ice is melting faster than it can be replaced. Glaciers are retreating further and more rapidly than in previous years.",
+                        "feedback": "Each year, sea ice is melting faster than it can be replaced. Glaciers are retreating further and more rapidly than in previous years.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-24-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Glaciers are retreating because of warmer temperatures.",
+                        "feedback": "Meets the middle row: it describes one change to the cryosphere due to warming, but a second change is needed for the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-24-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ice is changing.",
+                        "feedback": "Meets only the bottom row: it gives some relevant information but names no specific change and no cause.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Scientists have found that temperatures in the Arctic are increasing rapidly.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -33757,6 +34494,69 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "26",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-36",
+                    "question": "Using the information in the graph, justify the need for these size restrictions to sustainably manage barramundi.",
+                    "totalMarks": 5,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "EES-12-04"
+                    ],
+                    "markerNotes": [
+                      "Full marks justify both limits in sustainability terms: the lower limit protects juveniles so males can grow and change sex, and the upper limit protects larger females that breed.",
+                      "Use the graph: males outnumber females within 550–800 mm, and females increase above 800 mm, to support each limit."
+                    ],
+                    "commonStudentErrors": [
+                      "Restating the regulation without giving a sustainability reason.",
+                      "Reading the histogram totals (how many fish) without comparing males and females by size."
+                    ],
+                    "keywords": [
+                      "lower limit",
+                      "juveniles",
+                      "males",
+                      "females",
+                      "sustainable levels",
+                      "550 mm"
+                    ],
+                    "markingCriteria": "5 marks: Justifies the lower and upper limits of the size restriction in terms of sustainability; Outlines information shown in the graph with reference to the size and number of males AND females\n4 marks: Justifies a size restriction in terms of sustainability; Outlines information shown in the graph with reference to the size and number of males AND females\n3 marks: Identifies some reasons for the size restriction; Outlines information shown in the graph with reference to the size AND/OR number of barramundi\n2 marks: Demonstrates some understanding of catch restrictions OR Outlines information shown in the graph with reference to the size AND/OR number of barramundi\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-36-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The lower limit of 550 mm protects the juveniles from being caught. This means that males can grow into the next generation, and some will turn into females. Within the range of 550−800 mm there are more males than females. Above 800 mm, the number of female fish increases relative to the number of males which decreases as they transition to female, so having this restriction protects the larger fish from being caught, allowing them to breed and keeping the barramundi population at sustainable levels.",
+                        "feedback": "The lower limit of 550 mm protects the juveniles from being caught. This means that males can grow into the next generation, and some will turn into females. Within the range of 550−800 mm there are more males than females. Above 800 mm, the number of female fish increases relative to the number of males which decreases as they transition to female, so having this restriction protects the larger fish from being caught, allowing them to breed and keeping the barramundi population at sustainable levels.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-36-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The lower limit protects young fish so they can breed.",
+                        "feedback": "Meets the middle row: it identifies a reason for the size restriction, but does not outline the graph information on males and females.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-36-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The fishing rules set a size range for barramundi.",
+                        "feedback": "Meets the bottom middle row: it shows some understanding of catch restrictions with no reason and no graph information.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Barramundi is a commercially important fish that begins life as a male and can transition to a female between 4–8 years old.\nThe graph shows a stacked histogram of the number of male and female barramundi in each size class of a population.\nStimulus: Stacked histogram titled 'Number of male and female barramundi in each size class of a population'. X-axis: Length (mm), 0 to 1100 in steps of 100. Y-axis: Number of barramundi, 0 to 60 in steps of 10. Key: Male (grey) and Female (white), stacked with male below female. Each bar is a 50 mm size class, from about 150 mm to about 1100 mm. The tallest bar, centred on about 600 mm, totals about 62 (about 54 male, 8 female). The bar centred on about 800 mm totals about 38 (26 male, 12 female). The bar centred on about 900 mm totals about 23 (9 male, 14 female). Bars below about 400 mm total 5 or fewer each, and bars above about 1000 mm total 4 or fewer each.\nFishing regulations in Western Australia state that caught barramundi can only be kept if they are between 550 and 800 mm in length.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "36",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-36",
+                      "alt": "Stacked histogram of the number of male and female barramundi in each 50 mm size class from about 150 mm to 1100 mm.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-barramundi-histogram.png"
+                    }
                   }
                 ]
               },
@@ -34542,6 +35342,65 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "25",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-34",
+                    "question": "Analyse this statement with reference to TWO concepts studied in the Earth and Environmental Science course.\nConcepts may include:\n• sustainability\n• resource management\n• climate science.",
+                    "totalMarks": 8,
+                    "verb": "ANALYSE",
+                    "linkedOutcomes": [
+                      "EES-12-04",
+                      "EES-12WS-04"
+                    ],
+                    "markerNotes": [
+                      "Full marks analyse the statement with two concepts (here sustainability and the enhanced greenhouse effect), relating both to the implications of living more simply.",
+                      "The sample traces an implication step by step: less production means less electricity and fewer greenhouse gases.",
+                      "Accept any two of the listed concepts; the statement must be analysed, not only defined."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining sustainability without analysing the statement.",
+                      "Naming two concepts but linking neither to the implications the statement raises."
+                    ],
+                    "keywords": [
+                      "sustainability",
+                      "resource use",
+                      "living more simply",
+                      "greenhouse effect",
+                      "carbon dioxide",
+                      "open-pit mines"
+                    ],
+                    "markingCriteria": "8 marks: Demonstrates a comprehensive knowledge and understanding of the statement with reference to TWO relevant concepts studied; Relates both concepts to implications of the statement\n6-7 marks: Demonstrates a thorough knowledge and understanding of the statement with reference to TWO relevant concepts studied; Makes some links to implications of the statement\n4-5 marks: Demonstrates a sound knowledge and understanding of the statement with reference to TWO relevant concepts studied AND explains the statement OR Demonstrates a thorough knowledge and understanding of the statement with reference to ONE relevant concept studied and relates this concept to the implications of the statement\n2-3 marks: Demonstrates some knowledge of relevant concept(s) studied\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-34-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 8,
+                        "answer": "Sustainability is often defined as using resources in a way that meets the needs of today without compromising the needs of future generations. To achieve this, we should seek to use less resources in order to meet our daily needs through living more simply. Strategies to achieve this goal would be to reduce, reuse and recycle the resources that we do have available to us, such as having shorter showers to reduce water usage, on-selling unwanted goods that are still in reasonable condition and refusing plastic bags when shopping. By doing this, we reduce our resource use and better achieve sustainability.\n\nBy reducing our personal resource use, as a community we can also reduce the impacts of the transport, mining and manufacturing of these goods and services. For example, coal mining impacts the environment as the open-pit mines destroy habitats from land clearing and burning coal to generate electricity produces carbon dioxide that contributes to the enhanced greenhouse effect. Most impacts are being experienced by people who have contributed very little, if at all, to the enhanced greenhouse effect.\n\nTherefore, living more simply by buying fewer things would mean less is produced, needing less electricity and generating less greenhouse gases, to reduce the impact on those most vulnerable and sustain our resources for future generations.",
+                        "feedback": "Sustainability is often defined as using resources in a way that meets the needs of today without compromising the needs of future generations. To achieve this, we should seek to use less resources in order to meet our daily needs through living more simply. Strategies to achieve this goal would be to reduce, reuse and recycle the resources that we do have available to us, such as having shorter showers to reduce water usage, on-selling unwanted goods that are still in reasonable condition and refusing plastic bags when shopping. By doing this, we reduce our resource use and better achieve sustainability.\n\nBy reducing our personal resource use, as a community we can also reduce the impacts of the transport, mining and manufacturing of these goods and services. For example, coal mining impacts the environment as the open-pit mines destroy habitats from land clearing and burning coal to generate electricity produces carbon dioxide that contributes to the enhanced greenhouse effect. Most impacts are being experienced by people who have contributed very little, if at all, to the enhanced greenhouse effect.\n\nTherefore, living more simply by buying fewer things would mean less is produced, needing less electricity and generating less greenhouse gases, to reduce the impact on those most vulnerable and sustain our resources for future generations.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-34-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Living more simply means using fewer resources, which helps sustainability. Buying less can reduce the greenhouse effect.",
+                        "feedback": "Meets the middle row: it shows sound knowledge of two concepts and explains the statement, but the implications are only briefly linked.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-34-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Sustainability means looking after resources for the future.",
+                        "feedback": "Meets the bottom middle row: it shows some knowledge of one concept but does not analyse the statement.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "‘For everyone to simply live, we must all live more simply.’",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "34",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -35115,6 +35974,69 @@
                       "alt": "A council poster titled 'Your organic waste collection service' showing items that can and cannot go in an organic waste bin.",
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2020-26a.png"
+                    }
+                  },
+                  {
+                    "id": "prompt-ees-hsc-2026-27b",
+                    "question": "Evaluate the sustainability of TWO named waste management options for this office.",
+                    "totalMarks": 6,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "EES-12-04"
+                    ],
+                    "markerNotes": [
+                      "Full marks evaluate two named options against a sustainability criterion, using the pie graph: the 29% of coffee cups and the 30% of general waste.",
+                      "Judgements need criteria such as landfill diversion, resource use or cost (the NESA list includes cost of implementation and staff participation).",
+                      "The top row needs two options, each with sound knowledge and a clearly supported judgement."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming options without evaluating whether they are sustainable.",
+                      "Quoting the 29% figure without explaining what it means for landfill."
+                    ],
+                    "keywords": [
+                      "reusable coffee cups",
+                      "landfill",
+                      "recycling bins",
+                      "general waste",
+                      "raw materials"
+                    ],
+                    "markingCriteria": "6 marks: Demonstrates thorough knowledge and understanding of TWO waste management options for this office; Makes clearly supported judgements based on criteria for sustainability\n4-5 marks: Demonstrates sound knowledge and understanding of TWO waste management options for this office; Makes a judgement(s) based on criteria\n3 marks: Demonstrates sound knowledge and understanding of ONE waste management option and makes a judgement OR Demonstrates some knowledge of waste management options\n2 marks: Demonstrates some knowledge of a waste management option\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ees-hsc-2026-27b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Encouraging office staff to bring in their own reusable coffee cups to avoid single-use coffee cups from going to landfill is a highly effective waste management option as it would reduce the organisational waste by up to 29%, and therefore extend the life of landfill areas.\n\nProviding clearly marked recycling bins for paper and aluminium drink containers will help to reduce the amount of general waste going to landfill. This would be a highly effective strategy as by recycling these products, the items can be reprocessed which reduces the need for raw materials and preserves those resources for the future.",
+                        "feedback": "Encouraging office staff to bring in their own reusable coffee cups to avoid single-use coffee cups from going to landfill is a highly effective waste management option as it would reduce the organisational waste by up to 29%, and therefore extend the life of landfill areas.\n\nProviding clearly marked recycling bins for paper and aluminium drink containers will help to reduce the amount of general waste going to landfill. This would be a highly effective strategy as by recycling these products, the items can be reprocessed which reduces the need for raw materials and preserves those resources for the future.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-27b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Reusable cups would cut the 29% of disposable coffee cups going to landfill. Recycling bins for paper and cans would also reduce general waste, but staff may not sort them properly.",
+                        "feedback": "Meets the 4–5 row: two options with sound knowledge and a judgement, but the judgements are not clearly based on sustainability criteria and the second option is not explained.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-ees-hsc-2026-27b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Bins help with waste.",
+                        "feedback": "Meets the bottom middle row: it shows some knowledge of a waste option but no option is evaluated.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "An organisation conducted an audit of the types of solid waste in their office at the end of a week. The results are shown in the pie graph.\nStimulus: Pie graph titled 'Percentage of each waste type'. Four slices, clockwise from 12 o'clock: Paper 31%; Disposable coffee cups 29%; Aluminium drink cans 10%; General waste 30%. Key: Paper (dotted fill), Disposable coffee cups (wavy-line fill), Aluminium drink cans (vertical-line fill), General waste (solid grey fill).",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-ees-hsc-2026-27b",
+                      "alt": "Pie graph of the percentages of four office waste types: paper 31%, disposable coffee cups 29%, aluminium drink cans 10% and general waste 30%.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ees-2026-waste-pie-graph.png"
                     }
                   }
                 ]

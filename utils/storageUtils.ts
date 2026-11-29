@@ -183,7 +183,10 @@ import {
 // 2.81.0: Health and Movement Science gains 18 extended-response questions (7, 8 and 12 marks) in the style of its first HSC paper.
 // 2.82.0: 2026 HSC papers: Economics (14, with 1 printed figure), English Standard (3) and English Advanced (3).
 // 2.83.0: 2026 HSC papers: Ancient History (60).
-export const DATA_VERSION = '2.83.0';
+// 2.84.0: 2026 HSC papers: Society and Culture (10), Community and Family Studies (19).
+// 2.85.0: 2026 HSC papers: Earth and Environmental Science (16, with 6 printed figures).
+// 2.86.0: 2026 HSC papers: Geography (10).
+export const DATA_VERSION = '2.86.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

@@ -11,7 +11,7 @@ Related: `docs/hsc-exam-profiles.md` (what a real paper looks like per course),
 
 ## 1. Where the seed stands
 
-### Snapshot, 29 November 2026 (after the 2026 papers, PRs #534–#538)
+### Snapshot, 29 November 2026 (after the 2026 papers, PRs #534–#539)
 
 Counted from `public/courseData/` (dot points with at least one question / all dot points). The detailed table below is the October record and is not kept up to date.
 
@@ -20,17 +20,17 @@ Counted from `public/courseData/` (dot points with at least one question / all d
 | Ancient History                 | 721       | 546      | 2019–2026   | 375/698                   |
 | Modern History                  | 538       | 356      | 2019–2026   | 242/510                   |
 | Business Studies                | 783       | 181      | 2015–2026   | 301/301                   |
+| Community and Family Studies    | 451       | 149      | 2019–2026   | 210/210                   |
+| Earth and Environmental Science | 643       | 147      | 2019–2026   | 265/265                   |
 | Biology                         | 554       | 146      | 2019–2026   | 260/272                   |
-| Earth and Environmental Science | 627       | 131      | 2019–2025   | 265/265                   |
-| Community and Family Studies    | 432       | 130      | 2019–2025   | 210/210                   |
 | Economics                       | 673       | 121      | 2019–2026   | 276/276                   |
 | Legal Studies                   | 707       | 114      | 2019–2026   | 290/290                   |
 | Physics                         | 759       | 109      | 2019–2026   | 344/397                   |
 | English Advanced                | 235       | 107      | 2019–2026   | 64/64                     |
 | Chemistry                       | 612       | 92       | 2019–2026   | 276/303                   |
-| Society and Culture             | 360       | 70       | 2019–2025   | 177/177                   |
+| Society and Culture             | 370       | 80       | 2019–2026   | 177/177                   |
 | English Standard                | 206       | 67       | 2019–2026   | 64/64                     |
-| Geography                       | 353       | 20       | 2024–2025   | 162/216                   |
+| Geography                       | 363       | 30       | 2024–2026   | 162/216                   |
 | Software Engineering            | 333       | 14       | 2025        | 124/124                   |
 | History Extension               | 14        | 14       | 2019–2025   | 10/84                     |
 | Enterprise Computing            | 295       | 13       | 2025        | 140/140                   |
@@ -262,9 +262,10 @@ Fix these when a course is rebuilt on a new syllabus, not before.
 ## 7. What is left
 
 - **2026 HSC papers (published November 2026).** Done: Health and Movement Science, Business Studies, Legal Studies,
-  Biology, Modern History, Physics, Chemistry, Economics, English Standard and Advanced, Ancient History (#534–#538).
-  Still to add, in order of candidature: CAFS, Society and Culture,
-  Earth and Environmental Science, Geography, History Extension. The briefs are `past_extract_brief.md` and
+  Biology, Modern History, Physics, Chemistry, Economics, English Standard and Advanced, Ancient History, Society and Culture, CAFS, Earth and Environmental Science, Geography (#534–#539).
+  **History Extension 2026** is on hold: both questions turn on sources
+  NESA withheld for copyright (Q1 Sources A–B, Q2 Source C's statement), so neither is answerable as printed; the
+  extract and a draft writer file were made, and the paper is worth rechecking for a copyright-cleared reissue. The briefs are `past_extract_brief.md` and
   `past_writer_brief.md` in `.claude/skills/build-course-data/`; the PDFs are on
   `nsw.gov.au/…/hsc-exam-papers/<subject>/2026`.
 - **Modern History essays and `check_past_questions.py`.** The checker matches Section II–III essays against the

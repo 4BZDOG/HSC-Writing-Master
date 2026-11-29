@@ -14252,6 +14252,65 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-19b",
+                    "question": "How can ecosystems be both vulnerable and resilient to ecological stresses? Support your answer with a relevant example.",
+                    "totalMarks": 6,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "GE-12-02",
+                      "GE-12-04"
+                    ],
+                    "markerNotes": [
+                      "The stem asks how an ecosystem can be both vulnerable and resilient, so explain why the same ecosystem can be damaged by one stress and recover from another.",
+                      "NESA sample uses the Great Barrier Reef: sustained warm water causes bleaching, recovery depends on how long the stress lasts, and a major cyclone can lead to improved biodiversity. Each side needs its reasoning shown.",
+                      "The 25°C figure is the sample's own; students should describe the stress as sustained warming rather than quote a single temperature."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Great Barrier Reef without linking its features to vulnerability or resilience.",
+                      "Explaining only the damage (vulnerability) or only the recovery (resilience), not both.",
+                      "Naming a stress such as bleaching without explaining why the ecosystem responds in that way."
+                    ],
+                    "keywords": [
+                      "vulnerable",
+                      "resilient",
+                      "Great Barrier Reef",
+                      "bleaching",
+                      "biodiversity",
+                      "sea temperature"
+                    ],
+                    "markingCriteria": "6 marks: Demonstrates a thorough understanding of how ecosystems can be both vulnerable and resilient to ecological stresses\n5 marks: Demonstrates a sound understanding of how ecosystems can be both vulnerable and resilient to ecological stresses\n4 marks: Demonstrates some understanding of how ecosystems can be both vulnerable and resilient to ecological stresses\n2-3 marks: Outlines how ecosystems respond to stress\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-19b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Ecosystems can be both vulnerable and resilient because they may be susceptible to the scale, rate, and type of some changes but may be capable of bouncing back from others. For example, the Great Barrier Reef is vulnerable to sea temperature warming that has occurred in the last decade as it has been severe, sustained and repeated. With consistent ocean temperatures above 25°C, coral polyps expel zooxanthellae in a process called bleaching. Whilst coral can bounce back with zooxanthellae colonisation if temperatures drop within a month, if the drop takes too long the coral dies off. In contrast, when a major cyclone affects the Great Barrier Reef and some coral is torn from the reefs, this can actually lead to improved biodiversity as slower growing but sturdier coral get a chance to compete.",
+                        "feedback": "Meets the 6-mark row with a thorough understanding of vulnerability and resilience: sustained warming damages the reef, short stress can be recovered from, and a cyclone can increase biodiversity.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-19b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Ecosystems can be vulnerable to some stresses and resilient to others. The Great Barrier Reef shows this: sustained warm water can cause coral to bleach, but the coral can recover if temperatures return to normal.",
+                        "feedback": "Demonstrates some understanding of vulnerability and resilience with one example, so it sits in the 4-mark row. It does not explain why the same reef can be damaged by one stress yet recover from another; developing that would lift it to the 5-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-19b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Coral reefs can be damaged by warm water, and some reefs recover after damage.",
+                        "feedback": "Outlines how an ecosystem responds to stress, which is the 2–3 mark row, but does not explain both vulnerability and resilience. Explaining why the reef can both be damaged and recover would lift it to the 4-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "19(b)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
               },
@@ -14659,6 +14718,66 @@
                     "hscQuestionNumber": "26",
                     "hscSection": "Section III (40 marks). Attempt TWO questions from Questions 25–27. Allow about 1 hour and 15 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-21a",
+                    "question": "Discuss TWO strategies used to achieve sustainability in ecosystems.",
+                    "totalMarks": 5,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "GE-12-04",
+                      "GE-12-03",
+                      "GE-12-05"
+                    ],
+                    "markerNotes": [
+                      "Discuss means giving more than one side. NESA sample sets zoning and eco-tourism against their effects, with 'some argue' and 'others argue', which is what moves an answer into the top row.",
+                      "Each strategy needs an ecosystem example, such as the Great Barrier Reef for zoning, so the discussion is about ecosystems and not sustainability in general.",
+                      "The sample's 'conservation zones lead to weed and pest infestations' is presented as one side of a contested argument, not as fact; students should label claims the same way."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming two strategies and describing each without any argument about how well they achieve sustainability.",
+                      "Discussing sustainability in general, such as recycling in cities, rather than strategies used in ecosystems.",
+                      "Presenting one side only, such as saying eco-tourism always protects the ecosystem."
+                    ],
+                    "keywords": [
+                      "sustainability",
+                      "zoning",
+                      "eco-tourism",
+                      "conservation zones",
+                      "national parks",
+                      "Great Barrier Reef"
+                    ],
+                    "markingCriteria": "5 marks: Discusses TWO strategies used to achieve sustainability in ecosystems\n4 marks: Discusses ONE strategy and describes a second strategy used to achieve sustainability in ecosystems\n3 marks: Discusses ONE strategy OR describes TWO strategies used to achieve sustainability in ecosystems\n2 marks: Describes ONE strategy or outlines TWO strategies used to achieve sustainability in ecosystems\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-21a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Two strategies used to achieve sustainability in ecosystems are zoning and eco-tourism. Some argue that zoning some areas for more and others for less human impact, for example, across the Great Barrier Reef, allows conservation, resilience, science and recreation to occur successfully in parallel. Others argue, for example with some national parks, that conservation zones lead to weed and pest infestations. With eco-tourism, some people argue the user fees generated can be put into other management initiatives. Others argue that tourism is over development, which often negatively affects flora and fauna and overall ecosystem health.",
+                        "feedback": "Meets the 5-mark row by discussing two strategies, zoning and eco-tourism, and giving arguments on each side, with the Great Barrier Reef as an example.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-21a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Zoning separates parts of a protected area for different uses. Eco-tourism brings visitors who pay to see natural places.",
+                        "feedback": "Describes two strategies accurately, which is the 3-mark row, but does not discuss how well either works or the arguments about it. Adding a point of view on one strategy would lift it to the 4-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-21a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Zoning and eco-tourism are two ways people manage natural areas.",
+                        "feedback": "Provides some relevant information by naming two strategies without describing them, so it sits in the 1-mark row. Describing what each does would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(a)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
               },
@@ -14894,6 +15013,67 @@
                       }
                     ],
                     "scenario": "The Kakadu floodplains in the Northern Territory are seasonal wetlands that fill during the wet season and dry out in the dry season. They support large numbers of magpie geese and other waterbirds, and Kakadu National Park is World Heritage listed for its natural and cultural values."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-22a",
+                    "question": "Describe the characteristics of the ecosystem.",
+                    "totalMarks": 4,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "GE-12-01",
+                      "GE-12-07",
+                      "GE-12-02"
+                    ],
+                    "markerNotes": [
+                      "Describe means giving the features of the chosen ecosystem: its structure, where it occurs, the conditions it needs and the species it supports, as NESA sample does.",
+                      "The stem asks for characteristics; threats and management are assessed in parts (b) and (c) and earn nothing here.",
+                      "A student who studies a different ecosystem should describe it with the same kinds of detail; the sample uses a coral reef."
+                    ],
+                    "commonStudentErrors": [
+                      "Giving a general definition of an ecosystem rather than describing the chosen one.",
+                      "Listing features without saying how they relate, such as naming polyps without saying what they build.",
+                      "Describing human threats to the ecosystem, which are assessed in part (b)."
+                    ],
+                    "keywords": [
+                      "aquatic ecosystem",
+                      "polyps",
+                      "reef structure",
+                      "shallow tropical oceans",
+                      "marine species",
+                      "sunlight"
+                    ],
+                    "markingCriteria": "4 marks: Provides a thorough description of the characteristics of the ecosystem\n3 marks: Provides a sound description of the characteristics of the ecosystem\n2 marks: Provides some description of the characteristics of the ecosystem\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-22a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "A coral reef is an aquatic ecosystem that is made up of colonies of tiny corals known as polyps. These polyps build up the reef structure over many years and are considered complex and fragile. They are located in clear, warm and shallow tropical oceans and require sunlight for growth and optimal health. They provide a home to a variety of marine species such as fish and molluscs.",
+                        "feedback": "Meets the 4-mark row with a thorough description: a reef built by polyps, the conditions it needs, and the marine species it supports.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-22a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A coral reef is a marine ecosystem built by coral animals in warm tropical seas.",
+                        "feedback": "Provides some description of the reef's setting but not its structure or species, so it sits in the 2-mark row. Adding how the polyps build the reef structure and which species it supports would lift it to the 3-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-22a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Coral reefs are important places.",
+                        "feedback": "Provides some relevant information without describing any characteristic, so it sits in the 1-mark row. Naming one feature, such as the polyps, would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Answer parts (a)–(c) with reference to ONE ecosystem that you have studied.\n\nYour answer will be assessed on how well you:\n• apply geographical knowledge and understanding relevant to the question\n• communicate ideas and information using geographical terms and concepts appropriately\n• use relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(a)",
+                    "hscSection": "Section III (20 marks). Allow about 35 minutes for this section."
                   }
                 ]
               },
@@ -15127,6 +15307,68 @@
                       }
                     ],
                     "scenario": "Sediment and nutrients from farm runoff reach the Great Barrier Reef, and outbreaks of crown-of-thorns starfish, which feed on coral, have repeatedly damaged reefs. Warming seas driven by global climate change also cause mass coral bleaching."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-22b",
+                    "question": "Assess how human-induced modifications can affect the ecosystem.",
+                    "totalMarks": 6,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "GE-12-02",
+                      "GE-12-01",
+                      "GE-12-03",
+                      "GE-12-04"
+                    ],
+                    "markerNotes": [
+                      "Assess needs a judgement of how much a modification matters to the ecosystem, supported by reasons. NESA sample gives its judgement in the opening sentence and two different modifications.",
+                      "The sample says algal blooms 'suffocate the coral with toxins' and 'reducing oxygen production'. The sources found describe the mechanism as reduced light, smothering and algae gaining over coral, so explain shading rather than a toxin claim.",
+                      "Blast fishing that kills 'all biotic species in the reef' appears to overstate the damage; a stronger answer says how far the damage spreads and whether the reef can recover."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing modifications, such as farming and fishing, without assessing how much each one affects the ecosystem.",
+                      "Explaining the effect on one species rather than on the ecosystem's food chain, habitat or resilience.",
+                      "Making a judgement with no reasons, such as saying a modification is 'very bad' without explaining the mechanism."
+                    ],
+                    "keywords": [
+                      "toxic runoff",
+                      "blast fishing",
+                      "habitat loss",
+                      "algal blooms",
+                      "food chain",
+                      "biodiversity"
+                    ],
+                    "markingCriteria": "6 marks: Provides an assessment of how human-induced modifications can affect the ecosystem\n5 marks: Provides some judgement of how human-induced modifications can affect the ecosystem\n4 marks: Explains how human-induced modifications can affect the ecosystem\n2-3 marks: Outlines some human-induced modifications that can affect an ecosystem\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-22b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Human-induced modifications can very negatively affect coral reef ecosystems. Agricultural practices such as farming near the Great Barrier Reef create toxic runoff which contains sediment and chemicals. This leaches into the corals, causing the reef system to develop algal blooms which suffocate the coral with toxins and prevent sunlight from reaching it, severely disrupting the food chain and reducing oxygen production. In addition, blast fishing in the Makassar Strait causes significant damage to coral reefs, often turning the hard skeletons into rubble and preventing recovery and future growth. This practice significantly weakens biodiversity and creates habitat loss as all biotic species in the reef are killed indiscriminately, disrupting the equilibrium of the ecosystem and reducing resilience.",
+                        "feedback": "Meets the 6-mark row by assessing two modifications, farming runoff and blast fishing, and their effects on the food chain, biodiversity and habitat of the reef.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-22b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Farming near a reef can send sediment and nutrients into the water. The nutrients can trigger algal blooms, which reduce the light reaching corals and smother them.",
+                        "feedback": "Explains one way a farm modification affects the reef, which is the 4-mark row. It makes no judgement of how serious the effect is, and assessing that would lift it to the 5-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-22b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Human activities such as farming and fishing can damage coral reefs.",
+                        "feedback": "Outlines modifications that can affect the reef without explaining how, so it sits in the 2–3 mark row. Explaining one mechanism, such as runoff shading corals, would lift it to the 4-mark row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Answer parts (a)–(c) with reference to ONE ecosystem that you have studied.\n\nYour answer will be assessed on how well you:\n• apply geographical knowledge and understanding relevant to the question\n• communicate ideas and information using geographical terms and concepts appropriately\n• use relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(b)",
+                    "hscSection": "Section III (20 marks). Allow about 35 minutes for this section."
                   }
                 ]
               },
@@ -16665,6 +16907,66 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "20(b)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-18a",
+                    "question": "Outline ONE change that is currently occurring in the global economic activity as a result of technology.",
+                    "totalMarks": 3,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "GE-12-02",
+                      "GE-12-03",
+                      "GE-12-04"
+                    ],
+                    "markerNotes": [
+                      "The stem asks for a change that is occurring now, so name the change and say what has happened to the activity, not only that technology is involved.",
+                      "NESA sample names one current change, AI-built itineraries. An outline stays on one change and describes it briefly rather than surveying technology in general.",
+                      "The sample's claim that AI 'eliminates the need for tourism providers' appears to overstate the change; an outline should describe the effect rather than state an absolute."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about a general effect of technology, such as faster communication, instead of a change in the chosen activity.",
+                      "Describing a change that has already finished rather than one currently occurring.",
+                      "Naming the technology without saying how the activity has changed as a result."
+                    ],
+                    "keywords": [
+                      "Artificial intelligence",
+                      "tourism industry",
+                      "personalised itineraries",
+                      "tourism providers",
+                      "technology"
+                    ],
+                    "markingCriteria": "3 marks: Outlines ONE change that is currently occurring in the global economic activity as a result of technology\n2 marks: Shows some understanding of a change that is currently occurring in the global economic activity\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-18a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Artificial intelligence is technology that affects the tourism industry. AI can create personalised itineraries for travellers which eliminates the need for tourism providers and subsequent employment.",
+                        "feedback": "Meets the 3-mark row by outlining one current change in the tourism industry caused by technology: AI-built personalised itineraries. It names a single change, which is what the row asks for.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-18a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Technology is changing how travellers plan trips, with apps now building personalised itineraries.",
+                        "feedback": "Meets the 2-mark row by showing some understanding of a current change in how trips are planned. It does not say what the change does to the tourism industry, so it stays short of an outline; adding one effect on providers or travellers would lift it to the 3-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-18a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Technology is used in the tourism industry.",
+                        "feedback": "Provides some relevant information about technology and tourism but names no change that is currently occurring, so it sits in the 1-mark row. Naming one current change would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Answer parts (a)–(b) with reference to a global economic activity.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "18(a)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
               },
@@ -16839,6 +17141,67 @@
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "20(c)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-18b",
+                    "question": "Explain how the global economic activity may respond to economic and political influences in the future.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "GE-12-03",
+                      "GE-12-04",
+                      "GE-12-01"
+                    ],
+                    "markerNotes": [
+                      "The stem looks ahead: a student has to explain how the activity may respond in the future, not only describe the influences on it.",
+                      "NESA sample links rising spending to dynamic pricing and recruitment, and political instability to security measures and domestic promotion. A thorough answer explains each link rather than listing responses.",
+                      "Keep part (b) on the same global economic activity used in part (a)."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing economic, political and technological influences without explaining how the activity would respond to them.",
+                      "Describing responses that are already happening rather than how the activity may respond in the future.",
+                      "Treating political influence as only terrorism or conflict, leaving out government policy and regulation."
+                    ],
+                    "keywords": [
+                      "economic influence",
+                      "political instability",
+                      "tourism industry",
+                      "dynamic pricing",
+                      "domestic tourism",
+                      "security measures"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of how the global economic activity may respond to economic and political influences in the future\n4 marks: Provides a sound explanation of how the global economic activity may respond to economic and political influences in the future\n3 marks: Provides some explanation of how the global economic activity may respond to economic and political influences in the future\n2 marks: Outlines economic or political influences on the global economic activity\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-18b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Consumers starting to return to pre-covid levels of spending is an economic influence affecting tourism. This means that the tourism industry must respond to a higher demand for hospitality services with dynamic pricing, expanding recruitment and personalised experiences. However, due to the current political instability of the world and terrorism threats, many tourists are choosing to travel in their own country as it is perceived as safer. Due to these reasons, the tourism industry needs to respond with enhanced security measures, financial incentives and promotion of domestic tourism.",
+                        "feedback": "Meets the 5-mark row with a thorough explanation of two responses: the industry responding to rising spending with dynamic pricing and recruitment, and to political instability with security and domestic promotion.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-18b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Tourism businesses may respond to rising consumer spending by changing their prices and hiring more staff, as demand for their services grows.",
+                        "feedback": "Provides some explanation of how the industry may respond to one economic influence, which is the 3-mark row. It does not explain a political influence or why the response follows, so it does not reach the 4-mark row; adding both would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-18b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Tourism is an important part of many economies.",
+                        "feedback": "Provides some relevant information about tourism but names no influence and no response, so it sits in the 1-mark row. Naming an economic or political influence on the industry would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Answer parts (a)–(b) with reference to a global economic activity.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "18(b)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
@@ -17318,6 +17681,66 @@
                       }
                     ],
                     "scenario": "Vauban in Freiburg is a settlement with low-car streets and energy-efficient buildings. Costa Rica, a country rather than a settlement, has often ranked highly in the Happy Planet Index, which combines life expectancy, wellbeing and ecological footprint, and it generates a large share of its electricity from renewable sources."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-20b",
+                    "question": "Why is it difficult to achieve both a high level of human wellbeing and a small ecological footprint in a settlement? Support your answer with reference to one or more settlements you have studied that have achieved both.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "GE-12-04",
+                      "GE-12-01",
+                      "GE-12-03"
+                    ],
+                    "markerNotes": [
+                      "The stem asks why the two goals are hard to reach together, so give a reason on each side: the things that raise wellbeing, such as wealth and transport, tend to raise the footprint.",
+                      "A settlement must be named and shown to have achieved both a high level of wellbeing and a small footprint. NESA sample uses Ljubljana, explaining its cycling, electric transport and green spaces.",
+                      "The sample's 'San Jose' is not identified; name the settlement and its country so the example can be checked."
+                    ],
+                    "commonStudentErrors": [
+                      "Explaining the difficulty in general terms without naming a settlement that has achieved both goals.",
+                      "Naming a settlement without showing it meets both goals, for example only a green city or only a wealthy one.",
+                      "Describing wellbeing (health, education, income) and the footprint as two lists rather than explaining the trade-off between them."
+                    ],
+                    "keywords": [
+                      "ecological footprint",
+                      "high level of wellbeing",
+                      "renewable energy",
+                      "carbon emissions",
+                      "green spaces",
+                      "electric public transport"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a thorough understanding of why it is difficult to achieve both a high level of human wellbeing and a small ecological footprint in a settlement; Integrates reference to one or more settlements that have achieved both\n4 marks: Demonstrates some understanding of the difficulty of achieving both a high level of human wellbeing and a small ecological footprint in a settlement; Makes reference to one or more settlements\n3 marks: Describes characteristics of human wellbeing and a small ecological footprint\n2 marks: Outlines characteristics of human wellbeing OR a small ecological footprint\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-20b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "It is difficult to achieve both a high level of wellbeing and a small ecological footprint. The reasons include wealth and education, as these opportunities often lead to higher carbon emissions through transport and manufacturing operations. San Jose is one settlement that has both a high level of wellbeing and a small ecological footprint. This is because government funding prioritises renewable energy and environmental protection which is important to the San Jose residents. It is also difficult to achieve a high level of wellbeing and a small ecological footprint because it involves balancing consumption with environmental sustainability. Ljubljana was titled Europe’s green capital, as it encourages cycling and electric public transport, together with green spaces. This is shown to increase human wellbeing as people are able to access employment opportunities whilst reducing carbon emissions.",
+                        "feedback": "Meets the 5-mark row by explaining the trade-off between wellbeing and footprint and integrating named settlements that achieved both. It links the policies of each settlement to both outcomes.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-20b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Wellbeing often rises with wealth and education, and wealthier settlements tend to use more energy and transport, which increases their ecological footprint. This makes both goals hard to reach together.",
+                        "feedback": "Describes characteristics of wellbeing and of a small footprint and the trade-off between them, which is the 3-mark row. It names no settlement that has achieved both, so naming one and showing how it did so would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-20b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some cities have cleaner air than others.",
+                        "feedback": "Provides some relevant information without naming a characteristic of wellbeing or of footprint, so it sits in the 1-mark row. Naming one characteristic of each would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20(b)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
               },
@@ -17500,6 +17923,66 @@
                       "updatedAt": 0,
                       "src": "courseData/images/geo-2025-21.png"
                     }
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-21b",
+                    "question": "Evaluate a strategy for the sustainable management of ONE place within a larger urban settlement.",
+                    "totalMarks": 5,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "GE-12-04",
+                      "GE-12-02",
+                      "GE-12-03"
+                    ],
+                    "markerNotes": [
+                      "Evaluate needs a judgement, and NESA sample gives one: successful on energy efficiency and solar power, less successful on carbon offsets. A description without a judgement stays in the 3-mark row.",
+                      "The place must be one part of a larger urban settlement. Barangaroo is a precinct within Sydney, so name the place and its link to the city.",
+                      "A judgement needs a criterion for success, such as energy saving or emissions reduction, stated before the verdict."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the features of the strategy without deciding whether it worked.",
+                      "Choosing a whole city or suburb, which is not 'ONE place within a larger urban settlement'.",
+                      "Giving a verdict such as 'very successful' with no evidence of what the strategy achieved."
+                    ],
+                    "keywords": [
+                      "Barangaroo",
+                      "solar panels",
+                      "energy efficiency",
+                      "carbon offsets",
+                      "green roofs",
+                      "water recycling"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates an extensive understanding of a strategy for the sustainable management of ONE place within a larger urban settlement; Provides a comprehensive judgement of the strategy\n4 marks: Demonstrates a thorough understanding of a strategy for the sustainable management of ONE place within a larger urban settlement; Makes a judgement of the strategy\n3 marks: Describes a strategy for the sustainable management of ONE place within a larger urban settlement\n2 marks: Demonstrates some understanding of the management of an urban place\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-21b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The Absolute-Zero strategy for Barangaroo has been very successful in terms of inclusion of solar panels, improving energy efficiency, but arguably less successful in terms of carbon offsets. Buildings were designed with a large number of solar panels, successfully generating power for public areas and water recycling plants. Some of the buildings have green roofs, dramatically reducing insulation needs. Other very successful efficiency measures include using harbour water for air conditioning, and the use of high performance glass and smart blinds. Arguably Barangaroo can improve their offset program as many business products have embedded carbon.",
+                        "feedback": "Meets the 5-mark row by judging the Barangaroo strategy as very successful on energy efficiency and solar power and less successful on carbon offsets, with reasons for each.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-21b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Barangaroo uses energy efficiency measures and water recycling to reduce its use of resources. These measures describe the strategy but do not show whether it has worked.",
+                        "feedback": "Describes a strategy for a place within a larger urban settlement, which is the 3-mark row, but makes no judgement of it. Judging how well it has worked against one measure, such as energy use, would lift it to the 4-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-21b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Barangaroo is a place in Sydney that has sustainability measures.",
+                        "feedback": "Provides some relevant information about the place but describes no strategy, so it sits in the 1-mark row. Describing one strategy would lift it to the 3-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(b)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
               }
@@ -17798,6 +18281,69 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "19(a)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-23",
+                    "question": "Analyse the human and physical processes that have shaped the identity of ONE rural place you have studied.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "GE-12-01",
+                      "GE-12-02"
+                    ],
+                    "markerNotes": [
+                      "The stem asks for analysis of both processes, so show how physical processes such as river flow and drought interact with human processes such as irrigation and migration, not list them separately.",
+                      "Name the rural place, its location and at least two processes that shaped its identity; use figures with their source and year, such as census counts or dam inflows.",
+                      "Distinguish the place from an urban area: say what about its economy, population or landscape is organised around land and water.",
+                      "The exemplar treats the place as Griffith and the Murrumbidgee Irrigation Area around it; Griffith itself is a regional city of about 20,000 people, so a student who studied a smaller town or farming district is equally well placed."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing a rural place's features, such as its farms, population and location, without explaining the processes that shaped them.",
+                      "Treating physical and human processes as separate lists, with no link between water supply and settlement.",
+                      "Choosing a regional city or suburb and not showing that its identity is rural."
+                    ],
+                    "keywords": [
+                      "Murrumbidgee Irrigation Area",
+                      "chain migration",
+                      "Burrinjuck Dam",
+                      "Snowy Mountains Hydro-Electric Scheme",
+                      "irrigated farms",
+                      "physical processes",
+                      "human processes"
+                    ],
+                    "markingCriteria": "17-20 marks: Demonstrates a comprehensive understanding of the human and physical processes that have shaped the identity of ONE rural place; Provides a thorough analysis of the human and physical processes that have shaped the identify of ONE rural place; Integrates relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response; Presents a sustained, logical and cohesive response using appropriate geographical ideas, terms and concepts\n13-16 marks: Demonstrates a well-developed understanding of the human and physical processes that have shaped the identity of ONE rural place; Provides some analysis of the human and physical processes that have shaped the identify of ONE rural place; Refers to relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response; Presents a logical response using appropriate geographical terms and concepts\n9-12 marks: Demonstrates a sound understanding of the human and physical processes that have shaped the identity of ONE rural place; Describes the human and physical processes that have shaped the identify of ONE rural place; Refers to examples, geographical information and the Stimulus Booklet where appropriate; Presents a structured response using appropriate geographical concepts\n5-8 marks: Demonstrates some understanding of human and/or physical processes that can shape the identity of rural places; May refer to examples, geographical information and/or the Stimulus Booklet; Uses some geographical terms\n1-4 marks: Demonstrates a basic understanding of processes that shape places",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-23-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Griffith is a rural place in the Riverina of New South Wales, and its identity was shaped by a physical setting that needs water and by a human response that brought water to the land. It lies within the Murrumbidgee Irrigation Area, where the physical processes of climate, river flow and drought meet the human processes of engineering, settlement and migration. The town's farms, population and community all reflect that combination.\n\nThe physical base is the Riverina plain beside the Murrumbidgee River, where summers are hot and dry. Water for the district is stored in Burrinjuck Dam and Blowering Dam, and the Snowy Mountains Hydro-Electric Scheme adds to the river's flow, contributing around 25 per cent of inflows in average years and up to 60 per cent in drought years. These physical processes tie the farms of the plain to catchments in the mountains.\n\nHuman processes built the irrigated landscape. The Murrumbidgee Irrigation Area operates as a closed system, so water that enters it is not returned to the river, and its supply and drainage channels total about 1,740 and 1,547 kilometres. Murrumbidgee Irrigation Limited delivers the water and drainage services, and irrigators pay for the water they use. In 1913, when the area was still a frontier of work camps building weirs and channels, Francesco Bicego arrived from the Veneto region of Italy and worked as a labourer. Today the scheme supports over 3,000 agricultural landholdings and more than 50,000 people, with Griffith and Leeton as its major townships.\n\nItalian migration then gave the district much of its social character. Early settlers had often worked in the Broken Hill mines or the cane fields of northern Queensland, and from the mid-1910s many moved to the irrigation area through chain migration, in which a relative or friend already in the district helped the next arrival to come. By the end of 1929, sixty-seven farms in the MIA were owned by Italians. During the 1930s other Italian groups settled in the MIA, although they did not trigger chain migration on the same scale. In 1947, three quarters of the Italians in the Griffith area were Veneti.\n\nSettlement accelerated after the Second World War. In 1947 there were 1,889 Italians in the Griffith area, and between 1947 and 1951 some 2,296 Italians settled there through chain migration. By 1949, 251 of the 383 horticultural farms in Mirrool were Italian-owned. The 1951 Assisted Migration Agreement made assisted passage available, and by 1954 the Italian population of the MIA, those born in Italy or with Italian parents, numbered 4,185. Veneti made up 58 per cent of that population and Calabresi 22 per cent.\n\nThat history remains visible in the population and the landscape. The 2021 Census recorded 4,171 people of Italian ancestry in the Griffith suburb, 21.4 per cent of its 19,505 residents, compared with 3.7 per cent across New South Wales. Italian social clubs, four of them in the Griffith area by 1959, and churches such as Our Lady of Pompeii at Yoogali give the place a visible cultural identity.\n\nIrrigated agriculture is the primary industry of the MIA, which covers 378,911 hectares, of which up to 190,000 hectares can be irrigated. It supports wineries, juicing factories and processing plants, so the human processes of farming extend into manufacturing. Works begun in 2013 and mostly funded by the Australian Government at $348 million, with a further $124 million from the state in January 2022, have brought around 80 per cent of the system to automated control.\n\nGriffith's rural identity therefore comes from the interaction of processes rather than from any single one. The physical processes of hot summers, river flow and drought set a limit that made irrigation necessary. Human processes, from the government-built channels to Italian chain migration and post-war farming, turned that limit into a productive landscape and a distinctive community. What separates the place from an urban area is that its economy, population and landscape are organised around the water supply itself, as the channels, the 3,000 landholdings and the irrigated farms show. Its identity is therefore best understood as a human response to a physical limit, sustained by water from the mountains.",
+                        "feedback": "NESA prints no sample answer for this question, so this full-mark answer is written for the 17–20 row. It analyses the physical and human processes that shaped one rural place, integrates named examples and figures, and presents a sustained, logical response.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-23-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Griffith in the Riverina is shaped by its physical setting and by human processes that have changed that setting. The plain is hot and dry in summer, so farming depends on water from the Murrumbidgee River. Burrinjuck Dam and Blowering Dam store that water, and the Snowy Mountains Hydro-Electric Scheme adds to the river's flow, providing around a quarter of inflows in average years. This physical process links the district to upland catchments a long way from the farms. In a dry climate the farms depend on this water, and Murrumbidgee Irrigation Limited manages the supply and charges irrigators for the water they use.\n\nHuman processes then built the irrigation landscape. The Murrumbidgee Irrigation Area has supply channels totalling about 1,740 kilometres, and water that enters the system is not returned to the river. The area supports over 3,000 agricultural landholdings and more than 50,000 people, and irrigated agriculture is its primary industry.\n\nItalian migration is a second human process that shaped the identity of the place. Settlers first came in the 1910s, and many had worked at Broken Hill or in the cane fields of northern Queensland before moving to the irrigation area. They used chain migration to bring relatives and friends. By the end of 1929, sixty-seven farms in the MIA were owned by Italians. After the Second World War the number rose sharply: 1,889 Italians lived in the Griffith area in 1947, and some 2,296 settled there between 1947 and 1951. The 2021 Census counted 4,171 people of Italian ancestry in Griffith, about 21 per cent of its population. Four Italian social clubs were operating in the Griffith area by 1959, and churches such as Our Lady of Pompeii at Yoogali reflect the community's presence.\n\nTogether these processes give Griffith a rural identity based on irrigated farming and a distinctive community, which separates it from an urban area where the economy is less tied to water.",
+                        "feedback": "Meets the 9–12 row: it shows sound understanding of physical and human processes shaping the district and refers to examples such as the dams, Italian settlement and the 1947 to 1951 arrivals. It describes the processes rather than analysing how they interact, so the 13–16 row needs the link between water supply and settlement explained with more evidence.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-23-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Griffith is a rural town in the Riverina, and its farms depend on irrigation from the Murrumbidgee River. Water from dams and the Snowy Mountains scheme is carried in channels to farms, so crops can grow in a hot, dry climate. The irrigation scheme was built by government, and today it supports over 3,000 agricultural landholdings. Italian settlers came to the area and many became farmers, which has shaped the community. Both physical and human processes help explain why Griffith has its identity.",
+                        "feedback": "Shows some understanding of processes shaping a rural place, with one example and some geographical terms, which is the 5–8 row. It is general and does not analyse the processes or support points with evidence; naming specific dams, dates and figures and explaining how they shaped the identity would lift it to the 9–12 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• apply geographical knowledge and understanding relevant to the question\n• communicate ideas and information using geographical terms and concepts appropriately\n• use relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23",
+                    "hscSection": "Section IV (20 marks). Allow about 35 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -18610,6 +19156,66 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "24(b)",
                     "hscSection": "Section II (40 marks). Allow about 1 hour and 10 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-hsc-2026-20a",
+                    "question": "Explain how a population trend has affected a large city outside Australia.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "GE-12-02",
+                      "GE-12-01",
+                      "GE-12-03"
+                    ],
+                    "markerNotes": [
+                      "The stem asks how a population trend has affected the city: name the trend, such as rapid growth, and link it to a named effect on that city.",
+                      "NESA sample links growth to traffic congestion through an inadequate transport system, and to housing shortages through a lack of affordable housing. A stronger answer explains the mechanism, not only the outcome.",
+                      "Mexico City is the example NESA uses; another large city outside Australia is acceptable if both the trend and the effect are named."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a population trend without showing its effect on the city, for example stopping at 'rapid growth'.",
+                      "Using an Australian city such as Sydney, which the stem excludes.",
+                      "Describing a general population trend, such as an ageing population, without linking it to one large city."
+                    ],
+                    "keywords": [
+                      "population growth",
+                      "Mexico City",
+                      "traffic congestion",
+                      "housing shortage",
+                      "public transportation",
+                      "affordable housing"
+                    ],
+                    "markingCriteria": "4 marks: Explains how a population trend has affected a large city outside Australia\n3 marks: Describes an effect of a population trend on a large city outside Australia\n2 marks: Outlines a population trend affecting a large city\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-geo-hsc-2026-20a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Rapid population growth has affected Mexico City by creating traffic congestion and housing shortages. Mexico City has an inadequate public transportation system which means that there is major traffic congestion due to the sheer number of people living in the city. There is also a housing shortage in Mexico City with a lack of affordable housing. This has led to slum type areas being established.",
+                        "feedback": "Meets the 4-mark row by explaining how rapid population growth has affected Mexico City: traffic congestion from an inadequate transport system and housing shortages from a lack of affordable housing.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-20a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Rapid population growth is a trend affecting Mexico City.",
+                        "feedback": "Outlines a population trend affecting a large city outside Australia, which is the 2-mark row, but gives no effect on the city. Stating one effect, such as traffic congestion, would lift it to the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-geo-hsc-2026-20a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mexico City is a large city outside Australia.",
+                        "feedback": "Provides some relevant information about the city but names no population trend, so it sits in the 1-mark row. Naming the trend would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20(a)",
+                    "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
                   }
                 ]
               },

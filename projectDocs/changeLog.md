@@ -1,5 +1,46 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Geography)
+
+- **Added (DATA_VERSION 2.86.0).** 10 past HSC questions from the 2026 Geography paper (2022 syllabus, the same as the
+  course): the Section II parts answerable from the paper itself and the Section III essay (23, a rural place, with a
+  written answer on Griffith and the Murrumbidgee Irrigation Area). As in earlier years, parts that need the
+  Stimulus Booklet (16(a)–17(b), 19(a), 22(c)) are kept in `data/referencePapers/` only. Marker notes flag slips in
+  NESA's samples (22(b) says sediment "suffocates the coral with toxins"; GBRMPA and AIMS describe reduced light and
+  smothering). Extract: `data/referencePapers/geography-2026-paper-and-guidelines.json`.
+
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Earth and Environmental Science; History Extension on hold)
+
+- **Added (DATA_VERSION 2.85.0).** 16 past HSC questions from the 2026 Earth and Environmental Science paper (2017
+  syllabus), mapped onto the 2025 dot points as the 2019–2025 papers were (23 to a Year 11 dot point). Six printed
+  figures ship as `scenarioImage` (waste pie graph, rainfall anomaly, earthquake map, mass-extinction graph,
+  supercontinent cycle, barramundi histogram), each with a text version. NESA's sample answers are the full-mark
+  exemplars.
+  - Left out: multiple choice; 26 (a flow chart to complete); 28(b), calculation only (science stays written);
+    30 and 32, whose sources NESA withheld; 28(a), on weather and climate, which no 2025 dot point covers.
+  - One ladder row reworded to open with its verb (29: "Describe how" → "Describes how").
+  - Extract: `data/referencePapers/earth-and-environmental-science-2026-paper-and-guidelines.json`.
+- **Not added: History Extension 2026.** Both questions turn on sources NESA withheld for copyright (Q1 Sources A
+  and B, Q2 the statement in Source C), so neither is answerable as printed. Noted in the seed playbook to recheck
+  for a copyright-cleared reissue.
+
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Society and Culture, Community and Family Studies)
+
+- **Added (DATA_VERSION 2.84.0).** 10 past HSC questions from the 2026 Society and Culture paper (2013 syllabus, the
+  same as the course): Section I short answers (9, 10) and the Section II depth-study parts (11–14, (a) and (b)).
+  NESA's sample answers are the full-mark exemplars where printed; the 15-mark (b) parts get a written answer of
+  about 500 words. Two 15-mark "Analyse" parts are stored as DISCUSS, the Tier 5 floor for their length.
+  - Marker notes flag slips in NESA's samples (13(a) gives "one in five" older Australians as isolated, where the
+    AIHW reports about 15% lonely, and loneliness is not isolation; 13(b) overstates a university–company
+    partnership).
+  - Extract: `data/referencePapers/society-and-culture-2026-paper-and-guidelines.json`.
+- **Added.** 19 past HSC questions from the 2026 Community and Family Studies paper (amended 2022 syllabus, the
+  same as the course): Section I Part B (21–29) and the three Section II options, each as parts (a)–(c) as in 2025.
+  NESA's sample answers are the full-mark exemplars where printed; 28 and the 15-mark (c) parts get a written answer
+  (about 500 words). Marker notes flag slips in NESA's guidelines (30(c) lists the Aged Care Act 2024 as a NSW Act;
+  it is Commonwealth and commenced 1 November 2025; 32(c) names "Workplace Health and Safety" for the Work Health and
+  Safety Act 2011). Extract: `data/referencePapers/community-and-family-studies-2026-paper-and-guidelines.json`.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Ancient History)
 
 - **Added (DATA_VERSION 2.83.0).** 60 past HSC questions from the 2026 Ancient History paper (2017 syllabus), mapped

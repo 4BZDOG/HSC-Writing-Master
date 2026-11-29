@@ -10355,6 +10355,63 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-25",
+                    "question": "How does the focus of a research project determine the type of data collected? Include an example of a research question OR hypothesis to support your answer.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4.1",
+                      "H4.2"
+                    ],
+                    "markerNotes": [
+                      "Link each data type to the focus: a numerical research question leads to quantitative data, while a question about feelings leads to qualitative data.",
+                      "The example must be a research question or hypothesis, not a topic. The sample's opening clause ('If the focus of research is a research question or hypothesis is numerical') is ungrammatical; the idea is that a numerical question needs quantitative data."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing data types in general without linking them to the focus of the research.",
+                      "Giving a research topic in place of a research question or hypothesis."
+                    ],
+                    "keywords": [
+                      "focus of research",
+                      "research question",
+                      "hypothesis",
+                      "quantitative data",
+                      "primary data",
+                      "numerical"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a thorough understanding of how the focus of a research project determines the type of data collected; Provides a relevant example of a research question OR hypothesis\n4 marks: Demonstrates a sound understanding of how the focus of a research project determines the type of data collected; Provides an example of a research question OR hypothesis\n3 marks: Demonstrates a sound understanding of how a research question OR hypothesis determines the type of data collected\n2 marks: Demonstrates some understanding of research questions/hypothesis and/or type of data\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-25-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "If the focus of research is a research question or hypothesis is numerical in nature, such as ‘Social media use is higher in adolescence compared to young adults’, comparing age to usage, it will need to collect primary, quantitative data. However, if researching the feelings and opinions of ‘How has the experience of social media restrictions emotionally impacted a single adolescent?’ qualitative primary data will be collected.",
+                        "feedback": "Meets the top row: explains how a numerical research question leads to quantitative data, with a contrasting qualitative example.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A research question asking how many students use a bus each day needs numbers, so the data collected is quantitative.",
+                        "feedback": "Meets the 3-mark row: a sound link between a numerical research question and quantitative data. Developing a second question type and the data it needs would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Research can collect quantitative and qualitative data.",
+                        "feedback": "Meets the 1-mark row: some relevant information about data types, with no link to the focus of the research. Linking one data type to a research question would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -10731,6 +10788,63 @@
                     ],
                     "isPastHSC": true,
                     "hscYear": 2023,
+                    "hscQuestionNumber": "22",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-22",
+                    "question": "Describe the advantages and limitations of TWO sources of data used when conducting research.",
+                    "totalMarks": 5,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4.1",
+                      "H4.2"
+                    ],
+                    "markerNotes": [
+                      "Each source needs an advantage and a limitation, each explained in terms of the research: credibility and depth for individuals, breadth of views for groups.",
+                      "Limitations should say what the source cannot show, such as a narrow or biased view from one person, rather than that the source is weak."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming print or digital sources without describing an advantage or limitation.",
+                      "Describing one source in depth and leaving the second out, which caps the answer."
+                    ],
+                    "keywords": [
+                      "expert opinions",
+                      "credibility",
+                      "group discussions",
+                      "logistical challenges",
+                      "narrow or biased perspective",
+                      "wider range of perspectives"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough description of the advantages and limitations of TWO sources of data used when conducting research\n4 marks: Provides a sound description of the advantages and limitations of TWO sources of data used when conducting research\n3 marks: Outlines the advantage(s) and limitation(s) of source(s) of data used when conducting research\n2 marks: Identifies advantage(s) and/or limitation(s) of data used when conducting research\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-22-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Using individuals means there is access to expert opinions and/or detailed firsthand information, increasing credibility and depth of research findings. However, if relying on one individual, it might result in a narrow or biased perspective.\n\nUsing groups allows for a wider range of perspectives and experiences. Group discussions allow others to build on each other's ideas, resulting in more detailed responses. However, they can be time consuming and difficult to schedule, causing logistical challenges. If the group is from a narrow cohort, it may not reflect wider views.",
+                        "feedback": "Meets the top row: describes the advantages and limitations of individuals and of groups as sources, and develops each with its effect on the research.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-22-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Individuals can give expert opinions, but a single person may hold a biased view. Groups give a wider range of ideas, but they can be hard to arrange.",
+                        "feedback": "Meets the 3-mark row: outlines an advantage and a limitation for each source. Explaining how each one affects the findings would lift it to the 4-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-22-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Individuals and groups are sources of data in research.",
+                        "feedback": "Meets the 1-mark row: some relevant information about sources of data, with no advantage or limitation. Naming one advantage or limitation would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
@@ -11230,6 +11344,64 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "27",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-27",
+                    "question": "Analyse how ethical behaviours when conducting research could assist with the reliability and validity of a research project.",
+                    "totalMarks": 7,
+                    "verb": "ANALYSE",
+                    "linkedOutcomes": [
+                      "H4.1",
+                      "P4.1",
+                      "H4.2"
+                    ],
+                    "markerNotes": [
+                      "Link each ethical behaviour to a named effect on reliability or validity, such as reporting data accurately protecting reliability. An example earns the examples band.",
+                      "Analyse the relationship. Listing ethical principles such as respect or privacy without the link to data quality stays in the lower bands."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining ethical behaviour without explaining its effect on reliability or validity.",
+                      "Confusing reliability (consistency of results) with validity (whether the research measures what it intends)."
+                    ],
+                    "keywords": [
+                      "ethical behaviour",
+                      "reliability",
+                      "validity",
+                      "integrity",
+                      "bias",
+                      "privacy"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough analysis of how ethical behaviours when conducting research can assist with the reliability and validity of a research project; Provides relevant examples\n6 marks: Provides a sound analysis of how ethical behaviours when conducting research can assist with reliability and validity; Provides examples\n4-5 marks: Explains the relationship between ethical behaviours AND reliability and/or validity; Provides example(s)\n2-3 marks: Demonstrates some understanding of ethical behaviour and/or reliability and/or validity\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-27-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 7,
+                        "answer": "A researcher acting ethically when conducting research must exhibit integrity by reporting data accurately without omitting inconvenient findings to protect reliability; altering or selecting data to support a personal bias introduces systematic error, making the study impossible for others to replicate consistently and therefore provide reliable data. Bias directly compromises validity, as subjective data collection means the research measures personal prejudice rather than the actual research focus.\n\nFurthermore, maintaining participant privacy and respect guarantees that individuals feel safe and comfortable providing honest, accurate responses when conducting/using primary research methodologies such as questionnaires or interviews. If participants feel unsafe or judged, they may provide false or desired answers to protect themselves, which alters the data. Therefore, strict adherence to ethical behaviours eliminates distortion, ensuring the final data is both stable over time and truly measures what it claims to measure.",
+                        "feedback": "Meets the top row: analyses how honesty in reporting and respect for participants protect reliability and validity, with examples.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-27-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Researchers who respect participants' privacy get more honest answers, which improves the validity of a survey. Reporting data accurately also lets other researchers repeat the study, which supports reliability.",
+                        "feedback": "Meets the 4–5 mark row: explains a relationship between ethical behaviour and reliability and validity, with an example. Analysing both reliability and validity in each case, with the reasoning, would lift it to the 6-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-27-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Ethical research is honest and respects people.",
+                        "feedback": "Meets the 2–3 mark row: demonstrates some understanding of ethical behaviour, with no link to reliability or validity. Naming one link, such as honest reporting and reliability, would lift it to the 4–5 mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -13117,6 +13289,63 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-21",
+                    "question": "Explain how terminology used by the community can affect ONE group you have studied.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2.2",
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "The question asks how terminology affects one group, so each point needs a cause and an effect on that group, such as negative terms reinforcing stereotypes and causing isolation.",
+                      "Person-first language is one convention. The sample presents it as the only correct term, so an answer that gives reasons for preferring a term earns more than one that declares it correct."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing what a term means without linking it to the effect on the group.",
+                      "Naming one term and one effect with no explanation of how the effect follows."
+                    ],
+                    "keywords": [
+                      "terminology",
+                      "negative terminology",
+                      "person first language",
+                      "stereotypes",
+                      "self-esteem",
+                      "wellbeing"
+                    ],
+                    "markingCriteria": "4 marks: Provides a thorough explanation of how terminology used by the community can affect ONE group\n3 marks: Provides an explanation of how terminology used by the community can affect ONE group\n2 marks: Provides an outline of terminology used by the community and/or affect on ONE group\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-21-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Group: People with disabilities\n\nPeople with disabilities is the correct terminology that should be used, because it acknowledges ‘person first language’, putting priority on the person rather than ‘disabled people’. By using the correct terminology this promotes self-esteem and self-worth, increasing wellbeing. Negative terminology that is outdated, derogatory and patronising reinforces stereotypes and exclusion causing isolation, reduced confidence and self-esteem.",
+                        "feedback": "Meets the top row: explains how negative terminology reinforces stereotypes and exclusion, and links each effect to self-esteem and wellbeing.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-21-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Negative terms for people with disabilities can make them feel less valued. Derogatory words are often used by others to exclude people, which can cause isolation.",
+                        "feedback": "Meets the 3-mark row: explains how derogatory terminology affects the group through exclusion. Linking isolation to a loss of wellbeing or confidence would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-21-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Terminology is the words people use to describe a group.",
+                        "feedback": "Meets the 1-mark row: some relevant information about terminology, with no effect on the group. Naming one effect on the group would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               }
@@ -13359,6 +13588,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-29",
+                    "question": "To what extent is this statement true for the TWO groups you have studied?",
+                    "totalMarks": 8,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H1.1",
+                      "H3.1",
+                      "H5.1",
+                      "H6.2"
+                    ],
+                    "markerNotes": [
+                      "Make a judgement on the statement for each group rather than describing needs. The top band rewards a verdict on whether identity should come first over all other needs.",
+                      "The sample's 'disrupted sensory pathways' claim about older people and the Wayside Chapel quotation are not checked facts. Treat them as NESA's illustrations, not as facts to reproduce; 'However, The Wayside Chapel' also has a capital slip."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing each group's needs without answering 'to what extent'.",
+                      "Discussing only one group, or treating the two groups as the same."
+                    ],
+                    "keywords": [
+                      "sense of identity",
+                      "safety needs",
+                      "health needs",
+                      "wellbeing",
+                      "prioritised",
+                      "security and safety"
+                    ],
+                    "markingCriteria": "8 marks: Demonstrates extensive knowledge and understanding of prioritising specific needs for TWO groups studied; Provides valid judgements of this statement in relation to TWO groups studied\n6-7 marks: Demonstrates thorough knowledge and understanding of prioritising specific needs for TWO groups studied; Provides a well-informed judgement of this statement in relation to TWO groups studied\n4-5 marks: Demonstrates sound knowledge and understanding of prioritising specific needs for TWO groups studied; Provides some judgement of this statement in relation to group(s) studied\n2-3 marks: Demonstrates some understanding of specific needs for group(s) studied\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-29-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 8,
+                        "answer": "A need is considered a priority if it is the primary basis for an individual to be able to satisfy other needs and therefore achieve wellbeing. To state that sense of identity is considered the most important need for all groups can be questioned. For the aged, those 65+ years, sense of identity might have come from a long successful career and with retirement or the loss of a partner in older age. It could be true that sense of identity is diminishing and should be prioritised. However, for many aged, disrupted sensory pathways to the brain, means they are vulnerable to falls, or mistreatment in care leading to security and safety needs taking greater priority.\n\nFor homeless rough sleepers, exposure to the elements will bring health issues including pneumonia, that deteriorate if not managed, thus health needs that include access to medical services is an important need. However, The Wayside Chapel, an organisation that supports rough sleepers sees ‘everyone as a person to be met, not a problem to be solved’ highlighting that sense of identity must be successfully prioritised first before attempting to satisfy any other needs.",
+                        "feedback": "Meets the top row: judges the statement for two groups by weighing sense of identity against safety and health needs.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-29-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "For young people, a sense of identity is important, but safety needs often come first. A young person who feels unsafe at home or at school may struggle to form an identity, so the statement is partly true.",
+                        "feedback": "Meets the 4–5 mark row: demonstrates sound knowledge of specific needs for one group and gives a judgement of the statement. Applying the judgement to the second group would lift it to the 6–7 mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-29-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Sense of identity is one specific need. Many groups also need safety and health.",
+                        "feedback": "Meets the 2–3 mark row: demonstrates some understanding of specific needs for a group, with no judgement of the statement. Stating a verdict on whether identity should come first would lift it to the 4–5 mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Answer the question in relation to TWO of the following groups.\nYouth\nAged\nCulturally and Linguistically Diverse communities\nAboriginal and Torres Strait Islander Peoples\nPeople with disabilities\nRural and remote families\nLesbian, Gay, Bisexual, Transgender, Queer, Intersex, Asexual plus (LGBTQIA+) communities\nSole parents\nHomeless people\n\n‘To achieve wellbeing, a sense of identity should be prioritised over all other specific needs.’",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -13997,6 +14286,63 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "28",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-24b",
+                    "question": "Explain the effectiveness of ONE strategy in improving equity of the group.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3.3",
+                      "H5.1"
+                    ],
+                    "markerNotes": [
+                      "Judge effectiveness: say what the strategy changes for the group, then name a limit, such as the gap between the law and workplace practice.",
+                      "The sample uses anti-discrimination law. A different strategy, such as a workplace policy, needs the same explanation of its effect on equity."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the strategy without saying how well it improves equity.",
+                      "Calling a strategy effective without a reason or evidence."
+                    ],
+                    "keywords": [
+                      "anti-discrimination laws",
+                      "discrimination",
+                      "stereotypes",
+                      "age-based bias",
+                      "financial compensation"
+                    ],
+                    "markingCriteria": "4 marks: Provides a thorough explanation of the effectiveness of ONE strategy in improving equity in the group\n3 marks: Provides an explanation of the effectiveness of ONE strategy in improving equity in the group\n2 marks: Demonstrates some understanding of a strategy and/or equity in the group\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-24b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Anti-discrimination laws need to be enforced to address discrimination against the aged. This would ensure that older Australians are judged on their skills rather than stereotypes.\n\nThese laws ensure that there are consequences for being overlooked for promotions or age-based bias when hiring. These consequences include fines, financial compensation and loss of reputation for the company. While these laws provide a framework to protect older workers, there are still gaps between the law and the reality of the workforce. For example, an employer may state the person is ‘overqualified’ rather than they are ‘too old’.",
+                        "feedback": "Meets the top row: explains how anti-discrimination laws hold employers accountable and where the gap between law and practice limits them.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-24b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Anti-discrimination laws protect older workers from being treated unfairly because of their age. If an employer breaks these laws, there can be consequences, which discourages age-based decisions.",
+                        "feedback": "Meets the 3-mark row: explains how anti-discrimination laws can improve equity for older workers. Naming a limit to the law's effectiveness, such as gaps between the law and practice, would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-24b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Laws against discrimination help older workers.",
+                        "feedback": "Meets the 1-mark row: some relevant information about a strategy, with no explanation of its effectiveness. Explaining how the law changes an employer's decisions would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Answer parts (a) and (b) of the question in relation to ONE of the following Category B groups.\nAged\nCulturally and Linguistically Diverse communities\nAboriginal and Torres Strait Islander Peoples\nPeople with disabilities\nLesbian, Gay, Bisexual, Transgender, Queer, Intersex, Asexual plus (LGBTQIA+) communities\nSole parents\nHomeless people",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(b)",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -14303,6 +14649,64 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "28",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-24a",
+                    "question": "Describe ONE inequity issue faced by the group.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H3.3",
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "Name one inequity issue and describe how it disadvantages the group, such as age-based stereotyping in hiring or promotion for older workers.",
+                      "Keep to one issue. A second issue adds length but earns no further marks, because the question asks for ONE issue."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming an issue without describing how it affects the group.",
+                      "Describing two issues, which the question does not ask for."
+                    ],
+                    "keywords": [
+                      "inequity issue",
+                      "discrimination",
+                      "stereotyping",
+                      "workforce",
+                      "promotional positions",
+                      "employment opportunities"
+                    ],
+                    "markingCriteria": "3 marks: Provides a description of ONE inequity issue faced by the group\n2 marks: Outlines ONE inequity issue faced by the group\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-24a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Group: Aged\n\nAn inequity issue is discrimination in the workforce. Older workers may be viewed as frail, lacking competence or not having the technological skills to adapt to change. This type of stereotyping based on age can lead to them being overlooked for promotional positions or not being considered for employment opportunities.",
+                        "feedback": "Meets the top row: describes one inequity issue, age-based discrimination in hiring and promotion, and explains why it occurs.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-24a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Older people can be treated unfairly at work. For example, they may be passed over for a job because of their age.",
+                        "feedback": "Meets the 2-mark row: outlines one inequity issue, unfair treatment of older workers, with an example. Describing how that unfair treatment happens would lift it to the 3-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-24a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Older people sometimes face difficulties in the workforce.",
+                        "feedback": "Meets the 1-mark row: some relevant information about older people at work, with no clear inequity issue. Naming one specific issue would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Answer parts (a) and (b) of the question in relation to ONE of the following Category B groups.\nAged\nCulturally and Linguistically Diverse communities\nAboriginal and Torres Strait Islander Peoples\nPeople with disabilities\nLesbian, Gay, Bisexual, Transgender, Queer, Intersex, Asexual plus (LGBTQIA+) communities\nSole parents\nHomeless people",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(a)",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -14875,6 +15279,64 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-28",
+                    "question": "Discuss the possible impact of this legislative change on the roles of adoptive parents.",
+                    "totalMarks": 8,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H3.4",
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Discuss the impact: set out the change (the certificate records both sets of parents), give points for and against for adoptive parents, then state a position.",
+                      "The stimulus supplies the change. A strong answer applies it to the parents' roles (honesty, identity support, contact decisions) rather than retelling the fact sheet."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the fact sheet without discussing what it means for adoptive parents.",
+                      "Treating the change as wholly positive, with no discussion of the responsibilities it creates."
+                    ],
+                    "keywords": [
+                      "Integrated Birth Certificate",
+                      "open adoption",
+                      "adoptive parents",
+                      "biological parents",
+                      "identity",
+                      "wellbeing"
+                    ],
+                    "markingCriteria": "8 marks: Provides a comprehensive discussion of the possible impacts of this legislative change on the roles of adoptive parents\n6-7 marks: Provides a thorough discussion of the possible impacts of this legislative change on the roles of adoptive parents\n4-5 marks: Provides an explanation of the possible impacts of this legislative change on the role(s) of adoptive parents\n2-3 marks: Provides an outline on adoption and/or this legislative change and/or roles of adoptive parents\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-28-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The amendment to the Adoption Act 2000 makes an Integrated Birth Certificate available to adopted people in NSW. Before this, an adopted person received only a post-adoptive birth certificate, which recorded the adoptive parents in place of the biological parents. The new certificate records information about the biological parents and older siblings at birth, and the family after adoption. This changes the role of adoptive parents by making the child's origins visible rather than hidden. Adoptive parents cannot hide from the child that they are adopted, so they must be ready to discuss adoption openly as the child grows. This supports the child's identity building, because the child can see a fuller picture of their family history.\n\nThe change also strengthens open adoption practice. Adoptive parents may need to build trust with the child and, where appropriate, with the biological family, and make informed decisions about contact. Information about the biological parents can help adoptive parents respond to the child's health needs and help the child connect with their cultural background. These responsibilities add pressure, particularly if parents are not ready to discuss difficult circumstances. Still, the change lets adoptive parents support their child's wellbeing through honesty. Overall, the impact is largely positive, but it asks adoptive parents for an ongoing role in explaining the child's origins.",
+                        "feedback": "Meets the top row: discusses how the certificate changes the role of adoptive parents through openness, identity support and contact decisions, and weighs the responsibilities it creates.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-28-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Integrated Birth Certificate records an adopted child's biological parents as well as the adoptive parents. Adoptive parents therefore cannot hide from the child that they are adopted, so they need to be open about the child's origins. This supports the child's identity building.",
+                        "feedback": "Meets the 4–5 mark row: explains that adoptive parents must be open about origins and links this to identity. Developing the impact on contact decisions and the child's health needs would lift it to the 6–7 mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-28-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "An Integrated Birth Certificate lists both sets of parents. Adoptive parents may need to talk with their child about adoption.",
+                        "feedback": "Meets the 2–3 mark row: outlines the certificate and one role for adoptive parents, with no explanation of impact. Explaining why openness matters for the child would lift it to the 4–5 mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Use the extract from the NSW Government ‘Integrated Birth Certificate’ fact sheet, published 2024, to answer the question that follows.\n\nAmendment to the Adoption Act 2000\n\nPrior to this legislative amendment, in NSW, following an adoption, the adopted person was only issued with a post-adoptive birth certificate. This records the adopted person’s adoptive parents in place of that person’s (biological) parents at birth.\n\nAn Integrated Birth Certificate is a new form of birth certificate that includes information about an adopted person’s parents and older siblings at birth, and their parents and siblings after adoption.\n\nThe availability of an Integrated Birth Certificate for adopted people enhances modern open adoption practice in NSW.\n\n© NSW Department of Communities and Justice",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -15799,6 +16261,63 @@
                     ],
                     "isPastHSC": true,
                     "hscYear": 2023,
+                    "hscQuestionNumber": "23",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-23",
+                    "question": "How can the characteristics of a dependant affect the roles of the parent or carer?",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2.1",
+                      "H2.2"
+                    ],
+                    "markerNotes": [
+                      "Tie each characteristic to a change in what the parent or carer does, such as monitoring a younger child for safety, not just to what the characteristic is.",
+                      "Name characteristics precisely (age, skills and abilities, special needs such as a disability) so the change in role is clear."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing a parent's roles without linking them to a characteristic of the dependant.",
+                      "Listing characteristics without saying how each one changes the parent's or carer's role."
+                    ],
+                    "keywords": [
+                      "dependent",
+                      "parent and/or carer",
+                      "physical needs",
+                      "special needs",
+                      "early intervention",
+                      "mutual trust"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a thorough understanding of how the characteristics of a dependent affect the roles of the parent or carer\n4 marks: Demonstrates a sound understanding of how the characteristics of a dependent affect the roles of the parent or carer\n3 marks: Demonstrates some understanding of how the characteristics of a dependent affect the roles of the parent or carer\n2 marks: Provides some characteristics of a dependent and/or parent and/or carer\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-23-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The age of a child affects the time needed to meet their physical needs. A newborn is completely dependent. An older child requires less support in this area as they become more independent. A parent and/or carer would spend their time monitoring a younger child to ensure safety, whereas parents of older children, as their skills and ability develop, will devote time on building mutual trust and negotiating decisions. If the child has a disability or special needs, then early intervention may be needed. Parents would spend time building their skills to support their child’s development.",
+                        "feedback": "Meets the top row: explains how the age, disability and special needs of a dependant change the time and monitoring a parent or carer gives, linking each characteristic to a role.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-23-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A younger child needs more supervision than an older child, so a parent spends more time keeping them safe. A child with a disability may also need extra support from the parent.",
+                        "feedback": "Meets the 3-mark row: shows some understanding of how age and disability change the parent's role. Explaining how each characteristic changes what the parent does would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-23-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Children grow and change as they get older.",
+                        "feedback": "Meets the 1-mark row: some relevant information about children, with no link to the parent's or carer's role. Naming a characteristic of the dependant would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
@@ -17650,6 +18169,64 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-26",
+                    "question": "Explain how ONE type of formal support service could assist the wellbeing of these parents. Use examples to support your answer.",
+                    "totalMarks": 6,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2.2",
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Name one service, explain how it helps the wellbeing of first-time parents, and support it with a concrete example such as settling or feeding help.",
+                      "The sample shows a benefit (practical skills) and a limit (cost). Including one limit gives the judgement that the top band rewards."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing several services without explaining how one of them assists the parents.",
+                      "Describing what a service is without linking it to the wellbeing of the parents in the scenario."
+                    ],
+                    "keywords": [
+                      "health care service",
+                      "wellbeing",
+                      "emotional wellbeing",
+                      "first-time parents",
+                      "residential stay programs",
+                      "knowledge, skills and confidence"
+                    ],
+                    "markingCriteria": "6 marks: Provides a thorough explanation of how ONE type of formal support service could assist the wellbeing of first-time parents in the scenario; Provides detailed relevant examples\n5 marks: Provides a sound explanation of how ONE type of formal support service could assist the wellbeing of first-time parents in the scenario; Provides relevant examples\n3-4 marks: Provides an explanation of how a formal support service could assist the wellbeing of first-time parents; Provides example(s)\n2 marks: Outlines a formal support service and/or the wellbeing of first-time parents\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-26-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Tresillian is a health care service that could provide knowledge, skills and confidence for Terrie and Jay. If they are struggling with feeding or settling a baby, Tresillian provide residential stay programs to assist with settling techniques and developing a sleep routine for a newborn.\nTresillian can have a positive impact on their emotional wellbeing by providing practical skills and strategies to improve their parents confidence in their ability. The cost of accessing Tresillian can vary depending on the services provided, which can have a negative impact on first-time parents economic wellbeing.",
+                        "feedback": "Meets the top row: explains how Tresillian builds parents' knowledge and confidence, with examples of settling and sleep help, and names cost as a limit.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-26-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A parenting helpline can help Terrie and Jay when they feel overwhelmed. They can call for advice about feeding or sleep, which can reduce their stress and build their confidence.",
+                        "feedback": "Meets the 3–4 mark row: explains how a formal service can help the parents' wellbeing, with an example. Developing the cause and effect in more detail, with a specific example of advice, would lift it to the 5-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-26-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A community health centre is a formal support service that parents can visit for help with a newborn.",
+                        "feedback": "Meets the 2-mark row: outlines a formal support service and the parents' situation, with no explanation of how it helps their wellbeing. Explaining one way the service reduces their stress would lift it to the 3–4 mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "First-time parents Terrie and Jay are feeling overwhelmed with the responsibility of caring for a newborn.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26",
+                    "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
                   }
                 ]
               },
@@ -17964,6 +18541,65 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-30c",
+                    "question": "To what extent has legislation set guidelines for socially acceptable behaviour across the life span?",
+                    "totalMarks": 15,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H3.3",
+                      "H6.2"
+                    ],
+                    "markerNotes": [
+                      "Judge the extent: say how far legislation sets guidelines, name the areas it misses, and reach a position. A list of Acts without a verdict stays in the lower bands.",
+                      "Link each measure to wellbeing at a life stage, such as the best interests test protecting a child after separation, not only to what the measure is for."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing Acts without a judgement on how far they set guidelines.",
+                      "Treating 'the aged' or 'children' as one group with no link between a measure and wellbeing."
+                    ],
+                    "keywords": [
+                      "socially acceptable behaviour",
+                      "legislation",
+                      "life span",
+                      "guidelines",
+                      "wellbeing",
+                      "Family Law Act 1975"
+                    ],
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding about legislation across the life span; Provides well-informed judgments on the extent to which legislation sets guidelines for socially acceptable behaviour; Provides clear links to the effect on the wellbeing of individuals across the life span; Presents a logical and cohesive response using relevant examples and appropriate terminology\n10-12 marks: Demonstrates thorough knowledge and understanding about legislation across the life span; Provides a judgment on the extent to which legislation sets guidelines for socially acceptable behaviour; Provides links to the effect on the wellbeing of individuals across the life span; Presents a cohesive response using relevant examples\n7-9 marks: Demonstrates sound knowledge and understanding about legislation across the life span; Provides links between legislation and how it sets guidelines for socially acceptable behaviour; Presents a clear response using relevant example(s)\n4-6 marks: Provides some information about legislation and/or guidelines of socially acceptable behaviour; Provides example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-30c-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Legislation has set clear guidelines for socially acceptable behaviour across the life span, and to a considerable extent it shapes how people behave at each stage. Where behaviour can be defined and enforced, such as child safety or family violence, the law sets firm limits. However, it cannot replace social expectations, and in some areas it leaves gaps that affect wellbeing. The guidelines are strongest where the law sets minimum standards that people must meet, and weakest where expected behaviour depends on attitudes the law cannot easily change.\n\nIn childhood, laws set guidelines for the care of children. Child protection, school attendance and travel restraint laws, along with product safety standards, define what parents, carers and communities must do to keep children safe. These laws protect children's physical and emotional wellbeing by setting expectations before a child can make decisions for themselves. Their effect depends on enforcement and on families knowing the rules, so some children remain at risk even where the law is clear.\n\nAs young people become adults, the law sets the age at which they can take on rights and responsibilities. The Marriage Act 1961 (Cth) sets the marriageable age at 18, with court authorisation possible in exceptional circumstances. Laws on driving, alcohol, tobacco and gambling also define when a young person may act independently. These guidelines support a young adult's wellbeing by protecting them from harm, but they also restrict choices, and a young person who is legally an adult may still lack the skills to use those rights safely.\n\nAs adults form families, legislation sets standards for family relationships. The Family Law Act 1975 (Cth) makes the best interests of the child the paramount consideration when a court makes parenting orders. This shapes how separated parents behave towards their children, and it protects children's wellbeing after a family breaks down. The Crimes (Domestic and Personal Violence) Act 2007 (NSW) allows courts to make apprehended violence orders that set prohibitions on a person's behaviour towards a partner or family member. These orders protect the emotional and physical wellbeing of victims, although they depend on victims reporting violence and on police enforcement.\n\nFor older people, legislation sets standards for care and entitlements. The Aged Care Act 2024 (Cth), which commenced on 1 November 2025 and replaced the Aged Care Act 1997, sets standards for how aged care services must be provided. The Support at Home program began on the same date, helping older people remain in their homes. These measures support the wellbeing of older Australians by setting expectations for quality of care and independence. However, a legal standard does not guarantee a place in a service, and social attitudes towards ageing, such as seeing older people as a burden, are not changed by law.\n\nOn balance, legislation sets clear guidelines for socially acceptable behaviour across the life span, but to a considerable rather than complete extent. Its strongest effect is on behaviour that can be defined and enforced, and its weakest effect is on attitudes and everyday expectations. Laws protect wellbeing most effectively when they are combined with education, community support and changing social attitudes.",
+                        "feedback": "Meets the top row: judges the extent to which legislation sets guidelines across the life span, links each measure to wellbeing at each stage, and uses named Acts as examples.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-30c-2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Legislation sets clear guidelines for socially acceptable behaviour across the life span, but only to a partial extent. The Family Law Act 1975 (Cth) makes the child's best interests the paramount consideration in parenting orders, which guides how separated parents behave. The Marriage Act 1961 (Cth) sets a marriageable age of 18, which guides young people's decisions about marriage. For older people, the Aged Care Act 2024 (Cth) sets standards for care, which links to their wellbeing. However, these laws do not change everyday attitudes, such as expectations about the roles of parents or the value placed on older people. A person may follow the law and still experience poor wellbeing if social expectations are not supportive. The guidelines therefore work best alongside community support and changing attitudes.",
+                        "feedback": "Meets the 10–12 mark row: judges the extent in a limited way and links legislation to wellbeing with examples. Adding a clearer verdict on how far the measures fall short would lift it to the 13–15 row.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-30c-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Legislation sets some rules about behaviour. The Family Law Act 1975 (Cth) deals with parenting after separation, and the Aged Care Act 2024 (Cth) covers aged care. These laws help people's wellbeing because they set standards that people must follow.",
+                        "feedback": "Meets the 4–6 mark row: provides some information about legislation with examples, but no judgement and no links to wellbeing at each stage. Adding a verdict and one link to wellbeing would lift it to the 7–9 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of societal influences on wellbeing relevant to the question\n• apply the skills of critical thinking and analysis\n• communicate ideas and information using relevant examples\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30(c)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -18321,6 +18957,62 @@
                     "hscQuestionNumber": "30(c)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-30b",
+                    "question": "Explain how community organisations protect individuals and families in society. Support your answer with relevant examples.",
+                    "totalMarks": 6,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3.3",
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Explain the protective mechanism for each example, such as a confidential space that lets young people engage safely, and name the organisation accurately.",
+                      "The sample spells the service 'Reach Out Australia'. Check the organisation's own name before using it in an answer."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing an organisation's services without explaining how they protect individuals or families.",
+                      "Naming an organisation without a relevant example."
+                    ],
+                    "keywords": [
+                      "community organisations",
+                      "individuals and families",
+                      "judgement free support",
+                      "counselling",
+                      "safe place"
+                    ],
+                    "markingCriteria": "6 marks: Provides a thorough explanation on how community organisations protect individuals and families in society; Provides relevant examples\n5 marks: Provides a sound explanation on how community organisations protect individuals and families in society; Provides relevant examples\n3-4 marks: Provides an outline of how community organisations protect individuals and families in society; Provides example(s)\n2 marks: Demonstrates some understanding of community organisations and/or protecting individuals and families in society\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-30b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Community organisations are formal structures that work alongside government legislation to support and protect individuals and families in society. They also aim to improve the social health for individual and families in the community. Reach Out Australia is an anonymous and confidential community organisation that supports young people. It provides a safe place where young people can express themselves, gain a deeper understanding and perspective on what’s happening in their lives and connect with people to provide judgement free support. When young people feel safe, they can engage safely and respectfully in society. The St Vincent de Paul Society offers a range of services designed to assist people. These include counselling as well as access to professional service providers and long-term programs.",
+                        "feedback": "Meets the top row: explains how community organisations protect individuals and families, with examples of confidential support and counselling.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-30b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A community organisation such as a counselling service gives families a confidential place to talk about stress. This helps family members manage problems before they become a crisis, which protects their wellbeing.",
+                        "feedback": "Meets the 3–4 mark row: outlines how the organisation protects families, with an example. Explaining how a specific service works in practice would lift it to the 5-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-30b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Community organisations help people in society.",
+                        "feedback": "Meets the 2-mark row: some understanding of community organisations, with no explanation or example. Adding one example of how a service protects a family would lift it to the 3–4 mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30(b)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
                   }
                 ]
               }
@@ -18582,6 +19274,63 @@
                     ],
                     "isPastHSC": true,
                     "hscYear": 2023,
+                    "hscQuestionNumber": "30(a)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-30a",
+                    "question": "How does out-of-school care protect the welfare of children?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2.3",
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Explain how the care protects welfare: supervision, regulated standards and safe activities each need a link to children's safety or wellbeing.",
+                      "Name the protective mechanism (supervision before and after school, regulated standards) rather than describing the service's hours."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the hours and activities of out-of-school care without saying how this protects children.",
+                      "Naming regulation without explaining what it requires."
+                    ],
+                    "keywords": [
+                      "out-of-school care",
+                      "duty of care",
+                      "supervision",
+                      "legislation",
+                      "safe environment",
+                      "children"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a sound understanding of how out-of-school care protects the welfare of children\n3 marks: Demonstrates some understanding of how out-of-school care protects the welfare of children\n2 marks: Demonstrates a limited understanding of out-of-school care and/or protecting the welfare of children\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-30a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Out-of-school care assumes duty of care by providing supervision for children before and after school, during pupil-free days and during school holidays. They are governed by strict legislation, and their standard of care is regulated and monitored to ensure children are in a safe environment. Out-of-school care centres sets rules for children as they supervise activities like cooking, creative arts and educational games.",
+                        "feedback": "Meets the top row: explains how supervision and regulated standards protect children in out-of-school care, with examples of activities.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-30a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Out-of-school care supervises children before and after school, so they are kept in a safe place while parents are at work.",
+                        "feedback": "Meets the 3-mark row: some understanding of how supervision protects children. Explaining that the service's standards are regulated and monitored would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-30a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Children go to out-of-school care after school.",
+                        "feedback": "Meets the 1-mark row: some relevant information about out-of-school care, with no explanation of protection. Naming one protective feature would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
                   }
@@ -21029,6 +21778,63 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-31b",
+                    "question": "Explain how technological advancements have developed as a response to social problems. Support your answer with relevant examples.",
+                    "totalMarks": 6,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3.4",
+                      "P6.2"
+                    ],
+                    "markerNotes": [
+                      "Each example should show the social problem first (distance, air pollution, time pressure), then the technology developed in response.",
+                      "Explain who benefits and how. The telehealth example needs its effect on rural families, not only the technology."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing a technology without naming the social problem it responds to.",
+                      "Listing examples without explaining how each addresses its problem."
+                    ],
+                    "keywords": [
+                      "telehealth",
+                      "accessibility and equity",
+                      "environmental problem",
+                      "air pollution",
+                      "time poor individuals",
+                      "physical wellbeing"
+                    ],
+                    "markingCriteria": "6 marks: Provides a thorough explanation of how technological advancements have developed as a response to social problems; Provides relevant examples\n5 marks: Provides a sound explanation of how technological advancements have developed as a response to social problems; Provides relevant examples\n3-4 marks: Provides an outline of how technological advancements have developed as a response to social problems; Provides example(s)\n2 marks: Demonstrates some understanding about technological advancements and/or social problems\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-31b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Communication technologies such as telehealth have allowed for interactions that previously were impacted by distance. Telehealth has increased accessibility and equity for rural and remote families and people with disabilities that may not physically be able to attend appointments.\n\nElectric cars, buses and light rail systems have been developed to help deal with the environmental problem of air pollution. Less carbon emissions have a positive impact on the environment as well as assisting people with respiratory health issues.\n\nOnline grocery shopping has been developed to address time poor individuals and families whilst also supporting the physical wellbeing of the elderly or those with limited mobility who may find traditional shopping difficult.",
+                        "feedback": "Meets the top row: explains how technologies were developed in response to social problems, with examples from health, transport and shopping.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-31b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Online banking was developed in response to the problem that busy people cannot always visit a branch. It lets people manage their money at any time, which saves time for working families.",
+                        "feedback": "Meets the 3–4 mark row: outlines a technology developed in response to a social problem, with an example. Explaining how it changes the problem for a specific group would lift it to the 5-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-31b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Technology has been developed to help with many problems in society.",
+                        "feedback": "Meets the 2-mark row: some understanding of technology and social problems, with no example or explanation. Naming one technology and the problem it addresses would lift it to the 3–4 mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(b)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
                   }
                 ]
               },
@@ -21390,6 +22196,63 @@
                     ],
                     "isPastHSC": true,
                     "hscYear": 2022,
+                    "hscQuestionNumber": "31(a)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-31a",
+                    "question": "How can culture influence an individual’s acceptance of technology?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3.4",
+                      "H5.1",
+                      "P3.1"
+                    ],
+                    "markerNotes": [
+                      "Explain how culture shapes acceptance: a technology that fits a group's values is accepted, while one that threatens traditional skills may be resisted.",
+                      "Use a contrasting example, such as a technology welcomed for connecting families across distance, to show culture working in both directions."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing a technology without linking it to culture.",
+                      "Treating culture as one group with a single view of technology."
+                    ],
+                    "keywords": [
+                      "acceptance of technology",
+                      "traditions, values and beliefs",
+                      "traditional skills",
+                      "language translators",
+                      "family members"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a sound understanding about how culture can influence an individual’s acceptance of technology\n3 marks: Demonstrates some understanding about how culture can influence an individual’s acceptance of technology\n2 marks: Demonstrates a limited understanding of how culture and/or an individual’s acceptance of technology\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-31a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Acceptance of technology is about whether the tool aligns with a group’s traditions, values and beliefs. Some cultures may resist technology if they feel it threatens traditional skills. Other cultures accept technologies to communicate with family members across the world. This creates a continual connection with family that can strengthen bonds. The use of language translators also assists with closing the language gaps and barriers.",
+                        "feedback": "Meets the top row: explains how culture shapes acceptance of technology, with examples of traditional skills and family connection.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-31a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Some cultures resist a technology when it threatens traditional ways of doing things. Other cultures accept the same technology when it helps them keep in touch with family.",
+                        "feedback": "Meets the 3-mark row: some understanding of how culture influences acceptance, with a contrast. Explaining the reason behind each response would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-31a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People from different cultures use technology in different ways.",
+                        "feedback": "Meets the 1-mark row: some relevant information, with no link to the acceptance of technology. Naming one way a culture affects acceptance would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
                   }
@@ -22800,6 +23663,65 @@
                     "hscQuestionNumber": "31(c)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-31c",
+                    "question": "To what extent have the developments in information and communication technologies created issues in society?",
+                    "totalMarks": 15,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H3.4",
+                      "H4.2"
+                    ],
+                    "markerNotes": [
+                      "Judge the extent: weigh the benefits of ICT against the issues it creates, then state how far the issues outweigh the gains for wellbeing.",
+                      "Name one issue from the list and link it to wellbeing, such as privacy breaches affecting emotional wellbeing, rather than listing issues."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing ICT issues without judging how far they have created problems in society.",
+                      "Discussing benefits only, with no judgement about the issues."
+                    ],
+                    "keywords": [
+                      "information and communication technologies",
+                      "privacy",
+                      "security of information",
+                      "information overload",
+                      "copyright",
+                      "wellbeing"
+                    ],
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of information and communication technologies; Provides well-informed judgements on the extent to which developments in information and communication technologies have created issues in society; Provides clear links to the effect on the wellbeing; Presents a logical and cohesive response using relevant examples and appropriate terminology\n10-12 marks: Demonstrates thorough knowledge and understanding of information and communication technologies; Provides a judgement on the extent to which developments in information and communication technologies have created issues in society; Provides links to the effect on the wellbeing; Presents a cohesive response using relevant examples\n7-9 marks: Demonstrates sound knowledge of information and communication technologies; Provides links between developments in information and communication technology and issues in society; Presents a clear response using relevant example(s)\n4-6 marks: Provides some information about information and/or communication technology and/or issues; Provides example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-31c-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Developments in information and communication technologies have created real issues in society, and to a large extent these issues outweigh the benefits for many people's wellbeing. ICT has connected families, improved safety and widened access to learning, but it has also created new risks to privacy, security, accuracy and emotional health. The extent of the problem depends on how well individuals and institutions manage these risks.\n\nThe most serious issue is privacy. Large amounts of personal data are stored on devices and cloud systems, and information or images can be shared without consent. The Privacy Act 1988 (Cth) regulates how organisations and government agencies handle personal information, but it cannot stop an individual from sharing a private image. The result is a loss of trust that can damage emotional wellbeing. Online abuse is also a problem. The Online Safety Act 2021 (Cth) created an adult cyber abuse scheme that began on 23 January 2022, under which the eSafety Commissioner acts as a safety net only after a complaint to the platform has not been resolved. Many people who face serious abuse must wait before help is available, so the harm can continue.\n\nICT has also blurred the line between accurate and false information. Misinformation and fake news spread quickly online and can mislead people about health and social issues. At the same time, the constant flow of email and notifications can cause anxiety and reduce attention. This is a form of information overload, even though the large volume of data offers valuable learning resources. People who lack the skills to judge sources are the most affected, so the benefits of information depend on digital literacy.\n\nCopyright is another area of tension. The Copyright Act 1968 (Cth) gives copyright owners exclusive rights over their work, which protects creators' economic wellbeing. Digital platforms, however, make copying easy, and plagiarism and the misuse of AI can undermine those rights. These issues can reduce the income of creators and create uncertainty for people who use material online.\n\nAgainst these issues, ICT offers real benefits. Real-time alerts, security cameras and GPS tracking have improved safety, and wearable devices allow families to stay in touch. Two-factor authentication and face identification improve the security of information, protecting personal and financial data. Educational websites provide instant access to learning. These developments support the physical, emotional and economic wellbeing of many people, so the issues are not the whole story.\n\nOn balance, developments in ICT have created significant issues in society, particularly for privacy, emotional health and trust in information. The benefits are substantial, but they depend on people using technology safely and on laws that keep pace with change. To this extent, ICT has created issues that are serious but largely manageable with stronger protections and digital literacy.",
+                        "feedback": "Meets the top row: judges the extent to which ICT has created issues, links privacy, emotional and economic effects to wellbeing, and uses named Acts as examples.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-31c-2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Developments in information and communication technologies have created some issues in society, though not all of them outweigh the benefits. Privacy is a major concern, because personal information stored online can be shared without consent. The Privacy Act 1988 (Cth) regulates how organisations handle personal information, which helps protect wellbeing. Online abuse is also a concern, and the Online Safety Act 2021 (Cth) allows the eSafety Commissioner to act when a platform has not removed serious abuse. Information overload and misinformation affect people's emotional wellbeing, and copyright problems affect creators' income. However, technology has improved safety and access to learning. Overall, the issues are significant but manageable.",
+                        "feedback": "Meets the 10–12 mark row: judges the extent in a limited way, with links to wellbeing and examples. Adding a clearer verdict on how far the issues outweigh the gains would lift it to the 13–15 row.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-31c-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Developments in ICT have created issues such as privacy problems and misinformation. The Privacy Act 1988 (Cth) deals with personal information, which helps people. These issues can affect wellbeing.",
+                        "feedback": "Meets the 4–6 mark row: provides some information about ICT and issues, with an example, but no judgement and no detailed links to wellbeing. Adding a verdict and one developed link to wellbeing would lift it to the 7–9 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of societal influences on wellbeing relevant to the question\n• apply the skills of critical thinking and analysis\n• communicate ideas and information using relevant examples\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(c)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -23496,6 +24418,64 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-32b",
+                    "question": "Explain how work contributes to the satisfaction of specific needs. Support your answer with relevant examples.",
+                    "totalMarks": 6,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2.2",
+                      "H5.2",
+                      "H6.1"
+                    ],
+                    "markerNotes": [
+                      "Explain how each part of work meets a named need, such as income stability meeting food and housing needs, with an example.",
+                      "Name the need and the mechanism together. A list of needs without the mechanism stays in the lower bands."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming needs without saying how work meets them.",
+                      "Writing about work in general rather than a specific job or pattern of work."
+                    ],
+                    "keywords": [
+                      "income stability",
+                      "health needs",
+                      "security and safety needs",
+                      "sense of identity needs",
+                      "education needs",
+                      "standard of living"
+                    ],
+                    "markingCriteria": "6 marks: Provides a thorough explanation on how work contributes to the satisfaction of specific needs; Provide relevant examples\n5 marks: Provides a sound explanation on how work contributes to the satisfaction of specific needs; Provides relevant examples\n3-4 marks: Provides an outline on how work contributes to the satisfaction of specific needs; Provide example(s)\n2 marks: Demonstrates some understanding of how work contributes to satisfying specific needs\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-32b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Work can provide income stability allowing individuals to pay their bills, mortgage and provide food and clothing to meet adequate standard of living needs. This also helps individuals and families afford to pay for health needs such as medication or gym memberships. Workplace safety laws create processes in the workplace allowing people to enhance security and safety needs.\n\nThe explosion of new employment types, such as social media as a way of earning an income means that sense of identity needs can be met by allowing individuals to express themselves and pursue their passions. This can also mean on the job training and learning to create content, thus education needs can also be met.",
+                        "feedback": "Meets the top row: explains how work meets income, health, safety, identity and education needs, with specific examples.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-32b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Paid work gives a regular income, which lets a family pay for rent and groceries. This meets their need for an adequate standard of living. A job with training also builds new skills, which meets education needs.",
+                        "feedback": "Meets the 3–4 mark row: outlines how work meets two needs, with examples of expenses and training. Explaining how the training leads to greater security would lift it to the 5-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-32b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Work provides money, which helps people meet their needs.",
+                        "feedback": "Meets the 2-mark row: demonstrates some understanding of how work meets needs, with no example. Naming one specific need and an example would lift it to the 3–4 mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "32(b)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
                   }
                 ]
               },
@@ -23909,6 +24889,63 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-32a",
+                    "question": "How does gender influence labour force participation?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3.4",
+                      "H6.1"
+                    ],
+                    "markerNotes": [
+                      "Explain the pattern and its cause: women's participation dips during childbearing years because work pauses for care, while men's stays steady.",
+                      "Link the pattern to gender expectations or flexibility rather than stating the rates alone."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating participation rates without explaining how gender causes the pattern.",
+                      "Describing participation across life stages without comparing males and females."
+                    ],
+                    "keywords": [
+                      "labour force participation",
+                      "childbearing years",
+                      "lifespan",
+                      "flexibility",
+                      "financial stability",
+                      "multiple roles"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a sound understanding of how gender has influenced labour force participation\n3 marks: Demonstrates some understanding of how gender has influenced labour force participation\n2 marks: Demonstrates a limited understanding of how gender has influenced labour force participation\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-32a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "For both males and females, labour force participation rates increase rapidly following school and university. During childbearing years female participation rates decline while work is paused to care for children. Following this, participation rates slightly increase and then remain steady until retirement, however participation may include different working patterns needed for flexibility to manage their multiple roles. For males, participation remains relatively steady across their lifespan as their career is established, creating financial stability. Later in life there is a sharp decline where both males and females exit the labour force altogether for retirement.",
+                        "feedback": "Meets the top row: explains how caring roles and flexibility shape women's participation across the lifespan, compared with men.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-32a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Women often leave the workforce or reduce their hours while caring for young children. Men's participation usually stays steady during their working life.",
+                        "feedback": "Meets the 3-mark row: some understanding of how gender influences participation, with a comparison. Explaining why the pattern occurs, such as caring roles or flexibility, would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-32a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Women and men work in different jobs.",
+                        "feedback": "Meets the 1-mark row: some relevant information about gender and work, with no link to labour force participation across life stages. Naming one life stage where participation changes would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "32(a)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
                   }
                 ]
               },
@@ -25147,6 +26184,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-cafs-hsc-2026-32c",
+                    "question": "To what extent do workplace structures assist in managing the demands of family and work?",
+                    "totalMarks": 15,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H3.3",
+                      "H6.2",
+                      "H2.3"
+                    ],
+                    "markerNotes": [
+                      "Make a judgement on the extent: weigh the structures that help most (flexible work, leave) against those with limits, such as unpaid carer's leave or access that depends on the employer.",
+                      "Name the structure and the family demand it addresses, such as carer's leave for a sick child. NESA lists 'Workplace Health and Safety (WHS) laws'; the Act is the Work Health and Safety Act 2011 (NSW)."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing workplace structures without judging how far they help manage family demands.",
+                      "Describing leave or flexible work without linking it to a family pressure."
+                    ],
+                    "keywords": [
+                      "workplace structures",
+                      "flexible work",
+                      "leave entitlements",
+                      "Fair Work Act 2009",
+                      "wellbeing",
+                      "family and work"
+                    ],
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding about workplace structures; Provides well-informed judgements on the extent to which workplace structures assist in managing the demands of family and work; Provides clear links to the effect on individual and family wellbeing; Presents a logical and cohesive response using relevant examples and appropriate terminology\n10-12 marks: Demonstrates thorough knowledge and understanding about workplace structures; Provides a judgement on the extent to which workplace structures assist in managing the demands of family and work; Provides links to the effect on individual and family wellbeing; Presents a cohesive response using relevant examples\n7-9 marks: Demonstrates a sound knowledge and understanding about workplace structures; Provides links between workplace structures and managing the demands of family and work; Presents a clear response using relevant example(s)\n4-6 marks: Provides some information about workplace structures and/or the work demands on families; Provides example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-cafs-hsc-2026-32c-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Workplace structures assist families in managing the demands of family and work to a considerable extent, although the help is uneven and depends on the type of structure and the employer. Structures such as leave entitlements and flexible work patterns directly reduce the conflict between work and family life, while others, such as workplace culture, help only some workers. The extent of their assistance therefore depends on whether a structure reaches the employees who need it.\n\nLegislation provides the basic framework. The Fair Work Act 2009 (Cth) sets National Employment Standards that apply regardless of any award or agreement. These include parental leave, which allows employees to take unpaid leave after the birth or adoption of a child, and personal and carer's leave, which allows employees to care for family members who are sick. These protections help parents and carers keep their jobs and income, supporting their economic and emotional wellbeing. The Sex Discrimination Act 1984 (Cth) also protects against discrimination because of pregnancy, so a worker is less likely to lose a job for starting a family. However, laws set minimum standards and cannot make employers offer flexible arrangements.\n\nWork conditions also affect family demands. Awards and agreements set minimum pay, hours and break entitlements, which give families predictable routines for childcare and school pick-ups. Grievance procedures let employees raise unfair rostering or denied leave, so family responsibilities can be considered. The Work Health and Safety Act 2011 (NSW) requires employers to provide a safe and healthy workplace, including attention to psychological health. A safer job reduces the stress that workers bring home, which supports family wellbeing.\n\nFlexible work patterns are among the most effective supports. Job share, part-time work, working from home, flexible start and finish times and adjustable rosters allow parents to manage school schedules, daycare hours and appointments. Leave entitlements also help: carer's leave assists when a child is sick, and family and domestic violence leave gives people time to respond to family crises. These structures reduce conflict between work and caring, and so they support the wellbeing of individuals and families.\n\nWorkplace culture can also help. On-site childcare and prayer rooms reduce time pressures and travel, allowing parents and carers to meet family and religious commitments during the working day. Access to a kitchen lets staff prepare healthy meals, easing the pressure of household chores. However, these supports exist only in some workplaces, so workers in casual or small-business jobs may miss out.\n\nOn balance, workplace structures assist in managing the demands of family and work to a considerable extent. Legislation sets a firm floor, flexible work and leave entitlements provide the most direct help, and workplace culture adds support where it exists. Their limit is that access depends on the employer and the type of job. The structures therefore help most families who can use them, but leave some workers, especially casual employees, with less protection.",
+                        "feedback": "Meets the top row: judges how far workplace structures help manage family and work demands, links each structure to family wellbeing, and uses named legislation and workplace examples.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-32c-2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Workplace structures assist families to some extent. The Fair Work Act 2009 (Cth) sets National Employment Standards, including parental leave and personal and carer's leave, and these apply regardless of an award or agreement. Flexible work patterns such as part-time work and working from home help parents manage school hours and appointments. However, not all workers can access these structures, and casual staff may have less paid leave. Workplace culture, such as childcare on site, helps some families. Overall, structures assist families, but the extent depends on the employer and the job, so the support is not universal.",
+                        "feedback": "Meets the 10–12 mark row: judges the extent in a limited way and links structures to family wellbeing with examples. Adding a clearer verdict on how far the structures fall short would lift it to the 13–15 row.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-cafs-hsc-2026-32c-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Workplace structures such as flexible work and leave help parents. The Fair Work Act 2009 (Cth) sets leave entitlements, which support families who need time off to care for children.",
+                        "feedback": "Meets the 4–6 mark row: provides some information about workplace structures, with an example, but no judgement and no detailed links to family wellbeing. Adding a verdict and one developed link to family wellbeing would lift it to the 7–9 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of societal influences on wellbeing relevant to the question\n• apply the skills of critical thinking and analysis\n• communicate ideas and information using relevant examples\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "32(c)",
+                    "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
