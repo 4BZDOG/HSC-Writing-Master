@@ -1,5 +1,24 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (Health and Movement Science: extended responses in the style of its first paper)
+
+- **Reviewed.** The 138 app-written HMS questions against the 2026 HSC paper, the course's first. They are consistent
+  with each other but not with the paper:
+  - every question was 3–6 marks, where the paper gives 36 of its 80 written marks to 7-, 8- and 12-mark parts;
+  - every question opened with a "Hypothetical:" scenario (2 of the paper's 12 have a stimulus), many of them
+    decoration the stem never uses;
+  - "Provide examples to support your answer" was in 2 of 138 stems (6 of the paper's 12).
+- **Added (DATA_VERSION 2.81.0).** 18 extended-response questions on the Year 12 topics, two per sub-topic: one 7- or
+  8-mark Section II-style question (EXPLAIN, ANALYSE, COMPARE) and one 12-mark Section III-style question ("To what
+  extent…" stored as ASSESS or EVALUATE; ANALYSE; JUSTIFY). Direct stems with no scenario, ladders in NESA's
+  register ("Provides a comprehensive judgement…; Presents a logical and cohesive response"), and full-mark answers
+  near NESA's length. Current program names are used: the Support at Home program (which replaced Home Care Packages
+  from 1 November 2025) and GP chronic condition management plans (from 1 July 2025).
+- **Fixed.** Three Year 11 HMS exemplars now use the term their question names ("United Nations", "aerobic
+  training"), so no HMS full-mark answer lacks a must-use term.
+- **Not done (recommendation).** The 138 existing questions keep their scenarios; removing the decorative ones means
+  rewriting their exemplars, which is a larger pass.
+
 ## [Unreleased] - 2026-11-29 (Science stays written only: 13 calculation questions out again)
 
 - **Removed (DATA_VERSION 2.80.0).** 13 calculation-only questions that the 2026 Physics (9) and Chemistry (4)

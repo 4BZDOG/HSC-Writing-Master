@@ -1787,7 +1787,7 @@
                         "id": "prompt-hms-11-health-for-individuals-and-communities-4-4-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Among the Sustainable Development Goals, Goal 3 aims to ensure healthy lives and promote well-being for all people at all ages. One target is to reduce premature deaths from non-communicable diseases by one third by 2030, through prevention and treatment. This target also includes promoting mental health and well-being, which is relevant to young people's health.",
+                        "answer": "Among the United Nations Sustainable Development Goals, Goal 3 aims to ensure healthy lives and promote well-being for all people at all ages. One target is to reduce premature deaths from non-communicable diseases by one third by 2030, through prevention and treatment. This target also includes promoting mental health and well-being, which is relevant to young people's health.",
                         "feedback": "The aim of Goal 3 and a relevant target are both outlined accurately, and the target is linked to mental health.",
                         "band": 2
                       },
@@ -3154,7 +3154,7 @@
                         "id": "prompt-hms-11-the-body-and-mind-in-motion-2-4-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Applying the FITT principle, Margaret's settings should stay conservative over the first four weeks. Frequency starts at two or three sessions a week with a rest day between, so her joints and heart can adapt. Intensity should be low, around the talk test, because she has not trained for years and her safety comes first. Time starts at 10 to 15 minutes of walking, including a warm-up, because short sessions are easier to complete and build confidence. Type is walking on flat ground, which is low impact.\n\nFrom weeks five to eight, time should increase first, because adding minutes is safer than adding intensity. Weeks nine to twelve can bring a small rise in intensity and frequency, with cycling added for variety and low impact on her knees. This order matters because it applies progressive overload one variable at a time, so any strain or fatigue can be identified and managed. Her doctor's clearance and regular checks of how she feels make this training program safe and sustainable for her goals.",
+                        "answer": "Applying the FITT principle to her aerobic training, Margaret's settings should stay conservative over the first four weeks. Frequency starts at two or three sessions a week with a rest day between, so her joints and heart can adapt. Intensity should be low, around the talk test, because she has not trained for years and her safety comes first. Time starts at 10 to 15 minutes of walking, including a warm-up, because short sessions are easier to complete and build confidence. Type is walking on flat ground, which is low impact.\n\nFrom weeks five to eight, time should increase first, because adding minutes is safer than adding intensity. Weeks nine to twelve can bring a small rise in intensity and frequency, with cycling added for variety and low impact on her knees. This order matters because it applies progressive overload one variable at a time, so any strain or fatigue can be identified and managed. Her doctor's clearance and regular checks of how she feels make this training program safe and sustainable for her goals.",
                         "feedback": "Justifies a sequenced progression of the FITT variables, linking each change to Margaret's safety and goals, which meets the 6-mark row. The order of change is reasoned rather than simply listed, which is what separates this from a 4-mark answer.",
                         "band": 5
                       },
@@ -3388,7 +3388,7 @@
                         "id": "prompt-hms-11-the-body-and-mind-in-motion-2-6-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The ethical considerations of the methods chosen must protect students' welfare and dignity. Informed consent is essential: students under 18 need written permission from a parent or guardian, and each student should know the purpose of the study, what data are collected and that they can withdraw at any time without penalty. Exercise carries a small risk of dizziness or injury, so a pre-exercise questionnaire and supervision should be in place before any training begins. Confidentiality matters because heart rate and fitness results can embarrass students who score poorly in front of their peers, so results should be coded and reported without names. Data collection must also avoid pressure to perform, and students who prefer not to take part in an exercise test should have an alternative task. Finally, the teacher must decide in advance whether results will be shared with the sport coordinator, because that use needs its own consent.",
+                        "answer": "In an aerobic training investigation, the ethical considerations of the methods chosen must protect students' welfare and dignity. Informed consent is essential: students under 18 need written permission from a parent or guardian, and each student should know the purpose of the study, what data are collected and that they can withdraw at any time without penalty. Exercise carries a small risk of dizziness or injury, so a pre-exercise questionnaire and supervision should be in place before any training begins. Confidentiality matters because heart rate and fitness results can embarrass students who score poorly in front of their peers, so results should be coded and reported without names. Data collection must also avoid pressure to perform, and students who prefer not to take part in an exercise test should have an alternative task. Finally, the teacher must decide in advance whether results will be shared with the sport coordinator, because that use needs its own consent.",
                         "feedback": "Discusses several ethical considerations of the methods chosen and links each to the students, which meets the 6-mark row. The answer weighs the risks of exercise, privacy and sharing, and not just the rules.",
                         "band": 5
                       },
@@ -4314,6 +4314,62 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "25",
                     "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-2-n0-n3",
+                    "question": "Assess the extent to which actions that address the determinants of health can reduce inequities in health for Aboriginal and Torres Strait Islander Peoples and people with disability.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive judgement of the extent to which actions that address the determinants of health can reduce inequities in health for Aboriginal and Torres Strait Islander Peoples and people with disability; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n9-11 marks: Provides a sound judgement of the extent to which actions that address the determinants of health can reduce inequities in health for these groups; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s) and term(s)\n6-8 marks: Describes how actions that address the determinants of health can reduce inequities in health; May use relevant example(s) and/or concept(s) and/or term(s)\n3-5 marks: Outlines actions that address the determinants of health and the inequities in health they may reduce\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "determinants of health",
+                      "inequities in health",
+                      "Aboriginal and Torres Strait Islander Peoples",
+                      "people with disability",
+                      "health status",
+                      "population groups"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-01",
+                      "HM-12-09",
+                      "HM-12-10"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement on how far the actions can reduce inequities, with the degree stated and reasons given. A description of each determinant does not reach that row.",
+                      "Credit responses that name the determinants that interact, such as income, housing and access to services, and show how one determinant changes the effect of another.",
+                      "A strong answer separates actions that target causes from actions that treat symptoms, and says which are likely to last."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists determinants of health without linking them to inequities in health or to any action.",
+                      "Gives a judgement that the actions will close the gap, with no evidence to support the claim.",
+                      "Treats Aboriginal and Torres Strait Islander Peoples and people with disability as one group with the same barriers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-2-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Actions that address the determinants of health can reduce inequities in health for Aboriginal and Torres Strait Islander Peoples and people with disability, but only to a partial extent. The gains depend on whether the actions target the causes of inequity, such as income, housing, education, employment and access to services, rather than only treating illness, and on whether the people affected lead the design of those actions.\n\nFor Aboriginal and Torres Strait Islander Peoples, the clearest measure of progress is the National Agreement on Closing the Gap. Its first target is to close the life expectancy gap within a generation, by 2031. Progress reports have found that this target is not on track, so the actions have reduced inequity only partly. These inequities have historical causes, including dispossession and the ongoing effects of discrimination, which is why actions that address only current service gaps have limited effect. The approach works best when it follows Priority Reform One, which commits governments to shared decision-making with Aboriginal and Torres Strait Islander Peoples. Aboriginal community-controlled health services show what this can achieve, because they understand local needs and provide culturally safe care that many people trust.\n\nFor people with disability, the determinants interact in different ways. Many face barriers to health care, such as clinics that are not physically accessible, limited communication support and the cost of specialist services. They are also more likely to experience unemployment and social isolation, which affect their health status. Actions that address these determinants, such as accessible health services and supports through the National Disability Insurance Scheme, can reduce these inequities. However, the scheme funds supports for daily living and participation rather than health care directly, so its effect on health depends on coordination with the health system.\n\nThe determinants also interact with one another. A person in a remote community who has a disability and a low income faces overlapping barriers, so a single action, such as a new clinic, is unlikely to close the gap alone. Actions that combine housing, transport, employment and health services are more likely to improve the health status of these population groups than actions that address one determinant.\n\nOverall, actions that address the determinants of health can reduce inequities in health for both groups to a moderate extent. The evidence supports this where actions are co-designed with the communities affected, sustained over time and matched to the causes of inequity. Where actions treat only symptoms or run as short-term projects, the reductions are limited and may not last.",
+                        "feedback": "Makes a judgement that the actions reduce inequities only partly, supports it with the determinants, the Closing the Gap evidence and the historical causes, and communicates the reasoning logically.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-2-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Actions that address the determinants of health can reduce inequities in health for Aboriginal and Torres Strait Islander Peoples and people with disability to some extent. Determinants such as income, housing and access to health services interact to produce poorer health for these groups. For Aboriginal and Torres Strait Islander Peoples, the National Agreement on Closing the Gap sets a target to close the life expectancy gap by 2031, and progress reports show the target is not yet on track. For people with disability, barriers such as inaccessible clinics and the cost of specialist care limit access. Actions such as accessible services and community-controlled care can reduce these inequities, but they must be sustained over time to have a lasting effect.",
+                        "feedback": "Describes how actions can reduce inequities for both groups and uses relevant determinants. The response does not weigh the extent of the effect, so it describes rather than judges.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-2-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some actions, such as culturally safe health services, may help reduce inequities in health for Aboriginal and Torres Strait Islander Peoples. Barriers to care also affect people with disability.",
+                        "feedback": "Provides some relevant information about actions and barriers to care, without a judgement or a link to the determinants of health.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -4667,6 +4723,61 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-5-n0-n2",
+                    "question": "Explain the opportunities and challenges that an ageing population presents for Australia's health, and how healthy ageing can help meet them. Provide examples to support your answer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough explanation of the opportunities and challenges that an ageing population presents for Australia's health and of how healthy ageing can help meet them; Provides detailed and relevant examples\n4-7 marks: Explains some opportunities and challenges that an ageing population presents for Australia's health; Provides relevant examples\n1-3 marks: Identifies an opportunity or a challenge that an ageing population presents for Australia's health; May provide an example",
+                    "keywords": [
+                      "ageing population",
+                      "healthy ageing",
+                      "opportunities",
+                      "challenges",
+                      "strategies",
+                      "Australia"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-01",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs an explanation of both opportunities and challenges, each linked to healthy ageing. A list of effects without that link reaches the middle rows only.",
+                      "Credit Australian examples that show how a response works, such as the Support at Home program or a GP chronic condition management plan, and explain what each one does for older people.",
+                      "Strong answers use the World Health Organization definition of healthy ageing as functional ability, not as the absence of disease."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes an ageing population only as a burden on the health system, so no opportunity is explained.",
+                      "Defines healthy ageing as living without disease and does not connect it to any strategy.",
+                      "Names an example, such as the Support at Home program, without explaining how it responds to the challenge."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-5-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "An ageing population presents Australia with both opportunities and challenges for its health. Healthy ageing, which the World Health Organization defines as developing and maintaining the functional ability that enables wellbeing in older age, is the set of strategies that can help Australia meet them.\n\nThe main opportunity is that older Australians who stay healthy can keep contributing to their families and communities. Many volunteer, care for grandchildren or partners, or stay in paid work for longer. As life expectancy rises, more years can be spent in good health if people are supported to stay physically and socially active. Community programs such as falls prevention exercise classes help older people remain independent and reduce the need for hospital care.\n\nThe challenges are more pressing. Older people are more likely to live with chronic conditions such as dementia, arthritis and heart disease, so demand for general practice, hospital care and medicines funded through Medicare and the Pharmaceutical Benefits Scheme grows. Aged care services face workforce shortages, and older people in rural and remote areas often have limited access to services. Social isolation, which is linked to poorer mental and physical health, is also more common among older people who live alone.\n\nHealthy ageing strategies respond to these challenges. The Support at Home program allows older people with complex needs to receive care at home, which keeps them connected to their communities. GP chronic condition management plans help doctors coordinate care for people with chronic conditions. Preventive measures, such as vaccination and screening, keep people well for longer. Together these approaches shift the focus from treating illness to maintaining the functional ability that lets older Australians live well.",
+                        "feedback": "Explains both the opportunities and the challenges, links them to healthy ageing and supports them with specific Australian examples.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-5-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "An ageing population gives Australia some opportunities, because older people who remain healthy can volunteer and care for family members. It also creates challenges. Older people have more chronic conditions, such as dementia and arthritis, so they use more general practice, hospital care and medicines. This puts pressure on Medicare and the Pharmaceutical Benefits Scheme. Healthy ageing strategies, such as the Support at Home program, help older people stay at home and reduce some of this pressure, as care is provided in the community rather than in hospitals.",
+                        "feedback": "Explains one opportunity and one challenge with a relevant example, but the link to healthy ageing is brief and the opportunities are not explored in depth.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-5-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "An ageing population means more older people with chronic conditions, such as dementia, which increases demand on the health system. For example, more people need aged care services.",
+                        "feedback": "Identifies a challenge and gives a brief example, but does not explain an opportunity or how healthy ageing responds.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4787,6 +4898,60 @@
                         "mark": 1,
                         "answer": "Medicare helps people see doctors.",
                         "feedback": "Makes a general statement about Medicare without judging its effectiveness or its equity of access.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-1-n0-n2",
+                    "question": "Evaluate how effectively Australia's healthcare system promotes the health of all Australians, including its role, its equity of access and its future opportunities.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive evaluation of how effectively Australia's healthcare system promotes the health of all Australians, weighing its role, equity of access and future opportunities; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n10-11 marks: Provides a sound evaluation of how effectively Australia's healthcare system promotes the health of all Australians; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s) and term(s)\n8-9 marks: Provides a judgement about the effectiveness of Australia's healthcare system, with some reference to its role or equity of access; May use relevant example(s) and/or concept(s) and/or term(s)\n5-7 marks: Describes the role of the healthcare system and some aspects of equity of access in Australia; May use relevant example(s)\n3-4 marks: Outlines the healthcare system in Australia and its role in promoting health\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "healthcare system",
+                      "effectiveness",
+                      "equity of access",
+                      "future opportunities",
+                      "Australia"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-01",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement that weighs the strengths and limits of the system, not a description of Medicare. The answer should state how effective the system is, for whom, and why.",
+                      "Credit the use of equity of access as a criterion. Strong answers show that universal coverage does not guarantee equal health outcomes.",
+                      "A strong point of analysis is the link between treatment-focused funding and prevention, provided it is supported by a specific example."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes Medicare and the Pharmaceutical Benefits Scheme in turn, and never reaches an evaluation.",
+                      "Claims the system is effective for everyone, without evidence for groups who face barriers to care.",
+                      "Presents future opportunities as certain outcomes instead of conditions that must be met."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-1-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Australia's healthcare system promotes the health of all Australians effectively in several respects, but its results are uneven. The effectiveness of the system is therefore best judged as considerable overall, without fully meeting the needs of every group.\n\nThe system's role is broad. Medicare, through the Medicare Benefits Schedule, subsidises general practice and specialist care, while state and territory governments run most public hospitals and the Pharmaceutical Benefits Scheme subsidises many medicines. Together these arrangements give most Australians access to care when they need it, which supports a relatively high life expectancy compared with other OECD countries. The system is also strong in acute care, such as emergency and surgical treatment, which is the most visible part of its work.\n\nEquity of access is where the system is less effective. Access depends on where a person lives and on their income. People in rural and remote areas may travel long distances to reach specialists, and some people cannot afford out-of-pocket costs, which can deter them from seeking care. Aboriginal and Torres Strait Islander Peoples continue to experience poorer health outcomes than other Australians, and progress reports on Closing the Gap have found the life expectancy target is not on track. These gaps show that universal coverage does not guarantee equal health outcomes.\n\nThe system's emphasis on treatment also limits its role in promoting health. Much of the funding goes to treating illness rather than preventing it, so the system does less than it could to address the determinants of health, such as housing, education and employment. Prevention programs, such as vaccination and screening, show what is possible, but they receive a smaller share of spending.\n\nFuture opportunities could strengthen the system. Digital health services, such as telehealth and My Health Record, can connect people in remote areas to care and share information between providers. Partnerships with Aboriginal community-controlled organisations, following the shared decision-making commitments in the National Agreement on Closing the Gap, could improve trust and access. Shifting funding towards prevention would address causes of illness before they require hospital care.\n\nOverall, the healthcare system in Australia is effective in providing access to care for most Australians, but less effective in ensuring equity and promoting prevention. Its future effectiveness depends on whether it moves from treating illness towards a system that reduces inequities and keeps people well.",
+                        "feedback": "Weighs the system's strengths in access against its limits in equity and prevention, reaches a supported overall judgement, and links future opportunities to conditions that must be met.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-1-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Australia's healthcare system promotes the health of all Australians to some extent. Medicare gives most people access to general practice and hospital care, and the Pharmaceutical Benefits Scheme subsidises medicines. However, access varies by location and income, and people in rural and remote areas can find services harder to reach. Aboriginal and Torres Strait Islander Peoples have poorer health outcomes than other Australians. The system focuses mainly on treating illness, so it does less to promote prevention. Digital health and partnerships with community organisations could improve access in the future, so the system is only partly effective at present.",
+                        "feedback": "Describes the role of the system and some gaps in equity, with a judgement that is brief and not fully supported. The future opportunities are listed rather than evaluated.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-1-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Australia's healthcare system includes Medicare and public hospitals, and it gives people access to care. Access can be harder in rural areas.",
+                        "feedback": "Provides some relevant information about the system, without an evaluation of how effectively it promotes health.",
                         "band": 1
                       }
                     ]
@@ -5489,6 +5654,60 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-6-n0-n3",
+                    "question": "Compare the credibility of two sources of health information that a consumer might use, such as a government health website and an advertisement for a complementary health product. Provide examples to support your answer.",
+                    "verb": "COMPARE",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough comparison of the credibility of two sources of health information, and explains how a critical health consumer judges their accuracy; Provides detailed and relevant examples\n4-7 marks: Compares the credibility of two sources of health information, with some reference to their accuracy; Provides relevant examples\n1-3 marks: Describes one source of health information and a feature that affects its credibility; May provide an example",
+                    "keywords": [
+                      "critical health consumer",
+                      "health information",
+                      "accuracy",
+                      "credibility",
+                      "informed decisions"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-06",
+                      "HM-12-10"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a comparison, not two separate descriptions. Each point about one source should be set against the same point about the other.",
+                      "Credit the link to accuracy: a strong answer shows how a consumer checks authors, evidence, commercial interest and date, rather than stating that one source is better.",
+                      "Responses should name real regulation or checks accurately, such as the Therapeutic Goods Administration and the Australian Register of Therapeutic Goods, and should not claim more than they show."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the government website and the advertisement separately, with no comparison.",
+                      "States that the government website is always right, without explaining how a consumer checks accuracy.",
+                      "Claims that a product is safe because it is listed on a register, which does not show that it works."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-6-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "A government health website and an advertisement for a complementary health product differ greatly in credibility, and a critical health consumer needs to judge the accuracy of each in a different way.\n\nThe government website is generally more credible. Its information is usually based on reviewed evidence, and it identifies its authors, its sources and the date it was last updated. A consumer can check whether the health information matches other reputable sources, such as healthdirect or advice from a general practitioner. Its purpose is to inform the public rather than to sell, so it has no commercial interest in the outcome.\n\nThe advertisement has lower credibility because it is designed to persuade. It may rely on testimonials, present a single study as proof, or claim benefits that have not been independently confirmed. Because the product's maker has a commercial interest, the consumer must ask what evidence supports each claim. The Therapeutic Goods Administration regulates complementary medicines in Australia, so a consumer can check whether a product appears on the Australian Register of Therapeutic Goods before trusting its claims. Listing does not show that a product works for a particular condition, however.\n\nBoth sources need checking for accuracy, and neither should be relied on alone. The key difference is that the website is designed to inform while the advertisement is designed to sell. A critical health consumer who understands that difference is better placed to make informed decisions about which information to trust.",
+                        "feedback": "Compares the two sources on authorship, purpose and evidence, explains how a critical health consumer checks accuracy, and uses real Australian bodies correctly.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-6-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The government website is more credible than the advertisement because it gives information from health authorities and says who wrote it. The advertisement is designed to sell a product, so its claims need checking. A consumer can look up a complementary product on the Australian Register of Therapeutic Goods, which shows it has been reviewed to some degree, and look for evidence behind the claims. Both sources should be compared with a GP or another reputable source before a consumer relies on them, so that the accuracy of each is tested.",
+                        "feedback": "Compares the sources on credibility and names a check, with a relevant example. The explanation of accuracy is brief, and the comparison is stated rather than developed.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-2-6-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A government website is usually more credible than an advertisement, because the advertisement wants to sell a product. A consumer should check the claims for accuracy.",
+                        "feedback": "Identifies a difference between the sources and a general check, but does not compare the two sources in depth.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -6014,6 +6233,61 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "27",
                     "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-3-n0-n3",
+                    "question": "Analyse the challenges and opportunities that digital health provides for health organisations in Australia. Provide examples to support your answer.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a well-informed analysis of the challenges and opportunities that digital health provides for health organisations in Australia; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n8-11 marks: Provides a sound analysis of the challenges and/or opportunities that digital health provides for health organisations; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s) and term(s)\n4-7 marks: Describes challenges and opportunities that digital health provides for health organisations; May use relevant example(s) and/or concept(s) and/or term(s)\n1-3 marks: Identifies a challenge or an opportunity that digital health provides for a health organisation",
+                    "keywords": [
+                      "digital health",
+                      "healthcare system",
+                      "health information",
+                      "challenges",
+                      "opportunities",
+                      "organisations"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-02",
+                      "HM-12-10"
+                    ],
+                    "markerNotes": [
+                      "The top row needs an analysis that separates challenges from opportunities and explains how each affects a health organisation. A list of technologies does not reach that row.",
+                      "Credit specific Australian examples, such as My Health Record or Medicare-funded telehealth, that are used accurately.",
+                      "Strong answers show the balance between opportunities and challenges, and what organisations must do to gain the benefits."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes digital health services, such as My Health Record, without relating them to the challenges or opportunities for organisations.",
+                      "Discusses individual patients only, although the question asks about health organisations.",
+                      "Claims that digital health solves all problems for organisations, with no challenge identified."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-3-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Digital health gives health organisations both opportunities and challenges as it becomes part of the healthcare system. Its effects depend on the size of the organisation, the services it offers and its capacity to manage new technology, so the overall balance is positive but demanding.\n\nThe opportunities are significant. Digital health allows organisations to share health information across the system. My Health Record, for example, gives hospitals and general practices access to a patient's shared summary, which reduces duplicated tests and helps clinicians make decisions. Telehealth, which is funded through the Medicare Benefits Schedule, allows clinics to reach patients in rural and remote areas and to reduce the cost of travel. Electronic prescriptions and online booking systems can also reduce administrative work and free staff to focus on patient care. Organisations that collect de-identified data can use it to plan services and identify where resources are most needed. Digital health also supports continuity of care, because a clinic that can see a patient's records from a hospital stay can plan follow-up without waiting for paperwork to arrive.\n\nThe challenges are equally real. Replacing paper systems with digital systems is expensive, and smaller practices may struggle to pay for software, hardware and training. Systems made by different vendors often cannot share information easily, so the promised connection of health information is only partly achieved. Organisations must also protect patient data from cyber attacks, and comply with the Privacy Act 1988 and the Australian Privacy Principles, including reporting eligible data breaches under the Notifiable Data Breaches scheme. A breach can damage trust in the organisation as well as expose patients. Staff need training to use new tools well, and some patients, particularly older people or those without reliable internet access, may be excluded from digital services.\n\nThe balance between these opportunities and challenges depends on how organisations manage the transition. Those that invest in training, choose systems that work together and maintain strong security are more likely to gain the benefits of digital health. Those that adopt technology without these measures may face higher costs, data risks and reduced access for some patients. For health organisations, digital health is therefore a significant opportunity that requires careful planning, rather than a simple improvement. Organisations that treat digital health as an ongoing commitment, with budgets for maintenance and updates, are better placed to keep the benefits over time.",
+                        "feedback": "Analyses challenges and opportunities for health organisations separately and in balance, uses accurate Australian examples, and explains what organisations must do to gain the benefits.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-3-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Digital health gives health organisations some opportunities and challenges. Opportunities include sharing health information through My Health Record, which can reduce duplicated tests, and telehealth, which can reach patients in rural areas. Electronic prescriptions can reduce administrative work. Challenges include the cost of new systems and training, and the risk of data breaches, which organisations must manage under privacy law. Some systems cannot share information easily, and some patients may not have reliable internet access. Organisations that plan carefully can gain benefits, but the challenges require investment.",
+                        "feedback": "Describes several opportunities and challenges with examples, but the analysis of how they affect organisations is brief.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-3-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Digital health gives organisations some opportunities, such as telehealth, and some challenges, such as cost.",
+                        "feedback": "Provides some relevant information about digital health for organisations, without analysing how it affects them.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -6187,6 +6461,60 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-4-n0-n3",
+                    "question": "Analyse how big data is shaping the health of Australians, including how it is used to manage diseases and how it can reduce healthcare spending. Provide examples to support your answer.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 7,
+                    "markingCriteria": "7 marks: Provides a thorough analysis of how big data is shaping the health of Australians, including its use to manage diseases and to reduce healthcare spending; Provides detailed and relevant examples\n5-6 marks: Analyses how big data is shaping the health of Australians; Provides relevant examples\n3-4 marks: Describes uses of big data in the health of Australians; Provides examples\n1-2 marks: Identifies a use of big data in health; May provide an example",
+                    "keywords": [
+                      "big data",
+                      "health of Australians",
+                      "healthcare spending",
+                      "diseases",
+                      "prevention"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-02",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs analysis of how big data works within the health system, with the effects broken into parts. A list of uses without explanation reaches the middle rows only.",
+                      "Credit examples that name the data source or use accurately, such as national datasets held by the Australian Institute of Health and Welfare.",
+                      "Strong answers note that the benefits of big data depend on data quality and on the protection of personal information."
+                    ],
+                    "commonStudentErrors": [
+                      "Confuses big data with the internet or with a single electronic record, with no reference to large datasets.",
+                      "Claims that big data will cure diseases, which overstates what the evidence shows.",
+                      "Writes about privacy in detail when the question asks about uses of big data."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-4-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Big data is shaping the health of Australians by allowing large health datasets to be analysed for patterns that help manage diseases and plan care. Datasets include hospital records, Medicare and Pharmaceutical Benefits Scheme claims, and national data held by the Australian Institute of Health and Welfare. When these are analysed together, health services can see which conditions are most common, where they occur and which groups are affected.\n\nBig data is used to manage diseases in several ways. Analysis of patient records can identify people at high risk of conditions such as diabetes or heart disease, so general practices can offer early intervention. Analysis of prescribing data can show where medicines are used in ways that could be risky, allowing clinicians to review treatment.\n\nBig data can also help reduce healthcare spending. By identifying which programs produce the best outcomes, governments can direct money towards effective prevention and away from treatments that offer little benefit. Hospitals can use data to plan staffing and beds more accurately, which avoids unnecessary costs. Overall, big data helps shape a more targeted health system, although its benefits depend on data quality and careful use of personal information.",
+                        "feedback": "Analyses the uses of big data for disease management and spending, explains each with a specific example or source, and notes the limits that data quality creates.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-4-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Big data includes hospital records and Medicare claims. It can be analysed to find patterns in disease, such as which groups have higher rates of diabetes, so that health services can plan. It can also help reduce healthcare spending by showing which programs work, so that money goes to effective programs.",
+                        "feedback": "Describes uses of big data with an example, but the analysis of how it reduces spending is brief.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-3-4-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Big data is large sets of health records. It can help doctors find people at risk of disease.",
+                        "feedback": "Identifies a use of big data with a short description, and does not analyse how it works.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -6306,6 +6634,61 @@
                         "answer": "Quality Education can improve health literacy in a community.",
                         "feedback": "Meets the 2-mark row by identifying a relevant link between one goal and the health of a community.",
                         "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-1-n0-n2",
+                    "question": "Explain how the key features of the Sustainable Development Goals (SDGs), including their universal and interconnected nature, apply to SDG 3 Good Health and Wellbeing and SDG 11 Sustainable Cities and Communities. Provide examples to support your answer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how the key features of the Sustainable Development Goals (SDGs) apply to SDG 3 Good Health and Wellbeing and SDG 11 Sustainable Cities and Communities; Provides detailed and relevant examples\n4-7 marks: Explains how the key features of the Sustainable Development Goals (SDGs) apply to SDG 3 and/or SDG 11; Provides relevant examples\n1-3 marks: Identifies a key feature of the Sustainable Development Goals (SDGs) or one of the goals named; May provide an example",
+                    "keywords": [
+                      "Sustainable Development Goals",
+                      "key features",
+                      "SDG 3",
+                      "SDG 11",
+                      "Good Health and Wellbeing",
+                      "Sustainable Cities and Communities"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-03",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the key features explained, such as the universal and interconnected nature of the goals, and applied to the two goals. Naming the goals alone reaches the middle rows only.",
+                      "Credit examples that show a feature at work, such as a council decision that supports physical activity, and that link the example to SDG 3.",
+                      "A strong answer uses the correct name and number of each goal."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists the 17 goals without explaining any key feature.",
+                      "Describes SDG 3 and SDG 11 as separate goals, with no link between them.",
+                      "Says the SDGs apply only to developing countries, which is incorrect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-1-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The Sustainable Development Goals (SDGs) were adopted by United Nations member states in 2015 as part of the 2030 Agenda. Their key features apply directly to Australia's health. They are universal, which means they apply to all countries, including Australia, rather than only to developing nations. They are also interconnected, so progress on one goal depends on progress on others. The SDGs aim to leave no one behind, which links them to SDG 10 Reduced Inequalities.\n\nSDG 3 Good Health and Wellbeing asks that people have healthy lives at all ages. Because the goals are universal, Australia applies SDG 3 through national programs for physical activity, mental health and preventive screening. Its interconnected nature means SDG 3 depends on other goals, such as clean air and safe housing. A community that plans its streets and parks for active travel therefore supports both goals at once.\n\nSDG 11 Sustainable Cities and Communities asks that cities be inclusive, safe and sustainable. It applies to health through the built environment. For example, a council that builds protected cycle paths, parks and public transport routes encourages physical activity and reduces air pollution. These actions improve the health of residents, which in turn supports SDG 3. The interconnected nature of the goals means that transport planning, a city goal, is also a health decision.",
+                        "feedback": "Explains the universal and interconnected features of the SDGs, applies them to SDG 3 and SDG 11, and gives a specific example that links the two goals.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-1-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The SDGs are universal, so they apply to Australia as well as to other countries. They are also interconnected, so a goal such as SDG 3 Good Health and Wellbeing depends on other goals. SDG 11 Sustainable Cities and Communities can improve health through safe places to walk and cycle, which supports physical activity. A council that builds parks and cycle paths is one example of this approach, and it also supports the wellbeing of residents.",
+                        "feedback": "Explains the key features and names both goals, but the application to health is brief and the example is general.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-1-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The SDGs apply to all countries. SDG 3 is about good health and wellbeing, and SDG 11 is about sustainable cities.",
+                        "feedback": "Identifies one feature and names the goals, without explaining how the features apply to health.",
+                        "band": 1
                       }
                     ]
                   }
@@ -6484,6 +6867,61 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "31",
                     "hscSection": "Section III (24 marks). Attempt BOTH Question 31 and Question 32. Allow about 50 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-2-n0-n3",
+                    "question": "Evaluate the strategies a community could use to advocate for and improve its health status, drawing on SDG 3, SDG 4, SDG 10 and SDG 11. In your answer, consider how the community would know whether its strategies are effective.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive evaluation of the strategies a community could use to advocate for and improve its health status, weighing their likely effectiveness; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n10-11 marks: Provides a sound evaluation of the strategies a community could use to improve its health status, with reference to how effectiveness would be judged; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s) and term(s)\n8-9 marks: Provides a judgement about the strategies a community could use, with some reference to SDG 3, SDG 4, SDG 10 or SDG 11; May use relevant example(s) and/or concept(s) and/or term(s)\n5-7 marks: Describes strategies a community could use to improve its health status; May refer to one or more of the SDGs\n3-4 marks: Outlines a strategy a community could use to improve its health status\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "health status",
+                      "strategies",
+                      "community",
+                      "SDG 3",
+                      "SDG 11",
+                      "effective"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-03",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement on the likely effectiveness of the strategies, with the criteria stated. A list of SDGs with a strategy for each reaches the middle rows only.",
+                      "Credit responses that tie strategies to local data, community voice and evaluation with measurable indicators.",
+                      "Strong answers adapt lessons from other communities rather than assuming they transfer unchanged."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists a strategy for each SDG without judging whether any of them would work.",
+                      "Assumes a strategy that worked elsewhere will work in the community, with no adaptation.",
+                      "Claims strategies will be effective without a way of measuring their effects."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-2-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "A community could use strategies drawn from SDG 3, SDG 4, SDG 10 and SDG 11 to advocate for and improve its health status, but their value depends on whether they are chosen for the community's own needs and whether their effects can be measured. Overall, the strategies are likely to be effective when they are co-designed, evidence-based and evaluated, and weak when they are copied from elsewhere without adaptation.\n\nThe first step is to identify the community's major health issues from local data, such as hospital admissions, rates of chronic disease and reports from local health services. Strategies under SDG 3 Good Health and Wellbeing might include programs that promote physical activity and healthy eating, but these are only relevant if the data show these are the main problems. Strategies under SDG 4 Quality Education might improve health literacy, which helps residents understand health information and make informed choices.\n\nSDG 10 Reduced Inequalities asks whether the strategies reach everyone. A program delivered only to people who already attend services may widen the gap for groups who are harder to reach. Community members, particularly those most affected, should have a voice in decisions, which reflects the shared decision-making approach of the National Agreement on Closing the Gap. SDG 11 Sustainable Cities and Communities contributes through safe footpaths, green spaces and public transport, which make healthy choices easier in daily life.\n\nLessons from other communities are useful, but they must be adapted. A strategy that worked in a large city may need changes to suit a small rural town, where distances, transport and workforce supply differ. The community must test whether a strategy is likely to work locally, rather than assuming that success elsewhere will transfer.\n\nAdvocacy is also important. A community can use local data to argue for funding from governments and partners, and it can seek long-term commitments, because short-term projects rarely change health status. This is where judgement of effectiveness matters most. The community should set measurable indicators before the strategy starts, collect baseline data and compare results over time. Only then can it know whether the strategies are effective, rather than assume they are.\n\nOverall, the SDGs can inform strategies that improve a community's health status, and the strategies are most likely to be effective when they respond to local needs, reach all residents and are evaluated against clear measures. Without these features, the same goals can produce programs that look good on paper but change little in practice.",
+                        "feedback": "Judges the likely effectiveness of the strategies against local need, equity and evaluation, adapts lessons from other communities, and explains how effectiveness would be measured.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-2-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "A community could use strategies from SDG 3, SDG 4, SDG 10 and SDG 11 to improve its health status. SDG 3 Good Health and Wellbeing may support programs for physical activity and healthy eating, and SDG 4 can support health literacy. SDG 10 Reduced Inequalities asks that programs reach all residents, including those who are harder to reach. SDG 11 supports safe and green places that encourage physical activity. The community should choose strategies that suit its own health issues and test whether they work, because a strategy that succeeds elsewhere may not suit local needs. Effective strategies usually involve community members in decisions and are funded over time.",
+                        "feedback": "Describes strategies drawn from the SDGs for the community's health status, with some judgement about effectiveness, but the evaluation is brief.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-health-in-an-australian-and-global-context-4-2-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A community could run programs on healthy eating and safe places to walk. These may improve health status if they are effective.",
+                        "feedback": "Provides some relevant information about strategies, without judging whether they would be effective.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -6613,6 +7051,69 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-1-1-n0-n2",
+                    "question": "To what extent does using a pre-exercise questionnaire and undertaking health screening make an exercise program both safe and personalised for a new client? In your answer, assess the contribution of each.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive assessment of the extent to which a pre-exercise questionnaire and health screening make an exercise program safe and personalised for a new client; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n9-11 marks: Provides a sound assessment of how a pre-exercise questionnaire and health screening support a safe and personalised exercise program; Presents a logical response; Communicates ideas using relevant example(s), concept(s) and term(s)\n6-8 marks: Describes how a pre-exercise questionnaire and health screening contribute to safety and personalisation; May use relevant example(s) and/or concepts and/or terms\n3-5 marks: Outlines the purpose of a pre-exercise questionnaire or health screening for a new client\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "pre-exercise questionnaire",
+                      "health screening",
+                      "fitness professional",
+                      "exercise program",
+                      "new client",
+                      "personalised"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row asks for a judgement on the extent, so the answer must state how far each measure contributes, not only what each one is.",
+                      "Strong answers separate the safety contribution from the personalisation contribution and state the limits of each.",
+                      "Credit answers that note the questionnaire relies on self-reporting and that screening is a single snapshot."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the questionnaire and screening without assessing how far they make the program safe or personalised.",
+                      "Claims that screening alone guarantees a safe program, ignoring that it captures one point in time.",
+                      "Suggests the fitness professional should diagnose or treat a condition found in screening, rather than referring the client to a medical practitioner."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-1-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "To a large extent, a pre-exercise questionnaire and health screening together make an exercise program safe for a new client. Their contribution to a personalised program is more limited, because it depends on how the results are used over time.\n\nThe pre-exercise questionnaire is the first step. It collects the client's medical history, current symptoms, medications, exercise habits and goals. Its main value is that it identifies who needs further attention, such as a client with a heart condition, asthma or joint pain. The answers also shape the program directly, because a client's goals and past experience determine the mode, starting intensity and progression. Its limitation is that it relies on self-reporting. A client may not know they have high blood pressure, or may not mention symptoms they regard as minor, so the questionnaire can miss a real risk.\n\nHealth screening addresses that limitation. By measuring resting heart rate, resting blood pressure and body composition, the fitness professional can check the questionnaire responses and detect conditions the client did not report. Screening also provides objective baselines against which later progress can be measured, which is essential for a personalised program. However, screening is a snapshot at one point in time, so it cannot detect every risk, and any abnormal result must be referred to a medical practitioner rather than managed by the fitness professional.\n\nThe two measures work best together. The questionnaire identifies which clients need screening and which precautions are needed, while the screening verifies those responses and provides the figures that guide intensity. Together they make the program safer, because the fitness professional can choose suitable activities, monitor responses, and stop or adjust when a client shows warning signs.\n\nPersonalisation is the weaker contribution. Measures taken at the start describe the client only at that point. A program remains personalised only if the professional reviews the questionnaire and screening results as the client's health, goals and fitness change. Without this review, the initial information becomes outdated and the program becomes generic.\n\nOverall, the questionnaire and screening make an exercise program safe to a large extent, while its personalisation depends on regular reassessment that these two measures alone cannot provide.",
+                        "feedback": "Makes a supported judgement that the two measures make the program safe to a large extent, and distinguishes their more limited contribution to personalisation. The structure is logical and the terms are used accurately.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-1-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "A pre-exercise questionnaire asks a new client about their medical history, symptoms and goals, so the fitness professional can see whether the client needs medical clearance before exercise. Health screening, such as measuring resting blood pressure and heart rate, checks those answers and finds conditions the client may not know about. Together, they make the exercise program safer, because the professional can avoid intensities that are unsafe for the client.\n\nBoth measures also help personalise the program. The information about the client's goals and past activity helps the fitness professional choose activities the client enjoys and can manage. The screening results give baseline figures that can later show whether the program is improving the client's fitness.\n\nHowever, the questionnaire relies on what the client reports, and a client may not mention a condition they do not know about. Screening is also only a snapshot, so both should be reviewed as the client's situation changes.",
+                        "feedback": "Describes both measures and how they support safety and personalisation, but the answer does not state a judgement about the extent, so it sits in the 6-8 row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-1-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A pre-exercise questionnaire asks the client about their health. Health screening checks measures such as blood pressure. Both help the fitness professional make an exercise program safer.",
+                        "feedback": "Outlines the purpose of each measure without assessing how far either one contributes, which places the answer in the 3-5 row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-1-n0-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Health screening checks a client's blood pressure before they exercise.",
+                        "feedback": "Provides one relevant fact about screening without addressing the questionnaire, safety or personalisation, so it sits in the lowest row.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -6728,6 +7229,61 @@
                         "answer": "Fitness testing can set goals for a recreational participant, and elite athletes can use it to track performance.",
                         "feedback": "A benefit is identified for each group, but there is no explanation or limitation, which meets only the 2-mark row.",
                         "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-1-2-n0-n2",
+                    "question": "Explain how fitness testing can improve the health, participation and performance of a recreational participant and of elite athletes. Provide examples to support your answer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how fitness testing improves the health, participation and performance of a recreational participant and of elite athletes; Provides detailed and relevant examples\n4-7 marks: Explains how fitness testing can improve the health, participation or performance of recreational and elite participants; Provides relevant example(s)\n1-3 marks: Describes a fitness test and a benefit it provides; May provide an example",
+                    "keywords": [
+                      "fitness testing",
+                      "recreational participants",
+                      "elite athletes",
+                      "health",
+                      "participation",
+                      "performance"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "Full marks need both groups addressed, with each test linked to health, participation or performance rather than simply named.",
+                      "Strong answers explain how repeating a test shows change over time, so the link to progress is explicit.",
+                      "The elite section should show how results guide training, not only that athletes are tested."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists fitness tests without explaining what each test reveals about health, participation or performance.",
+                      "Treats recreational participants and elite athletes as if they need the same tests and goals.",
+                      "Claims testing always improves performance without explaining the conditions under which it does."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-2-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Fitness testing gives a fitness professional measurable evidence of a client's strengths and weaknesses, and repeating the same fitness testing shows whether the program is working. For a recreational participant, the main benefits are improved health and continued participation. A simple test, such as a 12-minute run or a timed walk, can show whether cardiorespiratory fitness is improving over several months. When the participant sees a measurable gain, such as covering more distance in the same time, motivation tends to rise and the person keeps attending. Testing also gives the participant a clear reference point, so that goals can be set in measurable terms.\n\nFor elite athletes, fitness testing focuses on performance. A coach might measure repeated sprint ability or maximal aerobic capacity to identify the attribute that most limits results in competition. The results then guide the choice of training methods and the intensity of each phase. Frequent testing also helps coaches detect fatigue or early illness, which protects the athlete's health and their availability for selection. A fall in a repeated test can also show that an athlete needs more recovery before the next block of training.\n\nIn both cases, the tests must suit the person. A recreational participant may be discouraged by a test that feels like a competition, whereas elite athletes need tests that reflect the demands of their sport. Testing repeated under the same conditions gives the most reliable comparisons.",
+                        "feedback": "Explains the benefits for a recreational participant and for elite athletes, linking each test to a health, participation or performance outcome. The examples are relevant and the answer stays focused on both groups.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-2-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Fitness testing shows a recreational participant whether their fitness is improving, for example by repeating a timed walk every few weeks. This keeps them motivated to continue exercising, which supports their health and participation. Elite athletes use testing to measure performance, such as sprint times, and to decide what their training should focus on. Testing helps both groups, but the tests for elite athletes are more specific to their sport.",
+                        "feedback": "Explains the benefits for both groups with an example, but the link between testing and participation is brief and the elite section does not explain how results guide training.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-1-2-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Fitness testing lets a recreational participant track their progress. Elite athletes also use fitness tests to measure their performance.",
+                        "feedback": "Describes a benefit for each group without explaining how testing achieves it, so the answer sits in the lowest row.",
+                        "band": 1
                       }
                     ]
                   }
@@ -7032,6 +7588,70 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-2-1-n0-n3",
+                    "question": "To what extent should the energy demands of a sport determine its training methods? In your answer, evaluate the relevance of aerobic and anaerobic training methods for an individual sport and a group sport.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive evaluation of the extent to which energy demands should determine training methods, with a supported judgement for an individual sport and a group sport; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n10-11 marks: Provides a sound evaluation of how energy demands should influence training methods for an individual sport and a group sport; Presents a logical response; Communicates ideas using relevant example(s), concept(s) and term(s)\n8-9 marks: Analyses the relevance of aerobic and anaerobic training methods for an individual sport and a group sport; May reach a judgement about the role of energy demands\n5-7 marks: Describes aerobic and anaerobic training methods and the sports they suit; May use relevant example(s) and/or concepts and/or terms\n3-4 marks: Outlines the types of training methods used for different sports\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "types of training",
+                      "training methods",
+                      "energy demands",
+                      "aerobic training",
+                      "anaerobic training",
+                      "individual sport",
+                      "group sport"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement about the extent to which energy demands should determine training methods, so a verdict must be reached.",
+                      "Strong answers test the judgement against both an individual and a group sport, showing where it holds and where it does not.",
+                      "Credit answers that identify factors beyond energy demands, such as position, skill and tactics, as limits on the judgement."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists the aerobic and anaerobic methods without evaluating which suits each sport.",
+                      "Treats the energy demands of a group sport as uniform, ignoring that players in different positions differ.",
+                      "States that anaerobic training is always better for group sports, without considering the role of the aerobic base in recovery."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-1-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "To a considerable extent, the energy demands of a sport should guide its training methods, but they cannot be the only determinant. Their influence is strongest when a sport's demands are consistent, and weaker when players must switch between effort types and skills during a changing contest.\n\nThe types of training each have a different role. Aerobic training methods, including continuous, fartlek and aerobic interval training, develop the cardiovascular and respiratory capacity that sustains effort over long periods. For an individual sport such as distance running, their relevance is clear, because the race is dominated by sustained aerobic effort, and continuous or fartlek training mirror that demand. For a group sport such as rugby league, aerobic capacity has a different role. Players repeat high-intensity efforts, and an aerobic base helps them recover between sprints and maintain their work rate late in a match.\n\nAnaerobic training methods, including sprint interval training, plyometric and resistance training, prepare the body for short, maximal efforts that rely on stored energy. A 100 m sprinter, an individual athlete, has demands that closely match sprint interval training. In a group sport such as netball, jumping, landing and sudden changes of direction are central, so plyometric and resistance training are highly relevant, although the aerobic base still supports recovery between bursts.\n\nThe evaluation shows that energy demands are a good starting point but an incomplete guide. Two players in the same group sport may have very different demands, because a rugby league forward and a back cover different distances at different intensities. A winger, for example, may need more sprint work than a prop. The skill and tactical components of a group sport, developed through drills and modified games, also shape how energy systems are used, so energy demands alone cannot decide the training methods.\n\nThe judgement also depends on training age. A novice may improve quickly with any well-structured method, so energy demands matter most once an athlete has a sound base and must meet the specific demands of competition.\n\nOn balance, energy demands should determine the core emphasis of a training program to a considerable extent, but the athlete's position, the phase of the season and their injury history should adjust that balance.",
+                        "feedback": "Evaluates the extent to which energy demands determine training methods, weighs both training types for an individual and a group sport, and reaches a supported judgement. Terms and examples are used throughout.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-1-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Energy demands are an important guide to training methods. Aerobic training methods, such as continuous and fartlek training, develop the endurance needed in an individual sport like distance running. Anaerobic training methods, such as sprint interval training and plyometric training, develop the short, maximal efforts needed in sports like sprinting and netball. In a group sport, both systems are used, so the program usually includes aerobic and anaerobic methods. Energy demands help decide the methods, but skills and tactics also matter in a group sport.",
+                        "feedback": "Describes the aerobic and anaerobic methods and the sports they suit, but does not reach a judgement about the extent to which energy demands should determine the methods.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-1-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Aerobic training, such as continuous training, suits endurance sports. Anaerobic training, such as sprint interval training, suits sports with short bursts of effort.",
+                        "feedback": "Outlines one method and one sport for each training type without describing or evaluating their relevance.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-1-n0-n3-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Aerobic and anaerobic training suit different sports.",
+                        "feedback": "Provides some relevant information about training types, without evaluating how far energy demands should determine the methods.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -7267,6 +7887,61 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-2-3-n0-n2",
+                    "question": "Analyse how the principle of reversibility affects the physiological adaptations that improve performance, such as stroke volume and cardiac output, for an athlete who stops aerobic training for several weeks. Provide examples to support your answer.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a detailed analysis of how reversibility affects the physiological adaptations that link training to improved performance; Provides detailed and relevant examples\n5-7 marks: Analyses how reversibility affects a physiological adaptation and the performance it supports; Provides relevant example(s)\n3-4 marks: Describes a physiological adaptation and its effect on performance, with limited reference to reversibility; May provide an example\n1-2 marks: Provides some relevant information about physiological adaptations",
+                    "keywords": [
+                      "principles of training",
+                      "reversibility",
+                      "physiological adaptations",
+                      "stroke volume",
+                      "cardiac output",
+                      "improved performance"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "A strong answer links each step in the chain: reversibility, stroke volume, cardiac output and performance.",
+                      "The example should show a consequence of reversibility, such as a higher heart rate at the same pace, rather than only describing the athlete.",
+                      "Credit answers that show adaptations decline over weeks and must be maintained by continued training."
+                    ],
+                    "commonStudentErrors": [
+                      "Defines reversibility as injury or illness, rather than as the loss of training adaptations when training stops.",
+                      "Describes stroke volume without linking it to cardiac output or to performance.",
+                      "Says fitness is lost within a day, which ignores that adaptations decline over weeks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-3-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Reversibility is one of the principles of training, and it means that the physiological adaptations produced by training are lost when training stops or is reduced. For an athlete who stops aerobic training for several weeks, the effects are most visible in the cardiovascular system, which underpins improved performance in endurance events.\n\nAerobic training increases stroke volume, the volume of blood the heart pumps with each beat. Because cardiac output equals heart rate multiplied by stroke volume, a larger stroke volume raises the cardiac output an athlete can reach during maximal exercise. When training stops, the heart's ability to fill and pump blood declines, so stroke volume and maximal cardiac output fall. Less oxygen reaches the working muscles each minute, and aerobic capacity drops.\n\nFor example, a distance runner who takes a six-week break may find that the same pace now produces a higher heart rate and feels much harder. The physiological adaptations that produced the earlier improved performance have partly reversed. The runner must rebuild gradually, using progressive overload, so that stroke volume and cardiac output return to earlier levels.\n\nThe analysis shows that these adaptations are not permanent. Reversibility means that performance gains depend on continuing training, and that a break in training can erase weeks of gains.",
+                        "feedback": "Analyses how reversibility links the fall in stroke volume and cardiac output to lower aerobic performance, with a relevant example. Each link in the chain is explained, which meets the top row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-3-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Reversibility means that when training stops, the adaptations produced by training decline. Aerobic training increases stroke volume and cardiac output, so when an athlete stops training, the heart pumps less blood with each beat and endurance falls. This reduces performance, because less oxygen reaches the working muscles. An athlete who stops training for several weeks has to rebuild their fitness when they return.",
+                        "feedback": "Analyses the reversal of stroke volume and its effect on performance, but no example is given and the link to improved performance is brief.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-2-3-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Reversibility means that fitness falls when an athlete stops training. Stroke volume may also fall, which reduces performance.",
+                        "feedback": "Identifies that fitness falls and names stroke volume, but does not explain cardiac output or how the change affects performance.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -7387,6 +8062,61 @@
                         "mark": 2,
                         "answer": "The tennis player needs individual skill practice, and the netball team needs team tactics.",
                         "feedback": "One difference is identified in general terms, with no comparison of the two designs.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-3-1-n0-n2",
+                    "question": "Explain how the aim of a training session, and the athlete reflection and coach evaluation that follow it, should shape the session design for an individual sport and for a group sport. Provide examples to support your answer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how the aim of the session, athlete reflection and coach evaluation shape session design for an individual sport and a group sport; Provides detailed and relevant examples\n4-7 marks: Explains how the aim of the session and either athlete reflection or coach evaluation shape session design; Provides relevant example(s)\n1-3 marks: Describes an aspect of a training session, such as its aim or warm-up; May provide an example",
+                    "keywords": [
+                      "aim of the session",
+                      "athlete reflection",
+                      "coach evaluation",
+                      "training session",
+                      "individual sport",
+                      "group sport"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "Strong answers tie the aim of the session to specific design choices, such as intensity, drills or conditioning.",
+                      "The reflection and evaluation should be shown to change the next session, not only to occur after it.",
+                      "Examples should differ between the individual and the group sport, showing how the design differs."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the parts of a session, such as the warm-up or cool-down, without explaining how the aim shapes them.",
+                      "Mentions reflection and evaluation in general terms, without explaining what the coach does with the information.",
+                      "Uses the same session design for both sports, which misses the point of the question."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-1-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The aim of the session is the starting point for its design, because every other element should serve it. If the aim is to improve the first step out of the blocks for an individual sprinter, the session needs short, maximal efforts with full recovery, and its warm-up should prepare the muscles for fast contraction. If the aim of the session is to improve defensive connection in a netball team, the design changes. Drills and small-sided games place athletes in realistic match situations, so skill instruction, conditioning and strategies are developed together.\n\nThe athlete reflection and coach evaluation that follow then shape the next session. In an individual sport, an athlete can record how the session felt, which technical element was hardest, and whether the aim was met. The coach evaluation combines that information with observation to decide whether to repeat the aim, increase the conditioning or change the tactics. In a group sport, the evaluation must also consider how the whole squad responded and which players need more support, so the next training session can be adjusted for individuals within the team.\n\nBecause the aim, reflection and evaluation form a cycle, each training session builds on the last. A session designed without reference to these results may repeat the same plan even when the athletes have not achieved the aim.",
+                        "feedback": "Explains how the aim of the session shapes design for both sports, and how reflection and evaluation feed into the next session. The examples are specific and linked to design choices.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-1-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The aim of the session determines the drills, the intensity and the conditioning used. An individual sport session, such as a swimmer's stroke work, has a different structure from a group sport session, such as a basketball passing drill. After the session, athlete reflection and coach evaluation show whether the aim was achieved, and this information helps the coach plan the next training session. Both individual and group athletes benefit from this feedback.",
+                        "feedback": "Explains the link between aim and design and the role of feedback, but the examples are general and the effect of the evaluation on the next session is brief.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-1-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The aim of the session affects what the coach plans. Athlete reflection and coach evaluation show how well the session went.",
+                        "feedback": "Describes the aim and the feedback in general terms, without explaining how either one shapes session design for either sport.",
                         "band": 1
                       }
                     ]
@@ -7682,6 +8412,69 @@
                         "answer": "The coach could use self-talk to help the squad with anxiety.",
                         "feedback": "A strategy is identified for the squad with a link to anxiety, but it is not investigated or linked to the tennis player.",
                         "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-3-3-n0-n2",
+                    "question": "Analyse how psychological strategies that optimise arousal and manage stress and anxiety can improve participation and performance in an individual sport and in a group sport. Provide examples to support your answer.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a well-informed and supported analysis of how psychological strategies that optimise arousal and manage stress and anxiety improve participation and performance in an individual sport and a group sport; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n8-11 marks: Provides a sound analysis of how psychological strategies improve participation and performance in an individual sport and a group sport; Presents a logical response; Communicates ideas using relevant example(s), concept(s) and term(s)\n4-7 marks: Describes psychological strategies for arousal, stress and anxiety in an individual sport or a group sport; May use relevant example(s) and/or concepts and/or terms\n1-3 marks: Outlines a psychological strategy used by athletes to manage stress or anxiety",
+                    "keywords": [
+                      "psychological strategies",
+                      "optimising arousal",
+                      "stress and anxiety",
+                      "participation and performance",
+                      "individual sport",
+                      "group sport"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row asks for analysis of both sports, so an answer must address an individual and a group sport, not just one of them.",
+                      "Strong answers show that the route by which strategies help differs: directly for the individual, and through shared routines and cohesion for the team.",
+                      "Credit answers that note some anxiety can be helpful, so the aim is optimal rather than minimal arousal."
+                    ],
+                    "commonStudentErrors": [
+                      "Defines arousal and anxiety without linking the strategies to participation or performance.",
+                      "Claims that psychological strategies always improve performance, without acknowledging their limits.",
+                      "Treats all anxiety as harmful, which ignores that moderate arousal can support performance."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-3-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Psychological strategies improve participation and performance to a substantial extent in both individual and group sports, but the mechanism differs. Strategies are most effective when they match the arousal demands and the stress demands of the sport.\n\nArousal is the level of physiological and psychological activation. Performance is best when arousal is optimal for the task, which is lower for fine skills such as a tennis serve and higher for explosive efforts such as a rugby league tackle. Strategies such as controlled breathing, relaxation and imagery can lower arousal when it is too high, while a pre-performance routine or motivational self-talk can raise it when it is too low. By optimising arousal, athletes make more consistent decisions and execute skills more accurately under pressure.\n\nIn an individual sport, the effect is largely on a single athlete. A tennis player facing a difficult match can use a pre-serve routine and positive self-talk to manage stress and anxiety and focus on each point. Because the athlete controls the strategy alone, the benefits lie in their own decision-making and consistency. Participation also benefits, since an athlete who manages stress and anxiety is more likely to keep competing rather than withdraw.\n\nIn a group sport, the strategies must work across the team. A netball squad may share a pre-match routine and agreed cues so that arousal is aligned, and the coach can use group goals to reduce pressure on any individual. Different positions need different arousal levels, so strategies should be adjusted for each player. Team cohesion, which lowers anxiety through shared support, also influences participation, because players who feel valued are more likely to stay in the squad.\n\nThe analysis suggests that strategies improve performance by different routes. In an individual sport they act directly on the athlete's own control; in a group sport they work through shared routines and cohesion. Their limits are that they cannot replace skill or fitness, and that some anxiety can be beneficial. An athlete who feels anxious may be energised, so the aim is optimal arousal rather than minimal arousal.\n\nOverall, psychological strategies improve participation and performance in both types of sport, but their effect depends on fit: strategies that suit the arousal demands and social structure of each sport produce the greatest gains.",
+                        "feedback": "Analyses how the strategies optimise arousal and manage anxiety in both sport types, linking each one to participation or performance with examples. The judgement about the different routes is supported.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-3-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Psychological strategies can optimise arousal and manage stress and anxiety. Arousal should be at a level suited to the sport, so athletes may use breathing and relaxation to lower it, or self-talk to raise it. A tennis player can use a pre-serve routine to manage anxiety during a match. A netball team can use shared routines and group goals to manage stress across the squad. These strategies can improve participation, because athletes who feel less anxious may keep competing, and performance, because athletes make better decisions. Individual and group sports differ in that a team has to align its arousal, while an individual does not.",
+                        "feedback": "Describes the strategies and their effects in both sports, but the analysis of how the routes differ is brief, so it sits in the 4-7 row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-3-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Athletes can use breathing and self-talk to manage stress and anxiety. These strategies may help an athlete perform better in both individual and group sports.",
+                        "feedback": "Outlines two strategies without explaining how they optimise arousal or affect participation or performance in either sport.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-3-3-n0-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Breathing exercises can help athletes manage stress.",
+                        "feedback": "Provides some relevant information about one strategy, without linking it to arousal, participation or performance in either sport.",
+                        "band": 1
                       }
                     ]
                   }
@@ -8095,6 +8888,70 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-4-2-n0-n2",
+                    "question": "Justify the role of sleep, nutrition and hydration routines in reducing fatigue and preventing injury for athletes from different sports. Provide examples to support your answer.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive justification of the role of sleep, nutrition and hydration routines in reducing fatigue and preventing injury for athletes from different sports; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n9-11 marks: Provides a sound justification of how sleep, nutrition and hydration routines reduce fatigue and prevent injury; Presents a logical response; Communicates ideas using relevant example(s), concept(s) and term(s)\n6-8 marks: Describes how sleep, nutrition and hydration routines can reduce fatigue and influence injury prevention; May use relevant example(s) and/or concepts and/or terms\n3-5 marks: Outlines a sleep, nutrition or hydration routine and its effect on fatigue\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "sleep",
+                      "nutrition",
+                      "hydration",
+                      "fatigue",
+                      "injury prevention",
+                      "routines",
+                      "monitoring"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row requires a justified position on the role of the routines, so an overall judgement should be stated.",
+                      "Strong answers link each routine to fatigue and then to injury, rather than to general health alone.",
+                      "Credit answers that show how monitoring lets routines respond to changes in an athlete's condition."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists sleep, nutrition and hydration advice without linking any of it to fatigue or injury prevention.",
+                      "Claims routines prevent all injuries, ignoring factors such as training load and technique.",
+                      "Gives the same routine for every athlete, without linking it to the demands of different sports."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-2-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "To a large extent, sleep, nutrition and hydration routines reduce fatigue and therefore lower the risk of injury for athletes in most sports. Their value depends on how consistently they are planned and monitored.\n\nFatigue is a main link to injury. When athletes are tired, their coordination, decision-making and control of technique decline, so movements such as landing a jump or changing direction become less controlled. Routines in the three areas address this directly. Sleep allows the body to repair tissue and consolidate motor skills learnt in training, and a regular sleep pattern makes this recovery more reliable than irregular rest. Nutrition provides the energy and protein needed to restore glycogen and tissue after training, and planned meals make it less likely that an athlete trains on depleted stores. Hydration replaces the fluid lost in sweat; even moderate dehydration can reduce concentration and increase the risk of heat-related illness, especially in endurance events.\n\nRoutines matter because they reduce reliance on memory and motivation. A netball player who eats a planned meal after a late weekend match and sleeps at a consistent time is more likely to recover than one who relies on how they feel. Planning ties these routines to the training calendar, so that a heavy session is followed by the right fluid and food.\n\nMonitoring makes routines responsive. Coaches and physiotherapists can track sleep quality, changes in body weight across a session as an estimate of sweat loss, and simple fatigue ratings. Where results show that a player is consistently tired, the routine can be adjusted before an injury occurs. A marathon runner, for example, can use body weight before and after long runs to plan fluid intake for the next run in hot conditions.\n\nThe justification is strongest for athletes whose sports involve high loads and frequent matches, such as rugby league or netball, because the routines help manage cumulative fatigue. However, routines cannot guarantee injury prevention. Training load, technique, prior injury and the playing surface also contribute, so routines are necessary but not sufficient on their own.\n\nOverall, sleep, nutrition and hydration routines are justified as a way to reduce fatigue and support injury prevention for athletes from different sports, provided they are planned and monitored rather than applied as a fixed set of rules.",
+                        "feedback": "Justifies the role of the three routines in reducing fatigue and preventing injury, with support from monitoring and examples across two sports, and reaches an overall position. The limits of the routines are weighed.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-2-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Sleep, nutrition and hydration routines can reduce fatigue. Sleep helps the body repair and recover after training, and a regular routine helps athletes sleep well. Nutrition provides the energy and protein needed after training, and planned meals make recovery easier. Hydration replaces the fluid lost in sweat, which helps athletes avoid the fatigue caused by dehydration. Fatigue can lead to injury because athletes move with less control when they are tired. Routines also support injury prevention for athletes in different sports, such as a netball player and a marathon runner, because each needs to recover in a way that suits the length and intensity of the sport. Monitoring these routines helps coaches see whether they are working.",
+                        "feedback": "Describes how each routine reduces fatigue and links fatigue to injury, but does not justify an overall position or weigh the limits of the routines.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-2-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Routines such as a regular sleep pattern and drinking fluid after training help athletes reduce fatigue and avoid injury.",
+                        "feedback": "Outlines routines and a general link to fatigue, without justifying why they reduce injury for athletes from different sports.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-2-n0-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Athletes should sleep well and drink water.",
+                        "feedback": "Provides some relevant information about routines, without linking them to fatigue, injury or different sports.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8268,6 +9125,61 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-4-3-n0-n3",
+                    "question": "Explain how protein and micronutrients, such as iron, support the performance and recovery of athletes from different sports, and why a balanced diet should come before any supplement. Provide examples to support your answer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how protein and micronutrients support the performance and recovery of athletes from different sports, and why a balanced diet comes before supplements; Provides detailed and relevant examples\n4-7 marks: Explains how protein or micronutrients support the performance or recovery of athletes; Provides relevant example(s)\n1-3 marks: Describes a nutrient and a role it plays for athletes; May provide an example",
+                    "keywords": [
+                      "micronutrients",
+                      "protein",
+                      "supplements",
+                      "balanced diet",
+                      "performance",
+                      "recovery"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-06",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "Strong answers explain the role of each nutrient for the sport named, rather than listing nutrients.",
+                      "The answer should give a reason why a balanced diet comes before supplements, such as a point about contamination or unknown content.",
+                      "Credit answers that name a qualified adviser, such as a sports dietitian, as the source of advice."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists protein and iron as foods without explaining their role in performance or recovery.",
+                      "Claims supplements are always unnecessary, without weighing the reasons an athlete may use them.",
+                      "Says iron is a source of energy, confusing a micronutrient with a macronutrient."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-3-n0-n3-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Protein and micronutrients support performance and recovery in different ways, so both matter for athletes from different sports. Protein provides the amino acids that repair and build muscle tissue damaged by training, and spreading protein across the day is generally recommended to support that repair. A netball player who performs repeated sprints and jumps needs protein after training to support recovery, while a rugby league player who undergoes repeated collisions needs it to repair tissue across a season. Micronutrients, such as iron, have a different role. Iron is part of haemoglobin, which carries oxygen in the blood, so low iron can reduce aerobic capacity and limit performance in endurance efforts. Endurance athletes who train heavily may have higher iron needs, so their intake is worth checking.\n\nMost athletes can obtain these nutrients from food. Lean meat, eggs, dairy, legumes and other iron-rich foods supply most of what is needed, and a varied diet supplies other micronutrients too. For this reason, a balanced diet should come before any supplement. Supplements may seem an easy way to improve performance, but some products have been found to contain substances not listed on the label, which is a serious risk for athletes who are tested for banned substances. Before using a supplement, an athlete should review their diet and seek advice from a qualified sports dietitian or medical practitioner.",
+                        "feedback": "Explains how protein and micronutrients support performance and recovery in different sports, and gives reasons why a balanced diet comes first. The supplement point is linked to contamination risk, which strengthens the answer.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-3-n0-n3-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Protein helps athletes recover because it provides amino acids for repairing muscle after training. Micronutrients such as iron are also important, because iron helps carry oxygen in the blood, which supports performance in endurance sports. Athletes can get most of these nutrients from a varied diet, so a balanced diet should be considered before supplements.",
+                        "feedback": "Explains the roles of protein and iron with brief reference to diet, but the examples are general and the reasons for preferring a balanced diet are not developed.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-4-3-n0-n3-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Protein helps muscles recover after training. Iron is a micronutrient that athletes need.",
+                        "feedback": "Describes one role for protein and names iron without explaining its role, so the answer sits in the lowest row.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -8561,6 +9473,70 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-5-2-n0-n2",
+                    "question": "To what extent can recovery strategies, rather than training load alone, determine whether an athlete can sustain movement and performance across a long season? In your answer, assess the role of physiological and psychological recovery strategies.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "markingCriteria": "12 marks: Provides a comprehensive assessment of the extent to which recovery strategies determine sustained movement and performance, weighing the training load; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n9-11 marks: Provides a sound assessment of how physiological and psychological recovery strategies support sustained movement and performance; Presents a logical response; Communicates ideas using relevant example(s), concept(s) and term(s)\n6-8 marks: Describes physiological and psychological recovery strategies and how they support sustained movement; May use relevant example(s) and/or concepts and/or terms\n3-5 marks: Outlines a recovery strategy and its purpose for an athlete\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "recovery strategies",
+                      "sustained movement",
+                      "performance",
+                      "cool-down",
+                      "hydrotherapy",
+                      "relaxation",
+                      "training load"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row asks for an assessment of the extent to which recovery strategies determine performance, so the weight given to training load matters.",
+                      "Strong answers name both physiological and psychological strategies and show how each supports sustained movement.",
+                      "Credit answers that note the evidence for hydrotherapy is mixed and do not overstate its effect."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists recovery strategies without judging how far they sustain performance across a season.",
+                      "Claims hydrotherapy definitely improves performance, without acknowledging mixed evidence.",
+                      "Treats recovery strategies as a substitute for an appropriate training load."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-2-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "To a large extent, recovery strategies determine whether an athlete can sustain movement and performance, but only when the training load is planned so that recovery can keep pace with it. Recovery strategies can modify the effects of load; they cannot offset an excessive training load.\n\nTraining load is the primary driver. Each session creates fatigue and microdamage, and the body adapts during the recovery that follows. When an athlete trains hard for many weeks with little recovery, fatigue accumulates, technique deteriorates and the risk of injury rises. Recovery must therefore be planned as part of the training load, not treated as an afterthought.\n\nPhysiological strategies reduce the immediate effects of load. A cool-down of light activity after a session gradually lowers heart rate and body temperature and helps the athlete move out of intense effort. Physiological strategies are most useful when they become routine, because a cool-down after every session is easier to sustain across a season than hydrotherapy used only after a heavy week. Hydrotherapy, such as cold-water immersion or a warm spa, may ease muscle soreness and help athletes feel ready for the next session. The evidence for hydrotherapy is mixed. Some studies find reduced soreness, but benefits for performance are less consistent, so its role should be judged alongside other factors.\n\nPsychological strategies support recovery indirectly. Relaxation techniques, such as controlled breathing and progressive muscle relaxation, reduce stress and help athletes sleep, and sleep is central to physical repair. An athlete who feels mentally fatigued may also lose motivation, which affects performance across a long season.\n\nAcross a season, the role of recovery strategies depends on the sport. A netball player who plays on weekends and trains midweek may rely on a cool-down after every match, hydrotherapy after the heaviest week and relaxation before travel. Such a plan allows the training load to be sustained, and consistency matters more than any single strategy. An athlete who uses the same strategies without planning may still fatigue if the load is excessive.\n\nOverall, recovery strategies determine sustained movement and performance to a large extent when they are matched to the training load. Training load remains the stronger factor, so recovery strategies are most effective as part of a planned program rather than a substitute for an appropriate load.",
+                        "feedback": "Assesses the extent to which recovery strategies determine sustained performance, weighs them against training load, and reaches a supported judgement. Physiological and psychological strategies are both developed with examples.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-2-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Physiological and psychological recovery strategies help athletes sustain movement and performance across a season. Physiological strategies include a cool-down after training, which helps heart rate return to normal, and hydrotherapy, which can reduce muscle soreness. Psychological strategies, such as relaxation, reduce stress and support sleep. Together, these strategies help the athlete recover between sessions so they can train consistently. However, training load also affects whether the athlete can sustain performance, because a heavy load with little recovery causes fatigue. Recovery strategies therefore work best when the training load is planned, so they support rather than replace a sensible load.",
+                        "feedback": "Describes physiological and psychological strategies and how they help recovery, but does not weigh the training load or reach a judgement about the extent.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-2-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A cool-down after training helps an athlete recover, and relaxation can reduce stress across a season.",
+                        "feedback": "Outlines two strategies with a general purpose, without assessing their role in sustaining performance across a season.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-2-n0-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Athletes can use relaxation to recover.",
+                        "feedback": "Provides some relevant information about recovery, without assessing its role across a season.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8784,6 +9760,62 @@
                         "mark": 2,
                         "answer": "The physiotherapist would assess the ankle, and then the player would do exercises.",
                         "feedback": "Identifies some procedures with minimal explanation of the stages or the return-to-play decision.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-hms-12-training-for-improved-performance-5-4-n0-n2",
+                    "question": "Explain how progressive mobilisation, graduated exercise and the use of heat and cold can rehabilitate a soft tissue overuse injury, such as tendinopathy in a distance runner, before the athlete returns to play. Provide examples to support your answer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how progressive mobilisation, graduated exercise and heat and cold rehabilitate a soft tissue overuse injury before return to play; Provides detailed and relevant examples\n4-7 marks: Explains how rehabilitation procedures help a soft tissue overuse injury heal before return to play; Provides relevant example(s)\n1-3 marks: Describes a rehabilitation procedure used for an injury; May provide an example",
+                    "keywords": [
+                      "rehabilitation",
+                      "progressive mobilisation",
+                      "graduated exercise",
+                      "heat and cold",
+                      "soft tissue",
+                      "overuse injury",
+                      "return to play"
+                    ],
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "Strong answers explain how each procedure works on the injured tissue and the order in which it is used.",
+                      "The example should show progression from early procedures to the return-to-play decision.",
+                      "Credit answers that show graduated exercise begins only once the tissue is pain-free at each stage."
+                    ],
+                    "commonStudentErrors": [
+                      "Names heat and cold as treatments without explaining when each is used or what it does.",
+                      "Describes graduated exercise as rest, which confuses it with a period without load.",
+                      "Places return to play before rehabilitation is complete, ignoring that the decision follows the progression."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-4-n0-n2-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Rehabilitation of a soft tissue overuse injury, such as tendinopathy in a distance runner, is progressive. The aim is to restore the tissue's capacity to tolerate load so that the athlete can return to play without re-injury.\n\nProgressive mobilisation begins the process by moving the affected joint and tendon gently within a pain-free range. This limits stiffness and maintains the tissue's mobility, so that later loading is not restricted. For the runner, this might mean gentle ankle movements before any strengthening begins.\n\nGraduated exercise then increases the load in stages. The runner might begin with isometric holds, which load the tendon without changing its length, then move to controlled strengthening and finally to running-specific exercises. Each stage begins only when the previous one is pain-free, so that the tissue adapts to the increasing demand rather than being overloaded again.\n\nThe use of heat and cold supports these stages. Cold can ease pain and swelling in the early phase, while heat may reduce stiffness before a session. Used alongside exercise, these methods help the athlete tolerate the load that training requires.\n\nThe athlete returns to play when they can complete running and sport-specific movements without pain, and the physiotherapist and coach agree that the load is tolerated. For example, a runner who completes a graduated run-walk program without symptoms can begin a gradual return to full training distance.",
+                        "feedback": "Explains how each rehabilitation procedure contributes to tissue healing and load tolerance, with an example that links the stages to return to play. Terms are used accurately.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-4-n0-n2-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Progressive mobilisation helps the injured tendon regain movement and reduces stiffness. Graduated exercise then increases the load in stages, so the tendon can tolerate more force before the athlete returns to running. Heat and cold can also be used, with cold reducing pain and swelling in the early stage. When the athlete can run without pain, they can return to play.",
+                        "feedback": "Explains the purpose of each procedure and the return to play, but the link between graduated exercise and load tolerance is brief and no example is given.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-hms-12-training-for-improved-performance-5-4-n0-n2-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Heat and cold are used in rehabilitation to reduce pain. Graduated exercise is then used to strengthen the injured tissue.",
+                        "feedback": "Describes two procedures in general terms without explaining how they help a soft tissue overuse injury or prepare the athlete to return to play.",
                         "band": 1
                       }
                     ]

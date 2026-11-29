@@ -180,7 +180,8 @@ import {
 // 2.78.0: 2026 HSC papers: Biology (15, with 4 printed figures), Modern History (45).
 // 2.79.0: 2026 HSC papers: Physics (19, with 4 printed figures), Chemistry (15, with 8 printed figures).
 // 2.80.0: 13 calculation-only 2026 Physics and Chemistry questions removed (science stays written only).
-export const DATA_VERSION = '2.80.0';
+// 2.81.0: Health and Movement Science gains 18 extended-response questions (7, 8 and 12 marks) in the style of its first HSC paper.
+export const DATA_VERSION = '2.81.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
