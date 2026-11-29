@@ -1,0 +1,794 @@
+{
+  "year": 2026,
+  "course": "Legal Studies",
+  "papers": [
+    "2026-hsc-legal-studies.pdf",
+    "2026-hsc-legal-studies-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "21",
+      "section": "II",
+      "sectionHeading": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–23. Allow about 1 hour for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how the United Nations promotes human rights.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how the United Nations promotes human rights"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how the United Nations promotes human rights"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The United Nations was established in 1945 following the end of World War II. It promotes human rights through the creation of international documents such as the Universal Declaration of Human Rights (UDHR) 1948 which set out fundamental human rights. Another way in which the United Nations promotes human rights is through establishing specialised agencies such as the United Nations Children’s Fund (UNICEF) which provides medical aid to children worldwide.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22",
+      "section": "II",
+      "sectionHeading": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–23. Allow about 1 hour for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how the division of powers outlined in the Australian Constitution protects human rights. Include examples in your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of how the division of powers outlined in the Australian Constitution protects human rights ; Integrates relevant examples"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation of how the division of powers outlined in the Australian Constitution protects human rights ; Refers to relevant examples"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how the division of powers outlined in the Australian Constitution protects human rights ; Refers to an example"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about how the division of powers protects human rights"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about human rights"
+        }
+      ],
+      "sampleAnswer": "The division of powers outlined in the Australian Constitution allocates law making powers between Federal or State/Territory parliaments. This results in different rights being protected by different levels of parliament through legislation. For example, the Federal Parliament has exclusive responsibility for immigration by way of s51xxvii of the Australian Constitution. It has achieved this by enacting the Migration Act 1958 (Cth) which protects the right to asylum in Australia through protection visas. States can use residual powers to enact legislation that protects human rights, such as Anti-Discrimination Act 1977 (NSW).",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23",
+      "section": "II",
+      "sectionHeading": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–23. Allow about 1 hour for this section.",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the effectiveness of courts in protecting human rights. In your answer, refer to ONE contemporary issue.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Demonstrates a thorough understanding of courts in protecting human rights ; Provides an informed judgement about the effectiveness of courts in protecting human rights ; Integrates a relevant contemporary issue"
+        },
+        {
+          "marks": "5–6",
+          "text": "Demonstrates a sound understanding of courts in protecting human rights ; Provides a judgement about the effectiveness of courts in protecting human rights ; Uses a relevant contemporary issue"
+        },
+        {
+          "marks": "3–4",
+          "text": "Demonstrates an understanding of courts in protecting human rights ; Attempts to make a judgement about the effectiveness of courts in protecting human rights ; Refers to a contemporary issue"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about courts and human rights ; May refer to a contemporary issue"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about human rights"
+        }
+      ],
+      "sampleAnswer": "Courts have been shown to be effective at protecting some rights; however, this can be limited by the legislative powers of parliament so long as the Australian Constitution is not breached. Courts are also limited in that they can only act on matters for which a complainant must have standing. One issue is slavery-like conditions in the workplace, including forcing someone to work through coercion, threats or lies and can include under-payment, contravening UDHR Article 23. Australia’s responses include laws such as the Criminal Code 1995 (Cth) and the Modern Slavery Act 2018 (Cth) with penalties of up to 25 years imprisonment. Anti-slavery Australia reports over 1500 cases referred to the federal police with only 30 convictions. For example, in the 2016 case CDPP v Shaik, the restaurant was found to have breached the Fair Work Act 2009 (Cth) by the Federal Circuit Court which imposed a fine over $50 000. The owner was found guilty of breaching the Criminal Code 1995 (Cth) and handed a sentence of 18 months in prison.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24",
+      "section": "II",
+      "sectionHeading": "Section II – 30 marks. Part B – Crime, 15 marks. Attempt Question 24. Allow about 1 hour for this section.",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "‘The criminal justice system attempts to balance the rights of victims, young offenders and society.’ To what extent is this statement true?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Demonstrates a comprehensive understanding of the criminal justice system ; Provides an informed judgement about the extent to which the statement is true ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Demonstrates a substantial understanding of the criminal justice system ; Provides a sound judgement about the extent to which the statement is true ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates an understanding of the criminal justice system ; Provides some judgement about the extent to which the statement is true ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates a limited understanding of the criminal justice system ; Makes statements about the rights of victims AND/OR young offenders AND/OR society ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–3",
+          "text": "Writes in general terms about the criminal justice system ; May include reference to examples such as legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Rights of children when questioned or arrested",
+        "Role of the victim in sentencing such as victim impact statements",
+        "Penalties for young offenders such as warnings and cautions",
+        "Court jurisdiction such as Children’s Court – procedures and operation, Youth Koori Court",
+        "Alternatives to court such as youth justice conferences",
+        "Age of criminal responsibility such as meeting obligations in international instruments",
+        "Legal representation, including legal aid for young offenders",
+        "Purposes of punishment such as general deterrence, rehabilitation",
+        "Crime prevention: situational and social crime prevention such as the use of technology",
+        "Bail or remand such as ‘show cause’ offences."
+      ]
+    },
+    {
+      "number": "25(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in achieving justice for consumers.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of consumer law ; Provides an informed analysis of the challenges facing the law in achieving justice for consumers ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of consumer law ; Provides a sound analysis of the challenges facing the law in achieving justice for consumers ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of consumer law ; Provides some analysis of the challenges facing the law in achieving justice for consumers ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of consumer law ; Makes statements about the challenges facing the law in achieving justice for consumers ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about consumer law ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The nature of consumer law such as unjust contracts",
+        "The role of consumer redress and remedies such as government organisations eg, NSW Fair Trading to address challenges",
+        "Contemporary issues concerning consumers such as marketing innovations; credit",
+        "Issues of compliance and non-compliance",
+        "Challenges could include changing technology, changing government policies, enforceability."
+      ]
+    },
+    {
+      "number": "25(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in recognising the rights of consumers.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of the law relating to consumers ; Provides an informed judgement about the role of law reform in recognising the rights of consumers ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of the law relating to consumers ; Provides a sound judgement about the role of law reform in recognising the rights of consumers ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of the law relating to consumers ; Provides some judgement about the role of law reform in recognising the rights of consumers ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of the law relating to consumers ; Makes statements about the role of law reform in recognising the rights of consumers ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to consumers ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Marketing and advertising",
+        "Credit",
+        "Consumer rights."
+      ]
+    },
+    {
+      "number": "26(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in promoting and achieving environmental protection.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of the law concerning global environmental protection ; Provides an informed analysis of the challenges facing the law in promoting and achieving environmental protection ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of the law concerning global environmental protection ; Provides a sound analysis of the challenges facing the law in promoting and achieving environmental protection ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of the law concerning global environmental protection ; Provides some analysis of the challenges facing the law in promoting and achieving environmental protection ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of the law concerning global environmental protection ; Makes statements about the challenges facing the law in promoting and achieving environmental protection ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about the law concerning global environmental protection ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The nature of global environmental protection such as ecologically sustainable development",
+        "The impact of state sovereignty on international cooperation and the resolution of conflict in regard to environmental protection such as international instruments, conferences and treaties",
+        "Issues of compliance and non-compliance",
+        "Contemporary issues concerning global environmental protection such as Australia’s response to initiatives for global environment protection and global threats to the environment",
+        "Challenges could include self-interest of nation states; changing values in relation to protecting the environment."
+      ]
+    },
+    {
+      "number": "26(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in protecting the global environment.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of law relating to global environmental protection ; Provides an informed judgement about the role of law reform in protecting the global environment ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law relating to global environmental protection ; Provides a sound judgement about the role of law reform in protecting the global environment ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of law relating to global environmental protection ; Provides some judgement about the role of law reform in protecting the global environment ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of law relating to global environmental protection ; Makes statements about the role of law reform in protecting the global environment ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to global environmental protection ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Australia’s responses to international initiatives for the global environment",
+        "International instruments created to address local threats to the environment",
+        "Court decisions in environmental protection matters."
+      ]
+    },
+    {
+      "number": "27(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in achieving justice for family members.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of family law ; Provides an informed analysis of the challenges facing the law in achieving justice for family members ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of family law ; Provides a sound analysis of the challenges facing the law in achieving justice for family members ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of family law ; Provides some analysis of the challenges facing the law in achieving justice for family members ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of family law ; Makes statements about the challenges facing the law in achieving justice for family members ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about family law ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The nature of family law such as alternative family relationships",
+        "Responses to problems in family relationships such as domestic violence",
+        "Contemporary issues concerning family law such as surrogacy and birth technology; care and protection of children",
+        "Issues of compliance and non-compliance",
+        "Challenges could include responding to changing values in the community; the role of the law in encouraging cooperation and resolving conflict."
+      ]
+    },
+    {
+      "number": "27(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in achieving just outcomes for family members.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of law relating to family ; Provides an informed judgement about the role of law reform in achieving just outcomes for family members ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law relating to family ; Provides a sound judgement about the role of law reform in achieving just outcomes for family members ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of law relating to family ; Provides some judgement about the role of law reform in achieving just outcomes for family members ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of law relating to family ; Makes statements about the role of law reform in achieving just outcomes for family members ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to family ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Recognition of alternative family relationships",
+        "Legal rights and obligations of parents to children",
+        "Responses to domestic violence."
+      ]
+    },
+    {
+      "number": "28(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in achieving justice for Indigenous Peoples globally.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of the law concerning Indigenous Peoples globally ; Provides an informed analysis of the challenges facing the law in achieving justice for Indigenous Peoples globally ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law concerning Indigenous Peoples globally ; Provides a sound analysis of the challenges facing the law in achieving justice for Indigenous Peoples globally ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of the law concerning Indigenous Peoples globally ; Provides some analysis of the challenges facing the law in achieving justice for Indigenous Peoples globally ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of the law concerning Indigenous Peoples globally ; Makes statements about the challenges facing the law in achieving justice for Indigenous Peoples globally ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about the law concerning Indigenous Peoples globally ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The nature of the law and Indigenous Peoples such as the right to self determination",
+        "Responses to Indigenous Peoples such as decisions of courts and intergovernmental organisations",
+        "Contemporary issues concerning Indigenous Peoples such as land rights; the loss of cultural rights",
+        "Issues of compliance and non-compliance",
+        "Challenges could include the impact of state sovereignty in encouraging cooperation and resolving conflict in regard to Indigenous Peoples; the role of law reform in recognising the rights of Indigenous Peoples."
+      ]
+    },
+    {
+      "number": "28(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in recognising the rights of Indigenous Peoples.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of law relating to Indigenous Peoples ; Provides an informed judgement about the role of law reform in recognising the rights of Indigenous Peoples ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law relating to Indigenous Peoples ; Provides a sound judgement about the role of law reform in recognising the rights of Indigenous Peoples ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of law relating to Indigenous Peoples ; Provides some judgement about the role of law reform in recognising the rights of Indigenous Peoples ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of law relating to Indigenous Peoples ; Makes statements about the role of law reform in recognising the rights of Indigenous Peoples ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to Indigenous Peoples ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Legal recognition of Indigenous Peoples",
+        "Rights to natural resources",
+        "Protection of intellectual property."
+      ]
+    },
+    {
+      "number": "29(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in achieving justice for people seeking and providing shelter.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of the law concerning shelter ; Provides an informed analysis of the challenges facing the law in achieving justice for people seeking and providing shelter ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of the law concerning shelter ; Provides a sound analysis of the challenges facing the law in achieving justice for people seeking and providing shelter ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of the law concerning shelter ; Provides some analysis of the challenges facing the law in achieving justice for people seeking and providing shelter ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of the law concerning shelter ; Makes statements about the challenges facing the law in achieving justice for people seeking and providing shelter ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about the law concerning shelter ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The nature of shelter such as the obligation to provide shelter",
+        "Legal protection and remedies associated with securing shelter such as courts and tribunals",
+        "Contemporary issues concerning shelter such as homelessness; affordability",
+        "Issues of compliance and non-compliance",
+        "Challenges could include the role of law reform in protecting the rights of those seeking shelter; rights and obligations of landlords and tenants."
+      ]
+    },
+    {
+      "number": "29(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in protecting the rights of those seeking shelter.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of law relating to shelter ; Provides an informed judgement about the role of law reform in protecting the rights of those seeking shelter ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law relating to shelter ; Provides a sound judgement about the role of law reform in protecting the rights of those seeking shelter ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of law relating to shelter ; Provides some judgement about the role of law reform in protecting the rights of those seeking shelter ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of law relating to shelter ; Makes statements about the role of law reform in protecting the rights of those seeking shelter ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to shelter ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Securing shelter",
+        "Rights and obligations of landlords and tenants",
+        "Affordability."
+      ]
+    },
+    {
+      "number": "30(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in achieving justice in the workplace.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of workplace law ; Provides an informed analysis of the challenges facing the law in achieving justice for employers and employees ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of workplace law ; Provides a sound analysis of the challenges facing the law in achieving justice for employers and employees ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of workplace law ; Provides some analysis of the challenges facing the law in achieving justice for employers and employees ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of workplace law ; Makes statements about the challenges facing the law in achieving justice for employers and employees ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about workplace law ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Nature of workplace law such as contracts, awards and agreements",
+        "Regulation of the workplace such as renumeration; dispute resolution mechanisms",
+        "Contemporary issues concerning the workplace such as discrimination; workplace health and safety",
+        "Issues of compliance and non-compliance",
+        "Challenges could include changing values and ethical standards reflected in the Fair Work Act 2009 (Cth); unfair dismissal."
+      ]
+    },
+    {
+      "number": "30(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in recognising rights and enforcing responsibilities in the workplace.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of law relating to the workplace ; Provides an informed judgement about the role of law reform in recognising rights and enforcing responsibilities in the workplace ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law relating the workplace ; Provides a sound judgement about the role of law reform in recognising rights and enforcing responsibilities in the workplace ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of law relating to the workplace ; Provides some judgement about the role of law reform in recognising rights and enforcing responsibilities in the workplace ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of law relating to the workplace ; Makes statements about the role of law reform in recognising rights and enforcing responsibilities in the workplace ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to the workplace ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Increasing the national minimum wage",
+        "Safety in the workplace",
+        "Reducing discrimination in the workplace."
+      ]
+    },
+    {
+      "number": "31(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the challenges facing the law in promoting peace and resolving conflict.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of the law concerning world order ; Provides an informed analysis of the challenges facing the law in promoting peace and resolving conflict ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of the law concerning world order ; Provides a sound analysis of the challenges facing the law in promoting peace and resolving conflict ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates an understanding of laws relating to world order ; Provides some analysis of the challenges facing the law in promoting peace and resolving conflict ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of the law concerning world order ; Makes statements about the challenges facing the law in promoting peace and resolving conflict ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about the law concerning world order ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Nature of world order such as access to resources as a source of conflict",
+        "Responses to world order such as the use of force",
+        "Contemporary issues concerning world order such as regional and global situations that threaten peace and security; rules regarding the conduct of hostilities",
+        "Issues of compliance and non-compliance",
+        "Challenges could include the role of the law in encouraging cooperation and resolving conflict in regard to world order; the role of sovereignty in assisting and impeding the resolution of world order issues."
+      ]
+    },
+    {
+      "number": "31(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the role of law reform in promoting and maintaining world order.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of legal issues relevant to the question",
+        "communicate using relevant legal terminology and concepts",
+        "refer to relevant examples such as legislation, cases, media, international instruments and documents",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Demonstrates extensive understanding of law relating to world order ; Provides an informed judgement about the role of law reform in promoting and maintaining world order ; Integrates relevant examples such as legislation, cases, media, international instruments and documents ; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Demonstrates substantial understanding of law relating to world order ; Provides a sound judgement about the role of law reform in promoting and maintaining world order ; Uses relevant examples such as legislation, cases, media, international instruments and documents ; Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Demonstrates some understanding of law relating to world order ; Provides some judgement about the role of law reform in promoting and maintaining world order ; Makes some reference to examples such as legislation, cases, media, international instruments and documents ; Presents a structured response to the question using relevant legal terminology and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates limited understanding of law relating to world order ; Makes statements about the role of law reform in promoting and maintaining world order ; Makes limited reference to examples such as legislation, cases, media, international instruments and documents ; Uses some relevant legal terminology"
+        },
+        {
+          "marks": "1–5",
+          "text": "Writes in general terms about laws relating to world order ; May include reference to legislation, cases, media, international instruments and documents ; May refer to general legal terms"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "How hostilities are conducted",
+        "The use of force"
+      ]
+    }
+  ]
+}

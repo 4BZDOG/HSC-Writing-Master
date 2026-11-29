@@ -1,0 +1,587 @@
+{
+  "year": 2026,
+  "course": "Business Studies",
+  "papers": [
+    "2026-hsc-business-studies.pdf",
+    "2026-hsc-business-studies-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    }
+  ],
+  "edits": [
+    "22(a): row 1 'Correctly names ONE current liability' -> 'Names ONE current liability correctly' (opening verb moved; the app needs the row to open with a verb). The verifier reports this row as not verbatim.",
+    "22(b): row 2 'Correctly calculates the gearing of Business B' -> 'Calculates the gearing of Business B correctly' (same reason). The verifier reports this row as not verbatim.",
+    "24(b): row 2 'Accurately predicts an impact of the delay in activity AB on operation’s management' -> 'Predicts an impact of the delay in activity AB on operation’s management accurately' (same reason). The verifier reports this row as not verbatim.",
+    "23(a): row 2 'Outlines ONE physical distribution issue ...' and 'Identifies TWO physical distribution issues' are printed on separate lines with an OR between them; kept as one bullet joined with ' OR '.",
+    "25: 'Makes some reference to operations and/or marketing' moved from the 5–8 band to the 1–4 band, where NESA prints it (pdftotext put it above the 5–8 label; checked against PDF page 9).",
+    "26: 'Makes limited reference to human resource management' moved from the 5–8 band to the 1–4 band, where NESA prints it (checked against PDF page 11).",
+    "27: 'Makes limited reference to finance management' moved from the 5–8 band to the 1–4 band, where NESA prints it (checked against PDF page 13)."
+  ],
+  "images": {
+    "22(a)": {
+      "page": 12,
+      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+      "file": "bs-2026-22.png"
+    },
+    "22(b)": {
+      "page": 12,
+      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+      "file": "bs-2026-22.png"
+    },
+    "22(c)": {
+      "page": 12,
+      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+      "file": "bs-2026-22.png"
+    },
+    "22(d)": {
+      "page": 12,
+      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+      "file": "bs-2026-22.png"
+    },
+    "24(b)": {
+      "page": 16,
+      "alt": "Critical path network for producing an electrical device, with nodes A to G, X and Y and each activity labelled with its duration in days",
+      "file": "bs-2026-24b.png"
+    },
+    "25": {
+      "page": 22,
+      "alt": "Diagram of a coffee business’s markets, with arrows to Europe and Asia showing planned and actual 2025 sales and coffee preferences",
+      "file": "bs-2026-25.png"
+    }
+  },
+  "questions": [
+    {
+      "number": "21(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Why would this business decide to use a contractor?",
+      "stimulus": "A local clothing designer outsources their financial management to a contractor.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Provides a relevant reason why this business would decide to use a contractor"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The clothing designer would outsource financial management since this is not a core function of their business. The contractor would have specialised skills in financial management.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain the interdependence between human resources and finance when the business implements this plan.",
+      "stimulus": "An Australian bank is planning to replace some of its employees with artificial intelligence.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the interdependence between human resources and finance in this business"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the interdependence between human resources and finance"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The Australian bank needs to utilise the separation component of the human resource process to ensure it legally makes staff redundant. Human resource management must communicate with financial management to facilitate correct financial payouts to redundant employees. The finance department needs to plan for adequate funds to cover the financial costs of redundancies.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Discuss the possible impact of this law on employees and employers.",
+      "stimulus": "Laws have been introduced to give employees the right to disconnect from their employer outside of their working hours.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed discussion of the possible impact of this law on BOTH employees and employers"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound discussion of the possible impact of this law on BOTH employees and employers"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some discussion of the possible impact of this law on employees and employers"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of this legal influence on employees OR employers"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The new law will support employers to improve current corporate culture since the law provides clear boundaries for appropriate communication, minimising interference into personal time of employees. This law will protect employees who decide not to respond to communications outside of work hours. A disadvantage of the law is that there could be disruptions to the overall efficiency of the business, as there could be communication breakdowns between employees and employers.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 1,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Name ONE current liability found on a balance sheet.",
+      "stimulus": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "1",
+          "text": "Names ONE current liability correctly"
+        }
+      ],
+      "sampleAnswer": "Accounts payable",
+      "answersCouldInclude": [
+        "Short-term loans",
+        "Overdraft"
+      ]
+    },
+    {
+      "number": "22(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Calculate the gearing of Business B. Show all working.",
+      "stimulus": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates the gearing of Business B correctly ; Shows all working"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The gearing ratio of Business B is:\n\nTotal liabilities ÷ Total equity\n\n65 000 + 320 000 ÷ 100 000 = 3.85:1 or 385%",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Compare the return on equity ratio of Business A and Business B. Include calculations in your answer.",
+      "stimulus": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Provides an accurate comparison of the profitability of Business A and Business B ; Includes relevant calculations"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some comparison of the profitability of Business A and Business B ; Includes relevant calculations"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The return on equity varies with Business A achieving 25% and Business B achieving 30%. This means for every $1 invested Business B generates 30¢ return as opposed to 25¢ for Business A. Therefore, Business B has a higher return on equity than Business A.\n\nBusiness A\nNet Profit = 150 000 – 110 000 = 40 000\nReturn on Owners Equity = 40 000 ÷ 160 000 = 25%\n\nBusiness B\nNet Profit = 150 000 – 120 000 = 30 000\nReturn on Owners Equity = 30 000 ÷ 100 000 = 30%",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(d)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain a potential conflict between short-term and long-term financial objectives for Business B.",
+      "stimulus": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a detailed explanation of a potential conflict between short-term and long-term financial objectives for Business B"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a sound explanation of a potential conflict between short-term and long-term financial objectives for Business B"
+        },
+        {
+          "marks": "2",
+          "text": "Describes a potential conflict between short-term and long-term financial objectives"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "There may be conflict between the short-term financial objective of profitability and the long-term financial objective of solvency. Business B has a higher gearing ratio indicating they are heavily indebted and would face challenges in covering their long-term debts. Business B has a higher return on equity ratio.\n\nIn the short-term, the business will not be able to use net profit as an internal source of finance to fund short term expenses, such as stock. The net profit generated will need to be used to repay the long-term debt accumulated by the business to remain solvent.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Outline TWO physical distribution issues when marketing this product.",
+      "stimulus": "A NSW biscuit manufacturer wants to expand distribution of its products to other states of Australia.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Outlines TWO physical distribution issues when marketing this product"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE physical distribution issue when marketing this product OR Identifies TWO physical distribution issues"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The manufacturer will need to ensure that biscuits are transported with care so they do not break. As biscuits are a perishable good, warehousing will need to occur so the biscuits do not go off.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain an element of the promotion mix that this business could use.",
+      "stimulus": "A NSW biscuit manufacturer wants to expand distribution of its products to other states of Australia.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains an element of the promotion mix this business could use"
+        },
+        {
+          "marks": "2",
+          "text": "Describes an element of the promotion mix"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The business could offer customers a sales promotion whereby they receive two packets of biscuits for the price of one. The business would use this method of promotion to increase brand awareness and attract customers from its competitors, resulting in greater market share.",
+      "answersCouldInclude": [
+        "Advertising",
+        "Personal selling and relationship marketing",
+        "Publicity and public relations"
+      ]
+    },
+    {
+      "number": "23(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "How do government regulations affect this business when marketing their product?",
+      "stimulus": "A NSW biscuit manufacturer wants to expand distribution of its products to other states of Australia.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a detailed understanding of how government regulations affects the marketing of their product"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of how government regulations affects the marketing of their product"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of government regulations in marketing"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Government regulations will need to be followed to ensure accurate product labelling so it can generate consumer confidence in the product. Despite extra compliance costs from following different state laws, the business needs to follow consumer protection regulations, such as truthful claims, to create a trusted brand in the various markets it operates in. Adhering to government regulations when marketing will prevent potential costly fines and reputational damage from non-compliance.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(a)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain a disadvantage of a business holding stock.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Explains a disadvantage of a business holding stock"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Holding on to stock increases the risk of products becoming obsolete, outdated or spoiled. The disadvantage is that the business’s costs may increase.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(b)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Predict an impact of this delay on operation’s management.",
+      "stimulus": "A critical path analysis for producing an electrical device is shown.\n\nStimulus: Network diagram with lettered nodes A, B, C, D, E, F, G, X and Y. Each line between two nodes is labelled with its duration in days: A to X 6 days; X to Y 3 days; Y to F 1 day; F to G 2 days; E to F 2 days; C to E 1 day; B to C 2 days; A to B 3 days; B to D 1 day; D to E 1 day.\n\nActivity AB is delayed by an additional six days.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Predicts an impact of the delay in activity AB on operation’s management accurately"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The critical path will change from AXYFG to ABCEFG. The electrical device will take an additional four days to make.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(c)",
+      "section": "II",
+      "sectionHeading": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "With reference to a specific business, assess how operational performance objectives have been improved through supply chain management.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Provides a comprehensive assessment of how operational performance objectives have been improved through supply chain management ; Makes specific reference to a business"
+        },
+        {
+          "marks": "5",
+          "text": "Provides a thorough assessment of how operational performance objectives have been improved through supply chain management ; Makes specific reference to a business"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how operational performance objective(s) have been improved through supply chain management ; May make reference to a business"
+        },
+        {
+          "marks": "2",
+          "text": "Describes operational performance objectives and/or supply chain management"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Logistics may involve the use of distribution centres, which could significantly improve the dependability performance objective. A supermarket chain uses distribution centres located near stores to minimise the time it takes to supply stock. In addition, the supermarket would be stocked more regularly, attracting more customers.\n\nThe global sourcing aspect of a supply chain management can lead to greater flexibility for businesses. A supermarket chain engages in purchasing supplies from many countries, to maintain stock during temporary shortages of products from various geographic regions. Therefore, greater flexibility could lead to more satisfied customers, and greater customer loyalty and repeat sales.",
+      "answersCouldInclude": [
+        "Performance objectives – quality, speed, dependability, flexibility, customisation, cost",
+        "Supply chain management – logistics, e-commerce, global sourcing"
+      ]
+    },
+    {
+      "number": "25",
+      "section": "III",
+      "sectionHeading": "Section III (20 marks). Allow about 35 minutes for this section.",
+      "marks": 20,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "The business has asked you to write a business report.\nIn your report:\n• describe the influence of globalisation and ethical responsibility on the operations management for this business\n• explain the importance of using the implementation, monitoring and controlling marketing process for this business\n• recommend appropriate global marketing strategies for this business.",
+      "stimulus": "An Australian-owned business specialising in premium coffee wants to expand its international presence. With global coffee consumption increasing, the business is aiming to:\n• enhance brand recognition\n• ensure coffee is sourced ethically\n• meet the needs of coffee consumers in growing markets.\n\nStimulus: Diagram: a shaded box labelled Coffee markets with arrows pointing from it up to an oval labelled Europe and down to an oval labelled Asia. Europe: Planned sales 2025: AUD $10 million; Actual sales 2025: AUD $10 million; Coffee preference: Fruity and heavy. Asia: Planned sales 2025: AUD $14 million; Actual sales 2025: AUD $18 million; Coffee preference: Sweet and smooth.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply the hypothetical business situation",
+        "communicate using relevant business terminology and concepts",
+        "present a sustained, logical and cohesive response in the form of a business report"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a detailed description of the influence of globalisation and ethical responsibility on the operations management for this business ; Provides a detailed explanation of the importance of using the implementation, monitoring and controlling marketing process for this business ; Provides a comprehensive recommendation of appropriate global marketing strategies for this business ; Presents a sustained, logical and cohesive business report integrating relevant business terminology and concepts"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a description of the influence of globalisation and ethical responsibility on the operations management for this business ; Provides a sound explanation of the importance of using the implementation, monitoring and controlling marketing process for this business ; Provides a recommendation of appropriate global marketing strategies for this business ; Presents a logical and cohesive business report using relevant business terminology and concepts"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides a description of the influence of globalisation and/or ethical responsibility on this business ; Describes the importance of using the implementation and/or monitoring and/or controlling marketing process ; Recommends a global marketing strategy(ies) ; Includes features of a business report and uses some basic business terminology and concepts"
+        },
+        {
+          "marks": "5–8",
+          "text": "Outlines the influence of globalisation and/or ethical responsibility ; Outlines the implementation and/or monitoring and/or controlling marketing process ; Makes statements about a marketing strategy(ies) ; May include some basic business terminology and/or concepts"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes some reference to operations and/or marketing ; Uses basic business terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Globalisation",
+        "Ethical responsibility",
+        "Implementation, monitoring and controlling – developing a financial forecast, comparing actual and planned results, revising the marketing strategy",
+        "Global marketing",
+        "Global branding",
+        "Standardisation",
+        "Customisation",
+        "Global pricing",
+        "Competitive positioning."
+      ]
+    },
+    {
+      "number": "26",
+      "section": "IV",
+      "sectionHeading": "Section IV (20 marks). Attempt either Question 26 or Question 27. Allow about 35 minutes for this section.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the effects of development and maintenance processes on human resource management.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply relevant business case study/studies and contemporary business issues",
+        "communicate using relevant business terminology and concepts",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive evaluation of the effects of development and maintenance processes on human resource management ; Applies relevant case study/studies and contemporary business issues ; Presents a sustained, logical and cohesive response and communicates clearly using relevant business terminology and concepts"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a sound evaluation of the effects of development and maintenance processes on human resource management ; Uses relevant case study/studies and contemporary business issues ; Presents a logical and cohesive response using relevant business terminology and concepts"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides some evaluation of the effects of development and/or maintenance processes on human resource management ; Makes reference to case study/studies and contemporary business issues ; Communicates using business terminology and concepts"
+        },
+        {
+          "marks": "5–8",
+          "text": "Describes some aspects of development and/or maintenance processes and/or human resource management ; Makes limited reference to case study/studies and/or contemporary business issues ; Communicates using some business terminology and/or concepts"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes limited reference to human resource management ; May identify case study/studies ; Uses basic business terminology and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Development",
+        "Maintenance",
+        "Leadership style",
+        "Training and development",
+        "Performance management",
+        "Rewards",
+        "Workplace disputes",
+        "Indicators",
+        "Corporate culture",
+        "Benchmarking key variables",
+        "Changes in staff turnover",
+        "Absenteeism",
+        "Accidents",
+        "Levels of disputation",
+        "Worker satisfaction."
+      ]
+    },
+    {
+      "number": "27",
+      "section": "IV",
+      "sectionHeading": "Section IV (20 marks). Attempt either Question 26 or Question 27. Allow about 35 minutes for this section.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the effects of internal and external sources of finance on financial management.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply relevant business case study/studies and contemporary business issues",
+        "communicate using relevant business terminology and concepts",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive evaluation of the effects of internal and external sources of finance on financial management ; Applies relevant case study/studies and contemporary business issues ; Presents a sustained, logical and cohesive response and communicates clearly using relevant business terminology and concepts"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a sound evaluation of the effects of internal and external sources of finance on financial management ; Uses relevant case study/studies and contemporary business issues ; Presents a logical and cohesive response using relevant business terminology and concepts"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides some evaluation of the effects of internal and/or external sources of finance on financial management ; Makes reference to case study/studies and contemporary business issues ; Communicates using business terminology and concepts"
+        },
+        {
+          "marks": "5–8",
+          "text": "Describes some aspects of internal and/or external sources of funds and/or financial management ; Makes limited reference to case study/studies and/or contemporary business issues ; Communicates using some business terminology and/or concepts"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes limited reference to finance management ; May identify case study/studies ; Uses basic business terminology and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Internal sources of finance – retained profits",
+        "External sources of finance",
+        "Debt – short-term borrowing (overdraft, commercial bills, factoring), long-term borrowing (mortgage, debentures, unsecured notes, leasing)",
+        "Equity – ordinary shares (new issues, rights issues, placements, share purchase plans), private equity.",
+        "Profitability, growth, efficiency, liquidity, solvency",
+        "Short-term and long-term",
+        "Cash flow management",
+        "Cash flow statements",
+        "Distribution of payments, discounts for early payment, factoring.",
+        "Working capital management",
+        "Control of current assets – cash, receivables, inventories",
+        "Control of current liabilities – payables, loans, overdrafts",
+        "Strategies – leasing, sale and lease back.",
+        "Profitability management",
+        "cost controls – fixed and variable, cost centres, expense minimisation",
+        "revenue controls – marketing objectives.",
+        "Global financial management",
+        "Exchange rates",
+        "Interest rates",
+        "Methods of international payment – payment in advance, letter of credit, clean payment, bill of exchange",
+        "Hedging",
+        "Derivatives."
+      ]
+    }
+  ]
+}

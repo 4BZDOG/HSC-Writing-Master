@@ -1,5 +1,33 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Health and Movement Science, Business Studies, Legal Studies)
+
+- **Added (DATA_VERSION 2.77.0).** NESA has published the 2026 HSC papers and marking guidelines for every course.
+  The first three are in:
+  - **Health and Movement Science: 12 questions from the course's first HSC paper** (2023 syllabus, first examined
+    2026), Section II (21–30) and Section III (31–32, 12 marks each). Until now the course had no past questions.
+    NESA's sample answers are the full-mark exemplars for 21–30, verbatim; 31 and 32 get a written answer (about
+    500 words) from NESA's "answers could include". Marker notes flag slips in NESA's samples (22 credits creatine
+    with muscle mass where the AIS links early gains mainly to water; 30 credits the Cancer Council with national
+    screening programs).
+  - **Business Studies: 16 questions from the 2026 paper** (2010 syllabus): Section II (21(a)–24(c)), the Section III
+    report and both Section IV essays. Three printed figures ship as `scenarioImage` (the Business A/B financial
+    table, the critical path network and the coffee markets diagram), each with a text version for the marker.
+    Three ladder rows are reordered to open with their verb ("Correctly names" → "Names … correctly"), as 2022
+    23(d) was.
+  - **Legal Studies: 14 questions from the 2026 paper** (2011 syllabus), mapped onto the 2025 dot points as the
+    2019–2025 papers were: Part A (21–23, NESA's sample answers verbatim), the Crime extended response (24) and the
+    Consumers, Family, Shelter, Workplace and World order option essays, each with a complete written answer
+    (about 750–850 words) and 15- and 5-mark samples, stated as the law stands in late 2026. Left out, as before:
+    the Global environmental protection and Indigenous peoples options (26, 28), which the 2025 syllabus drops.
+    Marker notes flag slips in NESA's samples (21 calls UNICEF a specialised agency; 22 calls the immigration power
+    exclusive; 23 places the slavery offence in the Modern Slavery Act rather than the Criminal Code).
+  - Extracts are in `data/referencePapers/` (`health-and-movement-science-`, `business-studies-` and
+    `legal-studies-2026-paper-and-guidelines.json`).
+- **Changed.** The past-paper briefs (`past_extract_brief.md`, `past_writer_brief.md`) say that only a ladder
+  row's first bullet is reworded to open with a verb ("; May provide an example" stays as printed), and that a bare
+  generic keyword ("development", "technique") fails the shipped syllabus-terms test.
+
 ## [Unreleased] - 2026-11-25 (Missing Terms: the concept a syllabus heading names)
 
 - **Fixed.** Missing Terms could not see a one-word concept. Economics 2024 22(a), "Outline ONE cause of inflation in

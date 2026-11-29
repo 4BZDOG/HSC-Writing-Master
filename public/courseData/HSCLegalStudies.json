@@ -16889,6 +16889,70 @@
                     "hscQuestionNumber": "25",
                     "hscSection": "Section II – 30 marks. Part B – Crime, 15 marks. Attempt Question 25. Allow about 1 hour for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-24",
+                    "question": "‘The criminal justice system attempts to balance the rights of victims, young offenders and society.’ To what extent is this statement true?",
+                    "totalMarks": 15,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "LST-12-03",
+                      "LST-12-06",
+                      "LST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Full marks needs a judgement on 'to what extent' that weighs the three interests against each other. A response that describes the rights of one group and stops there is limited to the middle bands.",
+                      "Use the statute for the balance: section 3A of the Crimes (Sentencing Procedure) Act 1999 (NSW) lists purposes that pull in different directions. A response that names them and shows the tension is building the balance argument the question asks for.",
+                      "Check the age point: under s 5 of the Children (Criminal Proceedings) Act 1987 (NSW), a child under 10 cannot be guilty of an offence. Answers that imply a child of any age can be found guilty are wrong."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing the rights of each group without showing where they conflict or how the system balances them.",
+                      "Treating 'young offenders' as one group. The answer should separate children, who are heard in the Children's Court, from adults.",
+                      "Treating a victim impact statement as a right to a particular sentence. The court may consider it, but it does not decide the sentence."
+                    ],
+                    "keywords": [
+                      "criminal justice system",
+                      "young offenders",
+                      "rights of victims",
+                      "victim impact statement",
+                      "youth justice conferences",
+                      "Children's Court",
+                      "deterrence",
+                      "rehabilitation"
+                    ],
+                    "markingCriteria": "13-15 marks: Demonstrates a comprehensive understanding of the criminal justice system; Provides an informed judgement about the extent to which the statement is true; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n10-12 marks: Demonstrates a substantial understanding of the criminal justice system; Provides a sound judgement about the extent to which the statement is true; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n7-9 marks: Demonstrates an understanding of the criminal justice system; Provides some judgement about the extent to which the statement is true; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n4-6 marks: Demonstrates a limited understanding of the criminal justice system; Makes statements about the rights of victims AND/OR young offenders AND/OR society; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-3 marks: Writes in general terms about the criminal justice system; May include reference to examples such as legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-24-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The statement is largely true, but the criminal justice system balances the rights of victims, young offenders and society unevenly, and the balance depends on the stage of the process and on the offender. The purposes of sentencing in section 3A of the Crimes (Sentencing Procedure) Act 1999 (NSW) include punishment, deterrence, rehabilitation and recognition of the harm done to victims and the community. Those purposes compete, so a court must weigh them rather than apply one alone.\n\nVictims' rights are recognised mainly in process. The Charter of Victims Rights in section 6 of the Victims Rights and Support Act 2013 (NSW) entitles victims to courtesy, information about services and updates on request. At sentencing, a victim impact statement allows a victim to describe the personal and economic harm they have suffered, and the court may consider it. The statement does not decide the sentence, however, so victims are heard more clearly than their wishes are met. A victim who wants a severe penalty may be disappointed when the court gives weight to rehabilitation, and this is where the balance moves away from the victim. This matters most where a victim's wishes and the offender's prospects of rehabilitation pull in opposite directions.\n\nYoung offenders receive a distinct system designed to limit the impact of punishment. Under section 5 of the Children (Criminal Proceedings) Act 1987 (NSW), a child under 10 cannot be guilty of an offence. Children's cases are heard in the Children's Court, and the Youth Koori Court, established in 2015, offers a culturally specific process for Aboriginal and Torres Strait Islander young people aged 10 to 17. The youth justice conferences under the Young Offenders Act 1997 (NSW) bring the young person, the victim and others together to agree on a plan to repair the harm. A conference is available only where the young person admits the offence and agrees to take part, and it is not available for serious offences such as murder. These processes support rehabilitation, which serves the community's long-term interest.\n\nSociety's interest lies in protection and deterrence. The Bail Act 2013 (NSW) reflects that interest through section 16B, which lists the offences to which a show cause requirement applies, making bail harder to obtain for serious offences. Deterrence and community protection carry particular weight where offending is serious or the offender poses a risk, so the balance shifts towards the community in those cases. Community expectations, often shaped by media coverage of serious youth offending, can push sentencing towards deterrence even where a rehabilitative option exists, which is one reason the balance is contested.\n\nInternational standards support the rehabilitative approach. The Convention on the Rights of the Child requires that detention of a child be used only as a last resort and for the shortest appropriate time. That obligation supports diversion and conferencing, and it limits the protection interest when the offender is a child. Those standards influence the design of youth justice rather than fixing the outcome of individual cases.\n\nOn balance, the statement is true for children and only partly true for adults. The system recognises the rights of victims, young offenders and society, and judicial discretion allows each case to be weighed. Yet the balance is structurally uneven: victims' rights are largely procedural, young offenders' rights are protected by specific statutes, and society's interest in protection can override both when the risk is high. The criminal justice system attempts to balance these rights, and it does so most clearly where the offender is a child and the court can divert the matter.",
+                        "feedback": "This is the full-mark answer. It meets the 13-15 row: it demonstrates a comprehensive understanding of the criminal justice system, gives an informed judgement on the extent of the statement, and integrates legislation and an international instrument. The judgement is structured by stage and by offender, which is what separates it from a list.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-24-2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The statement is partly true. Sentencing purposes in section 3A of the Crimes (Sentencing Procedure) Act 1999 (NSW) include punishment, deterrence and rehabilitation, so a court must consider more than one interest. Victims have rights under the Victims Rights and Support Act 2013 (NSW), and a victim impact statement lets a victim describe the harm. Young offenders have separate protection, including the Children's Court and youth justice conferences under the Young Offenders Act 1997 (NSW). Society's interest is served by sentences that deter crime. The system attempts to balance these interests, but the balance depends on the judge, so the statement is only partly true.",
+                        "feedback": "Meets the 7-9 row: demonstrates an understanding of the system, gives some judgement ('partly true') and refers to legislation. The judgement is asserted rather than argued: it does not show when the balance favours one group. To reach 10-12, weigh the interests against each other with an example and explain the result.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-24-3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The criminal justice system protects victims, young offenders and society. Victims can make a victim impact statement, and young offenders are dealt with in the Children's Court. Sentences are meant to protect the community, so the statement is true in part.",
+                        "feedback": "Meets the 4-6 row: makes statements about the rights of victims and young offenders with limited reference to legislation. It describes the system rather than weighing the interests. To reach 7-9, name a statute and show how two interests pull against each other.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24",
+                    "hscSection": "Section II – 30 marks. Part B – Crime, 15 marks. Attempt Question 24. Allow about 1 hour for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -19899,6 +19963,65 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–24. Allow about 1 hour for this section."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-21",
+                    "question": "Describe how the United Nations promotes human rights.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "LST-12-02",
+                      "LST-12-05"
+                    ],
+                    "markerNotes": [
+                      "Full marks needs both a named instrument and a named mechanism, each tied to how it promotes rights. The sample gives the Universal Declaration and a UN agency, but the agency is described only in outline.",
+                      "Factual slip in the sample: it calls UNICEF one of the 'specialised agencies'. Specialised agencies are bodies brought into relationship with the UN under Article 63 of the Charter, such as the ILO and UNESCO. UNICEF is a programme established by the General Assembly. Students should not copy the label.",
+                      "The sample describes the UDHR as setting out fundamental human rights. That is accurate, but the UDHR is a declaration rather than a treaty and does not bind states in the way a ratified covenant does."
+                    ],
+                    "commonStudentErrors": [
+                      "Giving the history of the UN (its founding, its members) without naming how it promotes human rights.",
+                      "Naming the Universal Declaration without saying what it does or how it influences states.",
+                      "Describing UN bodies as courts that enforce rights. Their main tools are standard-setting, reporting and review."
+                    ],
+                    "keywords": [
+                      "United Nations",
+                      "human rights",
+                      "Universal Declaration of Human Rights",
+                      "international documents",
+                      "specialised agencies",
+                      "fundamental human rights"
+                    ],
+                    "markingCriteria": "3 marks: Describes how the United Nations promotes human rights\n2 marks: Outlines how the United Nations promotes human rights\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-21-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The United Nations was established in 1945 following the end of World War II. It promotes human rights through the creation of international documents such as the Universal Declaration of Human Rights (UDHR) 1948 which set out fundamental human rights. Another way in which the United Nations promotes human rights is through establishing specialised agencies such as the United Nations Children’s Fund (UNICEF) which provides medical aid to children worldwide.",
+                        "feedback": "Meets the 3-mark row: describes how the UN promotes rights through the UDHR and through a specialised agency. The agency example is the weaker half, because UNICEF's work is wider than medical aid, and a second mechanism would show a fuller description.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-21-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The United Nations promotes human rights through the Universal Declaration of Human Rights, which sets out the rights all people should have. It also runs the Universal Periodic Review, which examines the human rights record of member states.",
+                        "feedback": "Meets the 2-mark row: outlines the UDHR and a review mechanism. It does not explain how the review works or what it produces. To reach 3, describe the process, for example that a state reports on its own record and receives recommendations from other states.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-21-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The United Nations has agencies and documents that help protect human rights, such as the Universal Declaration of Human Rights.",
+                        "feedback": "Meets the 1-mark row: provides some relevant information. It names a document but does not say how the UN promotes rights. To reach 2, outline one method the UN uses.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–23. Allow about 1 hour for this section."
                   }
                 ]
               },
@@ -21056,6 +21179,65 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–24. Allow about 1 hour for this section."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-22",
+                    "question": "Explain how the division of powers outlined in the Australian Constitution protects human rights. Include examples in your answer.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "LST-12-02",
+                      "LST-12-06",
+                      "LST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Factual slip in the sample: it says the Federal Parliament has 'exclusive responsibility' for immigration. The immigration power in s 51(xxvii) is a head of Commonwealth power that the states may also legislate on. Where a state law is inconsistent with a Commonwealth law, the Commonwealth law prevails under s 109.",
+                      "Full marks needs one Commonwealth example and one state example, each tied to the right it protects. The sample gives both (protection visas under the Migration Act 1958 (Cth) and the Anti-Discrimination Act 1977 (NSW)); a marker looks for the mechanism, not only the names of the Acts."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the sections of the Constitution without saying how the division of powers allocates law-making power between the Commonwealth and the states.",
+                      "Giving an example without saying which right it protects, or using only one level of government.",
+                      "Presenting the Constitution as a bill of rights. It contains few express rights, so most protection comes from legislation."
+                    ],
+                    "keywords": [
+                      "division of powers",
+                      "Australian Constitution",
+                      "law making powers",
+                      "Federal Parliament",
+                      "residual powers",
+                      "legislation"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of how the division of powers outlined in the Australian Constitution protects human rights; Integrates relevant examples\n4 marks: Provides a sound explanation of how the division of powers outlined in the Australian Constitution protects human rights; Refers to relevant examples\n3 marks: Provides some explanation of how the division of powers outlined in the Australian Constitution protects human rights; Refers to an example\n2 marks: Makes general statements about how the division of powers protects human rights\n1 mark: Provides some relevant information about human rights",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-22-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The division of powers outlined in the Australian Constitution allocates law making powers between Federal or State/Territory parliaments. This results in different rights being protected by different levels of parliament through legislation. For example, the Federal Parliament has exclusive responsibility for immigration by way of s51xxvii of the Australian Constitution. It has achieved this by enacting the Migration Act 1958 (Cth) which protects the right to asylum in Australia through protection visas. States can use residual powers to enact legislation that protects human rights, such as Anti-Discrimination Act 1977 (NSW).",
+                        "feedback": "Meets the 5-mark row: explains that the division of powers lets each level of parliament protect rights, and integrates an example at each level. The immigration sentence overstates the Commonwealth's position (see the marker note), and a fuller answer would say what the protection visa criteria require.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-22-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Australian Constitution divides law-making powers between the Commonwealth and the states, so rights can be protected by state or federal parliaments. For example, the Migration Act 1958 (Cth) protects the right to asylum through protection visas.",
+                        "feedback": "Meets the 3-mark row: gives some explanation of how the division protects rights and refers to one example. It stops at the allocation of power and does not explain why that allocation protects rights. To reach 4, give a second example and show how it works.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-22-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Constitution is the main law of Australia, and it sets rules for how parliaments make laws. Human rights are important in Australia.",
+                        "feedback": "Meets the 1-mark row: provides some relevant information about human rights but does not explain how the division of powers protects them and gives no example. To reach 2, make a general statement about how the division of powers protects rights.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22",
+                    "hscSection": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–23. Allow about 1 hour for this section."
                   }
                 ]
               },
@@ -21343,6 +21525,65 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–24. Allow about 1 hour for this section."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-23",
+                    "question": "Assess the effectiveness of courts in protecting human rights. In your answer, refer to ONE contemporary issue.",
+                    "totalMarks": 7,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "LST-12-02",
+                      "LST-12-06",
+                      "LST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Factual slip in the sample: the 25-year maximum penalty for slavery is in the Criminal Code 1995 (Cth), Division 270 (s 270.3), not in the Modern Slavery Act 2018 (Cth). That Act requires large entities to report on modern slavery risks in their supply chains and carries no financial penalties.",
+                      "The sample's case name, sentence and figures on referrals and convictions are not checked here; a student quoting a case should name it exactly as reported."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing what courts do without judging how effectively they protect rights.",
+                      "Mentioning a contemporary issue only in passing, without linking it to the court's powers, such as standing or the limits of the Constitution.",
+                      "Treating courts as able to create new rights. Courts apply and interpret legislation and the common law, and parliament can change the law they apply."
+                    ],
+                    "keywords": [
+                      "Courts",
+                      "UDHR",
+                      "Australian Constitution",
+                      "standing",
+                      "Criminal Code 1995 (Cth)",
+                      "Modern Slavery Act 2018 (Cth)"
+                    ],
+                    "markingCriteria": "7 marks: Demonstrates a thorough understanding of courts in protecting human rights; Provides an informed judgement about the effectiveness of courts in protecting human rights; Integrates a relevant contemporary issue\n5-6 marks: Demonstrates a sound understanding of courts in protecting human rights; Provides a judgement about the effectiveness of courts in protecting human rights; Uses a relevant contemporary issue\n3-4 marks: Demonstrates an understanding of courts in protecting human rights; Attempts to make a judgement about the effectiveness of courts in protecting human rights; Refers to a contemporary issue\n2 marks: Makes general statements about courts and human rights; May refer to a contemporary issue\n1 mark: Provides some relevant information about human rights",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-23-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 7,
+                        "answer": "Courts have been shown to be effective at protecting some rights; however, this can be limited by the legislative powers of parliament so long as the Australian Constitution is not breached. Courts are also limited in that they can only act on matters for which a complainant must have standing. One issue is slavery-like conditions in the workplace, including forcing someone to work through coercion, threats or lies and can include under-payment, contravening UDHR Article 23. Australia’s responses include laws such as the Criminal Code 1995 (Cth) and the Modern Slavery Act 2018 (Cth) with penalties of up to 25 years imprisonment. Anti-slavery Australia reports over 1500 cases referred to the federal police with only 30 convictions. For example, in the 2016 case CDPP v Shaik, the restaurant was found to have breached the Fair Work Act 2009 (Cth) by the Federal Circuit Court which imposed a fine over $50 000. The owner was found guilty of breaching the Criminal Code 1995 (Cth) and handed a sentence of 18 months in prison.",
+                        "feedback": "Meets the 7-mark row: demonstrates understanding of courts and human rights, makes an informed judgement that courts are effective only within limits, and integrates a contemporary issue with statutory responses and a case. The case and penalty details need the checks in the marker notes.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-23-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Courts protect some human rights, but only within limits. A court can only hear a case brought by someone with standing, and parliament can change the law. Modern slavery is a current issue. The Criminal Code 1995 (Cth) makes slavery an offence, and courts have sentenced offenders under it.",
+                        "feedback": "Meets the 3-4 row: attempts a judgement about effectiveness and refers to a contemporary issue. The judgement is asserted rather than supported by a case. To reach 5-6, name a case or example showing what a court did and explain why its effect was limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-23-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Courts are important for human rights. They can help people when their rights are broken. Slavery is a problem in Australia, and the law tries to stop it.",
+                        "feedback": "Meets the 2-mark row: general statements about courts and human rights, with slavery referred to as an issue but not linked to the effectiveness of courts. To reach 3, make a judgement about how well courts protect rights and connect it to the issue.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23",
+                    "hscSection": "Section II – 30 marks. Part A – Human Rights, 15 marks. Attempt Questions 21–23. Allow about 1 hour for this section."
                   }
                 ]
               },
@@ -23155,6 +23396,69 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "25(a)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-25a",
+                    "question": "Analyse the challenges facing the law in achieving justice for consumers.",
+                    "totalMarks": 25,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "LST-12-06",
+                      "LST-12-07",
+                      "LST-12-02",
+                      "LST-12-03"
+                    ],
+                    "markerNotes": [
+                      "Full marks needs an analysis of the challenges, not a description of the Act. The strongest answers separate challenges in enforcement, technology, contracts and redress, and link each to a provision or a case.",
+                      "Name the legislation correctly: the Australian Consumer Law is Schedule 2 of the Competition and Consumer Act 2010 (Cth). Responses that refer to a separate federal consumer statute, or to the 'Consumer Act', lose precision.",
+                      "Use current law: the unfair contract terms reforms took effect on 9 November 2023, and the Scams Prevention Framework Act 2025 (Cth) received assent in February 2025. A response that treats the scams framework as already operating in every sector overstates its reach."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Australian Consumer Law without identifying a challenge in achieving justice for consumers.",
+                      "Treating consumers as one group. The answer should address vulnerable consumers, such as those using credit or online services, as well as the general market.",
+                      "Listing regulators without evaluating their powers or their limits in enforcement."
+                    ],
+                    "keywords": [
+                      "Australian Consumer Law",
+                      "unfair contract terms",
+                      "misleading or deceptive conduct",
+                      "Australian Competition and Consumer Commission",
+                      "enforcement",
+                      "Scams Prevention Framework Act 2025"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of consumer law; Provides an informed analysis of the challenges facing the law in achieving justice for consumers; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of consumer law; Provides a sound analysis of the challenges facing the law in achieving justice for consumers; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates an understanding of consumer law; Provides some analysis of the challenges facing the law in achieving justice for consumers; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of consumer law; Makes statements about the challenges facing the law in achieving justice for consumers; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about consumer law; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-25a-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The central challenge in achieving justice for consumers is that the protections the law creates depend on consumers knowing their rights, being able to enforce them, and dealing with businesses that are willing to comply. The Australian Consumer Law, now Schedule 2 of the Competition and Consumer Act 2010 (Cth), provides broad protections. Section 18 prohibits misleading or deceptive conduct, section 29 prohibits false or misleading representations, and section 21 prohibits unconscionable conduct. Those protections are only as effective as the systems that detect breaches and impose consequences, and that is where the difficulties lie.\n\nThe first challenge is enforcement against large and well-resourced businesses. Regulators must establish that conduct was misleading, which requires investigation and litigation that can take years. In ACCC v Google LLC, the Federal Court ordered Google to pay $60 million for misleading Android users about how their location data was collected and used during 2017 and 2018. The penalty was substantial, but it came several years after the conduct and depended on the Australian Competition and Consumer Commission (ACCC) bringing the case. The outcome shows that the law can punish misconduct, but it cannot stop consumers being misled while a matter is investigated and litigated.\n\nThe second challenge is standard form contracts. Most consumers accept contracts they cannot negotiate, and businesses can include terms that shift risk onto the consumer. Under the earlier regime a court could declare an unfair term void, but the business faced no penalty for including it. From 9 November 2023, unfair contract terms became illegal under the Competition and Consumer Act 2010 and the ASIC Act 2001, and each unfair term is a separate contravention. The reform responds to a real imbalance, but it depends on regulators identifying unfair terms, and a consumer who does not recognise a term as unfair cannot easily use the prohibition. Section 21 offers a broader safeguard against unconscionable conduct, but it is a standard that courts apply case by case, which makes it uncertain for consumers.\n\nThe third challenge is technology. Online marketing, digital platforms and scams move faster than legislation. The Scams Prevention Framework Act 2025 (Cth) received assent in February 2025 and places duties on businesses in designated sectors, which recognises that scams involve banks, telecommunications providers and digital platforms working together. The framework applies only once sectors are designated, so consumers remain exposed in the meantime, and the gap between the problem and the legal response remains open.\n\nA fourth challenge is that credit products change faster than the rules that govern them. Buy now pay later contracts were largely outside the responsible lending framework until the Treasury Laws Amendment (Responsible Buy Now Pay Later and Other Measures) Act 2024 extended the National Credit Code to them from 10 June 2025. The delay allowed providers to offer short-term credit with fewer protections than other loans. It shows that regulation tends to follow market innovation rather than anticipate it.\n\nProduct safety raises similar difficulties. Section 122 of the Australian Consumer Law allows the responsible Commonwealth minister to order a compulsory recall, but most recalls are started by suppliers, and the ACCC may recommend a compulsory recall to the minister as a last resort. The system therefore relies on businesses reporting defects and on consumers acting on warnings. Consumers who never see a warning remain exposed to an unsafe product even where the law is designed to protect them.\n\nNon-compliance is often a matter of corporate practice rather than a single mistake. In 2024 the Federal Court imposed a $100 million penalty on Qantas, which had sold tickets for flights it had already decided to cancel and had not promptly told customers of the cancellations. The penalty followed an agreement between the parties, and the airline also committed to about $20 million in compensation through an enforceable undertaking. The case shows that the law can deliver compensation through negotiation, but it also shows that enforcement often depends on settlements and on the resources of the regulator rather than on a full trial of the issues.\n\nRedress is also uneven. The Australian Financial Complaints Authority replaced the Financial Ombudsman Service on 1 November 2018 and resolves complaints about financial services, credit and superannuation. Consumers of other goods and services have no equivalent single scheme. They must rely on courts or on state agencies such as NSW Fair Trading, which mediates complaints within one state rather than offering a national route.\n\nIn summary, the challenges facing consumer law lie as much in design and enforcement as in content. The Australian Consumer Law is broad, and recent reforms have addressed unfair contracts, new forms of credit and scams. However, enforcement is slow and expensive, technology moves faster than legislation, and redress depends on the sector in which the consumer transacts. Justice for consumers is therefore achieved unevenly. The law works best when regulators act promptly, businesses adopt compliance cultures, and consumers know enough to use their rights.",
+                        "feedback": "This is the full-mark answer. It meets the 21-25 row: it demonstrates extensive understanding of consumer law, gives an informed analysis of four distinct challenges, and integrates sections of the Act, a Federal Court case, a 2024 penalty and a regulator. Each challenge is tied to a mechanism, which is what keeps the analysis from becoming a list.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-25a-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The law faces several challenges in achieving justice for consumers. The first is enforcement. Businesses can mislead consumers in ways that are hard to prove, and the regulator must bring court action to obtain penalties. In ACCC v Google LLC, the Federal Court ordered a $60 million penalty for misleading representations about location data, but that penalty followed conduct in 2017 and 2018. The law can punish misconduct after it happens, but it does not always prevent harm.\n\nA second challenge is technology. Scams and online marketing change quickly, and legislation takes time to respond. The Scams Prevention Framework Act 2025 (Cth) is a recent attempt to place duties on businesses, but its effect depends on sectors being designated, so consumers face gaps in the meantime.\n\nUnfair contract terms are a third challenge. Consumers seldom negotiate standard form contracts, so terms can favour the business. Since 9 November 2023 unfair contract terms have been illegal under the Competition and Consumer Act 2010 (Cth), but the reform works only if consumers recognise an unfair term and regulators act on it.\n\nRedress is a fourth challenge. The Australian Financial Complaints Authority deals with financial complaints, but consumers of other goods and services must rely on the courts or on state agencies such as NSW Fair Trading. Cost and delay can stop consumers pursuing a claim at all.\n\nProduct safety is a further example. Section 122 of the Australian Consumer Law allows the responsible Commonwealth minister to order a compulsory recall, but most recalls begin with suppliers, so the law depends on businesses acting responsibly.\n\nOverall, the Australian Consumer Law provides strong protections, yet the challenges of enforcement, technology, contracts and redress mean that justice for consumers is not always achieved.",
+                        "feedback": "Meets the 11-15 row: demonstrates an understanding of consumer law, provides some analysis of several challenges, and makes some reference to legislation and a case. The challenges are listed with one example each rather than analysed in depth. To reach 16-20, explain why each challenge arises and use a second example for the most important one.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-25a-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Consumers face challenges because businesses can mislead them and the law can take a long time to enforce. The Australian Consumer Law prohibits misleading conduct, but the regulator must take court action to punish it. Scams and online marketing also make it harder for consumers to protect themselves.",
+                        "feedback": "Writes in general terms (1-5 row): names challenges without an example or explanation of why they arise, and refers to the Act without describing a section that applies. To reach 6-10, make a statement about one challenge and give a specific example.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25(a)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -23315,6 +23619,67 @@
                       }
                     ],
                     "scenario": "Hypothetical: A state parliamentary committee is reviewing whether consumer law places too much burden on sellers. Business groups argue that consumers have strong refund rights but few responsibilities, while consumer advocates argue that most buyers have little bargaining power and cannot realistically negotiate the terms of a purchase."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-25b",
+                    "question": "Evaluate the role of law reform in recognising the rights of consumers.",
+                    "totalMarks": 25,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-02",
+                      "LST-12-04"
+                    ],
+                    "markerNotes": [
+                      "Evaluate the role of law reform: judge the effect of each reform. Did it make the right recognised and enforceable? A response that lists reforms in date order without a judgement is limited to the middle bands.",
+                      "Give dates and titles: the Australian Consumer Law commenced on 1 January 2011 and replaced about twenty separate consumer laws; the unfair contract terms reforms took effect on 9 November 2023; buy now pay later contracts came under the National Credit Code from 10 June 2025.",
+                      "Separate rights created by statute from rights enforced in practice. The strongest answers say which reforms recognise a right and which only improve its enforcement."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing rights without showing how law reform created or extended them.",
+                      "Assuming a new right is an effective right. The answer must test enforcement and access.",
+                      "Confusing law reform with judge-made law. Judges can develop the law, but this consumer reform came from parliament."
+                    ],
+                    "keywords": [
+                      "consumer rights",
+                      "law reform",
+                      "Australian Consumer Law",
+                      "consumer guarantees",
+                      "unfair contract terms",
+                      "Competition and Consumer Act 2010"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of the law relating to consumers; Provides an informed judgement about the role of law reform in recognising the rights of consumers; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of the law relating to consumers; Provides a sound judgement about the role of law reform in recognising the rights of consumers; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates some understanding of the law relating to consumers; Provides some judgement about the role of law reform in recognising the rights of consumers; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of the law relating to consumers; Makes statements about the role of law reform in recognising the rights of consumers; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about laws relating to consumers; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-25b-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Law reform has been the main means of recognising consumer rights in Australia, because most of those rights are created by statute rather than the common law. Before 1 January 2011 consumers were protected by a mix of federal and state laws, and the protections varied. The Australian Consumer Law, which commenced on that date and now sits in Schedule 2 of the Competition and Consumer Act 2010 (Cth), replaced about twenty separate consumer laws with a national framework.\n\nThe reform recognised consumer rights in three ways. First, it created statutory consumer guarantees, such as the guarantee that goods are of acceptable quality and fit for their purpose, which apply regardless of what a supplier's terms say. Second, it prohibited misleading or deceptive conduct under section 18 and false or misleading representations under section 29, which protect a consumer's right to accurate information. Third, it gave consumers remedies, including repair, replacement or refund for goods that fail the guarantees. The national scheme has applied across the country since 2011, so a consumer's rights no longer depend on the state in which a sale took place.\n\nThe most significant recent reform addresses standard form contracts. From 9 November 2023, unfair contract terms became illegal under the Competition and Consumer Act 2010 and the ASIC Act 2001, and each unfair term counts as a separate contravention. This recognises an imbalance: consumers rarely negotiate their contracts. Under the earlier regime a court could declare an unfair term void, but the business faced no penalty for including it. The shift to a prohibition gives businesses a direct reason to draft fairly, and it moves the law from remedying unfair terms to deterring them.\n\nRecognition has also extended to digital markets and new forms of harm. The Scams Prevention Framework Act 2025 (Cth), which received assent in February 2025, places duties on designated sectors to prevent and respond to scams. That recognises a right to protection from scams that the misleading conduct provisions did not address directly. The Act's effect depends on sector designation, so its recognition of the right is still being built.\n\nCredit law shows the same pattern. Buy now pay later contracts were outside the responsible lending framework until the Treasury Laws Amendment (Responsible Buy Now Pay Later and Other Measures) Act 2024 extended the National Credit Code to them from 10 June 2025. The change gave consumers conduct obligations, hardship and complaint processes, and access to the Australian Financial Complaints Authority, which replaced the Financial Ombudsman Service on 1 November 2018.\n\nReform has also made rights uniform and usable. Before 2011 a consumer's remedies could vary with the state in which a sale took place, and a business could comply with one regime while breaching another. A single national statute gives the same rights everywhere, which is a form of recognition in itself. The Australian Competition and Consumer Commission enforces the national law, and state agencies such as NSW Fair Trading help consumers use it, so recognition works through institutions as well as through statute.\n\nYet recognition of rights is limited by enforcement. The Australian Competition and Consumer Commission must investigate and litigate, and penalties follow the harm rather than prevent it. The Qantas penalty of $100 million in 2024, for selling tickets on flights it had already decided to cancel, shows that the law recognises consumers' right to accurate information, but that recognition came after the conduct had occurred.\n\nRecognition also depends on consumers knowing their rights. Protections in the Australian Consumer Law are broad but technical, and consumers with limited English, limited income or limited access to advice may never use them. Law reform can create rights on paper, but it cannot by itself ensure that consumers can act on them. Information about rights is itself a form of protection, and the reform's success depends on consumers encountering that information when it matters.\n\nOn balance, law reform has been effective in recognising consumer rights. It has moved those rights from scattered statutes into a national and enforceable framework, and it has responded to new problems in credit, contracts and scams. But the recognition is incomplete. It depends on regulators acting promptly, on consumers knowing their rights, and on dispute resolution that is accessible. Reform is therefore a necessary condition for recognising consumer rights, but not a sufficient one. The most effective reform combines clear statutory rights with prompt enforcement and accessible redress. The same right can be recognised by a prohibition, a guarantee or a remedy, and each form of recognition is only as strong as the enforcement behind it.",
+                        "feedback": "This is the full-mark answer. It meets the 21-25 row: it demonstrates extensive understanding of the law relating to consumers, gives an informed judgement on the role of reform, and integrates legislation, sections of the Act and a 2024 case. The judgement is reached by separating the reforms that create rights from the reforms that improve enforcement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-25b-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Law reform has recognised consumer rights mainly through statute. The Australian Consumer Law gives consumers guarantees about the quality of goods and services, and it prohibits misleading or deceptive conduct under section 18. These protections apply across Australia, which is a significant recognition of rights compared with the earlier patchwork of laws.\n\nReform has also addressed unfair contract terms. From 9 November 2023 unfair terms became illegal, so businesses can be penalised for including them rather than only having the term removed. That matters because consumers rarely negotiate standard form contracts. Reform has responded to new markets as well. Buy now pay later contracts came within the National Credit Code from 10 June 2025, and the Scams Prevention Framework Act 2025 (Cth) creates duties for businesses in designated sectors.\n\nYet reform has limits. Rights recognised in statute must be enforced. Penalties often follow harm rather than prevent it, and consumers must know their rights before they can use them. The Qantas penalty of 2024 for misleading ticket sales illustrates that recognition of a right to accurate information depends on regulators acting after the conduct has occurred.\n\nOverall, law reform has recognised consumer rights, but its effectiveness depends on enforcement and on consumers' knowledge of their rights.",
+                        "feedback": "Meets the 11-15 row: demonstrates some understanding of the law, provides some judgement about the reform, and makes some reference to legislation and a case. The judgement is stated but not tested against the reforms one by one. To reach 16-20, assess each reform's effect on enforcement and say which one is most effective.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-25b-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Australian Consumer Law gives consumers guarantees and protects them from misleading conduct. Law reform has also added rules on unfair contract terms since 2023. These rights are important, but consumers may not know about them, and the law depends on regulators acting.",
+                        "feedback": "Writes in general terms (1-5 row): describes rights without evaluating the role of reform, and refers to the Act without a date or example. To reach 6-10, make a statement about how a reform changed the law and why it matters.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25(b)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
                   }
                 ]
               },
@@ -25925,6 +26290,68 @@
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-27b",
+                    "question": "Evaluate the role of law reform in achieving just outcomes for family members.",
+                    "totalMarks": 25,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "LST-12-03",
+                      "LST-12-04",
+                      "LST-12-06"
+                    ],
+                    "markerNotes": [
+                      "Evaluate the reform by its effect on family members. Strong answers ask whether each reform produced just outcomes, not only whether it recognised a relationship.",
+                      "Name the dates accurately: the Marriage Amendment (Definition and Religious Freedoms) Act 2017 commenced on 9 December 2017, and the de facto financial reforms began operating on 1 March 2009 under the Family Law Amendment (De Facto Financial Matters and Other Measures) Act 2008 (Cth).",
+                      "Use the ALRC report correctly: Family Law for the Future (Report 135, 2019) made 60 recommendations and the government responded in 2021. It is a review, not legislation, and not every recommendation has been adopted."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing reforms without judging their effect on family members.",
+                      "Describing de facto couples as having exactly the same rights as married couples in every respect. The 2008 reform extended federal property and maintenance rules, but the position still depends on the circumstances of each couple.",
+                      "Treating reform as complete once passed. The law continues to change, and reforms apply only from their commencement dates."
+                    ],
+                    "keywords": [
+                      "law reform",
+                      "family members",
+                      "Family Law Act 1975",
+                      "de facto relationships",
+                      "same-sex marriage",
+                      "community values",
+                      "best interests of the child"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of law relating to family; Provides an informed judgement about the role of law reform in achieving just outcomes for family members; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of law relating to family; Provides a sound judgement about the role of law reform in achieving just outcomes for family members; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates some understanding of law relating to family; Provides some judgement about the role of law reform in achieving just outcomes for family members; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of law relating to family; Makes statements about the role of law reform in achieving just outcomes for family members; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about laws relating to family; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-27b-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Law reform has shaped family law in Australia by changing the law's understanding of family. The Family Law Act 1975 (Cth) was built around marriage, and later reforms have tried to ensure that the law delivers just outcomes for family members whatever form their relationships take. This answer evaluates that reform and concludes that it has been effective in recognising relationships, but less effective in ensuring equal outcomes.\n\nThe first major reform recognised de facto relationships. The Family Law Amendment (De Facto Financial Matters and Other Measures) Act 2008 (Cth) extended federal property and maintenance rules to de facto couples, including same-sex couples, and began operating on 1 March 2009. Before that reform, property disputes arising from de facto breakdowns were outside the federal scheme and were resolved in state courts, which produced inconsistent results. The reform gave de facto couples a consistent federal framework for financial matters.\n\nThe next major reform recognised same-sex marriage. The Marriage Amendment (Definition and Religious Freedoms) Act 2017 commenced on 9 December 2017 and allowed any two people of marriageable age to marry. Married same-sex couples are therefore covered by the Family Law Act 1975 in the same way as other married couples. The reform followed the 2017 postal survey, in which 61.6 per cent of participants voted yes, and it shows the law responding to a change in community values.\n\nThe reforms share an organising principle of equal treatment: relationships that function as families should attract the same legal protection, whatever their form. Law reform in this area has also tended to follow social change rather than lead it. The 2017 postal survey result was announced on 15 November 2017, and the Act commenced on 9 December 2017, so the law responded to a change the community had already expressed.\n\nReform has also focused on children. The Family Law Amendment Act 2023 (Cth), with most changes in force from 6 May 2024, removed the presumption that equal shared parental responsibility was in a child's best interests. Courts now decide parental responsibility, and time arrangements, by reference to the best interests of the child. This is more responsive to family violence in individual cases, because a single presumption no longer applies to every family.\n\nReform has also come from broader review. The Australian Law Reform Commission's inquiry, Family Law for the Future (Report 135, 2019), made 60 recommendations, and the government responded in 2021. Its most far-reaching recommendation was that the resolution of family law disputes be returned to the states and territories, which shows how wide the debate about reform has been. The inquiry shows that reform has been driven by review of the whole system as well as by individual amendments, which supports a coherent approach to family law.\n\nState criminal law has also been reformed. The Crimes Legislation Amendment (Coercive Control) Act 2022 (NSW) created an offence of coercive control that began on 1 July 2024. The offence recognises abuse that works through control rather than violence alone. Because it applies only to conduct after 1 July 2024, its effect on existing family disputes is limited, and families already in conflict may not benefit from it.\n\nReform has been effective in recognising diverse family relationships, but less effective in achieving equal outcomes. Property and maintenance outcomes for de facto couples still depend on each couple's financial circumstances, and parenting outcomes depend on evidence and on the court's capacity to apply the best interests test. Many families also face the cost and delay of the system. Reform changes the rules, but outcomes depend on access, enforcement and the willingness of parties to resolve disputes. Whether reform has changed the experience of families is still developing and depends on evidence not yet available. The 2023 amendments also apply differently to existing proceedings, depending on the provision, so their effect will take time to show.\n\nOn balance, law reform has responded well to changing community values. It has extended legal protection to relationships the original Act did not cover, and it has moved the focus towards the child's safety. But just outcomes require more than new rules. The reforms must be matched by access to advice and courts, consistent application across federal and state systems, and monitoring of their real-world effect. Law reform has therefore been necessary, but not yet sufficient, to achieve just outcomes for family members. The judgement rests on the distinction between recognition and outcome, which is the central test for any reform of this kind. This answer has therefore assessed both the legal change and its likely practical effect.",
+                        "feedback": "This is the full-mark answer. It meets the 21-25 row: it demonstrates extensive understanding of family law, gives an informed judgement on the role of reform in achieving just outcomes, and integrates the Family Law Act, two Commonwealth amendment Acts, a state offence and a national review. The judgement separates recognition from outcomes, which is the distinction the question asks students to draw.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-27b-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Family law reform has recognised a wider range of families. The de facto financial reforms of 2008 extended federal property and maintenance rules to de facto couples, including same-sex couples, from 1 March 2009. Before this, property disputes were resolved in state courts, which produced inconsistent outcomes. The Marriage Amendment (Definition and Religious Freedoms) Act 2017 allowed same-sex couples to marry from 9 December 2017, and married couples are covered by the Family Law Act 1975.\n\nReform has also focused on children. The Family Law Amendment Act 2023 removed the presumption of equal shared parental responsibility from 6 May 2024. Courts now decide parental responsibility by reference to the best interests of the child, which makes outcomes more responsive to individual circumstances, including family violence.\n\nThe Australian Law Reform Commission's 2019 report, Family Law for the Future, recommended wide changes, and the government responded in 2021. Reform therefore comes from both parliament and review.\n\nHowever, reform has limits. Outcomes depend on access to courts and advice, and the coercive control offence in New South Wales applies only to conduct after 1 July 2024. Reform has made the law more inclusive, but it cannot by itself ensure that every family receives a just outcome.",
+                        "feedback": "Meets the 11-15 row: demonstrates some understanding of the law relating to family, provides some judgement about the reform, and makes some reference to legislation and a review. The judgement is stated but not tested reform by reform. To reach 16-20, assess whether the 2008 or 2017 reform changed outcomes for families, not only their legal status.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-27b-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Law reform has extended family law to de facto couples and same-sex married couples. Parenting reforms from 2024 focus on the best interests of the child. These reforms help families, but outcomes depend on access to the courts and on how the law is applied.",
+                        "feedback": "Writes in general terms (1-5 row): describes reforms without dates or evaluation, and refers to legislation without naming an Act. To reach 6-10, name an Act and say what it changed.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27(b)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
                   }
                 ]
               },
@@ -26404,6 +26831,71 @@
                     "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
                     "isPastHSC": true,
                     "hscYear": 2024,
+                    "hscQuestionNumber": "27(a)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-27a",
+                    "question": "Analyse the challenges facing the law in achieving justice for family members.",
+                    "totalMarks": 25,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "LST-12-06",
+                      "LST-12-04",
+                      "LST-12-02",
+                      "LST-12-07"
+                    ],
+                    "markerNotes": [
+                      "Full marks needs challenges analysed against the best interests test. The law states the test clearly; the challenge is applying it where family violence, conflict or limited access to advice distort the evidence.",
+                      "Use current law: from 6 May 2024 the Family Law Amendment Act 2023 (Cth) removed the presumption of equal shared parental responsibility. Answers that describe that presumption as current law are wrong.",
+                      "Keep statutes separate: the coercive control offence is in NSW criminal law and began on 1 July 2024. It is not in the Family Law Act 1975 (Cth). Students who attribute it to the Family Law Act lose the coordination point."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the family law system without identifying a specific challenge in achieving justice.",
+                      "Stating that the law favours one parent without evidence. The test is the child's best interests, and the court must consider safety and family violence.",
+                      "Citing the 2024 reforms without explaining how they affect families in conflict."
+                    ],
+                    "keywords": [
+                      "family members",
+                      "family law",
+                      "Family Law Act 1975",
+                      "family violence",
+                      "best interests",
+                      "parental responsibility",
+                      "coercive control",
+                      "Family Law Amendment Act 2023"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of family law; Provides an informed analysis of the challenges facing the law in achieving justice for family members; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of family law; Provides a sound analysis of the challenges facing the law in achieving justice for family members; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates an understanding of family law; Provides some analysis of the challenges facing the law in achieving justice for family members; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of family law; Makes statements about the challenges facing the law in achieving justice for family members; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about family law; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-27a-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The Family Law Act 1975 (Cth) aims to protect family members, particularly children, when relationships break down. The central challenge is that the law must respond to family structures that have changed and to conflict that is often unequal in power. The key test, the best interests of the child, is clear in principle, but achieving justice depends on how courts assess safety, the child's relationships and family violence in each case.\n\nSection 60CC makes safety the first primary consideration, and it expressly includes freedom from family violence, abuse, neglect or other harm. Section 60CC(2A) requires the court to consider past family violence involving the child or a carer. The safety focus is a clear statutory commitment, but it creates a practical challenge. Family violence is often hidden, victims may be reluctant to disclose it, and the court must decide disputed facts on evidence that is incomplete.\n\nThe law has changed to meet some of these difficulties. From 6 May 2024 the Family Law Amendment Act 2023 (Cth) removed the presumption that equal shared parental responsibility was in a child's best interests. Courts now decide parental responsibility by reference to what is in the child's best interests, which avoids an automatic starting point that could work against a family member who has been harmed. Critics argue that the change does not solve the problem of evidence, because the court must still determine the facts in contested cases. The change does not, by itself, make evidence of family violence easier to obtain.\n\nA second challenge is access. Legal advice, mediation and court proceedings cost money and take time. Families affected by violence may be unable to use mediation safely, and families on low incomes may be unable to pay for representation. Where access is limited, the law's protections exist on paper but are not used, and the family remains exposed to conflict and harm.\n\nState criminal law now supplements family law. The Crimes Legislation Amendment (Coercive Control) Act 2022 (NSW) created an offence of coercive control, which began on 1 July 2024. The offence recognises that abuse can operate through control, isolation and intimidation rather than physical violence alone. The challenge is coordination. Abuse may be dealt with in state criminal proceedings while parenting arrangements are decided under federal law, so the two systems must share evidence and produce consistent outcomes for the same family.\n\nThe best interests test also requires a judgement about relationships. The court weighs the child's relationships with each parent against safety, and where violence is present it must decide whether a relationship can be maintained safely. That judgement is the hardest one the Act asks for, because it depends on evidence the court may not have and on predictions about future conduct.\n\nChildren's own views are another consideration, but they inform the court's assessment rather than giving children a right to decide. The challenge is to hear children without placing them in the middle of the conflict, which requires careful processes and evidence-gathering.\n\nProtection orders made under state law can operate alongside parenting orders made under the Family Law Act, so a family may have a restriction in one forum and a parenting order in another. Courts must reconcile the two, and inconsistent orders weaken the protection that each was meant to provide.\n\nNon-compliance is also a challenge. Parenting orders may be breached, and where a parent refuses to comply, the child's relationship with the other parent is affected and the conflict can continue for years. A breach of an order is not a minor matter for the child. Enforcement depends on the parties and on the capacity of the courts to act quickly, and delay weakens the protection the orders are meant to provide.\n\nTwo groups bear the greatest risk from these gaps: children exposed to conflict for long periods, and victims with limited financial resources to pursue orders or contest parenting applications. Reform has improved the legal framework for both groups, but the practical barriers remain the main obstacle to justice.\n\nThe challenges are therefore partly legal and partly practical. The Act now prioritises safety, the 2023 reforms removed a presumption that could work against victims, and state criminal law recognises coercive control. But the system depends on identifying family violence accurately, on funding access to advice and courts, and on coordinating federal and state decisions. The reforms have made the law's purpose clearer, but clarity of purpose does not guarantee outcomes. Justice for family members is achieved when these elements work together. Where they do not, the law can leave children and victims exposed, even where its rules are sound.",
+                        "feedback": "This is the full-mark answer. It meets the 21-25 row: it demonstrates extensive understanding of family law, provides an informed analysis of several challenges, and integrates the Family Law Act, the 2023 amendments and NSW criminal law. Each challenge is tied to a mechanism, such as s 60CC or the evidence problem, which keeps the analysis from becoming description.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-27a-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Family law faces challenges in protecting family members because relationships are complex and family violence is often hidden. The Family Law Act 1975 (Cth) sets a best interests test under section 60CC, and safety is the first consideration. The court must consider family violence, which can be hard to prove. From 6 May 2024 the Family Law Amendment Act 2023 removed the presumption of equal shared parental responsibility, so decisions are based on the child's best interests rather than an assumption. This helps victims in some cases.\n\nHowever, parents may still be unable to agree, and the court must decide disputes on evidence that may be incomplete. Access to the courts is also a challenge, because legal advice, mediation and proceedings cost money and take time, and families affected by violence may not be able to use them safely.\n\nNSW has created an offence of coercive control, which began on 1 July 2024. This helps recognise abuse beyond physical violence. Still, the family law system and the criminal law operate separately, which can create inconsistent outcomes for the same family.\n\nOverall the law protects family members, but the challenges mean it is not always effective.",
+                        "feedback": "Meets the 11-15 row: demonstrates an understanding of family law, provides some analysis of the challenges of evidence and access, and makes some reference to legislation. The analysis of coordination is asserted rather than developed. To reach 16-20, explain how coordination fails in a specific situation and use the 2024 reform to test that point.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-27a-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Family law must protect family members, especially children, when relationships break down. The Family Law Act 1975 uses the best interests of the child. Family violence is a challenge because it can be hard to prove, and families may not get legal help.",
+                        "feedback": "Writes in general terms (1-5 row): identifies challenges without analysing them and refers to the Act without describing a provision. To reach 6-10, make a statement about one challenge and give an example.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "27(a)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
@@ -29568,6 +30060,69 @@
                     "hscQuestionNumber": "29(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-29b",
+                    "question": "Evaluate the role of law reform in protecting the rights of those seeking shelter.",
+                    "totalMarks": 25,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "LST-12-06",
+                      "LST-12-02",
+                      "LST-12-07",
+                      "LST-12-03"
+                    ],
+                    "markerNotes": [
+                      "The question asks for an evaluation of law reform, so each reform needs a judgement about how far it protects people seeking shelter. A description of what a statute says earns little on its own.",
+                      "Strong answers separate reforms that protect people who already hold a tenancy from reforms that help people who are still searching. The second group is where the answer usually weakens.",
+                      "Name the reform accurately. Students who describe the no-grounds ban as applying to new leases only are wrong: it applies to leases already in place from 19 May 2025."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the federal Housing Australia Future Fund as a legal right to housing. It is a funding measure, and a person cannot enforce it.",
+                      "Saying the right to housing is part of Australian law. It is an international obligation that has not been incorporated into federal law.",
+                      "Describing law reform in general terms, such as 'the government has made changes', without naming the Act or the effect on tenants."
+                    ],
+                    "keywords": [
+                      "law reform",
+                      "security of tenure",
+                      "those seeking shelter",
+                      "affordability",
+                      "Residential Tenancies Amendment Act 2024",
+                      "Housing Australia Future Fund",
+                      "human rights"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of law relating to shelter; Provides an informed judgement about the role of law reform in protecting the rights of those seeking shelter; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of law relating to shelter; Provides a sound judgement about the role of law reform in protecting the rights of those seeking shelter; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates some understanding of law relating to shelter; Provides some judgement about the role of law reform in protecting the rights of those seeking shelter; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of law relating to shelter; Makes statements about the role of law reform in protecting the rights of those seeking shelter; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about laws relating to shelter; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-29b-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The role of law reform is one of the principal ways in which the law responds to changing community values and to the needs of people with the least power. Its role in protecting the rights of those seeking shelter can be judged against three questions: does it secure a home, does it keep that home affordable, and does it give people a right they can enforce? On the first two questions the record in New South Wales is substantial. On the third it is limited. Reform has improved the security and affordability of tenancies, but it has not produced an enforceable right to housing of the kind international law contemplates.\n\nThe most significant reform is the Residential Tenancies Amendment Act 2024 (NSW), which ended no-grounds terminations from 19 May 2025. Before that date a landlord could end a periodic tenancy without giving any reason, which left tenants with little security and little means of challenging the decision. The Act now requires a landlord to rely on a listed ground, such as a breach of the lease by the tenant, a sale with vacant possession, or a plan by the landlord or their family to move in. The change applies to leases already in place, so it protects existing tenants as well as future ones. It shifts the balance between landlords and tenants by giving tenants a continuing entitlement to their home, subject to specified grounds.\n\nA second reform limits rent increases. Rent may now be increased only once a year in New South Wales, a rule that took effect on 31 October 2024. Landlords must also offer bank transfer as a way to pay rent, and they may refuse a request to keep a pet only for certain reasons. These rules protect tenants from sudden increases and from unnecessary disputes that can end in the loss of a home. They do not reduce rents, and their effect on affordability is confined to existing tenancy relationships. The reform protects affordability for people who already rent, rather than for those still searching.\n\nReform is not complete, however, and the renovation ground shows how protection can be weakened in drafting. From 20 June 2025 the supporting documents required for a termination for significant renovations or repairs were changed. Commentators have argued that the landlord now needs only a written notice of intent, which could allow renovation to be used as a pretext for ending a tenancy. The point is that a headline reform can be undone by the detail of its grounds. An effective law must therefore be assessed on the way its grounds operate in practice, not only on its announcement.\n\nAt the federal level, the Housing Australia Future Fund Act 2023 (Cth) established a fund to support social and affordable rental housing, and National Cabinet has agreed an aspirational target of 1.2 million new well-located homes over five years from 1 July 2024. These measures address supply, which is the underlying cause of affordability pressure. They operate through public funding and policy targets rather than through rights. A person seeking shelter cannot take a government to court for missing a target, so the protection these measures offer is indirect.\n\nThe most important unfinished reform concerns the right to adequate housing. Australia is bound by the International Covenant on Economic, Social and Cultural Rights, which recognises the right to housing as part of an adequate standard of living, but the Covenant has not been incorporated into federal law. In 2026 the UN Committee on Economic, Social and Cultural Rights remained concerned about this gap. Queensland, Victoria and the Australian Capital Territory have human rights legislation, but its reach to housing is not uniform, so the protection a person has depends on where they live. Until federal reform is enacted, the right to housing remains an aspiration in Australian courts rather than an entitlement.\n\nOn balance, law reform has been effective in protecting security of tenure and limiting sudden rent increases for people in New South Wales, and it has begun to address supply through federal funding. Its effectiveness in protecting the rights of those seeking shelter is limited in two ways. Reforms can be weakened in drafting, as the renovation ground shows, and the most fundamental right, to adequate housing, remains outside domestic enforceable law. Reform protects people who hold a tenancy more clearly than people without a home. The role of law reform is substantial but incomplete, and it will remain so until the protection offered to people seeking shelter can be enforced as well as declared.",
+                        "feedback": "Meets the top row by giving an informed judgement that separates the protection of existing tenants from the protection of people still searching for a home. The renovation ground is used as a concrete example of how reform can be weakened, and the closing paragraph gives a clear verdict.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-29b-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Law reform has played a role in protecting people seeking shelter in New South Wales, and the reforms show both progress and limits. The most important reform is the Residential Tenancies Amendment Act 2024 (NSW), which ended no-grounds terminations from 19 May 2025, so landlords must now give a reason to end a periodic tenancy. This is significant because tenants now have more security, and it also applies to leases already in place. Before this change a tenant could be asked to leave without any reason at all.\n\nRent may now be increased only once a year, from 31 October 2024. This helps tenants who might otherwise be forced to move because of a large increase. Landlords must also offer bank transfer as a way for tenants to pay rent, and they can refuse pet requests only for some reasons. These changes give tenants more rights in their everyday tenancy, and they show that reform can be practical and direct.\n\nHowever, reform has limits. The renovation ground for ending a tenancy was changed in June 2025, and commentators have argued that this creates a loophole. Reform can be weakened if the rules are not drafted carefully, and tenants depend on the government and the tribunal to enforce the new rules. This means the reform is only as good as its implementation.\n\nAt the federal level, the Housing Australia Future Fund Act 2023 (Cth) provides funding for social and affordable rental homes. National Cabinet has also set a target of 1.2 million new homes over five years. These measures are useful for supply, and supply is needed if affordability is to improve. However, they do not give people a right to housing that they can enforce in court, so they help people only indirectly.\n\nThe right to housing under international law is also relevant. Australia is bound by the International Covenant on Economic, Social and Cultural Rights, but the Covenant has not been incorporated into federal law. Reform in this area therefore has to happen through legislation, and there is not yet a federal right to housing that people can rely on.\n\nOverall, law reform has helped tenants in New South Wales, but the right to housing is still not enforceable, which limits how far it protects those seeking shelter. Reform protects people who already have a home more than people who are still searching for one.",
+                        "feedback": "Meets the 11-15 row by identifying NSW tenancy reforms and federal supply measures and noting one weakness in the renovation ground. The sample lists reforms rather than weighing their effect, and its closing sentence is a summary rather than a judgement; a view on whether tenants already housed are better protected than those still searching would lift it to the 16-20 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-29b-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Law reform in NSW has changed the rules for tenants. The Residential Tenancies Amendment Act 2024 (NSW) stopped no-grounds terminations from 19 May 2025, so landlords now need a listed ground to end a periodic tenancy. Rent can now be increased only once a year. These changes help people who are renting homes, and the federal government has also funded social and affordable housing through the Housing Australia Future Fund.",
+                        "feedback": "Meets the 1-5 row by naming two reforms and describing them in general terms, with no judgement on whether they protect people seeking shelter. Explaining how each reform protects a right and what limits it would lift it to the 6-10 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29(b)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
                   }
                 ]
               },
@@ -31259,6 +31814,69 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "29(a)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-29a",
+                    "question": "Analyse the challenges facing the law in achieving justice for people seeking and providing shelter.",
+                    "totalMarks": 25,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "LST-12-06",
+                      "LST-12-07",
+                      "LST-12-08"
+                    ],
+                    "markerNotes": [
+                      "The top answer does not describe tenancy law section by section. It asks why the law fails to deliver justice for people at the bottom of the rental market, and it names at least one challenge of access and one of enforcement.",
+                      "Stronger answers recognise that the right to adequate housing is not enforceable in Australian courts, so part of the challenge is structural. An answer that treats the international right as directly enforceable loses accuracy marks.",
+                      "Students must use current NSW law. No-grounds terminations ended on 19 May 2025 under the Residential Tenancies Amendment Act 2024 (NSW). An answer that still says a landlord may end a periodic tenancy without a reason is out of date."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Residential Tenancies Act 2010 (NSW) provision by provision instead of analysing the challenges it poses for justice.",
+                      "Saying that Australian courts enforce the right to housing. The right is recognised internationally but has not been incorporated into federal law.",
+                      "Treating affordability as a legal problem alone, without explaining that the law regulates existing tenancies but cannot itself produce supply."
+                    ],
+                    "keywords": [
+                      "access to justice",
+                      "security of tenure",
+                      "affordability",
+                      "homelessness",
+                      "Civil and Administrative Tribunal",
+                      "International Covenant on Economic, Social and Cultural Rights",
+                      "compliance"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of the law concerning shelter; Provides an informed analysis of the challenges facing the law in achieving justice for people seeking and providing shelter; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of the law concerning shelter; Provides a sound analysis of the challenges facing the law in achieving justice for people seeking and providing shelter; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates an understanding of the law concerning shelter; Provides some analysis of the challenges facing the law in achieving justice for people seeking and providing shelter; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of the law concerning shelter; Makes statements about the challenges facing the law in achieving justice for people seeking and providing shelter; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about the law concerning shelter; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-29a-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The law governing shelter in New South Wales rests on the Residential Tenancies Act 2010 (NSW), which sets out the rights and obligations of landlords and tenants and gives the NSW Civil and Administrative Tribunal power to resolve disputes between them. The challenges facing the law in achieving justice for people seeking and providing shelter, however, go beyond the terms of that statute. They concern whether people can obtain a home and keep it, whether they can enforce what the law promises, and whether a right to shelter recognised in international law can be relied on in Australian courts. Three challenges in particular show the limits of the law: the difficulty of accessing justice, the insecurity of tenure, and the gap between an international right and its domestic protection.\n\nThe first challenge is access to justice. Tenancy disputes between landlords and tenants are decided by the NSW Civil and Administrative Tribunal (NCAT), which hears them through its Consumer and Commercial Division. In principle the tribunal is an accessible forum, but in practice its formal process is a barrier for people who are already under financial and personal stress. A tenant facing eviction may lack knowledge of their rights, money for legal advice or time to prepare a case, and language barriers can compound each of these. The law's protections therefore exist on paper but are tested only when a person has the capacity to bring a claim.\n\nThe second challenge is the security of tenure. Until 19 May 2025 a NSW landlord could end a periodic tenancy without giving any reason, a practice known as a no-grounds termination. The Residential Tenancies Amendment Act 2024 (NSW) ended that practice and requires a landlord to rely on a listed ground, such as a breach of the lease by the tenant, a sale of the property with vacant possession, or a plan by the landlord or their family to move in. The reform applies to leases that were already in place, which matters for the many people who are renting now. Its protection is only as strong as its grounds. From 20 June 2025 the supporting documents required for a termination for significant renovations or repairs changed, and commentators have argued that the revised rule creates a renoviction loophole. A tenant displaced on a pretext then faces the same obstacles of cost and procedure described above.\n\nThe third challenge is affordability and supply. The law can regulate the price and terms of a tenancy but cannot create the homes people need. Rent in NSW may now be increased only once a year, a rule that took effect on 31 October 2024, and this limits the sudden increases that can force a tenant out. National Cabinet has agreed an aspirational target of 1.2 million new well-located homes over five years from 1 July 2024, and the Housing Australia Future Fund Act 2023 (Cth) supports social and affordable rental housing. These measures are policy commitments rather than enforceable entitlements, so a person who cannot find affordable accommodation has no direct legal remedy against the government for failing to supply it. The law therefore protects people who already hold a tenancy better than people who are still searching for one.\n\nThe fourth challenge is the gap between international and domestic law. The right to adequate housing forms part of the right to an adequate standard of living in the International Covenant on Economic, Social and Cultural Rights, to which Australia is a party. Its obligations bind Australia internationally, but the Covenant has not been incorporated into federal law, so the right cannot be enforced directly in Australian courts. In 2026 the UN Committee on Economic, Social and Cultural Rights remained concerned about this gap. For people experiencing homelessness, the consequence is that they cannot rely on the right itself, and their protection depends on the statutes and policies that apply where they live.\n\nThe final challenge is compliance. Even where a statute is clear, landlords and tenants may breach their obligations, and the law's response usually depends on someone bringing a claim. Discrimination adds a further barrier. The Sex Discrimination Act 1984 (Cth) covers accommodation, so refusing a person a home on a prohibited ground is unlawful, but a person refused on that basis must still identify the discrimination and pursue a complaint. The protections available to tenants and applicants therefore work only as far as people are able to use them.\n\nThese challenges reinforce one another. Tenure is only as secure as the grounds for termination and the capacity to contest them. Access to justice depends on resources that people in housing stress often lack. Affordability depends on supply that the law cannot itself create, and the international right to housing cannot be enforced domestically. The law has responded to some of these problems, most clearly by ending no-grounds terminations in NSW, but its capacity to achieve justice for people seeking and providing shelter depends on whether protection is accessible, enforceable and matched by supply. Until those conditions are met, justice for those seeking shelter will remain partial.",
+                        "feedback": "Meets the top row by giving an informed analysis of three linked challenges, integrating the Residential Tenancies Amendment Act 2024 (NSW), the NCAT process, the Sex Discrimination Act and the ICESCR. The closing paragraph weighs how the challenges interact rather than listing them.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-29a-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Shelter in New South Wales is regulated mainly by the Residential Tenancies Act 2010 (NSW), which governs the relationship between landlords and tenants. The law faces several challenges in achieving justice for people who are seeking and providing shelter. These challenges are not all the same, and some affect tenants more than landlords while others affect landlords more. This response will look at some of the main issues.\n\nOne challenge is that tenants may not know their rights, so they may not act when their landlord breaches the agreement. A tenant who is new to renting, or who speaks English as a second language, may not understand the terms of a tenancy agreement or the notice they receive. Advice can be hard to get, and people in housing stress may not have the money or time to look for it. The law therefore depends on people knowing their rights, which is not always the case.\n\nAnother challenge is that the law has changed over time. Until recently, a landlord could end a tenancy without giving a reason, which made it hard for tenants to keep their homes. The NSW Government changed this with the Residential Tenancies Amendment Act 2024 (NSW), which now requires landlords to have a ground to end a periodic tenancy. This is an important change to security of tenure. The change started on 19 May 2025 and applies to leases that were already in place.\n\nAccess to the tribunal is also a problem. Tenancy disputes between landlords and tenants are dealt with by the NSW Civil and Administrative Tribunal. This can be expensive and difficult for people who do not have legal advice, and some people in housing stress may not be able to take time away from work or family responsibilities to pursue a claim. The process can also be intimidating for people who have never been to a hearing. The law is therefore available in principle but may be hard to use.\n\nAffordability is another challenge. Rents in NSW can now be increased only once a year, which helps renters because it limits sudden increases. However, the law does not create houses, and many people who need shelter cannot find affordable homes. Governments have set targets to build more housing, but targets are not the same as enforceable rights. Affordability is therefore a challenge that goes beyond the tenancy agreement itself.\n\nHomelessness is a contemporary issue because people who lose their homes may have no legal right to be housed in the way the law protects tenants. The International Covenant on Economic, Social and Cultural Rights recognises a right to housing, but it is not part of Australian federal law, so people cannot rely on it in court. This is a significant gap between what is promised internationally and what can be enforced domestically.\n\nThe law also depends on compliance. If landlords do not follow the rules, tenants have to complain, and many may not. Discrimination in accommodation is also prohibited under federal law, but a person who is refused a home has to identify the discrimination and make a complaint. In many cases people may simply look for another property rather than pursue a remedy.\n\nIn summary, the law has some protections for people seeking and providing shelter, but there are challenges in making them effective. Access, security, affordability, homelessness and compliance each raise different issues, and the law can only do so much on its own.",
+                        "feedback": "Meets the 11-15 row by giving some analysis of tenure and access and by citing the 2024 NSW Act. The sample is largely descriptive, as in 'the law is available in principle', and it does not weigh the challenges against each other, which the 16-20 row requires.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-29a-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Shelter in NSW is regulated by the Residential Tenancies Act 2010 (NSW), which sets out the rights of landlords and tenants. Tenants can find it hard to get justice because they may not know their rights, and the tribunal process can be difficult to use. Landlords can also end tenancies, and the law has changed to give tenants more security. The International Covenant on Economic, Social and Cultural Rights recognises a right to housing, although it is not part of Australian law.",
+                        "feedback": "Meets the 1-5 row by writing in general terms about shelter law, naming one Act and one treaty without analysis. Naming one specific challenge, such as the cost of the tribunal process, with an example would lift it to the 6-10 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29(a)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -33271,6 +33889,69 @@
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-31b",
+                    "question": "Evaluate the role of law reform in promoting and maintaining world order.",
+                    "totalMarks": 25,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "LST-12-05",
+                      "LST-12-07",
+                      "LST-12-01",
+                      "LST-12-03"
+                    ],
+                    "markerNotes": [
+                      "Evaluation needs a view. Strong answers identify which reforms have produced binding standards, which have reached individuals, and which depend on states to implement them.",
+                      "Keep the instruments distinct. The Arms Trade Treaty regulates international trade only, the Rome Statute creates individual criminal responsibility, and the Geneva Conventions limit the conduct of hostilities. Running them together is a common weakness.",
+                      "Students who cite the Lubanga case should give the date of the first verdict (14 March 2012) and the offence (conscripting and enlisting children under fifteen), not a general reference to child soldiers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Arms Trade Treaty as banning the sale of weapons. It regulates international trade and does not apply to the movement of arms within a country.",
+                      "Saying the ICC can arrest suspects directly. States must detain and surrender suspects, and the Court has no police force.",
+                      "Presenting law reform as always successful without addressing consent, enforcement and the veto."
+                    ],
+                    "keywords": [
+                      "law reform",
+                      "Arms Trade Treaty",
+                      "International Criminal Court",
+                      "Geneva Conventions",
+                      "Security Council",
+                      "collective security",
+                      "world order"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of law relating to world order; Provides an informed judgement about the role of law reform in promoting and maintaining world order; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of law relating to world order; Provides a sound judgement about the role of law reform in promoting and maintaining world order; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates some understanding of law relating to world order; Provides some judgement about the role of law reform in promoting and maintaining world order; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of law relating to world order; Makes statements about the role of law reform in promoting and maintaining world order; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about laws relating to world order; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-31b-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The role of law reform in world order works through the creation of binding standards, the building of institutions such as the International Criminal Court, and the adoption of rules that states agree to implement domestically. Its role in promoting and maintaining world order can be judged by whether it has created binding standards, whether those standards reach individuals, and whether they have constrained the use of force and the conduct of hostilities in practice. On each measure the record is significant. It is limited, however, by the consent of states, the structure of the Security Council and the weakness of enforcement.\n\nThe Arms Trade Treaty is an example of reform that promotes collective security by regulating the international trade in conventional arms. Australia signed it on 3 June 2013, ratified it on 3 June 2014, and the treaty entered into force on 24 December 2014. It applies only to international trade and does not regulate the movement of arms within a country, so its reach is limited to transfers between states. Its significance is that it sets a common standard that exporting states accept, which reduces the prospect that weapons will fuel conflicts elsewhere. The treaty's effect depends on national implementation, which is where reform becomes effective or stalls.\n\nA second form of reform is the creation of the International Criminal Court, which holds individuals responsible for the most serious crimes of concern to the international community. The Rome Statute entered into force generally on 1 July 2002, and for Australia on 1 September 2002, and Australia gave effect to the Court's operation through the International Criminal Court Act 2002 (Cth). The Court's first verdict came on 14 March 2012, when Thomas Lubanga Dyilo was found guilty of conscripting and enlisting children under fifteen and using them in hostilities. The verdict showed that international law can hold individual leaders to account, not only the states they serve, and it gave the Court its first conviction for a war crime.\n\nReform has also addressed how hostilities are conducted. The four Geneva Conventions of 1949 have been ratified by virtually every state, and Australia is a party. Australia implements them through the Geneva Conventions Act 1957 (Cth). These rules protect the wounded, prisoners of war and civilians, and they bind armed forces in conflict. Their effect on world order is to restrain how war is waged rather than to prevent wars starting. The reform supports peace by limiting harm, although it has little direct effect on the decision to use force.\n\nReform through the Security Council is another route. Resolution 1973, adopted on 17 March 2011 under Chapter VII, authorised all necessary measures to protect civilians in Libya and was passed by ten votes with five abstentions, including Russia and China. The resolution shows the Council's capacity to respond to a threat to civilians, and it also shows that the reach of its authority depends on the willingness of permanent members to abstain rather than veto. The authority given must be consistent with the Charter's purposes, which constrains what the Council may authorise.\n\nThe limits of reform are evident in the response to the 2022 invasion of Ukraine. On 2 March 2022 the General Assembly adopted Resolution ES-11/1 by 141 votes to five, with 35 abstentions, demanding the withdrawal of Russian forces. That near-universal vote is a powerful statement of norms, but the resolution is not binding, and a permanent member can block Security Council measures against itself. The International Criminal Court's warrant for Vladimir Putin, issued on 17 March 2023, is an accountability measure with the same structural limit: Russia is not a party to the Rome Statute, and the Court relies on states to make arrests.\n\nThe federal government's role in each of these reforms, through ratification and the enactment of implementing legislation, shows how Australia's part in world order has been shaped by its international commitments. Its ratification of the Arms Trade Treaty, its International Criminal Court Act and its Geneva Conventions Act each turn an international standard into domestic obligation. The effect of each depends on the government's willingness to implement and enforce it, which is the link between international reform and world order.\n\nLaw reform has therefore strengthened world order by creating binding standards on the arms trade, individual criminal responsibility for war crimes, humanitarian limits on hostilities and a framework for collective responses. Its role in promoting and maintaining world order is substantial, but it remains limited by consent and enforcement. Sovereignty, the Security Council's veto and the reliance on states to implement and enforce obligations mean that reform can change the rules without guaranteeing compliance. The most effective reforms link international standards to domestic implementation, and their value depends on the willingness of states to act on them.",
+                        "feedback": "Meets the top row by giving an informed judgement on several reforms, distinguishing binding standards, individual accountability and limits on hostilities, and testing each against consent and enforcement. The Ukraine example shows the limits of reform, and the closing paragraph gives a clear verdict.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-31b-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Law reform has contributed to world order by creating treaties and institutions. The Arms Trade Treaty regulates the international trade in conventional weapons. Australia ratified it in 2014 and it came into force at the end of that year. However, it only covers trade between countries and does not stop weapons moving within a country, so its effect is limited.\n\nThe International Criminal Court is another reform. It was set up by the Rome Statute, and Australia passed the International Criminal Court Act 2002 to help the Court work. The Court convicted Thomas Lubanga in 2012 for using child soldiers. This is an example of individuals being held responsible for war crimes, which supports world order because it discourages such crimes.\n\nThe Geneva Conventions are older rules that apply to war. They protect civilians and prisoners of war, and Australia is a party to them. They help to limit the harm caused by war, although they do not stop wars starting.\n\nThe Security Council is also important. In 2011 it passed a resolution about Libya that allowed member states to protect civilians, and Russia and China abstained. This shows how the Council can respond to a crisis, but it cannot always act because of the veto.\n\nAustralia's federal government has a role in each of these instruments, because it ratifies treaties and passes the laws that make them work in Australia. That role matters for world order, but it depends on the government's choices and on how well the rules are followed in practice.\n\nOverall, law reform has made the international system more orderly, but it depends on states agreeing to the rules and carrying them out. Law reform can help with world order, but it cannot force states to comply.\n\nThe Charter's framework is also relevant, because the Security Council can take action to keep peace, but its decisions need the support of the permanent members. This limits the impact of reforms that depend on the Council's authority. Reform has also developed through the Responsibility to Protect, a commitment that states have made, although its use remains disputed.",
+                        "feedback": "Meets the 11-15 row by identifying three reforms, the Arms Trade Treaty, the ICC and the Geneva Conventions, with examples such as Lubanga and Resolution 1973. The answer describes what each instrument does and gives a general closing view, but it does not weigh the reforms against one another or assess how far each has changed state behaviour; a clearer judgement on effectiveness would lift it to the 16-20 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-31b-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Law reform has created treaties such as the Arms Trade Treaty, which regulates the trade in weapons between countries. Australia is a party, having ratified the treaty in 2014. This helps promote world order, although weapons can still be used in conflicts, and the treaty does not cover weapons moving within a country, so its reach is limited.",
+                        "feedback": "Meets the 1-5 row by naming one reform and describing its purpose in general terms. Explaining how it promotes or maintains world order, and noting one limit, would lift it to the 6-10 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(b)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
                   }
                 ]
               },
@@ -35343,6 +36024,70 @@
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-31a",
+                    "question": "Analyse the challenges facing the law in promoting peace and resolving conflict.",
+                    "totalMarks": 25,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "LST-12-02",
+                      "LST-12-06",
+                      "LST-12-05",
+                      "LST-12-01"
+                    ],
+                    "markerNotes": [
+                      "The challenge question asks for analysis, not a list of institutions. Stronger answers show how the veto, state sovereignty and enforcement interact to limit the law's effect on peace.",
+                      "The best answers use the Charter's structure accurately. Article 2(4) prohibits the threat or use of force, Article 51 preserves self-defence until the Security Council has acted, and Article 27 requires the concurring votes of the permanent members on non-procedural decisions.",
+                      "Resolution 1973 was passed by ten votes to none with five abstentions, and Russia and China abstained rather than vetoed. Describing it as unanimous is a factual slip."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the International Court of Justice can enforce its own judgments. It depends on states to comply with them.",
+                      "Stating that Russia must arrest Vladimir Putin under the ICC warrant. Russia is not an ICC member, so any arrest depends on other states.",
+                      "Calling General Assembly resolutions binding. Resolution ES-11/1 was adopted by a large majority, but it does not impose binding obligations."
+                    ],
+                    "keywords": [
+                      "state sovereignty",
+                      "use of force",
+                      "Security Council",
+                      "veto",
+                      "self-defence",
+                      "International Criminal Court",
+                      "Responsibility to Protect"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of the law concerning world order; Provides an informed analysis of the challenges facing the law in promoting peace and resolving conflict; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of the law concerning world order; Provides a sound analysis of the challenges facing the law in promoting peace and resolving conflict; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates an understanding of laws relating to world order; Provides some analysis of the challenges facing the law in promoting peace and resolving conflict; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of the law concerning world order; Makes statements about the challenges facing the law in promoting peace and resolving conflict; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about the law concerning world order; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-31a-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The law's capacity to promote peace and resolve conflict is shaped by the structure of international law, which is built on the sovereignty of states. The Charter of the United Nations sets the basic framework. Article 2(4) requires members to refrain from the threat or use of force, Article 39 gives the Security Council responsibility to determine the existence of any threat to the peace, breach of the peace or act of aggression, and Article 51 preserves the inherent right of self-defence where an armed attack occurs until the Council has taken the necessary measures. The framework is clear in principle. In practice it faces three challenges: the veto held by the permanent members, the protection that sovereignty gives states against outside intervention, and the difficulty of enforcing decisions against states and individuals.\n\nThe first challenge is the veto. Under Article 27, a decision of the Security Council on a non-procedural matter requires nine affirmative votes including the concurring votes of the permanent members, so any one of them can block collective action. The Charter's procedure does allow abstention, and the Council acted in March 2011 when Resolution 1973 was adopted by ten votes to none with five abstentions. The resolution authorised all necessary measures to protect civilians in Libya, and Russia and China abstained rather than vetoing. The episode shows that the law can respond to conflict, but only where the permanent members choose not to block it, which means that conflicts involving a permanent member are the hardest to address.\n\nThe second challenge is that the prohibition on force is weakest when a permanent member is itself the aggressor. On 2 March 2022 the General Assembly, which can recommend but cannot impose binding measures, adopted Resolution ES-11/1 by 141 votes to five with 35 abstentions. It condemned the invasion of Ukraine and demanded the withdrawal of Russian forces. The result reflects near-universal opinion, but it is not binding, and Russia's permanent seat gives it a veto over Security Council measures against it. The law's response to the invasion therefore depends on other institutions and on the choices of individual states. The episode shows the gap between a strong norm and an effective remedy.\n\nThe third challenge is that state sovereignty limits how far international law can be enforced even after a breach is established. In Military and Paramilitary Activities in and against Nicaragua, the International Court of Justice held in 1986 that the United States had breached its customary obligation not to use force against another state. The Court relied on customary law, because the United States had reserved its position on multilateral treaties. Yet the Court depends on states accepting its jurisdiction and complying with its decisions, and sovereignty allows states to resist both. The case shows that the prohibition on force is firmly established, but its enforcement depends on the consent of the states whose conduct it governs.\n\nThe International Criminal Court offers a different response, by prosecuting individuals rather than states. The Rome Statute entered into force generally on 1 July 2002, and for Australia on 1 September 2002, and Australia gave effect to the Court's operation in domestic law through the International Criminal Court Act 2002 (Cth), which provides for the arrest and surrender of suspects. On 17 March 2023 the Court's judges issued arrest warrants for the Russian President, Vladimir Putin, and the Russian children's rights commissioner, alleging the unlawful deportation and transfer of children from occupied Ukrainian territory. The warrants show the reach of the law, but Russia is not a member of the Court and the Court has no police force, so enforcement depends on member states detaining suspects who enter their territory.\n\nThe fourth challenge concerns the protection of civilians. The World Summit Outcome of 2005, endorsed by the General Assembly in resolution 60/1, affirmed that each state has a responsibility to protect its population from genocide, war crimes, ethnic cleansing and crimes against humanity, and that the international community should use diplomatic, humanitarian and other peaceful means in accordance with Chapters VI and VIII of the Charter. The Security Council reaffirmed these paragraphs in 2006. The principle, known as Responsibility to Protect, is contested because its use depends on Security Council agreement, and any action must remain consistent with the Charter. Resolution 1973 was adopted on a protection of civilians rationale, yet it shows that the principle does not remove the political obstacles to using it.\n\nThe challenges facing the law in promoting peace and resolving conflict therefore interact. The prohibition on force is clear, but the veto can stop collective action, General Assembly resolutions lack binding effect, the International Court of Justice depends on consent, and the International Criminal Court depends on states to enforce its warrants. State sovereignty protects states and also obstructs the resolution of conflict between them. The law can promote peace where the great powers agree and where states accept the jurisdiction of courts, but its limits lie in the political structure of the international system more than in any absence of legal rules.",
+                        "feedback": "Meets the top row by giving an informed analysis of four linked challenges, using the Charter articles, Resolution 1973, the Nicaragua judgment and the Putin warrant as integrated examples. The closing paragraph shows how the veto, sovereignty and enforcement combine to limit the law.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-31a-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The law faces challenges in promoting peace and resolving conflict because the international system relies on states. The Charter of the United Nations prohibits the threat or use of force in Article 2(4), and it allows the Security Council to decide on measures to maintain peace. However, these rules do not always work in practice.\n\nOne challenge is the veto. The Security Council has five permanent members, and a substantive decision needs their concurring votes. This means a permanent member can block action against itself, which makes it difficult for the Council to respond to conflicts involving the great powers. In 2011 the Council passed Resolution 1973 to protect civilians in Libya, but Russia and China abstained. The resolution showed that the Council can act, but only where the permanent members do not block it.\n\nAnother challenge is state sovereignty. States do not like to be bound by international decisions. The International Court of Justice found that the United States had breached the rule against the use of force in the Nicaragua case in 1986. Even though the Court made a finding against the United States, the Court relies on states to comply with its judgments. This shows that sovereignty can limit the law.\n\nThe International Criminal Court is another mechanism. It can issue arrest warrants for individuals, such as the warrant for Vladimir Putin in 2023. However, Russia is not a member of the Court, so the warrant is hard to enforce. This is a challenge for the Court.\n\nArticle 51 of the Charter also matters. It preserves the right of self-defence where an armed attack occurs, and states often invoke it. The difficulty is deciding when a use of force is an armed attack and when it is an unlawful attempt to avoid the Charter's rules. Both sides in a conflict can say they are acting in self-defence, and the Council is not always able to settle the question.\n\nThe Responsibility to Protect principle is also relevant. It was endorsed in 2005 and reaffirmed by the Security Council, but states disagree about when it should be used. Some say it protects civilians, and others say it can be used as a pretext for intervention.\n\nThe General Assembly has also condemned the invasion of Ukraine, but its resolutions are not binding. Therefore the law struggles to promote peace in these circumstances.",
+                        "feedback": "Meets the 11-15 row by identifying the veto, sovereignty and the ICC as challenges, with examples including Resolution 1973 and the Nicaragua case. Each example is described rather than analysed in relation to the others, and the sample does not say how far the law succeeds; a judgement on the limits of enforcement would lift it to the 16-20 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-31a-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The United Nations Charter prohibits the use of force between states, and the Security Council is responsible for keeping the peace. Some countries do not follow international law, which makes it hard for the law to promote peace. The veto also means the Council sometimes cannot act when there is a conflict. The Charter also allows the Council to respond to threats, but its decisions depend on the permanent members.",
+                        "feedback": "Meets the 1-5 row by writing in general terms about the Charter and non-compliance, with no specific example or analysis. Naming one challenge, such as the veto, with an example would lift it to the 6-10 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(a)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -36448,6 +37193,69 @@
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-30b",
+                    "question": "Evaluate the role of law reform in recognising rights and enforcing responsibilities in the workplace.",
+                    "totalMarks": 25,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "LST-12-03",
+                      "LST-12-02",
+                      "LST-12-06",
+                      "LST-12-04"
+                    ],
+                    "markerNotes": [
+                      "The question asks for an evaluation of law reform, so each reform needs a judgement about how far it has recognised a right or enforced a responsibility. A description of the Act earns little on its own.",
+                      "Strong answers separate the recognition of rights (equal remuneration, same job, same pay, right to disconnect) from the enforcement of responsibilities (positive duty, superannuation timing, minimum standards orders).",
+                      "Dates matter. The right to disconnect began for employers with 15 or more employees on 26 August 2024 and for small business employees on 26 August 2025. An answer that treats it as applying to everyone from 2024 is inaccurate."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the right to disconnect as an absolute right to ignore work contact. The refusal must be reasonable, and employers may still contact employees.",
+                      "Treating the equal remuneration reforms as a guarantee of equal pay in every case, without explaining that the Fair Work Commission must make an order.",
+                      "Writing about law reform in general terms, such as 'the government introduced new laws', without naming the Act or the reform's effect."
+                    ],
+                    "keywords": [
+                      "law reform",
+                      "equal remuneration",
+                      "same job, same pay",
+                      "right to disconnect",
+                      "positive duty",
+                      "employee-like workers",
+                      "enforcing responsibilities"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of law relating to the workplace; Provides an informed judgement about the role of law reform in recognising rights and enforcing responsibilities in the workplace; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of law relating the workplace; Provides a sound judgement about the role of law reform in recognising rights and enforcing responsibilities in the workplace; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates some understanding of law relating to the workplace; Provides some judgement about the role of law reform in recognising rights and enforcing responsibilities in the workplace; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of law relating to the workplace; Makes statements about the role of law reform in recognising rights and enforcing responsibilities in the workplace; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about laws relating to the workplace; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-30b-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The role of law reform in recognising workplace rights and enforcing workplace responsibilities is measured by the legal settings it changes. A reform should be judged by whether it recognises a right that did not exist before or makes an existing right enforceable, and by whether the responsibility it imposes is backed by penalties or by regulators able to enforce it. Since 2022 Australia has made several significant reforms in this area. On balance they have been effective in recognising rights, but the enforcement of responsibilities remains the weaker element of the system.\n\nThe first reform is the Fair Work Legislation Amendment (Secure Jobs, Better Pay) Act 2022 (Cth), which received Royal Assent on 6 December 2022. It reworked the equal remuneration provisions of the Fair Work Act so that the Fair Work Commission can order pay increases where work of equal or comparable value is paid unequally. The Commission can also compare occupations and industries and consider whether work has been historically undervalued because of gender. This recognises a right to equal remuneration that is not confined to comparing individual employees, and it changes the question from whether a pay difference exists to whether the work has been valued fairly.\n\nThe second reform is the same job, same pay principle introduced by the Closing Loopholes legislation, which received Royal Assent on 14 December 2023. Under it the Fair Work Commission can order that labour hire workers be paid at least the rate under the host employer's enterprise agreement where they perform the same job. The reform recognises a right to equal treatment for workers who are otherwise outside the host's employment relationship, and it places a responsibility on the labour hire employer and the host. Its limit is procedural: unions, labour hire workers or host employers must apply to the Commission, so the right depends on someone bringing the application.\n\nThe third reform is the right to disconnect, inserted by the Fair Work Legislation Amendment (Closing Loopholes No. 2) Act 2024. It applied from 26 August 2024 to employees of employers with 15 or more employees, and from 26 August 2025 to employees of small businesses. Employees may refuse contact outside working hours if the refusal is reasonable. The right responds to changing working patterns and recognises a workplace right that did not previously exist. Its limits are the reasonableness requirement and the fact that employers are not barred from making contact, so the right depends on workers' willingness and ability to assert it.\n\nThe fourth reform concerns employee-like workers who perform digital platform work. The Closing Loopholes No. 2 Act 2024 created a regime under which the Fair Work Commission can make minimum standards orders for regulated workers, including workers who deliver food and groceries through apps, and the Commission has begun using that power. The regime imposes responsibilities on the platforms that engage those workers. Its significance is that it extends minimum standards to workers who would otherwise fall outside the employment protections. Its outcomes depend on the Commission's orders and on the Fair Work Ombudsman's enforcement, both of which are still developing.\n\nThe fifth reform is the positive duty in section 47C of the Sex Discrimination Act 1984 (Cth). Following the Australian Human Rights Commission's Respect@Work report in 2020, the duty requires employers, and persons conducting a business or undertaking, to take reasonable and proportionate measures to eliminate, as far as possible, sex discrimination and sexual harassment. The duty shifts responsibility from individual complainants to employers, which is a clear example of law reform enforcing responsibilities. The Commission's compliance powers commenced on 12 December 2023. Its effectiveness depends on whether the measures taken are reasonable in light of the business's size and circumstances, and on the Commission's use of its powers.\n\nA further reform is the Treasury Laws Amendment (Payday Superannuation) Act 2025, which received Royal Assent in November 2025 and takes effect on 1 July 2026. It requires superannuation to be paid with each pay event rather than within a window after each quarter. The reform enforces an obligation that employers already owe, and it makes underpayment visible sooner. It does not create a new right, but it makes an existing entitlement easier to enforce in practice.\n\nLaw reform has therefore been effective in recognising new rights, including equal remuneration for work of equal or comparable value, the same job, same pay principle for labour hire workers and the right to disconnect. It has also enforced responsibilities through the positive duty and the superannuation timing rule. Its effectiveness has two limits. Many of the new rights depend on workers or unions applying to the Commission, so access to justice remains a barrier. The responsibilities also depend on regulators and courts with finite resources, and standards such as reasonableness leave room for disagreement. The law recognises rights more readily than it enforces responsibilities, and the value of each reform will depend on the resources given to enforcement.",
+                        "feedback": "Meets the top row by giving an informed judgement on five reforms, separating the recognition of rights from the enforcement of responsibilities. The closing paragraph gives a clear verdict on where reform has succeeded and where it is limited.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-30b-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Law reform in the workplace has recognised several rights. The Fair Work Legislation Amendment (Secure Jobs, Better Pay) Act 2022 (Cth) changed the equal remuneration provisions so the Fair Work Commission can order pay increases. The Closing Loopholes legislation of 2023 also made same job, same pay available for labour hire workers, which helps workers paid less than others doing the same job.\n\nEqual remuneration is a long-standing concern, and the reform addresses it by allowing the Commission to look at whole occupations and industries, not only individual pay comparisons. This is a useful change, but workers still need to bring applications, and the process can be slow.\n\nThe right to disconnect is another reform. Since 2024 employees of larger businesses can refuse contact outside work hours, and since 2025 this has applied to small business employees too. This protects workers, but employers may still contact them and the refusal must be reasonable. Workers may not feel able to use it.\n\nThe positive duty in the Sex Discrimination Act also places responsibility on employers to prevent sexual harassment. The Australian Human Rights Commission recommended this after its Respect@Work report. Employers now need to take reasonable and proportionate steps, but it is hard to know what is reasonable for each business.\n\nThe labour hire reform also affects host employers, who may be asked to show that the workers they use are paid properly. That is a responsibility the law now imposes more clearly.\n\nOverall, law reform has made the workplace fairer, because it has given new rights and imposed new responsibilities on employers. These reforms are only effective if workers can enforce them and employers comply. The Fair Work Commission and the Fair Work Ombudsman have an important role in this, but breaches are not always detected. Reform is useful but needs enforcement to be effective.\n\nThe positive duty also gives the Australian Human Rights Commission powers to ensure compliance, which is a significant change for employers. Whether it works will depend on how those powers are used.",
+                        "feedback": "Meets the 11-15 row by identifying three reforms and linking each to a right or a responsibility, with the Sex Discrimination Act as an example. The judgement is a closing summary, and the answer does not weigh the reforms against one another or explain why enforcement matters; a clearer verdict on which reform has done most would lift it to the 16-20 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-30b-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Law reform in the workplace has given workers some new rights. For example, the right to disconnect allows employees to refuse contact outside work hours. Employers also have responsibilities under the Fair Work Act, which the law now enforces. The positive duty in the Sex Discrimination Act requires employers to take steps to prevent sexual harassment, and the reform helps workers who might otherwise be unable to complain.",
+                        "feedback": "Meets the 1-5 row by naming two reforms and describing them in general terms, with no judgement on their role. Explaining how each reform recognises a right, and what limits enforcing it, would lift it to the 6-10 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30(b)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
                   }
                 ]
               },
@@ -36875,6 +37683,70 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-lst-hsc-2026-30a",
+                    "question": "Analyse the challenges facing the law in achieving justice in the workplace.",
+                    "totalMarks": 25,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "LST-12-03",
+                      "LST-12-02",
+                      "LST-12-06",
+                      "LST-12-04"
+                    ],
+                    "markerNotes": [
+                      "Stronger answers do not treat the workplace as one system. They separate challenges of access (the 21-day limit for unfair dismissal claims), challenges of classification (sham contracting, employee-like workers) and challenges of enforcement.",
+                      "Quest is the best example of the law responding to a challenge. Students who cite it should say what the High Court decided, that the protection applied through a labour hire intermediary, and why that matters for justice.",
+                      "The question asks for analysis of challenges. An answer that lists the challenges without showing how they limit justice for employers and employees will sit in the middle rows, however many Acts it names."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying an employee who misses the 21-day deadline can still bring an unfair dismissal claim. Extensions exist, but they are discretionary and not automatic.",
+                      "Describing the Fair Work Act as protecting all workers equally, without addressing independent contractors, casuals or employee-like workers.",
+                      "Confusing the Fair Work Ombudsman, which enforces compliance, with the Fair Work Commission, which resolves disputes and makes orders."
+                    ],
+                    "keywords": [
+                      "Fair Work Act 2009",
+                      "unfair dismissal",
+                      "sham contracting",
+                      "National Employment Standards",
+                      "independent contractor",
+                      "employee-like workers",
+                      "right to disconnect"
+                    ],
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of workplace law; Provides an informed analysis of the challenges facing the law in achieving justice for employers and employees; Integrates relevant examples such as legislation, cases, media, international instruments and documents; Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of workplace law; Provides a sound analysis of the challenges facing the law in achieving justice for employers and employees; Uses relevant examples such as legislation, cases, media, international instruments and documents; Presents a logical and cohesive response to the question using relevant legal terminology and concepts\n11-15 marks: Demonstrates an understanding of workplace law; Provides some analysis of the challenges facing the law in achieving justice for employers and employees; Makes some reference to examples such as legislation, cases, media, international instruments and documents; Presents a structured response to the question using relevant legal terminology and concepts\n6-10 marks: Demonstrates limited understanding of workplace law; Makes statements about the challenges facing the law in achieving justice for employers and employees; Makes limited reference to examples such as legislation, cases, media, international instruments and documents; Uses some relevant legal terminology\n1-5 marks: Writes in general terms about workplace law; May include reference to legislation, cases, media, international instruments and documents; May refer to general legal terms",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-lst-hsc-2026-30a-1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Workplace law in Australia rests on the Fair Work Act 2009 (Cth), which sets the National Employment Standards, the minimum entitlements that apply across the national system, and regulates modern awards, enterprise agreements and the resolution of disputes. The Fair Work Commission resolves disputes and makes orders, and the Fair Work Ombudsman enforces compliance. The challenges facing the law in achieving justice for employers and employees arise from the time limits for claims, from the classification of workers, from the way new forms of work fall outside traditional employment, and from the enforcement of rights once they are recognised.\n\nThe first challenge is the short time limit for seeking a remedy. An employee who wishes to pursue an unfair dismissal claim must apply to the Fair Work Commission within 21 days after the dismissal took effect, under section 394 of the Fair Work Act, although the Commission may extend that period. The rule protects employers from stale claims, but it places the burden on a worker who may be in shock, unfamiliar with the law or dependent on a single income. A worker who misses the deadline may lose a remedy that the substantive protection against dismissal that is harsh, unjust or unreasonable would otherwise provide.\n\nThe second challenge is sham contracting, the misclassification of workers as independent contractors. Sections 357 to 359 of the Fair Work Act prohibit an employer from misrepresenting an employment relationship as an independent contract, and from threatening to dismiss an employee so they can be re-engaged as a contractor to do the same work. In Fair Work Ombudsman v Quest South Perth Holdings Pty Ltd [2015] HCA 45, the High Court held that the protection applied to housekeepers who were converted into contractors through a labour hire intermediary but continued to do the same work for the same employer. The decision strengthened the law, but it also shows that enforcement depends on the Fair Work Ombudsman identifying the arrangement and bringing proceedings through several courts.\n\nThe third challenge is that the law was designed around traditional employment, and digital work fits awkwardly within it. The Closing Loopholes No. 2 Act 2024 gave the Fair Work Commission power to make minimum standards orders for regulated workers, including employee-like workers who perform digital platform work, such as delivering food and groceries through apps. This responds to a real gap, since such workers may be engaged as contractors without the protections of employees. However, the regime is new, the Commission's first minimum standards order was an interim order for on-demand delivery workers, and enforcement depends on the Fair Work Ombudsman and on applications being made. The law's response to changing work is therefore slower than the changes themselves.\n\nA fourth challenge concerns the balance between employers' demands and workers' wellbeing, which the right to disconnect addresses. From 26 August 2024 employees of employers with 15 or more employees could refuse contact outside their working hours, and from 26 August 2025 the right extended to employees of small businesses. The protection is qualified, however. The refusal must be reasonable, employers are not barred from contacting employees, and casual employees are covered only if engaged on a regular and systematic basis. Whether the right is effective depends on how the Commission applies the reasonableness standard across very different workplaces.\n\nThe fifth challenge concerns discrimination and harassment. The Australian Human Rights Commission's Respect@Work report of 2020 found that about one in three people had experienced sexual harassment at work in the previous five years, and it recommended a positive duty on employers. Section 47C of the Sex Discrimination Act 1984 (Cth) now requires employers to take reasonable and proportionate measures to eliminate, as far as possible, sex discrimination and sexual harassment, and the Commission's compliance powers commenced on 12 December 2023. Yet the standard depends on the size, nature and circumstances of the business, which makes compliance difficult to assess and enforce.\n\nFinally, the enforcement of pay obligations remains a challenge. From 1 July 2026, under the Treasury Laws Amendment (Payday Superannuation) Act 2025, superannuation must be paid with each pay event rather than within a window after each quarter, so an underpayment becomes visible sooner. That is a valuable change, but it depends on employers' compliance and on regulators detecting breaches. Where an employer deliberately underpays, the protection of the law is only as strong as the penalties and the resources available to pursue them.\n\nThe challenges facing the law in achieving justice in the workplace therefore arise on several fronts. A 21-day limit can exclude a worker from a remedy, classification rules let an employer avoid obligations through contracting arrangements, new forms of digital work fall into gaps, harassment is addressed by prevention duties that are hard to measure, and enforcement depends on regulators and courts with finite resources. The law is comprehensive in what it promises, but justice depends on access, classification and enforcement. Until each of those is addressed, the protections of the Fair Work Act will be realised unevenly across employers and employees.",
+                        "feedback": "Meets the top row by giving an informed analysis of five linked challenges, integrating section 394, the Quest decision, the Closing Loopholes No. 2 Act 2024 and section 47C. The closing paragraph explains how access, classification and enforcement combine to limit justice.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-30a-2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The Fair Work Act 2009 (Cth) is the main source of workplace law in Australia. It sets out the National Employment Standards, which are minimum entitlements for employees, and it allows employees to challenge dismissals that are unfair. The law faces challenges in achieving justice for employers and employees, and some of these are discussed below.\n\nOne challenge is that employees must act quickly. An employee who has been dismissed must apply to the Fair Work Commission within 21 days. If they do not, they may lose the chance to have their dismissal reviewed. This can be unfair to employees who did not know about the time limit, and it may favour employers who can rely on the deadline.\n\nAnother challenge is that some workers are classified as independent contractors when they are really employees. The Fair Work Act prohibits sham contracting, and in the Quest case the High Court said the protection applied even when a labour hire company was involved. This shows that the law has been used to protect workers, but also that employers still try to avoid their obligations by changing how the work is described.\n\nCasual workers are another group. Casual employees have fewer entitlements than permanent employees, and the right to disconnect covers casual employees only if they are engaged on a regular and systematic basis. Many casual workers are unsure of their status, and this makes it hard for them to claim their rights.\n\nNew forms of work are also a challenge. Workers who deliver food through apps may not be employees, and the Closing Loopholes No. 2 Act 2024 now allows the Fair Work Commission to make minimum standards orders for them. This is a good step, but it is new and not yet fully tested.\n\nThe right to disconnect is another issue. Employees can refuse to answer work contact outside their hours, which is a benefit. However, the refusal must be reasonable, so there may be disagreement about whether a refusal is reasonable. Employers may also still contact employees.\n\nWorkers who do not speak English well, or who are unfamiliar with the system, may have difficulty making claims. The Fair Work Ombudsman provides information, but many workers still find the system confusing.\n\nIn summary, the Fair Work Act protects workers in many ways, but there are challenges in relation to time limits, sham contracting, casual and new forms of work, and the right to disconnect.",
+                        "feedback": "Meets the 11-15 row by giving some analysis of time limits and sham contracting, citing the Quest case and the 2024 Act. The sample is largely a list of issues, and the right to disconnect is described rather than evaluated; linking each challenge to whether the law achieves justice for both employers and employees would lift it to the 16-20 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-lst-hsc-2026-30a-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Fair Work Act 2009 (Cth) covers workplace law. Employees have minimum entitlements, and employers must follow the law. Some workplaces do not follow the law, and workers may not know their rights or be able to make a claim on time. The Fair Work Commission and the Fair Work Ombudsman are involved in resolving problems, and workers can make complaints if their rights are not respected.",
+                        "feedback": "Meets the 1-5 row by writing in general terms about workplace law, naming one Act without analysis. Naming a specific challenge, such as the 21-day limit for unfair dismissal claims, with an example would lift it to the 6-10 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding of legal issues relevant to the question\n• communicate using relevant legal terminology and concepts\n• refer to relevant examples such as legislation, cases, media, international instruments and documents\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30(a)",
+                    "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+                    "bandCeiling": 6
                   }
                 ]
               },
