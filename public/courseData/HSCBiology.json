@@ -5948,6 +5948,52 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "21(a)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-21b",
+                    "question": "Outline how ONE feature of DNA allows replication to occur.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "BI-11-01"
+                    ],
+                    "markerNotes": [
+                      "The top row needs ONE feature of DNA and a statement of how that feature allows replication to occur. A feature named without its role in replication reaches only the 1-mark row.",
+                      "Accept any one feature of DNA that is explicitly linked to replication. The link is the point being assessed, so a feature without it does not count."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the structure of DNA without saying how the feature allows replication to occur.",
+                      "Describes the enzymes of replication instead of a feature of DNA."
+                    ],
+                    "keywords": [
+                      "double helical structure",
+                      "two strands",
+                      "templates",
+                      "replication"
+                    ],
+                    "markingCriteria": "2 marks: Outlines how ONE feature of DNA allows replication to occur\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-21b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "DNA has a double helical structure consisting of two strands which act as templates for replication.",
+                        "feedback": "Meets the top row: it outlines one feature of DNA, the double helix with two strands, and says how it allows replication by acting as templates.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-21b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "DNA is made of nucleotides that are joined together in a chain.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about DNA but no feature linked to replication. Naming one feature and stating how it allows replication to occur would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -6471,6 +6517,60 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-21a",
+                    "question": "Contrast ONE feature of the DNA in prokaryotes and eukaryotes.",
+                    "totalMarks": 2,
+                    "verb": "CONTRAST",
+                    "linkedOutcomes": [
+                      "BI-11-01"
+                    ],
+                    "markerNotes": [
+                      "The top row needs ONE feature of DNA contrasted across both cell types. A feature described for one cell only, or two features, does not meet the contrast.",
+                      "Accept any single feature of DNA that is contrasted across both cell types, such as its shape or how it is packaged. NESA lists other valid features in its answers-could-include list."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the DNA of each cell separately without making a contrast.",
+                      "Contrasts the cells' overall structure, such as whether they have organelles, rather than a feature of the DNA."
+                    ],
+                    "keywords": [
+                      "prokaryotic cell",
+                      "eukaryotic cell",
+                      "circular",
+                      "linear",
+                      "DNA"
+                    ],
+                    "markingCriteria": "2 marks: Contrasts ONE feature of DNA in both prokaryotic and eukaryotic cells\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-21a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "DNA in a prokaryotic cell is circular whereas the DNA in a eukaryotic cell is linear.",
+                        "feedback": "Meets the top row: it contrasts one feature of the DNA, its shape, across both cell types in a single sentence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-21a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both prokaryotic and eukaryotic cells contain DNA, which carries genetic information.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about DNA but makes no contrast. Contrasting one feature of the DNA between the two cell types would reach the 2-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "A prokaryotic and eukaryotic cell are shown.\nStimulus: Diagram: Two cells side by side. The prokaryote, labelled Prokaryote, is a rounded rectangle with a double outline containing a small circle labelled Plasmid and a thick coiled loop. The eukaryote, labelled Eukaryote, is a large circle containing a smaller circle (nucleus) with thin wavy strands. Two arrows from the label DNA point to the coiled loop in the prokaryote and to the wavy strands inside the eukaryote's nucleus.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bio-hsc-2026-21a",
+                      "alt": "Diagrams of a prokaryotic cell with a plasmid and coiled DNA, and a eukaryotic cell with DNA inside a nucleus.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bio-2026-21a.png"
+                    }
                   }
                 ]
               },
@@ -10426,6 +10526,69 @@
                       "alt": "Three graphs of plasma glucose, insulin and glucagon against time (0 to 5 hours) after a carbohydrate meal at 1 hour, with source line.",
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-31a.png"
+                    }
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-27b",
+                    "question": "Describe the role of all THREE of these hormones during pregnancy and birth. In your answer, refer to the data shown on the graph.",
+                    "totalMarks": 4,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "BI-11-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs all three hormones described, each with its role in pregnancy or birth, and each supported by a reference to the table or graph. Describing two hormones reaches the 3-mark row.",
+                      "NESA's sample credits hCG directly with the uterine wall. The more accurate account is that hCG keeps the corpus luteum making progesterone, which maintains the lining. Credit either account.",
+                      "NESA's sample credits oxytocin with dilating the cervix. Oxytocin drives uterine contractions, and the cervix dilates mainly through those contractions and pressure from the fetal head. Credit either account."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes what each hormone does in general without referring to the table or graph.",
+                      "Uses the graph values, such as the peak at week 10, without saying what the hormone does in pregnancy or birth."
+                    ],
+                    "keywords": [
+                      "hCG",
+                      "Progesterone",
+                      "Oxytocin",
+                      "uterine lining",
+                      "contractions"
+                    ],
+                    "markingCriteria": "4 marks: Describes the role of all THREE hormones during pregnancy and birth; Includes references to the data\n3 marks: Outlines the role of some of the hormones during pregnancy and birth; Includes reference to the data\n2 marks: Demonstrates some understanding of pregnancy hormone(s)\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-27b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "hCG maintains the thickness of the uterine wall which peaks at week 10 and stops menstruation during pregnancy. Progesterone maintains the uterine lining during pregnancy. Oxytocin peaks at week 40, inducing contractions and dilation of the cervix during birth.",
+                        "feedback": "Meets the top row: it describes the role of all three hormones and refers to the data, such as hCG's peak at week 10.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-27b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Progesterone keeps the uterine lining thick during pregnancy, and the table shows its level peaking near week 35. hCG peaks at week 10 and keeps the corpus luteum making progesterone.",
+                        "feedback": "Meets the 3-mark row: it outlines the roles of two hormones with reference to the table and graph, but leaves out oxytocin. Describing oxytocin's role in birth, using its timing on the graph, would reach the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-27b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Oxytocin is released at the end of pregnancy, as the graph shows.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about one hormone but does not describe its role. Describing a hormone's role in pregnancy or birth, with data, would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The changes in hormone levels of a pregnant woman were measured for hCG, oxytocin and progesterone. The levels of progesterone are tabulated and the levels of hCG and oxytocin are plotted.\nStimulus: Table: Week of pregnancy | Relative level of progesterone (% of max). 0 | 0. 5 | 8. 10 | 13. 15 | 14. 20 | 24. 25 | 43. 30 | 80. 35 | 100. 40 | 96.\nStimulus: Graph: Line graph. Vertical axis 'Relative level of hormone (% of max)' from 0 to 100, gridlines every 10. Horizontal axis 'Weeks' from 0 to 45, gridlines every 5. KEY: Oxytocin is a dashed line; hCG is a dotted line. hCG: about 0 at week 0, about 5 at week 5, peaks at 100 at week 10, about 50 at week 15, about 24 at week 20, about 25 at week 25, about 22 at week 30, about 26 at week 35 and about 18 at week 40. Oxytocin: about 0 at week 37, rising to about 50 at week 40, then falling to 0 at week 43. Values are approximate, read from the graph.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bio-hsc-2026-27b",
+                      "alt": "Table of progesterone levels by week of pregnancy, above a graph of hCG and oxytocin levels against weeks.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bio-2026-27b.png"
                     }
                   }
                 ]
@@ -18175,6 +18338,64 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "28(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-28",
+                    "question": "Describe the steps involved in the construction of a polypeptide chain following the completion of transcription.",
+                    "totalMarks": 5,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "BI-12-01",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "The top row needs every stage of translation after transcription, in order, including the role of tRNA and the release of the chain at a stop codon. Missing the release step reaches the 4-mark row.",
+                      "NESA's sample says tRNA carry anticodons. The anticodon is part of each tRNA, and each tRNA carries the amino acid matched to the codon it pairs with. Credit either wording that states both."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes transcription, the mRNA being made in the nucleus, instead of the steps that follow it.",
+                      "Says the ribosome makes the mRNA, or leaves out how the polypeptide chain is released."
+                    ],
+                    "keywords": [
+                      "ribosome",
+                      "codons",
+                      "tRNA",
+                      "peptide bonds",
+                      "polypeptide chain",
+                      "STOP codon"
+                    ],
+                    "markingCriteria": "5 marks: Describes ALL of the steps to form a polypeptide chain after transcription\n4 marks: Describes most of the steps to form a polypeptide chain after transcription\n3 marks: Outlines some of the steps to form a polypeptide chain after transcription\n2 marks: Demonstrates some understanding of the process of translation\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-28-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The ribosome binds to mRNA, scanning for the start codon.\n\nRibosome moves down the mRNA, reading codons, tRNA carry anticodons bringing amino acids to the ribosome. The amino acids are connected by peptide bonds, to form a growing polypeptide chain.\n\nWhen the ribosome reaches a STOP codon on mRNA this causes polypeptide chain to be released.",
+                        "feedback": "Meets the top row: it describes the steps in order, from ribosome binding to release at the STOP codon, including the role of tRNA and peptide bonds. Naming how each tRNA pairs with its codon would make the account more precise.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-28-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The mRNA leaves the nucleus and attaches to a ribosome in the cytoplasm. tRNA molecules bring amino acids to the ribosome, and these are joined together to form a chain.",
+                        "feedback": "Meets the 3-mark row: it outlines some of the steps, the mRNA reaching the ribosome and amino acids being joined. It leaves out the reading of codons and the release of the chain; adding the release at a stop codon would reach the 4-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-28-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A ribosome uses mRNA to make a protein.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about translation without describing any step. Describing two steps in order would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The process of transcription ends with a strand of messenger RNA (mRNA) being produced within the nucleus of a eukaryotic cell.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -19811,6 +20032,55 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "33(b)(i)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-32a",
+                    "question": "The inheritance of coat colour in rabbits is an example of multiple alleles. What are multiple alleles?",
+                    "totalMarks": 2,
+                    "verb": "DEFINE",
+                    "linkedOutcomes": [
+                      "BI-12-01",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a definition that states the number of versions (three or more) and that they occur within a population. A definition without the number reaches only the 1-mark row.",
+                      "Accept 'more than two alleles' as equivalent to 'three or more'."
+                    ],
+                    "commonStudentErrors": [
+                      "Defines a single allele or a gene, rather than the situation in which a gene has several alleles.",
+                      "Describes dominance patterns, which are a different idea from multiple alleles."
+                    ],
+                    "keywords": [
+                      "alleles",
+                      "three or more",
+                      "different versions",
+                      "gene",
+                      "population"
+                    ],
+                    "markingCriteria": "2 marks: Provides a suitable definition\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-32a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "Multiple alleles refers to three or more different versions of a gene within a population.",
+                        "feedback": "Meets the top row: it gives a suitable definition, stating the number of versions and that they occur within a population.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-32a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Multiple alleles are different versions of a gene.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about alleles but leaves out how many versions there are and where they occur. Naming those two features would reach the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Coat colour in rabbits is inherited according to the alleles shown in the table. Each allele has a different phenotype.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "32(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -20465,6 +20735,61 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "31(b)(ii)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-35",
+                    "question": "Assess the impact of a mutation in a segment of non-coding DNA.",
+                    "totalMarks": 4,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the impact traced through gene regulation or gene expression, and a statement that some mutations in non-coding DNA have no effect on protein synthesis. An answer about changed amino acids describes coding DNA and reaches the 2-mark row.",
+                      "NESA's sample is kept as printed, including the spelling 'promotors'. Accept a documented example, such as a TERT promoter mutation that stops telomerase silencing in some cancer cells."
+                    ],
+                    "commonStudentErrors": [
+                      "Treats any mutation in non-coding DNA as changing the amino acids of a protein.",
+                      "Assumes a mutation in non-coding DNA always harms the organism, without considering that it may have no effect."
+                    ],
+                    "keywords": [
+                      "non-coding",
+                      "gene regulation",
+                      "gene expression",
+                      "introns",
+                      "protein synthesis"
+                    ],
+                    "markingCriteria": "4 marks: Provides a thorough assessment of the impact of a mutation on non-coding DNA\n3 marks: Provides a sound assessment of the impact of a mutation on non-coding DNA\n2 marks: Demonstrates some understanding of non-coding DNA or the impact of a mutation\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-35-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Mutations within the non-coding DNA segment of an organism can disrupt the synthesis of proteins by disrupting gene regulation rather than protein structure. This causes significant, sometimes harmful effects including cancer and developmental disorders.\n\nThese mutations can affect promotors or introns which can alter gene expression. This can increase the rate at which a protein is produced or stop the production of a protein altogether. A mutation in non-coding segments of DNA may have no impact on protein synthesis.",
+                        "feedback": "Meets the top row: it assesses how a non-coding mutation can alter gene expression, and notes that some mutations have no effect on protein synthesis.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-35-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A mutation in an intron could change how an mRNA is spliced, which could change the protein made. A mutation in a promoter could make a gene switch on more often or less often.",
+                        "feedback": "Meets the 3-mark row: it gives a sound assessment of two ways a mutation could act, but does not weigh the range of outcomes. Noting that a mutation may have no effect would reach the top row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-35-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mutations can happen in non-coding DNA, which does not code for proteins.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about non-coding DNA but does not assess the impact of a mutation. Describing one way a mutation in a non-coding segment could change gene expression reaches the 2-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "35",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -22391,6 +22716,70 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-34",
+                    "question": "With reference to the data from the graph, evaluate the effectiveness of the bowel cancer screening program.",
+                    "totalMarks": 5,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "BI-12-02",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the male and female trends used as evidence, the program's methods explained, and a judgement of effectiveness. Describing the program and the trends without a judgement reaches the 3-mark row.",
+                      "NESA's sample says the program was effective at 'detecting and treating' pre-cancerous cells. The stimulus describes testing and detection only, so credit a student who separates detection from treatment.",
+                      "The stimulus says kits were mailed to people over 50. The program's eligibility now runs from 45 to 74, so do not penalise a student for following the stimulus's age."
+                    ],
+                    "commonStudentErrors": [
+                      "Reads values from the graph correctly but does not say what they show about the program.",
+                      "Attributes the whole change in rates to the screening program, without noting that the graph shows a trend rather than a cause."
+                    ],
+                    "keywords": [
+                      "bowel cancer screening program",
+                      "early detection",
+                      "non-visible blood",
+                      "per 100 000",
+                      "effective"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a thorough understanding of the bowel cancer screening program, with reference to the information provided; Makes a relevant judgement about effectiveness of the screening program\n4 marks: Demonstrates a sound understanding of the bowel cancer screening program, with reference to the information provided; Makes a judgement about the effectiveness of the screening program\n3 marks: Demonstrates some understanding of the bowel cancer screening program, with reference to the information provided\n2 marks: Demonstrates some understanding of bowel cancer screening\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-34-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The bowel cancer screening program strategies allow for early detection of microscopic, non-visible blood in bowel motion and encourages more people to undergo testing. Mailing test kits to Australians over the age of 50 and the fact that tests are free makes if more accessible and encourages greater uptake of the testing. Advertising campaigns increased people’s awareness of this disease and the tests available. The data shows there are higher rates of bowel cancer in men than women. From 2006 to 2023, a greater decline can be seen in men than women. A small but gradual decline can be seen for women from 2006 to 2023. It can be concluded that the overall bowel screening program was effective at detecting and treating pre-cancerous cells, especially for males. The graph shows that in 2006, 85 males per 100 000 decreased to 60 males per 100 000 in 2023.",
+                        "feedback": "Meets the top row: it links the free kits, mailing and advertising to the male and female trends, then judges effectiveness.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-34-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The program mailed free test kits to people over 50, which encourages more people to be tested. The graph shows male bowel cancer rates falling more than female rates from 2006 to 2023.",
+                        "feedback": "Meets the 3-mark row: it describes the program and refers to the graph, but makes no judgement of effectiveness. Judging whether the trend supports the program would reach the 4-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-34-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The graph shows bowel cancer rates for males and females from 1982 to 2023.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information from the graph but does not describe the program. Describing the program and referring to the data would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Cancer is one of the leading causes of death in Australia. The graph shows the age-standardised rate of bowel cancer (colorectal cancer) for the period 1982 to 2023 by sex.\nStimulus: Line graph: Vertical axis 'Age-standardised rate (per 100 000)' from 0 to 100, labelled at 0, 25, 50, 75 and 100. Horizontal axis 'Year', labelled 1985 to 2020 at five-year intervals, with data from about 1982 to 2023. Two series of dots, each with a fitted line: Male (black) and Female (grey), with a legend in the top right. Male: about 77 in 1982, about 80 to 90 between 1985 and 2005, about 82 in 2010, about 70 in 2015, about 68 in 2018, about 60 in 2020 and about 58 in 2023. Female: about 60 to 63 from 1982 to 2001, about 59 in 2007, about 55 in 2010, about 51 in 2016, about 47 in 2019 and about 43 in 2023. Values are approximate, read from the graph.\nThe National Bowel Cancer Screening Program (NBCSP) began in 2006 with the aim of reducing bowel cancer in Australia.\nHome testing kits were mailed to all Australians over the age of 50 to screen for the presence of non-visible blood in stools, which is an indicator of pre-cancerous cells\nAdvertising campaigns were used to encourage people to undertake this testing, as early detection leads to 90% survival rate\nTests were administered free of charge.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "34",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bio-hsc-2026-34",
+                      "alt": "Line graph of age-standardised bowel cancer rates per 100 000 for males and females from 1982 to 2023.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bio-2026-34.png"
+                    }
                   }
                 ]
               }
@@ -22968,6 +23357,65 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "26",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-29",
+                    "question": "Design a safe and valid experiment to test the microbial content of the water.",
+                    "totalMarks": 4,
+                    "verb": "PROPOSE",
+                    "linkedOutcomes": [
+                      "BI-12-02",
+                      "BI-12WS-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a valid design with a control plate, repeated trials, sterile technique and safety measures, and the variable being tested must be named. A procedure without repeats or a control reaches the 3-mark row.",
+                      "NESA's sample says three plates are prepared, but steps 3 to 5 need six inoculated plates plus a control. Do not penalise a student for the plate count if the set-up is consistent.",
+                      "The incubation temperature and time are a choice. Accept any that suits the organisms expected in drinking water, if the student gives a reason."
+                    ],
+                    "commonStudentErrors": [
+                      "Tests only the drinking water, with no control plate or repeat, so the result cannot be compared.",
+                      "Leaves out the safety steps, such as gloves, or opens the plates before the incubation is complete."
+                    ],
+                    "keywords": [
+                      "nutrient agar",
+                      "sterile",
+                      "control",
+                      "distilled water",
+                      "microbial colonies",
+                      "safety glasses"
+                    ],
+                    "markingCriteria": "4 marks: Provides a detailed procedure to test the microbial content of the water including independent, dependent, controlled variables and an experimental control; repetition and appropriate safety considerations\n3 marks: Provides most steps in a procedure to test the microbial content of the water\n2 marks: Provides some features of a relevant investigation\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-29-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "1. Wear safety glasses and gloves.\n2. Prepare three nutrient agar plates, using sterile techniques. Seal one plate and label as control.\n3. Inoculate one plate with distilled water. Seal and label the plate.\n4. Inoculate one plate with water from the drinking water supply. Seal and label the plate.\n5. Repeat steps 3 and 4 two more times.\n6. Incubate all plates at 25°C for 48 hours.\n7. Remove the plates from the incubator but do not open any of the plates.\n8. Observe and record any microbial colonies present on the drinking water supply plates.",
+                        "feedback": "Meets the top row: it gives a full procedure with a control plate, repeated trials, sterile technique and safety steps, and records the colonies on the drinking water plates.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-29-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Prepare three nutrient agar plates using sterile technique. Put distilled water on one plate and drinking water on another. Incubate the plates, then count any colonies that grow.",
+                        "feedback": "Meets the 3-mark row: it gives most of the steps, including a control, but has no repeats and no safety steps. Adding repeated trials and safety steps would reach the top row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-29-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Put some drinking water on a plate and see what grows.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about testing water but no controlled design or safety. Adding a control plate would reach the 2-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "An intense rainfall event occurred in a catchment area for a city’s water supply, resulting in a high volume of stormwater entering the drinking water supply.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -25595,6 +26043,62 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-25",
+                    "question": "Describe a series of steps necessary to confirm that the identified bacteria was the cause of lizard deaths.",
+                    "totalMarks": 4,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the steps in order, from growing the bacteria in pure culture to recovering the same bacteria from experimentally infected lizards and comparing them with the original. Missing the final comparison reaches the 3-mark row.",
+                      "The steps are Koch's postulates. Credit the logic of each step, such as re-isolating the same organism to link it to the disease, rather than the name."
+                    ],
+                    "commonStudentErrors": [
+                      "Gives the steps without their order or purpose, such as injecting healthy lizards without monitoring them.",
+                      "Stops at finding the bacteria in the dead lizards, without growing it or reproducing the illness in healthy lizards."
+                    ],
+                    "keywords": [
+                      "pure culture",
+                      "injected",
+                      "healthy lizards",
+                      "isolated bacteria",
+                      "cause of death"
+                    ],
+                    "markingCriteria": "4 marks: Describes a series of steps to establish the cause of death in the lizards\n3 marks: Outlines a series of steps to establish the cause of death in the lizards OR Outlines a series of steps to establish cause of a disease\n2 marks: States some steps used to establish the cause of a disease\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-25-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Step 1: The identified bacteria is grown in a pure culture to increase bacterial numbers. Step 2: The bacteria are then injected into healthy lizards. Step 3: These healthy lizards are monitored for similar symptoms to the dead lizards found in the park. Step 4: A blood sample is then taken from the lizards that were injected with the isolated bacteria and compared to the samples from the original dead lizards. If the bacteria is found to be the same, this confirms the cause of death.",
+                        "feedback": "Meets the top row: it describes the steps in order, from pure culture to comparing the re-isolated bacteria with the original lizards, and says what the result confirms.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "First, grow the bacteria in a pure culture. Then inject the bacteria into healthy lizards and monitor them for the same illness as the dead lizards.",
+                        "feedback": "Meets the 3-mark row: it outlines the first steps but does not describe the step that compares the bacteria from the infected lizards with the original. Adding that comparison would reach the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The vet took blood samples from some of the lizards.",
+                        "feedback": "Meets the 1-mark row: it repeats stimulus information without describing a step to establish the cause. Outlining two steps in order would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A council worker came across 21 dead lizards in a park. A vet took blood samples from some of the lizards, which revealed the presence of a bacterial pathogen.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -28746,6 +29250,60 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-24b",
+                    "question": "Describe a response by a named Australian plant to a named pathogen.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "BI-12-03"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a named Australian plant and a named pathogen, with one response of that plant to that pathogen described. A response to a general pathogen, or by an unnamed plant, reaches the 2-mark row.",
+                      "NESA's printed sample names the plant but describes the pathogen only as fungal. Treat a named pathogen as needed for the top row, and credit a student who names it fully."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the damage the pathogen does to the plant, such as leaf loss, rather than a response by the plant.",
+                      "Names a general plant, such as a tree, rather than a named Australian plant."
+                    ],
+                    "keywords": [
+                      "response",
+                      "pathogen",
+                      "excess sap",
+                      "site of infection"
+                    ],
+                    "markingCriteria": "3 marks: Describes a response by a named Australian plant to a named pathogen\n2 marks: Describes a response by a named plant to a pathogen\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-24b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Lemon scented gum trees produce excess sap in response to a fungal pathogen at the site of infection.",
+                        "feedback": "Meets the top row: it names an Australian plant and describes its response, excess sap at the site of infection, to a fungal pathogen. Naming the specific pathogen would make the answer fully specific.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-24b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Gum trees produce sap in response to a fungal pathogen at the site of infection.",
+                        "feedback": "Meets the 2-mark row: it describes a response to a pathogen by a plant, but the plant is a general group rather than a named Australian plant. Naming a specific Australian plant and pathogen would reach the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-24b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Plants can defend themselves against disease in several ways.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about plant defences but describes no response to a named pathogen. Describing one response by a named plant to a pathogen reaches the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -29460,6 +30018,53 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "29(b)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-31a",
+                    "question": "Outline ONE strategy that could have prevented the horses from exposure to the Hendra virus.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs ONE strategy, outlined in a sentence, that would have reduced the horses' exposure to the virus. A strategy that does not affect exposure reaches only the 1-mark row.",
+                      "Accept any single strategy that addresses how the horses were exposed, as the stimulus describes. NESA's sample is kept as printed."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the isolation, gloves or disinfection the farmer already used, rather than a strategy that could have prevented exposure.",
+                      "Gives a strategy for treating sick horses after infection, which does not prevent exposure."
+                    ],
+                    "keywords": [
+                      "bats",
+                      "scared away",
+                      "sirens",
+                      "alarms"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE strategy that could have prevented horse exposure to Hendra virus\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-31a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The bats could be scared away using sirens and alarms.",
+                        "feedback": "Meets the top row: it outlines one strategy that would have kept the bats away from the horses, which would have prevented exposure.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-31a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The farmer should have been more careful with the horses.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about the outbreak but no strategy. Naming one strategy and how it would stop exposure reaches the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Hendra is a virus carried by bats that can be transmitted to horses which can then pass it on to humans. The virus is fatal to horses and humans. Horses contract the virus by eating food contaminated with bat urine or saliva. Humans contract the virus by contact with body fluids from an infected horse. Symptoms develop in horses and humans between 5 and 21 days after exposure.\nA farmer noticed symptoms of the virus in three of his five horses. He isolated the affected horses, wore gloves while disinfecting the stables and immediately transported the unaffected horses to a neighbour’s stable housing other horses.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -29576,6 +30181,61 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-31b",
+                    "question": "‘The quarantine method applied to this disease outbreak was ineffective.’ Justify this statement.",
+                    "totalMarks": 4,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "BI-12-03"
+                    ],
+                    "markerNotes": [
+                      "The top row explains the quarantine method the farmer used and justifies the statement, with reasons drawn from the scenario. A bare verdict on effectiveness, without reasons, reaches the 2-mark row.",
+                      "NESA's sample says horses catch the virus from body fluids of sick horses. The stimulus gives bat-contaminated food as the route for horses. Close contact between horses is also a recognised route, so credit either account if the reasoning explains why isolated horses could still spread the virus."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the farmer's quarantine without judging whether it worked.",
+                      "Says the quarantine worked because the sick horses were separated, without considering the horses that were moved."
+                    ],
+                    "keywords": [
+                      "Quarantine methods",
+                      "infected individuals",
+                      "transmission",
+                      "spread of the disease"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the quarantine method used by the farmer; Justifies the statement\n3 marks: Demonstrates a sound understanding of the impact of the quarantine method used by the farmer; Provides a justification\n2 marks: Demonstrates some understanding of quarantine methods\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-31b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Quarantine methods involved separating infected individuals from healthy ones to prevent the spread of the disease. The farmer isolated the three infected horses, which is an effective strategy because horses become infected through contact with the body fluids of sick horses. Isolation reduces the likelihood of transmission to the remaining horses and to people handling the animals. However, because the incubation period ranges from 5 to 21 days, the two apparently healthy horses may already have been infected without showing symptoms and would then expose the other horses on the neighbouring property. Hence this quarantine method was ineffective in stopping the spread of the disease.",
+                        "feedback": "Meets the top row: it explains the quarantine method and justifies the statement, linking the incubation period to the two horses that were moved.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-31b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The farmer isolated the three sick horses, which stopped them spreading the virus. However, the two other horses were moved to a neighbour's stable while they could still have been infected, so the method was not fully effective.",
+                        "feedback": "Meets the 3-mark row: it gives a sound explanation and a justification, but the reason the two moved horses could be infected is brief. Stating the incubation period as that reason would reach the top row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-31b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Quarantine means keeping sick animals apart from healthy ones.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about quarantine but does not describe the farmer's method or judge it. Describing what the farmer did and judging it reaches the 2-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Hendra is a virus carried by bats that can be transmitted to horses which can then pass it on to humans. The virus is fatal to horses and humans. Horses contract the virus by eating food contaminated with bat urine or saliva. Humans contract the virus by contact with body fluids from an infected horse. Symptoms develop in horses and humans between 5 and 21 days after exposure.\nA farmer noticed symptoms of the virus in three of his five horses. He isolated the affected horses, wore gloves while disinfecting the stables and immediately transported the unaffected horses to a neighbour’s stable housing other horses.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -30032,6 +30692,63 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-33",
+                    "question": "Assess how BOTH technologies can improve the long-term survival of the koala species.",
+                    "totalMarks": 5,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "BI-12-03"
+                    ],
+                    "markerNotes": [
+                      "The top row needs both technologies explained, with how each adds genetic diversity, and a judgement of how well each supports long-term survival. An assessment of one technology reaches the 3-mark row.",
+                      "NESA's sample says artificial pollination 'ensures' survival of the food plant, which overstates what one technology can do. Credit a student who qualifies the judgement, such as by noting limits."
+                    ],
+                    "commonStudentErrors": [
+                      "Explains how each technology works without linking it to genetic diversity or survival.",
+                      "Judges a technology as effective without saying what it cannot do, such as its limits for a small population."
+                    ],
+                    "keywords": [
+                      "genetic diversity",
+                      "artificial insemination",
+                      "Artificial pollination",
+                      "inbreeding",
+                      "long-term survival",
+                      "donor plant"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a thorough understanding of how BOTH technologies can improve the survival of koala species; Makes a judgement of the effectiveness of BOTH technologies\n4 marks: Demonstrates a sound understanding of how BOTH technologies can improve the survival of koala species; Makes a judgement of the effectiveness of the technologies\n3 marks: Demonstrates a sound understanding of one of the technologies; Makes a judgement on a technology\n2 marks: Demonstrates a basic understanding of technologies\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-33-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Long term survival of koala populations is supported through the use of artificial insemination, as it helps to prevent inbreeding in isolated or captive populations to increase biodiversity. In the process of artificial insemination, sperm is collected from a donor male and inserted into the reproductive tract of a female recipient.\n\nArtificial insemination using multiple males increases genetic diversity of a population. This means that artificial insemination is highly efficient in ensuring long-term survival of the koala species.\n\nArtificial pollination requires the collection of pollen from the donor plant, which is then dusted onto the stigma of a different plant of the same species. This ensures the long-term survival of the primary food source which is essential for local populations to increase in number. Natural pollinators are not necessary, and this process will enhance the genetic diversity of the food source in isolated populations, ensuring high quality seeds and promoting habitat regrowth, which will encourage koala population growth.",
+                        "feedback": "Meets the top row: it explains how both technologies add genetic diversity and judges how well each supports long-term survival.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-33-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Artificial insemination can help koalas because sperm from several males can be used, which adds genetic variety to a small population. This makes it a useful way to protect the species.",
+                        "feedback": "Meets the 3-mark row: it explains one technology's effect on genetic diversity and makes a judgement, but leaves out the second technology. Explaining how artificial pollination supports the food plant would reach the 4-mark row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-33-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both technologies are being trialled to help koalas and could help the species.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about the technologies but does not explain how either helps survival. Explaining how one technology adds genetic diversity would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Genetic diversity in koala populations is declining due to habitat loss and isolation. Conservation scientists are trialling two reproductive technologies to improve koala genetic diversity:\n1. Artificial insemination using sperm collected from multiple males\n2. Artificial pollination of their primary food source.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "33",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -30832,6 +31549,69 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "25(b)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-hsc-2026-26a",
+                    "question": "Name and compare the TWO techniques used in cloning shown.",
+                    "totalMarks": 4,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The top row needs both techniques named and compared on what each one copies. Naming both without comparing them reaches the 2-mark row.",
+                      "Accept reproductive cloning for Technique 1 and genetic engineering or gene cloning for Technique 2, since syllabus wording varies."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the steps of each technique separately without comparing them.",
+                      "Misses one of the two techniques, or names it without linking it to the diagram."
+                    ],
+                    "keywords": [
+                      "whole organism cloning",
+                      "gene cloning",
+                      "exact copy",
+                      "genetic material",
+                      "identical copy",
+                      "desired gene"
+                    ],
+                    "markingCriteria": "4 marks: Names and compares the TWO cloning techniques\n3 marks: Names and compares some aspects of the techniques shown\n2 marks: Demonstrates some understanding of cloning techniques\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-26a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Technique 1 is whole organism cloning where an exact copy of the genetic material from a Finn-Dorset sheep is created. Technique 2 is gene cloning and also makes an exact copy of genetic material, but instead of a whole organism being cloned an identical copy of a desired gene is created.",
+                        "feedback": "Meets the top row: it names both techniques and compares what each copies, a whole organism in Technique 1 and a single gene in Technique 2.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-26a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Technique 1 makes a whole organism that is genetically the same as the donor. Technique 2 makes copies of a gene. Both involve copying DNA.",
+                        "feedback": "Meets the 3-mark row: it names both techniques and compares some aspects, but the comparison is brief. Stating where the copied material comes from in each technique would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-26a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both techniques are used in cloning and involve DNA.",
+                        "feedback": "Meets the 1-mark row: it gives relevant information about cloning but no comparison of the techniques. Naming both techniques and one difference between them would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The diagram shows two techniques used in cloning.\nStimulus: Diagram: Two flow diagrams headed Technique 1 and Technique 2. Technique 1: a Scottish blackface sheep labelled cytoplasmic donor provides a cell that undergoes Enucleation; a Finn-dorset sheep labelled nuclear donor provides Mammary cells grown in a dish; a Direct current pulse is applied to a cell; a Blastocyst forms; a Surrogate ewe is shown; and Dolly is the final animal. Technique 2: Vector DNA (a ring) and a Chromosomal DNA fragment to be cloned combine into a Recombinant DNA molecule (a ring), which is then placed in a Bacterial chromosome (an oval) containing a loop of DNA and a small ring labelled Recombinant DNA molecule.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26(a)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bio-hsc-2026-26a",
+                      "alt": "Two flow diagrams: Technique 1 shows sheep cloning from a cytoplasmic donor and a nuclear donor through to Dolly; Technique 2 shows vector DNA and a DNA fragment forming recombinant DNA in a bacterial chromosome.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bio-2026-26a.png"
+                    }
                   }
                 ]
               },
@@ -32167,7 +32947,65 @@
               {
                 "id": "dp-bio-12-biotechnology-3-8",
                 "description": "Assess the influence of social, economic and cultural contexts on the use of a biotechnology in agriculture",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-hsc-2026-26b",
+                    "question": "Analyse how social, economic, and cultural factors might influence public attitudes about using super salmon for human consumption.",
+                    "totalMarks": 7,
+                    "verb": "ANALYSE",
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a social, an economic and a cultural factor, each analysed for how it would shape public attitudes. A list of factors without an explanation of the influence reaches the 3–4 mark row.",
+                      "Accept any well-argued cultural factor. NESA's sample uses a religious objection; credit other cultural concerns explained with the same depth."
+                    ],
+                    "commonStudentErrors": [
+                      "Names social, economic and cultural factors but does not explain how each one changes attitudes.",
+                      "Describes how the gene is inserted or how the salmon grow, rather than the factors that influence public attitudes."
+                    ],
+                    "keywords": [
+                      "social factor",
+                      "economic factor",
+                      "cultural factor",
+                      "public attitudes",
+                      "human consumption",
+                      "super salmon"
+                    ],
+                    "markingCriteria": "7 marks: Provides an extensive analysis of the social, economic and cultural factors that may influence public attitudes about the human consumption of super salmon\n5-6 marks: Provides a thorough analysis of the social, economic and cultural factors that may influence public attitudes about the human consumption of super salmon\n3-4 marks: Demonstrates a sound understanding of factors that may influence public attitudes about the human consumption of super salmon\n2 marks: Demonstrates some understanding of factor(s) that may influence public attitude(s) about super salmon\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bio-hsc-2026-26b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 7,
+                        "answer": "A social factor that influences public attitudes is an increase in fish supply, because super salmon grow to market size faster than normal salmon, which makes protein more affordable for families. An economic factor that influences public attitudes is the lowering of production costs due to the rapid growth of salmon. This leads to less time spent feeding and raising fish which lowers costs. These lower costs can be passed on to consumers, making salmon more affordable. A cultural factor that may influence public attitudes is people seeing technology as ‘contravening religious beliefs’ due to the altering of the salmon’s DNA. Scientists do not have the right to change the genetic makeup of other organisms. This may lead to a decrease in demand for the salmon. All of these social, economic and cultural factors may influence public attitudes about using super salmon for human consumption.",
+                        "feedback": "Meets the top row: it analyses a social, an economic and a cultural factor, and links each one to how the public may respond to human consumption of super salmon.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-26b-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A social factor is that super salmon reach market size faster, so more fish are available. An economic factor is that lower production costs can make salmon cheaper. A cultural factor is that some people may object to changing the genetic makeup of an animal.",
+                        "feedback": "Meets the 3–4 mark row: it names a social, an economic and a cultural factor with a sound explanation of each. Explaining how strongly each factor would shift attitudes would lift it to the 5–6 mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bio-hsc-2026-26b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some people may not like eating genetically modified fish.",
+                        "feedback": "Meets the 2-mark row: it shows some understanding of one cultural factor without analysing how it influences attitudes. Adding social and economic factors, each linked to attitudes, would lift it to the 3–4 mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A technique similar to Technique 2 can be used to create super salmon, which are genetically modified Atlantic salmon that contain a growth regulating gene from Chinook salmon, and a promoter gene from an ocean pout. This modification allows super salmon to grow to market size much faster than normal salmon.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26(b)",
+                    "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  }
+                ]
               }
             ]
           }

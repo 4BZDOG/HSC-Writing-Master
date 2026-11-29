@@ -1,0 +1,582 @@
+{
+  "year": 2026,
+  "course": "Biology",
+  "papers": [
+    "2026-hsc-biology.pdf",
+    "2026-hsc-biology-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    },
+    {
+      "number": "22",
+      "reason": "Stimulus (cross-section diagram of marram grass) withheld for copyright"
+    },
+    {
+      "number": "24(a)",
+      "reason": "answered by labelling X, Y and Z on the flow chart"
+    },
+    {
+      "number": "27(a)",
+      "reason": "answered by plotting progesterone data on the graph and drawing a curve of best fit; a drawn answer"
+    },
+    {
+      "number": "30",
+      "reason": "Stimulus (dialysis diagrams) withheld for copyright"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "21(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Contrast ONE feature of the DNA in prokaryotes and eukaryotes.",
+      "stimulus": "A prokaryotic and eukaryotic cell are shown.\nStimulus: Diagram: Two cells side by side. The prokaryote, labelled Prokaryote, is a rounded rectangle with a double outline containing a small circle labelled Plasmid and a thick coiled loop. The eukaryote, labelled Eukaryote, is a large circle containing a smaller circle (nucleus) with thin wavy strands. Two arrows from the label DNA point to the coiled loop in the prokaryote and to the wavy strands inside the eukaryote's nucleus.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Contrasts ONE feature of DNA in both prokaryotic and eukaryotic cells"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "DNA in a prokaryotic cell is circular whereas the DNA in a eukaryotic cell is linear.",
+      "answersCouldInclude": [
+        "Prokaryotic DNA is free floating inside the cytoplasm whilst eukaryotic DNA is bound within a nuclear membrane.",
+        "Prokaryotic DNA carries a smaller number of genes whilst eukaryotic DNA carries a larger number of genes.",
+        "Prokaryotic DNA is not coiled around histone proteins whilst eukaryotic DNA is tightly coiled around histone proteins."
+      ]
+    },
+    {
+      "number": "21(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline how ONE feature of DNA allows replication to occur.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines how ONE feature of DNA allows replication to occur"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "DNA has a double helical structure consisting of two strands which act as templates for replication.",
+      "answersCouldInclude": [
+        "DNA consists of complementary base pairing which enables accurate replication of the DNA molecule.",
+        "Hydrogen bonds between base pairs are weak and easily broken."
+      ]
+    },
+    {
+      "number": "23",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how a named technology is used to restore hearing loss.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how a named technology is used to restore hearing loss"
+        },
+        {
+          "marks": "2",
+          "text": "Describes a correct technology used to restore hearing loss"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Name of technology: cochlear implant\n\nA cochlear implant picks up sound waves and converts them into an electrical signal. This is then transferred to the auditory nerve, bypassing the damaged hair follicles of the cochlea.",
+      "answersCouldInclude": [
+        "Hearing aids",
+        "Bone conduction implants"
+      ]
+    },
+    {
+      "number": "24(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe a response by a named Australian plant to a named pathogen.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes a response by a named Australian plant to a named pathogen"
+        },
+        {
+          "marks": "2",
+          "text": "Describes a response by a named plant to a pathogen"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Lemon scented gum trees produce excess sap in response to a fungal pathogen at the site of infection.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe a series of steps necessary to confirm that the identified bacteria was the cause of lizard deaths.",
+      "stimulus": "A council worker came across 21 dead lizards in a park. A vet took blood samples from some of the lizards, which revealed the presence of a bacterial pathogen.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Describes a series of steps to establish the cause of death in the lizards"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines a series of steps to establish the cause of death in the lizards OR Outlines a series of steps to establish cause of a disease"
+        },
+        {
+          "marks": "2",
+          "text": "States some steps used to establish the cause of a disease"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Step 1: The identified bacteria is grown in a pure culture to increase bacterial numbers. Step 2: The bacteria are then injected into healthy lizards. Step 3: These healthy lizards are monitored for similar symptoms to the dead lizards found in the park. Step 4: A blood sample is then taken from the lizards that were injected with the isolated bacteria and compared to the samples from the original dead lizards. If the bacteria is found to be the same, this confirms the cause of death.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Name and compare the TWO techniques used in cloning shown.",
+      "stimulus": "The diagram shows two techniques used in cloning.\nStimulus: Diagram: Two flow diagrams headed Technique 1 and Technique 2. Technique 1: a Scottish blackface sheep labelled cytoplasmic donor provides a cell that undergoes Enucleation; a Finn-dorset sheep labelled nuclear donor provides Mammary cells grown in a dish; a Direct current pulse is applied to a cell; a Blastocyst forms; a Surrogate ewe is shown; and Dolly is the final animal. Technique 2: Vector DNA (a ring) and a Chromosomal DNA fragment to be cloned combine into a Recombinant DNA molecule (a ring), which is then placed in a Bacterial chromosome (an oval) containing a loop of DNA and a small ring labelled Recombinant DNA molecule.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Names and compares the TWO cloning techniques"
+        },
+        {
+          "marks": "3",
+          "text": "Names and compares some aspects of the techniques shown"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of cloning techniques"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Technique 1 is whole organism cloning where an exact copy of the genetic material from a Finn-Dorset sheep is created. Technique 2 is gene cloning and also makes an exact copy of genetic material, but instead of a whole organism being cloned an identical copy of a desired gene is created.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse how social, economic, and cultural factors might influence public attitudes about using super salmon for human consumption.",
+      "stimulus": "A technique similar to Technique 2 can be used to create super salmon, which are genetically modified Atlantic salmon that contain a growth regulating gene from Chinook salmon, and a promoter gene from an ocean pout. This modification allows super salmon to grow to market size much faster than normal salmon.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides an extensive analysis of the social, economic and cultural factors that may influence public attitudes about the human consumption of super salmon"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides a thorough analysis of the social, economic and cultural factors that may influence public attitudes about the human consumption of super salmon"
+        },
+        {
+          "marks": "3–4",
+          "text": "Demonstrates a sound understanding of factors that may influence public attitudes about the human consumption of super salmon"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of factor(s) that may influence public attitude(s) about super salmon"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "A social factor that influences public attitudes is an increase in fish supply, because super salmon grow to market size faster than normal salmon, which makes protein more affordable for families. An economic factor that influences public attitudes is the lowering of production costs due to the rapid growth of salmon. This leads to less time spent feeding and raising fish which lowers costs. These lower costs can be passed on to consumers, making salmon more affordable. A cultural factor that may influence public attitudes is people seeing technology as ‘contravening religious beliefs’ due to the altering of the salmon’s DNA. Scientists do not have the right to change the genetic makeup of other organisms. This may lead to a decrease in demand for the salmon. All of these social, economic and cultural factors may influence public attitudes about using super salmon for human consumption.",
+      "answersCouldInclude": [
+        "Less pressure placed on wild fish",
+        "Increased job opportunities in biotech companies",
+        "Loss of traditional fishing techniques",
+        "Big corporations controlling food supply",
+        "Higher income for biotech farmers",
+        "Reduction in income and jobs for traditional farmers",
+        "Animal welfare issues",
+        "Modified fish escaping into the wild",
+        "Labelling of GM foods."
+      ]
+    },
+    {
+      "number": "27(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Describe the role of all THREE of these hormones during pregnancy and birth. In your answer, refer to the data shown on the graph.",
+      "stimulus": "The changes in hormone levels of a pregnant woman were measured for hCG, oxytocin and progesterone. The levels of progesterone are tabulated and the levels of hCG and oxytocin are plotted.\nStimulus: Table: Week of pregnancy | Relative level of progesterone (% of max). 0 | 0. 5 | 8. 10 | 13. 15 | 14. 20 | 24. 25 | 43. 30 | 80. 35 | 100. 40 | 96.\nStimulus: Graph: Line graph. Vertical axis 'Relative level of hormone (% of max)' from 0 to 100, gridlines every 10. Horizontal axis 'Weeks' from 0 to 45, gridlines every 5. KEY: Oxytocin is a dashed line; hCG is a dotted line. hCG: about 0 at week 0, about 5 at week 5, peaks at 100 at week 10, about 50 at week 15, about 24 at week 20, about 25 at week 25, about 22 at week 30, about 26 at week 35 and about 18 at week 40. Oxytocin: about 0 at week 37, rising to about 50 at week 40, then falling to 0 at week 43. Values are approximate, read from the graph.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Describes the role of all THREE hormones during pregnancy and birth ; Includes references to the data"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines the role of some of the hormones during pregnancy and birth ; Includes reference to the data"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of pregnancy hormone(s)"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "hCG maintains the thickness of the uterine wall which peaks at week 10 and stops menstruation during pregnancy. Progesterone maintains the uterine lining during pregnancy. Oxytocin peaks at week 40, inducing contractions and dilation of the cervix during birth.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the steps involved in the construction of a polypeptide chain following the completion of transcription.",
+      "stimulus": "The process of transcription ends with a strand of messenger RNA (mRNA) being produced within the nucleus of a eukaryotic cell.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Describes ALL of the steps to form a polypeptide chain after transcription"
+        },
+        {
+          "marks": "4",
+          "text": "Describes most of the steps to form a polypeptide chain after transcription"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines some of the steps to form a polypeptide chain after transcription"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of the process of translation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The ribosome binds to mRNA, scanning for the start codon.\n\nRibosome moves down the mRNA, reading codons, tRNA carry anticodons bringing amino acids to the ribosome. The amino acids are connected by peptide bonds, to form a growing polypeptide chain.\n\nWhen the ribosome reaches a STOP codon on mRNA this causes polypeptide chain to be released.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "29",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Design a safe and valid experiment to test the microbial content of the water.",
+      "stimulus": "An intense rainfall event occurred in a catchment area for a city’s water supply, resulting in a high volume of stormwater entering the drinking water supply.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a detailed procedure to test the microbial content of the water including independent, dependent, controlled variables and an experimental control; repetition and appropriate safety considerations"
+        },
+        {
+          "marks": "3",
+          "text": "Provides most steps in a procedure to test the microbial content of the water"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some features of a relevant investigation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "1. Wear safety glasses and gloves.\n2. Prepare three nutrient agar plates, using sterile techniques. Seal one plate and label as control.\n3. Inoculate one plate with distilled water. Seal and label the plate.\n4. Inoculate one plate with water from the drinking water supply. Seal and label the plate.\n5. Repeat steps 3 and 4 two more times.\n6. Incubate all plates at 25°C for 48 hours.\n7. Remove the plates from the incubator but do not open any of the plates.\n8. Observe and record any microbial colonies present on the drinking water supply plates.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE strategy that could have prevented the horses from exposure to the Hendra virus.",
+      "stimulus": "Hendra is a virus carried by bats that can be transmitted to horses which can then pass it on to humans. The virus is fatal to horses and humans. Horses contract the virus by eating food contaminated with bat urine or saliva. Humans contract the virus by contact with body fluids from an infected horse. Symptoms develop in horses and humans between 5 and 21 days after exposure.\nA farmer noticed symptoms of the virus in three of his five horses. He isolated the affected horses, wore gloves while disinfecting the stables and immediately transported the unaffected horses to a neighbour’s stable housing other horses.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE strategy that could have prevented horse exposure to Hendra virus"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The bats could be scared away using sirens and alarms.",
+      "answersCouldInclude": [
+        "Regular cleaning of horse shelters to ensure the removal of bat waste",
+        "Ensuring food sources are not exposed to bats."
+      ]
+    },
+    {
+      "number": "31(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "‘The quarantine method applied to this disease outbreak was ineffective.’ Justify this statement.",
+      "stimulus": "Hendra is a virus carried by bats that can be transmitted to horses which can then pass it on to humans. The virus is fatal to horses and humans. Horses contract the virus by eating food contaminated with bat urine or saliva. Humans contract the virus by contact with body fluids from an infected horse. Symptoms develop in horses and humans between 5 and 21 days after exposure.\nA farmer noticed symptoms of the virus in three of his five horses. He isolated the affected horses, wore gloves while disinfecting the stables and immediately transported the unaffected horses to a neighbour’s stable housing other horses.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the quarantine method used by the farmer ; Justifies the statement"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the impact of the quarantine method used by the farmer ; Provides a justification"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of quarantine methods"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Quarantine methods involved separating infected individuals from healthy ones to prevent the spread of the disease. The farmer isolated the three infected horses, which is an effective strategy because horses become infected through contact with the body fluids of sick horses. Isolation reduces the likelihood of transmission to the remaining horses and to people handling the animals. However, because the incubation period ranges from 5 to 21 days, the two apparently healthy horses may already have been infected without showing symptoms and would then expose the other horses on the neighbouring property. Hence this quarantine method was ineffective in stopping the spread of the disease.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "The inheritance of coat colour in rabbits is an example of multiple alleles. What are multiple alleles?",
+      "stimulus": "Coat colour in rabbits is inherited according to the alleles shown in the table. Each allele has a different phenotype.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Provides a suitable definition"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Multiple alleles refers to three or more different versions of a gene within a population.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "An animal breeder crossed a Brown rabbit with the genotype Rr^ch, with a Himalayan rabbit with the genotype r^hr^h. Determine the genotype and phenotype ratio of the resulting offspring. Show all working.",
+      "stimulus": "Coat colour in rabbits is inherited according to the alleles shown in the table. Each allele has a different phenotype.\nStimulus: Table: Allele | Phenotype | Inheritance pattern. R | Brown | Dominant to all other alleles. r^ch | Chinchilla | Dominant to Himalayan and to Albino. r^h | Himalayan | Dominant to Albino. r | Albino | Recessive.\nStimulus: Illustrations: four rabbits labelled Brown (dark grey), Chinchilla (light grey), Himalayan (white with dark grey ears, nose and feet) and Albino (white).",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Provides correct parental genotypes and suitable working with a Punnett square ; Provides correct genotype ratio ; Provides correct phenotype ratio"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some suitable working ; Provides correct genotype ratio OR Provides correct phenotype ratio"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "R r^ch\nr^h Rr^h r^hr^ch\nr^h Rr^h r^hr^ch\nPhenotypes = Chinchilla : Brown\n2 : 2\nGenotype = r^hr^ch : Rr^h\n2 : 2",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "33",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess how BOTH technologies can improve the long-term survival of the koala species.",
+      "stimulus": "Genetic diversity in koala populations is declining due to habitat loss and isolation. Conservation scientists are trialling two reproductive technologies to improve koala genetic diversity:\n1. Artificial insemination using sperm collected from multiple males\n2. Artificial pollination of their primary food source.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Demonstrates a thorough understanding of how BOTH technologies can improve the survival of koala species ; Makes a judgement of the effectiveness of BOTH technologies"
+        },
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of how BOTH technologies can improve the survival of koala species ; Makes a judgement of the effectiveness of the technologies"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of one of the technologies ; Makes a judgement on a technology"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a basic understanding of technologies"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Long term survival of koala populations is supported through the use of artificial insemination, as it helps to prevent inbreeding in isolated or captive populations to increase biodiversity. In the process of artificial insemination, sperm is collected from a donor male and inserted into the reproductive tract of a female recipient.\n\nArtificial insemination using multiple males increases genetic diversity of a population. This means that artificial insemination is highly efficient in ensuring long-term survival of the koala species.\n\nArtificial pollination requires the collection of pollen from the donor plant, which is then dusted onto the stigma of a different plant of the same species. This ensures the long-term survival of the primary food source which is essential for local populations to increase in number. Natural pollinators are not necessary, and this process will enhance the genetic diversity of the food source in isolated populations, ensuring high quality seeds and promoting habitat regrowth, which will encourage koala population growth.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "34",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 5,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "With reference to the data from the graph, evaluate the effectiveness of the bowel cancer screening program.",
+      "stimulus": "Cancer is one of the leading causes of death in Australia. The graph shows the age-standardised rate of bowel cancer (colorectal cancer) for the period 1982 to 2023 by sex.\nStimulus: Line graph: Vertical axis 'Age-standardised rate (per 100 000)' from 0 to 100, labelled at 0, 25, 50, 75 and 100. Horizontal axis 'Year', labelled 1985 to 2020 at five-year intervals, with data from about 1982 to 2023. Two series of dots, each with a fitted line: Male (black) and Female (grey), with a legend in the top right. Male: about 77 in 1982, about 80 to 90 between 1985 and 2005, about 82 in 2010, about 70 in 2015, about 68 in 2018, about 60 in 2020 and about 58 in 2023. Female: about 60 to 63 from 1982 to 2001, about 59 in 2007, about 55 in 2010, about 51 in 2016, about 47 in 2019 and about 43 in 2023. Values are approximate, read from the graph.\nThe National Bowel Cancer Screening Program (NBCSP) began in 2006 with the aim of reducing bowel cancer in Australia.\nHome testing kits were mailed to all Australians over the age of 50 to screen for the presence of non-visible blood in stools, which is an indicator of pre-cancerous cells\nAdvertising campaigns were used to encourage people to undertake this testing, as early detection leads to 90% survival rate\nTests were administered free of charge.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Demonstrates a thorough understanding of the bowel cancer screening program, with reference to the information provided ; Makes a relevant judgement about effectiveness of the screening program"
+        },
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of the bowel cancer screening program, with reference to the information provided ; Makes a judgement about the effectiveness of the screening program"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding of the bowel cancer screening program, with reference to the information provided"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of bowel cancer screening"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The bowel cancer screening program strategies allow for early detection of microscopic, non-visible blood in bowel motion and encourages more people to undergo testing. Mailing test kits to Australians over the age of 50 and the fact that tests are free makes if more accessible and encourages greater uptake of the testing. Advertising campaigns increased people’s awareness of this disease and the tests available. The data shows there are higher rates of bowel cancer in men than women. From 2006 to 2023, a greater decline can be seen in men than women. A small but gradual decline can be seen for women from 2006 to 2023. It can be concluded that the overall bowel screening program was effective at detecting and treating pre-cancerous cells, especially for males. The graph shows that in 2006, 85 males per 100 000 decreased to 60 males per 100 000 in 2023.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "35",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the impact of a mutation in a segment of non-coding DNA.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a thorough assessment of the impact of a mutation on non-coding DNA"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a sound assessment of the impact of a mutation on non-coding DNA"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of non-coding DNA or the impact of a mutation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Mutations within the non-coding DNA segment of an organism can disrupt the synthesis of proteins by disrupting gene regulation rather than protein structure. This causes significant, sometimes harmful effects including cancer and developmental disorders.\n\nThese mutations can affect promotors or introns which can alter gene expression. This can increase the rate at which a protein is produced or stop the production of a protein altogether. A mutation in non-coding segments of DNA may have no impact on protein synthesis.",
+      "answersCouldInclude": []
+    }
+  ],
+  "images": {
+    "21(a)": {
+      "page": 15,
+      "alt": "Diagrams of a prokaryotic cell with a plasmid and coiled DNA, and a eukaryotic cell with DNA inside a nucleus.",
+      "file": "bio-2026-21a.png"
+    },
+    "26(a)": {
+      "page": 20,
+      "alt": "Two flow diagrams: Technique 1 shows sheep cloning from a cytoplasmic donor and a nuclear donor through to Dolly; Technique 2 shows vector DNA and a DNA fragment forming recombinant DNA in a bacterial chromosome.",
+      "file": "bio-2026-26a.png"
+    },
+    "27(b)": {
+      "page": 22,
+      "alt": "Table of progesterone levels by week of pregnancy, above a graph of hCG and oxytocin levels against weeks.",
+      "file": "bio-2026-27b.png"
+    },
+    "32(b)": {
+      "page": 29,
+      "alt": "Table of rabbit coat-colour alleles and their dominance, above four rabbit illustrations labelled Brown, Chinchilla, Himalayan and Albino.",
+      "file": "bio-2026-32b.png"
+    },
+    "34": {
+      "page": 31,
+      "alt": "Line graph of age-standardised bowel cancer rates per 100 000 for males and females from 1982 to 2023.",
+      "file": "bio-2026-34.png"
+    }
+  }
+}

@@ -1,5 +1,33 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Biology, Modern History)
+
+- **Added (DATA_VERSION 2.78.0).** 15 past HSC questions from the 2026 Biology paper (2017 syllabus), each mapped to
+  the 2025 dot point that covers it, as the 2019–2025 papers were (21(a) and (b) and 27(b) to Year 11 dot points).
+  Four printed figures ship as `scenarioImage` (21(a), 26(a), 27(b) table and graph, 34), each with a text version.
+  NESA's sample answers are the full-mark exemplars, verbatim.
+  - Left out: multiple choice; 22 and 30, whose stimuli NESA withheld for copyright; 24(a) (labelling a flow chart),
+    27(a) (plotting a graph) and 32(b) (a Punnett square), which are answered by drawing; and 23 (a cochlear
+    implant), since the 2025 syllabus drops eye and ear disorders.
+  - Marker notes flag slips in NESA's samples (27(b) credits hCG with the uterine wall and oxytocin with dilating the
+    cervix; 28 says tRNA "carry anticodons"; 29's plate count does not add up) and that 34's stimulus gives the
+    bowel screening age as 50, where the program now starts at 45.
+  - Extract: `data/referencePapers/biology-2026-paper-and-guidelines.json`.
+- **Added.** 45 past HSC questions from the 2026 Modern History paper (2017 syllabus), mapped
+  onto the 2024 dot points as the 2019–2025 papers were: the Core source questions (1–4), the National Studies and
+  Peace and Conflict essays (5–18, 25 marks each, with a complete written answer of about 750–850 words and 15- and
+  5-mark samples), and Change in the Modern World (19–24, 5, 8 and 12 marks).
+  - Left out: 7(a) and 7(b) (India), which has no 2024-syllabus national study; 22(c), 23(c) and 24(c), whose single
+    source NESA withheld for copyright.
+  - Copyright: 4 keeps NESA's notice for the withheld Source D, as the 2025 paper's 4 did. The photographs in 2
+    and 4 are licensed for the exam only, so they are described in the scenario with their credit and a link to
+    NESA's paper rather than shipped as images; 21(c)'s Source G (printed by permission) is a citation, a summary
+    and the link.
+  - `check_past_questions.py` matches Modern History's essay questions against the wrong section's shared criteria
+    table (Section II prints "Communicates some relevant…", Section III "Communicates using some…"), so its LADDER
+    and NO-TABLE reports for 5–18 are the checker's, not the extract's; the ladders were read against the PDF.
+  - Extract: `data/referencePapers/modern-history-2026-paper-and-guidelines.json`.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Health and Movement Science, Business Studies, Legal Studies)
 
 - **Added (DATA_VERSION 2.77.0).** NESA has published the 2026 HSC papers and marking guidelines for every course.

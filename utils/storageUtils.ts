@@ -177,7 +177,8 @@ import {
 // 2.75.0: Earth and Environmental Science past HSC questions from the 2020–2024 papers (96, with 29 printed figures).
 // 2.76.0: 266 questions gain the term their syllabus heading names ("inflation", "unemployment", "salinity").
 // 2.77.0: 2026 HSC papers: Health and Movement Science (12, the course's first paper) and Business Studies (16, with 3 printed figures), Legal Studies (14).
-export const DATA_VERSION = '2.77.0';
+// 2.78.0: 2026 HSC papers: Biology (15, with 4 printed figures), Modern History (45).
+export const DATA_VERSION = '2.78.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
