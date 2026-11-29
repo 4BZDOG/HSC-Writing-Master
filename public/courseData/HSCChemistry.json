@@ -11475,67 +11475,7 @@
               {
                 "id": "dp-chem-11-quantitative-chemistry-4-6",
                 "description": "Solve real-world problems using combinations of stoichiometric principles that involve reacting masses, solutions and gases",
-                "prompts": [
-                  {
-                    "id": "prompt-chem-hsc-2026-31b",
-                    "question": "A 2.5 L solution of 12.0 mol L⁻¹ hydrochloric acid was accidentally combined with 1.00 L of 0.75 mol L⁻¹ solution of sodium hypochlorite. Calculate the maximum volume of chlorine gas (at 25°C and 100 kPa) that would be released from this accident. Include a relevant balanced chemical equation, with states shown.",
-                    "totalMarks": 4,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "CH-11-02",
-                      "CH-11-03"
-                    ],
-                    "markerNotes": [
-                      "NaClO is the limiting reagent: 0.75 mol needs only 1.5 mol of HCl at the 2 : 1 ratio, and 30 mol of HCl is in excess.",
-                      "The molar volume at 25 °C and 100 kPa is 24.79 L mol⁻¹ (V = nRT / P = 8.314 × 298.15 / 100), not the 22.7 L mol⁻¹ of standard conditions, so the answer is 18.6 L.",
-                      "The equation needs the 2 : 1 : 1 : 1 : 1 ratio and the states (aq), (aq), (aq), (l) and (g) for the full equation mark."
-                    ],
-                    "commonStudentErrors": [
-                      "Takes the 30 mol of HCl as limiting, ignoring the 2 : 1 ratio in the equation.",
-                      "Uses 22.7 L mol⁻¹ for the molar volume, which gives 17.0 L and ignores the stated conditions.",
-                      "Writes the equation without phase symbols, or with chlorine as Cl₂(aq)."
-                    ],
-                    "keywords": [
-                      "limiting reagent",
-                      "molar volume",
-                      "chemical equation",
-                      "n(Cl₂)",
-                      "n(NaClO)"
-                    ],
-                    "markingCriteria": "4 marks: Calculates correct maximum volume of Cl₂; Provides a correctly balanced chemical equation including all correct states\n3 marks: Provides partially correct calculations and chemical equation\n2 marks: Provides relevant steps\n1 mark: Provides some relevant information",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-chem-hsc-2026-31b-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 4,
-                        "answer": "2HCl(aq) + NaClO(aq) → NaCl(aq) + H₂O(l) + Cl₂(g)\n\nn(HCl) = 12.0 × 2.5 = 30 mol\n\nn(NaClO) = 0.75 × 1.00 = 0.75 mol\n\nFrom the chemical equation n(Cl₂) = n(NaClO) (limiting reagent)\n\n∴ n(Cl₂) = 0.75 mol\n∴ V(Cl₂) = 0.75 × 24.79 (molar volume at 25°C and 100 kPa)\n= 18.6 L",
-                        "feedback": "Meets the top row: a balanced equation with all states, NaClO as the limiting reagent, and the volume at 25 °C and 100 kPa, 0.75 × 24.79 = 18.6 L.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-31b-2",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "2HCl(aq) + NaClO(aq) → NaCl(aq) + H₂O(l) + Cl₂(g). n(NaClO) = 0.75 mol, so n(Cl₂) = 0.75 mol, and V = 0.75 × 22.7 = 17.0 L.",
-                        "feedback": "Meets the 3-mark row: a balanced equation with states and the correct limiting reagent, but the STP molar volume of 22.7 L mol⁻¹ is used instead of 24.79 L mol⁻¹ at 25 °C and 100 kPa. The volume should be 18.6 L.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-31b-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "Chlorine gas is released when hydrochloric acid reacts with sodium hypochlorite.",
-                        "feedback": "Meets the 1-mark row: a correct reaction idea, but no equation, limiting reagent or volume. Writing the balanced equation and comparing moles would reach the 2-mark row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Hydrochloric acid and the base, sodium hypochlorite (NaClO), are usually stored separately, as they will react to produce toxic chlorine gas, as well as water and sodium chloride.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "31(b)",
-                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
-                  }
-                ]
+                "prompts": []
               }
             ]
           }
@@ -24638,63 +24578,6 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2023-35b.png"
                     }
-                  },
-                  {
-                    "id": "prompt-chem-hsc-2026-31a",
-                    "question": "Calculate the [OH⁻] of a 0.75 mol L⁻¹ aqueous solution of sodium hypochlorite, stating any assumptions made in your working.\n(Kb for ClO⁻ = 3.45 × 10⁻⁷)",
-                    "totalMarks": 3,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "CH-12-02"
-                    ],
-                    "markerNotes": [
-                      "Full marks need the Kb expression written from the equation, Kb = [HClO][OH⁻] / [ClO⁻], and then the square root of x² to give [OH⁻].",
-                      "The question asks for assumptions. The marker needs x to be small compared with 0.75, so 0.75 − x ≈ 0.75, stated before the approximation is used.",
-                      "An answer that gives x² = 2.59 × 10⁻⁷ as the hydroxide concentration has the right expression and misses the final step."
-                    ],
-                    "commonStudentErrors": [
-                      "Gives [OH⁻] = 2.59 × 10⁻⁷ mol L⁻¹, which is x² and not x, because the square root is missing.",
-                      "Uses Ka rather than Kb for hypochlorite, or treats ClO⁻ as an acid.",
-                      "Does not state the assumption that x is small, although the question asks for assumptions."
-                    ],
-                    "keywords": [
-                      "Kb",
-                      "[OH⁻]",
-                      "[ClO⁻]",
-                      "[HClO]"
-                    ],
-                    "markingCriteria": "3 marks: Calculates the correct [OH⁻] of the 0.75 mol L⁻¹ sodium hypochlorite solution\n2 marks: Provides substantially correct calculations\n1 mark: Provides some relevant information",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-chem-hsc-2026-31a-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 3,
-                        "answer": "[ClO⁻] = 0.75 mol L⁻¹\nClO⁻(aq) + H₂O(l) ⇌ HClO(aq) + OH⁻(aq)\nKb = 3.45 × 10⁻⁷\nKb = [HClO][OH⁻] / [ClO⁻] = x² / 0.75\nAssume [HClO] = [OH⁻] = x\nAssume x is small, so 0.75 − x ≈ 0.75\n∴ [OH⁻] = 5.09 × 10⁻⁴ mol L⁻¹",
-                        "feedback": "Meets the top row: gives the Kb expression, states the assumption that x is small, and solves for [OH⁻] = 5.09 × 10⁻⁴ mol L⁻¹.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-31a-2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "Kb = x² / 0.75, so x² = 3.45 × 10⁻⁷ × 0.75 = 2.59 × 10⁻⁷, and [OH⁻] = 2.59 × 10⁻⁷ mol L⁻¹.",
-                        "feedback": "Meets the 2-mark row: a correct Kb expression and substitution, but the square root is missing, so [OH⁻] is x² and not x. Taking the root gives 5.09 × 10⁻⁴ mol L⁻¹, which with the stated assumption reaches the top row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-31a-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "Hypochlorite is a weak base, so it reacts with water to produce hydroxide ions.",
-                        "feedback": "Meets the 1-mark row: the correct idea of a weak base reacting with water, but no Kb expression or value. Writing Kb = x² / 0.75 would reach the 2-mark row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Hydrochloric acid and the base, sodium hypochlorite (NaClO), are usually stored separately, as they will react to produce toxic chlorine gas, as well as water and sodium chloride.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "31(a)",
-                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },
@@ -26138,70 +26021,6 @@
                         "band": 2
                       }
                     ]
-                  },
-                  {
-                    "id": "prompt-chem-hsc-2026-29",
-                    "question": "Determine the molecular formula of the hydrated oxalic acid including the number of water molecules.",
-                    "totalMarks": 5,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "CH-12-02"
-                    ],
-                    "markerNotes": [
-                      "The scale factor is the step most often missed: the 25.0 mL aliquot is one-tenth of the 250.0 mL solution, so the excess KOH found in the aliquot must be multiplied by 10 before it is subtracted from the total.",
-                      "Trial 1 (33.00 mL) is a rogue result. The titre is the average of trials 2 to 4, 29.70 mL. An answer that averages all four trials gets a different value.",
-                      "The formula is H₂C₂O₄ · 2H₂O: a whole number of waters (1.99 rounds to 2), and the answer should state the anhydrous mass of 90.0 g mol⁻¹ it subtracts."
-                    ],
-                    "commonStudentErrors": [
-                      "Averages all four titres, including the 33.00 mL trial, which gives 30.5 mL and a different excess.",
-                      "Uses a 1 : 1 ratio for oxalic acid and KOH, although oxalic acid is diprotic. The acid moles are doubled and the molar mass comes out at 63 g mol⁻¹, less than anhydrous oxalic acid.",
-                      "Forgets the scale factor of 10, so the water count is about 0.5 mol per mole of acid, which is not a whole number."
-                    ],
-                    "keywords": [
-                      "excess KOH",
-                      "titre",
-                      "Scale Factor",
-                      "reacted KOH",
-                      "Moles of water"
-                    ],
-                    "markingCriteria": "5 marks: Determines the correct formula of hydrated oxalic acid including all calculations based on the correct average titre\n4 marks: Provides substantially correct calculations\n3 marks: Provides partially correct calculations\n2 marks: Provides a relevant step of the calculation\n1 mark: Provides some relevant information",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-chem-hsc-2026-29-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 5,
-                        "answer": "Avg titre = 29.7 mL\n\nStep 1: Calculate excess KOH in sample\nn(HCl) = 0.1 × 0.0297 = 0.00297 mol\nn(KOH sample) = 0.00297 mol (ratio 1 : 1)\n\nStep 2: Calculate total excess KOH\nScale Factor = 250 / 25 = 10\nn(total excess) = 0.00297 × 10 = 0.0297 mol\n\nStep 3: Calculate reacted KOH\nn(initial KOH) = 0.5 × 0.250 = 0.125 mol\nn(reacted) = 0.125 − 0.0297 = 0.0953 mol\n\nStep 4: Moles of acid\nReaction: H₂C₂O₄ + 2KOH → K₂C₂O₄ + 2H₂O (ratio 1 : 2)\nn(acid) = 0.0953 / 2 = 0.04765 mol\n\nStep 5: Formula mass and water\nM(hydrated) = 6.00 / 0.04765 = 125.9 g mol⁻¹\nM(anhydrous H₂C₂O₄) = 90.0\nMass of water = 125.9 − 90.0 = 35.9\nMoles of water = 35.9 / 18 = 1.99 ≈ 2\n\nFormula = H₂C₂O₄ • 2H₂O",
-                        "feedback": "Meets the top row: uses the average of trials 2 to 4, the scale factor of 10 and the 1 : 2 ratio, and reaches the formula H₂C₂O₄ · 2H₂O.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-29-2",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "Avg titre = 29.7 mL, so n(excess KOH) = 0.100 × 0.0297 = 0.00297 mol. n(reacted KOH) = 0.125 − 0.00297 = 0.1220 mol, and n(acid) = 0.1220 / 2 = 0.0610 mol. M = 6.00 / 0.0610 = 98.4 g mol⁻¹, so the water is 98.4 − 90.0 = 8.4 g mol⁻¹, about 0.5 mol.",
-                        "feedback": "Meets the 3-mark row: the method is correct, with a relevant step at each stage, but the excess KOH is not scaled up by 10 for the 250.0 mL solution, so the acid and water values are wrong. Multiplying the excess by the scale factor would reach the top row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-29-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "The titre of 29.7 mL is the average of the concordant trials, and the HCl concentration is 0.100 mol L⁻¹.",
-                        "feedback": "Meets the 1-mark row: relevant data only, with no calculation step. Working out the excess KOH from the titre would reach the 2-mark row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "The number of moles of water in solid diprotic hydrated oxalic acid (H₂C₂O₄ • nH₂O) was determined using the following procedure.\n• 6.00 g of hydrated oxalic acid was dissolved in 250.0 mL of 0.500 mol L⁻¹ KOH.\n• 25.0 mL of the solution was pipetted into a conical flask.\n• The aliquot was titrated with 0.100 mol L⁻¹ HCl.\n• A total of four titrations were completed.\nThe results of the titrations were recorded.\nStimulus: Table headed Burette volume (mL), with columns Trial 1, Trial 2, Trial 3 and Trial 4. Row Titre: 33.00, 29.60, 29.80 and 29.70.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "29",
-                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
-                    "scenarioImage": {
-                      "id": "prompt-chem-hsc-2026-29",
-                      "alt": "Table of burette volumes for four titration trials, with the titre row.",
-                      "updatedAt": 0,
-                      "src": "courseData/images/chem-2026-29.png"
-                    }
                   }
                 ]
               },
@@ -35723,63 +35542,6 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2022-28a.png"
                     }
-                  },
-                  {
-                    "id": "prompt-chem-hsc-2026-34",
-                    "question": "Determine the concentration in parts per million (ppm) of phosphate ions in the water sample.",
-                    "totalMarks": 4,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "CH-12-04"
-                    ],
-                    "markerNotes": [
-                      "The 2 : 1 ratio of phosphate ions to cobalt(II) phosphate is the step to show: each formula unit of Co₃(PO₄)₂ carries two phosphate ions.",
-                      "The 25.0 mL sample has a mass of 25.0 g at 1.00 g mL⁻¹, so 0.436 g in 25.0 g gives 17 440 ppm, which the sample shows as 17 400 ppm to three significant figures.",
-                      "A 1 : 1 ratio halves the answer to about 8 720 ppm, which is the error to watch for."
-                    ],
-                    "commonStudentErrors": [
-                      "Takes a 1 : 1 ratio between phosphate and cobalt(II) phosphate, giving about 8 720 ppm, half the correct value.",
-                      "Uses the mass of cobalt(II) phosphate as the mass of phosphate, skipping the ratio and the molar mass of the ion. This gives 33 680 ppm.",
-                      "Divides the mass by 25.0 without stating that 25.0 mL at 1.00 g mL⁻¹ is 25.0 g, so the ppm step is not justified."
-                    ],
-                    "keywords": [
-                      "ppm",
-                      "water sample",
-                      "mg L⁻¹",
-                      "ratio"
-                    ],
-                    "markingCriteria": "4 marks: Calculates number of moles, mass and concentration (ppm) of phosphate ions in the water sample\n3 marks: Calculates moles, mass and concentration (ppm) of phosphate ions in the water sample with minor errors\n2 marks: Provides some steps of the calculation of phosphate ions in the water sample\n1 mark: Provides some relevant information",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-chem-hsc-2026-34-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 4,
-                        "answer": "3Co²⁺ + 2PO₄³⁻ → Co₃(PO₄)₂\nTherefore, 2 : 1 ratio of phosphate ions to cobalt(II) phosphate precipitate\n\nMM(Co₃(PO₄)₂) = 366.74 g mol⁻¹\nn(Co₃(PO₄)₂) = 0.842 / 366.74 = 2.30 × 10⁻³ mol\nn(PO₄³⁻) = 2 × 2.30 × 10⁻³ mol\nm(PO₄³⁻) = (4.60 × 10⁻³) × (94.97) = 0.436 g\n\n% PO₄³⁻ = 0.436 / 25 × 100 = 1.74%\n∴ C(PO₄³⁻) in water sample = 17 400 ppm\n\nOR: Alternative working once mass determined.\n\n0.436 g = 436 mg in 0.025 L\nC(PO₄³⁻) = 436 / 0.025 = 17 440 mg L⁻¹\n= 17 440 ppm",
-                        "feedback": "Meets the top row: uses the 2 : 1 ratio, the molar mass of the precipitate and the 25.0 g sample to reach 17 400 ppm.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-34-2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "n(Co₃(PO₄)₂) = 0.842 / 366.74 = 2.30 × 10⁻³ mol, so n(PO₄³⁻) = 2.30 × 10⁻³ mol. m(PO₄³⁻) = 2.30 × 10⁻³ × 94.97 = 0.218 g, and C = 0.218 / 25.0 × 10⁶ = 8720 ppm.",
-                        "feedback": "Meets the 2-mark row: the moles of cobalt(II) phosphate and the steps are set out, but the ratio is taken as 1 : 1, so the phosphate mass and ppm are half the correct values. Using the 2 : 1 ratio gives 17 440 ppm and the top row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-chem-hsc-2026-34-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "The precipitate is cobalt(II) phosphate, so the phosphate comes from it.",
-                        "feedback": "Meets the 1-mark row: relevant information about the precipitate, but no calculation step. Finding the moles of cobalt(II) phosphate would reach the 2-mark row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "An agricultural water sample contains phosphate ions. An analysis to quantify the concentration of phosphate ions is carried out using the following procedure.\n1. A 25.0 mL sample of water is collected (assume its density is 1.00 g mL⁻¹).\n2. Excess cobalt(II) nitrate (aq) is added, forming a precipitate of cobalt(II) phosphate.\n3. Gravimetric filtration is conducted with the product being dried to constant mass prior to being weighed, with a final mass of cobalt(II) phosphate of 0.842 g.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "34",
-                    "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
                   }
                 ]
               },

@@ -20536,111 +20536,12 @@
               {
                 "id": "dp-phy-12-advanced-mechanics-1-3",
                 "description": "Calculate the time of flight, maximum height, range and final velocity of a projectile using s⃗ = u⃗t + (1 / 2)a⃗t², v⃗ = u⃗ + a⃗t and v⃗² = u⃗² + 2a⃗s⃗",
-                "prompts": [
-                  {
-                    "id": "prompt-phy-hsc-2026-24a",
-                    "question": "Show that the maximum height reached by the ball is 4.6 m.",
-                    "totalMarks": 2,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-01"
-                    ],
-                    "markerNotes": [
-                      "At the top of the flight the vertical velocity is zero, so the rise takes half the flight time, 2.4 s. The sample uses the second half of the flight, which starts from rest at the top; this is the cleanest route to the target.",
-                      "This is a show-that stem, so the working must reach 4.6 m by a stated route. Writing 4.6 m without the substitution does not show it, since the value is already given in the question."
-                    ],
-                    "commonStudentErrors": [
-                      "Uses the full 4.8 s in ½at², giving 18.4 m, which is four times the target rather than double it.",
-                      "Uses Earth's g = 9.8 m s⁻² rather than the Moon's 1.6 m s⁻² given in the stem."
-                    ],
-                    "keywords": [
-                      "maximum height",
-                      "midpoint",
-                      "second half",
-                      "v_y",
-                      "a_y",
-                      "s_y = v_y t + ½ a_y t²"
-                    ],
-                    "markingCriteria": "2 marks: Shows that the maximum height reached by the ball was 4.6 m\n1 mark: Performs a relevant calculation",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-24a-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 2,
-                        "answer": "At the midpoint of the ball’s flight, it will reach maximum height. Considering the second half of its flight,\ns_y = v_y t + ½ a_y t²\n= 0 + ½ × 1.6 × 2.4²\n= 4.6 m",
-                        "feedback": "Meets the top row: finds that the maximum height is reached at the midpoint of the flight, then shows s_y = ½ × 1.6 × 2.4² = 4.6 m. The target is reached by stated working.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-24a-2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "s = ½ × 9.8 × 2.4²\n= 28.2 m",
-                        "feedback": "Meets the 1-mark row: performs a relevant kinematics calculation on the second half of the flight. It uses Earth's g = 9.8 m s⁻² rather than the Moon's 1.6 m s⁻², giving 28.2 m, which does not match the target. Using 1.6 m s⁻² gives 4.6 m and reaches the top row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "24(a)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
-                  }
-                ]
+                "prompts": []
               },
               {
                 "id": "dp-phy-12-advanced-mechanics-1-4",
                 "description": "Solve problems involving projectiles to analyse the relationships between launch angle, initial velocity, launch height, maximum height, time of flight, final velocity and horizontal range",
-                "prompts": [
-                  {
-                    "id": "prompt-phy-hsc-2026-24b",
-                    "question": "Calculate the ball’s launch angle.",
-                    "totalMarks": 2,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-01"
-                    ],
-                    "markerNotes": [
-                      "Horizontal velocity is constant over the flight because no horizontal force acts, so v_x = s_x / t gives the component directly. The angle then comes from cos θ = v_x / u with the launch speed u = 8.8 m s⁻¹.",
-                      "Rounding v_x to 7.9 before dividing gives 26.1°; the unrounded value gives 25.9°. Both round to 26°, so the final answer should be given to the nearest degree and the rounding kept out of the working."
-                    ],
-                    "commonStudentErrors": [
-                      "Uses sin θ = v_x / u rather than cos θ, which gives about 64°.",
-                      "Divides the range by the launch speed, 38 / 8.8 = 4.3, which is greater than 1 and so has no angle."
-                    ],
-                    "keywords": [
-                      "v_x",
-                      "s_x / t",
-                      "cos θ",
-                      "cos⁻¹",
-                      "θ"
-                    ],
-                    "markingCriteria": "2 marks: Calculates the ball’s launch angle\n1 mark: Performs a relevant calculation",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-24b-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 2,
-                        "answer": "v_x = s_x / t\n= 38 / 4.8\n= 7.9 m s⁻¹\ncos θ = 7.9 / 8.8\nθ = cos⁻¹(7.9 / 8.8)\nθ = 26°",
-                        "feedback": "Meets the top row: finds v_x = s_x / t = 7.9 m s⁻¹ and uses cos θ = v_x / u to give θ = 26°. Each step is shown, so the angle can be traced.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-24b-2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "cos θ = 38 / 8.8\nθ = cos⁻¹(38 / 8.8)",
-                        "feedback": "Meets the 1-mark row: sets up a relevant cosine relation, but divides the horizontal range (38 m) by the launch speed, so the ratio is 4.3 and no angle exists. Finding v_x = 38 / 4.8 first, then cos θ = v_x / 8.8, reaches the top row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "24(b)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
-                  }
-                ]
+                "prompts": []
               },
               {
                 "id": "dp-phy-12-advanced-mechanics-1-5",
@@ -22299,62 +22200,7 @@
               {
                 "id": "dp-phy-12-advanced-mechanics-2-11",
                 "description": "Solve quantitative problems involving uniform circular motion",
-                "prompts": [
-                  {
-                    "id": "prompt-phy-hsc-2026-21a",
-                    "question": "Calculate the speed of the motorcycle when the centripetal force on the stone is equal to its weight.",
-                    "totalMarks": 2,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-01"
-                    ],
-                    "markerNotes": [
-                      "The top row rewards the force balance written as a statement, F_c = F_w, before any number is substituted. A bare substitution into v = √(gr) does not show it.",
-                      "The stimulus gives the radius as 320 mm, and the sample converts it to 0.32 m. A candidate who keeps millimetres gets a speed about 32 times too large, so the unit of every substituted value needs checking."
-                    ],
-                    "commonStudentErrors": [
-                      "Substitutes the radius as 320 in v = √(9.8 × r), giving 56 m s⁻¹.",
-                      "Writes the centripetal force as mv/r rather than mv²/r, and cannot rearrange it to a speed."
-                    ],
-                    "keywords": [
-                      "F_c",
-                      "F_w",
-                      "mv²/r",
-                      "√(9.8 × 0.32)",
-                      "1.8 m s⁻¹"
-                    ],
-                    "markingCriteria": "2 marks: Calculates the speed of the motorcycle when F_c = F_w\n1 mark: Performs a relevant calculation",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-21a-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 2,
-                        "answer": "F_w = mg = F_c = mv²/r\nv = √(9.8 × 0.32)\n= 1.8 m s⁻¹",
-                        "feedback": "Meets the top row: sets F_c = F_w, so mv²/r = mg, and substitutes the radius as 0.32 m to reach 1.8 m s⁻¹. This is NESA's own answer; keeping the radius in metres and showing the balance is what the top row checks.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-21a-2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "v = √(9.8 × 320)\n= 56.0 m s⁻¹",
-                        "feedback": "Meets the 1-mark row: performs a relevant calculation from the centripetal condition, but substitutes the radius in millimetres (320) rather than 0.32 m. The result is about 32 times the correct 1.8 m s⁻¹. Converting the radius first, and writing F_c = F_w, would reach the top row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "A motorcycle has a tyre with a radius of 320 mm. A small stone is stuck in a groove of the tyre. The tyre is rolling without slipping.\n\nStimulus: Diagram of a motorcycle wheel seen from the side. An arrow labelled Motion of motorcycle points left. The radius is marked from the centre to the rim as R = 320 mm. A magnified circle, joined to the rim by a line, shows a small stone sitting in a groove of the tyre, labelled Stone.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "21(a)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
-                    "scenarioImage": {
-                      "id": "prompt-phy-hsc-2026-21a",
-                      "alt": "Motorcycle wheel with its radius marked R = 320 mm and the direction of motion arrowed to the left, with an inset showing a stone stuck in a groove of the tyre.",
-                      "updatedAt": 0,
-                      "src": "courseData/images/phy-2026-21a.png"
-                    }
-                  }
-                ]
+                "prompts": []
               },
               {
                 "id": "dp-phy-12-advanced-mechanics-2-12",
@@ -22723,64 +22569,6 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2025-36.png"
                     }
-                  },
-                  {
-                    "id": "prompt-phy-hsc-2026-28",
-                    "question": "Use calculations to predict whether the asteroid will escape from the Sun’s gravitational field.",
-                    "totalMarks": 3,
-                    "verb": "PREDICT",
-                    "linkedOutcomes": [
-                      "PY-12-01",
-                      "PY-11-01"
-                    ],
-                    "markerNotes": [
-                      "The sample compares energies per kilogram, K = 3.48 × 10⁸ J kg⁻¹ with |U| = 1.62 × 10⁷ J kg⁻¹, so the mass cancels. A candidate who keeps m as a symbol and shows it cancelling has the same answer; one who uses a numerical mass without reason has not explained the comparison.",
-                      "The Sun's radius (6.96 × 10⁸ m) is not needed at a distance of 8.21 × 10¹² m, and the sample rightly uses the distance from the Sun's centre. Using the radius as r is a set-up error that reverses the prediction."
-                    ],
-                    "commonStudentErrors": [
-                      "Uses 8.21 × 10⁹ as the distance in metres without converting from km, giving |U| about 1.6 × 10¹⁰ J kg⁻¹ and the wrong prediction.",
-                      "Uses the Sun's radius as r, giving |U| about 1.9 × 10¹¹ J kg⁻¹, and predicts that the asteroid cannot escape.",
-                      "Uses 26.4 in m s⁻¹ without converting from km s⁻¹, making K a million times too small."
-                    ],
-                    "keywords": [
-                      "U = −GMm/r",
-                      "K = ½mv²",
-                      "|U|",
-                      "energy required to overcome U",
-                      "escape"
-                    ],
-                    "markingCriteria": "3 marks: Predicts correctly whether the asteroid will escape from the Sun’s gravitational field using calculations\n2 marks: Predicts whether the asteroid will escape from the Sun’s gravitational field using calculation(s) with minor error(s)\n1 mark: Provides some relevant information",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-28-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 3,
-                        "answer": "U = −GMm/r\n= −(6.67 × 10⁻¹¹ × 2.0 × 10³⁰ × m)/(8.21 × 10¹²)\n|U| = m × 1.62 × 10⁷ J/kg\nK = ½mv²\n= ½m × (26.4 × 10³)²\nK = m × 3.48 × 10⁸ J/kg\nK is greater than the energy required to overcome U.\n∴ The object will escape the Sun’s gravitational field.",
-                        "feedback": "Meets the top row: calculates U = −GMm/r and K = ½mv² with the speed in m s⁻¹, compares them per kilogram, and predicts escape. The comparison and its conclusion are what the row needs.",
-                        "band": 3
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-28-2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "K = ½mv² = m × 3.5 × 10⁸ J kg⁻¹\n|U| = m × 1.6 × 10⁷ J kg⁻¹\nK is much bigger, so it will escape.",
-                        "feedback": "Meets the 2-mark row: predicts escape from two energies with the right orders of magnitude, but the potential is not written from U = −GMm/r with its numbers, and \"much bigger\" replaces the comparison. Showing the substitution and stating K > |U| would reach the top row.",
-                        "band": 2
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-28-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "The asteroid is moving away from the Sun, so it will probably escape.",
-                        "feedback": "Meets the 1-mark row: a relevant but unsupported prediction, with no energy calculation. Calculating the kinetic and potential energies per kilogram would reach the 2-mark row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "An asteroid, presently at 8.21 × 10⁹ km from the Sun, is moving away from the Sun at 26.4 km s⁻¹. The Sun has a mass of 2.0 × 10³⁰ kg and a radius of 6.96 × 10⁸ m.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "28",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -25083,62 +24871,6 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2020-34a.png"
                     }
-                  },
-                  {
-                    "id": "prompt-phy-hsc-2026-35a",
-                    "question": "Calculate the voltage required for a 100 m long particle accelerator to accelerate ²⁰⁸Pb⁸²⁺ ions from rest to a speed of 0.01c. Relativistic effects should be ignored in this calculation.",
-                    "totalMarks": 3,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-02"
-                    ],
-                    "markerNotes": [
-                      "The energy route is the top row: the work qV done on the ion equals the kinetic energy it gains from rest. The 100 m length is not needed for the voltage; it gives only the average field, E = V/d ≈ 1.2 × 10³ V m⁻¹, if asked.",
-                      "The charge is set by the 82 protons, so q = 82 × 1.602 × 10⁻¹⁹ C. The 126 neutrons are a distractor, and the ion has no electrons, so its charge is +82e."
-                    ],
-                    "commonStudentErrors": [
-                      "Uses the mass number 208 for the charge, giving q = 208 × 1.602 × 10⁻¹⁹ C.",
-                      "Leaves out the ½ in K = ½mv², which doubles the voltage to about 2.4 × 10⁵ V.",
-                      "Uses 0.01 as a speed in m s⁻¹ rather than 3.00 × 10⁶ m s⁻¹, giving a voltage of about 10⁻¹² V."
-                    ],
-                    "keywords": [
-                      "W = qV",
-                      "K = ½mv²",
-                      "0.01c",
-                      "1.2 × 10⁵ V"
-                    ],
-                    "markingCriteria": "3 marks: Calculates the voltage required\n2 marks: Makes progress towards calculating the voltage\n1 mark: Performs a relevant calculation",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-35a-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 3,
-                        "answer": "v = 0.01c\n= 0.01 × 3.00 × 10⁸\n= 3.00 × 10⁶ m s⁻¹\nK = ½mv²\n= ½ × 3.482 × 10⁻²⁵ × (3.00 × 10⁶)²\n= 1.57 × 10⁻¹² J\nW = qV\n1.57 × 10⁻¹² = 82 × 1.602 × 10⁻¹⁹ × V\nV = 1.57 × 10⁻¹² / (82 × 1.602 × 10⁻¹⁹)\n= 1.2 × 10⁵ V",
-                        "feedback": "Meets the top row: converts 0.01c to 3.00 × 10⁶ m s⁻¹, finds K = 1.57 × 10⁻¹² J, and solves W = qV with q = 82 × 1.602 × 10⁻¹⁹ C to give V = 1.2 × 10⁵ V. Each step is shown.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-35a-2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "K = ½ × 3.482 × 10⁻²⁵ × (3.00 × 10⁶)² = 1.57 × 10⁻¹² J\nW = qV, so V = 1.57 × 10⁻¹² / q",
-                        "feedback": "Meets the 2-mark row: the kinetic energy is correct and the energy route is set up, but the charge is not substituted in coulombs, so no voltage is found. Writing q = 82 × 1.602 × 10⁻¹⁹ C and dividing gives 1.2 × 10⁵ V, the top row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-35a-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "V = 1.57 × 10⁻¹² / 82 = 1.9 × 10⁻¹⁴ V",
-                        "feedback": "Meets the 1-mark row: performs a relevant division from W = qV, but divides by the number 82 rather than the charge 82 × 1.602 × 10⁻¹⁹ C, so the voltage is about 6 × 10¹⁸ times too small. Multiplying 82 by the elementary charge in coulombs gives 1.2 × 10⁵ V.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.\n\nLinear particle accelerators ‘feed’ larger particle colliders with high-speed heavy ions by using electric fields to accelerate charged particles.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "35(a)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -26828,60 +26560,6 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
-                  },
-                  {
-                    "id": "prompt-phy-hsc-2026-26a",
-                    "question": "Calculate the magnitude of the current I₂ if the force between the conductors was found to be 2.0 × 10⁻⁴ N repulsive.",
-                    "totalMarks": 2,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-02"
-                    ],
-                    "markerNotes": [
-                      "Use F/l = μ₀I₁I₂/(2πr) for two long parallel conductors. The separation must be converted to 0.005 m, and the force to a force per metre, 2.0 × 10⁻⁴ N ÷ 0.4 m = 5.0 × 10⁻⁴ N m⁻¹, before the current is found.",
-                      "Check by substitution: (4π × 10⁻⁷ ÷ 2π) × (2.5 × 5.0) ÷ 0.005 = 5.0 × 10⁻⁴ N m⁻¹, which matches the force per metre, so I₂ = 5.0 A is confirmed."
-                    ],
-                    "commonStudentErrors": [
-                      "Uses 5 mm as 5 in the separation term, which makes I₂ 1000 times too large (5000 A).",
-                      "Omits the 2π in the denominator, giving I₂ ≈ 31 A."
-                    ],
-                    "keywords": [
-                      "F/l",
-                      "μ₀/2π",
-                      "I₁I₂/r",
-                      "I₂ = 5.0 A",
-                      "4π × 10⁻⁷"
-                    ],
-                    "markingCriteria": "2 marks: Calculates magnitude of the current I₂\n1 mark: Provides some steps towards a calculation",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-26a-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 2,
-                        "answer": "F/l = μ₀/2π × I₁I₂/r\n2.0 × 10⁻⁴ / 0.4 = (4π × 10⁻⁷)/(2π) × (2.5 × I₂)/0.005\nI₂ = 5.0 A",
-                        "feedback": "Meets the top row: sets up F/l = μ₀/2π × I₁I₂/r, converts the force to a force per metre and the separation to 0.005 m, and solves to I₂ = 5.0 A with no skipped steps.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-26a-2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "F/l = μ₀/2π × I₁I₂/r\n2.0 × 10⁻⁴ / 0.4 = 5.0 × 10⁻⁴ N m⁻¹",
-                        "feedback": "Meets the 1-mark row: sets up the force-per-length relation and correctly finds 5.0 × 10⁻⁴ N m⁻¹, but does not substitute I₁ = 2.5 A and r = 0.005 m or solve for I₂. Solving the equation gives 5.0 A, the top row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Apparatus was set up as shown.\n\nTwo parallel conductors of length 40 cm are placed 5 mm apart on a flat surface. A different current flows through each conductor, as shown.\n\nStimulus: Diagram, labelled NOT TO SCALE, of two parallel straight conductors drawn vertically side by side. A 5 mm gap is marked between them, and a dimension line to the right of the right-hand conductor is labelled 40 cm. Each conductor is joined by a lead to a terminal box with ⊕ and ⊖ terminals; the left box is labelled I₁ and the right box I₂. Below the diagram: I₁ = 2.5 A and I₂ = unknown.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "26(a)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
-                    "scenarioImage": {
-                      "id": "prompt-phy-hsc-2026-26a",
-                      "alt": "Two parallel conductors 40 cm long and 5 mm apart, each joined to a terminal box, with I₁ = 2.5 A and I₂ = unknown.",
-                      "updatedAt": 0,
-                      "src": "courseData/images/phy-2026-26a.png"
-                    }
                   }
                 ]
               },
@@ -35690,57 +35368,7 @@
               {
                 "id": "dp-phy-12-nature-of-light-4-6",
                 "description": "Solve quantitative problems involving t = t₀ / √(1 − v² / c²), lv = l₀√(1 − v² / c²) and pv = m₀v / √(1 − v² / c²)",
-                "prompts": [
-                  {
-                    "id": "prompt-phy-hsc-2026-35b",
-                    "question": "Calculate the resultant relativistic momentum of a ²⁰⁸Pb⁸²⁺ ion in the circular accelerator.",
-                    "totalMarks": 2,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-03",
-                      "PY-12-04"
-                    ],
-                    "markerNotes": [
-                      "The top row uses p = m₀v / √(1 − v²/c²). At 0.99c the factor 1/√(1 − v²/c²) is about 7.09, so the momentum is about seven times the classical value of 1.03 × 10⁻¹⁶ kg m s⁻¹. A candidate who uses m₀v alone has stopped at the lower row.",
-                      "The sample's second line writes 1 − 0.99²/1², with c taken as 1 in the ratio. That is a dimensionless v/c, so either form should be accepted; marking should turn on the relativistic factor, not the notation."
-                    ],
-                    "commonStudentErrors": [
-                      "Uses p = m₀v, the classical formula, with no relativistic factor.",
-                      "Uses 0.99 as the speed in m s⁻¹, making the momentum about 3 × 10⁸ times too small.",
-                      "Puts the square root in the numerator, or drops it, so the factor is wrong."
-                    ],
-                    "keywords": [
-                      "m₀v",
-                      "√(1 − v²/c²)",
-                      "0.99 × 3.00 × 10⁸",
-                      "7.33 × 10⁻¹⁶ kg m s⁻¹"
-                    ],
-                    "markingCriteria": "2 marks: Calculates the resultant relativistic momentum\n1 mark: Performs an appropriate step",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-35b-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 2,
-                        "answer": "p_v = m₀v / √(1 − v²/c²)\n= 3.482 × 10⁻²⁵ × (0.99 × 3.00 × 10⁸) / √(1 − 0.99²/1²)\n= 7.33 × 10⁻¹⁶ kg m s⁻¹",
-                        "feedback": "Meets the top row: applies p = m₀v / √(1 − v²/c²) with v = 0.99c = 2.97 × 10⁸ m s⁻¹ and gives 7.33 × 10⁻¹⁶ kg m s⁻¹. The relativistic factor is the step that earns the top row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-35b-2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "p = m₀v = 3.482 × 10⁻²⁵ × (0.99 × 3.00 × 10⁸)\n= 1.03 × 10⁻¹⁶ kg m s⁻¹",
-                        "feedback": "Meets the 1-mark row: performs a relevant momentum calculation, but uses the classical m₀v, which omits the factor 1/√(1 − v²/c²) of about 7.09 at 0.99c. The value is about seven times too small; including the factor gives 7.33 × 10⁻¹⁶ kg m s⁻¹, the top row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.\n\nThe ²⁰⁸Pb⁸²⁺ ion passes from a linear into a circular accelerator, where it achieves a speed of 0.99c.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "35(b)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
-                  }
-                ]
+                "prompts": []
               },
               {
                 "id": "dp-phy-12-nature-of-light-4-7",
@@ -41049,56 +40677,7 @@
               {
                 "id": "dp-phy-12-matter-energy-and-the-cosmos-2-12",
                 "description": "Solve problems involving radioactive decay using λ = ln(2) / T½",
-                "prompts": [
-                  {
-                    "id": "prompt-phy-hsc-2026-33a",
-                    "question": "Calculate the decay constant for Mo-99.",
-                    "totalMarks": 2,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-04"
-                    ],
-                    "markerNotes": [
-                      "The unit is the test here. The stimulus gives the half-life in hours, so the sample converts 66 h to 66 × 60 × 60 s before dividing. The top row needs the value in s⁻¹.",
-                      "The part asks for the decay constant of Mo-99 only. The Tc-99m constant in the stimulus belongs to part (c), so a candidate who uses it here has the wrong nuclide."
-                    ],
-                    "commonStudentErrors": [
-                      "Converts hours to minutes only, using 66 × 60 s, which gives a value 60 times too large.",
-                      "Inverts the relation to λ = t₁/₂ / ln(2), giving about 95 h.",
-                      "Gives 2.9 × 10⁻⁶ with no unit, or with a unit other than s⁻¹."
-                    ],
-                    "keywords": [
-                      "λ = ln(2)/t₁/₂",
-                      "ln(2)",
-                      "66 × 60 × 60",
-                      "s⁻¹"
-                    ],
-                    "markingCriteria": "2 marks: Calculates the decay constant for Mo-99 with an appropriate unit\n1 mark: Performs a relevant calculation",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-33a-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 2,
-                        "answer": "λ = ln(2)/t₁/₂ = ln(2)/(66 × 60 × 60) = 2.9 × 10⁻⁶ s⁻¹",
-                        "feedback": "Meets the top row: uses λ = ln(2)/t₁/₂ with t₁/₂ in seconds, which the unit s⁻¹ depends on, and gives 2.9 × 10⁻⁶ s⁻¹. The conversion to seconds is the step that makes the unit right.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-33a-2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "λ = ln(2)/66\n= 0.0105 h⁻¹",
-                        "feedback": "Meets the 1-mark row: performs the relevant calculation correctly, but leaves the half-life in hours, so the unit is h⁻¹ rather than s⁻¹. Converting 66 h to 66 × 60 × 60 s gives 2.9 × 10⁻⁶ s⁻¹, the top row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Molybdenum-99 (Mo-99) is a radioisotope used to produce the gamma-ray emitting medical radioisotope technetium-99m (Tc-99m). Mo-99 decays by beta-decay to produce Tc-99m. Mo-99 is produced in a reactor in Sydney and then delivered to medical facilities throughout Australia where the Tc-99m is extracted and used as needed.\n\nThe half-life of Mo-99 is 66 hours.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "33(a)",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
-                  }
-                ]
+                "prompts": []
               },
               {
                 "id": "dp-phy-12-matter-energy-and-the-cosmos-2-13",
@@ -42934,69 +42513,6 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "36",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–36 Allow about 2 hours and 25 minutes for this section"
-                  },
-                  {
-                    "id": "prompt-phy-hsc-2026-27",
-                    "question": "Determine the energy released in this nuclear reaction. Include a nuclear equation in your answer.",
-                    "totalMarks": 3,
-                    "verb": "CALCULATE",
-                    "linkedOutcomes": [
-                      "PY-12-04"
-                    ],
-                    "markerNotes": [
-                      "The sample works with total binding energy: the number of nucleons multiplied by the binding energy per nucleon, on each side of the reaction. Products minus reactants gives 120.44 − 115.50 = 4.94 MeV, the energy released. Candidates should show the multiplication by the mass numbers.",
-                      "The equation balances mass number (15 + 1 = 12 + 4) and charge (7 + 1 = 6 + 2), with the proton written as ¹H. A candidate who writes an unbalanced equation has not met the equation requirement, even if the energy value is right."
-                    ],
-                    "commonStudentErrors": [
-                      "Subtracts the per-nucleon values directly, 7.68 + 7.07 − 7.70 = 7.05 MeV, without multiplying by the mass numbers.",
-                      "Writes a product with the wrong mass number, or leaves the proton out, so the nucleon count does not balance.",
-                      "Reverses products and reactants and reports a negative energy, which would read as energy absorbed."
-                    ],
-                    "keywords": [
-                      "Total energy released",
-                      "Total energy of products",
-                      "Total energy of reactants",
-                      "MeV",
-                      "¹⁵N + ¹H → ¹²C + ⁴He"
-                    ],
-                    "markingCriteria": "3 marks: Calculates energy released in the nuclear reaction and provides a relevant nuclear equation\n2 marks: Calculates energy released in the nuclear reaction; OR; Provides a nuclear equation and shows a partially correct calculation\n1 mark: Provides some relevant information",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-phy-hsc-2026-27-1",
-                        "source": "HSC_EXEMPLAR",
-                        "mark": 3,
-                        "answer": "¹⁵N + ¹H → ¹²C + ⁴He\nTotal energy released = Total energy of products – Total energy of reactants\nTotal energy released = 12 × 7.68 + 4 × 7.07 − 15 × 7.70 = 4.94 MeV",
-                        "feedback": "Meets the top row: writes the balanced equation and gives the energy as products minus reactants, using the table values multiplied by the mass numbers, to reach 4.94 MeV.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-27-2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "¹⁵N + ¹H → ¹²C + ⁴He\nEnergy released = 7.68 + 7.07 − 7.70 = 7.05 MeV",
-                        "feedback": "Meets the 2-mark row: the equation is correct and the calculation is partly right, but the per-nucleon values are not multiplied by the nucleon numbers, so 7.05 MeV is wrong. Multiplying each value by its mass number, 12 × 7.68 + 4 × 7.07 − 15 × 7.70, gives 4.94 MeV, the top row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-phy-hsc-2026-27-3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "¹⁵N + ¹H → ¹²C + ⁴He\nThe reaction releases energy.",
-                        "feedback": "Meets the 1-mark row: writes a correct equation and states that energy is released, but gives no energy value from the table. Totalling the binding energy of each side from the table would reach the 2-mark row.",
-                        "band": 1
-                      }
-                    ],
-                    "scenario": "Certain main sequence stars produce energy through the CNO cycle. In this cycle, nitrogen-15 absorbs a proton, which then produces carbon-12 and an alpha particle.\n\nThe binding energy per nucleon for some nuclei is provided in the table.\n\nStimulus: Table with two columns, Nucleus and Binding energy per nucleon (MeV), and four rows: O-16 with 7.98; N-15 with 7.70; C-12 with 7.68; He-4 with 7.07.",
-                    "isPastHSC": true,
-                    "hscYear": 2026,
-                    "hscQuestionNumber": "27",
-                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
-                    "scenarioImage": {
-                      "id": "prompt-phy-hsc-2026-27",
-                      "alt": "Table of binding energy per nucleon in MeV for O-16, N-15, C-12 and He-4.",
-                      "updatedAt": 0,
-                      "src": "courseData/images/phy-2026-27.png"
-                    }
                   }
                 ]
               },

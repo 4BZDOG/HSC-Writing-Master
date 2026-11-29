@@ -1,8 +1,19 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (Science stays written only: 13 calculation questions out again)
+
+- **Removed (DATA_VERSION 2.80.0).** 13 calculation-only questions that the 2026 Physics (9) and Chemistry (4)
+  papers put back through the past-paper pipeline (#536), against the standing rule that science courses hold
+  written answers only (the 34 removed earlier in November). Physics keeps 10 questions from 2026 and Chemistry 11;
+  three with a single numeric step inside a mainly written answer stay (Physics 32 and 33(c), Chemistry 25(b)). Two
+  images no longer used are removed.
+- **Added.** `tests/unit/scienceWrittenOnly.test.ts` holds Biology, Chemistry, Physics, Earth and Environmental
+  Science and Investigating Science to no CALCULATE question, so a past-paper round cannot reintroduce one. The
+  extraction and writer briefs now skip calculation-only science parts.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Physics, Chemistry)
 
-- **Added (DATA_VERSION 2.79.0).** 19 past HSC questions from the 2026 Physics paper (2017 syllabus), each mapped
+- **Added (DATA_VERSION 2.79.0).** 19 past HSC questions (10 after 2.80.0) from the 2026 Physics paper (2017 syllabus), each mapped
   to the 2025 dot point that covers it. Four printed figures ship as `scenarioImage` (21, 26, the 27 binding-energy
   table, 31), each with a text version. NESA's sample answers are the full-mark exemplars, verbatim; lower samples
   show a named slip (unit not converted, wrong angle function, rounding too early), each checked by calculation.
@@ -12,7 +23,7 @@
     surface"; 32 calls the ISS orbit elliptical while using a circular-orbit relation; 33(c) rounds 66 h ÷ 6.0 h to
     10).
   - Extract: `data/referencePapers/physics-2026-paper-and-guidelines.json`.
-- **Added.** 15 past HSC questions from the 2026 Chemistry paper (2017 syllabus), mapped onto the 2025 dot points
+- **Added.** 15 past HSC questions (11 after 2.80.0) from the 2026 Chemistry paper (2017 syllabus), mapped onto the 2025 dot points
   (21, 22 and 31(b) to Year 11). Eight printed figures and tables ship as `scenarioImage`. NESA's sample answers are
   the full-mark exemplars; 32 and 35 get a written answer. Every number in a written answer was recomputed.
   - Left out: multiple choice; parts answered by drawing a structure or diagram (23, 26(a), 28(a), 36) or a graph

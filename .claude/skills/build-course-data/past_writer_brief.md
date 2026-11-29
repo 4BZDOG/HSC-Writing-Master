@@ -39,7 +39,8 @@ One entry per extract part, keyed by its `key` if it has one, otherwise its `num
 
 1. **dpId**: the dot point the part assesses. Prefer the most specific statement; match what the part asks the
    student to _do_, not a word in the stimulus. Use a Year 11 dot point only if nothing in Year 12 covers it.
-   If no dot point covers the part at all, write `{"skip": "…"}` instead of forcing a match.
+   If no dot point covers the part at all, write `{"skip": "…"}` instead of forcing a match. In a science course,
+   skip a calculation-only part the same way; never store CALCULATE there.
 2. **verb**: a canonical command term in capitals from `data/commandTerms.ts`. Use the stem's own verb when it is
    one. Exam-form stems store the nearest: EXPLAIN for How/Why, OUTLINE for "What is the purpose of…", INTERPRET
    for "What does … indicate", ASSESS or DISCUSS for "To what extent". Floors by length: 7–9 marks need Tier 3 or
