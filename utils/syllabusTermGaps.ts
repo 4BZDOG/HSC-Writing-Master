@@ -387,6 +387,9 @@ const candidateTerms = (dotPointText: string): Candidate[] => {
         if (isPhrase && (NOT_A_TERM_START.has(lows[start]) || NOT_A_TERM_END.has(lows[last])))
           continue;
         if (NOT_A_TERM.has(key.replace(/['’]/g, ''))) continue;
+        // A dated case ("Yugoslavia 1991", "Somalia 1993") is one of the options a question lets the student choose
+        // from, not a term every answer must use.
+        if (isPhrase && /^\d{4}$/.test(lows[last])) continue;
         const after =
           last < runEnd
             ? lows[last + 1]

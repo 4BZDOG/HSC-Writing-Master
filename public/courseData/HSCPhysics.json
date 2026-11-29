@@ -957,7 +957,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-working-scientifically-2-5-n0",
-                    "question": "OUTLINE how the light gate and data logger make timing more suitable than a stopwatch for this scientific investigation.",
+                    "question": "Outline how the light gate and data logger make timing more suitable than a stopwatch for this scientific investigation.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 class plans to investigate how the angle of a ramp affects the speed of a trolley at the bottom of the ramp. The class can use a light gate connected to a data logger, a stopwatch, a protractor and a metre ruler. The class must choose its technologies before the investigation begins.",
@@ -1014,7 +1014,7 @@
                   },
                   {
                     "id": "prompt-phy-11-working-scientifically-2-5-n0-n1",
-                    "question": "JUSTIFY the selection of the materials and technologies for this scientific investigation, referring to how each choice keeps the results valid and reliable.",
+                    "question": "Justify the selection of the materials and technologies for this scientific investigation, referring to how each choice keeps the results valid and reliable.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 class will investigate how the angle of a ramp affects the speed of a trolley at the bottom. The class can choose a smooth aluminium ramp or a rough wooden ramp, a trolley that can be loaded with extra masses, a light gate connected to a data logger, a stopwatch and a protractor. The class must select its materials and technologies before starting.",
@@ -1077,7 +1077,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-working-scientifically-2-6-n0",
-                    "question": "DESCRIBE one ethical issue that arises from the development and use of nuclear fission knowledge for both power stations and weapons.",
+                    "question": "Describe one ethical issue that arises from the development and use of nuclear fission knowledge for both power stations and weapons.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student reads that the same nuclear fission research that supports electricity generation in power stations was also used to build nuclear weapons. The student is asked to consider the ethical issues before writing a report.",
@@ -1132,7 +1132,7 @@
                   },
                   {
                     "id": "prompt-phy-11-working-scientifically-2-6-n0-n1",
-                    "question": "DISCUSS the ethical issues in the development and use of a high-powered laser system that could be used for medical treatment, but could also be adapted for weapons or surveillance.",
+                    "question": "Discuss the ethical issues in the development and use of a high-powered laser system that could be used for medical treatment, but could also be adapted for weapons or surveillance.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A physics research group develops a high-powered laser system and proposes it for medical treatment. A defence agency has asked whether the same design could be adapted for weapons or for surveillance of people in public spaces. The group has not yet tested the system on patients.",
@@ -7471,7 +7471,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-fundamentals-of-mechanics-5-6-n0",
-                    "question": "EXPLAIN, using the conservation of mechanical energy, why the pendulum bob rises to the same height on the other side of its swing when air resistance is negligible.",
+                    "question": "Explain, using the conservation of mechanical energy, why the pendulum bob rises to the same height on the other side of its swing when air resistance is negligible.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student releases a metal bob from rest at one end of a pendulum on a light string and watches it swing past the lowest point. The bob rises to almost the same height on the other side. The student assumes that air resistance and friction at the pivot are negligible.",
@@ -7526,7 +7526,7 @@
                   },
                   {
                     "id": "prompt-phy-11-fundamentals-of-mechanics-5-6-n0-n1",
-                    "question": "APPLY the law of conservation of mechanical energy to explain how the speeds of two trolleys of different mass compare at the bottom of a frictionless ramp, and how the work done by gravity on each trolley compares.",
+                    "question": "Apply the law of conservation of mechanical energy to explain how the speeds of two trolleys of different mass compare at the bottom of a frictionless ramp, and how the work done by gravity on each trolley compares.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Two trolleys are released from rest at the top of the same frictionless ramp and roll to the bottom. Both trolleys are released from the same height. One trolley has twice the mass of the other, and air resistance is negligible.",
@@ -14298,7 +14298,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-11-n0",
-                    "question": "DESCRIBE how the power transferred by a component changes as the voltage across it increases, when the current through it is constant, using P = VI.",
+                    "question": "Describe how the power transferred by a component changes as the voltage across it increases, when the current through it is constant, using P = VI.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student tests a heater element connected to a variable supply. The student keeps the current through the element constant, increases the voltage across it in steps, and records the power transferred to the surroundings at each step.",
@@ -14353,7 +14353,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-11-n0-n1",
-                    "question": "JUSTIFY, using P = VI, why a heater that draws a larger current from the same 230 V supply transfers energy to its surroundings at a faster rate than a small appliance connected to that supply.",
+                    "question": "Justify, using P = VI, why a heater that draws a larger current from the same 230 V supply transfers energy to its surroundings at a faster rate than a small appliance connected to that supply.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A household heater and a small appliance are both connected to the same 230 V mains supply and are switched on at the same time. The heater draws a much larger current than the appliance.",
@@ -14419,7 +14419,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-13-n0",
-                    "question": "COMPARE how components are connected in a series circuit with how they are connected in a parallel circuit, referring to the path taken by the current.",
+                    "question": "Compare how components are connected in a series circuit with how they are connected in a parallel circuit, referring to the path taken by the current.",
                     "verb": "COMPARE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student builds two circuits, each with identical lamps and the same cell. In the first circuit the lamps are joined one after another in a single loop. In the second circuit each lamp has its own branch connected to the cell.",
@@ -14474,7 +14474,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-13-n0-n1",
-                    "question": "DISTINGUISH between what happens to the other lamps when one lamp burns out in a series circuit and when one lamp burns out in a parallel circuit, explaining the path of the current in each case.",
+                    "question": "Distinguish between what happens to the other lamps when one lamp burns out in a series circuit and when one lamp burns out in a parallel circuit, explaining the path of the current in each case.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Three identical lamps are first connected in series with a cell and a switch in one loop. In a separate circuit, the same three lamps are connected in parallel with the same cell. In each circuit one lamp burns out, so its filament breaks and it no longer carries current.",
@@ -14535,7 +14535,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-14-n0",
-                    "question": "OUTLINE the steps needed to construct a correct circuit diagram of a series circuit containing a cell, a switch, two lamps and an ammeter.",
+                    "question": "Outline the steps needed to construct a correct circuit diagram of a series circuit containing a cell, a switch, two lamps and an ammeter.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student must draw a circuit diagram for a series circuit with a cell, a switch, two lamps and an ammeter. The diagram must use standard circuit symbols and show every component in one closed loop.",
@@ -14590,7 +14590,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-14-n0-n1",
-                    "question": "ANALYSE the circuit diagram described in the scenario, identifying which components form a series circuit, which form a parallel circuit, and what the ammeter and voltmeter each measure.",
+                    "question": "Analyse the circuit diagram described in the scenario, identifying which components form a series circuit, which form a parallel circuit, and what the ammeter and voltmeter each measure.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A circuit diagram shows a cell and a closed switch in one loop, with an ammeter in the main loop after the switch. Lamp L1 is also in the main loop, and after it the loop divides into two branches, each containing one lamp, L2 and L3. A voltmeter is connected across the two branches, so it is across L2 and L3.",
@@ -14651,7 +14651,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-15-n0",
-                    "question": "OUTLINE why an ammeter is connected in series with a component, and why a voltmeter is connected in parallel with it.",
+                    "question": "Outline why an ammeter is connected in series with a component, and why a voltmeter is connected in parallel with it.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is testing a lamp in a circuit with a cell and a switch. The student has an ammeter to measure the current through the lamp and a voltmeter to measure the voltage across the lamp.",
@@ -14706,7 +14706,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-15-n0-n1",
-                    "question": "JUSTIFY the effect on each lamp, and the reading on each meter, referring to the resistance of the meter in each circuit.",
+                    "question": "Justify the effect on each lamp, and the reading on each meter, referring to the resistance of the meter in each circuit.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student has two separate circuits, each with a cell, a switch and a lamp. In the first circuit the ammeter is connected across the lamp, so it is in parallel with the lamp. In the second circuit the voltmeter is connected in the main loop, so it is in series with the lamp. The student closes the switch in each circuit.",
@@ -14767,7 +14767,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-16-n0",
-                    "question": "ACCOUNT for the reading on the ammeter being the same at each of the three points in the series circuit.",
+                    "question": "Account for the reading on the ammeter being the same at each of the three points in the series circuit.",
                     "verb": "ACCOUNT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A series circuit contains a cell, a switch and three lamps in a single loop. An ammeter is placed at three points in the loop: before the first lamp, between the second and third lamps, and after the last lamp.",
@@ -14822,7 +14822,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-16-n0-n1",
-                    "question": "ANALYSE what happens to the magnitude of the current at every point of a series circuit when one lamp is replaced by a lamp of higher resistance, and explain why the current is the same at each point.",
+                    "question": "Analyse what happens to the magnitude of the current at every point of a series circuit when one lamp is replaced by a lamp of higher resistance, and explain why the current is the same at each point.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A series circuit has a cell, a switch and two identical lamps in a single loop, with an ammeter in the loop. One of the lamps is replaced with a lamp of higher resistance, and the cell is unchanged.",
@@ -14883,7 +14883,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-17-n0",
-                    "question": "ACCOUNT for the total voltage supplied by the cell being shared among the lamps in a series circuit, using conservation of energy.",
+                    "question": "Account for the total voltage supplied by the cell being shared among the lamps in a series circuit, using conservation of energy.",
                     "verb": "ACCOUNT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A cell supplies a series circuit containing three lamps in one loop. A voltmeter is placed across each lamp, and a separate voltmeter is placed across the cell.",
@@ -14938,7 +14938,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-17-n0-n1",
-                    "question": "APPLY the conservation of energy to explain what each voltmeter would read across the two remaining lamps and across the lamp that burns out, once the circuit is open.",
+                    "question": "Apply the conservation of energy to explain what each voltmeter would read across the two remaining lamps and across the lamp that burns out, once the circuit is open.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Three identical lamps are connected in series with a cell and a switch, with a voltmeter across each lamp. One lamp burns out, so its filament breaks and no current flows through the circuit.",
@@ -14999,7 +14999,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-18-n0",
-                    "question": "EXPLAIN why the total resistance of a series circuit is the sum of the resistances of its components.",
+                    "question": "Explain why the total resistance of a series circuit is the sum of the resistances of its components.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student adds a third lamp to a series circuit that already contains two lamps, connected to the same cell. The student predicts that the total resistance of the circuit will increase.",
@@ -15054,7 +15054,7 @@
                   },
                   {
                     "id": "prompt-phy-11-electricity-and-magnetism-2-18-n0-n1",
-                    "question": "DEDUCE what happens to the current supplied by the cell when a third identical lamp is added in series to the circuit, and explain why the total resistance must increase.",
+                    "question": "Deduce what happens to the current supplied by the cell when a third identical lamp is added in series to the circuit, and explain why the total resistance must increase.",
                     "verb": "DEDUCE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A cell with a fixed voltage supplies a series circuit containing two identical lamps. A third identical lamp is added in series to the same loop, and the cell is unchanged.",
@@ -21020,7 +21020,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-3-n0",
-                    "question": "DESCRIBE the vector diagram showing the instantaneous velocity of the ball at two points on its circular path, and state the direction of the change in velocity between them.",
+                    "question": "Describe the vector diagram showing the instantaneous velocity of the ball at two points on its circular path, and state the direction of the change in velocity between them.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a small ball moves at constant speed in a horizontal circle on a frictionless table, held on its path by a string attached to a fixed point at the centre.",
@@ -21136,7 +21136,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-4-n0",
-                    "question": "DEFINE the period and the frequency of an object in uniform circular motion, and state how the two quantities are related.",
+                    "question": "Define the period and the frequency of an object in uniform circular motion, and state how the two quantities are related.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a model aircraft flies at constant speed around a horizontal circle of fixed radius on a control line.",
@@ -21252,7 +21252,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-5-n0",
-                    "question": "EXPLAIN why the speed of an object in circular motion is v = 2πr / T, referring to the distance travelled in one period.",
+                    "question": "Explain why the speed of an object in circular motion is v = 2πr / T, referring to the distance travelled in one period.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a child rides a carousel horse at constant speed on a circle of radius 3 metres.",
@@ -21307,7 +21307,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-5-n0-n1",
-                    "question": "ANALYSE how the formula v = 2πr / T explains why the outer horse has a greater speed than the inner horse, even though both complete one revolution in the same period.",
+                    "question": "Analyse how the formula v = 2πr / T explains why the outer horse has a greater speed than the inner horse, even though both complete one revolution in the same period.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: two horses on a merry-go-round complete one full revolution in the same period. One horse is near the centre of the platform and the other is near its outer edge.",
@@ -21432,7 +21432,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-6-n0",
-                    "question": "DESCRIBE the path a stone takes after the string holding it in uniform circular motion breaks, and state its speed immediately after the break.",
+                    "question": "Describe the path a stone takes after the string holding it in uniform circular motion breaks, and state its speed immediately after the break.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a stone is whirled in a horizontal circle on the end of a string at constant speed. The string breaks when the stone is at one point on its path.",
@@ -21487,7 +21487,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-6-n0-n1",
-                    "question": "JUSTIFY, using Newton's first law and the direction of the velocity, whether the student's claim that the stone flies directly outwards from the centre after the string breaks is correct.",
+                    "question": "Justify, using Newton's first law and the direction of the velocity, whether the student's claim that the stone flies directly outwards from the centre after the string breaks is correct.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a stone in uniform circular motion on a string is released when the string breaks. A student claims the stone will fly directly outwards, away from the centre, because the string was pulling it inwards.",
@@ -21602,7 +21602,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-7-n0",
-                    "question": "PREDICT and justify the changes in the period and the centripetal force of a go-kart in uniform circular motion when the radius of the track is doubled and its speed stays the same.",
+                    "question": "Predict and justify the changes in the period and the centripetal force of a go-kart in uniform circular motion when the radius of the track is doubled and its speed stays the same.",
                     "verb": "PREDICT",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: a go-kart moves at constant speed around a circular track. The track is rebuilt with twice the radius, and the kart's speed is unchanged.",
@@ -21657,7 +21657,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-7-n0-n1",
-                    "question": "ANALYSE how changes in speed and radius each affect the centripetal acceleration of an object in uniform circular motion, and explain why the same proportional increase in speed has a greater effect than the same proportional increase in radius.",
+                    "question": "Analyse how changes in speed and radius each affect the centripetal acceleration of an object in uniform circular motion, and explain why the same proportional increase in speed has a greater effect than the same proportional increase in radius.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a cyclist rides round a circular track at constant speed. Track designers consider changing either the radius of the bend or the cyclist's speed to change the centripetal acceleration.",
@@ -21848,7 +21848,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-8-n0",
-                    "question": "DESCRIBE the forces acting on the vehicle as it moves round the bend, and identify the force that provides the centripetal force.",
+                    "question": "Describe the forces acting on the vehicle as it moves round the bend, and identify the force that provides the centripetal force.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a car travels at constant speed round a flat, horizontal uniform circular bend on a dry road.",
@@ -21904,7 +21904,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-8-n0-n1",
-                    "question": "ANALYSE the forces acting on the vehicle on this bend, and explain how a wet road affects the maximum speed at which the car can stay on the bend at constant speed.",
+                    "question": "Analyse the forces acting on the vehicle on this bend, and explain how a wet road affects the maximum speed at which the car can stay on the bend at constant speed.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: a car travels at constant speed round a horizontal uniform circular bend. On a wet road, the maximum friction the tyres can supply is smaller than on a dry road.",
@@ -21966,7 +21966,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-9-n0",
-                    "question": "DESCRIBE the forces acting on the mass as it moves in a horizontal circle, and state the direction of the net force.",
+                    "question": "Describe the forces acting on the mass as it moves in a horizontal circle, and state the direction of the net force.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a small mass hangs from a string and is swung in horizontal uniform circular motion at constant speed, so that the string traces out a cone.",
@@ -22023,7 +22023,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-9-n0-n1",
-                    "question": "ANALYSE how the tension in the string changes if the speed of the mass is increased while the string length stays the same, and explain why the string makes a larger angle with the vertical.",
+                    "question": "Analyse how the tension in the string changes if the speed of the mass is increased while the string length stays the same, and explain why the string makes a larger angle with the vertical.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: a student swings a mass on a fixed-length string in a horizontal circle, and gradually increases the speed of the mass.",
@@ -22086,7 +22086,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-10-n0",
-                    "question": "OUTLINE the procedure a student should follow to test how centripetal force depends on instantaneous velocity, stating which variable is changed and which are kept constant.",
+                    "question": "Outline the procedure a student should follow to test how centripetal force depends on instantaneous velocity, stating which variable is changed and which are kept constant.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: a student whirls a rubber stopper on a string through a glass tube, keeping it in uniform circular motion. The string passes through the tube and is attached to a hanging mass that provides the tension.",
@@ -22142,7 +22142,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-10-n0-n1",
-                    "question": "ASSESS the suitability of this method for investigating the relationships between mass, radius, instantaneous velocity and centripetal force, identifying at least two limitations and how each could be reduced.",
+                    "question": "Assess the suitability of this method for investigating the relationships between mass, radius, instantaneous velocity and centripetal force, identifying at least two limitations and how each could be reduced.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a student whirls a rubber stopper on a string through a glass tube, keeping it in uniform circular motion. The string passes through the tube and is attached to a hanging mass that provides the tension.",
@@ -22209,7 +22209,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-12-n0",
-                    "question": "DESCRIBE how the gravitational potential energy of a satellite changes as its distance from the centre of the planet increases, referring to U = −GMm / r.",
+                    "question": "Describe how the gravitational potential energy of a satellite changes as its distance from the centre of the planet increases, referring to U = −GMm / r.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: a satellite of mass m is raised from a low orbit to a higher altitude above a planet of mass M, so its distance from the planet's centre increases.",
@@ -22264,7 +22264,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-12-n0-n1",
-                    "question": "ANALYSE the factors that affect the gravitational potential energy of an object above a planet's surface, and explain why a given rise in height produces a larger change in energy near the surface than the same rise further from the planet.",
+                    "question": "Analyse the factors that affect the gravitational potential energy of an object above a planet's surface, and explain why a given rise in height produces a larger change in energy near the surface than the same rise further from the planet.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: two identical probes each rise by the same height, one from just above the planet's surface and one from a much greater distance from the planet's centre.",
@@ -22325,7 +22325,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-13-n0",
-                    "question": "DESCRIBE the shape of the kinetic energy graph and the gravitational potential energy graph as the probe moves away from the planet, and state how the work done against gravity compares with the change in gravitational potential energy.",
+                    "question": "Describe the shape of the kinetic energy graph and the gravitational potential energy graph as the probe moves away from the planet, and state how the work done against gravity compares with the change in gravitational potential energy.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: a probe is launched vertically from a planet's surface at escape speed. Graphs are drawn of its kinetic energy, its gravitational potential energy and the work done against gravity, each against its distance from the planet's centre.",
@@ -22380,7 +22380,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-13-n0-n1",
-                    "question": "INTERPRET the graphs of work done against gravity, gravitational potential energy and kinetic energy for the probe, explaining how the work done graph relates to the other two and why it flattens at large distances.",
+                    "question": "Interpret the graphs of work done against gravity, gravitational potential energy and kinetic energy for the probe, explaining how the work done graph relates to the other two and why it flattens at large distances.",
                     "verb": "INTERPRET",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a probe is launched vertically from a planet's surface at escape speed, and its distance from the planet's centre is plotted against the energies on three graphs.",
@@ -22579,7 +22579,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-16-n0",
-                    "question": "DESCRIBE the relationship between the kinetic energy of a satellite in a circular orbit and the magnitude of its gravitational potential energy, using U + K = −GMm / 2r.",
+                    "question": "Describe the relationship between the kinetic energy of a satellite in a circular orbit and the magnitude of its gravitational potential energy, using U + K = −GMm / 2r.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a communications satellite of mass m moves in a stable circular orbit of radius r around a planet of mass M.",
@@ -22634,7 +22634,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-16-n0-n1",
-                    "question": "ANALYSE why the total energy of an orbiting satellite is negative, and explain what this means about the energy the satellite would need to escape the planet's gravitational field.",
+                    "question": "Analyse why the total energy of an orbiting satellite is negative, and explain what this means about the energy the satellite would need to escape the planet's gravitational field.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: a satellite is in a stable circular orbit around a planet and has no thrust acting on it.",
@@ -22701,7 +22701,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-18-n0",
-                    "question": "EXPLAIN whether the gravitational potential energy of a satellite increases or decreases when it moves to a higher circular orbit, and why.",
+                    "question": "Explain whether the gravitational potential energy of a satellite increases or decreases when it moves to a higher circular orbit, and why.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a satellite in a low circular orbit around a planet is moved, using its thrusters, to a higher circular orbit around the same planet.",
@@ -22756,7 +22756,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-18-n0-n1",
-                    "question": "ANALYSE how the kinetic energy, gravitational potential energy and total mechanical energy of a satellite change when it moves from a low circular orbit to a higher circular orbit, and explain the energy input needed to achieve this.",
+                    "question": "Analyse how the kinetic energy, gravitational potential energy and total mechanical energy of a satellite change when it moves from a low circular orbit to a higher circular orbit, and explain the energy input needed to achieve this.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a satellite is raised from a low circular orbit to a higher circular orbit around the same planet, using its thrusters. The thrusters stop once the new orbit is reached.",
@@ -22889,7 +22889,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-1-n0",
-                    "question": "DESCRIBE how the force of gravity between two masses changes as the distance between their centres increases, and state whether the change is in direct proportion to the distance.",
+                    "question": "Describe how the force of gravity between two masses changes as the distance between their centres increases, and state whether the change is in direct proportion to the distance.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: two spheres of masses M and m attract each other gravitationally, and the distance between their centres is increased step by step.",
@@ -22944,7 +22944,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-1-n0-n1",
-                    "question": "ANALYSE the factors that affect the force of gravity between two masses, and explain how the weight of an object near a planet's surface, F_w = mg, is a special case of the same force.",
+                    "question": "Analyse the factors that affect the force of gravity between two masses, and explain how the weight of an object near a planet's surface, F_w = mg, is a special case of the same force.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a student compares the gravitational force between two laboratory masses with the weight of a stone held above the surface of a planet.",
@@ -23005,7 +23005,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-2-n0",
-                    "question": "DESCRIBE the factors that affect a planet's gravitational field strength, and state how each factor changes the field strength.",
+                    "question": "Describe the factors that affect a planet's gravitational field strength, and state how each factor changes the field strength.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: two planets have the same radius, but one has twice the mass of the other.",
@@ -23060,7 +23060,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-2-n0-n1",
-                    "question": "ANALYSE how the mass of a planet and its distance from the centre each affect its gravitational field strength, and explain why the field strength at a great height above the surface is lower than at the surface.",
+                    "question": "Analyse how the mass of a planet and its distance from the centre each affect its gravitational field strength, and explain why the field strength at a great height above the surface is lower than at the surface.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a spacecraft is compared at the surface of a planet and at a great height above that surface, where it still feels the planet's gravity.",
@@ -23126,7 +23126,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-4-n0",
-                    "question": "EXPLAIN why a planet's radial gravitational field can be treated as a uniform field close to the planet's surface.",
+                    "question": "Explain why a planet's radial gravitational field can be treated as a uniform field close to the planet's surface.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a ball is dropped from a height of a few metres above the surface of a large planet.",
@@ -23301,7 +23301,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-5-n0",
-                    "question": "ACCOUNT for the use of circular motion as an approximation when analysing the orbital motion of satellites and planets.",
+                    "question": "Account for the use of circular motion as an approximation when analysing the orbital motion of satellites and planets.",
                     "verb": "ACCOUNT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a student is analysing the orbit of a satellite and of a planet around a central body.",
@@ -23356,7 +23356,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-5-n0-n1",
-                    "question": "DISCUSS the limitations of treating the orbit of a planet or satellite as circular motion, referring to the shape of real orbits and the law of ellipses, and explain when the approximation is most accurate.",
+                    "question": "Discuss the limitations of treating the orbit of a planet or satellite as circular motion, referring to the shape of real orbits and the law of ellipses, and explain when the approximation is most accurate.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a student models the orbit of a planet around a star, and then the orbit of a satellite around a planet, both as circular motion.",
@@ -23752,7 +23752,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-9-n0",
-                    "question": "COMPARE the orbital periods of two satellites orbiting the same central mass, where satellite A has a greater orbital radius than satellite B, using the law of orbital periods.",
+                    "question": "Compare the orbital periods of two satellites orbiting the same central mass, where satellite A has a greater orbital radius than satellite B, using the law of orbital periods.",
                     "verb": "COMPARE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: satellite A and satellite B orbit the same central mass in circular orbits, and satellite A is at a greater orbital radius than satellite B.",
@@ -23807,7 +23807,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-9-n0-n1",
-                    "question": "ANALYSE how the orbital period of a satellite changes as its orbital radius increases around the same central mass, and explain why the period does not increase in direct proportion to the radius.",
+                    "question": "Analyse how the orbital period of a satellite changes as its orbital radius increases around the same central mass, and explain why the period does not increase in direct proportion to the radius.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: a series of satellites are placed in circular orbits of increasing radius around the same central mass.",
@@ -23868,7 +23868,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-10-n0",
-                    "question": "EXPLAIN why the mass of an orbiting body has no effect on its orbital velocity or its orbital period, using vorb = √(GM / r).",
+                    "question": "Explain why the mass of an orbiting body has no effect on its orbital velocity or its orbital period, using vorb = √(GM / r).",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: two satellites of different masses orbit the same planet at the same radius.",
@@ -23923,7 +23923,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-10-n0-n1",
-                    "question": "ANALYSE the relationships between the acceleration, orbital velocity and period of an orbiting body as its radius increases, using ac = v² / r, vorb = √(GM / r) and r³ / T² = GM / 4π².",
+                    "question": "Analyse the relationships between the acceleration, orbital velocity and period of an orbiting body as its radius increases, using ac = v² / r, vorb = √(GM / r) and r³ / T² = GM / 4π².",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a small probe orbits a planet at increasing radii, and its acceleration, orbital velocity and period are compared at each radius.",
@@ -24042,7 +24042,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-11-n0",
-                    "question": "DESCRIBE one use of a low Earth orbit satellite and one use of a geostationary satellite, relating each use to its orbital features.",
+                    "question": "Describe one use of a low Earth orbit satellite and one use of a geostationary satellite, relating each use to its orbital features.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: a secondary-source investigation compares the uses of two types of satellite, low Earth orbit satellites and geostationary satellites.",
@@ -24098,7 +24098,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-11-n0-n1",
-                    "question": "ASSESS the suitability of a geostationary satellite compared with a low Earth orbit satellite for continuous monitoring of one region, referring to their orbital features and one limitation of each.",
+                    "question": "Assess the suitability of a geostationary satellite compared with a low Earth orbit satellite for continuous monitoring of one region, referring to their orbital features and one limitation of each.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a government agency must choose between a geostationary satellite and a low Earth orbit satellite to monitor weather over one region continuously.",
@@ -24160,7 +24160,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-12-n0",
-                    "question": "DEFINE the convention used to assign zero gravitational potential energy for a mass in the gravitational field of a planet, and state where that zero point is located.",
+                    "question": "Define the convention used to assign zero gravitational potential energy for a mass in the gravitational field of a planet, and state where that zero point is located.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a student is reading a textbook diagram that shows the gravitational potential energy of a mass as it moves away from a planet.",
@@ -24215,7 +24215,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-12-n0-n1",
-                    "question": "DISCUSS whether the choice of zero gravitational potential energy at an infinite distance affects the physical predictions for a satellite or a launched object, and why this convention is useful.",
+                    "question": "Discuss whether the choice of zero gravitational potential energy at an infinite distance affects the physical predictions for a satellite or a launched object, and why this convention is useful.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: a student asks whether the zero of potential energy must be chosen at the surface of the planet rather than at an infinite distance.",
@@ -24276,7 +24276,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-13-n0",
-                    "question": "DEMONSTRATE, using the work done by gravity, that a mass in a radial field around a planet has negative gravitational potential energy when zero is assigned at an infinite distance.",
+                    "question": "Demonstrate, using the work done by gravity, that a mass in a radial field around a planet has negative gravitational potential energy when zero is assigned at an infinite distance.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: a mass falls from an infinite distance towards a planet, and its motion is analysed in the planet's radial field.",
@@ -24332,7 +24332,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-13-n0-n1",
-                    "question": "ANALYSE what a negative gravitational potential energy means for a mass at rest on a planet's surface compared with the same mass at rest at a greater height, referring to the zero at an infinite distance and the convention used.",
+                    "question": "Analyse what a negative gravitational potential energy means for a mass at rest on a planet's surface compared with the same mass at rest at a greater height, referring to the zero at an infinite distance and the convention used.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: two identical stones are at rest in the radial field of a planet, one on the planet's surface and one on a tall tower at a greater height.",
@@ -24461,7 +24461,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-1-n0-n1",
-                    "question": "APPLY the convention for electric field direction to state the direction of the electrostatic force on each test charge, and explain why both forces point in the same direction.",
+                    "question": "Apply the convention for electric field direction to state the direction of the electrostatic force on each test charge, and explain why both forces point in the same direction.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A sphere carrying a fixed positive charge Q sits on an insulating stand. A small positive test charge is placed a short distance east of the sphere, and a small negative test charge is placed the same distance west of it.",
@@ -24577,7 +24577,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-2-n0-n1",
-                    "question": "ANALYSE the motion of a proton projected horizontally into a uniform electric field that acts vertically, describing its horizontal and vertical motion.",
+                    "question": "Analyse the motion of a proton projected horizontally into a uniform electric field that acts vertically, describing its horizontal and vertical motion.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A proton is projected horizontally into the space between two horizontal charged plates. The uniform electric field between the plates points vertically downwards, and gravity is negligible.",
@@ -24757,7 +24757,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-3-n0-n1",
-                    "question": "ANALYSE the energy changes of an electron fired into a uniform electric field so that it moves in the direction of the field, relating the work done by the field to its change in kinetic energy and its change in electric potential energy.",
+                    "question": "Analyse the energy changes of an electron fired into a uniform electric field so that it moves in the direction of the field, relating the work done by the field to its change in kinetic energy and its change in electric potential energy.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: An electron is fired at speed into a region of uniform electric field, moving in the same direction as the field. It slows down, stops, and then moves back the way it came.",
@@ -24953,7 +24953,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-1-5-n0",
-                    "question": "DESCRIBE how the magnitude of the magnetic field at a fixed point depends on the charge and the speed of a moving ion.",
+                    "question": "Describe how the magnitude of the magnetic field at a fixed point depends on the charge and the speed of a moving ion.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student compares two positively charged ions moving past a fixed point on a laboratory bench. The first ion carries a larger charge and moves faster than the second ion.",
@@ -25008,7 +25008,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-5-n0-n1",
-                    "question": "ANALYSE how the distance from a moving charge, and the angle between its velocity and the line to a point, affect the magnitude of the magnetic field at that point.",
+                    "question": "Analyse how the distance from a moving charge, and the angle between its velocity and the line to a point, affect the magnitude of the magnetic field at that point.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A positive ion moves steadily along a straight line on a laboratory bench. A detector is placed at one point directly ahead of the ion on its line of motion, and at another point the same distance from the ion but to its side, at right angles to its path.",
@@ -25124,7 +25124,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-6-n0-n1",
-                    "question": "ANALYSE the magnetic force on a charged particle moving in a magnetic field, explaining why the force does no work on the particle and how it changes the particle's path.",
+                    "question": "Analyse the magnetic force on a charged particle moving in a magnetic field, explaining why the force does no work on the particle and how it changes the particle's path.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: An electron enters a uniform magnetic field moving at a constant speed, with its velocity at right angles to the field. The electron follows a curved path while it stays in the field.",
@@ -25186,7 +25186,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-1-7-n0",
-                    "question": "PREDICT the direction of the magnetic force on the proton, and state the rule you used to find it.",
+                    "question": "Predict the direction of the magnetic force on the proton, and state the rule you used to find it.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A proton moves horizontally towards the east through a uniform magnetic field. The magnetic field points vertically upwards.",
@@ -25241,7 +25241,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-7-n0-n1",
-                    "question": "APPLY the right-hand rule to state the direction of the magnetic force on a proton and on an electron moving north through the same magnetic field, and explain why the two forces are opposite.",
+                    "question": "Apply the right-hand rule to state the direction of the magnetic force on a proton and on an electron moving north through the same magnetic field, and explain why the two forces are opposite.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A proton and an electron both move north through the same uniform magnetic field, which points vertically downwards.",
@@ -25302,7 +25302,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-1-8-n0",
-                    "question": "EXPLAIN why a charged particle moving parallel to a uniform magnetic field experiences no magnetic force, while an identical particle moving at right angles to the field experiences the greatest force.",
+                    "question": "Explain why a charged particle moving parallel to a uniform magnetic field experiences no magnetic force, while an identical particle moving at right angles to the field experiences the greatest force.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Two identical charged particles move with the same speed through a uniform magnetic field. The first particle moves parallel to the field lines, and the second particle moves at right angles to the field lines.",
@@ -25357,7 +25357,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-8-n0-n1",
-                    "question": "ANALYSE how the force on a charged particle changes as its velocity turns from parallel to the field to perpendicular to it, and explain why the change is not in direct proportion to the angle.",
+                    "question": "Analyse how the force on a charged particle changes as its velocity turns from parallel to the field to perpendicular to it, and explain why the change is not in direct proportion to the angle.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A charged particle moves through a uniform magnetic field at a fixed speed. A student changes the angle between the particle's velocity and the field from zero to ninety degrees, in steps, and records the force at each step.",
@@ -25494,7 +25494,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-1-11-n0",
-                    "question": "COMPARE the paths of a steel ball projected horizontally in a uniform gravitational field with the path of a positively charged bead projected horizontally into a uniform electric field.",
+                    "question": "Compare the paths of a steel ball projected horizontally in a uniform gravitational field with the path of a positively charged bead projected horizontally into a uniform electric field.",
                     "verb": "COMPARE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A steel ball is projected horizontally from the edge of a bench. A small positively charged bead is projected horizontally into the space between two horizontal charged plates, where the uniform electric field points vertically downwards. Air resistance is negligible for both objects.",
@@ -25549,7 +25549,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-11-n0-n1",
-                    "question": "DISCUSS the similarities and differences between the paths of satellites in orbit and the paths of moving charged particles in magnetic fields.",
+                    "question": "Discuss the similarities and differences between the paths of satellites in orbit and the paths of moving charged particles in magnetic fields.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is writing a comparison for a short report. One example is a satellite in a stable circular orbit around Earth, and the other is an electron moving at right angles through a uniform magnetic field.",
@@ -25732,7 +25732,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-1-12-n0",
-                    "question": "OUTLINE the functions and effects of the electric field and the magnetic field in a mass spectrometer.",
+                    "question": "Outline the functions and effects of the electric field and the magnetic field in a mass spectrometer.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student is writing a short summary of how mass spectrometers separate ions by their mass-to-charge ratio, for a class handout.",
@@ -25787,7 +25787,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-1-12-n0-n1",
-                    "question": "ANALYSE the functions and effects of electric fields and magnetic fields in electron guns, explaining how each field changes the electrons.",
+                    "question": "Analyse the functions and effects of electric fields and magnetic fields in electron guns, explaining how each field changes the electrons.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is comparing an electron gun with a mass spectrometer. The electron gun in the student's example uses an electric field to accelerate electrons, and a magnetic field to focus the electron beam.",
@@ -25854,7 +25854,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-1-n0",
-                    "question": "EXPLAIN why a current-carrying conductor experiences a force when it is placed between the poles of a magnet, using the magnetic field interactions.",
+                    "question": "Explain why a current-carrying conductor experiences a force when it is placed between the poles of a magnet, using the magnetic field interactions.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A straight wire carrying a current is placed between the poles of a horseshoe magnet, at right angles to the magnet's field.",
@@ -25907,7 +25907,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-1-n0-n1",
-                    "question": "DISCUSS why a current-carrying conductor placed parallel to a magnet's field experiences no net force, using the magnetic field interactions.",
+                    "question": "Discuss why a current-carrying conductor placed parallel to a magnet's field experiences no net force, using the magnetic field interactions.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A straight wire carries a current and is placed so that it lies along the direction of a uniform magnetic field between two magnet poles.",
@@ -26031,7 +26031,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-2-n0",
-                    "question": "PREDICT the direction of a force on a straight conductor carrying a conventional current towards the east in a uniform magnetic field that points vertically downwards, and state the rule you used.",
+                    "question": "Predict the direction of a force on a straight conductor carrying a conventional current towards the east in a uniform magnetic field that points vertically downwards, and state the rule you used.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A straight conductor carries a conventional current towards the east. It lies in a uniform magnetic field that points vertically downwards.",
@@ -26085,7 +26085,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-2-n0-n1",
-                    "question": "DEDUCE the direction of the force on a current-carrying conductor if both the current and the magnetic field are reversed, and explain why reversing only one of them reverses the force.",
+                    "question": "Deduce the direction of the force on a current-carrying conductor if both the current and the magnetic field are reversed, and explain why reversing only one of them reverses the force.",
                     "verb": "DEDUCE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student has a current-carrying conductor lying in a uniform magnetic field. The student reverses both the current and the field, then later reverses only the current.",
@@ -26146,7 +26146,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-3-n0",
-                    "question": "EXPLAIN how the magnitude of a force on a current-carrying conductor in a uniform magnetic field changes when the conductor length and the current are increased.",
+                    "question": "Explain how the magnitude of a force on a current-carrying conductor in a uniform magnetic field changes when the conductor length and the current are increased.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student places a straight conductor at right angles to a uniform magnetic field. The student first increases the length of the conductor in the field, then increases the current, and records the force each time.",
@@ -26201,7 +26201,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-3-n0-n1",
-                    "question": "ANALYSE how the force on a current-carrying conductor varies with the magnetic field strength and the angle between the conductor and the magnetic field, including the cases where the force is zero and the magnitude of the force is largest.",
+                    "question": "Analyse how the force on a current-carrying conductor varies with the magnetic field strength and the angle between the conductor and the magnetic field, including the cases where the force is zero and the magnitude of the force is largest.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student places a current-carrying conductor in a magnetic field and rotates the conductor slowly from lying along the field to lying at right angles to it, keeping the current and the conductor length constant.",
@@ -26393,7 +26393,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-4-n0",
-                    "question": "DESCRIBE a laboratory procedure to demonstrate the motor effect, identifying the independent variable and one observation.",
+                    "question": "Describe a laboratory procedure to demonstrate the motor effect, identifying the independent variable and one observation.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student has a short length of flexible wire, a horseshoe magnet, a low-voltage DC power supply, a switch, connecting leads and a retort stand. The wire is to be suspended so that it can move freely between the poles of the magnet.",
@@ -26448,7 +26448,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-4-n0-n1",
-                    "question": "ASSESS a student's laboratory experiment to demonstrate the motor effect, in which the wire is clamped and the magnet is held by hand, identifying its limitations and one improvement.",
+                    "question": "Assess a student's laboratory experiment to demonstrate the motor effect, in which the wire is clamped and the magnet is held by hand, identifying its limitations and one improvement.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student demonstrates the motor effect by clamping a wire firmly, connecting it to a DC supply, and holding a magnet by hand near the wire. The student sees that the wire barely appears to move, and the magnet's position changes between trials.",
@@ -26573,7 +26573,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-6-n0",
-                    "question": "EXPLAIN why the torque from a force applied to a spanner is greatest when the force is at right angles to the spanner, and zero when the force is directed along it.",
+                    "question": "Explain why the torque from a force applied to a spanner is greatest when the force is at right angles to the spanner, and zero when the force is directed along it.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A mechanic uses a spanner of fixed length to turn a bolt, which acts as the pivot. The mechanic can push the end of the spanner at different angles to its length.",
@@ -26628,7 +26628,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-6-n0-n1",
-                    "question": "ANALYSE how the magnitude of the torque on a door depends on the distance of the applied force from the hinges, the size of the applied force, and the angle between the radius and the applied force.",
+                    "question": "Analyse how the magnitude of the torque on a door depends on the distance of the applied force from the hinges, the size of the applied force, and the angle between the radius and the applied force.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student pushes open a heavy door, which turns about its hinges as the pivot. She can push close to the handle or close to the hinges, and she can push at different angles to the door.",
@@ -26817,7 +26817,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-7-n0",
-                    "question": "EXPLAIN why the torque on a current-carrying loop is zero when the plane of the loop is perpendicular to the magnetic field, and largest when the plane is parallel to the field.",
+                    "question": "Explain why the torque on a current-carrying loop is zero when the plane of the loop is perpendicular to the magnetic field, and largest when the plane is parallel to the field.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A rectangular coil carrying a current is mounted between the poles of a magnet so that it can rotate about an axis in its plane. The coil is turned slowly from a position with its plane perpendicular to the field to a position with its plane parallel to the field.",
@@ -26872,7 +26872,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-7-n0-n1",
-                    "question": "ANALYSE how the number of turns, the current, the area and the magnetic field strength each affect the torque on a current-carrying loop, and why the orientation of the loop is also needed.",
+                    "question": "Analyse how the number of turns, the current, the area and the magnetic field strength each affect the torque on a current-carrying loop, and why the orientation of the loop is also needed.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student designs a rectangular coil to produce more torque. The student can change the number of turns, the current, the area of the coil, or use a stronger magnet, and can also choose the orientation of the coil.",
@@ -27004,7 +27004,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-9-n0",
-                    "question": "DESCRIBE the structure and function of the rotor coil, field magnets, brushes and split-ring commutator in a simple direct current (DC) motor.",
+                    "question": "Describe the structure and function of the rotor coil, field magnets, brushes and split-ring commutator in a simple direct current (DC) motor.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student is building a simple direct current motor for a class demonstration and must label each main part and state what it does.",
@@ -27060,7 +27060,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-9-n0-n1",
-                    "question": "DISTINGUISH between the split-ring commutator in a simple DC motor and the slip rings in a simple AC motor, referring to how each affects the current in the rotor coil.",
+                    "question": "Distinguish between the split-ring commutator in a simple DC motor and the slip rings in a simple AC motor, referring to how each affects the current in the rotor coil.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student compares a simple DC motor and a simple AC motor, both with a rotor coil, brushes and field magnets. The field magnets of the AC motor are energised by the same AC supply that drives the coil.",
@@ -27186,7 +27186,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-2-10-n0",
-                    "question": "EXPLAIN how increasing the current through the rotor coil and using stronger field magnets each increase the torque in a brushed electric motor.",
+                    "question": "Explain how increasing the current through the rotor coil and using stronger field magnets each increase the torque in a brushed electric motor.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student wants a brushed electric motor to turn a heavier load. The student is considering two changes: increasing the current through the rotor coil, and replacing the field magnets with stronger ones.",
@@ -27241,7 +27241,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-2-10-n0-n1",
-                    "question": "ASSESS whether adding turns to the rotor coil of a brushed electric motor will always increase its torque in proportion, referring to the coil's resistance and the supply voltage.",
+                    "question": "Assess whether adding turns to the rotor coil of a brushed electric motor will always increase its torque in proportion, referring to the coil's resistance and the supply voltage.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student proposes rewinding the rotor coil of a brushed electric motor with more turns of the same wire. The field magnets stay the same, and the motor runs from a fixed supply voltage.",
@@ -27366,7 +27366,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-1-n0",
-                    "question": "DESCRIBE magnetic flux as a measure of the total magnetic field passing through a given area, and state what determines how much flux passes through a loop.",
+                    "question": "Describe magnetic flux as a measure of the total magnetic field passing through a given area, and state what determines how much flux passes through a loop.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student holds a flat loop of wire in a uniform magnetic field and asks how the magnetic flux through the loop differs from the magnetic field strength.",
@@ -27420,7 +27420,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-1-n0-n1",
-                    "question": "DISTINGUISH between magnetic field strength and magnetic flux, using a loop of wire placed in a uniform magnetic field.",
+                    "question": "Distinguish between magnetic field strength and magnetic flux, using a loop of wire placed in a uniform magnetic field.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student places a flat loop of wire in a uniform magnetic field. The student then increases the size of the loop, and afterwards turns the loop, while the field itself remains unchanged.",
@@ -27480,7 +27480,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-2-n0",
-                    "question": "EXPLAIN why the magnetic flux through a loop is greatest when the plane of the loop is perpendicular to the magnetic field, and zero when the plane is parallel to the field.",
+                    "question": "Explain why the magnetic flux through a loop is greatest when the plane of the loop is perpendicular to the magnetic field, and zero when the plane is parallel to the field.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A square loop of wire is held in a uniform magnetic field. The student rotates the loop about an axis so that its plane changes from facing the field to lying parallel to the field lines.",
@@ -27534,7 +27534,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-2-n0-n1",
-                    "question": "ANALYSE how the magnetic flux through a square loop changes as the loop turns through a quarter-turn in a uniform magnetic field, relating the change to the magnetic field strength, the area and the angle between the field and the normal.",
+                    "question": "Analyse how the magnetic flux through a square loop changes as the loop turns through a quarter-turn in a uniform magnetic field, relating the change to the magnetic field strength, the area and the angle between the field and the normal.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A square loop of wire of fixed area is held in a uniform magnetic field. The loop is turned at a steady rate through a quarter-turn, from a position where it faces the field to a position where its plane is parallel to the field.",
@@ -27594,7 +27594,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-3-n0",
-                    "question": "DESCRIBE the relationship between the electromotive force (emf) induced in a coil and the change in magnetic flux per unit time through the coil.",
+                    "question": "Describe the relationship between the electromotive force (emf) induced in a coil and the change in magnetic flux per unit time through the coil.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student moves a bar magnet into a coil of wire connected to a sensitive galvanometer. The magnet is held still once it is inside the coil, and the galvanometer needle returns to zero.",
@@ -27649,7 +27649,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-3-n0-n1",
-                    "question": "ANALYSE how the law of electromagnetic induction and |ε| = N|Δϕ / Δt| explain why the emf generated in a coil is larger when a magnet is moved quickly through it than when it is moved slowly along the same path.",
+                    "question": "Analyse how the law of electromagnetic induction and |ε| = N|Δϕ / Δt| explain why the emf generated in a coil is larger when a magnet is moved quickly through it than when it is moved slowly along the same path.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student pushes a bar magnet through a coil of wire connected to a galvanometer, first slowly and then quickly, along the same path. The magnetic flux through the coil changes by the same total amount in both trials.",
@@ -27710,7 +27710,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-4-n0",
-                    "question": "OUTLINE how the number of turns in a coil of wire and the change in magnetic flux over time each affect the size of the generated emf.",
+                    "question": "Outline how the number of turns in a coil of wire and the change in magnetic flux over time each affect the size of the generated emf.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student uses the same magnet and moves it through two coils in the same way. Coil X has a few turns of wire, Coil Y has many more turns, and each coil is connected to an identical meter.",
@@ -27765,7 +27765,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-4-n0-n1",
-                    "question": "DISCUSS whether doubling the number of turns in a coil of wire has the same effect on the generated emf as moving the magnet twice as fast over the same distance, in terms of the change in magnetic flux over time.",
+                    "question": "Discuss whether doubling the number of turns in a coil of wire has the same effect on the generated emf as moving the magnet twice as fast over the same distance, in terms of the change in magnetic flux over time.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student wants to double the generated emf from a coil. She can either use a second coil with twice as many turns, moving the magnet at the same speed, or keep the original coil and move the magnet twice as fast over the same distance.",
@@ -27826,7 +27826,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-5-n0",
-                    "question": "EXPLAIN why the direction of the induced current opposes the change in magnetic flux, and how this direction is consistent with the law of conservation of energy.",
+                    "question": "Explain why the direction of the induced current opposes the change in magnetic flux, and how this direction is consistent with the law of conservation of energy.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student pushes the north pole of a bar magnet towards a coil of wire, and the coil is connected in a closed circuit with a meter.",
@@ -27881,7 +27881,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-5-n0-n1",
-                    "question": "JUSTIFY how the size of the emf, given by |ε| = N|Δϕ / Δt|, and the direction of the induced current together satisfy the law of conservation of energy when a magnet is pushed into a coil.",
+                    "question": "Justify how the size of the emf, given by |ε| = N|Δϕ / Δt|, and the direction of the induced current together satisfy the law of conservation of energy when a magnet is pushed into a coil.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student pushes a bar magnet into a coil of wire connected in a closed circuit. The magnetic flux through the coil increases as the magnet approaches, and the student feels a resisting force on the magnet.",
@@ -28076,7 +28076,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-7-n0",
-                    "question": "OUTLINE how eddy currents are produced in conductive materials when the magnetic flux through them changes.",
+                    "question": "Outline how eddy currents are produced in conductive materials when the magnetic flux through them changes.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student moves a flat metal sheet through the field between the poles of a magnet, and notices that the sheet resists the motion.",
@@ -28131,7 +28131,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-7-n0-n1",
-                    "question": "ANALYSE how a magnet falling through a copper tube produces eddy currents, from the changing magnetic flux in the tube to the currents circulating within its closed loops.",
+                    "question": "Analyse how a magnet falling through a copper tube produces eddy currents, from the changing magnetic flux in the tube to the currents circulating within its closed loops.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student drops a strong bar magnet down the centre of a copper tube. The magnet falls more slowly than it would through a plastic tube of the same shape.",
@@ -28257,7 +28257,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-8-n0",
-                    "question": "OUTLINE the effect of electromagnetic induction in straight conductors, metal plates and solenoids when each experiences a change in magnetic flux.",
+                    "question": "Outline the effect of electromagnetic induction in straight conductors, metal plates and solenoids when each experiences a change in magnetic flux.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student studies three set-ups: a straight wire moved across a magnetic field, a copper plate swung through a magnet's field, and a solenoid with a changing magnetic flux through it.",
@@ -28312,7 +28312,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-8-n0-n1",
-                    "question": "ANALYSE why the current in a solenoid rises gradually when its switch is closed, explaining the role of electromagnetic induction and the change in magnetic flux, and compare this with straight conductors and metal plates.",
+                    "question": "Analyse why the current in a solenoid rises gradually when its switch is closed, explaining the role of electromagnetic induction and the change in magnetic flux, and compare this with straight conductors and metal plates.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student connects a solenoid to a battery through a switch. When the switch is closed, the current through the solenoid rises over a short time rather than jumping instantly to its final value.",
@@ -28566,7 +28566,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-3-9-n0",
-                    "question": "OUTLINE the independent variable, dependent variable and controlled variables for a scientific investigation into the factors affecting electromagnetic induction in a solenoid.",
+                    "question": "Outline the independent variable, dependent variable and controlled variables for a scientific investigation into the factors affecting electromagnetic induction in a solenoid.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student plans to push a bar magnet into a solenoid connected to a sensitive meter, and to record the maximum deflection of the meter for each trial.",
@@ -28621,7 +28621,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-3-9-n0-n1",
-                    "question": "ASSESS the validity and limitations of a scientific investigation in which a student pushes magnets of different strengths into a solenoid at different speeds, as a way to examine the factors affecting electromagnetic induction.",
+                    "question": "Assess the validity and limitations of a scientific investigation in which a student pushes magnets of different strengths into a solenoid at different speeds, as a way to examine the factors affecting electromagnetic induction.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student uses one solenoid, three bar magnets of different strengths and a sensitive meter. The student pushes each magnet into the solenoid by hand, as quickly as possible, and reads the maximum deflection from the meter.",
@@ -28744,7 +28744,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-1-n0-n1",
-                    "question": "APPLY your knowledge of transformer structure to the doorbell circuit, including why the bell operates at a lower voltage than the mains supply.",
+                    "question": "Apply your knowledge of transformer structure to the doorbell circuit, including why the bell operates at a lower voltage than the mains supply.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A doorbell is supplied from the household mains through a single transformer. The bell is wired only to the secondary coil of the transformer, and it operates at a much lower voltage than the mains.",
@@ -28806,7 +28806,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-2-n0",
-                    "question": "EXPLAIN why the voltmeter shows only a brief deflection while the battery remains connected to the primary coil.",
+                    "question": "Explain why the voltmeter shows only a brief deflection while the battery remains connected to the primary coil.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student connects the primary coil of a transformer to a battery through a switch, and connects the secondary coil to a voltmeter. When the switch is closed, the voltmeter shows a brief deflection, and the reading then falls back to zero while the switch stays closed.",
@@ -28862,7 +28862,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-2-n0-n1",
-                    "question": "JUSTIFY whether the student's claim is correct, referring to the magnetic flux linked with the secondary coil.",
+                    "question": "Justify whether the student's claim is correct, referring to the magnetic flux linked with the secondary coil.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student claims that a transformer will produce a steady output voltage from a DC supply, provided the primary coil is connected to a battery with a large enough voltage. The student's reasoning focuses only on the size of the battery's voltage.",
@@ -28924,7 +28924,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-3-n0",
-                    "question": "PREDICT whether the secondary voltage will increase, decrease or stay the same when the number of turns on the secondary coil is increased, and why.",
+                    "question": "Predict whether the secondary voltage will increase, decrease or stay the same when the number of turns on the secondary coil is increased, and why.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A transformer has a primary coil connected to a fixed AC supply. In a lab experiment, the number of turns on the primary coil and the primary voltage are kept the same, but the number of turns on the secondary coil is changed.",
@@ -28980,7 +28980,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-3-n0-n1",
-                    "question": "ANALYSE how the relationship between the primary and secondary voltages changes, and what this means for the function of the transformer.",
+                    "question": "Analyse how the relationship between the primary and secondary voltages changes, and what this means for the function of the transformer.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: An engineer replaces the secondary coil of a step-down transformer with a new coil that has more turns than the primary coil. The primary coil and the supply are left unchanged.",
@@ -29440,7 +29440,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-6-n0",
-                    "question": "OUTLINE the roles of the stator and the rotor cage in turning the saw blade.",
+                    "question": "Outline the roles of the stator and the rotor cage in turning the saw blade.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A workshop bench saw is driven by an AC induction motor. The motor has no brushes or commutator, and its rotor is a cage of metal bars joined at each end by a ring.",
@@ -29496,7 +29496,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-6-n0-n1",
-                    "question": "DISCUSS how the components of the AC induction motor are designed to support its function and operation in this application, and the points the manager should weigh up.",
+                    "question": "Discuss how the components of the AC induction motor are designed to support its function and operation in this application, and the points the manager should weigh up.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A factory manager is choosing between an AC induction motor and a DC motor with brushes and a commutator to drive a continuous conveyor belt. The manager is concerned about maintenance and the cost of replacing worn parts.",
@@ -29558,7 +29558,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-7-n0",
-                    "question": "DESCRIBE how the rotating permanent magnets induce an emf in the armature windings, and what this induced emf opposes.",
+                    "question": "Describe how the rotating permanent magnets induce an emf in the armature windings, and what this induced emf opposes.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A small drone uses a brushless DC motor to turn its propeller. The motor has permanent magnets on its rotor and a set of armature windings, and an electronic controller switches current through the windings in sequence.",
@@ -29614,7 +29614,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-7-n0-n1",
-                    "question": "JUSTIFY whether the student's claim is correct, referring to the current in the armature windings and to electromagnetic induction.",
+                    "question": "Justify whether the student's claim is correct, referring to the current in the armature windings and to electromagnetic induction.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student claims that the torque on the armature of a brushless DC motor is produced directly by the induced emf, so a stronger induced emf always gives a larger torque. The student's reasoning ignores the role of the current.",
@@ -29948,7 +29948,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-9-n0",
-                    "question": "OUTLINE the energy transformations in the desk fan and in the hand-cranked torch.",
+                    "question": "Outline the energy transformations in the desk fan and in the hand-cranked torch.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A desk fan is driven by an electric motor, and a hand-cranked torch is powered by a generator. In the torch, the user turns a handle that spins a coil between magnets, and the coil feeds a bulb.",
@@ -30003,7 +30003,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-9-n0-n1",
-                    "question": "DISTINGUISH between the energy transformations in a motor and in a generator, to test the student's claim.",
+                    "question": "Distinguish between the energy transformations in a motor and in a generator, to test the student's claim.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student claims that a motor and a generator convert energy in the same direction, because both use a coil and magnets in the same way. The student's reasoning does not consider which way the energy flows.",
@@ -30065,7 +30065,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-10-n0",
-                    "question": "DESCRIBE how the rotating coil produces a voltage that acts against the battery voltage.",
+                    "question": "Describe how the rotating coil produces a voltage that acts against the battery voltage.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student connects a simple DC motor to a battery. The motor's coil begins to rotate in the magnetic field of the motor's permanent magnets as soon as the switch is closed.",
@@ -30121,7 +30121,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-10-n0-n1",
-                    "question": "ASSESS the student's claim, referring to what determines the size of the back emf.",
+                    "question": "Assess the student's claim, referring to what determines the size of the back emf.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student claims that a simple DC motor has its largest back emf at the moment it is first switched on, because the current is greatest at that moment. The motor is supplied from a battery that gives a fixed voltage.",
@@ -30183,7 +30183,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-11-n0",
-                    "question": "PREDICT how the current drawn by the motor changes after the load is attached, and why.",
+                    "question": "Predict how the current drawn by the motor changes after the load is attached, and why.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A simple DC motor runs at a steady speed with no load on its shaft. A load is then attached to the shaft, and the motor's speed falls.",
@@ -30238,7 +30238,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-11-n0-n1",
-                    "question": "ANALYSE why the motor's speed settles at a value where the back emf is almost equal to the supply voltage, and what this means for the current drawn.",
+                    "question": "Analyse why the motor's speed settles at a value where the back emf is almost equal to the supply voltage, and what this means for the current drawn.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A simple DC motor is connected to a supply with no load on its shaft. After starting, it settles at a steady speed.",
@@ -30422,7 +30422,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-12-n0",
-                    "question": "OUTLINE the function of the slip rings and brushes in generator X, and of the split-ring commutator and brushes in generator Y.",
+                    "question": "Outline the function of the slip rings and brushes in generator X, and of the split-ring commutator and brushes in generator Y.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student builds two simple generators from the same rotor coil and stator magnets. Generator X has two continuous slip rings, and generator Y has a split-ring commutator. Both generators have brushes that press on their rings or commutator.",
@@ -30477,7 +30477,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-12-n0-n1",
-                    "question": "ANALYSE how the worn brushes affect the current delivered to the lamp, identifying the roles of the rotor coil, stator magnets, slip rings and brushes in producing and delivering that current.",
+                    "question": "Analyse how the worn brushes affect the current delivered to the lamp, identifying the roles of the rotor coil, stator magnets, slip rings and brushes in producing and delivering that current.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A hand-cranked AC generator with slip rings lights a lamp. After long use, the brushes wear and no longer press firmly on the slip rings, and the lamp begins to flicker.",
@@ -30539,7 +30539,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-electromagnetism-4-13-n0",
-                    "question": "DESCRIBE how the magnitude and direction of the current change over one complete rotation of the coil.",
+                    "question": "Describe how the magnitude and direction of the current change over one complete rotation of the coil.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student turns the handle of a simple AC generator at a steady rate and watches a current-measuring device connected to its slip rings. The device shows the current through one full rotation of the coil.",
@@ -30594,7 +30594,7 @@
                   },
                   {
                     "id": "prompt-phy-12-electromagnetism-4-13-n0-n1",
-                    "question": "JUSTIFY whether the student's claim is correct, referring to how the size of the current from a simple DC generator varies over one rotation of the coil.",
+                    "question": "Justify whether the student's claim is correct, referring to how the size of the current from a simple DC generator varies over one rotation of the coil.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student says that the current from a simple DC generator is steady, because its direction never changes. The student's teacher disagrees with this conclusion.",
@@ -30667,7 +30667,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-1-1-n0",
-                    "question": "OUTLINE what is meant by the statement that all forms of electromagnetic radiation have the same constant speed, c, in a vacuum, and why this speed does not depend on the frequency of the radiation.",
+                    "question": "Outline what is meant by the statement that all forms of electromagnetic radiation have the same constant speed, c, in a vacuum, and why this speed does not depend on the frequency of the radiation.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is asked to explain why radio waves and visible light can be treated as the same kind of wave when they are sent through a vacuum.",
@@ -30722,7 +30722,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-1-1-n0-n1",
-                    "question": "JUSTIFY why radio waves, visible light and X-rays must travel at the same speed in a vacuum, even though they differ in wavelength and frequency.",
+                    "question": "Justify why radio waves, visible light and X-rays must travel at the same speed in a vacuum, even though they differ in wavelength and frequency.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student compares a radio broadcast, a laser pointer and an X-ray image. The student claims that the radio wave must travel faster than the light because its wavelength is much longer.",
@@ -30783,7 +30783,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-1-2-n0",
-                    "question": "DESCRIBE how an electromagnetic wave is produced by a charge that oscillates, including the electric field and magnetic field it creates.",
+                    "question": "Describe how an electromagnetic wave is produced by a charge that oscillates, including the electric field and magnetic field it creates.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is shown a diagram of a charge moving back and forth on a wire, and is asked to describe the waves produced around it.",
@@ -30838,7 +30838,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-1-2-n0-n1",
-                    "question": "ANALYSE how the changing electric field and magnetic field in an electromagnetic wave sustain each other as the wave is propagated through a vacuum.",
+                    "question": "Analyse how the changing electric field and magnetic field in an electromagnetic wave sustain each other as the wave is propagated through a vacuum.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student claims that a radio wave needs a material medium, such as air, to travel from a transmitter to a receiver. The transmitter sits in a chamber from which the air has been pumped out, creating a vacuum.",
@@ -30899,7 +30899,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-1-3-n0",
-                    "question": "OUTLINE how the electric permittivity and magnetic permeability of free space were used to make the historical prediction of the speed of light.",
+                    "question": "Outline how the electric permittivity and magnetic permeability of free space were used to make the historical prediction of the speed of light.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student reads that the speed of light was predicted before it was measured directly, and asks how properties of empty space could have been used for the prediction.",
@@ -30954,7 +30954,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-1-3-n0-n1",
-                    "question": "DISCUSS the significance of Maxwell's prediction that light is an electromagnetic wave, in terms of the relationship between the electric permittivity, the magnetic permeability and the speed of light.",
+                    "question": "Discuss the significance of Maxwell's prediction that light is an electromagnetic wave, in terms of the relationship between the electric permittivity, the magnetic permeability and the speed of light.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student reads that the speed of light can be found from measurements of electric and magnetic effects in free space, and asks why this is significant for the nature of light.",
@@ -31079,7 +31079,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-1-4-n0",
-                    "question": "OUTLINE the roles of the spark-gap oscillator and the loop antenna in Hertz's secondary source investigation of the predicted speed of electromagnetic waves.",
+                    "question": "Outline the roles of the spark-gap oscillator and the loop antenna in Hertz's secondary source investigation of the predicted speed of electromagnetic waves.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student reads a secondary source that summarises an experiment in which a spark-gap oscillator and a loop antenna were used to test a prediction about electromagnetic waves.",
@@ -31134,7 +31134,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-1-4-n0-n1",
-                    "question": "ANALYSE how the spark-gap oscillator and the loop antenna allowed the wavelength and frequency of electromagnetic waves to be measured in the Hertz experiment, and so verified the predicted speed of electromagnetic waves.",
+                    "question": "Analyse how the spark-gap oscillator and the loop antenna allowed the wavelength and frequency of electromagnetic waves to be measured in the Hertz experiment, and so verified the predicted speed of electromagnetic waves.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student reads a secondary source describing how a spark-gap oscillator and a loop antenna were arranged on a laboratory bench, and must explain how the results were interpreted.",
@@ -31195,7 +31195,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-1-5-n0",
-                    "question": "DESCRIBE how a student could use a microwave transmitter and a reflecting metal sheet in a laboratory experiment to measure the wavelength and frequency of the waves, from which the speed of electromagnetic waves follows.",
+                    "question": "Describe how a student could use a microwave transmitter and a reflecting metal sheet in a laboratory experiment to measure the wavelength and frequency of the waves, from which the speed of electromagnetic waves follows.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student sets up a microwave transmitter in front of a flat metal sheet on a laboratory bench, with a ruler and a tray of food placed between them.",
@@ -31250,7 +31250,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-1-5-n0-n1",
-                    "question": "ASSESS the accuracy of the measured value of the speed of electromagnetic waves obtained in a laboratory experiment with standing microwaves, considering the sources of error in the wavelength and frequency.",
+                    "question": "Assess the accuracy of the measured value of the speed of electromagnetic waves obtained in a laboratory experiment with standing microwaves, considering the sources of error in the wavelength and frequency.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student measures the distance between nodes of standing microwaves several times with a ruler and records each value. The student's final value for the speed of electromagnetic waves is close to the accepted speed of light, but the readings vary by a noticeable amount from one trial to the next.",
@@ -31375,7 +31375,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-1-n0",
-                    "question": "DESCRIBE the pattern of bright and dark bands seen on a screen when monochromatic light is shone through a double slit.",
+                    "question": "Describe the pattern of bright and dark bands seen on a screen when monochromatic light is shone through a double slit.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student shines a single-colour light source through a pair of narrow slits cut in an opaque sheet, and views the light on a screen placed behind the slits.",
@@ -31430,7 +31430,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-1-n0-n1",
-                    "question": "ANALYSE how diffraction at each slit and interference between the waves from the two slits together account for the pattern produced when monochromatic light is shone through a double slit.",
+                    "question": "Analyse how diffraction at each slit and interference between the waves from the two slits together account for the pattern produced when monochromatic light is shone through a double slit.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student shines a single-colour red laser at a pair of narrow slits cut close together in an opaque sheet. The student observes evenly spaced bright and dark bands on a screen behind the slits, with the central band brightest.",
@@ -31491,7 +31491,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-2-n0",
-                    "question": "OUTLINE what happens to the diffraction of light when a slit gap is made much narrower, and why small slit gaps are needed in a diffraction of light experiment.",
+                    "question": "Outline what happens to the diffraction of light when a slit gap is made much narrower, and why small slit gaps are needed in a diffraction of light experiment.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student compares the light spreading through two slit gaps of different widths, and is asked to explain why a narrow gap is chosen for a diffraction experiment.",
@@ -31546,7 +31546,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-2-n0-n1",
-                    "question": "ANALYSE why a student who uses a wide opening sees almost no diffraction, while a narrow slit produces a spread pattern, and what this means for the design of a diffraction of light experiment that uses small slit gaps.",
+                    "question": "Analyse why a student who uses a wide opening sees almost no diffraction, while a narrow slit produces a spread pattern, and what this means for the design of a diffraction of light experiment that uses small slit gaps.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student shines monochromatic light through a wide opening and sees a sharp shadow with almost no spreading. A second student shines the same light through a very narrow slit and sees a broad, spread-out pattern on the screen.",
@@ -31607,7 +31607,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-3-n0",
-                    "question": "DESCRIBE the features of the theoretical pattern and intensity graph produced by visible light passing through a double slit.",
+                    "question": "Describe the features of the theoretical pattern and intensity graph produced by visible light passing through a double slit.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is given a printed theoretical intensity graph for visible light passing through a double slit, and is asked to describe its main features.",
@@ -31662,7 +31662,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-3-n0-n1",
-                    "question": "INTERPRET the theoretical intensity graph for visible light passing through a double slit, explaining why the bright bands get dimmer away from the central maximum and what the points of zero intensity show about the interference.",
+                    "question": "Interpret the theoretical intensity graph for visible light passing through a double slit, explaining why the bright bands get dimmer away from the central maximum and what the points of zero intensity show about the interference.",
                     "verb": "INTERPRET",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is given a theoretical intensity graph for a double slit experiment with visible light. The graph shows a central peak, several smaller peaks on either side, and regions where the intensity falls to zero, and the student must explain these features.",
@@ -31723,7 +31723,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-4-n0",
-                    "question": "OUTLINE how constructive interference and destructive interference produce the bright and dark bands seen in the double-slit experiment.",
+                    "question": "Outline how constructive interference and destructive interference produce the bright and dark bands seen in the double-slit experiment.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student views the pattern from a double-slit experiment with monochromatic light and records the positions of the bright and dark bands on the screen.",
@@ -31778,7 +31778,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-4-n0-n1",
-                    "question": "ANALYSE a student's observation that bright and dark bands appear when both slits are open, but only one broad band of light remains when one slit is covered, explaining the results in terms of constructive interference and destructive interference.",
+                    "question": "Analyse a student's observation that bright and dark bands appear when both slits are open, but only one broad band of light remains when one slit is covered, explaining the results in terms of constructive interference and destructive interference.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student shines a monochromatic laser at a double slit and sees bright and dark bands on the screen. When the student covers one of the slits with an opaque card, the bands disappear and only one broad band of light remains on the screen.",
@@ -31839,7 +31839,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-5-n0",
-                    "question": "OUTLINE the factors that determine the spacing of the bright bands in an interference pattern from a double slit.",
+                    "question": "Outline the factors that determine the spacing of the bright bands in an interference pattern from a double slit.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student compares the bright bands produced by a double slit with those produced by a diffraction grating, both illuminated by the same monochromatic light.",
@@ -31894,7 +31894,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-5-n0-n1",
-                    "question": "ANALYSE how the maxima in the interference pattern from two diffraction gratings differ, using d sin θ = mλ to explain the effect of the grating spacing on the angle of each maximum, and compare this with a double slit.",
+                    "question": "Analyse how the maxima in the interference pattern from two diffraction gratings differ, using d sin θ = mλ to explain the effect of the grating spacing on the angle of each maximum, and compare this with a double slit.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student compares two diffraction gratings, one with 300 lines per millimetre and one with 600 lines per millimetre, illuminated by the same monochromatic laser and viewed on a screen at the same distance.",
@@ -32084,7 +32084,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-6-n0",
-                    "question": "DESCRIBE the apparatus and the observations a student would make in a laboratory experiment to produce interference patterns with monochromatic light.",
+                    "question": "Describe the apparatus and the observations a student would make in a laboratory experiment to produce interference patterns with monochromatic light.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student sets up a laser, a double slit and a screen on a bench, with a metre rule to measure distances, and records what is seen on the screen.",
@@ -32139,7 +32139,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-6-n0-n1",
-                    "question": "JUSTIFY the use of a laser and a narrow double slit in a laboratory experiment to produce interference patterns, and analyse how the measured fringe spacing and screen distance would be used to examine the factors affecting the pattern.",
+                    "question": "Justify the use of a laser and a narrow double slit in a laboratory experiment to produce interference patterns, and analyse how the measured fringe spacing and screen distance would be used to examine the factors affecting the pattern.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student has a helium-neon laser, a double slit, a metre rule and a screen. The student wants to produce a clear interference pattern and then examine how changing the screen distance affects the spacing of the bright bands.",
@@ -32205,7 +32205,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-8-n0",
-                    "question": "COMPARE linearly polarised light with unpolarised light in terms of the plane in which the electric field oscillates.",
+                    "question": "Compare linearly polarised light with unpolarised light in terms of the plane in which the electric field oscillates.",
                     "verb": "COMPARE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is shown two beams of light, one from a torch and one from a laser pointer, and is asked to compare how their electric fields are oriented.",
@@ -32260,7 +32260,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-8-n0-n1",
-                    "question": "ANALYSE how the planes of the electric field differ between a torch beam and a laser beam, explaining why unpolarised light from the torch and linearly polarised light from the laser behave differently.",
+                    "question": "Analyse how the planes of the electric field differ between a torch beam and a laser beam, explaining why unpolarised light from the torch and linearly polarised light from the laser behave differently.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student compares the light from a torch with the light from a laser pointer. Both beams are directed at the same wall, and the student notes that the laser light forms a single bright, narrow spot.",
@@ -32321,7 +32321,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-9-n0",
-                    "question": "OUTLINE how a polarising filter changes unpolarised light into polarised light, in terms of the electric field of the light.",
+                    "question": "Outline how a polarising filter changes unpolarised light into polarised light, in terms of the electric field of the light.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student holds a polarising filter in front of a torch and is asked to explain why the light leaving the filter behaves differently from the light entering it.",
@@ -32376,7 +32376,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-9-n0-n1",
-                    "question": "APPLY the idea of the transmission axis of a polarising filter to explain what a student will observe when two polarising filters are placed one behind the other and the second is rotated until its transmission axis is at right angles to the first.",
+                    "question": "Apply the idea of the transmission axis of a polarising filter to explain what a student will observe when two polarising filters are placed one behind the other and the second is rotated until its transmission axis is at right angles to the first.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student places two polarising filters one behind the other in a beam of unpolarised light. The student slowly rotates the second filter until the light passing through it becomes dark.",
@@ -32501,7 +32501,7 @@
                 "prompts": [
                   {
                     "id": "prompt-phy-12-nature-of-light-2-11-n0",
-                    "question": "OUTLINE how the diffraction, interference and polarisation of light provide evidence supporting the wave model of light.",
+                    "question": "Outline how the diffraction, interference and polarisation of light provide evidence supporting the wave model of light.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is preparing a summary of experiments for a school report, and must outline the evidence that light behaves as a wave.",
@@ -32556,7 +32556,7 @@
                   },
                   {
                     "id": "prompt-phy-12-nature-of-light-2-11-n0-n1",
-                    "question": "EVALUATE the evidence supporting the wave model of light, including diffraction, interference and polarisation, and judge whether it is sufficient to explain all the behaviour of light.",
+                    "question": "Evaluate the evidence supporting the wave model of light, including diffraction, interference and polarisation, and judge whether it is sufficient to explain all the behaviour of light.",
                     "verb": "EVALUATE",
                     "totalMarks": 8,
                     "scenario": "Hypothetical: A student writes a report arguing that the wave model of light is fully proven by the evidence of diffraction, interference and polarisation. The student asks the teacher whether any observations of light cannot be explained by waves.",

@@ -47,6 +47,15 @@ describe('Missing Terms does not propose fragments', () => {
     ).not.toContain('International Bill');
   });
 
+  it('drops a dated case a question lets the student choose', () => {
+    expect(
+      gaps(
+        'The role of United Nations peacekeeping in Yugoslavia 1991 OR Somalia 1993',
+        'Evaluate the United Nations in ONE of: Yugoslavia 1991, Somalia 1993.'
+      )
+    ).toEqual(['United Nations']);
+  });
+
   it('still proposes real terms that open with a word the rules watch for', () => {
     const terms = gaps(
       'National income, relative humidity and optimal temperature',

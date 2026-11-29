@@ -7992,6 +7992,70 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-26",
+                    "question": "Assess the effectiveness of the tournament’s visualisation system in producing insights for viewers.\nIn your answer, consider:\nData integrity\nUser experience\nSocial and ethical issues.\nSupport your answer with reference to the slides.",
+                    "totalMarks": 8,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "EC-12-02"
+                    ],
+                    "markerNotes": [
+                      "NESA prints no sample answer for this question; the full-mark answer is written from the five slides and the marking guidelines’ answers-could-include list.",
+                      "The top row needs all three considerations (data integrity, user experience, social and ethical issues) judged against the slides, with a clear judgement of effectiveness.",
+                      "Check each bias or integrity point against the slide that shows it: single source (slide 5), human observation (slide 3), social media (slide 4)."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the slides one by one without a judgement of effectiveness.",
+                      "Discussing one consideration in depth and leaving out the others.",
+                      "Making claims that are not on the slides, such as the accuracy of the live prediction."
+                    ],
+                    "keywords": [
+                      "data integrity",
+                      "user experience",
+                      "social and ethical issues",
+                      "real-time",
+                      "unconscious bias",
+                      "copyrighted"
+                    ],
+                    "markingCriteria": "8 marks: Assesses the effectiveness of the visualisation system in producing insights for viewers, considering data integrity, user experience and social and ethical issues, with reference to the scenario\n6-7 marks: Explains the effectiveness of the visualisation system in producing insights for viewers, considering data integrity, user experience and social and ethical issues, with reference to the scenario\n4-5 marks: Describes the effectiveness of the visualisation system in producing insights for viewers, considering data integrity, user experience and social and ethical issues, with reference to the scenario\n2-3 marks: Shows an understanding of feature(s) within the data visualisation system\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-26-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The visualisation system produces some useful insights, but its data integrity and social and ethical issues weaken it. Its strength is showing trends and outliers in real-time. Slide 1 shows country rankings as a line graph, and slide 2 gives a live prediction of the winner, so viewers can follow changes as the match unfolds. The red points in slide 3’s scatter plot sit apart from the rest, which draws attention to outliers.\n\nData integrity is the weakest area. Slide 3 combines wearable trackers, cameras and human observations, and human observation can bring unconscious bias and missed data entries. Slide 4 draws on social media, which may be unverified and biased by language or nation. Slide 5 says the organisers are the only collection source, so the data has a single source and cannot be checked against another.\n\nThe user experience helps and hinders. The bar chart on slide 2 and the donut chart on slide 4 show no values, and the heat map on slide 3 has no scale, so viewers cannot judge how large a difference is.\n\nThe social and ethical issues are not addressed. All graphs and charts are copyrighted by the owners, and players’ privacy and reputation depend on how their wearable data is shown.",
+                        "feedback": "Meets the top row: it judges the effectiveness of the system, considers data integrity, user experience and social and ethical issues, and refers to slides 1 to 5 throughout. A stronger answer would weigh the strengths against the weaknesses in a closing judgement.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-26-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The slideshow describes several features of the visualisation system. Slide 1 shows country rankings in a line graph and slide 2 has a live prediction of the winner. Slide 3 uses a heat map and a scatter plot, and slide 4 shows fan sentiment in a donut chart. The data comes from wearable trackers, cameras, the official app and social media, so data integrity should be checked. Viewers see the charts in real-time. The graphs are copyrighted, which is also an issue.",
+                        "feedback": "Meets the 4–5 row: it describes the features and raises integrity and ethics, but it does not judge how effective the system is. Weighing the trends and outliers against the bias and missing values would reach the 6–7 row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-26-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The system uses a line graph and a donut chart. These show information in real-time for viewers.",
+                        "feedback": "Meets the 2–3 row: it shows some understanding of two features of the system, but does not consider integrity, user experience or ethics. Describing how the live charts affect viewers and naming one integrity issue would reach the 4–5 row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "The slideshow outlines the key features of a sporting tournament visualisation system. Visualisations are broadcast to viewers in real-time.\nStimulus: Slide 1, Sport tournament visualisation system. The tournament’s data team are developing a single interactive data dashboard for the general public and broadcast partners. It delivers real-time and engaging data visualisations. Line graph titled Country ranks, with a legend for USA (dotted green), Australia (solid blue), Spain (dashed grey) and New Zealand (solid red); no axis labels or values.\nStimulus: Slide 2, Team statistics. Team statistics are built from historical, live and predicted data. Left: bar chart titled Chance of being champions, with unlabelled bars for USA (longest), Australia, Spain and New Zealand (shortest). Right: panel titled Live prediction of winner during match, showing the score 2 — 1 above a bar split into Australia, a DRAW section and Spain, with DRAW labelled below the bar and 50 mins shown.\nStimulus: Slide 3, Individual statistics. Player data is collected by wearable trackers, camera and human observations. Left: heat map of player activity on a football pitch, with red and yellow areas mainly towards the right of the pitch, no labels and no scale. Right: scatter plot with Points/goals on the horizontal axis and Passes on the vertical axis; most points are blue and rise together, and a group of red points sits towards the upper right.\nStimulus: Slide 4, Live fan engagement. Dynamic visualisations aggregate data from the official app and other social media sources. Left: word cloud of football terms in mixed sizes and colours, including GOAL, football, Penalty, referee, OFFSIDE, RED CARD, free kick, corner, sub, striker, manager and futebol. Right: donut chart titled Fan sentiment with five segments labelled Very positive, Positive, Neutral, Negative and Very negative; no values.\nStimulus: Slide 5, Data control. The tournament’s organisers own all data and are the only collection source. All graphs and charts are copyrighted by the owners. Left: radar chart with axes Tackles, Passes, Carries, Goals, Touches and Shots, comparing Henry (blue) and Saha (red); no scale values. Right: team diagram on a pitch with players labelled Lee, Aydem, Silva, Pollan, Henry, Xu, Barakat, Sharma, Hassan, Saha and Anh.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26",
+                    "scenarioImage": {
+                      "id": "prompt-ec-hsc-2026-26",
+                      "alt": "The five slides of the tournament visualisation slideshow in a grid: a country-ranks line graph; team statistics bar chart and live-prediction scoreboard; a player heat map and a passes-against-points scatter plot; a fan word cloud and fan sentiment donut chart; and a radar chart with a labelled player diagram.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ec-2026-26-slides.png"
+                    }
                   }
                 ]
               },
@@ -8108,6 +8172,61 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-17",
+                    "question": "Explain the benefits of data warehousing on the analysis and visualisation of data in this system.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-01"
+                    ],
+                    "markerNotes": [
+                      "The top row needs data warehousing linked to both analysis and visualisation; the sample does both in two sentences.",
+                      "Benefits should be tied to this event: attendee registrations and session bookings stored over several years."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining a data warehouse without giving a benefit.",
+                      "Listing general benefits of analytics rather than of data warehousing."
+                    ],
+                    "keywords": [
+                      "Data warehousing",
+                      "central database",
+                      "historical data",
+                      "data visualisation",
+                      "analytics and visualisation"
+                    ],
+                    "markingCriteria": "3 marks: Explains the benefits of data warehousing on the analysis and visualisation of data in this system\n2 marks: Describes the benefits of data warehousing on the analysis and visualisation of data in this system\n1 mark: Identifies a benefit of data warehousing",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-17-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Data warehousing supports the new analytics and visualisation system by storing all event data, such as attendee registrations and session bookings, in a central database over multiple years. This allows the system to access large amounts of historical data to identify and display trends.\n\nThe data visualisation created by analysed data will help inform decision making in future events, including popular activities or session timing. The business can then use these insights, charts and graphs to better plan and manage future events.",
+                        "feedback": "Meets the top row: it explains storage of event data over years and how historical data supports trend display, then links the charts to planning future events.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-17-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Data warehousing stores event data in one central database, so past event data is available for analysis.",
+                        "feedback": "Meets the 2-mark row: it describes a benefit (historical data in one place) but does not link it to visualisation. Adding how the stored data supports charts that show trends would lift it to the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-17-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Data warehousing stores the event data in one place.",
+                        "feedback": "Meets the 1-mark row: it identifies a benefit only. Explaining what that storage lets the business do with analysis and visualisation would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A business hosts an annual multi-day event. Attendees register and book specific days, activities and sessions that they will attend. The business utilises an analytics system to analyse the collated data, to inform the organisation and management of future events.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "17"
                   }
                 ]
               },
@@ -9130,6 +9249,63 @@
                     ],
                     "isPastHSC": false,
                     "verb": "INVESTIGATE"
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-19c",
+                    "question": "Explain how using IoT sensors and artificial intelligence impact the user interface and user experience in this system.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-05",
+                      "EC-12-06"
+                    ],
+                    "markerNotes": [
+                      "Full marks need the impact on the UI (what is presented) and the UX (what the farmer experiences), with an evaluative point such as the interface being simple and reliable.",
+                      "Describing dashboards without the effect of AI or IoT scores at most the 3-mark row."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing visualisations without saying how IoT or AI changes them.",
+                      "Covering only the UI or only the UX, which caps the answer below the top row."
+                    ],
+                    "keywords": [
+                      "IoT sensors",
+                      "visualisations",
+                      "user experience",
+                      "predictive analytics",
+                      "user workload",
+                      "intelligent agents"
+                    ],
+                    "markingCriteria": "4 marks: Explains the impact of IoT and artificial intelligence on the UI and UX of this system\n3 marks: Describes the impact of IoT and artificial intelligence on the UI and/or UX of this system\n2 marks: Outlines how IoT and/or artificial intelligence impact the UI and/or UX of a system\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-19c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "IoT sensors collect live data on soil moisture, temperature and crop health. This impacts the interface because the system must present large amounts of sensor data through visualisations, graphs and alerts.\n\nAI, intelligent agents and predictive analytics improve the user experience by interpreting this data and recommending actions, such as when to water or investigate crop health. This reduces user workload and supports more efficient work practices and decision making. A consideration though is that the interface must be simple, accessible and reliable because poor data layout or inaccuracies would make the system hard to use and reduce user trust.",
+                        "feedback": "Meets the top row: it explains how IoT data changes the interface, how AI and intelligent agents improve the UX, and why the interface must be simple and reliable.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-19c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The sensors and AI give farmers dashboards to read, which affects the interface.",
+                        "feedback": "Meets the 2-mark row: it outlines how IoT and AI affect the interface but does not explain the effect on the user’s experience. Adding how AI recommendations reduce the farmer’s workload would describe the UX impact.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-19c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The farm uses dashboards to show information.",
+                        "feedback": "Meets the 1-mark row: it gives some relevant information but does not link IoT or AI to the interface or experience. Linking the dashboards to live sensor data would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A farming enterprise implements a smart agriculture system that uses Internet of Things (IoT) sensors to collect data related to environmental factors and crop health in real time. The results are presented in interactive dashboards and artificial intelligence is used to improve decision-making.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "19(c)"
                   }
                 ]
               }
@@ -10812,6 +10988,60 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-21a",
+                    "question": "A cell in WasteUnits is empty/blank.\nDescribe an error that could occur due to this missing value.",
+                    "totalMarks": 2,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "EC-12-02",
+                      "EC-12-03"
+                    ],
+                    "markerNotes": [
+                      "The top row describes an error: the sample gives the causes (no data yet, data entry not done, a zero left blank) and the effect on formulas that use the column.",
+                      "Naming only that the value is missing is the 1-mark row."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a general spreadsheet problem rather than the effect of this blank cell.",
+                      "Describing a fix, such as entering zero, without the error the blank causes."
+                    ],
+                    "keywords": [
+                      "empty/blank",
+                      "data entry",
+                      "zero value",
+                      "non-empty numerical value",
+                      "unexpected errors"
+                    ],
+                    "markingCriteria": "2 marks: Describes an error that could occur due to the missing value\n1 mark: Identifies an error that could occur due to the missing value",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-21a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "An error in the analysis of waste could occur due to the cell being empty/blank. When a cell is empty/blank, there may be no such data available, data entry has not yet occurred, or a zero value has been inadvertently left blank. Other formulae which depend on a non-empty numerical value for this column may also produce unexpected errors.",
+                        "feedback": "Meets the top row: it describes the error, gives the causes of the blank, and says formulas that depend on a numerical value may produce unexpected errors.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-21a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The waste figure for Salad could be missing.",
+                        "feedback": "Meets the 1-mark row: it identifies a possible error but does not describe how it affects the analysis. Saying that formulas on the waste column could fail or give wrong results would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the “WasteUnits” field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(a)",
+                    "scenarioImage": {
+                      "id": "prompt-ec-hsc-2026-21a",
+                      "alt": "Sample spreadsheet with seven columns (Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits) and four item rows, with the Salad row’s WasteUnits cell blank.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ec-2026-21-spreadsheet.png"
+                    }
                   }
                 ]
               },
@@ -11044,6 +11274,54 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-16a",
+                    "question": "How could using an autofill feature affect the privacy of patients’ data when checking in for an appointment?",
+                    "totalMarks": 2,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-03",
+                      "EC-12-07"
+                    ],
+                    "markerNotes": [
+                      "Top row needs the link between autofill and privacy: the sample says personal details are stored and displayed on shared or public devices.",
+                      "Naming autofill and saying it is a privacy risk without the mechanism is the 1-mark row."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing autofill as a convenience without linking it to patients’ privacy.",
+                      "Writing about hacking or data breaches, which the stem does not ask about."
+                    ],
+                    "keywords": [
+                      "autofill",
+                      "patient privacy",
+                      "personal details",
+                      "shared or public devices",
+                      "patient information"
+                    ],
+                    "markingCriteria": "2 marks: Demonstrates an understanding of how using an autofill feature could affect the privacy of patients’ data when checking in for an appointment\n1 mark: Demonstrates some understanding of the autofill feature",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-16a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The autofill can inadvertently expose patient information. This feature can risk patient privacy as personal details, for example name, phone, email, address may be stored and displayed on shared or public devices.",
+                        "feedback": "Meets the top row: it says autofill can expose patient information, names the personal details at risk, and links this to shared or public devices.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-16a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Autofill fills in the patient’s details automatically when they check in, so the feature stores personal information.",
+                        "feedback": "Meets the 1-mark row: it shows some understanding of the autofill feature but does not say how it affects privacy. Adding that details may be displayed on shared or public devices would lift it to the 2-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "A health clinic has implemented a system that analyses and records a patient’s health data on their arrival at the clinic.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "16(a)"
                   }
                 ]
               },
@@ -12829,6 +13107,131 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-18",
+                    "question": "Write a SQL query to return employees in the IT department whose salaries are greater than $50 000, displaying:\nemployee’s first name and last name\nthe department they work in\nthe salary they earn.",
+                    "totalMarks": 3,
+                    "verb": "CONSTRUCT",
+                    "linkedOutcomes": [
+                      "EC-12-05",
+                      "EC-12-01"
+                    ],
+                    "markerNotes": [
+                      "The sample joins Employee and HR on EmpID, filters on the IT department and salary above 50000, and selects the four fields the question asks for.",
+                      "The question says “$50 000” and the sample writes 50000, which is the same value."
+                    ],
+                    "commonStudentErrors": [
+                      "Leaving out the join condition Employee.EmpID = HR.EmpID, which returns every pairing of rows from the two tables.",
+                      "Writing the salary condition as “Salary > 50 000” with a space, which is not valid SQL."
+                    ],
+                    "keywords": [
+                      "SELECT",
+                      "FROM",
+                      "WHERE",
+                      "Employee.EmpID = HR.EmpID",
+                      "HR.Department",
+                      "HR.Salary"
+                    ],
+                    "markingCriteria": "3 marks: Provides a correct SQL query\n2 marks: Provides a SQL query that addresses most of the requirements\n1 mark: Shows some understanding of the problem or SQL",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-18-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "SELECT      FirstName, LastName, Department, Salary\nFROM        Employee, HR\nWHERE       Employee.EmpID = HR.EmpID\nAND         HR.Department = ‘IT’\nAND         HR.Salary > 50000",
+                        "feedback": "Meets the top row: the query is correct, joins the tables on EmpID, filters on department and salary, and returns the three fields and the first and last name.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-18-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "SELECT FirstName, LastName, Department, Salary FROM Employee, HR WHERE Employee.EmpID = HR.EmpID AND HR.Department = ‘IT’",
+                        "feedback": "Meets the 2-mark row: it joins the tables and filters on department, but leaves out the salary condition, so it addresses most of the requirements. Adding AND HR.Salary > 50000 would meet the top row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-18-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "SELECT FirstName, LastName, Salary FROM Employee WHERE Salary > 50000",
+                        "feedback": "Meets the 1-mark row: it shows some understanding of SQL, but Salary is not a column of Employee, there is no join, and the IT filter is missing. Joining the tables on EmpID and adding the department filter would lift it to the 2-mark row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "A company plans to review employee salaries. Employees’ personal data is stored in the Employee table. Employees’ salaries and their departments are stored in the HR table.\nStimulus: Employee table, columns EmpID, FirstName, LastName, PhoneNum. Rows: 101, John, Smith, 423796782; 102, Priya, Patel, 425856683; 103, David, Woo, 426654562; 104, Sara, Wilson, 425829356; 105, Mohammad, Ebrahim, 422129354; 106, Kim, Jaques, 422829354.\nStimulus: HR table, columns HrID, EmpID, Department, Salary. Rows: 001, 105, IT, 72000; 002, 101, HR, 45000; 003, 104, IT, 51000; 004, 102, IT, 48000; 005, 103, HR, 85000; 006, 106, IT, 50000.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "18",
+                    "scenarioImage": {
+                      "id": "prompt-ec-hsc-2026-18",
+                      "alt": "The Employee table (EmpID, FirstName, LastName, PhoneNum; six rows) and the HR table (HrID, EmpID, Department, Salary; six rows).",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ec-2026-18-tables.png"
+                    }
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-21c",
+                    "question": "Explain the benefits of storing the data in a relational database rather than a spreadsheet.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-05",
+                      "EC-12-01"
+                    ],
+                    "markerNotes": [
+                      "The sample gives three benefits (duplication, integrity, querying), each with a reason; that is the explain row.",
+                      "Answers that use the canteen’s item details and supplier names score above generic database answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing database features (tables, keys) without a benefit over a spreadsheet.",
+                      "Saying a database is faster without explaining why."
+                    ],
+                    "keywords": [
+                      "relational database",
+                      "data duplication",
+                      "data integrity",
+                      "primary keys and foreign keys",
+                      "querying and reporting"
+                    ],
+                    "markingCriteria": "3 marks: Explains the benefits of storing the data in a relational database rather than a spreadsheet\n2 marks: Describes the benefits of storing the data in a relational database rather than a spreadsheet\n1 mark: Provides a feature of storing data in a database or spreadsheet",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-21c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Converting the spreadsheet into a relational database reduces data duplication, because item details and supplier names are stored once instead of repeated on every row. It improves data integrity, since primary keys and foreign keys ensure consistent item names, prices, and suppliers across all records. Finally, it enables more efficient querying and reporting, allowing the canteen to generate accurate summaries of sales, waste, and supplier activity without errors caused by inconsistent or repeated data.",
+                        "feedback": "Meets the top row: it explains three benefits over the spreadsheet, each with a reason tied to the canteen’s item and supplier data.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-21c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A relational database stores each item once, so there are fewer repeated entries than in a spreadsheet.",
+                        "feedback": "Meets the 2-mark row: it describes the reduction in duplication but does not explain why this helps the canteen. Adding that consistent records support accurate reporting would reach the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-21c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A relational database uses tables that are linked by keys.",
+                        "feedback": "Meets the 1-mark row: it names a feature of a relational database but gives no benefit over a spreadsheet. Saying what the link prevents, such as repeated supplier names, would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the “WasteUnits” field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(c)",
+                    "scenarioImage": {
+                      "id": "prompt-ec-hsc-2026-21c",
+                      "alt": "Sample spreadsheet with seven columns (Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits) and four item rows, with the Salad row’s WasteUnits cell blank.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ec-2026-21-spreadsheet.png"
+                    }
                   }
                 ]
               },
@@ -14366,6 +14769,62 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-23",
+                    "question": "Explain how computational thinking, particularly decomposition, helps to develop this new system.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-08"
+                    ],
+                    "markerNotes": [
+                      "NESA sample slip: “Decomposition ... break down complex patterns” mixes decomposition (breaking a problem into parts) with patterns, which belong to pattern recognition; the “identified trends and patterns” line does the same.",
+                      "The top row applies decomposition to this robot system: the sample names modules such as navigation, item detection, inventory tracking and pathfinding."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining decomposition in general without applying it to the warehouse robots.",
+                      "Listing all four computational thinking elements without linking them to development."
+                    ],
+                    "keywords": [
+                      "computational thinking",
+                      "decomposition",
+                      "robot navigation",
+                      "inventory tracking",
+                      "pathfinding",
+                      "debugging"
+                    ],
+                    "markingCriteria": "3 marks: Explains how computational thinking, particularly decomposition, helps to develop this new system\n2 marks: Describes how computational thinking, particularly decomposition, helps to develop this new system\n1 mark: Identifies a feature of computational thinking",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-23-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Decomposition is a component of computational thinking that break down complex patterns into smaller manageable parts. In this complex warehouse system, engineers can separate the system into modules such as robot navigation, item detection, inventory tracking, and pathfinding. Each part can then be designed, coded, and tested individually before being linked together through identified trends and patterns.\n\nBy using decomposition, developers can focus on solving one problem at a time, which makes debugging and teamwork easier. It also means that updates or improvements can be made to one component without affecting the rest of the system.",
+                        "feedback": "Meets the top row: it explains decomposition into modules for the robots, and how each part is designed and tested separately, which makes debugging and teamwork easier.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-23-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Decomposition breaks the system into smaller parts such as navigation and inventory tracking.",
+                        "feedback": "Meets the 2-mark row: it describes decomposition applied to the robots but does not explain how the parts help development. Saying that each part can be designed and tested separately would reach the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-23-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Decomposition is part of computational thinking.",
+                        "feedback": "Meets the 1-mark row: it identifies a feature of computational thinking without applying it to the warehouse system. Naming the robot modules would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A robotics company is developing a system that uses autonomous robots to improve inventory management in a warehouse.\nThese robots will navigate and locate stock within the warehouse, and seek the most efficient path whilst moving stock to designated locations for inventory management.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23"
                   }
                 ]
               },
@@ -14719,6 +15178,61 @@
                     ],
                     "isPastHSC": false,
                     "verb": "INVESTIGATE"
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-16b",
+                    "question": "Describe an ethical issue that could arise from implementing this system.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "EC-12-07"
+                    ],
+                    "markerNotes": [
+                      "The sample names one issue, inaccurate records, and follows it through to its effect on the patient; the top row rewards that chain.",
+                      "A 2-mark answer outlines the issue; a 1-mark answer only identifies a topic such as privacy without its consequence."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming an ethical issue with no consequence, such as just \"privacy\".",
+                      "Describing a technical fault, such as a server outage, rather than an ethical issue."
+                    ],
+                    "keywords": [
+                      "inaccurate data",
+                      "incorrect information",
+                      "misleading diagnosis",
+                      "wrong treatment",
+                      "patient’s health"
+                    ],
+                    "markingCriteria": "3 marks: Describes an ethical issue that could arise from implementing this system\n2 marks: Outlines an ethical issue that could arise from implementing this system\n1 mark: Identifies an issue from implementing this system",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-16b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "If the system records inaccurate data, decisions can be made based upon incorrect information. This could lead to a misleading diagnosis and receiving the wrong treatment. As a result, the patient’s health may be at risk.",
+                        "feedback": "Meets the top row: it describes an ethical issue (inaccurate records) and follows it to a misleading diagnosis and wrong treatment.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-16b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The clinic could record a patient’s health data incorrectly, which could lead to the wrong treatment.",
+                        "feedback": "Meets the 2-mark row: it outlines an ethical issue and one consequence. Describing how the error reaches the patient and why it is hard to detect would reach the 3-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-16b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The system stores patient health data, which raises a question about privacy.",
+                        "feedback": "Meets the 1-mark row: it identifies an issue without outlining how it could arise or what it affects. Naming an effect, such as wrong treatment, would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A health clinic has implemented a system that analyses and records a patient’s health data on their arrival at the clinic.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "16(b)"
                   }
                 ]
               },
@@ -15197,6 +15711,54 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-19a",
+                    "question": "Outline how the sensors are used to collect data in this system.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "EC-12-02",
+                      "EC-12-04",
+                      "EC-12-03"
+                    ],
+                    "markerNotes": [
+                      "The sample names what the sensors detect (soil moisture, light and temperature) and that they detect changes in the physical environment.",
+                      "Outline asks for the main steps in order, one sentence each; no fine detail is needed."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the dashboard or the AI instead of the sensors.",
+                      "Naming sensors without saying what they measure or how they collect data."
+                    ],
+                    "keywords": [
+                      "sensors",
+                      "smart agriculture system",
+                      "physical environment",
+                      "soil moisture"
+                    ],
+                    "markingCriteria": "2 marks: Outlines how sensors are used to collect data in this system\n1 mark: Shows some understanding of data collection",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-19a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The sensors in the smart agriculture system collect data by detecting and making changes in the physical environment such as soil moisture, light and temperature.",
+                        "feedback": "Meets the top row: it outlines how the sensors detect changes in the physical environment and names what they measure.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-19a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The sensors collect data from the farm.",
+                        "feedback": "Meets the 1-mark row: it shows some understanding of data collection but does not say how the sensors gather it. Naming the measurements and that sensors detect changes would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A farming enterprise implements a smart agriculture system that uses Internet of Things (IoT) sensors to collect data related to environmental factors and crop health in real time. The results are presented in interactive dashboards and artificial intelligence is used to improve decision-making.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "19(a)"
                   }
                 ]
               },
@@ -15550,6 +16112,63 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-19b",
+                    "question": "Explain how artificial intelligence within this system can be used to assist the enterprise in making decisions over time.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-06",
+                      "EC-12-04",
+                      "EC-12-08"
+                    ],
+                    "markerNotes": [
+                      "The top row needs AI linked to decisions over time: the sample shows AI comparing outcomes and adjusting recommendations as time passes.",
+                      "NESA sample slip: it calls the system the “Smart Agricultural System”, but the scenario says “smart agriculture system”."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing what AI is without linking it to decisions on this farm.",
+                      "Describing the sensors rather than the AI."
+                    ],
+                    "keywords": [
+                      "Artificial intelligence",
+                      "IoT sensors",
+                      "rule-based reasoning",
+                      "automated decisions",
+                      "recognise patterns"
+                    ],
+                    "markingCriteria": "3 marks: Explains how artificial intelligence within this system can be used to assist the enterprise in making decisions over time\n2 marks: Describes how artificial intelligence within this system can be used to assist the enterprise\n1 mark: Outlines artificial intelligence data analysis features",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-19b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Artificial intelligence analyses data from IoT sensors to recognise patterns in collected data. Using this information, the system applies rule-based reasoning to make automated decisions about outputs and schedules. Over time, AI refines these processes by comparing outcomes and adjusting recommendations, improving efficiency and production through more precise management of resources and operations within the Smart Agricultural System.",
+                        "feedback": "Meets the top row: it explains AI analysing sensor data, applying rules to make decisions, and refining its recommendations over time.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-19b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The AI analyses the sensor data and helps the farm make decisions about watering and crops.",
+                        "feedback": "Meets the 2-mark row: it describes AI assisting the enterprise, but does not explain how decisions change over time. Explaining that the system compares outcomes and refines its recommendations would reach the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-19b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "AI analyses data from the sensors.",
+                        "feedback": "Meets the 1-mark row: it outlines an AI data analysis feature without linking it to decisions. Saying which decisions it supports would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A farming enterprise implements a smart agriculture system that uses Internet of Things (IoT) sensors to collect data related to environmental factors and crop health in real time. The results are presented in interactive dashboards and artificial intelligence is used to improve decision-making.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "19(b)"
                   }
                 ]
               }
@@ -17343,6 +17962,61 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-20a",
+                    "question": "Explain how prototyping can be used to inform the development of this app.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "EC-12-09"
+                    ],
+                    "markerNotes": [
+                      "The sample connects prototyping to testing the smart cart and to user feedback, and names the outcome: problems found early.",
+                      "Explaining needs the cause and effect: feedback leads to changes before launch."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining prototyping rather than saying how it informs development.",
+                      "Writing about the agile method instead of prototyping."
+                    ],
+                    "keywords": [
+                      "Prototyping",
+                      "feedback from users",
+                      "smart cart",
+                      "identify problems early",
+                      "grocery store app"
+                    ],
+                    "markingCriteria": "3 marks: Explains how prototyping can be used to inform the development of this app\n2 marks: Describes how prototyping can be used to inform the development of this app\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-20a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Prototyping informs the development by allowing designs and features such as the smart cart to be tested. It helps gather feedback from users on their experiences with the app, identify problems early and make improvements to the grocery store app.",
+                        "feedback": "Meets the top row: it explains that prototyping lets the smart cart be tested, gathers user feedback, and identifies problems early so the app can be improved.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-20a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Prototyping lets the store test the smart cart with users so the team can make changes to the app.",
+                        "feedback": "Meets the 2-mark row: it describes prototyping in testing the smart cart but does not explain how the feedback informs development. Saying what the feedback reveals, such as problems found early, would lift it to the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-20a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A prototype is a model of the app that the store can look at.",
+                        "feedback": "Meets the 1-mark row: it gives some relevant information about prototyping with no link to the grocery store’s development. Explaining how the model gathers feedback would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A grocery store is developing a new mobile app to allow customers to shop online, which includes a smart-cart feature. This feature will suggest additional products for purchasing. The cost will be automatically updated when the suggested product is added. The customers can edit or remove products from their selected products list at any time. The store manager will only approve the new mobile app when it is ready for use.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20(a)"
                   }
                 ]
               },
@@ -17460,6 +18134,62 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-20b",
+                    "question": "Compare the suitability of the agile development approach to the outsourcing development approach for creating the smart-cart feature.",
+                    "totalMarks": 3,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "EC-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row is a comparison: the sample sets agile and outsourcing against the same feature and the same concern, the cost and speed of changes based on customer feedback.",
+                      "A description of each approach alone is the 2-mark row."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing agile and outsourcing separately without comparing them.",
+                      "Giving a suitability verdict without facts from the scenario, such as customer feedback and updates."
+                    ],
+                    "keywords": [
+                      "agile",
+                      "outsourcing",
+                      "iterative",
+                      "external party",
+                      "customer feedback",
+                      "service charge"
+                    ],
+                    "markingCriteria": "3 marks: Compares the suitability of the agile development approach to the outsourcing development approach for creating the smart-cart feature\n2 marks: Describes the agile development approach and the outsourcing development approach for creating the smart-cart feature\n1 mark: Shows some understanding of development approach(es)",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-20b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The agile approach is iterative and allows for changes based on feedback, whereas outsourcing involves employing an external party to create the feature. Agile aligns perfectly with the scenario as the feature will need to be improved based on real customer feedback. Agile allows the grocery store to launch a basic version of the smart-cart quickly and then refine its smart-cart suggestions feature based on customer feedback, whereas outsourcing will require contracting external parties for updates and feature changes resulting in a service charge.",
+                        "feedback": "Meets the top row: it compares agile and outsourcing for the smart cart, using the scenario’s need for customer feedback and the cost of later updates.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-20b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Agile builds the app in stages and changes it based on feedback. Outsourcing means an outside company builds the feature.",
+                        "feedback": "Meets the 2-mark row: it describes both approaches but does not compare their suitability for the smart cart. Setting them side by side against the need for customer feedback would reach the 3-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-20b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Agile and outsourcing are two development approaches.",
+                        "feedback": "Meets the 1-mark row: it shows some understanding of the approaches but describes neither. Describing one approach would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A grocery store is developing a new mobile app to allow customers to shop online, which includes a smart-cart feature. This feature will suggest additional products for purchasing. The cost will be automatically updated when the suggested product is added. The customers can edit or remove products from their selected products list at any time. The store manager will only approve the new mobile app when it is ready for use.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20(b)"
                   }
                 ]
               },
@@ -17805,6 +18535,61 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-ec-hsc-2026-20c",
+                    "question": "Describe why acceptance testing is important before launching the grocery store app.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "EC-12-09"
+                    ],
+                    "markerNotes": [
+                      "The sample ties acceptance testing to the store manager’s approval, the customer experience and the financial loss of a faulty launch.",
+                      "Checking against business needs is a feature of the testing and reaches only the 1-mark row on its own."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing unit or system testing instead of acceptance testing.",
+                      "Saying the app must be tested without saying why before launch."
+                    ],
+                    "keywords": [
+                      "Acceptance testing",
+                      "agreed business needs",
+                      "customer frustration",
+                      "financial loss",
+                      "works as expected"
+                    ],
+                    "markingCriteria": "3 marks: Describes why acceptance testing is important before launching the grocery store app\n2 marks: Demonstrates some understanding of why acceptance testing is important before launching the grocery store app\n1 mark: Provides reasons for acceptance testing; Provides a feature of acceptance testing",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-ec-hsc-2026-20c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Acceptance testing verifies that the system meets the agreed business needs. The store manager approves the launch if the system works as expected, and it is easy for customers to shop online while seeing suggestions/products. This helps to eliminate customer frustration and potential financial loss.",
+                        "feedback": "Meets the top row: it describes why acceptance testing confirms business needs before launch, and ties it to the manager’s approval and avoiding customer frustration and loss.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-20c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Acceptance testing checks that the app works before it is launched.",
+                        "feedback": "Meets the 2-mark row: it shows some understanding of why acceptance testing matters but gives no reason tied to the store or its customers. Linking it to the store manager’s approval and customer frustration would reach the 3-mark row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-ec-hsc-2026-20c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It is a test done before the app is launched.",
+                        "feedback": "Meets the 1-mark row: it names when the test happens but gives no reason. Giving a reason, such as meeting the agreed business needs, would lift it to the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A grocery store is developing a new mobile app to allow customers to shop online, which includes a smart-cart feature. This feature will suggest additional products for purchasing. The cost will be automatically updated when the suggested product is added. The customers can edit or remove products from their selected products list at any time. The store manager will only approve the new mobile app when it is ready for use.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20(c)"
                   }
                 ]
               }

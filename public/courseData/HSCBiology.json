@@ -2134,7 +2134,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-1-n0",
-                    "question": "DESCRIBE the qualitative and quantitative relationship between daily light period and the mean number of flowers per plant, using the data.",
+                    "question": "Describe the qualitative and quantitative relationship between daily light period and the mean number of flowers per plant, using the data.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student grew identical seedlings of a plant species under lamps set to different daily light periods for eight weeks. The mean number of flowers per plant was recorded for each light period: 8 hours, 2 flowers; 10 hours, 5 flowers; 12 hours, 9 flowers; 14 hours, 12 flowers; 16 hours, 14 flowers; 18 hours, 15 flowers.",
@@ -2189,7 +2189,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-1-n0-n1",
-                    "question": "ANALYSE the data to describe the qualitative and quantitative relationship between water temperature and dissolution time, and explain what the pattern suggests about the rate of dissolution.",
+                    "question": "Analyse the data to describe the qualitative and quantitative relationship between water temperature and dissolution time, and explain what the pattern suggests about the rate of dissolution.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student timed how long an effervescent tablet of the same mass took to dissolve completely in 100 mL of water at different water temperatures. Each time is the mean of three trials: 10 degrees Celsius, 300 s; 20 degrees Celsius, 150 s; 30 degrees Celsius, 100 s; 40 degrees Celsius, 75 s; 50 degrees Celsius, 60 s.",
@@ -2250,7 +2250,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-2-n0",
-                    "question": "EXPLAIN the patterns and trends in the bird counts over the seven years, including the inconsistencies in the data.",
+                    "question": "Explain the patterns and trends in the bird counts over the seven years, including the inconsistencies in the data.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A ranger counted the number of a hypothetical bird species in the same 2 square kilometre area each year for seven years. The counts were: 2018, 42; 2019, 45; 2020, 49; 2021, 31; 2022, 52; 2023, 55; 2024, 58.",
@@ -2304,7 +2304,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-2-n0-n1",
-                    "question": "ANALYSE the mean heights for each fertiliser concentration to explain the pattern and trend, and explain how the inconsistency in the replicates affects the conclusion about the concentration producing the greatest growth.",
+                    "question": "Analyse the mean heights for each fertiliser concentration to explain the pattern and trend, and explain how the inconsistency in the replicates affects the conclusion about the concentration producing the greatest growth.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student measured the height of seedlings after four weeks at five fertiliser concentrations, with three replicate seedlings at each concentration. The mean heights were: 0 g/L, 10.2 cm; 0.5 g/L, 13.8 cm; 1.0 g/L, 17.1 cm; 1.5 g/L, 18.5 cm; 2.0 g/L, 9.4 cm. The three replicates at 1.5 g/L were 16.5 cm, 17.0 cm and 22.0 cm.",
@@ -2365,7 +2365,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-3-n0-n1",
-                    "question": "ASSESS the error, uncertainty and limitations of the student's measurements, and explain how the student could reduce them.",
+                    "question": "Assess the error, uncertainty and limitations of the student's measurements, and explain how the student could reduce them.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student measured the mass of the same metal cylinder five times on a digital balance that reads to 0.1 g. The readings were 48.2 g, 48.3 g, 48.1 g, 48.2 g and 48.4 g. The student did not zero the balance before weighing, and a window beside the balance was opened during the measurements. The accepted mass of the cylinder is 49.0 g.",
@@ -2427,7 +2427,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-4-n0",
-                    "question": "EXPLAIN the difference between the accuracy and the precision of each student's results, using the data.",
+                    "question": "Explain the difference between the accuracy and the precision of each student's results, using the data.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Two students each measured the mass of the same standard three times on the same balance. The accepted value for the mass of this standard is 50.0 g. Student X's results were 48.0 g, 48.1 g and 47.9 g. Student Y's results were 49.6 g, 50.5 g and 49.9 g.",
@@ -2481,7 +2481,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-4-n0-n1",
-                    "question": "ASSESS the validity and reliability of the student's conclusion, using the design of the investigation.",
+                    "question": "Assess the validity and reliability of the student's conclusion, using the design of the investigation.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student tested whether background noise slows reaction time. Three volunteers each had their reaction time measured once, by dropping a ruler in a noisy room, with a different person dropping the ruler each time. The reaction times were 210 ms, 245 ms and 230 ms. The student did not measure any volunteer in a quiet room, and concluded that noise slows reaction time in all people.",
@@ -2542,7 +2542,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-5-n0",
-                    "question": "PREDICT the mean height of the plants at week 8, using the trend in the data, and state which week 6 measurement is an outlier.",
+                    "question": "Predict the mean height of the plants at week 8, using the trend in the data, and state which week 6 measurement is an outlier.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student grew five seedlings of a plant species with a plant food and measured their heights each week. The mean height was 2.0 cm at week 0, rising by 0.6 cm each week to 5.0 cm at week 5. In week 6 the heights of the five plants were 5.4 cm, 5.8 cm, 5.5 cm, 9.1 cm and 5.6 cm.",
@@ -2597,7 +2597,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-5-n0-n1",
-                    "question": "JUSTIFY the conclusion that the plant food increases the rate of growth, using the data for both groups, and explain how the 9.1 cm measurement should be treated.",
+                    "question": "Justify the conclusion that the plant food increases the rate of growth, using the data for both groups, and explain how the 9.1 cm measurement should be treated.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A control group of seedlings of the same species received only water. Both groups had a mean height of 2.0 cm at week 0. The control group's mean height was 3.2 cm at week 6. The plant food group's mean height was 5.6 cm at week 6 when the 9.1 cm measurement was excluded, and the report does not give a reason for excluding it.",
@@ -2658,7 +2658,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-6-n0",
-                    "question": "OUTLINE one further investigation that would test whether the plant food, rather than light, caused the difference in dry mass.",
+                    "question": "Outline one further investigation that would test whether the plant food, rather than light, caused the difference in dry mass.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student tested whether a new plant food increases seedling dry mass. Six pots were used: three pots of seedlings received the plant food, and three pots received water only. The pots with the plant food were placed in the middle of the room, while the control pots were placed near a window. After four weeks the mean dry mass was 1.8 g for the plant food pots (range 1.6 g to 2.0 g) and 1.2 g for the control pots (range 1.1 g to 1.3 g).",
@@ -2712,7 +2712,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-5-6-n0-n1",
-                    "question": "EVALUATE the student's investigation and conclusion, and suggest improvements or further investigations.",
+                    "question": "Evaluate the student's investigation and conclusion, and suggest improvements or further investigations.",
                     "verb": "EVALUATE",
                     "totalMarks": 8,
                     "scenario": "Hypothetical: A student tested whether a new plant food increases seedling dry mass. Three pots received the plant food and were placed in the middle of the room, while three control pots that received water only were placed near a window. After four weeks the mean dry mass was 1.8 g for the plant food pots (range 1.6 g to 2.0 g) and 1.2 g for the control pots (range 1.1 g to 1.3 g). The report does not say whether the person measuring dry mass knew which pots had been treated, and the student concluded that the plant food increases dry mass in all plants.",
@@ -2779,7 +2779,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-1-n0",
-                    "question": "EXPLAIN how keeping the refrigerator at 9 degrees Celsius, rather than 5 degrees Celsius or lower, increases the risk of food poisoning, using scientific principles.",
+                    "question": "Explain how keeping the refrigerator at 9 degrees Celsius, rather than 5 degrees Celsius or lower, increases the risk of food poisoning, using scientific principles.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A cafe stores cooked food in a refrigerator that is kept at 9 degrees Celsius, rather than the recommended 5 degrees Celsius or lower. Bacteria that cause food poisoning grow faster at higher temperatures, and the refrigerator door is opened many times each day.",
@@ -2834,7 +2834,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-1-n0-n1",
-                    "question": "APPLY scientific principles about dissolved oxygen, temperature and respiration to explain why the fish die in the early morning, and recommend one practical solution.",
+                    "question": "Apply scientific principles about dissolved oxygen, temperature and respiration to explain why the fish die in the early morning, and recommend one practical solution.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A farmer's dam has a dense growth of algae in summer. The water reaches 30 degrees Celsius in the afternoon. Fish are found dead in the early morning, when the dissolved oxygen is lowest. The farmer wants to reduce the fish deaths without removing the algae.",
@@ -2895,7 +2895,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-2-n0-n1",
-                    "question": "CONSTRUCT a cause-and-effect model, in words, to explain why the dam volume falls during the dry period, and use the model to predict the volume after 12 weeks.",
+                    "question": "Construct a cause-and-effect model, in words, to explain why the dam volume falls during the dry period, and use the model to predict the volume after 12 weeks.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A town's water supply comes from a dam that held 1000 ML at the start of a dry period. There is no inflow during the dry period. Water is lost at a steady 35 ML per week, mostly through evaporation in hot weather and release for irrigation.",
@@ -2954,7 +2954,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-3-n0",
-                    "question": "EXPLAIN why counting gas bubbles is an unreliable measure of the volume of oxygen produced, in light of the new evidence.",
+                    "question": "Explain why counting gas bubbles is an unreliable measure of the volume of oxygen produced, in light of the new evidence.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student tested how light intensity affects the rate of oxygen production by an aquatic plant. The student placed a sprig of the plant in water at different distances from a lamp and counted the bubbles released per minute. In a second trial at the same distance, the gas syringe volumes did not match the bubble counts, because the bubbles varied in size.",
@@ -3009,7 +3009,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-3-n0-n1",
-                    "question": "RECOMMEND a modified investigation into the effect of light intensity on oxygen production that responds to the new evidence and to the flaws in the original design.",
+                    "question": "Recommend a modified investigation into the effect of light intensity on oxygen production that responds to the new evidence and to the flaws in the original design.",
                     "verb": "RECOMMEND",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student tested how light intensity affects the rate of oxygen production by an aquatic plant. The student placed a sprig of the plant in water at different distances from a lamp and counted the bubbles released per minute. In a second trial at the same distance, the gas syringe volumes did not match the bubble counts, because the bubbles varied in size.",
@@ -3070,7 +3070,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-4-n0",
-                    "question": "EXPLAIN why the team's conclusion is contestable at this stage of the research.",
+                    "question": "Explain why the team's conclusion is contestable at this stage of the research.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A research team reports that a new fertiliser increased the height of a hypothetical bean variety in one greenhouse trial. The team has published only its own data, and no other laboratory has repeated the trial.",
@@ -3125,7 +3125,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-6-4-n0-n1",
-                    "question": "DISCUSS how the team's claim could be tested by further inquiry, including the features that would make a test informative.",
+                    "question": "Discuss how the team's claim could be tested by further inquiry, including the features that would make a test informative.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A research team reports that a new fertiliser increased the height of a hypothetical bean variety in one greenhouse trial. The team has published only its own data, and no other laboratory has repeated the trial.",
@@ -3193,7 +3193,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-1-n0",
-                    "question": "OUTLINE the role of peer review in evaluating the conclusions of the manuscript before it is published.",
+                    "question": "Outline the role of peer review in evaluating the conclusions of the manuscript before it is published.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A research group submits a manuscript to a science journal, reporting that a hypothetical soil bacterium increases the growth of a crop plant. The journal's editor sends the manuscript to two independent scientists who study soil microbes.",
@@ -3247,7 +3247,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-1-n0-n1",
-                    "question": "CONSTRUCT an evidence-based argument for whether the editor should accept the conclusion that the bacterium increases crop growth in general, using the reviewers' comments.",
+                    "question": "Construct an evidence-based argument for whether the editor should accept the conclusion that the bacterium increases crop growth in general, using the reviewers' comments.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A research group submits a manuscript reporting that a soil bacterium increases crop growth. Reviewer 1 notes that the experiment used only one soil type and one crop variety. Reviewer 2 notes that the bacterium-treated pots received more water than the control pots, so the difference may not be caused by the bacterium.",
@@ -3309,7 +3309,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-2-n0",
-                    "question": "OUTLINE why a visual medium, such as a labelled bar graph, would suit the snail data better than a written paragraph for the newsletter's parent audience.",
+                    "question": "Outline why a visual medium, such as a labelled bar graph, would suit the snail data better than a written paragraph for the newsletter's parent audience.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student has counted a hypothetical freshwater snail species at three sites before and after a nearby stream was polluted, and the counts fell at every site. The school newsletter, read by parents, will publish a one-page summary of the findings.",
@@ -3364,7 +3364,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-2-n0-n1",
-                    "question": "JUSTIFY the choice of a digital medium and an oral medium for presenting the findings to the Year 7 class, with reference to the audience and the scientific arguments.",
+                    "question": "Justify the choice of a digital medium and an oral medium for presenting the findings to the Year 7 class, with reference to the audience and the scientific arguments.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The Year 11 student must present the snail findings to a Year 7 science class in a five-minute talk. The classroom has a projector, and the student can use a single digital slideshow with a bar graph of the snail counts at each site.",
@@ -3424,7 +3424,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-3-n0-n1",
-                    "question": "APPLY the conventions of scientific notation, nomenclature and units to rewrite the draft paragraph, and state the reason for each change.",
+                    "question": "Apply the conventions of scientific notation, nomenclature and units to rewrite the draft paragraph, and state the reason for each change.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's draft results paragraph reads: 'Ecoli cultures were incubated at 37 degrees C for 24 hrs. The mean count was 4500000 cells per ml. Staphylococcus Aureus was also tested in the same way.'",
@@ -3485,7 +3485,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-4-n0",
-                    "question": "COMPARE the use of evidence and terminology in the two summaries, and explain how each suits its audience and purpose.",
+                    "question": "Compare the use of evidence and terminology in the two summaries, and explain how each suits its audience and purpose.",
                     "verb": "COMPARE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Two Year 11 students have each written a summary of the same investigation into how shade affects the height of a hypothetical plant. One summary is for a Year 5 class, and the other is for a university lecturer who studies plant growth.",
@@ -3540,7 +3540,7 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-7-4-n0-n1",
-                    "question": "ASSESS whether this hypothetical newsletter article uses evidence and scientific language suitably for a parent audience and its purpose of informing.",
+                    "question": "Assess whether this hypothetical newsletter article uses evidence and scientific language suitably for a parent audience and its purpose of informing.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A school newsletter article about the shade investigation reads: 'Our plants grew taller in the shade, so shade makes plants grow better. Scientists know this for certain.' The article gives no measurements and does not say how many plants were used.",
@@ -11017,7 +11017,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-3-n0-n1",
-                    "question": "JUSTIFY whether the bright street lights are likely to act as selective pressures on the turtle population, referring to genetic variation, inheritance and natural selection.",
+                    "question": "Justify whether the bright street lights are likely to act as selective pressures on the turtle population, referring to genetic variation, inheritance and natural selection.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A coastal town replaces its street lights with bright lamps that stay on all night. Sea turtle hatchlings emerge from nests on the beach and normally crawl towards the brightest horizon, which is the open sea. Hatchlings differ in how strongly they respond to light, and this difference is partly inherited.",
@@ -11131,7 +11131,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-4-n0-n1",
-                    "question": "ANALYSE how isolation of three island populations, combined with different selective pressures on each island, can lead to species diversity, including the roles of genetic variation and reproductive isolation.",
+                    "question": "Analyse how isolation of three island populations, combined with different selective pressures on each island, can lead to species diversity, including the roles of genetic variation and reproductive isolation.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A bird species reaches three islands that are not connected to one another. Island 1 has large, hard seeds, island 2 has small, soft seeds, and island 3 has few seeds, so its birds feed on insects in tree bark. After a long period, the birds on each island differ in beak shape and in the songs they use to attract mates.",
@@ -11245,7 +11245,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-5-n0-n1",
-                    "question": "ASSESS how strongly the fossil, sediment layer and oral history evidence supports the claim that people and Diprotodon lived at the same time in this region, referring to the limits of dating.",
+                    "question": "Assess how strongly the fossil, sediment layer and oral history evidence supports the claim that people and Diprotodon lived at the same time in this region, referring to the limits of dating.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Researchers working with a Traditional Owner group excavate a dry lake sediment layer. They find fossil bones of Diprotodon, the largest known marsupial, in the same layer as stone tools, charcoal from hearths and burnt bone. The Traditional Owners' oral history includes a story about a large, slow animal that lived in the area long ago.",
@@ -11359,7 +11359,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-6-n0-n1",
-                    "question": "DISCUSS whether isolation or adaptation was the more important factor in producing the similar body plan of the marsupial mole and placental moles, using the idea of convergent evolution.",
+                    "question": "Discuss whether isolation or adaptation was the more important factor in producing the similar body plan of the marsupial mole and placental moles, using the idea of convergent evolution.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "A student compares the marsupial mole, which lives in the deserts of central Australia, with placental moles from Europe and North America. Both groups have cylindrical bodies, reduced eyes and broad forelimbs for digging in loose soil, although marsupials and placental mammals have been on separate evolutionary paths for a very long time.",
@@ -11420,7 +11420,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-7-n0",
-                    "question": "OUTLINE the steps of a practical investigation to model natural selection using coloured paper discs, identifying the variable that represents the selective pressure.",
+                    "question": "Outline the steps of a practical investigation to model natural selection using coloured paper discs, identifying the variable that represents the selective pressure.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A class has a bag of 100 coloured paper discs, half red and half green, and a green sheet of paper as a background. Students work in pairs: one student acts as a predator and picks up discs for 30 seconds, and the discs left on the background are counted.",
@@ -11474,7 +11474,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-7-n0-n1",
-                    "question": "ANALYSE the first-round results of this practical investigation, referring to variation, survival and inheritance, to explain how the model shows natural selection.",
+                    "question": "Analyse the first-round results of this practical investigation, referring to variation, survival and inheritance, to explain how the model shows natural selection.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A class starts with 100 discs, 50 red and 50 green, on a green background. In round one, the timed predator removes 38 of the 50 red discs and 12 of the 50 green discs. The survivors are then copied so that the next generation has 100 discs in the same colour ratio as the survivors.",
@@ -11534,7 +11534,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-8-n0",
-                    "question": "DESCRIBE one strength and one limitation of Model B as a representation of natural selection.",
+                    "question": "Describe one strength and one limitation of Model B as a representation of natural selection.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A teacher compares two models of natural selection. Model A uses paper discs, which students pick up from a background with a timer, and the survivors are copied to form the next generation. Model B is a computer program in which virtual beetles inherit a colour from their parents, mutations occur at random, and the predator removes the most visible beetles each generation.",
@@ -11588,7 +11588,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-8-n0-n1",
-                    "question": "JUSTIFY which of the two models is the more valid representation of natural selection for a Year 11 class, referring to what each model includes and omits.",
+                    "question": "Justify which of the two models is the more valid representation of natural selection for a Year 11 class, referring to what each model includes and omits.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A teacher compares two models of natural selection. Model A uses paper discs, which students pick up from a background with a timer, and the survivors are copied to form the next generation. Model B is a computer program in which virtual beetles inherit a colour from their parents, mutations occur at random, and the predator removes the most visible beetles each generation.",
@@ -11648,7 +11648,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-9-n0",
-                    "question": "EXPLAIN the difference between convergent evolution and divergent evolution, using one example of each.",
+                    "question": "Explain the difference between convergent evolution and divergent evolution, using one example of each.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Consider the forelimbs of humans and bats, and the wings of birds and bats. Each pair is a useful comparison for showing how structures can be related by ancestry or shaped by similar demands.",
@@ -11703,7 +11703,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-1-9-n0-n1",
-                    "question": "ANALYSE how the gliding membranes of sugar gliders and flying squirrels, and the forelimb bones shared by sugar gliders and kangaroos, illustrate convergent evolution and divergent evolution.",
+                    "question": "Analyse how the gliding membranes of sugar gliders and flying squirrels, and the forelimb bones shared by sugar gliders and kangaroos, illustrate convergent evolution and divergent evolution.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Sugar gliders are nocturnal Australian marsupials that glide between trees using a membrane stretched between their front and back limbs. Flying squirrels are placental rodents from Asia and North America that glide using a similar membrane. Sugar gliders and kangaroos are both marsupials and share a common ancestor.",
@@ -12007,7 +12007,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-2-n0",
-                    "question": "DESCRIBE a practical investigation that compares the rate of water loss from a leaf of Plant P with a leaf of Plant Q, and identify one variable that must be kept the same.",
+                    "question": "Describe a practical investigation that compares the rate of water loss from a leaf of Plant P with a leaf of Plant Q, and identify one variable that must be kept the same.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student is studying structural adaptations for water balance in Australian plants. Two plants growing in the same garden are Plant P, which has thick, leathery leaves with a waxy cuticle and sunken stomata, and Plant Q, which has thin, soft leaves with a thin cuticle and stomata at the leaf surface.",
@@ -12062,7 +12062,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-2-n0-n1",
-                    "question": "ANALYSE the results to explain how the leaf structures of Plant P and Plant Q affect their water balance.",
+                    "question": "Analyse the results to explain how the leaf structures of Plant P and Plant Q affect their water balance.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: Leaves of equal surface area from Plant P and Plant Q were kept at the same temperature and humidity. After two hours, the leaf of Plant P had lost 0.6 g of water, and the leaf of Plant Q had lost 2.4 g. Plant P has a thick, waxy cuticle and sunken stomata, while Plant Q has a thin cuticle and stomata at the leaf surface.",
@@ -12124,7 +12124,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-3-n0",
-                    "question": "DESCRIBE one behavioural adaptation used by a bearded dragon and one used by a red kangaroo to survive hot conditions in the Australian environment.",
+                    "question": "Describe one behavioural adaptation used by a bearded dragon and one used by a red kangaroo to survive hot conditions in the Australian environment.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A wildlife guide is talking about how animals cope with the hot, dry afternoons of inland Australia. The guide notes that bearded dragons bask on rocks in the morning and move into shade when they overheat, while red kangaroos rest in the shade of trees during the hottest part of the day.",
@@ -12180,7 +12180,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-3-n0-n1",
-                    "question": "ANALYSE how the body heat sources of a bearded dragon and a red kangaroo influence the behavioural adaptations each uses to survive in the Australian environment.",
+                    "question": "Analyse how the body heat sources of a bearded dragon and a red kangaroo influence the behavioural adaptations each uses to survive in the Australian environment.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A bearded dragon and a red kangaroo share the same dry woodland. The bearded dragon is an ectotherm and is active in the morning on sun-warmed rocks, while the red kangaroo is an endotherm and is most active at dusk and during the cooler night.",
@@ -12422,7 +12422,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-5-n0",
-                    "question": "EXPLAIN how a marine bony fish uses physiological adaptations to regulate its water and salt balance.",
+                    "question": "Explain how a marine bony fish uses physiological adaptations to regulate its water and salt balance.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A marine bony fish lives in seawater, which has a higher salt concentration than the fish's body fluids.",
@@ -12476,7 +12476,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-5-n0-n1",
-                    "question": "ANALYSE how the osmotic conditions faced by a marine bony fish and a freshwater fish require different physiological adaptations to regulate water and salt balance.",
+                    "question": "Analyse how the osmotic conditions faced by a marine bony fish and a freshwater fish require different physiological adaptations to regulate water and salt balance.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A marine bony fish lives in the ocean, and a freshwater bony fish lives in a river. The ocean water is much more concentrated than the fish's body fluids, while the river water is much less concentrated.",
@@ -12538,7 +12538,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-6-n0",
-                    "question": "DESCRIBE how Aboriginal and Torres Strait Islander Peoples have used the water-storage adaptation of a local frog for a specific purpose.",
+                    "question": "Describe how Aboriginal and Torres Strait Islander Peoples have used the water-storage adaptation of a local frog for a specific purpose.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A cultural guide on a field trip in central Australia explains how a water-holding frog stores water in its body during long dry periods.",
@@ -12592,7 +12592,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-6-n0-n1",
-                    "question": "DISCUSS how the traditional preparation of cycad seeds by Aboriginal and Torres Strait Islander Peoples reflects the adaptations of local plants and animals for specific purposes.",
+                    "question": "Discuss how the traditional preparation of cycad seeds by Aboriginal and Torres Strait Islander Peoples reflects the adaptations of local plants and animals for specific purposes.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A ranger in northern Australia explains that the seeds of a local cycad contain toxins, which the plant is thought to use as a defence against animals that would eat them. The ranger describes how the seeds are soaked and washed in water for several days before they are prepared as food.",
@@ -12654,7 +12654,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-7-n0",
-                    "question": "OUTLINE how phylogenetic trees can show the difference between the gradualism model and the punctuated equilibrium model of evolution.",
+                    "question": "Outline how phylogenetic trees can show the difference between the gradualism model and the punctuated equilibrium model of evolution.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A phylogenetic tree of freshwater snails shows a common ancestor branching into three lineages over 6 million years, with each branch point marking when a new species arose.",
@@ -12709,7 +12709,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-7-n0-n1",
-                    "question": "JUSTIFY which evolutionary model the phylogenetic trees in the scenario support, using the timing of branching and the amount of change along each lineage.",
+                    "question": "Justify which evolutionary model the phylogenetic trees in the scenario support, using the timing of branching and the amount of change along each lineage.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A phylogenetic tree of freshwater snails has been built from fossil shells and DNA. Each of three main lineages shows little change in shell shape for about 5 million years. Within about 200,000 years, each lineage then branches into several species with distinct shell shapes, and those species then remain largely unchanged. No lineage in the tree shows a steady sequence of small changes between branch points.",
@@ -12770,7 +12770,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-8-n0",
-                    "question": "OUTLINE how human-induced pressures can lead to the emergence of antibiotic-resistant strains of bacteria and DDT-resistant mosquitoes.",
+                    "question": "Outline how human-induced pressures can lead to the emergence of antibiotic-resistant strains of bacteria and DDT-resistant mosquitoes.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A secondary-source report on a hospital ward notes that one antibiotic has been prescribed for most minor infections for several years, and that a resistant strain of bacteria has become common on the ward.",
@@ -12824,7 +12824,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-8-n0-n1",
-                    "question": "ANALYSE the two extracts to explain how repeated human-induced pressures drive the emergence of antibiotic-resistant strains of bacteria and DDT-resistant mosquitoes.",
+                    "question": "Analyse the two extracts to explain how repeated human-induced pressures drive the emergence of antibiotic-resistant strains of bacteria and DDT-resistant mosquitoes.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Two secondary-source extracts are given. Extract 1: in a regional hospital, one antibiotic was prescribed for most minor infections over a decade, and resistant bacteria made up 2% of samples in year 1 and 60% in year 10. Extract 2: in a farming district, DDT was sprayed on the same breeding sites every season, and the proportion of tested mosquitoes that survived a standard DDT dose rose from 5% in season 1 to 80% in season 6.",
@@ -12885,7 +12885,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-9-n0",
-                    "question": "OUTLINE how transitional fossils and relative dating provide palaeontological and geological evidence for past changes in life forms.",
+                    "question": "Outline how transitional fossils and relative dating provide palaeontological and geological evidence for past changes in life forms.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A museum display describes a fossil that has feathers and wings like a bird, but also teeth in its jaws and a long bony tail like a reptile. The display notes that the fossil was found in a rock layer that has been dated relative to the layers above and below it.",
@@ -12939,7 +12939,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-9-n0-n1",
-                    "question": "ANALYSE the fossil assemblages and the position of the rock layers to explain how relative dating and transitional fossils provide evidence for past changes in life forms.",
+                    "question": "Analyse the fossil assemblages and the position of the rock layers to explain how relative dating and transitional fossils provide evidence for past changes in life forms.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A palaeontologist studies three undisturbed rock layers in a sequence, with Layer 1 at the bottom (oldest) and Layer 3 at the top (youngest). Layer 1 contains a fossil assemblage of fish with fins only. Layer 2 contains a single transitional fossil, a fish with limb-like bones in its fins and a flat head, along with a fossil assemblage of other fish. Layer 3 contains a fossil assemblage of four-legged animals and no fish-only species.",
@@ -13001,7 +13001,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-10-n0",
-                    "question": "DESCRIBE how a scientific investigation can use DNA and amino acid sequences to infer evolutionary relationships between species.",
+                    "question": "Describe how a scientific investigation can use DNA and amino acid sequences to infer evolutionary relationships between species.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A research team collects tissue samples from three related frog species, labelled W, X and Y, and sequences the same section of a gene from each species.",
@@ -13055,7 +13055,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-10-n0-n1",
-                    "question": "JUSTIFY which of species R and S is more closely related to species Q, using both the DNA and the amino acid sequence data.",
+                    "question": "Justify which of species R and S is more closely related to species Q, using both the DNA and the amino acid sequence data.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student compares a 100-base section of the same gene in species Q, R and S, and the amino acid sequence of a 30-amino-acid region of the protein the gene codes for. Compared with species Q, species R differs at 4 of the 100 bases and at 1 of the 30 amino acids. Species S differs at 11 of the 100 bases and at 3 of the 30 amino acids.",
@@ -13116,7 +13116,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-11-n0",
-                    "question": "OUTLINE how biogeography provides evidence for the theory of evolution by natural selection.",
+                    "question": "Outline how biogeography provides evidence for the theory of evolution by natural selection.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student notes that the mammals on a remote island are closely related to those on the nearest mainland, but not to mammals on distant continents with similar climates.",
@@ -13171,7 +13171,7 @@
                   },
                   {
                     "id": "prompt-bio-11-evolution-and-ecosystems-2-11-n0-n1",
-                    "question": "ASSESS the relative strength of comparative anatomy and biochemistry as evidence for the theory of evolution by natural selection.",
+                    "question": "Assess the relative strength of comparative anatomy and biochemistry as evidence for the theory of evolution by natural selection.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A class is given two kinds of evidence to compare. Observation 1 is that the forelimbs of a whale, a bat and a human contain the same arrangement of bones, although they are used for swimming, flight and grasping. Observation 2 is that a protein involved in cellular respiration has similar amino acid sequences in a wide range of species, with differences that increase as species are less closely related.",
@@ -15715,7 +15715,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-1-n0",
-                    "question": "EXTRACT one quantitative value and one qualitative observation for Student C from the sources, then state the increase in Student C's heart rate.",
+                    "question": "Extract one quantitative value and one qualitative observation for Student C from the sources, then state the increase in Student C's heart rate.",
                     "verb": "EXTRACT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student investigating heart rate after exercise has a results table and the class notes. The table gives resting and post-exercise heart rates in beats per minute: Student A 68 and 112; Student B 74 and 121; Student C 62 and 105; Student D 79 and 130. The notes state that Student C 'felt breathless' after two minutes of stepping, and that no other student reported this.",
@@ -15770,7 +15770,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-1-n0-n1",
-                    "question": "JUSTIFY which two sources the student should select as the main evidence for whether exercise intensity affects the rate of heart rate recovery, and explain how the other three sources should be used.",
+                    "question": "Justify which two sources the student should select as the main evidence for whether exercise intensity affects the rate of heart rate recovery, and explain how the other three sources should be used.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is investigating whether exercise intensity affects how quickly heart rate returns to resting level. Five sources are available: (1) the student's own table of timed heart rate measurements after light and vigorous exercise, (2) a graph from a secondary source showing heart rate recovery for 30 adults, (3) a flow chart of the measurement procedure, (4) an online forum post saying 'my heart rate came down really fast after the hard run', and (5) a video of a teacher demonstrating how to count a pulse accurately.",
@@ -15837,7 +15837,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-3-n0",
-                    "question": "DEMONSTRATE how the data could be organised in a table, by writing the column headings with units and completing the row for 500 lux.",
+                    "question": "Demonstrate how the data could be organised in a table, by writing the column headings with units and completing the row for 500 lux.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student grows bean seedlings for 14 days under four light intensities (0, 500, 1000 and 2000 lux), with two seedlings at each intensity. The final heights in centimetres are: 0 lux, 3.1 cm and 2.8 cm; 500 lux, 7.5 cm and 8.1 cm; 1000 lux, 11.2 cm and 10.6 cm; 2000 lux, 12.9 cm and 13.5 cm.",
@@ -15892,7 +15892,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-3-n0-n1",
-                    "question": "CONSTRUCT a dichotomous key that separates specimens A, B, C and D, using no more than three pairs of contrasting statements (couplets), with each couplet numbered and leading to a clear outcome.",
+                    "question": "Construct a dichotomous key that separates specimens A, B, C and D, using no more than three pairs of contrasting statements (couplets), with each couplet numbered and leading to a clear outcome.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A field class collects four unlabelled leaf specimens, A, B, C and D, from one plant group in a school garden. Specimen A is a simple leaf with alternate arrangement on the stem and a smooth leaf margin. Specimen B is a simple leaf with opposite arrangement and a smooth leaf margin. Specimen C is a compound leaf, divided into leaflets. Specimen D is a simple leaf with alternate arrangement and a serrated leaf margin.",
@@ -15954,7 +15954,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-4-n0",
-                    "question": "OUTLINE the information the student must record from this journal article to write its APA-style reference, and state how the article is cited in the text.",
+                    "question": "Outline the information the student must record from this journal article to write its APA-style reference, and state how the article is cited in the text.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student uses a fictional journal article, 'Soil moisture and root growth in bean seedlings', written by T. Nguyen and R. Patel, published in 2021 in the fictional Journal of Seedling Studies, volume 12, issue 3, pages 145 to 152.",
@@ -16010,7 +16010,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-4-n0-n1",
-                    "question": "DISCUSS why the student must extract data and information accurately and acknowledge each source using an accepted referencing style, and set out the correction needed for each source in the report.",
+                    "question": "Discuss why the student must extract data and information accurately and acknowledge each source using an accepted referencing style, and set out the correction needed for each source in the report.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's report on heart rate uses four sources: a table of data copied from a classmate's notebook with no name given; a graph copied from a website with no author or date; two sentences paraphrased from a textbook with no reference; and heart rate measurements the student recorded personally. The report has no reference list.",
@@ -16072,7 +16072,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-5-n0",
-                    "question": "DESCRIBE the Gunditjmara aquaculture system at Budj Bim, including the features used to hold and harvest eels.",
+                    "question": "Describe the Gunditjmara aquaculture system at Budj Bim, including the features used to hold and harvest eels.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 12 class is studying how Cultural Knowledges inform scientific understanding of eel populations in south-western Victoria. The teacher gives students a short case study on the Gunditjmara aquaculture system at Budj Bim, near Lake Condah, as a starting point.",
@@ -16128,7 +16128,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-4-5-n0-n1",
-                    "question": "EXAMINE how Cultural Knowledges and observations of the Gunditjmara people, such as their knowledge of eel habitat at Budj Bim, can contribute to the development of scientific knowledge about eel populations.",
+                    "question": "Examine how Cultural Knowledges and observations of the Gunditjmara people, such as their knowledge of eel habitat at Budj Bim, can contribute to the development of scientific knowledge about eel populations.",
                     "verb": "EXAMINE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 12 class is designing a monitoring study of short-finned eels (Anguilla australis) in a south-western Victorian waterway. Students have a summary of Gunditjmara knowledge of eel habitat and harvesting at Budj Bim, and must decide how that knowledge could inform their investigation, in consultation with Traditional Owners.",
@@ -16196,7 +16196,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-1-n0",
-                    "question": "DESCRIBE the qualitative and quantitative relationship between light intensity and the volume of oxygen produced over the range 0 to 4000 lux.",
+                    "question": "Describe the qualitative and quantitative relationship between light intensity and the volume of oxygen produced over the range 0 to 4000 lux.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student measures the volume of oxygen produced by a sprig of pondweed (Elodea) in 10 minutes at five light intensities, with temperature kept constant. Light intensity and oxygen produced: 0 lux, 0.0 mL; 500 lux, 1.2 mL; 1000 lux, 2.3 mL; 2000 lux, 3.8 mL; 4000 lux, 4.1 mL.",
@@ -16251,7 +16251,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-1-n0-n1",
-                    "question": "ANALYSE the relationship between the two variables, time and cell count, identifying the type of relationship, quantifying the change each hour, and explaining why growth would not continue at this rate indefinitely in a sealed flask.",
+                    "question": "Analyse the relationship between the two variables, time and cell count, identifying the type of relationship, quantifying the change each hour, and explaining why growth would not continue at this rate indefinitely in a sealed flask.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student inoculates a sealed flask containing a sugar solution with yeast and counts the cells in a sample every hour at a constant temperature. Time and cell count (millions of cells per mL): 0 hours, 1.0; 1 hour, 2.0; 2 hours, 4.1; 3 hours, 8.0; 4 hours, 16.2.",
@@ -16312,7 +16312,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-2-n0",
-                    "question": "EXPLAIN the overall pattern in germination over the 10 days, and explain one possible reason for the inconsistent value on day 6.",
+                    "question": "Explain the overall pattern in germination over the 10 days, and explain one possible reason for the inconsistent value on day 6.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student counts the seeds that germinate on damp paper in dishes kept at 20 °C. Every two days the student records the percentage of germinated seeds in three dishes from one seed packet, and a mean is calculated. Day 2: 4, 6 and 5 per cent (mean 5.0). Day 4: 22, 25 and 24 per cent (mean 23.7). Day 6: 61, 58 and 15 per cent (mean 44.7). Day 8: 83, 80 and 86 per cent (mean 83.0). Day 10: 85, 84 and 86 per cent (mean 85.0).",
@@ -16367,7 +16367,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-2-n0-n1",
-                    "question": "DISTINGUISH between an inconsistency caused by experimental error and one caused by biological variation, using the day 6 results and the student's notes.",
+                    "question": "Distinguish between an inconsistency caused by experimental error and one caused by biological variation, using the day 6 results and the student's notes.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The day 6 results from the germination investigation are 61, 58 and 15 per cent for three dishes that used seeds from the same packet and were watered in the same way. The student recounted dish 3 and again found 15 per cent. The student's notes say dish 3 sat near a window, while the other dishes were on a shelf.",
@@ -16433,7 +16433,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-4-n0",
-                    "question": "DEFINE accuracy and precision, and give an example from the scenario of data that are precise but not accurate.",
+                    "question": "Define accuracy and precision, and give an example from the scenario of data that are precise but not accurate.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student uses an uncalibrated electronic balance to weigh a reference mass that is known to be 5.00 g. Five readings are 5.02 g, 5.01 g, 5.02 g, 5.01 g and 5.02 g.",
@@ -16488,7 +16488,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-4-n0-n1",
-                    "question": "ASSESS the validity and reliability of this investigation, and suggest one change that would improve the validity of the results and one that would improve their reliability.",
+                    "question": "Assess the validity and reliability of this investigation, and suggest one change that would improve the validity of the results and one that would improve their reliability.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student tests whether a fertiliser increases the height of bean plants. Ten plants are grown with fertiliser on a sunny windowsill, and ten plants without fertiliser are grown in a shaded corner of the room. Each plant is measured with a plastic ruler, marked to the nearest millimetre, at the same time each day for 14 days.",
@@ -16754,7 +16754,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-6-n0",
-                    "question": "OUTLINE two limitations of the student's method that reduce the reliability of these results.",
+                    "question": "Outline two limitations of the student's method that reduce the reliability of these results.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student measured the volume of oxygen gas produced in 60 seconds when catalase from potato tissue broke down hydrogen peroxide at four temperatures. Each temperature was tested in a single trial, and the volume was read by eye from a gas syringe. The volumes were 8 mL at 10 °C, 15 mL at 20 °C, 22 mL at 30 °C and 9 mL at 50 °C.",
@@ -16807,7 +16807,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-5-6-n0-n1",
-                    "question": "RECOMMEND two improvements to the method and one further investigation that would test the effect of temperature more thoroughly. Refer to the data in each recommendation.",
+                    "question": "Recommend two improvements to the method and one further investigation that would test the effect of temperature more thoroughly. Refer to the data in each recommendation.",
                     "verb": "RECOMMEND",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student measured the volume of oxygen gas produced in 60 seconds when catalase from potato tissue broke down hydrogen peroxide at four temperatures. Each temperature was tested in a single trial, and the volume was read by eye from a gas syringe. The volumes were 8 mL at 10 °C, 15 mL at 20 °C, 22 mL at 30 °C and 9 mL at 50 °C.",
@@ -16933,7 +16933,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-1-n0",
-                    "question": "EXPLAIN how natural selection could account for the rise in the proportion of resistant bacteria on the ward.",
+                    "question": "Explain how natural selection could account for the rise in the proportion of resistant bacteria on the ward.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A hospital ward uses one antibiotic, drug X, to treat infections caused by a particular bacterium. Within two years of its routine use, the proportion of the bacterial isolates on the ward that are resistant to drug X has risen from 2% to 40%.",
@@ -16986,7 +16986,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-1-n0-n1",
-                    "question": "APPLY the principles of natural selection to design a management strategy that would slow the further spread of insecticide resistance in this beetle population.",
+                    "question": "Apply the principles of natural selection to design a management strategy that would slow the further spread of insecticide resistance in this beetle population.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A farmer has used the same insecticide on a beetle pest of a vegetable crop every season for six seasons. Monitoring now shows that most beetles in the field survive a standard dose, and the surviving beetles are reproducing successfully on the farm.",
@@ -17045,7 +17045,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-2-n0-n1",
-                    "question": "DISCUSS the reliability of this model as a prediction of the population after 24 hours, including the cause-and-effect factors that would limit growth.",
+                    "question": "Discuss the reliability of this model as a prediction of the population after 24 hours, including the cause-and-effect factors that would limit growth.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A laboratory culture of a bacterium starts with 500 cells in a nutrient broth at a constant 37 °C and divides every 30 minutes under these conditions. A student uses the model N = N0 × 2^(t/g), where N0 is the starting number of cells, t is the time elapsed in minutes and g is the generation time in minutes.",
@@ -17105,7 +17105,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-3-n0",
-                    "question": "OUTLINE what the second trial suggests about the original conclusion, and identify one variable that the original design did not control.",
+                    "question": "Outline what the second trial suggests about the original conclusion, and identify one variable that the original design did not control.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student tested whether a commercial plant food increases the growth of bean seedlings. In an initial trial, ten seedlings were given the plant food and ten were given plain water. After 14 days, the mean height was 14.2 cm for the plant-food group and 10.8 cm for the water group. The plant-food seedlings were in a tray on a sunny windowsill, and the water seedlings were in a tray in a shadier position. In a second trial, ten seedlings in the shadier position were given the plant food, and after 14 days their mean height was 11.1 cm.",
@@ -17158,7 +17158,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-3-n0-n1",
-                    "question": "CONSTRUCT a revised method that would test whether the plant food affects seedling growth, using the new evidence to modify the original design.",
+                    "question": "Construct a revised method that would test whether the plant food affects seedling growth, using the new evidence to modify the original design.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student tested whether a commercial plant food increases the growth of bean seedlings. In an initial trial, ten seedlings were given the plant food and ten were given plain water. After 14 days, the mean height was 14.2 cm for the plant-food group and 10.8 cm for the water group. The plant-food seedlings were in a tray on a sunny windowsill, and the water seedlings were in a tray in a shadier position. In a second trial, ten seedlings in the shadier position were given the plant food, and after 14 days their mean height was 11.1 cm.",
@@ -17218,7 +17218,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-4-n0",
-                    "question": "EXPLAIN why this finding is contestable, and why it can still be tested by further inquiry.",
+                    "question": "Explain why this finding is contestable, and why it can still be tested by further inquiry.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A research group reports that daily doses of a gut bacterium, designated strain X, improve the performance of mice in a maze test. The original experiment used twelve mice, all from one supplier, and the person scoring maze performance knew which mice had received the bacterium. The group has posted the result as a preprint and invited other laboratories to test it.",
@@ -17271,7 +17271,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-6-4-n0-n1",
-                    "question": "ASSESS whether a later study that fails to replicate the original result shows that the original science was flawed.",
+                    "question": "Assess whether a later study that fails to replicate the original result shows that the original science was flawed.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A research group reports that daily doses of a gut bacterium, designated strain X, improve the performance of mice in a maze test. The original experiment used twelve mice, all from one supplier, and the person scoring maze performance knew which mice had received the bacterium. The group has posted the result as a preprint and invited other laboratories to test it. A later study with sixty mice from a different supplier, in another laboratory, used blinded scoring and found no improvement in maze performance.",
@@ -17337,7 +17337,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-1-n0",
-                    "question": "DESCRIBE the role of peer review in evaluating a manuscript like this one before it is published.",
+                    "question": "Describe the role of peer review in evaluating a manuscript like this one before it is published.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A journal receives a manuscript reporting that a new fertiliser increases wheat yield by 20%, based on a field trial at a single site over one growing season.",
@@ -17389,7 +17389,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-1-n0-n1",
-                    "question": "CONSTRUCT an evidence-based argument evaluating the club's conclusion, and recognise the role that peer review would play in testing it.",
+                    "question": "Construct an evidence-based argument evaluating the club's conclusion, and recognise the role that peer review would play in testing it.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A school science club claims that playing classical music to dairy cows increases milk yield. Its evidence is a comparison of eight cows that heard music with eight that did not, over four weeks, in which the music group produced 12% more milk on average. The cows were not randomly allocated to the groups, and the report has not been peer reviewed.",
@@ -17449,7 +17449,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-2-n0",
-                    "question": "OUTLINE two advantages of showing the percentage inhibition of fungal growth as a labelled bar graph, rather than a long written paragraph, for the Year 9 class.",
+                    "question": "Outline two advantages of showing the percentage inhibition of fungal growth as a labelled bar graph, rather than a long written paragraph, for the Year 9 class.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 12 student has found that a soil bacterium reduces the growth of a fungal pathogen on agar plates. The student must present the result to a class of Year 9 students and to a panel of scientists at a conference.",
@@ -17502,7 +17502,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-2-n0-n1",
-                    "question": "JUSTIFY the choice of oral and written media, and the language, that the student should use for each audience to present this argument with supporting evidence.",
+                    "question": "Justify the choice of oral and written media, and the language, that the student should use for each audience to present this argument with supporting evidence.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student has grown the fungal pathogen on agar plates with and without the soil bacterium and found a mean inhibition of growth of 35% after 5 days, from a single set of plates. The student must present the argument that the bacterium could be used as a biocontrol agent in two ways: a 5-minute oral presentation to the school science faculty, and a one-page written summary for a community newsletter read by local growers.",
@@ -17561,7 +17561,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-3-n0",
-                    "question": "OUTLINE the conventions for writing a species name, then correct the names in this sentence: 'Samples from the lake contained staphylococcus aureus and E. Coli.'",
+                    "question": "Outline the conventions for writing a species name, then correct the names in this sentence: 'Samples from the lake contained staphylococcus aureus and E. Coli.'",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student has written a sentence about samples from a lake for a practical report.",
@@ -17614,7 +17614,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-3-n0-n1",
-                    "question": "APPLY the conventions of scientific notation, SI units and nomenclature to rewrite this extract from a practical report in correct scientific form: 'The E.coli cells measured 0.0000045 metres long, grown at 37 degrees C for 2 hours in 30 mls of broth.'",
+                    "question": "Apply the conventions of scientific notation, SI units and nomenclature to rewrite this extract from a practical report in correct scientific form: 'The E.coli cells measured 0.0000045 metres long, grown at 37 degrees C for 2 hours in 30 mls of broth.'",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's practical report contains this sentence about a bacterial culture, which must be corrected before submission.",
@@ -17674,7 +17674,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-4-n0",
-                    "question": "DESCRIBE how the language and terminology used to explain a bacterial infection would differ between a Year 7 class and a scientific journal article.",
+                    "question": "Describe how the language and terminology used to explain a bacterial infection would differ between a Year 7 class and a scientific journal article.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A teacher and a researcher each need to explain the same bacterial infection, one to a Year 7 class and one in a journal article.",
@@ -17727,7 +17727,7 @@
                   },
                   {
                     "id": "prompt-bio-12-year-12-working-scientifically-7-4-n0-n1",
-                    "question": "DISCUSS how a scientist could use evidence and correct terminology to address the community's concerns about this bloom, while keeping the explanation accurate.",
+                    "question": "Discuss how a scientist could use evidence and correct terminology to address the community's concerns about this bloom, while keeping the explanation accurate.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A council asks a scientist to write a short statement for residents who swim in a lake where a bloom of cyanobacteria (blue-green algae) has appeared. Residents are worried about whether the water is safe, and some have heard that the bloom is 'toxic algae' without knowing what this means. The council's tests show toxin concentrations below the guideline value at two sites and above it at one site near the inflow.",
@@ -30090,7 +30090,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-3-4-n0",
-                    "question": "DESCRIBE TWO environmental management or quarantine methods that land managers could use to limit the spread of the rust in the park.",
+                    "question": "Describe TWO environmental management or quarantine methods that land managers could use to limit the spread of the rust in the park.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A fungal rust has been found on young shoots and leaves of a native rainforest tree in a coastal national park in northern New South Wales. The rust spreads by airborne spores, and it has been confirmed on trees about 500 metres from the first infected area, close to a neighbouring nature reserve.",
@@ -30144,7 +30144,7 @@
                   },
                   {
                     "id": "prompt-bio-12-biodiversity-3-4-n0-n1",
-                    "question": "EVALUATE the effectiveness of the three environmental management and quarantine methods used to control and prevent the spread of the rust, using examples from the scenario.",
+                    "question": "Evaluate the effectiveness of the three environmental management and quarantine methods used to control and prevent the spread of the rust, using examples from the scenario.",
                     "verb": "EVALUATE",
                     "totalMarks": 8,
                     "scenario": "Hypothetical: A fungal rust is found on a native rainforest tree in a coastal national park. Land managers use three methods: they close the walking tracks and restrict the movement of plant material out of the park, they remove and bag infected shoots within 50 metres of each confirmed infection, and they apply a fungicide to nearby trees. Within twelve months, no new infections are found inside the closed zone, but the rust is detected in a neighbouring reserve where none of these methods were applied.",
@@ -30261,7 +30261,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-3-5-n0",
-                    "question": "OUTLINE one physical, one chemical and one biological strategy that could be used to control this invasive species.",
+                    "question": "Outline one physical, one chemical and one biological strategy that could be used to control this invasive species.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A fast-growing woody shrub has spread through about 40 hectares of grassy woodland in south-eastern Australia since it was first recorded beside a farm dam. Its dense thickets shade out native grasses and herbs, and land managers have decided to control it.",
@@ -30316,7 +30316,7 @@
                   },
                   {
                     "id": "prompt-bio-12-biodiversity-3-5-n0-n1",
-                    "question": "DISCUSS the success of the physical, chemical and biological strategies used against this invasive species, using the data in the scenario.",
+                    "question": "Discuss the success of the physical, chemical and biological strategies used against this invasive species, using the data in the scenario.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Over five years, managers treated 40 hectares of woodland infested with the shrub in three separate blocks. In a 10-hectare block, shrubs were removed by hand and cut. In a 15-hectare block, a registered herbicide was sprayed. In the remaining 15 hectares, a host-specific insect was released. Shrub cover fell by 90 per cent in the herbicide block, by 60 per cent in the removal block and by 20 per cent in the biological control block. Seedlings have since re-established in the removal block, and the insect population has been monitored for only two years.",
@@ -30376,7 +30376,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-3-6-n0",
-                    "question": "EXPLAIN how a marine reserve can help maintain the biodiversity of the reef ecosystem described in the scenario.",
+                    "question": "Explain how a marine reserve can help maintain the biodiversity of the reef ecosystem described in the scenario.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A marine reserve was declared 12 years ago around a rocky reef on the south-eastern coast of Australia. Fishing is prohibited inside the reserve and allowed in the adjoining area. The reef supports many species of fish and invertebrates, along with kelp, which provides habitat for other species.",
@@ -30430,7 +30430,7 @@
                   },
                   {
                     "id": "prompt-bio-12-biodiversity-3-6-n0-n1",
-                    "question": "ASSESS the role of the marine reserve in maintaining biodiversity, using the survey data in the scenario.",
+                    "question": "Assess the role of the marine reserve in maintaining biodiversity, using the survey data in the scenario.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A state agency compares a reef inside a 10-year-old marine reserve, covering 3 square kilometres, with an adjacent unprotected reef. Divers survey five 50-metre transects on each reef during a single summer. Inside the reserve, there is an average of 18 large predatory fish per transect, compared with 4 per transect outside. Kelp covers an average of 45 per cent of the reef inside the reserve and 15 per cent outside. The two reefs differ in depth, and no survey was made before the reserve was declared.",
@@ -30490,7 +30490,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-3-7-n0",
-                    "question": "OUTLINE one benefit and one limitation of reintroducing this marsupial to the fenced woodland.",
+                    "question": "Outline one benefit and one limitation of reintroducing this marsupial to the fenced woodland.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A small ground-dwelling marsupial has been extinct in this area of grassy woodland in central-western New South Wales for about 90 years. A captive-bred population from a zoo is proposed for release into a 500-hectare predator-proof fenced area of the woodland.",
@@ -30543,7 +30543,7 @@
                   },
                   {
                     "id": "prompt-bio-12-biodiversity-3-7-n0-n1",
-                    "question": "ANALYSE the benefits, limitations and ethical issues of this reintroduction, using the details in the scenario.",
+                    "question": "Analyse the benefits, limitations and ethical issues of this reintroduction, using the details in the scenario.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A conservation group proposes to reintroduce a small ground-dwelling marsupial, extinct in its former range for about 90 years, into a 500-hectare predator-proof fenced area of grassy woodland on Wiradjuri Country in central-western New South Wales. The founders would be 12 captive-bred animals from three zoo colonies, which have been kept in captivity for several generations. Wiradjuri Traditional Owners have asked to be involved in planning the release, and the group has not yet decided how the released animals will be monitored.",
@@ -30603,7 +30603,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-3-8-n0",
-                    "question": "DESCRIBE a testable hypothesis for this program and ONE method the investigation could use to measure the genetic diversity of the threatened population.",
+                    "question": "Describe a testable hypothesis for this program and ONE method the investigation could use to measure the genetic diversity of the threatened population.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A threatened shrub survives in four small populations on one hillside in the Southern Tablelands of New South Wales. A conservation program plans to plant seedlings grown from seed collected at a larger population 40 kilometres away, to increase the genetic diversity of the smallest population.",
@@ -30657,7 +30657,7 @@
                   },
                   {
                     "id": "prompt-bio-12-biodiversity-3-8-n0-n1",
-                    "question": "EVALUATE the success of the conservation program in improving the genetic diversity of this population, using the data in the scenario.",
+                    "question": "Evaluate the success of the conservation program in improving the genetic diversity of this population, using the data in the scenario.",
                     "verb": "EVALUATE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Researchers sampled a threatened shrub population of 60 adults before a conservation program began. They genotyped 30 plants at five microsatellite loci and recorded a mean of 2.2 alleles per locus and a mean observed heterozygosity of 0.18. Two years after 20 seedlings grown from seed collected 40 kilometres away were planted, they genotyped 45 plants from the population at the same five loci, recording a mean of 3.1 alleles per locus and a mean observed heterozygosity of 0.31. The adult population now numbers 95. No unmanaged comparison population was sampled over the same period.",
@@ -30774,7 +30774,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-3-9-n0",
-                    "question": "CLASSIFY each of the three selection pressures in the scenario as human-induced or natural, and give a reason for each.",
+                    "question": "Classify each of the three selection pressures in the scenario as human-induced or natural, and give a reason for each.",
                     "verb": "CLASSIFY",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A river red gum floodplain woodland is affected by several selection pressures. A weir built upstream now reduces how often the floodplain floods, a multi-year drought has lowered the water table, and a feral cat population established after cats were introduced to Australia now preys on small native animals.",
@@ -30827,7 +30827,7 @@
                   },
                   {
                     "id": "prompt-bio-12-biodiversity-3-9-n0-n1",
-                    "question": "EXTRAPOLATE the trends in this scenario to predict the likely future impacts on the biodiversity of the floodplain woodland over the next 30 years.",
+                    "question": "Extrapolate the trends in this scenario to predict the likely future impacts on the biodiversity of the floodplain woodland over the next 30 years.",
                     "verb": "EXTRAPOLATE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Managers have monitored a river red gum floodplain woodland for 20 years. In the first decade the floodplain flooded in 8 years out of every 10, and in the second decade, after a weir was built upstream, in 3 years out of every 10. Frog species recorded in the woodland fell from 9 to 5 over the same period, and cover of an introduced grass rose from 10 to 35 per cent. Average annual rainfall fell by about 8 per cent between the two decades, and climate projections used by managers suggest hotter, drier conditions over the next 30 years.",

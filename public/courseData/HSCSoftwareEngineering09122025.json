@@ -7365,6 +7365,72 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-28",
+                    "question": "Write the Python program that does the following.\nInputs\n– the ten (10) letter alphabet string\n– the correct sum of offsets.\nDetermines if the sum of offsets received is correct for the alphabet string received.\nDisplays \"SUCCESS\" if the calculated sum of offsets is correct, otherwise displays \"FAILED\".\nFor example:\n\"FBCDEAGHIJ\", \"3\"\nwould print \"FAILED\" as the only characters in their incorrect positions are F (−5) and A (+5) which results in a value of 0, not 3.\n\"FBCDEAGHIJ\", \"0\"\nwould print \"SUCCESS\".",
+                    "totalMarks": 5,
+                    "verb": "CONSTRUCT",
+                    "linkedOutcomes": [
+                      "SE-12-03",
+                      "SE-12-02",
+                      "SE-12-04",
+                      "SE-12-05"
+                    ],
+                    "markerNotes": [
+                      "Full marks need all five requirements: read the alphabet string and the sum, recalculate the sum of offsets letter by letter, compare the two values, and print SUCCESS or FAILED.",
+                      "The sample subtracts each letter’s alphabet position from its loop index, both counted from 0, so the sign of each offset is kept. The EAC example then sums to −3, as the stem says.",
+                      "Students often count letter positions from 1 (A = 1) against a 0-based loop index, which moves every offset by one place. Check any program against the worked examples."
+                    ],
+                    "commonStudentErrors": [
+                      "Using abs() on each offset. The sign matters: the EAC example sums to −3, not 5.",
+                      "Comparing the received sum with a fixed number or with the input itself, without recalculating the offsets from the string.",
+                      "Using 1-based letter positions against a 0-based index, which shifts every offset by one."
+                    ],
+                    "keywords": [
+                      "alphabet",
+                      "offset",
+                      "index",
+                      "input",
+                      "FAILED"
+                    ],
+                    "markingCriteria": "5 marks: Provides a Python program that correctly addresses all of the following requirements: – Inputs ◊ the alphabet string ◊ the correct sum of offsets; – Recalculates the sum of offsets; – Compares the two values; – Outputs the correct message\n4 marks: Provides a substantially correct Python program that addresses most of the requirements including calculating the offset\n3 marks: Provides a relevant Python program that correctly addresses some of the requirements\n2 marks: Provides a Python program that achieves at least ONE of the requirements\n1 mark: Shows some understanding of the problem",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-28-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "```\ndef main():\n    print (\"Enter your encoded alphabet\")\n    enc_alphabet = input()\n    print (\"Enter the offset\")\n    offset = input()\n    password_Encoder(enc_alphabet, int(offset))\n\ndef password_Encoder(input_alphabet, total):\n    alphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n    checked_Total = 0\n\n    for index in range(10):\n        letter = input_alphabet[index]\n        alpha_index = alphabet.index(letter)\n        checked_Total = checked_Total + (index - alpha_index)\n\n\n    if (checked_Total == total):\n        print (\"SUCCESS\")\n    else:\n        print (\"FAILED\")\n\nif __name__ == \"__main__\":\n    main()\n```",
+                        "feedback": "Meets the 5-mark row: it reads the alphabet and the sum, recalculates the offsets letter by letter, compares the two values and prints SUCCESS or FAILED.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-28-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "```\ndef main():\n    alphabet = input(\"Enter the ten letter alphabet string: \")\n    received = int(input(\"Enter the sum of offsets: \"))\n    if received == 0:\n        print(\"SUCCESS\")\n    else:\n        print(\"FAILED\")\n\nmain()\n```",
+                        "feedback": "Meets the 3-mark row: it reads both inputs and prints SUCCESS or FAILED, but it compares the received sum with 0 and never recalculates the offsets, and the alphabet string is read but not used. Calculating each letter’s offset would lift it to 4.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-28-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```\nalphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\nfor position in range(26):\n    print(position + 1, alphabet[position])\n```",
+                        "feedback": "Meets the 1-mark row: it shows the letter positions, but it reads no input, calculates no offset and prints no SUCCESS or FAILED message. Reading the string and the sum would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A Python program is to be written to confirm that data is transmitted correctly. At the start of the transmission, ten (10) letters of the alphabet are sent as a string. The sum of offsets is calculated and sent to the receiving computer as a check.\nThe sum of offsets is calculated by determining how far away each letter is from its correct position in the alphabet. For example, if the inputted string starts with EAC then\n• E would be given −4 (E appears 4 letters before its correct position in the alphabet)\n• A would be given 1 (A appears 1 letter after its correct position in the alphabet)\n• C would be given 0 as it is in the right place.\nBecause −4 + 1 + 0 = −3, the sum of offsets for these three letters would be −3.\nThe correct position of letters in the alphabet are shown.\nStimulus: Two tables of letter positions. The first table has the numbers 1 to 13 across the top row with the letters A to M beneath them, in order. The second table has the numbers 14 to 26 across the top row with the letters N to Z beneath them, in order.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28",
+                    "scenarioImage": {
+                      "id": "prompt-se-hsc-2026-28",
+                      "alt": "Two tables pairing the positions 1 to 26 with the letters A to Z of the alphabet.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-2026-alphabet-positions.png"
+                    }
                   }
                 ]
               },
@@ -7503,6 +7569,63 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-24",
+                    "question": "Discuss the use of cryptography in the development of software solutions when applying the ‘security by design’ approach.",
+                    "totalMarks": 4,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "SE-12-07",
+                      "SE-12-01"
+                    ],
+                    "markerNotes": [
+                      "Full marks discuss both sides: encryption and hashing protect data from the start, but over-reliance on encryption and the complexity it adds can create new vulnerabilities.",
+                      "A discussion needs at least one positive and one negative point tied to building the software. A list of cryptography features stays at 2 marks.",
+                      "Hashing passwords is the example NESA uses: the stored hash is of little use to someone who intercepts it."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing encryption algorithms without saying how they are used when the software is built.",
+                      "Treating encryption as the whole answer to security, with no mention of its limits or of the software infrastructure around it."
+                    ],
+                    "keywords": [
+                      "security by design",
+                      "Cryptography",
+                      "encryption",
+                      "correct key",
+                      "hash values",
+                      "system complexity"
+                    ],
+                    "markingCriteria": "4 marks: Discusses the use of cryptography in the development of software solutions when applying the ‘security by design’ approach\n3 marks: Outlines positive and/or negative ways that cryptography is used in the development of software solutions when applying the ‘security by design’ approach\n2 marks: Outlines features of cryptography; OR Outlines features of the ‘security by design’ approach\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-24-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Cryptography can be used as part of a ‘security by design’ approach by building protection into software solutions from the beginning of development rather than adding it later. It makes data unreadable without the correct key, reducing the risk of information being intercepted or accessed by unauthorised users. The generation of hash values for passwords ensures they are unusable if intercepted. However, an over-reliance on encryption to solve all security problems is a risk because encrypted data may be vulnerable if software infrastructure is weak. Cryptography can also lead to increased system complexity which can cause new security vulnerabilities.",
+                        "feedback": "Meets the 4-mark row: it discusses cryptography as part of security by design, weighing the protection of unreadable data and hashed passwords against over-reliance and added complexity.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-24-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Cryptography scrambles data so that it can only be read by someone who has the correct key.",
+                        "feedback": "Meets the 2-mark row by outlining a feature of cryptography. It does not apply this to building software or weigh up any risk, so adding a use in development and a limit would lift it to 3.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-24-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Passwords should be kept secret when software is being built.",
+                        "feedback": "Meets the 1-mark row by providing some relevant information about passwords. It does not describe cryptography or the approach, so naming encryption or hashing would lift it to 2.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24"
                   }
                 ]
               },
@@ -8057,6 +8180,64 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-22",
+                    "question": "Explain how organisations can use penetration testing to increase the security of their software applications against both known and unknown vulnerabilities.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "SE-12-06",
+                      "SE-12-05",
+                      "SE-12-09"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain the cycle that gives penetration testing its value: find a vulnerability, apply a patch, repeat the same test to confirm the fix, and use outside testers to find unknown weaknesses.",
+                      "The known-and-unknown part needs a reason: testers who did not build the software can find weaknesses the developers did not anticipate.",
+                      "Describing one test without the repeat, or without the benefit, stays at 2 marks."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining penetration testing without saying how it finds weaknesses in the application being built.",
+                      "Saying penetration testing protects against all attacks, which overstates what a test can show."
+                    ],
+                    "keywords": [
+                      "penetration test",
+                      "vulnerabilities",
+                      "software patches",
+                      "same techniques as hackers",
+                      "External penetration testers",
+                      "not previously known"
+                    ],
+                    "markingCriteria": "3 marks: Explains how organisations can use penetration testing to increase the security of their software applications and defend against both known and unknown vulnerabilities\n2 marks: Describes the benefit(s) of penetration testing\n1 mark: Outlines a feature of penetration testing",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-22-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Organisations can employ the same techniques as hackers to gain access to software applications to determine how secure their applications are. When vulnerabilities are found and software patches are applied, the same penetration test is repeated to determine if the software patch has worked. External penetration testers can be used to find vulnerabilities in the software applications that were not previously known.",
+                        "feedback": "Meets the 3-mark row: it explains the test-patch-retest cycle and how external testers find vulnerabilities not previously known.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-22-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Penetration testing finds weaknesses in an application before attackers do, so the developers can fix them.",
+                        "feedback": "Meets the 2-mark row by describing a benefit of penetration testing. It does not explain how the testers find the weaknesses or the repeat test, so adding either would lift it to 3.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-22-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Penetration testing involves simulated attacks on a system.",
+                        "feedback": "Meets the 1-mark row by outlining a feature of penetration testing. It does not say what the test is for, so naming a benefit would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22"
                   }
                 ]
               },
@@ -8663,6 +8844,66 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-20b",
+                    "question": "Describe the impact on guests if exception management is poorly implemented in the new application.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "SE-12-07",
+                      "SE-12-06",
+                      "SE-12-03",
+                      "SE-12-08"
+                    ],
+                    "markerNotes": [
+                      "Full marks describe the impact on guests: error messages that interrupt their use, instructions that are hard to follow, and in the worst case the application ending during their use.",
+                      "The impact has to fall on the guests at the resort. An answer about the code or the developers’ workload misses the question.",
+                      "A 2-mark answer outlines one issue, such as an unhandled error stopping the application, without saying how it affects the guest."
+                    ],
+                    "commonStudentErrors": [
+                      "Explaining what exception management is without saying what happens to guests when it is poorly done.",
+                      "Listing error types, such as a missing file or a division by zero, without linking them to the guest experience."
+                    ],
+                    "keywords": [
+                      "Exception management",
+                      "unexpected error conditions",
+                      "error messages",
+                      "unexpected termination",
+                      "graceful detection",
+                      "guests"
+                    ],
+                    "markingCriteria": "3 marks: Describes the impact on guests if exception management is poorly implemented in the new application\n2 marks: Outlines an issue associated with poor exception management implementation in the new application\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-20b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Exception management relates to the process of identifying and resolving unexpected error conditions in a system. It is important to reduce the stress on paying guests that might be caused by unexpected display of error messages that interrupt their normal use of the system, and which may include hard to follow instructions in order to proceed, or in the worst case, unexpected termination of the application they are using. The software should allow for a graceful detection and resolution of unexpected errors in a way which is hidden from guests, reduces frustration levels, and does not detract from their experience at the resort.",
+                        "feedback": "Meets the 3-mark row: it describes the impact on guests, error messages that interrupt their use and, in the worst case, the application ending, and says the software should hide the errors from them.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-20b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "If exceptions are not handled, the application could crash while a guest is choosing an activity, and the guest would lose the choice they had made.",
+                        "feedback": "Meets the 2-mark row by outlining an issue of poor exception management, a crash during the booking. It does not describe the impact in more depth, such as the stress and hard-to-follow messages, so adding that would lift it to 3.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-20b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Guests might see error messages when they use the application.",
+                        "feedback": "Meets the 1-mark row by giving some relevant information about error messages. It does not say what the messages do to the guest, so linking them to interrupted use would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A new application is to be developed which will allow paying guests at a resort to choose one activity from a list of available activities offered each day.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20(b)"
                   }
                 ]
               },
@@ -10231,6 +10472,63 @@
                       "Naming HTTP (port 80) or FTP instead of HTTPS.",
                       "Giving the port but not the protocol, or the protocol without its port."
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-21",
+                    "question": "Describe how TCP/IP works to reliably deliver a message.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "SE-12-03",
+                      "SE-12-04"
+                    ],
+                    "markerNotes": [
+                      "Full marks describe the sequence: TCP divides the message and checks that all packets arrive, IP sends each packet to its correct address, and TCP reassembles the message in order at the receiver.",
+                      "The sample says TCP breaks the message into IP packets. Strictly, TCP makes segments and IP wraps each one as a packet; an answer that says it this way is equally correct.",
+                      "A 2-mark answer outlines what TCP or IP does without showing how the two work together to deliver the message reliably."
+                    ],
+                    "commonStudentErrors": [
+                      "Swapping the jobs, such as saying IP checks that the whole message has arrived, which is TCP’s job.",
+                      "Leaving out reassembly at the receiver, so the answer does not explain how the message arrives in order."
+                    ],
+                    "keywords": [
+                      "TCP/IP",
+                      "protocols",
+                      "packets",
+                      "pathway",
+                      "reassembles them in order",
+                      "correct address"
+                    ],
+                    "markingCriteria": "3 marks: Describes how TCP/IP works to reliably deliver a message\n2 marks: Outlines how TCP or IP helps in the delivery of messages\n1 mark: Shows some understanding of web protocols",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-21-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "TCP/IP are both protocols associated with data transfer over the Internet. At the sender, TCP breaks the message into discrete IP packets, with each packet routed through a different pathway on the Internet before arriving at the receiver. At the receiving end TCP checks that all of the packets have arrived and reassembles them in order to recreate the full message. The job of IP is to ensure that each separate packet is sent to its correct address.",
+                        "feedback": "Meets the 3-mark row: it describes how TCP splits and checks the message while IP routes each packet, and how TCP reassembles it in order.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-21-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "TCP breaks the message into smaller pieces, and IP makes sure that each piece is sent to the correct address.",
+                        "feedback": "Meets the 2-mark row by outlining what TCP and IP each do. It does not say how the receiver checks and reassembles the pieces, so adding that step would lift it to 3.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-21-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "TCP/IP is a set of rules used for sending data over the internet.",
+                        "feedback": "Meets the 1-mark row by showing some understanding of protocols. It names no step in delivery, so naming the splitting of the message would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21"
                   }
                 ]
               },
@@ -10466,6 +10764,65 @@
                       "Naming two items that are the same thing, such as HTTPS and 'secure HTTP'.",
                       "Naming a general concept, such as passwords or firewalls, that does not secure data during transmission."
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-30a",
+                    "question": "Justify an appropriate method of confirming that IPaddress is for a valid receiver.",
+                    "totalMarks": 3,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "SE-12-04",
+                      "SE-12-07"
+                    ],
+                    "markerNotes": [
+                      "Full marks justify a method and its suitability: a database of authorised receivers that can be kept current by adding and removing receivers, which an array cannot do as easily.",
+                      "The list check is a sound method. A student who chooses it must still say why it suits this pseudocode, where the check runs before any data is sent.",
+                      "Checking the format of the IP address, or asking for a password, does not confirm that the address belongs to a valid receiver."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the program should “check the IP address” without naming what it is checked against.",
+                      "Checking only the format of the address (four numbers), which does not confirm the receiver is valid.",
+                      "Proposing a password from the sender, which confirms the sender, not the receiver."
+                    ],
+                    "keywords": [
+                      "IPaddress",
+                      "valid receivers",
+                      "authorised receivers",
+                      "database",
+                      "SQL commands",
+                      "array"
+                    ],
+                    "markingCriteria": "3 marks: Justifies an appropriate method of confirming that IPaddress is for a valid receiver\n2 marks: Describes ONE method of validation\n1 mark: Identifies a relevant method of validation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-30a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "One way of validating that the IPaddress entered by a sender is appropriate is by checking against a list of known or authorised receivers. This list could be held in an array, but it is more appropriate for the list of valid receivers to be held in a database that can be kept current with timely addition of new receivers, and removal of receivers that are obsolete. The connection between the python code and database can be done through the use of appropriate SQL commands.",
+                        "feedback": "Meets the 3-mark row: it justifies checking the address against a database of authorised receivers, kept current by adding and removing receivers.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-30a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The IP address is checked against a list of authorised receivers. The data is only sent if the address is on that list.",
+                        "feedback": "Meets the 2-mark row by describing one method of validation. It does not justify why the method suits this pseudocode, so saying why a current list is needed before sending would lift it to 3.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-30a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The IP address could be checked against a list of valid receivers.",
+                        "feedback": "Meets the 1-mark row by identifying a relevant method of validation. It does not say what happens with the result, so describing the check and its outcome would lift it to 2.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30(a)"
                   }
                 ]
               },
@@ -11235,6 +11592,62 @@
                       "Naming the W3C as a company or as the creator of the web, without describing its role in standards.",
                       "Describing the W3C's role as enforcing laws on web content or as hosting websites."
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-18",
+                    "question": "Explain the role of the World Wide Web Consortium (W3C) for web application development.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "SE-12-03",
+                      "SE-12-05"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain what W3C standards do for a web application: browsers interpret them the same way, so one application works across platforms, devices and borders.",
+                      "A 2-mark answer names what the W3C does, setting standards, without showing how that helps the application being developed.",
+                      "A 1-mark answer only says the W3C makes rules for the web."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing the W3C’s topics (accessibility, internationalisation, security) without explaining its role in web application development.",
+                      "Confusing the W3C with another body or with a browser company."
+                    ],
+                    "keywords": [
+                      "W3C",
+                      "interoperability",
+                      "web browsers",
+                      "W3C standards",
+                      "open innovation"
+                    ],
+                    "markingCriteria": "3 marks: Explains the role of W3C for web application development\n2 marks: Describes the role of W3C\n1 mark: Shows some understanding of the role of W3C",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-18-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "W3C allows interoperability through a consistent interpretation by web browsers. This means that the internet is open across political and geographical borders and can be equally accessed regardless of location. W3C standards guide the development of web software with security and open innovation in mind, making them important for an internet that is constantly evolving while still allowing for seamless communication regardless of platform or device being used.",
+                        "feedback": "Meets the 3-mark row: it explains that consistent browser interpretation gives interoperability, so the application reaches users regardless of location or device.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-18-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The W3C creates web standards, such as CSS and the Web Content Accessibility Guidelines, which browsers follow so that a website works the same way across different browsers and devices.",
+                        "feedback": "Meets the 2-mark row by describing the W3C’s role in creating standards that browsers follow. It does not explain why this helps a web application, so adding that consistent interpretation lets the application work on any device would lift it to 3.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-18-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The W3C is an organisation that makes rules for the web so that websites can be used by everyone.",
+                        "feedback": "Meets the 1-mark row by showing some understanding that the W3C makes web rules. It names no standard and no effect on applications, so naming one standard and its effect would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "18"
                   }
                 ]
               },
@@ -14080,6 +14493,72 @@
                       "updatedAt": 0,
                       "src": "courseData/images/se-2025-21.png"
                     }
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-25",
+                    "question": "Write the SQL query that produces the following output.",
+                    "totalMarks": 3,
+                    "verb": "CONSTRUCT",
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-08",
+                      "SE-12-03"
+                    ],
+                    "markerNotes": [
+                      "Full marks give a query that returns exactly the printed output: the Animal and Location columns, a count named TOTAL_NUM, and only the Elephant and Goat rows grouped by Animal and Location.",
+                      "The sample writes its text values in double quotes. In standard SQL double quotes name columns and single quotes hold text, so some databases reject the double-quoted form; accept either where the database takes it.",
+                      "A query that is right in structure but does not name the count TOTAL_NUM earns 2 marks."
+                    ],
+                    "commonStudentErrors": [
+                      "Using “and” where the query needs “or”, which returns no rows because no animal is both an Elephant and a Goat.",
+                      "Leaving out GROUP BY, so the count is not split by Animal and Location.",
+                      "Selecting all columns with SELECT *, which returns every row rather than the totals in the output."
+                    ],
+                    "keywords": [
+                      "SELECT",
+                      "FROM",
+                      "WHERE",
+                      "GROUP BY",
+                      "COUNT",
+                      "TOTAL_NUM"
+                    ],
+                    "markingCriteria": "3 marks: Provides an SQL query that produces the correct output\n2 marks: Provides a substantially correct SQL query that meets some of the requirements\n1 mark: Provides a partial SQL query that addresses some of the requirements",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-25-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "```\nSELECT Animal, Location, COUNT(Animal) as TOTAL_NUM\nFROM Zoo\nWHERE Animal = \"Elephant\" or Animal = \"Goat\"\nGROUP BY Animal, Location\n```",
+                        "feedback": "Meets the 3-mark row: the query selects the two animals, groups the count by Animal and Location, and names the count TOTAL_NUM, which gives the printed output.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "```\nSELECT Animal, Location, COUNT(Animal) FROM Zoo\nWHERE Animal = 'Elephant' OR Animal = 'Goat'\nGROUP BY Animal, Location\n```",
+                        "feedback": "Meets the 2-mark row: the filter and grouping are right, but the count column is not named TOTAL_NUM, so the output heading does not match. Adding AS TOTAL_NUM to the count would make it correct.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```\nSELECT Animal, Location FROM Zoo\nWHERE Animal = 'Elephant' OR Animal = 'Goat'\n```",
+                        "feedback": "Meets the 1-mark row: it selects the right animals and locations, but makes no count, so it lists each row rather than the totals. Adding COUNT and GROUP BY would lift it to 2.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "A zoo uses a database for its collection of over 30 different animals. It stores information on animal type and location on a map in a table called Zoo.\nRunning the following query will display the full contents of the database.\n```\nSELECT * FROM Zoo\n```\nStimulus: Table of the required output, with the column headings Animal, Location and TOTAL_NUM and four rows: Elephant, A3, 2; Elephant, A4, 2; Elephant, A5, 1; Goat, B7, 4.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25",
+                    "scenarioImage": {
+                      "id": "prompt-se-hsc-2026-25",
+                      "alt": "Table of the required output with columns Animal, Location and TOTAL_NUM and four rows: Elephant A3 2, Elephant A4 2, Elephant A5 1, Goat B7 4.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-2026-zoo-output.png"
+                    }
                   }
                 ]
               },
@@ -15577,6 +16056,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-27",
+                    "question": "Justify the use of the WAgile approach in delivering this web application.",
+                    "totalMarks": 3,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "SE-12-01",
+                      "SE-12-09"
+                    ],
+                    "markerNotes": [
+                      "Full marks justify WAgile for this project: its size needs the structure of waterfall, and the client’s changing needs and new features suit agile cycles.",
+                      "The justification has to tie each approach to a feature of this web application, such as the range of products or the orders and payments.",
+                      "A 2-mark answer describes what WAgile does without deciding why it suits this project."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing waterfall and agile separately without a conclusion about the hybrid.",
+                      "Recommending agile alone, which overlooks the need for clear, structured requirements on a large project."
+                    ],
+                    "keywords": [
+                      "WAgile",
+                      "waterfall",
+                      "agile",
+                      "clear requirements",
+                      "changing requirements",
+                      "new features"
+                    ],
+                    "markingCriteria": "3 marks: Justifies the use of the WAgile approach in delivering this web application\n2 marks: Describes some relevant features of the WAgile approach in delivering this web application\n1 mark: Shows some understanding of the WAgile approach",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-27-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Due to the size of the project, there would need to be clear requirements and development would need to be highly structured, usually relevant to the waterfall approach. However, due to the broad range of products and to allow the project to evolve to the changing requirements of the client, an agile approach is also appropriate as updates and new features can be included in a fraction of the time needed using waterfall only. Since this project needs features from both waterfall and agile, the WAgile approach would be the reasonable choice for developing this software.",
+                        "feedback": "Meets the 3-mark row: it justifies WAgile by linking the project’s size to waterfall and the changing requirements and new features to agile.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-27-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "WAgile combines the planned stages of waterfall with the flexible cycles of agile. The large, fixed parts of a project can be planned early, while new features and changes for the client can be added in short cycles.",
+                        "feedback": "Meets the 2-mark row by describing features of WAgile in this project. It does not conclude why the hybrid is the right choice for this client, so adding that judgement would lift it to 3.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-27-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "WAgile is a mix of two development approaches.",
+                        "feedback": "Meets the 1-mark row by showing some understanding of WAgile. It names no feature, so describing the waterfall and agile parts would lift it to 2.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "A global business that specialises in the timely delivery of a range of fresh produce requires an updated web application for capturing customer orders and collecting payments.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27"
                   }
                 ]
               },
@@ -16007,6 +16544,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-19",
+                    "question": "Describe measures that could have been taken throughout the project to reduce this client’s frustration.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "SE-12-01",
+                      "SE-12-09"
+                    ],
+                    "markerNotes": [
+                      "Full marks describe measures taken during the project, such as meetings and feedback on designs, and negotiation to define requirements before building. The outcome at the evaluation does not count as a measure.",
+                      "A measure must name the stage and the client’s part, for example reviewing a prototype or agreeing functionality requirements at the start.",
+                      "An answer that only says the team should have listened shows the need for communication and so earns 1 mark."
+                    ],
+                    "commonStudentErrors": [
+                      "Offering a measure that only happens after delivery, such as a client survey at the end, which cannot have reduced frustration during development.",
+                      "Giving a general rule such as “communicate better” with no measure, meeting or stage named."
+                    ],
+                    "keywords": [
+                      "involved and empowered",
+                      "functionality requirements",
+                      "performance expectations",
+                      "feedback",
+                      "proposed designs",
+                      "negotiation"
+                    ],
+                    "markingCriteria": "3 marks: Describes measures that could have been taken throughout the development of the project to reduce the client’s frustration\n2 marks: Identifies relevant measures that could have been taken throughout the development of the project to reduce the client’s frustration; OR Describes ONE measure that could have been taken throughout the development of the project to reduce the client’s frustration\n1 mark: Shows some understanding of the need for communication between client and developer",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-19-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Throughout the project, it is important that the client is involved and empowered. The generation of functionality requirements and performance expectations should be done with the client to ensure that the final product meets their expectations. Meetings with the client should be scheduled throughout the development process to allow them to offer their feedback on proposed designs, and allow for appropriate negotiation between client and developer to more clearly define the requirements and expectations.",
+                        "feedback": "Meets the 3-mark row: it describes measures across the project, meetings with the client on proposed designs and negotiation of requirements, and links them to the client’s complaint.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-19-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The team could have asked the client to review early designs, so the client’s ideas were included before the product was built.",
+                        "feedback": "Meets the 2-mark row by describing one measure, a review of early designs with the client. It does not say how the measure would have stopped the missing features, so adding a second measure or that link would lift it to 3.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-19-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The client should have been able to talk to the developers during the project.",
+                        "feedback": "Meets the 1-mark row by showing the need for communication between client and developer. It gives no measure the team could have taken, so naming a specific meeting or review would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "In an evaluation meeting at the end of a software development project, the client expresses frustration that the development team did not listen to their ideas and the end product is missing some important features the client requested.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "19"
                   }
                 ]
               },
@@ -16555,6 +17150,67 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-31a",
+                    "question": "Write the Python code to display 15 of the comments at random with no comment appearing more than 3 times.\nYou may use the Python function\n```\nrandom.randint(a, b)\n```\nto generate a random number between the values a and b inclusive.\nIf you decide to use this function, copy and paste the following line as the first line of your code to import the required library:\n```\nimport random\n```",
+                    "totalMarks": 4,
+                    "verb": "CONSTRUCT",
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-07",
+                      "SE-12-01",
+                      "SE-12-09"
+                    ],
+                    "markerNotes": [
+                      "Full marks need four parts: the counts initialised, a random comment chosen and accepted only when its count is under 3, the count incremented, and the comment displayed, 15 displays in all.",
+                      "The printed sample has an indentation slip: the print, count and index lines sit at the same level as the if, so the if has no body and the program raises an IndentationError. With those lines indented under the if, the logic works and shows at most three of each comment.",
+                      "A 2-mark answer displays random comments with no counts, so a comment can appear more than 3 times."
+                    ],
+                    "commonStudentErrors": [
+                      "Choosing a random comment and printing it with no count, so a comment can appear more than 3 times.",
+                      "Testing count <= 3 rather than count < 3, which allows a fourth appearance.",
+                      "Using random.randint(1, 6) on a six-item list, which gives an index error when the number is 6."
+                    ],
+                    "keywords": [
+                      "random",
+                      "randint",
+                      "comment_count",
+                      "comments_list",
+                      "while",
+                      "print"
+                    ],
+                    "markingCriteria": "4 marks: Provides a Python program that correctly addresses all of the following: – initialise counts; – choose a random number that has not been used 3 times; – increment the count; – display the appropriate comment(s)\n3 marks: Provides a substantially correct Python program that addresses most of the requirements, including choosing a random number that has not been used 3 times\n2 marks: Provides a Python program that addresses some of the requirements\n1 mark: Provides a Python program that addresses at least ONE requirement",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-31a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "```\nimport random\ncomments_list = [\"It is certain\",\"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\",\"Cannot predict now\",\"Concentrate and ask again\"]\ncomment_count = [0,0,0,0,0,0]\nindex = 0\nwhile index<15:\n    n = random.randint(0,5)\n    if comment_count[n] < 3:\n    print(comments_list[n])\n    comment_count[n] = comment_count[n] + 1\n    index = index + 1\n```",
+                        "feedback": "Meets the 4-mark row: it initialises counts, accepts a random comment only when its count is under 3, increments the count and displays the comment.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-31a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "```\nimport random\ncomments_list = [\"It is certain\", \"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\", \"Cannot predict now\", \"Concentrate and ask again\"]\nfor index in range(15):\n    n = random.randint(0, 5)\n    print(comments_list[n])\n```",
+                        "feedback": "Meets the 2-mark row: it chooses random comments and displays 15 of them, but it keeps no counts, so one comment can appear more than 3 times. Adding a count list and a check before printing would lift it to 3.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-31a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```\nimport random\ncomments_list = [\"It is certain\", \"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\", \"Cannot predict now\", \"Concentrate and ask again\"]\nprint(comments_list[random.randint(0, 5)])\n```",
+                        "feedback": "Meets the 1-mark row: it displays one random comment, which is one requirement, but it does not loop to 15 or track any counts. Adding the loop and the counts would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "To play a game called ‘Prediction’, a person asks a question and waits for a software-generated response, which will be one of the following comments:\n• It is certain\n• Without a doubt\n• Signs point to yes\n• Absolutely not!\n• Cannot predict now\n• Concentrate and ask again\nEach question will generate a single comment.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(a)"
                   }
                 ]
               },
@@ -16861,6 +17517,57 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-30b",
+                    "question": "Describe the purpose of the subroutine doProcess1 in lines 14 to 21 using the value \"Send money!\" for data and generating the value of data2.",
+                    "totalMarks": 2,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "SE-12-09",
+                      "SE-12-02"
+                    ],
+                    "markerNotes": [
+                      "Full marks state the purpose (the characters of data are put in reverse order) and show the result for “Send money!”, which is “!yenom dneS”.",
+                      "Trace the loop: count = 1 puts data[1] in position num, so the string is built back to front.",
+                      "A 1-mark answer outlines the purpose without applying it to the value given."
+                    ],
+                    "commonStudentErrors": [
+                      "Reversing the order of the words (giving “money! Send”) rather than the characters.",
+                      "Describing the loop line by line rather than the purpose of the subroutine.",
+                      "Saying the subroutine encrypts or validates the data."
+                    ],
+                    "keywords": [
+                      "subroutine",
+                      "reverse",
+                      "order of the characters",
+                      "data2",
+                      "variable",
+                      "!yenom dneS"
+                    ],
+                    "markingCriteria": "2 marks: Describes the purpose of the subroutine doProcess1 in lines 14 to 21 using the value \"Send money!\" for data and generating the value of data2\n1 mark: Outlines the purpose of the subroutine doProcess1",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-30b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The purpose of the subroutine is to reverse the order of the characters in the variable ‘data’ (that is, the message received from the user). In the example given, the returned value for data2 would be \"!yenom dneS\"",
+                        "feedback": "Meets the 2-mark row: it states the purpose, reversing the characters of data, and applies it to “Send money!” to give “!yenom dneS”.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-30b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The subroutine reverses the characters in data.",
+                        "feedback": "Meets the 1-mark row by outlining the purpose of doProcess1. It does not generate the value of data2 for “Send money!”, so applying the value would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30(b)"
                   }
                 ]
               },
@@ -17768,6 +18475,65 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-31b",
+                    "question": "A new version of the game allows for up to 100 different comments to be displayed, to a maximum of 3 times each.\nExplain how to design the algorithm to maximise the game’s efficiency when the game is used in a single session for 300 questions.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-08"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain a design that removes used-up comments from the choice, so the program stops regenerating blocked comments, and explain why this matters over 300 questions.",
+                      "The answer must show the effect of the logic as the iterations grow: the more comments reach their limit, the more regenerations each question needs.",
+                      "A 1-mark answer gives a relevant idea, such as counting displays, without the efficiency link."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the 300 questions without linking them to the 3-display limit, so the efficiency argument is missing.",
+                      "Suggesting a faster random generator, which does not stop the repeated regeneration.",
+                      "Describing the code (for example “use a loop”) rather than the design that maximises efficiency."
+                    ],
+                    "keywords": [
+                      "limit of 3",
+                      "regeneration of comments",
+                      "excluded from further generation",
+                      "noticeably slower",
+                      "quicker",
+                      "options to generate from"
+                    ],
+                    "markingCriteria": "3 marks: Explains how to design the algorithm to maximise the game’s efficiency when the game is used in a single session for 300 questions\n2 marks: Shows understanding of impact of the logic when there are a large number of iterations\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-31b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The initial comments would display quickly as there are few options that have reached their limit of 3 appearances at that point. If the generated comment has already reached the limit of 3, and the algorithm is designed to select a different comment, the program would become noticeably slower as there will need to be more frequent regeneration of comments. If the algorithm is designed such that comments that have reached their limit are excluded from further generation, then the execution of the code will become quicker as there will be less options to generate from.",
+                        "feedback": "Meets the 3-mark row: it explains how excluding comments that have reached their limit makes the program quicker, and why the slowdown grows with more regeneration.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-31b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "With 300 questions, many random picks will land on comments that have already been shown three times. The program then has to regenerate until it finds a free comment, so the slowdown grows as more comments are used up.",
+                        "feedback": "Meets the 2-mark row by showing the effect of many iterations on the logic: repeated regeneration grows as comments are used up. It does not describe the design change that removes used-up comments, so naming that change would lift it to 3.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-31b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The program should count how many times each comment has been shown, and stop showing a comment once it has been shown three times.",
+                        "feedback": "Meets the 1-mark row by giving relevant information about counting displays. It does not explain the efficiency over 300 questions, so linking the count to excluding comments from the choice would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "To play a game called ‘Prediction’, a person asks a question and waits for a software-generated response, which will be one of the following comments:\n• It is certain\n• Without a doubt\n• Signs point to yes\n• Absolutely not!\n• Cannot predict now\n• Concentrate and ask again\nEach question will generate a single comment.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31(b)"
                   }
                 ]
               },
@@ -18743,6 +19509,73 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-29b",
+                    "question": "Explain how reinforcement learning can be used to improve the machine learning model so that in the game shown, a human player will not have the opportunity to use these consecutive moves again.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "SE-12-03",
+                      "SE-12-01",
+                      "SE-12-02",
+                      "SE-12-06"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain the feedback loop on this game: the computer’s losing sequence of moves is punished and removed as an option, so the model does not repeat the same mistake.",
+                      "The answer must use the game shown, the computer’s losing move sequence, rather than define reinforcement learning in general.",
+                      "A 2-mark answer outlines a feature of reinforcement learning, such as rewards and penalties, without linking it to these moves."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing supervised learning from labelled examples, which is a different way of training a model.",
+                      "Saying the model “learns” without saying what is rewarded or punished, and when.",
+                      "Explaining the rules of Noughts and Crosses rather than how the model’s choices change."
+                    ],
+                    "keywords": [
+                      "reinforcement learning",
+                      "punish",
+                      "reward",
+                      "sequence of moves",
+                      "same mistake",
+                      "less desirable level of a draw"
+                    ],
+                    "markingCriteria": "4 marks: Explains how reinforcement learning can be used to improve the machine learning model so that in the game shown, a human player will not have the opportunity to use these consecutive moves again\n3 marks: Describes the use of reinforcement learning to improve the machine learning model in the game shown\n2 marks: Outlines features of reinforcement learning\n1 mark: Shows some understanding of reinforcement learning",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-29b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Reinforcement learning is used to ‘punish’ or ‘reward’ the model, based on whether a move leads to the model winning or losing the game. The models’ AI sequence of moves leads to the computer losing the game. So this sequence of moves is removed as an option in subsequent games.\n\nThis ensures the ML model does not repeat the same mistake and lose in the same way in future. Likewise, if that move leads to a win, the move remains a viable in future games.\n\nFor more sophisticated game play, reinforcement learning should utilise a sequence of moves that have previously produced a win. When these moves are not available, the model should work towards the less desirable level of a draw.",
+                        "feedback": "Meets the 4-mark row: it explains how punishing the losing sequence removes it from later games, so the human cannot use these consecutive moves again.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-29b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Reinforcement learning is a type of machine learning in which a model receives rewards for good outcomes and penalties for poor ones, and it changes its choices to earn more rewards over time.",
+                        "feedback": "Meets the 2-mark row by outlining features of reinforcement learning. It does not apply them to this game or to these moves, so linking the penalty to the losing sequence would lift it to 3.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-29b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Reinforcement learning means the computer learns from how its moves turn out in the game.",
+                        "feedback": "Meets the 1-mark row by showing some understanding of reinforcement learning. It does not say what is rewarded or punished, so naming the penalty for a losing move would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Interactive games can utilise machine learning to improve the experience for a human player playing against a computer.\nIn the game of Noughts and Crosses shown below, a human player is playing against a computer. The aim of the game is to get three of your symbols in a row either vertically, horizontally, or diagonally.\nIn this game, the human player is in a position to win after the 5 moves shown have been played.\nStimulus: Five Noughts and Crosses boards, numbered 1 to 5 in order. The legend shows a blue circle for Human and a blue cross for Computer. Board 1 has a Human circle in the top-left square. Board 2 adds a Computer cross in the top-middle square. Board 3 adds a Human circle in the centre square. Board 4 adds a Computer cross in the bottom-right square. Board 5 adds a Human circle in the middle-left square.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29(b)",
+                    "scenarioImage": {
+                      "id": "prompt-se-hsc-2026-29b",
+                      "alt": "Five Noughts and Crosses boards in sequence, with blue circles for the Human player and blue crosses for the Computer.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-2026-noughts-crosses-boards.png"
+                    }
                   }
                 ]
               },
@@ -19584,6 +20417,71 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-26b",
+                    "question": "Three ML regression models are:\n• linear\n• logistic\n• polynomial\nReferring to characteristics of each, justify why linear regression is the best model to show the relationship between hours studied and the exam result.",
+                    "totalMarks": 4,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-07"
+                    ],
+                    "markerNotes": [
+                      "Full marks justify the choice by each model’s characteristics: the points follow a straight trend, so polynomial (which needs a curve) does not fit, and the outcome is numeric, so logistic (which needs binary or categorical data) does not.",
+                      "Use the graph as evidence. The sample notes the outliers are spread evenly above and below the line, which supports the claim.",
+                      "A 2-mark answer outlines a feature of linear regression without judging it against the other two models."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming the three models and their features without saying which one fits this graph and why.",
+                      "Saying linear regression is best because it is the simplest, which is not a reason about this data.",
+                      "Claiming every point sits on the line, or ignoring the outliers altogether."
+                    ],
+                    "keywords": [
+                      "Linear regression",
+                      "outliers",
+                      "polynomial regression",
+                      "Logistic regression",
+                      "curved pattern",
+                      "binary or categorical data"
+                    ],
+                    "markingCriteria": "4 marks: Justifies why linear regression is the best model to show the relationship between hours studied and the exam result, with reference to characteristics of each\n3 marks: Explains why linear regression is an appropriate machine learning (ML) algorithm to generate the diagonal line shown\n2 marks: Outlines some features of linear regression relevant to this graph\n1 mark: Shows some understanding of regression in ML",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-26b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Linear regression is appropriate as the data set shows a linear related progression. The line included in the diagram does include some outliers, but they are evenly distributed above and below the line and much of the data set is closely bunched around the line.\n\nFor polynomial regression to be appropriate, the data would need to show a curved pattern, which in this case would be a flattening of results which is not present. Logistic regression is mainly appropriate for binary or categorical data, which is not present in this scenario.",
+                        "feedback": "Meets the 4-mark row: it justifies linear regression against polynomial and logistic regression using the graph’s straight trend and numeric outcome.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-26b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Linear regression fits a straight line through data. The points in this graph rise from left to right, so a straight line can describe them.",
+                        "feedback": "Meets the 2-mark row by outlining a feature of linear regression relevant to the graph. It does not compare it with the other two models, so saying why polynomial and logistic do not fit would lift it to 3.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-26b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Regression is a machine learning technique that predicts a numeric value.",
+                        "feedback": "Meets the 1-mark row by showing some understanding of regression in ML. It does not refer to the graph, so linking it to the hours and results would lift it to 2.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "The following graph shows exam results from a class of 25 students plotted against the number of hours they studied for the exam.\nThe diagonal line in the chart shows the relationship between exam result and hours studied.\nStimulus: Scatter graph. The horizontal axis is labelled Hours studied and runs from 0 to 7, with a tick at each whole number. The vertical axis is labelled Exam result (%) and runs from 0 to 100 in steps of 20. Grey dots mark individual students. Values read off the graph are approximate: at 1 hour, about 41 and three dots between 55 and 60; at 2 hours, about 59, 65, 77 and 89; at 3 hours, about 32, 67, 80, 87, 89, 90 and 99; at 4 hours, about 81, 87 and 92; at 5 hours, about 72, 87, 93 and 97; at 6 hours, about 89 and 99. A straight black line rises from about 60 at 1 hour to about 99 at 6 hours.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26(b)",
+                    "scenarioImage": {
+                      "id": "prompt-se-hsc-2026-26b",
+                      "alt": "Scatter graph of exam result (%) against hours studied for 25 students, with a rising straight trend line.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-2026-exam-results-graph.png"
+                    }
                   }
                 ]
               },
@@ -20632,6 +21530,71 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-hsc-2026-26a",
+                    "question": "This data was used to train AI software to advise students on how to improve their exam results.\nWith reference to the information provided, explain how data source bias could result in this AI software producing inappropriate advice.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "SE-12-05",
+                      "SE-12-04",
+                      "SE-12-06"
+                    ],
+                    "markerNotes": [
+                      "Full marks explain how the source of the data makes the advice wrong, tied to this study: a narrow sample of students, or hours that students self-report and may inflate.",
+                      "The answer must say where the bias sits in the data source, not describe bias in general.",
+                      "A 2-mark answer describes why the data matters for this software without explaining how the bias would change the advice."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling the graph biased, when the graph only shows the data it was given; the bias would be in how that data was gathered.",
+                      "Describing an algorithm error, such as choosing the wrong model, instead of a bias in the data source."
+                    ],
+                    "keywords": [
+                      "representative",
+                      "erroneous output",
+                      "broad enough sample",
+                      "self-reporting",
+                      "inflate the number of hours",
+                      "relationship between studying and performance"
+                    ],
+                    "markingCriteria": "3 marks: Explains how data source bias could result in this AI software producing inappropriate advice, with reference to the information provided\n2 marks: Describes the relevance of data source bias to this AI software, with reference to the information provided\n1 mark: Shows some understanding of bias in data analysis",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-se-hsc-2026-26a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "If the data used to train the AI system is not representative of the data expected once the system goes live, it will lead to erroneous output and adversely affect decisions made. In this case, if the sample used to collect the data is not from a broad enough sample of students (such as only from lower ability or higher performing students), or the data collection relies on self-reporting from students (where they may inflate the number of hours they reported studying for), then it may not correctly reflect the relationship between studying and performance for the wider community of students.",
+                        "feedback": "Meets the 3-mark row: it explains how a non-representative sample or self-reported hours would give advice that does not match the wider student population.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-26a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Data source bias matters here because the advice is based on the study hours and results of these students, so if that data is biased, the advice given to other students could be wrong.",
+                        "feedback": "Meets the 2-mark row by describing the relevance of the data to this software. It does not say how the bias in the sample or in the reported hours would change the advice, so adding that link would lift it to 3.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-se-hsc-2026-26a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Bias means the data is not fair, which can affect results in data analysis.",
+                        "feedback": "Meets the 1-mark row by showing some understanding of bias. It does not refer to the graph or the students, so naming the source in this data would lift it to 2.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The following graph shows exam results from a class of 25 students plotted against the number of hours they studied for the exam.\nThe diagonal line in the chart shows the relationship between exam result and hours studied.\nStimulus: Scatter graph. The horizontal axis is labelled Hours studied and runs from 0 to 7, with a tick at each whole number. The vertical axis is labelled Exam result (%) and runs from 0 to 100 in steps of 20. Grey dots mark individual students. Values read off the graph are approximate: at 1 hour, about 41 and three dots between 55 and 60; at 2 hours, about 59, 65, 77 and 89; at 3 hours, about 32, 67, 80, 87, 89, 90 and 99; at 4 hours, about 81, 87 and 92; at 5 hours, about 72, 87, 93 and 97; at 6 hours, about 89 and 99. A straight black line rises from about 60 at 1 hour to about 99 at 6 hours.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26(a)",
+                    "scenarioImage": {
+                      "id": "prompt-se-hsc-2026-26a",
+                      "alt": "Scatter graph of exam result (%) against hours studied for 25 students, with a rising straight trend line.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-2026-exam-results-graph.png"
+                    }
                   }
                 ]
               }

@@ -1,5 +1,30 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-30 (The 2026 HSC papers: Software Engineering and Enterprise Computing)
+
+- **Added (DATA_VERSION 2.89.0).** The two online exams. NESA publishes no PDF paper for them; the 2026 questions
+  were read from NESA's public online past exams (fam.hsconline.nesa.nsw.edu.au: each page's text and a screenshot,
+  nothing answered) and the criteria and sample answers from the 2026 marking guidelines, so this did not wait for
+  the full-mark samples PDF (expected August 2027).
+  - **Software Engineering: 16 questions** (18–22, 24, 25, 26(a)–(b), 27, 28, 29(b), 30(a)–(b), 31(a)–(b)), with
+    code and SQL in fences and four figures as `scenarioImage`. Left out: multiple choice, the select-all and
+    radio-button items (15–17, 20(a)), 23 (stimulus withheld for copyright) and 29(a) (a data flow diagram to draw).
+  - **Enterprise Computing: 14 questions** (16(a)–(b), 17, 18, 19(a)–(c), 20(a)–(c), 21(a), 21(c), 23, 26), with three
+    figures. Left out: multiple choice, select-all and matching items, and parts answered with a diagram, flowchart or
+    spreadsheet (21(b), 22, 24, 25).
+  - NESA's sample answers are the full-mark exemplars, verbatim; written lower samples are sized to NESA's word guide
+    for each part. Marker notes flag slips: SE 31(a)'s printed sample puts the `if` body at the `if`'s indentation (it
+    would not run), SE 21 calls TCP segments "IP packets", SE 25 quotes SQL strings with double quotes.
+  - As in 2025, the questions carry no `hscSection`: the online exam has no section headings.
+  - Extracts: `data/referencePapers/software-engineering-2026-online-exam-and-guidelines.json` and
+    `enterprise-computing-2026-online-exam-and-guidelines.json`.
+- **Changed.** 887 question stems in eight courses opened with the command verb in capitals ("DESCRIBE the…"),
+  copied from the authoring brief's list of canonical names; NESA writes "Describe the…". The opening verb is now in
+  sentence case, and `author_brief.md` says so.
+- **Fixed.** Missing Terms proposed a dated case from a dot point's list of options ("Yugoslavia 1991", "Somalia
+  1993") as a term every answer must use, and #541 put those two on Modern History 2019 22(c), a "ONE of the
+  following" question. A phrase ending in a year is no longer proposed, and the two are removed.
+
 ## [Unreleased] - 2026-11-29 (Missing Terms cleared: the rule stops proposing fragments)
 
 - **Fixed.** Missing Terms proposed phrases that are not terms, which Add Terms would have put on students' lists: a
