@@ -4254,6 +4254,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-25",
+                    "question": "Explain an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples. Provide an example to support your answer.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "HM-12-01",
+                      "HM-12-10",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs an explanation of how the action works, not only its name. The sample names shared decision making and then shows it working through the Coalition of Peaks.",
+                      "The sample credits the campaign with a positive effect on the life expectancy gap, without giving evidence. The official dashboard shows the gap narrowing but the target not on track, so a stronger answer gives the gap figures and attributes any gain carefully.",
+                      "Accept any named action that is explained for Aboriginal and Torres Strait Islander Peoples, not only the sample's example."
+                    ],
+                    "commonStudentErrors": [
+                      "Names an action, such as more hospitals, without explaining how it improves health for the group.",
+                      "Describes an action for all Australians and never links it to Aboriginal and Torres Strait Islander Peoples.",
+                      "Gives a statement of need, such as high rates of disease, as the example, when an implemented action is required."
+                    ],
+                    "keywords": [
+                      "Shared decision making",
+                      "Coalition of Peaks",
+                      "National Agreement",
+                      "health inequities",
+                      "life expectancy",
+                      "partnerships"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples; Provides a relevant example\n4 marks: Explains an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples; Provides an example\n3 marks: Describes an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples; May provide an example\n2 marks: Outlines an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-25-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Shared decision making emphasises partnerships between Aboriginal and Torres Strait Islander Peoples, governments and health organisations to achieve the best possible healthcare for the group.\n\nAn example of this is the Coalition of Peaks as part of the National Agreement on ‘Closing the Gap’ initiative. Aboriginal and Torres Strait Islander Peoples are involved through a body of community organisations in the creation of cultural solutions to address the health inequities faced by the group. This involvement of Aboriginal and Torres Strait Islander Peoples in the development and implementation of the campaign has not only had a positive impact on the life expectancy disparity but also the wider reach of the campaign to the community.",
+                        "feedback": "Meets the top row. It explains shared decision making between Aboriginal and Torres Strait Islander Peoples, governments and health organisations, and gives the Coalition of Peaks example. It needs Closing the Gap data to support the claimed health effect.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Culturally safe health services can be set up so that Aboriginal and Torres Strait Islander Peoples feel comfortable seeking care. Employing Aboriginal and Torres Strait Islander staff can help services communicate with patients.",
+                        "feedback": "Meets the middle row, which describes an action and its purpose. It does not explain how the action improves health and gives no example. Adding an example of a named service would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "More funding should be given to health services.",
+                        "feedback": "Meets the lowest row. It names a general action, but it is not linked to Aboriginal and Torres Strait Islander Peoples and has no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -4848,6 +4908,65 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-30",
+                    "question": "How do government and non-government organisations share responsibility for healthcare in Australia? Provide examples to support your answer.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "HM-12-01",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the relationships between the sectors made evident, with detailed examples. The sample shows public and private hospitals sharing the work, and names a non-government organisation working alongside government.",
+                      "The sample says private hospitals are responsible for elective surgeries. Public hospitals also run elective surgery with their own waiting lists (AIHW), so the sample overstates the private role. Credit the point about shared capacity.",
+                      "The sample credits the Cancer Council with establishing the cervical screening and HPV vaccination programs. Those are national government programs: HPV vaccination is given at school through the National Immunisation Program, and cervical screening runs through the National Cervical Screening Program. Credit the campaign role the sample describes."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists levels of government and organisations without explaining how responsibility is shared between them.",
+                      "Gives public hospitals or charities as examples but not the shared responsibility the question asks for.",
+                      "Treats Medicare as the only arrangement and names no non-government organisation or private provider."
+                    ],
+                    "keywords": [
+                      "shared responsibility",
+                      "public hospitals",
+                      "non-government organisation",
+                      "elective surgeries",
+                      "waiting times",
+                      "SunSmart"
+                    ],
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how government and non-government organisations share responsibility for healthcare in Australia; Makes the relationships between government and non-government organisations and the healthcare system evident; Provides detailed and relevant examples\n6-7 marks: Explains how government and non-government organisations share responsibility for healthcare in Australia; Provides relevant examples\n4-5 marks: Describes how government and non-government organisations share healthcare responsibilities in Australia; Provides example(s)\n2-3 marks: Outlines how government and/or non-government organisations contribute to healthcare in Australia\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-30-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 8,
+                        "answer": "Public hospitals which are run by the state government share the responsibility for healthcare with private healthcare companies to reduce the number of patients and increase the types of services that are available in Australia. Private hospitals and healthcare providers are responsible for elective surgeries, which assists in the reduction of waiting times and increased capacity of public hospitals. When resources are shared across both streams of hospital providers, the scope of healthcare across the system is increased.\n\nFurthermore, the Cancer Council which is a non-government organisation works alongside the government to lead and deliver health campaigns to reduce morbidity and mortality rates of cancer. The Cancer Council has established programs such as the SunSmart campaign as well as the cervical cancer screening and HPV vaccination programs which are delivered through NSW health and schools. This shared responsibility has led to a significant decrease in preventable cancer in Australia.",
+                        "feedback": "Meets the top row. It shows public and private hospitals sharing the work, and a non-government organisation working with government on campaigns, with examples. The elective surgery and program attribution points are overstated, so qualifying them would make the answer stronger.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-30-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Government funds public hospitals, while private hospitals provide services such as elective surgery in Australia, so both share the work of treating patients. Non-government organisations, such as the Cancer Council, run health campaigns alongside government.",
+                        "feedback": "Meets the row that describes shared responsibility, with examples. It does not name the levels of government or explain how the sectors work together, so it does not reach the explanation row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-30-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Public hospitals are mainly run by state governments.",
+                        "feedback": "Meets the lowest row, which outlines a government contribution. It names no non-government organisation and no shared responsibility.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "30",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -5311,6 +5430,65 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-21",
+                    "question": "Outline the importance of being a critical health consumer. Provide an example to support your answer.",
+                    "totalMarks": 3,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "HM-12-10",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row needs both halves: why being a critical health consumer matters, and a relevant example. The sample gives the importance in its first two sentences and the example in the last.",
+                      "Credit the example for what the consumer does with it, such as checking that a source is reputable, rather than for naming a source alone.",
+                      "A response about health services in general, such as waiting times or costs, has not outlined the critical consumer idea and belongs in a lower row."
+                    ],
+                    "commonStudentErrors": [
+                      "Names a source, such as a doctor or a website, without explaining why a consumer should check it.",
+                      "Writes about using health services well, which is a different idea from questioning health information.",
+                      "Gives misinformation as the example without saying how the consumer can protect themselves from it."
+                    ],
+                    "keywords": [
+                      "informed decisions",
+                      "reliability",
+                      "misinformation",
+                      "personal safety",
+                      "reputable sources",
+                      "clinical studies"
+                    ],
+                    "markingCriteria": "3 marks: Outlines the importance of being a critical health consumer; Provides a relevant example\n2 marks: Provides some information of the importance of being a critical health consumer\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-21-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "It is important to make informed decisions for your health. Consumers should question the reliability of information to ensure that they avoid misinformation and protect their personal safety. For example, health information should come from reputable sources that base their information on clinical studies, such as government publications.",
+                        "feedback": "Meets the top row. It outlines why consumers should question health information, names the risk of misinformation and gives an example of reputable sources based on clinical studies.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-21-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Consumers should check health information because some of it is wrong, and believing it can affect their health.",
+                        "feedback": "Meets the middle row, which asks for information on the importance only. It gives no example, so it cannot reach the top row. Adding an example such as a government publication would lift it.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-21-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Health information can be found online and on social media.",
+                        "feedback": "Meets the lowest row. It names where health information is found, but it does not say why a consumer should question it.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -5776,6 +5954,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-27",
+                    "question": "Explain the challenges and opportunities that digital health provides for individuals in Australia.",
+                    "totalMarks": 7,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "HM-12-02",
+                      "HM-12-10"
+                    ],
+                    "markerNotes": [
+                      "The top row needs an explanation of both challenges and opportunities for individuals, with detailed examples. The sample gives an opportunity and a challenge for each of two services, telehealth and electronic prescriptions, which is the structure the top row rewards.",
+                      "Credit telehealth examples where the answer explains how the service works. Digital Health describes telehealth as saving travel for people in rural and remote areas, and e-scripts can be sent by text or email for pharmacy collection.",
+                      "A stronger answer goes beyond one challenge. Privacy of personal health information is a second challenge, and the access controls in My Health Record respond to it."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes digital health in general, such as apps and wearables, without naming a challenge or an opportunity for individuals.",
+                      "Lists advantages only, so the answer does not reach the top row, which needs both.",
+                      "Gives a service as an example without explaining how it helps the individual."
+                    ],
+                    "keywords": [
+                      "Digital health",
+                      "rural and remote",
+                      "opportunities",
+                      "challenge",
+                      "digital skills",
+                      "e-script",
+                      "early intervention"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough explanation of the challenges and opportunities that digital health provides for individuals in Australia; Provides detailed and relevant examples\n5-6 marks: Provides an explanation of the challenges and opportunities that digital health provides for individuals in Australia; Provides relevant examples\n4 marks: Describes challenges and opportunity(ies) of digital health as it is occurring in Australia; OR; Describes challenge(s) and opportunities of digital health as it is occurring in Australia; Provides example(s)\n2-3 marks: Describes a challenge and an opportunity of digital health as it is occurring in Australia; OR; Outlines a digital health initiative and/or challenge/opportunity with digital health\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-27-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 7,
+                        "answer": "Digital health (eg Telehealth) provides opportunities for individuals who live in rural and remote areas to have physical access to a GP. This allows them to have early intervention for a range of chronic health issues (such as hypertension and diabetes). However, this could be a challenge for some because they may not be comfortable unless they can meet with their GP in person.\n\nElectronic referrals and prescriptions can also provide opportunities for individuals who are unable to see their GP in person. The e-script can be sent straight to a smart device which could improve access for individuals with limited access to transport. However, this could be a challenge for some if they do not have the digital skills to engage with smart technologies and therefore experience delays on receiving essential medication.",
+                        "feedback": "Meets the top row. It explains an opportunity and a challenge for each of two services, telehealth and electronic prescriptions, with examples. A third challenge, such as privacy, would make it more complete.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-27-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "In Australia, telehealth lets people in rural and remote areas see a GP by video without travelling far, which is an opportunity. A challenge is that some patients lack the digital skills or equipment to use it.",
+                        "feedback": "Meets the row that describes, with an opportunity, a challenge and an example. It does not explain why each matters to the individual, so it stays below the higher rows.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-27-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Digital health includes services such as My Health Record in Australia.",
+                        "feedback": "Meets the lowest row that outlines a digital health initiative. It gives no challenge or opportunity for an individual, so it does not reach the describing row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -5890,6 +6128,65 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-23",
+                    "question": "Justify measures health agencies need to take to ensure the privacy and confidentiality of personal information. Provide examples to support your answer.",
+                    "totalMarks": 5,
+                    "verb": "JUSTIFY",
+                    "linkedOutcomes": [
+                      "HM-12-02",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a justification, so each measure should be tied to why it protects confidentiality, with examples. The sample gives three measures (verification, encryption and staff training) and two examples (myGov and My Health Record).",
+                      "The sample says Medicare is accessed through myGov, which is accurate: the Medicare online account runs through myGov. Credit it as an example of verification.",
+                      "The sample names the Australian Privacy Principles without saying what they require. Credit a response that explains the duty a staff member has under them."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists security measures such as passwords without justifying why each one protects confidentiality.",
+                      "Treats privacy and security as the same thing, so it misses that a secure system can still be misused by staff.",
+                      "Describes the Privacy Act without saying what health agencies must do with the data."
+                    ],
+                    "keywords": [
+                      "multifactor authentication",
+                      "encrypted",
+                      "de-identified",
+                      "personal information",
+                      "My Health Record",
+                      "Australian Privacy Principles"
+                    ],
+                    "markingCriteria": "5 marks: Justifies measures that health agencies need to take to ensure the privacy and confidentiality of personal information; Provides relevant examples\n4 marks: Explains measures that health agencies need to take to ensure the privacy and confidentiality of personal information; Provides examples\n3 marks: Describes measures that health agencies need to take to ensure the privacy and confidentiality of personal information; May provide an example\n2 marks: Outlines measure(s) health agencies take in terms of their data security\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-23-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Health services such as Medicare have been integrated with the Australian government platform myGov which requires extensive personal verification to sign in as well as multifactor authentication to access your personal records. These platforms must ensure that data is encrypted to increase the security of personal data. These security measures assist in reducing the ability for data to be accessed by third parties or hackers.\n\nOrganisations that have access to health data through digital health platforms have a responsibility to train staff to ensure that personal information is securely managed and de-identified within the platform. Health agencies such as My Health Record must ensure that staff are actively following the Australian Privacy Principles that govern the standards in which data is collected, used and handled to ensure the safety of personal information required by these digital health agencies.",
+                        "feedback": "Meets the top row. It justifies several measures, including encryption and staff training, and gives examples from myGov and My Health Record.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-23-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Health agencies need to encrypt personal data so that third parties cannot read it. Staff also need training so that they handle personal information properly. These measures help protect the confidentiality of health records.",
+                        "feedback": "Meets the middle row, which describes measures. It says what two measures protect, but it gives no example and does not justify why they are needed. Adding an example, such as the access controls in My Health Record, would lift it.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-23-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Health agencies should keep information safe on computers.",
+                        "feedback": "Meets the lowest row. It mentions keeping information safe, but names no measure and gives no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               }
@@ -6126,6 +6423,67 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-31",
+                    "question": "To what extent has the application of the Sustainable Development Goals (SDGs) been used to improve the health status of a community?",
+                    "totalMarks": 12,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "HM-12-03",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement of how far the SDGs have improved community health, not a list of goals. The response must state its criteria, weigh the evidence and reach a conclusion. The model answer does each step in turn.",
+                      "Credit the Closing the Gap data only when the response gives the figures and their period. A gap that has narrowed but is not on track is a partial result, and a judgement should say so.",
+                      "A strong answer separates the global goals from the local strategy. The SDGs set aims, but communities need funded, local action to change health status."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes each SDG in turn, as a list, and never reaches a judgement.",
+                      "Claims the SDGs have solved a health problem, with no evidence, so the judgement is not supported.",
+                      "Uses the Closing the Gap agreement as an SDG application without explaining the link between them."
+                    ],
+                    "keywords": [
+                      "Sustainable Development Goals",
+                      "health status",
+                      "SDG 3",
+                      "SDG 10",
+                      "SDG 11",
+                      "Closing the Gap",
+                      "judgement"
+                    ],
+                    "markingCriteria": "11-12 marks: Provides a comprehensive judgement of how the application of the Sustainable Development Goals (SDGs) have been used to improve the health status of a community; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n8-10 marks: Provides a sound judgement about how the application of Sustainable Development Goals (SDGs) have been used to improve the health status of a community; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s) and terms(s)\n5-7 marks: Describes how the application of Sustainable Development Goals (SDGs) have been used to improve the health status of a community; May use relevant example(s) and/or concepts and/or terms\n3-4 marks: Outlines how the application of Sustainable Development Goals (SDGs) have been used to improve the health of a community\n1-2 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-31-1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The Sustainable Development Goals (SDGs) are 17 goals that all United Nations Member States adopted in 2015. Their application to a community can be judged against three criteria: whether the community's health status has measurably improved, whether the improvement reaches all groups equally, and whether the strategies are sustained and shaped by the community itself. Judged on these criteria, the SDGs have improved community health to a moderate extent. The gains are real but uneven, and depend on turning global goals into local action.\n\nThe first criterion concerns SDG 3, Good Health and Wellbeing, which asks for healthy lives and wellbeing at all ages. Communities apply it through programs that promote healthy eating, physical activity and mental health. Australia's National Agreement on Closing the Gap, which shares the SDG aim of reducing inequality, sets a target to close the life expectancy gap by 2031. Official data show the male gap narrowing from 11.4 years in 2005-2007 to 8.8 years in 2020-2022, and the female gap from 9.6 to 8.1 years. The target is improving but not on track, so this criterion is only partly met.\n\nThe second criterion is equity, which SDG 10, Reduce inequality within and among countries, addresses. The life expectancy gap has narrowed but not closed, so the benefits have not reached all groups equally. The National Agreement responds with Priority Reform One, which commits governments to partnerships and shared decision-making with Aboriginal and Torres Strait Islander Peoples. The Coalition of Peaks helped develop these reforms, which gives communities a voice in their own health care. Equity is improving but incomplete.\n\nSDG 4, Quality Education, supports the strategies through health literacy, which helps people judge health information. SDG 11, Sustainable Cities and Communities, shapes the places where people live. Safe active transport, green spaces and better public transport can increase physical activity and reduce exposure to air pollution, which supports residents' health. These strategies link back to SDG 3 and SDG 10, because they reach people who may not have a car or the means to pay for private services.\n\nThe weakest point is sustainability. The SDGs set aims but do not fund local action, so a community's strategies depend on governments and organisations committing money over time. Priority Reform Two of the National Agreement recognises this by building community-controlled sectors, with health among the first sector plans, and by aiming to increase government funding that flows through community-controlled organisations. Where communities lead the design and delivery of their own strategies, the gains are more likely to last.\n\nOverall, the SDGs have been applied to improve community health to a moderate extent. The narrowing life expectancy gap shows the approach works, and it works best where communities share decisions and lead the strategies. However, the gap remains above eight years for both males and females and the target is not on track, so the application is uneven. The judgement rests on whether global goals become funded, community-led strategies, and the evidence so far supports a partial result.",
+                        "feedback": "Model answer for the top row. It states three criteria, judges the extent, and weighs Closing the Gap data against the target and the equity and sustainability gaps.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-31-2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Community programs can apply SDG 3 by promoting healthy eating and physical activity. For example, a cooking program can build parents' nutrition knowledge and cooking skills so that families eat healthier meals. SDG 11 is applied through active transport and green spaces, which encourage physical activity. In Australia, the Closing the Gap agreement aims to address health inequities for Aboriginal and Torres Strait Islander Peoples, including a target to close the life expectancy gap by 2031.",
+                        "feedback": "Meets the row that describes how two SDGs have been applied to community health, with examples. It makes no judgement of how far the approach has worked, so it stays below the judgement rows.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-31-3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Sustainable Development Goals are 17 goals set by the United Nations, and one of them is Good Health and Wellbeing. Communities can use these goals to plan health programs.",
+                        "feedback": "Meets the lowest row that outlines the SDGs and their link to health. It gives no example of a community applying them and no judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• apply knowledge and understanding of health and movement science concepts relevant to the question\n• apply critical thinking skills to health and movement science issues or scenarios\n• communicate ideas and information using relevant examples, concepts and terms\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31",
+                    "hscSection": "Section III (24 marks). Attempt BOTH Question 31 and Question 32. Allow about 50 minutes for this section."
                   }
                 ]
               }
@@ -6614,6 +6972,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-24",
+                    "question": "How can plyometric training methods influence performance in TWO different sports?",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-05",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row needs two different sports, each with an explanation of how the method changes performance, not only a description of the drill. The sample covers sprinting and basketball and gives the mechanism for each.",
+                      "The stretch-shortening cycle is the mechanism the answer should name: a rapid lengthening movement followed straight by a shortening one, which makes the force quick.",
+                      "Accept any two sports where a jump or sprint drives performance, provided the mechanism is explained for both."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes box jumps or depth jumps without explaining how they change performance in a sport.",
+                      "Uses two events in the same sport, such as two athletics sprints, and so does not cover two different sports.",
+                      "Says plyometrics makes an athlete stronger, without linking it to speed, jump height or power."
+                    ],
+                    "keywords": [
+                      "Plyometric training",
+                      "stretch-shortening cycle",
+                      "explosive",
+                      "maximum force",
+                      "vertical jump",
+                      "rebounding"
+                    ],
+                    "markingCriteria": "5 marks: Explains how plyometric training methods influence performance in TWO different sports; Provides relevant examples\n4 marks: Describes how plyometric training methods influence performance in TWO different sports; Provides examples\n3 marks: Describes plyometric training method(s) in TWO different sports; Provides example(s)\n2 marks: Identifies the influence of plyometric training methods\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-24-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Plyometric training uses explosive body weight movements that quickly generate muscle force through the stretch-shortening cycle. Exercises such as box jumps enable a 100 m sprinter to develop maximum force in a minimal amount of time, leading to faster acceleration out of the blocks and overall speed.\n\nPlyometric training enables basketball players to increase their vertical jump height through exercises such as single legged squat jumps. This is crucial for rebounding, enabling a team to improve their performance by gaining possession and an increase in their teams attacking play.",
+                        "feedback": "Meets the top row. It explains how plyometric training changes performance in sprinting and in basketball, and gives an example for each.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-24-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Plyometric training includes box jumps, which are used by sprinters. Basketball players also use squat jumps to improve their jumping.",
+                        "feedback": "Meets the middle row, which describes methods in two sports with an example each. It does not say how either method changes performance, so adding that for each sport would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-24-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Plyometrics is a type of training that involves jumping.",
+                        "feedback": "Meets the lowest row. It names one feature of the training, but no sport and no effect on performance.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -7089,6 +7507,66 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-28",
+                    "question": "Compare the sport-specific attributes of a yearly training program for an individual sport and a group sport. Provide examples to support your answer.",
+                    "totalMarks": 7,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a detailed comparison of the two programs, not two separate descriptions. The sample sets swimming and soccer side by side on fitness components and on skill requirements, which is the comparison needed.",
+                      "Check that the answer stays on the yearly program, planned across the year, rather than one session or one match. The sample does this through training emphasis and skill development over the year.",
+                      "The dot point names competition phases (pre-season, in-season and off-season). The sample does not use them; an answer that does is stronger, but they are not required for the top row."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes a swimming program and a soccer program separately, with no direct comparison.",
+                      "Compares match tactics rather than the yearly training program.",
+                      "Names fitness components without showing how each program trains them."
+                    ],
+                    "keywords": [
+                      "fitness components",
+                      "cardiorespiratory endurance",
+                      "agility",
+                      "Skill requirements",
+                      "stroke mechanics",
+                      "tactical awareness",
+                      "small-sided games"
+                    ],
+                    "markingCriteria": "7 marks: Provides a detailed comparison of the sport-specific attributes of a yearly training program for an individual and a group sport; Provides relevant examples\n6 marks: Provides a comparison of the sport-specific attributes of a yearly training program for an individual and a group sport; Provides examples\n4-5 marks: Provides a description of the sport-specific attributes of a yearly training program for an individual and a group sport; Provides example(s)\n2-3 marks: Provides an outline of sport-specific attribute(s) of a yearly training program for an individual and/or group sport\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-28-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 7,
+                        "answer": "In an individual sport such as swimming, the yearly training program emphasises fitness components like cardiorespiratory endurance. Training often includes aerobic conditioning for endurance. Conversely, a team sport like soccer prioritises agility and speed, to cope with frequent sprints, directional changes, and high-intensity bursts during gameplay. Soccer programs typically incorporate plyometrics and agility drills to meet these demands, reflecting the different physiological requirements between individual and group sports.\n\nSkill requirements also vary significantly between these sports. Swimming focuses on refining stroke mechanics, which require repetitive technical drills and video analysis throughout the year. In contrast, soccer demands a broader skill set, including ball control, tactical awareness, and team coordination. These skills are developed through small-sided games that replicate match conditions. While both sports require precision and consistency, the complexity of decision-making and communication in soccer highlights the unique skill emphasis in team sports compared to the individual technical proficiency needed in swimming.",
+                        "feedback": "Meets the top row. It compares fitness components and skill requirements of a swimming program and a soccer program, with examples such as small-sided games. Using the competition phases would show when each emphasis is placed across the year.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-28-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A swimmer's yearly program emphasises aerobic endurance, with long sessions in the pre-season to build the cardiovascular system. A soccer player's yearly program emphasises agility and speed, with plyometric drills and small-sided games to prepare for sprints.",
+                        "feedback": "Meets the row that describes the attributes of each program, with examples. It sets the two programs side by side without comparing them directly or explaining the difference, so it does not reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-28-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A swimmer trains for endurance and a soccer player trains for speed.",
+                        "feedback": "Meets the lowest row that outlines an attribute. It gives one attribute for each sport, but no example of the program and no comparison.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -7441,6 +7919,69 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-32",
+                    "question": "Analyse the dietary and fluid intake requirements for pre, during and post performance of athletes from different sports.",
+                    "totalMarks": 12,
+                    "verb": "ANALYSE",
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-10",
+                      "HM-12-06"
+                    ],
+                    "markerNotes": [
+                      "A top response covers pre, during and post performance for at least two sports, and shows that the sports differ in their needs. Check each phase for each sport named.",
+                      "The top row also asks for the relationship between the length of the effort and the need. Credit a response that states that link, as the AIS does, rather than listing amounts alone.",
+                      "Amounts are credited when they come from a named source or are reasoned from the effort. The per-hour and per-kilogram figures in the model answer come from Australian guidance, and a response that gives them without a source has less support."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists foods for each phase without explaining why the need differs between sports.",
+                      "Gives no amounts or timings at all, so the response stays at the outline level.",
+                      "Recommends sports drinks for every athlete without linking them to effort length, although the AIS says carbohydrate is not needed for sessions under 45 minutes."
+                    ],
+                    "keywords": [
+                      "dietary",
+                      "carbohydrate",
+                      "fluid",
+                      "pre-performance",
+                      "post-performance",
+                      "sweat loss",
+                      "sports drink",
+                      "endurance athlete"
+                    ],
+                    "markingCriteria": "11-12 marks: Provides a well-informed and supported analysis about the dietary and fluid intake requirements for pre, during and post performance of athletes from different sports; Presents a logical and cohesive response; Communicates ideas and information using relevant examples, concepts and terms\n8-10 marks: Provides a sound analysis of the dietary and/or fluid intake requirements for pre, during and post performance of athletes from different sports; Presents a logical response; Communicates ideas and information using relevant example(s), concept(s), and term(s)\n5-7 marks: Provides a description of the dietary and/or fluid intake requirements for pre, during and/or post performance of athletes from different sports; May use relevant example(s) and/or concepts and/or terms\n3-4 marks: Outlines the dietary and/or fluid intake requirements of athletes for performance\n1-2 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-32-1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Athletes' dietary and fluid needs depend on the length and intensity of their sport, so the requirements before, during and after performance differ between athletes. This analysis compares an endurance athlete, a team sport athlete and a strength athlete. It finds that carbohydrate and fluid needs rise with the length and intensity of the effort, and that timing matters for all three.\n\nBefore performance, carbohydrate is the main fuel. Better Health advises a high-carbohydrate meal three to four hours before exercise, with a small snack one to two hours before. The endurance athlete, such as a marathon runner, has the highest need: Better Health gives 6 to 10 grams of carbohydrate per kilogram of body weight a day for endurance exercise of one to three hours, compared with 5 to 7 grams for moderate exercise of about an hour. The strength athlete, such as a weightlifter, has a lower carbohydrate need, but still needs a pre-performance meal that gives energy for the session.\n\nThe need during performance depends on how long the effort lasts. The Australian Institute of Sport recommends 30 to 60 grams of carbohydrate per hour for endurance and stop-start sports lasting one to two and a half hours, and advises that carbohydrate is not needed for sessions under 45 minutes. A team sport athlete playing a match longer than 45 minutes may therefore take small amounts of carbohydrate, such as a sports drink. For events beyond two and a half to three hours, the AIS recommends up to 90 grams per hour of mixed carbohydrates, which suits a marathon runner. Sports drinks with about 4 to 8 per cent carbohydrate supply fuel and fluid together.\n\nFluid needs are tied to sweat loss. Better Health advises drinking 1.25 to 1.5 litres of non-alcoholic fluid for every kilogram of body weight lost during exercise. A marathon runner who loses a large volume of sweat must replace it, so the fluid target matters as much as the carbohydrate target. A weightlifter's shorter session needs less fluid, but the same per-kilogram rule applies.\n\nAfter performance the priority is to refuel and repair. Better Health advises carbohydrate and fluids in the first one to two hours after exercise, and says that when a second session is less than eight hours away, a high-glycaemic-index carbohydrate should be eaten in the first half hour. Protein also aids recovery, with around 20 to 25 grams, such as a serve of milk, soon after exercise. The team sport athlete needs a smaller post-match meal with carbohydrate and protein, because a single match depletes less fuel than an endurance event.\n\nOverall, the requirements for each phase are set by the length, intensity and sweat loss of each sport. The endurance athlete has the highest needs at every phase, the team sport athlete needs a moderate plan built around match length, and the strength athlete relies mostly on the pre- and post-performance meals. Guidance is most useful when planned around each sport.",
+                        "feedback": "Model answer for the top row. It analyses requirements for pre, during and post performance across three sports, links each need to the length of the effort, and uses Australian guidance for amounts.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-32-2",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Athletes need carbohydrate before performance, from a high-carbohydrate meal three to four hours before exercise and a small snack closer to the start. During a long event, a marathon runner can take carbohydrate and fluid, such as a sports drink, to sustain energy. After performance, carbohydrate and fluids should be taken in the first one to two hours, with protein to help recovery. A basketball player also needs fluid during a match, and some carbohydrate if the match is long, but less than a marathon runner.",
+                        "feedback": "Meets the row that describes the requirements for each phase, with examples from two sports. It does not explain why the needs differ or link them to the length of the effort, so it does not reach the analysis rows.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-32-3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Athletes need carbohydrate and fluid before, during and after exercise.",
+                        "feedback": "Meets the lowest row, which outlines the requirements. It states them in general terms, with no sport, example or amount.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• apply knowledge and understanding of health and movement science concepts relevant to the question\n• apply critical thinking skills to health and movement science issues or scenarios\n• communicate ideas and information using relevant examples, concepts and terms\n• present a logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "32",
+                    "hscSection": "Section III (24 marks). Attempt BOTH Question 31 and Question 32. Allow about 50 minutes for this section."
                   }
                 ]
               },
@@ -7667,6 +8208,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-22",
+                    "question": "Describe why an athlete may decide to supplement their diet with creatine products. Provide an example to support your answer.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-06",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the reason an athlete chooses creatine, described in terms of performance, and a relevant example. The sample describes the mechanism (more phosphocreatine, more ATP for short efforts) and gives sprinting as the example.",
+                      "The sample says creatine increases muscle mass, which leads to greater power output. That is a simplification. The AIS fact sheet links the early gain in body mass mainly to extra body water held with the creatine, so credit the performance mechanism and not the mass claim on its own.",
+                      "Accept an example from another high-intensity sport, such as a team or racquet sport with repeated sprints, if the reason is described."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes creatine as an energy source in itself, rather than as a store that helps the muscle make ATP.",
+                      "Names an example without saying why an athlete would take creatine.",
+                      "Says creatine suits every sport, without linking its use to short, high-intensity efforts."
+                    ],
+                    "keywords": [
+                      "phosphocreatine",
+                      "ATP",
+                      "high-intensity exercise",
+                      "muscle mass",
+                      "power output",
+                      "supplement"
+                    ],
+                    "markingCriteria": "3 marks: Describes why an athlete may decide to supplement their diet with creatine products; Provides a relevant example\n2 marks: Outlines why an athlete may decide to supplement their diet with creatine products; May include an example\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-22-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Creatine supplementation increases phosphocreatine stores, which allows athletes to produce more ATP energy to fuel muscles during high-intensity exercise such as sprinting. Athletes may choose to supplement their diet with creatine to improve their performance as it increases their muscle mass, leading to greater power output.",
+                        "feedback": "Meets the top row. It describes the reason an athlete would supplement, through phosphocreatine and ATP for high-intensity exercise, and gives sprinting as the example. The mass point is simplified, so noting that early mass gain is largely water would make it more precise.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-22-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Creatine supplementation increases phosphocreatine stores in the muscle, which helps athletes produce energy during short, intense efforts.",
+                        "feedback": "Meets the middle row, which outlines the reason. It is one line on the mechanism and gives no example. Adding a sport, such as sprinting, would lift it toward the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-22-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Creatine is a supplement that some athletes take.",
+                        "feedback": "Meets the lowest row. It identifies creatine as a supplement, but gives no reason an athlete would take it.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               }
@@ -7786,6 +8387,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-29",
+                    "question": "Explain how the understanding of biomechanics can be applied to improve the performance of athletes from different sports.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "HM-12-05",
+                      "HM-12-06",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs an explanation of how biomechanics is applied in more than one sport. The sample applies it to baseball and marathon running, and gives the mechanism for each.",
+                      "The sample says biomechanics reduces the risk of overuse injuries. Credit it as a reasoned expectation from the mechanism given, not as a guaranteed outcome.",
+                      "Two different sports are required. An answer that covers one sport in depth stays below the top row."
+                    ],
+                    "commonStudentErrors": [
+                      "Defines biomechanics without showing how it is applied to improve a sport's performance.",
+                      "Gives one sport only, so it does not show application across different sports.",
+                      "Lists tools, such as video or force plates, without linking them to a change in technique."
+                    ],
+                    "keywords": [
+                      "biomechanics",
+                      "overuse injuries",
+                      "movement efficiency",
+                      "gait analysis",
+                      "video technology",
+                      "marathon running"
+                    ],
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how biomechanics can be applied to improve the performance of athletes in different sports; Provides detailed and relevant examples\n6-7 marks: Provides an explanation of how biomechanics can be applied to improve the performance of athletes in different sports; Provides relevant examples\n4-5 marks: Provides a description of how biomechanics can be applied to improve the performance of athletes in different sports; Provides example(s)\n2-3 marks: Provides an outline of biomechanics and/or improved performance; May provide example(s)\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-29-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 8,
+                        "answer": "One of the primary benefits of biomechanics is the ability to refine an athlete's technique and identify high-stress actions and forces during repetitive movements, which may lead to overuse injuries. Biomechanical analysis in baseball may identify inefficiencies in a pitcher's sequence which can then be refined to increase velocity while minimising strain on muscles, tendons and joints. This reduces the risk of overuse injuries to the shoulder and elbow. Understanding this can lead to alterations in technique which can lead to delivering more consistent and powerful pitches in a game.\n\nIn relation to enhanced movement efficiency and effectiveness, refining the muscle activation patterns required for marathon running will conserve energy while increasing speed. Coaches and athletes use gait analysis and video technology to help analyse a marathon runner's technique and provide feedback to athletes about their foot strike to gain as much advantage as possible. A marginal increase over a long time will make a significant difference, reduce fatigue and lower the total completion time.",
+                        "feedback": "Meets the top row. It explains how biomechanics is applied to a baseball pitcher and to a marathon runner, with the mechanism for each.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-29-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Biomechanics can be applied to a swimmer's stroke by filming the stroke and measuring arm angles. Coaches can then change the technique to reduce drag, which improves speed.",
+                        "feedback": "Meets the row that describes an application with an example. It names one sport and does not explain the mechanism in detail. A second sport, with its own mechanism, would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-29-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Biomechanics is the study of the forces acting on the body during movement.",
+                        "feedback": "Meets the lowest row, which outlines biomechanics. It does not show how it improves performance and has no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               },
@@ -8239,6 +8900,66 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-hms-hsc-2026-26",
+                    "question": "Discuss the ethical issues concerning the use of drugs to improve performance in sport.",
+                    "totalMarks": 5,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "HM-12-04",
+                      "HM-12-06",
+                      "HM-12-09"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a discussion of ethical issues, with examples and more than one side. The sample covers fairness, integrity and the effect on young people's participation, and gives examples.",
+                      "The sample argues mainly one side. An answer that raises a counter-argument, such as an individual's choice, and weighs it against the fairness and integrity concerns is stronger.",
+                      "Check that the answer discusses ethics rather than health effects. Health risks are a different issue on the same dot point, and an answer that only lists them has not discussed ethical issues."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists drug names, such as steroids, without discussing an ethical issue.",
+                      "Argues only that drugs are cheating, without explaining the fairness or integrity issue behind it.",
+                      "Discusses the health effects of drugs and presents that as an ethical discussion."
+                    ],
+                    "keywords": [
+                      "unfair advantage",
+                      "uneven playing field",
+                      "integrity",
+                      "Performance enhancing drugs",
+                      "reputation",
+                      "participation rates"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough discussion of the ethical issues concerning the use of drugs to improve performance in sport; Provides relevant examples\n4 marks: Provides a discussion of the ethical issues concerning the use of drugs to improve performance in sport; Provides examples\n3 marks: Describes ethical issues concerning the use of drugs to improve performance in sport; May provide an example\n2 marks: Outlines ethical issues concerning drug use in sport\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-hms-hsc-2026-26-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Performance enhancing drugs (PED) such as anabolic steroids give athletes who choose to take them an ability to develop more muscle tissue and increase their body mass, giving them an unfair advantage over those who do not use them. This creates an uneven playing field, significantly disadvantaging those athletes who rely solely on their natural abilities.\n\nUsing drugs to improve performance also undermines the integrity of the sport. When cyclists test positive to PED, such as EPO, it tarnishes the sport’s reputation. This has the potential to lower participation rates among young people who do not wish to be part of a sport that is seen to ignore drug use by its most famous athlete.\n\nAudiences may want to witness achievements that fall beyond the limits of human performance. This is evident through the creation of the Enhanced Games, which allowed drugs to improve performance.",
+                        "feedback": "Meets the top row. It discusses fairness and integrity, gives examples such as anabolic steroids and cycling, and links the issues to young people's participation. A counter-argument would show a fuller discussion of both sides.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-26-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Using drugs to improve performance gives some athletes an unfair advantage over those who compete without them. It also damages the integrity of the sport, because spectators cannot trust the results.",
+                        "feedback": "Meets the middle row, which describes ethical issues. It names fairness and integrity, but it gives no example and does not weigh them against anything. Adding an example and a point on the other side would lift it.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-hms-hsc-2026-26-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Drugs in sport are against the rules.",
+                        "feedback": "Meets the lowest row. It states a rule, but names no ethical issue.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26",
+                    "hscSection": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section."
                   }
                 ]
               }

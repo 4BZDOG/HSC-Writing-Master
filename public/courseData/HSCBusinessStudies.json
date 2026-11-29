@@ -16794,6 +16794,77 @@
                     "hscQuestionNumber": "27",
                     "hscSection": "Section IV (20 marks). Attempt either Question 26 or Question 27. Allow about 35 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-25",
+                    "question": "The business has asked you to write a business report.\nIn your report:\n• describe the influence of globalisation and ethical responsibility on the operations management for this business\n• explain the importance of using the implementation, monitoring and controlling marketing process for this business\n• recommend appropriate global marketing strategies for this business.",
+                    "totalMarks": 20,
+                    "verb": "RECOMMEND",
+                    "linkedOutcomes": [
+                      "H1",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer treats the report as a report: a purpose, one section for each request in the question, and a recommendation the directors can act on. Each section links the business's stimulus figures to a decision.",
+                      "The Asia result, AUD $18 million against a plan of AUD $14 million, is the strongest evidence in the stimulus. The answer should use it to show why monitoring and controlling matter, not just repeat the numbers.",
+                      "Europe's and Asia's preferred coffee styles are the basis for customisation. A recommendation to standardise the whole product ignores the stimulus.",
+                      "NESA's criteria ask for globalisation and ethical responsibility to be described for this business. Answers that define them in general terms stay at the describing row."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing an essay with no report features, such as a heading, a purpose statement or an addressee.",
+                      "Describing the marketing process stages without saying why the Asia result requires control of the plan.",
+                      "Recommending global strategies with no reason linked to the Europe and Asia preferences in the stimulus.",
+                      "Treating ethical sourcing as a marketing claim only, with no effect on operations."
+                    ],
+                    "keywords": [
+                      "globalisation",
+                      "ethical responsibility",
+                      "implementation, monitoring and controlling",
+                      "global branding",
+                      "standardisation",
+                      "customisation",
+                      "global pricing",
+                      "competitive positioning"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a detailed description of the influence of globalisation and ethical responsibility on the operations management for this business; Provides a detailed explanation of the importance of using the implementation, monitoring and controlling marketing process for this business; Provides a comprehensive recommendation of appropriate global marketing strategies for this business; Presents a sustained, logical and cohesive business report integrating relevant business terminology and concepts\n13-16 marks: Provides a description of the influence of globalisation and ethical responsibility on the operations management for this business; Provides a sound explanation of the importance of using the implementation, monitoring and controlling marketing process for this business; Provides a recommendation of appropriate global marketing strategies for this business; Presents a logical and cohesive business report using relevant business terminology and concepts\n9-12 marks: Provides a description of the influence of globalisation and/or ethical responsibility on this business; Describes the importance of using the implementation and/or monitoring and/or controlling marketing process; Recommends a global marketing strategy(ies); Includes features of a business report and uses some basic business terminology and concepts\n5-8 marks: Outlines the influence of globalisation and/or ethical responsibility; Outlines the implementation and/or monitoring and/or controlling marketing process; Makes statements about a marketing strategy(ies); May include some basic business terminology and/or concepts\n1-4 marks: Makes some reference to operations and/or marketing; Uses basic business terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-25-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Report to the directors: international expansion of the premium coffee business\n\nPurpose\nThis report advises the directors on three matters: how globalisation and ethical responsibility affect operations management, why the implementation, monitoring and controlling of the marketing process matters, and which global marketing strategies will enhance brand recognition in Europe and Asia.\n\nGlobalisation and ethical responsibility in operations management\nGlobalisation shapes operations because coffee is grown in several countries, so the business can source beans from more than one region. This widens its options but also exposes it to changes in exchange rates, shipping costs and government policies in the countries it buys from. Operations must therefore be planned to protect quality while keeping supply reliable.\n\nEthical responsibility affects operations in the same way. Ensuring coffee is sourced ethically means checking that growers receive fair prices and that farming practices meet agreed standards. The business can show this through third-party certification such as Fairtrade, which gives customers an independent standard to rely on. Ethical sourcing can raise the cost of each kilogram of coffee, so the business must balance this cost against the premium its customers are prepared to pay.\n\nQuality expectations also differ between markets. European consumers prefer fruity and heavy coffee, while Asian consumers prefer sweet and smooth coffee, so roasting and blending must vary by region. Operations that can produce different blends without losing consistency will serve both markets better than a single standard product.\n\nImplementation, monitoring and controlling the marketing process\nImplementation includes developing a financial forecast, and the business's 2025 forecasts can now be tested against actual results. In Europe the business planned sales of AUD $10 million and achieved exactly that figure. In Asia it planned AUD $14 million but achieved AUD $18 million, which is AUD $4 million above plan. These results show why each stage of the marketing process matters. The Europe result suggests that the forecasting method works where demand is established, while the faster growth in Asia means the same method needs closer review there.\n\nMonitoring means comparing actual results with the plan. The Europe result shows the forecast was accurate for that market, while the Asia result shows demand is stronger than expected. If the business did not compare the two, it could under-supply Asian customers, lose sales to competitors and damage the brand it is trying to build.\n\nControlling means changing the plan when results differ from the forecast. The business should revise its financial forecast for Asia, review its production capacity there and decide whether its promotion budget should increase. Without this control, the business would keep relying on a forecast that has already proved too low.\n\nRecommended global marketing strategies\nI recommend three strategies, each linked to the business's aims.\n\nFirst, the business should use global branding to enhance brand recognition. A single brand name, logo and packaging style in both markets allows a customer who sees the product in Europe to recognise it in Asia. The Australian origin of the business can be presented as a point of difference in both markets.\n\nSecond, the business should combine standardisation with customisation. The brand and packaging should be standardised to reduce costs, while the blend should be customised to each market. A fruity, heavy blend for Europe and a sweet, smooth blend for Asia meet the stated preferences of consumers in each region.\n\nThird, the business should use global pricing based on competitive positioning. Its position should rest on quality and ethical sourcing rather than on the lowest price. Prices should cover the cost of ethical sourcing, be compared with competitors in each market and be reviewed as monitoring reveals actual sales.\n\nConclusion\nGlobalisation and ethical responsibility shape the operations that supply the business's coffee, and the marketing process must be monitored and controlled so that plans respond to actual results. Global branding, customisation of blends and global pricing based on competitive positioning will help the business meet its aims of stronger brand recognition, ethical sourcing and growth in both markets. The directors should review the Asian plan at regular intervals, so that each decision rests on results rather than on the original forecast.",
+                        "feedback": "Meets the 17-20 row: it describes globalisation and ethical responsibility for this business, explains implementation, monitoring and controlling using the Asia result, recommends three global strategies tied to the stimulus, and is written as a sustained business report.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Report to the directors of the coffee business\n\nGlobalisation affects the operations of this coffee business because the coffee is grown overseas, so the business has to source beans from other countries. Ethical responsibility also affects operations, because the business wants its coffee to be sourced ethically. This means the business must check its suppliers and may pay more for coffee.\n\nMarketing is also affected. The marketing process has three parts: implementation, monitoring and controlling. Implementation means carrying out the plan, monitoring means checking the results and controlling means changing the plan. The business planned AUD $14 million of sales in Asia and sold AUD $18 million. This means the forecast was not accurate and the business should update its plan for Asia. Monitoring also shows whether promotions are working in each market.\n\nThe business should use global marketing strategies. It could use global branding so that people in Europe and Asia recognise the brand. It could also change the blend of coffee for each market, since Europe likes fruity and heavy coffee and Asia likes sweet and smooth coffee. Pricing could also be different in each market to suit the market. Branding also shows ethical sourcing, which supports the aim of brand recognition.\n\nIn summary, the business has to deal with globalisation and ethical responsibility in its operations, use the marketing process to check its results and use global marketing strategies to grow its brand.",
+                        "feedback": "Meets the 9-12 row: it describes the influence of globalisation and ethical responsibility, describes the three stages of the marketing process and recommends global branding and blend changes in report form. It does not explain why the Asia result requires control or justify the recommendations, so a link from that result to a specific decision would lift it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Globalisation means the business must source its coffee from other countries. Ethical responsibility means the coffee must be sourced ethically. The marketing process includes implementation, monitoring and controlling, which the business should use to check its sales. One global strategy is global branding, so the brand is the same in every market.",
+                        "feedback": "Meets the 5-8 row: it outlines globalisation and ethical responsibility, outlines the marketing process and makes a statement about a global strategy, using some basic terminology. Explaining how each affects operations and marketing decisions would lift it to the 9-12 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "An Australian-owned business specialising in premium coffee wants to expand its international presence. With global coffee consumption increasing, the business is aiming to:\n• enhance brand recognition\n• ensure coffee is sourced ethically\n• meet the needs of coffee consumers in growing markets.\n\nStimulus: Diagram: a shaded box labelled Coffee markets with arrows pointing from it up to an oval labelled Europe and down to an oval labelled Asia. Europe: Planned sales 2025: AUD $10 million; Actual sales 2025: AUD $10 million; Coffee preference: Fruity and heavy. Asia: Planned sales 2025: AUD $14 million; Actual sales 2025: AUD $18 million; Coffee preference: Sweet and smooth.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply the hypothetical business situation\n• communicate using relevant business terminology and concepts\n• present a sustained, logical and cohesive response in the form of a business report",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25",
+                    "hscSection": "Section III (20 marks). Allow about 35 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bs-hsc-2026-25",
+                      "alt": "Diagram of a coffee business’s markets, with arrows to Europe and Asia showing planned and actual 2025 sales and coffee preferences",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bs-2026-25.png"
+                    },
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -18478,6 +18549,63 @@
                     "hscQuestionNumber": "25",
                     "hscSection": "Section III (20 marks). Allow about 35 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-24b",
+                    "question": "Predict an impact of this delay on operation’s management.",
+                    "totalMarks": 2,
+                    "verb": "PREDICT",
+                    "linkedOutcomes": [
+                      "H8",
+                      "H10",
+                      "H4"
+                    ],
+                    "markerNotes": [
+                      "The top answer names the new critical path and the new total time. The original path is AXYFG, 12 days. After the six-day delay to AB, ABCEFG takes 16 days, an increase of four days.",
+                      "A student who gives only the extra days, or only the new path, has part of the prediction. Adding six days straight to 12 (giving 18) ignores that the critical path changes."
+                    ],
+                    "commonStudentErrors": [
+                      "Adding the six-day delay straight to the total (12 + 6 = 18).",
+                      "Keeping AXYFG as the critical path after the delay.",
+                      "Calculating the new path but not saying what it means for production scheduling."
+                    ],
+                    "keywords": [
+                      "critical path",
+                      "AXYFG",
+                      "ABCEFG",
+                      "electrical device",
+                      "four days"
+                    ],
+                    "markingCriteria": "2 marks: Predicts an impact of the delay in activity AB on operation’s management accurately\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-24b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The critical path will change from AXYFG to ABCEFG. The electrical device will take an additional four days to make.",
+                        "feedback": "Meets the top row: it names the new critical path, ABCEFG, and the four-day increase in production time for the electrical device.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-24b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The critical path will be longer, so the device will take more time to make.",
+                        "feedback": "Meets the bottom row: it recognises that the delay lengthens production, but does not name the new path or quantify the effect. Naming ABCEFG and the four-day increase would make the prediction accurate.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "A critical path analysis for producing an electrical device is shown.\n\nStimulus: Network diagram with lettered nodes A, B, C, D, E, F, G, X and Y. Each line between two nodes is labelled with its duration in days: A to X 6 days; X to Y 3 days; Y to F 1 day; F to G 2 days; E to F 2 days; C to E 1 day; B to C 2 days; A to B 3 days; B to D 1 day; D to E 1 day.\n\nActivity AB is delayed by an additional six days.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(b)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bs-hsc-2026-24b",
+                      "alt": "Critical path network for producing an electrical device, with nodes A to G, X and Y and each activity labelled with its duration in days",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bs-2026-24b.png"
+                    }
                   }
                 ]
               },
@@ -19685,6 +19813,65 @@
                     "hscQuestionNumber": "27",
                     "hscSection": "Section IV (20 marks). Attempt either Question 26 or Question 27. Allow about 35 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-24c",
+                    "question": "With reference to a specific business, assess how operational performance objectives have been improved through supply chain management.",
+                    "totalMarks": 6,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H2",
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "The top answer shows the improvement to a named objective, dependability through distribution centres and flexibility through global sourcing, and traces each from the supply chain change to the objective and then to customers.",
+                      "NESA's sample says 'a supermarket chain', which describes a type of business rather than a specific one. The top row asks for specific reference, so naming the business is what lifts an answer above the explaining row.",
+                      "Defining supply chain management (logistics, e-commerce, global sourcing) without showing an improvement to a performance objective stays at the describing row."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining performance objectives and supply chain management without linking them.",
+                      "Claiming an improvement, such as faster delivery, without naming the performance objective it improves.",
+                      "Not naming a business, so the answer stays at the explaining row."
+                    ],
+                    "keywords": [
+                      "performance objective",
+                      "dependability",
+                      "flexibility",
+                      "global sourcing",
+                      "distribution centres",
+                      "supply chain management"
+                    ],
+                    "markingCriteria": "6 marks: Provides a comprehensive assessment of how operational performance objectives have been improved through supply chain management; Makes specific reference to a business\n5 marks: Provides a thorough assessment of how operational performance objectives have been improved through supply chain management; Makes specific reference to a business\n3-4 marks: Provides an explanation of how operational performance objective(s) have been improved through supply chain management; May make reference to a business\n2 marks: Describes operational performance objectives and/or supply chain management\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-24c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 6,
+                        "answer": "Logistics may involve the use of distribution centres, which could significantly improve the dependability performance objective. A supermarket chain uses distribution centres located near stores to minimise the time it takes to supply stock. In addition, the supermarket would be stocked more regularly, attracting more customers.\n\nThe global sourcing aspect of a supply chain management can lead to greater flexibility for businesses. A supermarket chain engages in purchasing supplies from many countries, to maintain stock during temporary shortages of products from various geographic regions. Therefore, greater flexibility could lead to more satisfied customers, and greater customer loyalty and repeat sales.",
+                        "feedback": "Meets the top row: it assesses two performance objectives, dependability and flexibility, improved through distribution centres and global sourcing, and refers to a supermarket chain.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-24c-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Logistics such as distribution centres help a business deliver its products more quickly and reliably, which improves dependability. Global sourcing gives a business more flexibility, because it can buy from several countries when one supplier runs short. These improvements show how supply chain management lifts performance objectives.",
+                        "feedback": "Meets the 3-4 row: it explains two improvements, dependability through distribution centres and flexibility through global sourcing, but names no business. Naming a business and tracing the effect on its customers would lift it to the top row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-24c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Dependability is a performance objective, and supply chain management includes logistics and global sourcing.",
+                        "feedback": "Meets the 2 row only: it names an objective and the supply chain activities but no improvement or link between them. Explaining how distribution centres improve dependability would lift it.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(c)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -20684,6 +20871,56 @@
                     "hscYear": 2016,
                     "hscQuestionNumber": "24(a)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–25. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-24a",
+                    "question": "Explain a disadvantage of a business holding stock.",
+                    "totalMarks": 2,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H10",
+                      "H4"
+                    ],
+                    "markerNotes": [
+                      "A disadvantage needs a consequence for the business: products that become obsolete, outdated or spoiled and lose value, or the rising cost of storing the stock.",
+                      "NESA's sample's second sentence, 'costs may increase', is vague. Naming the holding cost, such as storage, insurance or interest on stock bought with borrowed funds, is the stronger version."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating a disadvantage without explaining its effect on the business.",
+                      "Giving an advantage of holding stock, such as avoiding stock-outs, when the question asks for a disadvantage.",
+                      "Describing LIFO, FIFO or JIT rather than the cost or risk of holding stock."
+                    ],
+                    "keywords": [
+                      "stock",
+                      "obsolete",
+                      "outdated",
+                      "spoiled",
+                      "costs"
+                    ],
+                    "markingCriteria": "2 marks: Explains a disadvantage of a business holding stock\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-24a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "Holding on to stock increases the risk of products becoming obsolete, outdated or spoiled. The disadvantage is that the business’s costs may increase.",
+                        "feedback": "Meets the top row: it explains a disadvantage of holding stock, the risk of obsolete, outdated or spoiled products, and links it to the business's costs.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-24a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Stock can go out of date.",
+                        "feedback": "Meets the bottom row: it names a relevant risk of holding stock but does not explain its effect on the business. Saying why the stock loses value, and what that costs the business, would lift it to the top row.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(a)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -23742,6 +23979,66 @@
                     "hscYear": 2017,
                     "hscQuestionNumber": "22(b)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-23c",
+                    "question": "How do government regulations affect this business when marketing their product?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H1"
+                    ],
+                    "markerNotes": [
+                      "The top row ties a specific regulation to a specific marketing decision for this business, such as product labelling or truthful claims, and says what follows if the regulation is not followed.",
+                      "NESA's sample refers to 'different state laws'. Most of the rules that bind this marketing are largely national: the Australian Consumer Law and the Australia New Zealand Food Standards Code. A student who names them shows a stronger understanding.",
+                      "A list of regulations with no effect on marketing is the bottom row. Regulation also builds consumer trust, and a strong answer can name that benefit."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming laws, such as the Australian Consumer Law, without saying how they change the marketing.",
+                      "Describing government regulation in general terms with no example from marketing this biscuit.",
+                      "Treating regulation only as a cost, with no benefit to the brand."
+                    ],
+                    "keywords": [
+                      "accurate product labelling",
+                      "consumer confidence",
+                      "consumer protection",
+                      "truthful claims",
+                      "reputational damage",
+                      "compliance costs"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a detailed understanding of how government regulations affects the marketing of their product\n3 marks: Demonstrates a sound understanding of how government regulations affects the marketing of their product\n2 marks: Demonstrates some understanding of government regulations in marketing\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-23c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Government regulations will need to be followed to ensure accurate product labelling so it can generate consumer confidence in the product. Despite extra compliance costs from following different state laws, the business needs to follow consumer protection regulations, such as truthful claims, to create a trusted brand in the various markets it operates in. Adhering to government regulations when marketing will prevent potential costly fines and reputational damage from non-compliance.",
+                        "feedback": "Meets the top row: it details how labelling and consumer protection rules affect marketing, links truthful claims to a trusted brand across markets, and names the costs of non-compliance.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-23c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The business has to follow food labelling laws so the packets are correct.",
+                        "feedback": "Meets the middle row: it names a regulation and links it to packaging, but does not say how it changes the marketing decisions or what is at stake. Adding the effect on consumer trust or the cost of getting it wrong would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-23c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Government rules apply to businesses that sell food.",
+                        "feedback": "Meets the bottom row: it is accurate and relevant but says nothing about how the rules affect marketing.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A NSW biscuit manufacturer wants to expand distribution of its products to other states of Australia.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23(c)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -27185,6 +27482,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-23b",
+                    "question": "Explain an element of the promotion mix that this business could use.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4"
+                    ],
+                    "markerNotes": [
+                      "The top row names one element of the promotion mix and explains how it would work for this biscuit business and what it is meant to achieve for sales in the new states.",
+                      "The elements are advertising, personal selling and relationship marketing, sales promotions, publicity and public relations. Naming one without its mechanism is the middle row.",
+                      "NESA's sample explains a sales promotion through its intended effects: brand awareness, drawing customers from competitors and a greater market share. An element tied to the interstate expansion can earn full marks."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing several promotion elements, none of them explained.",
+                      "Describing advertising in general without linking it to expansion into other states.",
+                      "Confusing promotion with distribution, such as describing trucks or warehouses as a promotion."
+                    ],
+                    "keywords": [
+                      "sales promotion",
+                      "brand awareness",
+                      "market share",
+                      "competitors"
+                    ],
+                    "markingCriteria": "3 marks: Explains an element of the promotion mix this business could use\n2 marks: Describes an element of the promotion mix\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-23b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The business could offer customers a sales promotion whereby they receive two packets of biscuits for the price of one. The business would use this method of promotion to increase brand awareness and attract customers from its competitors, resulting in greater market share.",
+                        "feedback": "Meets the top row: it explains a sales promotion, two-for-one packets, and says what it is meant to do for brand awareness and market share against competitors.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-23b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The business could advertise its biscuits on television and social media in the new states.",
+                        "feedback": "Meets the middle row: it describes advertising as an element of the promotion mix, but does not explain how it would work or what it should achieve. Saying what the advertising should do for sales in the new states would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-23b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The business could promote its biscuits to new customers.",
+                        "feedback": "Meets the bottom row: it names promotion as an idea, but no element of the mix and no explanation.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A NSW biscuit manufacturer wants to expand distribution of its products to other states of Australia.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23(b)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -27989,6 +28344,65 @@
                     "hscYear": 2015,
                     "hscQuestionNumber": "21(b)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–25. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-23a",
+                    "question": "Outline TWO physical distribution issues when marketing this product.",
+                    "totalMarks": 3,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "H6",
+                      "H5",
+                      "H4"
+                    ],
+                    "markerNotes": [
+                      "The top row needs two distinct physical distribution issues, each outlined for these biscuits: how they are transported over distance, and how they are stored. Naming transport and warehousing without an outline is the middle row.",
+                      "NESA's sample calls biscuits a perishable good. Most packaged biscuits keep for months, so the stronger point is breakage in transit and stock handling, with shelf life as a secondary concern.",
+                      "Issues that arise from interstate distance, such as longer routes and more handling, outline the issue better than a general point about delivery."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming issues such as transport and warehousing without outlining either.",
+                      "Giving two versions of the same issue, such as two kinds of damage in transit, which counts as one issue.",
+                      "Describing marketing or pricing issues, which are not physical distribution."
+                    ],
+                    "keywords": [
+                      "transported",
+                      "warehousing",
+                      "perishable",
+                      "biscuits"
+                    ],
+                    "markingCriteria": "3 marks: Outlines TWO physical distribution issues when marketing this product\n2 marks: Outlines ONE physical distribution issue when marketing this product OR Identifies TWO physical distribution issues\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-23a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The manufacturer will need to ensure that biscuits are transported with care so they do not break. As biscuits are a perishable good, warehousing will need to occur so the biscuits do not go off.",
+                        "feedback": "Meets the top row: it outlines two physical distribution issues for this product, transporting the biscuits without breaking them and warehousing them so they do not go off.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-23a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Transport over long distances to other states could damage the biscuits.",
+                        "feedback": "Meets the middle row: it outlines one physical distribution issue, damage in transit over distance, but gives no second issue. Adding warehousing or stock handling as a second issue would lift it to the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-23a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The biscuits must reach other states.",
+                        "feedback": "Meets the bottom row only: it is relevant to moving the product, but outlines no issue. Naming what could go wrong on the way would lift it.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A NSW biscuit manufacturer wants to expand distribution of its products to other states of Australia.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "23(a)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -29454,6 +29868,73 @@
                     "hscYear": 2016,
                     "hscQuestionNumber": "21(a)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–25. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-22d",
+                    "question": "Explain a potential conflict between short-term and long-term financial objectives for Business B.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2",
+                      "H4",
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "The top answer names a specific conflict between two objectives, here profitability (short term) and solvency (long term), and explains why Business B's figures make the conflict real.",
+                      "NESA's sample reaches the conflict in its second paragraph: the net profit Business B needs for short-term expenses must go to repaying long-term debt. A student who stops at naming the objectives is at the describing row.",
+                      "Business B's higher return on equity and its gearing are useful context, but the answer must draw the conflict from them. A list of ratios is not an explanation."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining short-term and long-term objectives separately, with no conflict between them.",
+                      "Listing the ratios from the table without saying what they mean for the objectives.",
+                      "Treating profitability and solvency as both achievable at once, with no trade-off."
+                    ],
+                    "keywords": [
+                      "short-term financial objective",
+                      "long-term financial objective",
+                      "profitability",
+                      "solvency",
+                      "gearing ratio",
+                      "net profit"
+                    ],
+                    "markingCriteria": "4 marks: Provides a detailed explanation of a potential conflict between short-term and long-term financial objectives for Business B\n3 marks: Provides a sound explanation of a potential conflict between short-term and long-term financial objectives for Business B\n2 marks: Describes a potential conflict between short-term and long-term financial objectives\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-22d-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "There may be conflict between the short-term financial objective of profitability and the long-term financial objective of solvency. Business B has a higher gearing ratio indicating they are heavily indebted and would face challenges in covering their long-term debts. Business B has a higher return on equity ratio.\n\nIn the short-term, the business will not be able to use net profit as an internal source of finance to fund short term expenses, such as stock. The net profit generated will need to be used to repay the long-term debt accumulated by the business to remain solvent.",
+                        "feedback": "Meets the top row: it names a conflict between profitability and solvency, explains that Business B's gearing means profit must repay long-term debt, and shows how this limits short-term funding. Each point is tied to the figures in the table.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-22d-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "There may be conflict between short-term profitability and long-term solvency. Business B has a high gearing ratio.",
+                        "feedback": "Meets the middle row: it names the two objectives and a conflict between them, but does not say why the conflict arises. Explaining that profit used to repay long-term debt cannot fund short-term needs would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-22d-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Business B has high debt and needs money for both short-term and long-term things.",
+                        "feedback": "Meets the bottom row: it refers to short-term and long-term needs for Business B, but names no objective and no conflict.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(d)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bs-hsc-2026-22d",
+                      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bs-2026-22.png"
+                    }
                   }
                 ]
               },
@@ -31436,6 +31917,69 @@
                     "hscYear": 2016,
                     "hscQuestionNumber": "21(b)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–25. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-27",
+                    "question": "Evaluate the effects of internal and external sources of finance on financial management.",
+                    "totalMarks": 20,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H1"
+                    ],
+                    "markerNotes": [
+                      "The top answer evaluates the trade-off between internal and external sources: retained profits are cheap and flexible but limited, while debt and equity bring obligations and control effects. Each effect is traced into cash flow, working capital, gearing or solvency.",
+                      "Using one business with figures, here Business B from Question 22, gives the evaluation a case. The figures must be used accurately: total liabilities of 385 000 give a gearing of 3.85:1, and net profit of 30 000 gives a return on equity of 30 per cent.",
+                      "NESA's answers-could-include list mentions debt, equity, cash flow management and working capital. An answer that names them but does not show how each affects financial management is at the describing row."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining internal and external sources without evaluating their effects on financial management.",
+                      "Stating that debt is risky without linking the risk to repayments, interest or cash flow.",
+                      "Using ratios from the case without saying what they show about solvency or liquidity.",
+                      "Treating equity as having no effect, when it dilutes ownership and control."
+                    ],
+                    "keywords": [
+                      "retained profits",
+                      "external sources",
+                      "gearing",
+                      "working capital",
+                      "cash flow",
+                      "debt",
+                      "equity",
+                      "solvency"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive evaluation of the effects of internal and external sources of finance on financial management; Applies relevant case study/studies and contemporary business issues; Presents a sustained, logical and cohesive response and communicates clearly using relevant business terminology and concepts\n13-16 marks: Provides a sound evaluation of the effects of internal and external sources of finance on financial management; Uses relevant case study/studies and contemporary business issues; Presents a logical and cohesive response using relevant business terminology and concepts\n9-12 marks: Provides some evaluation of the effects of internal and/or external sources of finance on financial management; Makes reference to case study/studies and contemporary business issues; Communicates using business terminology and concepts\n5-8 marks: Describes some aspects of internal and/or external sources of funds and/or financial management; Makes limited reference to case study/studies and/or contemporary business issues; Communicates using some business terminology and/or concepts\n1-4 marks: Makes limited reference to finance management; May identify case study/studies; Uses basic business terminology and/or concepts",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-27-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Internal and external sources of finance affect financial management because each source changes the business's cost, risk and control of its cash flow. Internal sources, mainly retained profits, are the cheapest and carry the least risk, but they are limited by the profit the business earns. External sources, mainly debt and equity, can supply large amounts of funds, but they bring obligations: interest and repayments for debt, and a share of ownership and profit for equity.\n\nTo evaluate these effects, consider Business B, a hypothetical business with total equity of $100 000, current liabilities of $65 000 and non-current liabilities of $320 000. Its total liabilities are $385 000, so its gearing is 3.85:1. Its net profit is $30 000, which gives a return on equity of 30 per cent. The business is therefore heavily dependent on external debt, and its profit is modest relative to that debt.\n\nThe first effect is on working capital. Retained profits can fund current assets such as stock and receivables without any repayment, which keeps cash flow under the business's control. External short-term funds, such as an overdraft, must be repaid within the year, so the business must plan its cash flow to meet those repayments. For Business B, current liabilities of $65 000 are small against its total debt, so the short-term pressure is less than the long-term burden. Its current assets of $85 000 against current liabilities of $65 000 give a current ratio of about 1.3:1, so it can meet its short-term obligations, but only just. Lenders watch this ratio closely, because a ratio near one leaves little room for a fall in receivables or stock sales.\n\nThe effect on solvency is the more serious concern. A gearing ratio of 3.85:1 means that lenders have funded far more of the business than its owners have. Interest on the long-term debt must be paid whether or not profit is earned, so a larger share of net profit goes to lenders. If profits fall, the business may struggle to meet repayments, and lenders may refuse further borrowing. Retained profits would reduce this dependence, but Business B's modest profit limits how much it can add to retained profits each year.\n\nExternal sources can be effective when they are matched to the purpose. Business B's long-term funds of $420 000, made up of non-current liabilities and equity, exceed its non-current assets of $400 000. Long-term funds financing long-term assets is consistent with the matching principle, so the structure is not unreasonable. The concern is the scale of the borrowing relative to equity, not its purpose.\n\nEquity is the other external source. Issuing new shares would reduce gearing and remove the obligation of fixed repayments, but it dilutes the ownership and control of existing owners and spreads profit across more shares. With a return on equity of 30 per cent, a larger equity base would lower the return to each owner unless profit grew as well, so the choice depends on whether the business puts more weight on solvency or on profitability.\n\nOverall, internal sources have the most favourable effect on financial management because they keep cash flow flexible and reduce risk, but they build slowly. External sources allow growth and the matching of long-term needs, but they increase the pressure on cash flow and solvency. The effect of each depends on the balance between them. The balance should shift as the business's profits grow and its gearing falls. A business that relies only on internal sources may miss growth opportunities, while one that relies heavily on debt may face insolvency in a downturn.\n\nFor Business B, the most effective approach is to keep using external debt for long-term assets, as it already does, while retaining more profit to reduce gearing over time and to protect cash flow for working capital. This balance protects solvency and liquidity while allowing growth. The effects of each source are therefore interdependent, and sound financial management depends on managing both together.",
+                        "feedback": "Meets the 17-20 row: it evaluates internal and external sources through their effects on cash flow, working capital, gearing and solvency, uses Business B's figures accurately, and reaches a judgement on the balance between sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-27-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Internal sources of finance are funds the business generates itself, mainly retained profits. External sources include debt, such as loans and overdrafts, and equity, such as new shares. Each source affects financial management in different ways.\n\nRetained profits do not need to be repaid and do not cost interest, so they are a cheap source of funds. They can be used to pay for stock and other working capital. However, a business can only retain the profit it earns, so this source may not be enough for growth.\n\nExternal debt gives a business funds quickly. Business B has total liabilities of $385 000 and total equity of $100 000, so its gearing ratio is 3.85:1. This means it depends heavily on borrowed funds. Its current ratio of about 1.3:1 suggests it can meet short-term debts, but only just. Repayments must be made on time, which affects cash flow management. If profit falls, the business may not be able to pay its debts. A business with both high debt and low profit faces the greatest risk.\n\nEquity from new shares does not have to be repaid, but the owners share control and profit. Financial management must take this into account when planning how much to raise.\n\nFinancial managers therefore have to balance internal and external sources. Business B should keep some profit in the business and manage its debt carefully so that it can meet its repayments.",
+                        "feedback": "Meets the 9-12 row: it describes internal and external sources and gives some effects on cash flow and gearing, with reference to Business B and terms such as working capital. The effects are mostly described. The answer does not weigh the trade-off between sources for solvency and profitability, which would move it to the 13-16 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-27-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Internal sources include retained profits, which do not have to be repaid. External sources include debt and equity. Debt has to be repaid with interest, which affects cash flow. Business B has a high gearing ratio, which means it has borrowed a lot of money. Financial management must plan for this.",
+                        "feedback": "Meets the 5-8 row: it describes internal and external sources and makes a statement about the effect of debt on cash flow, with a little reference to Business B. It does not evaluate the effects on financial management; explaining the trade-off between retained profits and debt would lift it.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply relevant business case study/studies and contemporary business issues\n• communicate using relevant business terminology and concepts\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27",
+                    "hscSection": "Section IV (20 marks). Attempt either Question 26 or Question 27. Allow about 35 minutes for this section."
                   }
                 ]
               },
@@ -33038,6 +33582,60 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "24(a)",
                     "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-22a",
+                    "question": "Name ONE current liability found on a balance sheet.",
+                    "totalMarks": 1,
+                    "verb": "IDENTIFY",
+                    "linkedOutcomes": [
+                      "H8",
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "One item is enough, but it must be a current liability: a debt due within twelve months. The non-current liabilities row of the table is not current.",
+                      "NESA's sample is 'Accounts payable'. An answer that names 'payables', an overdraft or short-term loans shows the same understanding, because the mark depends on the category of the item, not its wording."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a non-current liability from the table, such as the non-current liabilities row.",
+                      "Naming an asset or equity item, such as total equity, which is not a liability."
+                    ],
+                    "keywords": [
+                      "accounts payable",
+                      "payables",
+                      "overdraft",
+                      "short-term loans"
+                    ],
+                    "markingCriteria": "1 mark: Names ONE current liability correctly",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-22a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 1,
+                        "answer": "Accounts payable",
+                        "feedback": "Meets the only row: it names a current liability correctly. Accounts payable is money owed to suppliers and due within a year, so it is a current liability.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-22a-2",
+                        "source": "AI",
+                        "mark": 0,
+                        "answer": "Non-current liabilities",
+                        "feedback": "Scores no mark: non-current liabilities are due after twelve months, so the answer names the wrong category. Checking whether the item is due within a year would fix it.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(a)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bs-hsc-2026-22a",
+                      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bs-2026-22.png"
+                    }
                   }
                 ]
               },
@@ -33627,6 +34225,64 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bs-2015-24.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-22b",
+                    "question": "Calculate the gearing of Business B. Show all working.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "H10",
+                      "H8",
+                      "H2",
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Full marks need the working shown: the formula, total liabilities added from both the current (65 000) and non-current (320 000) rows, then division by total equity (100 000).",
+                      "NESA's sample line '65 000 + 320 000 ÷ 100 000' has no brackets. Read literally it gives 65 003.2, so the intended working is (65 000 + 320 000) ÷ 100 000. Students should write the brackets.",
+                      "The sample gives the answer as both 3.85:1 and 385%."
+                    ],
+                    "commonStudentErrors": [
+                      "Using only non-current liabilities (320 000) as total liabilities, which gives 3.2:1.",
+                      "Inverting the ratio, dividing total equity by total liabilities, which gives about 0.26.",
+                      "Giving the final figure with no working, which fails the 'shows all working' requirement."
+                    ],
+                    "keywords": [
+                      "gearing ratio",
+                      "Total liabilities",
+                      "Total equity",
+                      "3.85:1"
+                    ],
+                    "markingCriteria": "2 marks: Calculates the gearing of Business B correctly; Shows all working\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-22b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The gearing ratio of Business B is:\n\nTotal liabilities ÷ Total equity\n\n65 000 + 320 000 ÷ 100 000 = 3.85:1 or 385%",
+                        "feedback": "Meets the top row: the formula is shown, total liabilities are added from both the current and non-current rows, and the division gives 3.85:1. The working line lacks brackets, which students should not copy.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-22b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Total liabilities ÷ Total equity. 65 000 + 320 000 = 385 000 ÷ 100 000 = 3.5:1",
+                        "feedback": "Meets the bottom row: the formula and the total liabilities are correct and the working is shown, but the division is wrong. 385 000 ÷ 100 000 is 3.85, not 3.5; checking the last step would lift it to the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(b)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bs-hsc-2026-22b",
+                      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bs-2026-22.png"
+                    }
                   }
                 ]
               },
@@ -33741,6 +34397,72 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-22c",
+                    "question": "Compare the return on equity ratio of Business A and Business B. Include calculations in your answer.",
+                    "totalMarks": 3,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "H10",
+                      "H8",
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "The top answer does two things: it finds net profit for each business (gross profit less expenses), divides by total equity, and then compares the two percentages.",
+                      "Business A earns the larger net profit (40 000 against 30 000), yet Business B has the higher return because its equity is smaller (100 000 against 160 000). The comparison should explain this, not stop at the two percentages.",
+                      "NESA's sample states the comparison in words and then shows the working. A table of calculations with no comparison sentence is the middle row."
+                    ],
+                    "commonStudentErrors": [
+                      "Using gross profit instead of net profit, which gives 93.75% for Business A and 150% for Business B.",
+                      "Concluding that Business A has the higher return because it earns more net profit, without dividing by equity.",
+                      "Giving the two percentages without any comparison sentence."
+                    ],
+                    "keywords": [
+                      "return on equity",
+                      "Net Profit",
+                      "Business A",
+                      "Business B",
+                      "Return on Owners Equity"
+                    ],
+                    "markingCriteria": "3 marks: Provides an accurate comparison of the profitability of Business A and Business B; Includes relevant calculations\n2 marks: Provides some comparison of the profitability of Business A and Business B; Includes relevant calculations\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-22c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The return on equity varies with Business A achieving 25% and Business B achieving 30%. This means for every $1 invested Business B generates 30¢ return as opposed to 25¢ for Business A. Therefore, Business B has a higher return on equity than Business A.\n\nBusiness A\nNet Profit = 150 000 – 110 000 = 40 000\nReturn on Owners Equity = 40 000 ÷ 160 000 = 25%\n\nBusiness B\nNet Profit = 150 000 – 120 000 = 30 000\nReturn on Owners Equity = 30 000 ÷ 100 000 = 30%",
+                        "feedback": "Meets the top row: it compares the two returns accurately and includes the calculations. It explains the comparison in words before showing the working.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-22c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Business A: gross profit ÷ total equity = 150 000 ÷ 160 000 = 93.75%. Business B: 150 000 ÷ 100 000 = 150%. Business B has the higher return on equity.",
+                        "feedback": "Meets the middle row: it compares the two businesses with calculations, but uses gross profit rather than net profit, so both percentages are wrong. Subtracting expenses before dividing would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-22c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Business A has a higher net profit than Business B, so Business A has the higher return on equity.",
+                        "feedback": "Meets the bottom row: it says something relevant about profit but makes no calculation. The conclusion is wrong, because return on equity depends on equity as well as profit.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "The financial information of two businesses is shown.\n\nStimulus: Table with a blank top-left heading cell and columns Business A ($) and Business B ($). Rows: Current assets 150 000 and 85 000; Non-current assets 300 000 and 400 000; Gross profit 150 000 and 150 000; Expenses 110 000 and 120 000; Current liabilities 100 000 and 65 000; Non-current liabilities 190 000 and 320 000; Total equity 160 000 and 100 000. Beneath the table, under the label Additional information:, the printed formulas are Debt to equity ratio = total liabilities ÷ total equity and Return on equity ratio = net profit ÷ total equity.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22(c)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.",
+                    "scenarioImage": {
+                      "id": "prompt-bs-hsc-2026-22c",
+                      "alt": "Table of financial information for Business A and Business B, with the debt to equity and return on equity formulas beneath it",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bs-2026-22.png"
+                    }
                   }
                 ]
               },
@@ -38518,6 +39240,65 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bs-2015-25.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-21b",
+                    "question": "Explain the interdependence between human resources and finance when the business implements this plan.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "The top answer explains the link: the separation process must be carried out legally before finance can make the correct payouts, so each function depends on the other's work.",
+                      "Naming both functions and saying they work together describes the interdependence. The explanation shows what one function must do for the other.",
+                      "Artificial intelligence is the context for the question, not its subject. An answer that debates whether the bank should use AI does not answer the question."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing human resources and finance separately, with no link between them.",
+                      "Explaining what redundancy is rather than how the two functions must work together to carry it out."
+                    ],
+                    "keywords": [
+                      "separation",
+                      "human resource",
+                      "financial management",
+                      "redundant",
+                      "redundancies",
+                      "financial costs"
+                    ],
+                    "markingCriteria": "3 marks: Explains the interdependence between human resources and finance in this business\n2 marks: Describes the interdependence between human resources and finance\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-21b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The Australian bank needs to utilise the separation component of the human resource process to ensure it legally makes staff redundant. Human resource management must communicate with financial management to facilitate correct financial payouts to redundant employees. The finance department needs to plan for adequate funds to cover the financial costs of redundancies.",
+                        "feedback": "Meets the top row. It explains a chain of dependence: separation is needed to make redundancies legal, human resources must pass accurate information to finance, and finance must plan funds for the costs.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-21b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Human resources handles the staff who are made redundant, and finance pays out their entitlements. The two departments need to work together on the redundancies.",
+                        "feedback": "Meets the middle row: it names both functions and says they work together on the redundancies, but does not explain what one passes to the other. Saying that the separation process determines the payouts finance must make would lift it to the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-21b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The bank has a human resources department and a finance department.",
+                        "feedback": "Meets the bottom row: accurate information about the bank, but nothing about how the two functions relate. Naming one task that depends on the other would lift it.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "An Australian bank is planning to replace some of its employees with artificial intelligence.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(b)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -38907,6 +39688,55 @@
                     "isPastHSC": true,
                     "hscYear": 2021,
                     "hscQuestionNumber": "23(b)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-21a",
+                    "question": "Why would this business decide to use a contractor?",
+                    "totalMarks": 2,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H2",
+                      "H4"
+                    ],
+                    "markerNotes": [
+                      "The top answer gives one reason specific to this business: financial management is not a core function of a clothing designer, and a contractor brings specialised skills the designer may lack.",
+                      "A reason that could apply to any business, such as saving money, is not enough. The answer has to say why this designer would decide to outsource."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing what a contractor does rather than why this business would choose one.",
+                      "Giving a generic reason, such as saving time, that is not linked to the designer's financial management."
+                    ],
+                    "keywords": [
+                      "contractor",
+                      "outsource",
+                      "core function",
+                      "specialised skills",
+                      "financial management"
+                    ],
+                    "markingCriteria": "2 marks: Provides a relevant reason why this business would decide to use a contractor\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-21a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The clothing designer would outsource financial management since this is not a core function of their business. The contractor would have specialised skills in financial management.",
+                        "feedback": "Meets the top row. It gives a relevant reason, that financial management is not the designer's core function, and adds that a contractor brings specialised skills. Both points are tied to this business.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-21a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They would get someone else to do the money side of the business.",
+                        "feedback": "Meets the bottom row only: it is relevant but gives no reason for the decision. Naming why a contractor suits this task, such as specialised skills, would lift it to the top row.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "A local clothing designer outsources their financial management to a contractor.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(a)",
                     "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
@@ -39423,6 +40253,65 @@
                     "hscYear": 2016,
                     "hscQuestionNumber": "28",
                     "hscSection": "Section IV (20 marks). Attempt either Question 27 or Question 28. Allow about 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-21c",
+                    "question": "Discuss the possible impact of this law on employees and employers.",
+                    "totalMarks": 5,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H1"
+                    ],
+                    "markerNotes": [
+                      "The question asks for both sides. An answer that discusses only employees, or only employers, is capped at the middle row however detailed it is.",
+                      "NESA's sample gives a benefit and a cost on each side: clear boundaries and a better corporate culture for employers, protection for employees, and disruption to efficiency as a disadvantage.",
+                      "The law is given in the stimulus. The marker looks for reasoning about its effects, not a summary of what the law says."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing what the law says without discussing its impact on either group.",
+                      "Discussing the benefit to employees and ignoring what the law means for employers, which limits the answer to the lower rows."
+                    ],
+                    "keywords": [
+                      "corporate culture",
+                      "clear boundaries",
+                      "personal time",
+                      "efficiency",
+                      "communication breakdowns",
+                      "employers"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed discussion of the possible impact of this law on BOTH employees and employers\n4 marks: Provides a sound discussion of the possible impact of this law on BOTH employees and employers\n3 marks: Provides some discussion of the possible impact of this law on employees and employers\n2 marks: Demonstrates some understanding of this legal influence on employees OR employers\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-21c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The new law will support employers to improve current corporate culture since the law provides clear boundaries for appropriate communication, minimising interference into personal time of employees. This law will protect employees who decide not to respond to communications outside of work hours. A disadvantage of the law is that there could be disruptions to the overall efficiency of the business, as there could be communication breakdowns between employees and employers.",
+                        "feedback": "Meets the top row. It discusses the law's impact on employers, through corporate culture and clear boundaries, and on employees, through protection, and it adds a disadvantage with a reason. Each point is a chain of effect rather than a statement.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-21c-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The law would help employees because they will not be contacted after work. Employers may find it harder to reach staff when there is an urgent problem.",
+                        "feedback": "Meets the middle row: it discusses one effect on each group, but each is a single sentence with no reasoning about corporate culture or efficiency. Developing one of these into a chain of effects would lift it to the top row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-21c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The law gives employees the right to disconnect from work.",
+                        "feedback": "Meets the bottom row: it states what the law does, without any impact on employees or employers. Discussing what that right changes for each group would lift it.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Laws have been introduced to give employees the right to disconnect from their employer outside of their working hours.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(c)",
+                    "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
                   }
                 ]
               },
@@ -41448,6 +42337,68 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-hsc-2026-26",
+                    "question": "Evaluate the effects of development and maintenance processes on human resource management.",
+                    "totalMarks": 20,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer evaluates both processes, not just describes them: it sets out what development and maintenance achieve for the bank, the limits of each, and which is more important, and why.",
+                      "The case is the Australian bank replacing some staff with artificial intelligence. Answers that apply this case to the skills gap and the disputes it creates reach the sound row; general examples stay at the describing row.",
+                      "Indicators such as staff turnover, absenteeism and worker satisfaction turn an evaluation into a test of the processes. An answer that names one and says what it would show is stronger."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing development and maintenance as a list of steps without judging their effects.",
+                      "Treating development and maintenance as the same process, with no distinction between building skills and keeping staff.",
+                      "Evaluating one process only, which leaves the answer one-sided.",
+                      "Writing a generic answer on HR that never returns to the bank case."
+                    ],
+                    "keywords": [
+                      "maintenance",
+                      "training and development",
+                      "performance management",
+                      "rewards",
+                      "workplace disputes",
+                      "corporate culture",
+                      "worker satisfaction"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive evaluation of the effects of development and maintenance processes on human resource management; Applies relevant case study/studies and contemporary business issues; Presents a sustained, logical and cohesive response and communicates clearly using relevant business terminology and concepts\n13-16 marks: Provides a sound evaluation of the effects of development and maintenance processes on human resource management; Uses relevant case study/studies and contemporary business issues; Presents a logical and cohesive response using relevant business terminology and concepts\n9-12 marks: Provides some evaluation of the effects of development and/or maintenance processes on human resource management; Makes reference to case study/studies and contemporary business issues; Communicates using business terminology and concepts\n5-8 marks: Describes some aspects of development and/or maintenance processes and/or human resource management; Makes limited reference to case study/studies and/or contemporary business issues; Communicates using some business terminology and/or concepts\n1-4 marks: Makes limited reference to human resource management; May identify case study/studies; Uses basic business terminology and/or concepts",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-bs-hsc-2026-26-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Development and maintenance are two of the four processes of human resource management, alongside acquisition and separation. Development builds the skills that staff need now and in the future, while maintenance keeps those staff motivated, productive and willing to stay. The effects of these processes can be judged by how well the business keeps and uses its people through change. This essay uses the case of an Australian bank that plans to replace some employees with artificial intelligence, which creates a clear need for both processes.\n\nDevelopment has a strong positive effect in this case. Training and development can prepare the bank's remaining staff for roles that work alongside artificial intelligence, such as analysing customer data or advising customers on complex products. Reskilling reduces the need for redundancies, keeps experienced staff who know the bank's customers and shows employees that the bank values them. Development also helps the bank adapt, because the skills it needs will keep changing as the technology improves. This is also a question of fairness: staff who are not offered training may feel excluded, which affects their satisfaction.\n\nHowever, development has limits. Training is expensive and takes staff away from their work, so the bank must weigh its cost against the benefit. Training may be wasted if employees are unwilling to change or if the new roles do not exist when the training ends. Some employees may see development as a sign that they will be replaced anyway, which reduces its effect on their commitment. Training that is not linked to the bank's strategy may also be seen as a cost rather than an investment, which weakens the case for development.\n\nMaintenance processes determine whether the benefits of development last. Performance management can be developmental or administrative. When it is developmental, managers give feedback that helps staff move into new roles and identifies who can be prepared for them. When it is administrative, it focuses on discipline and can damage morale during change. Rewards, both monetary and non-monetary, also matter. A strong corporate culture, built on open communication and fair treatment, makes these processes more effective, because staff are more willing to accept performance feedback. Recognising staff who learn new skills encourages others to take part, while pay that ignores these efforts may cause capable staff to leave.\n\nWorkplace disputes are a key test of maintenance. Changes in job roles and redundancies can create disputes over fairness, and poorly managed disputes lead to lower productivity, absenteeism and staff turnover. Negotiation, mediation and clear grievance procedures allow the bank to resolve disputes without damaging trust. Where disputes are handled through these processes, worker satisfaction is more likely to be maintained through the change.\n\nThe effects can be measured through indicators such as changes in staff turnover, absenteeism, levels of disputation and worker satisfaction. If these indicators improve after a development program, development is effective. If they worsen while development continues, maintenance has failed to sustain the gains. Benchmarking these variables against similar businesses gives the bank a standard for judging its results. Evaluation also depends on timing: in the first months of the change, disputes and turnover may rise even when the processes are working well, so the bank should judge its maintenance over a longer period.\n\nOverall, development has the greater effect in the short term because it addresses the skills gap that the bank's plan creates. Maintenance has the greater effect in the longer term because it decides whether employees who stay remain engaged and productive. The two processes are interdependent: development without maintenance produces skilled staff who leave for better conditions, while maintenance without development keeps staff whose skills are out of date.\n\nThe bank should therefore combine development linked to specific new roles with maintenance that keeps staff committed through fair rewards, clear performance management and effective resolution of disputes. This combination is most likely to keep skilled staff, reduce disputes and protect the bank's performance as artificial intelligence changes its work.",
+                        "feedback": "Meets the 17-20 row: it evaluates the effects of development and maintenance, applies the bank case throughout, weighs the limits of each process and reaches a judgement on which matters more, and why.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-26-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Development and maintenance both affect human resource management. Development is the training of staff to build their skills, and maintenance is the process of keeping staff productive and committed. In a bank that replaces some staff with artificial intelligence, development could help the remaining employees learn to work with the new technology, which may reduce the number of redundancies. This would help the bank keep staff who know its customers.\n\nDevelopment has some disadvantages. It is expensive and takes time, and some staff may not want to learn new skills. The bank may also spend money on training for roles that are later not needed. Training can also lead staff with new skills to leave for competitors.\n\nMaintenance is also important. Performance management gives staff feedback on their work, and rewards such as pay and recognition keep them motivated. Good performance management also shows staff what the bank expects from them during change. If staff feel that the change is unfair, they may take industrial action or leave, which increases the cost of staff turnover. Workplace disputes can be resolved through negotiation or mediation so that the bank continues to operate smoothly.\n\nOverall, development helps the bank adapt to the change and maintenance keeps staff in the business after the change. The bank should use both processes, because development alone does not keep staff satisfied.",
+                        "feedback": "Meets the 9-12 row: it provides some evaluation of development and maintenance, refers to the bank case and uses terms such as performance management and workplace disputes. The evaluation is brief and one-sided in places; developing the advantages and disadvantages of each process, and linking them to indicators such as staff turnover, would lift it to the 13-16 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-bs-hsc-2026-26-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Development is training staff to build their skills. Maintenance includes performance management and rewards to keep staff motivated. An Australian bank replacing staff with artificial intelligence could use training to help workers learn new skills. Rewards may also help keep staff. Workplace disputes can happen when staff are unhappy with changes.",
+                        "feedback": "Meets the 5-8 row: it describes development and maintenance and makes limited reference to the bank case, using some terms. It does not evaluate the effects of either process; saying what training does for the bank's staff turnover would move it towards the 9-12 row.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply relevant business case study/studies and contemporary business issues\n• communicate using relevant business terminology and concepts\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26",
+                    "hscSection": "Section IV (20 marks). Attempt either Question 26 or Question 27. Allow about 35 minutes for this section."
                   }
                 ]
               },

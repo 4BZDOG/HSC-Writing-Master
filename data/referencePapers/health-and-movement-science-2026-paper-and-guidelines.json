@@ -1,0 +1,465 @@
+{
+  "year": 2026,
+  "course": "Health and Movement Science",
+  "papers": [
+    "2026-hsc-health-and-movement-science.pdf",
+    "2026-hsc-health-and-movement-science-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "21",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline the importance of being a critical health consumer. Provide an example to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Outlines the importance of being a critical health consumer ; Provides a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information of the importance of being a critical health consumer"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "It is important to make informed decisions for your health. Consumers should question the reliability of information to ensure that they avoid misinformation and protect their personal safety. For example, health information should come from reputable sources that base their information on clinical studies, such as government publications.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe why an athlete may decide to supplement their diet with creatine products. Provide an example to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes why an athlete may decide to supplement their diet with creatine products ; Provides a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines why an athlete may decide to supplement their diet with creatine products ; May include an example"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Creatine supplementation increases phosphocreatine stores, which allows athletes to produce more ATP energy to fuel muscles during high-intensity exercise such as sprinting. Athletes may choose to supplement their diet with creatine to improve their performance as it increases their muscle mass, leading to greater power output.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Justify measures health agencies need to take to ensure the privacy and confidentiality of personal information. Provide examples to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Justifies measures that health agencies need to take to ensure the privacy and confidentiality of personal information ; Provides relevant examples"
+        },
+        {
+          "marks": "4",
+          "text": "Explains measures that health agencies need to take to ensure the privacy and confidentiality of personal information ; Provides examples"
+        },
+        {
+          "marks": "3",
+          "text": "Describes measures that health agencies need to take to ensure the privacy and confidentiality of personal information ; May provide an example"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines measure(s) health agencies take in terms of their data security"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Health services such as Medicare have been integrated with the Australian government platform myGov which requires extensive personal verification to sign in as well as multifactor authentication to access your personal records. These platforms must ensure that data is encrypted to increase the security of personal data. These security measures assist in reducing the ability for data to be accessed by third parties or hackers.\n\nOrganisations that have access to health data through digital health platforms have a responsibility to train staff to ensure that personal information is securely managed and de-identified within the platform. Health agencies such as My Health Record must ensure that staff are actively following the Australian Privacy Principles that govern the standards in which data is collected, used and handled to ensure the safety of personal information required by these digital health agencies.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How can plyometric training methods influence performance in TWO different sports?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Explains how plyometric training methods influence performance in TWO different sports ; Provides relevant examples"
+        },
+        {
+          "marks": "4",
+          "text": "Describes how plyometric training methods influence performance in TWO different sports ; Provides examples"
+        },
+        {
+          "marks": "3",
+          "text": "Describes plyometric training method(s) in TWO different sports ; Provides example(s)"
+        },
+        {
+          "marks": "2",
+          "text": "Identifies the influence of plyometric training methods"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Plyometric training uses explosive body weight movements that quickly generate muscle force through the stretch-shortening cycle. Exercises such as box jumps enable a 100 m sprinter to develop maximum force in a minimal amount of time, leading to faster acceleration out of the blocks and overall speed.\n\nPlyometric training enables basketball players to increase their vertical jump height through exercises such as single legged squat jumps. This is crucial for rebounding, enabling a team to improve their performance by gaining possession and an increase in their teams attacking play.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples. Provide an example to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples ; Provides a relevant example"
+        },
+        {
+          "marks": "4",
+          "text": "Explains an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples ; Provides an example"
+        },
+        {
+          "marks": "3",
+          "text": "Describes an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples ; May provide an example"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines an action that can be implemented to improve the health status of Aboriginal and Torres Strait Islander Peoples"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Shared decision making emphasises partnerships between Aboriginal and Torres Strait Islander Peoples, governments and health organisations to achieve the best possible healthcare for the group.\n\nAn example of this is the Coalition of Peaks as part of the National Agreement on ‘Closing the Gap’ initiative. Aboriginal and Torres Strait Islander Peoples are involved through a body of community organisations in the creation of cultural solutions to address the health inequities faced by the group. This involvement of Aboriginal and Torres Strait Islander Peoples in the development and implementation of the campaign has not only had a positive impact on the life expectancy disparity but also the wider reach of the campaign to the community.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Discuss the ethical issues concerning the use of drugs to improve performance in sport.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough discussion of the ethical issues concerning the use of drugs to improve performance in sport ; Provides relevant examples"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a discussion of the ethical issues concerning the use of drugs to improve performance in sport ; Provides examples"
+        },
+        {
+          "marks": "3",
+          "text": "Describes ethical issues concerning the use of drugs to improve performance in sport ; May provide an example"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ethical issues concerning drug use in sport"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Performance enhancing drugs (PED) such as anabolic steroids give athletes who choose to take them an ability to develop more muscle tissue and increase their body mass, giving them an unfair advantage over those who do not use them. This creates an uneven playing field, significantly disadvantaging those athletes who rely solely on their natural abilities.\n\nUsing drugs to improve performance also undermines the integrity of the sport. When cyclists test positive to PED, such as EPO, it tarnishes the sport’s reputation. This has the potential to lower participation rates among young people who do not wish to be part of a sport that is seen to ignore drug use by its most famous athlete.\n\nAudiences may want to witness achievements that fall beyond the limits of human performance. This is evident through the creation of the Enhanced Games, which allowed drugs to improve performance.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "27",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the challenges and opportunities that digital health provides for individuals in Australia.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough explanation of the challenges and opportunities that digital health provides for individuals in Australia ; Provides detailed and relevant examples"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation of the challenges and opportunities that digital health provides for individuals in Australia ; Provides relevant examples"
+        },
+        {
+          "marks": "4",
+          "text": "Describes challenges and opportunity(ies) of digital health as it is occurring in Australia ; OR ; Describes challenge(s) and opportunities of digital health as it is occurring in Australia ; Provides example(s)"
+        },
+        {
+          "marks": "2–3",
+          "text": "Describes a challenge and an opportunity of digital health as it is occurring in Australia ; OR ; Outlines a digital health initiative and/or challenge/opportunity with digital health"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Digital health (eg Telehealth) provides opportunities for individuals who live in rural and remote areas to have physical access to a GP. This allows them to have early intervention for a range of chronic health issues (such as hypertension and diabetes). However, this could be a challenge for some because they may not be comfortable unless they can meet with their GP in person.\n\nElectronic referrals and prescriptions can also provide opportunities for individuals who are unable to see their GP in person. The e-script can be sent straight to a smart device which could improve access for individuals with limited access to transport. However, this could be a challenge for some if they do not have the digital skills to engage with smart technologies and therefore experience delays on receiving essential medication.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Compare the sport-specific attributes of a yearly training program for an individual sport and a group sport. Provide examples to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a detailed comparison of the sport-specific attributes of a yearly training program for an individual and a group sport ; Provides relevant examples"
+        },
+        {
+          "marks": "6",
+          "text": "Provides a comparison of the sport-specific attributes of a yearly training program for an individual and a group sport ; Provides examples"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides a description of the sport-specific attributes of a yearly training program for an individual and a group sport ; Provides example(s)"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides an outline of sport-specific attribute(s) of a yearly training program for an individual and/or group sport"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "In an individual sport such as swimming, the yearly training program emphasises fitness components like cardiorespiratory endurance. Training often includes aerobic conditioning for endurance. Conversely, a team sport like soccer prioritises agility and speed, to cope with frequent sprints, directional changes, and high-intensity bursts during gameplay. Soccer programs typically incorporate plyometrics and agility drills to meet these demands, reflecting the different physiological requirements between individual and group sports.\n\nSkill requirements also vary significantly between these sports. Swimming focuses on refining stroke mechanics, which require repetitive technical drills and video analysis throughout the year. In contrast, soccer demands a broader skill set, including ball control, tactical awareness, and team coordination. These skills are developed through small-sided games that replicate match conditions. While both sports require precision and consistency, the complexity of decision-making and communication in soccer highlights the unique skill emphasis in team sports compared to the individual technical proficiency needed in swimming.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "29",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how the understanding of biomechanics can be applied to improve the performance of athletes from different sports.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a thorough explanation of how biomechanics can be applied to improve the performance of athletes in different sports ; Provides detailed and relevant examples"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation of how biomechanics can be applied to improve the performance of athletes in different sports ; Provides relevant examples"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides a description of how biomechanics can be applied to improve the performance of athletes in different sports ; Provides example(s)"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides an outline of biomechanics and/or improved performance ; May provide example(s)"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "One of the primary benefits of biomechanics is the ability to refine an athlete's technique and identify high-stress actions and forces during repetitive movements, which may lead to overuse injuries. Biomechanical analysis in baseball may identify inefficiencies in a pitcher's sequence which can then be refined to increase velocity while minimising strain on muscles, tendons and joints. This reduces the risk of overuse injuries to the shoulder and elbow. Understanding this can lead to alterations in technique which can lead to delivering more consistent and powerful pitches in a game.\n\nIn relation to enhanced movement efficiency and effectiveness, refining the muscle activation patterns required for marathon running will conserve energy while increasing speed. Coaches and athletes use gait analysis and video technology to help analyse a marathon runner's technique and provide feedback to athletes about their foot strike to gain as much advantage as possible. A marginal increase over a long time will make a significant difference, reduce fatigue and lower the total completion time.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30",
+      "section": "II",
+      "sectionHeading": "Section II (56 marks). Attempt Questions 21–30. Allow about 1 hour and 35 minutes for this section.",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How do government and non-government organisations share responsibility for healthcare in Australia? Provide examples to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a thorough explanation of how government and non-government organisations share responsibility for healthcare in Australia ; Makes the relationships between government and non-government organisations and the healthcare system evident ; Provides detailed and relevant examples"
+        },
+        {
+          "marks": "6–7",
+          "text": "Explains how government and non-government organisations share responsibility for healthcare in Australia ; Provides relevant examples"
+        },
+        {
+          "marks": "4–5",
+          "text": "Describes how government and non-government organisations share healthcare responsibilities in Australia ; Provides example(s)"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines how government and/or non-government organisations contribute to healthcare in Australia"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Public hospitals which are run by the state government share the responsibility for healthcare with private healthcare companies to reduce the number of patients and increase the types of services that are available in Australia. Private hospitals and healthcare providers are responsible for elective surgeries, which assists in the reduction of waiting times and increased capacity of public hospitals. When resources are shared across both streams of hospital providers, the scope of healthcare across the system is increased.\n\nFurthermore, the Cancer Council which is a non-government organisation works alongside the government to lead and deliver health campaigns to reduce morbidity and mortality rates of cancer. The Cancer Council has established programs such as the SunSmart campaign as well as the cervical cancer screening and HPV vaccination programs which are delivered through NSW health and schools. This shared responsibility has led to a significant decrease in preventable cancer in Australia.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31",
+      "section": "III",
+      "sectionHeading": "Section III (24 marks). Attempt BOTH Question 31 and Question 32. Allow about 50 minutes for this section.",
+      "marks": 12,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent has the application of the Sustainable Development Goals (SDGs) been used to improve the health status of a community?",
+      "stimulus": "",
+      "assessedOn": [
+        "apply knowledge and understanding of health and movement science concepts relevant to the question",
+        "apply critical thinking skills to health and movement science issues or scenarios",
+        "communicate ideas and information using relevant examples, concepts and terms",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "11–12",
+          "text": "Provides a comprehensive judgement of how the application of the Sustainable Development Goals (SDGs) have been used to improve the health status of a community ; Presents a logical and cohesive response ; Communicates ideas and information using relevant examples, concepts and terms"
+        },
+        {
+          "marks": "8–10",
+          "text": "Provides a sound judgement about how the application of Sustainable Development Goals (SDGs) have been used to improve the health status of a community ; Presents a logical response ; Communicates ideas and information using relevant example(s), concept(s) and terms(s)"
+        },
+        {
+          "marks": "5–7",
+          "text": "Describes how the application of Sustainable Development Goals (SDGs) have been used to improve the health status of a community ; May use relevant example(s) and/or concepts and/or terms"
+        },
+        {
+          "marks": "3–4",
+          "text": "Outlines how the application of Sustainable Development Goals (SDGs) have been used to improve the health of a community"
+        },
+        {
+          "marks": "1–2",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "SDG3 – Good Health and Wellbeing",
+        "Ensure healthy lives and promote wellbeing for all people at all ages.",
+        "Focus on improving personal health behaviours, such as physical activity and diet eg Healthy Cities Illawarra runs The Dinner Table Project, a 6-week family cooking program where adults and kids learn to cook healthy meals and share dinner together. This aims to improve the health status of this community by increase their cooking skills, build nutrition and healthy eating knowledge, confidence levels and social connection with their children and other parents, with the overall aim to enable adults to positively influence the health and wellbeing of their families.",
+        "Focus on addressing mental health concerns, eg Cook Chill Chat is a 6-week cooking program that brings members of the community together to cook and share a meal. It aims to increase social connections and reduce loneliness and social isolation.",
+        "There is a strong relationship between SDG3 and other areas such as poverty, hunger, education. The application of this goal also reduces inequalities by improving nutrition and cooking education and encourages a more sustainable city by reducing food waste.",
+        "SDG4 – Quality Education",
+        "Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.",
+        "Access to education for disadvantaged population groups is a vital step in reducing overall inequalities for future generations.",
+        "Teacher shortages still exist, efforts focus on boosting teacher numbers and quality, especially in rural/remote areas, through bursaries and incentives, recognising teachers as key to outcomes.",
+        "Significant gaps remain for Aboriginal and Torres Strait Islander students, low socioeconomic status (SES) students, and regional/remote learners in accessing quality education.",
+        "Improving education will assist to improve the overall health status of a community as Australians with lower levels of education can expect not only to live shorter lives, but also to spend more of those years in poorer health.",
+        "SDG10 – Reduce Inequalities",
+        "In Australia this focuses on reducing inequalities in income, opportunity, and outcomes for diverse groups (age, sex, disability, race, etc).",
+        "Universities and schools use scholarships, pathways, and inclusive research to combat inequality and provide opportunities to those groups who are experiencing disadvantage. This targeted inclusion focuses on empowering Aboriginal and Torres Strait Islander Peoples and low-SES students.",
+        "Ensuring equal opportunity in employment and raising low-income earners will help to reduce inequality as well as eliminate discrimination particularly for those with disabilities. This has not yet been achieved with Australia experiencing the biggest fall in living standards in 30 years for low-income earners, with the lowest 20% of households owning less than 1% of all household wealth.",
+        "Targeted programs like Closing the Gap aim to address inequities experienced by Aboriginal and Torres Strait Islander Peoples. Currently these have not been effective in eliminating these inequities.",
+        "Reducing inequalities faced by marginalised groups can help enhance their overall health and wellbeing.",
+        "SDG11 – Sustainable Cities and Communities",
+        "Promotes active transport as people are encouraged to walk or cycle to work/shops, improving physical health and reducing chronic diseases such as obesity and CVD.",
+        "Increasing green spaces such as parks and gardens improves mental health, fosters community engagement, and promotes physical activity.",
+        "Improved public transport decreases the number of vehicles on the road which lowers pollution and reduces respiratory illnesses from poor air quality. This also increases accessibility for all residents, especially the vulnerable, improving access to healthcare."
+      ]
+    },
+    {
+      "number": "32",
+      "section": "III",
+      "sectionHeading": "Section III (24 marks). Attempt BOTH Question 31 and Question 32. Allow about 50 minutes for this section.",
+      "marks": 12,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the dietary and fluid intake requirements for pre, during and post performance of athletes from different sports.",
+      "stimulus": "",
+      "assessedOn": [
+        "apply knowledge and understanding of health and movement science concepts relevant to the question",
+        "apply critical thinking skills to health and movement science issues or scenarios",
+        "communicate ideas and information using relevant examples, concepts and terms",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "11–12",
+          "text": "Provides a well-informed and supported analysis about the dietary and fluid intake requirements for pre, during and post performance of athletes from different sports ; Presents a logical and cohesive response ; Communicates ideas and information using relevant examples, concepts and terms"
+        },
+        {
+          "marks": "8–10",
+          "text": "Provides a sound analysis of the dietary and/or fluid intake requirements for pre, during and post performance of athletes from different sports ; Presents a logical response ; Communicates ideas and information using relevant example(s), concept(s), and term(s)"
+        },
+        {
+          "marks": "5–7",
+          "text": "Provides a description of the dietary and/or fluid intake requirements for pre, during and/or post performance of athletes from different sports ; May use relevant example(s) and/or concepts and/or terms"
+        },
+        {
+          "marks": "3–4",
+          "text": "Outlines the dietary and/or fluid intake requirements of athletes for performance"
+        },
+        {
+          "marks": "1–2",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Pre",
+        "Endurance athletes, such as marathon runners, often engage in carbohydrate loading in the days prior to competition to maximize glycogen stores for sustained energy.",
+        "Strength athletes, like weightlifters, focus on consuming adequate protein for muscle maintenance and moderate carbohydrates for energy.",
+        "Hydration is essential for all athletes, with water and electrolyte drinks consumed before performance to prevent dehydration and maintain fluid balance.",
+        "During",
+        "Endurance athletes require a high intake of carbohydrates, consumed via easily digestible options like energy gels or small pieces of fruit like bananas. For hydration, consuming sports drinks containing carbohydrates and electrolytes during long events helps sustain energy and prevent cramps.",
+        "Team sport athletes, such as basketball players, require carbohydrates through small snacks such as energy bars or fruit, consumed at half-time. Hydration involves consuming small amounts of sports drinks during the game to replenish electrolytes and provide carbohydrates. Less hydration is needed than endurance athletes due to shorter activity duration.",
+        "Post",
+        "Endurance athletes need high-carbohydrate meals combined with protein within 30 minutes post event to accelerate recovery.",
+        "Team sport athletes also require carbohydrates and protein but in moderate amounts, as their glycogen depletion is less severe than in endurance events.",
+        "Fluids and electrolytes are vital for all athletes after performance to replace sweat losses and restore fluid balance. Effective recovery strategies ensure athletes are prepared for subsequent training or competition."
+      ]
+    }
+  ]
+}
