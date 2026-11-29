@@ -11,30 +11,30 @@ Related: `docs/hsc-exam-profiles.md` (what a real paper looks like per course),
 
 ## 1. Where the seed stands
 
-### Snapshot, 29 November 2026 (after the first 2026 papers, PRs #534–#536)
+### Snapshot, 29 November 2026 (after the 2026 papers, PRs #534–#538)
 
 Counted from `public/courseData/` (dot points with at least one question / all dot points). The detailed table below is the October record and is not kept up to date.
 
 | Course                          | Questions | Past HSC | Paper years | Dot points with questions |
 | ------------------------------- | --------- | -------- | ----------- | ------------------------- |
-| Ancient History                 | 661       | 486      | 2019–2025   | 358/698                   |
+| Ancient History                 | 721       | 546      | 2019–2026   | 375/698                   |
 | Modern History                  | 538       | 356      | 2019–2026   | 242/510                   |
 | Business Studies                | 783       | 181      | 2015–2026   | 301/301                   |
 | Biology                         | 554       | 146      | 2019–2026   | 260/272                   |
 | Earth and Environmental Science | 627       | 131      | 2019–2025   | 265/265                   |
 | Community and Family Studies    | 432       | 130      | 2019–2025   | 210/210                   |
-| Physics                         | 759       | 109      | 2019–2026   | 344/397                   |
+| Economics                       | 673       | 121      | 2019–2026   | 276/276                   |
 | Legal Studies                   | 707       | 114      | 2019–2026   | 290/290                   |
-| Economics                       | 659       | 107      | 2019–2025   | 276/276                   |
-| English Advanced                | 232       | 104      | 2019–2025   | 64/64                     |
+| Physics                         | 759       | 109      | 2019–2026   | 344/397                   |
+| English Advanced                | 235       | 107      | 2019–2026   | 64/64                     |
 | Chemistry                       | 612       | 92       | 2019–2026   | 276/303                   |
 | Society and Culture             | 360       | 70       | 2019–2025   | 177/177                   |
-| English Standard                | 203       | 64       | 2019–2025   | 64/64                     |
+| English Standard                | 206       | 67       | 2019–2026   | 64/64                     |
 | Geography                       | 353       | 20       | 2024–2025   | 162/216                   |
 | Software Engineering            | 333       | 14       | 2025        | 124/124                   |
 | History Extension               | 14        | 14       | 2019–2025   | 10/84                     |
 | Enterprise Computing            | 295       | 13       | 2025        | 140/140                   |
-| Health and Movement Science     | 150       | 12       | 2026        | 69/69                     |
+| Health and Movement Science     | 168       | 12       | 2026        | 69/69                     |
 | English Studies                 | 8         | 8        | 2025        | 6/228                     |
 | English EAL/D                   | 6         | 6        | 2025        | 4/62                      |
 | English Extension 1             | 2         | 2        | 2025        | 2/26                      |
@@ -262,8 +262,8 @@ Fix these when a course is rebuilt on a new syllabus, not before.
 ## 7. What is left
 
 - **2026 HSC papers (published November 2026).** Done: Health and Movement Science, Business Studies, Legal Studies,
-  Biology, Modern History, Physics, Chemistry (#534–#536). Still to add, in order of candidature: English Standard and Advanced
-  (check which Paper 1 extracts NESA withheld), Ancient History, Economics, CAFS, Society and Culture,
+  Biology, Modern History, Physics, Chemistry, Economics, English Standard and Advanced, Ancient History (#534–#538).
+  Still to add, in order of candidature: CAFS, Society and Culture,
   Earth and Environmental Science, Geography, History Extension. The briefs are `past_extract_brief.md` and
   `past_writer_brief.md` in `.claude/skills/build-course-data/`; the PDFs are on
   `nsw.gov.au/…/hsc-exam-papers/<subject>/2026`.

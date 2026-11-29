@@ -1,5 +1,23 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Ancient History)
+
+- **Added (DATA_VERSION 2.83.0).** 60 past HSC questions from the 2026 Ancient History paper (2017 syllabus), mapped
+  onto the 2024 dot points as the 2019–2025 papers were, each with its option as `hscText`: the Core on Pompeii and
+  Herculaneum (1–3), Ancient Societies (5–12: short parts, 8-mark parts and 12-mark source parts), Personalities in
+  their Times (10- and 15-mark parts) and Historical Periods (20 essays at 25 marks, each with a complete written
+  answer and 15- and 5-mark samples). NESA's sample answers are the full-mark exemplars where printed.
+  - Left out: 4, 9(c), 10(c) and 11(c), whose sources NESA withheld for copyright; Sennacherib (15) and Tiberius
+    Gracchus (20), which have no 2024-syllabus topic.
+  - Photographs used as sources are described in the scenario, not republished.
+  - Review fixed one error before shipping (Abu Simbel credited partly to Seti I) and softened a disputed detail
+    (Han armies reaching Lake Baikal). Writers listed every detail they could not verify and kept those out of the
+    answers or general.
+  - `check_past_questions.py` matches Ancient History parts against the wrong section's shared criteria table (a
+    5-mark part against a 12-mark table), as for Modern History; its LADDER and NO-TABLE reports here are the
+    checker's.
+  - Extract: `data/referencePapers/ancient-history-2026-paper-and-guidelines.json`.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Economics, English Standard, English Advanced)
 
 - **Added (DATA_VERSION 2.82.0).**

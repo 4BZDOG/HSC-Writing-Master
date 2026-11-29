@@ -182,7 +182,8 @@ import {
 // 2.80.0: 13 calculation-only 2026 Physics and Chemistry questions removed (science stays written only).
 // 2.81.0: Health and Movement Science gains 18 extended-response questions (7, 8 and 12 marks) in the style of its first HSC paper.
 // 2.82.0: 2026 HSC papers: Economics (14, with 1 printed figure), English Standard (3) and English Advanced (3).
-export const DATA_VERSION = '2.82.0';
+// 2.83.0: 2026 HSC papers: Ancient History (60).
+export const DATA_VERSION = '2.83.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

@@ -1,0 +1,2611 @@
+{
+  "year": 2026,
+  "course": "Ancient History",
+  "papers": [
+    "2026-hsc-ancient-history.pdf",
+    "2026-hsc-ancient-history-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "4",
+      "reason": "Sources C and D withheld for copyright (\"Due to copyright restrictions, this material cannot be displayed until permission has been obtained.\")"
+    },
+    {
+      "number": "9(c)",
+      "reason": "Source I withheld for copyright"
+    },
+    {
+      "number": "10(c)",
+      "reason": "Source J withheld for copyright"
+    },
+    {
+      "number": "11(c)",
+      "reason": "Source K withheld for copyright"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "1",
+      "section": "I",
+      "sectionHeading": "Section I — Cities of Vesuvius – Pompeii and Herculaneum",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe leisure activities people enjoyed in Pompeii.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes leisure activities people enjoyed in Pompeii"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information about leisure activities people enjoyed in Pompeii"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) about leisure in Pompeii"
+        }
+      ],
+      "sampleAnswer": "People in Pompeii enjoyed a range of leisure activities. Public baths were a central place for relaxation, exercise, and socialising, while theatres hosted plays and performances for entertainment. Many people also attended gladiator games and other spectacles in nearby amphitheatres. In addition, people spent time in taverns, gambling with dice and dining.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "2",
+      "section": "I",
+      "sectionHeading": "Section I — Cities of Vesuvius – Pompeii and Herculaneum",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Describe features of local political life in Pompeii and Herculaneum. Support your answer using Source A and your own knowledge.",
+      "stimulus": "Source A\nNotice against dumping waste next to a water tower, found in Herculaneum\n‘Marcus Alficius Paulus, aedile, (declares): anyone who wants to throw excrement* in this place is warned that it is not allowed. If someone shall denounce this action, freeborn will pay a fine of [. . .] denarii, and slaves will be punished by [. . .] lashes.’\nCambridge School Classics Project\n* excrement human or animal waste (University of Cambridge) 2017",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a detailed and informed description of features of local political life in Pompeii and Herculaneum ; Supports the response using Source A and own knowledge ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an informed description of features of local political life in Pompeii and Herculaneum ; Refers to Source A and own knowledge ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some description of local political life in Pompeii and/or Herculaneum ; May refer to Source A and/or own knowledge ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) about local political life in Pompeii and/or Herculaneum"
+        }
+      ],
+      "sampleAnswer": "Political life in Pompeii and Herculaneum centred on local government including the election of magistrates such as aediles and duumviri. Aediles managed public buildings and temples, markets, games, and festivals. Source A shows the aedile Marcus Alficius Paulus enforcing law and public order by stipulating the consequences of ‘throwing excrement’ for freeborn and slaves in Herculaneum. In elections only male citizens could vote for candidates, however graffiti shows that women could influence politics by supporting candidates, even though they could not vote in Pompeii.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "3",
+      "section": "I",
+      "sectionHeading": "Section I — Cities of Vesuvius – Pompeii and Herculaneum",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Should the practice of displaying human remains from Pompeii and Herculaneum be stopped? Support your answer using Source B and your own knowledge.",
+      "stimulus": "Source B\nExtract from How can we ethically display the dead in museums? by Georgia Pike-Rowney, 20 March 2025\nThe [recent] exhibition [at the National Museum of Australia] has been designed to mimic* a Pompeiian streetscape, with the casts displayed in a group in a semi-open space to the side of, but still amongst, the main exhibition space . . .\nOne cast is partially visible over [a] low barrier – an adult clutching their face in their hands. Visitors are required to come closer and peer over the barrier to see the other casts, including two adult men in a semi-embrace, a three-year-old child, and a dog.\nThe Pompeii exhibition is accompanied by an animated eruption of Mount Vesuvius, complete with visualisations . . . and soundscape. While this display is impressive, the casts in the exhibition provide the main intimation** of the horrific deaths suffered by some 2,000 Pompeiian victims.\nHow can we ethically display the dead in museums?\n* mimic copy\nby Georgia Pike-Rowney, 20 March 2025.\n** intimation indication\nhttps://theconversation.com/how-can-we-ethically-display-the-dead-in-museums-what-about-resin-casts-of-those-who-died-violently-in-pompeii-248229",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a detailed and informed judgement about whether the practice of displaying human remains from Pompeii and Herculaneum should be stopped ; Supports the response using evidence from Source B and own knowledge ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an informed judgement about whether the practice of displaying human remains from Pompeii and/or Herculaneum should be stopped ; Supports the response with reference to Source B and own knowledge ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some judgement about the display of human remains from Pompeii and/or Herculaneum ; Refers to Source B and own knowledge ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information about human remains from Pompeii and/or Herculaneum ; May refer to Source B and/or own knowledge ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) about human remains in Pompeii and/or Herculaneum"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Human remains have been displayed at both sites and in exhibitions.",
+        "Source B identifies concerns relating to capturing people in their last moments including ‘an adult clutching their face in their hands’.",
+        "At Pompeii an example of a display of human remains that has similarly caused concerns is the House of Menander, where Estelle Lazer reported that the display was not authentic. The bodies had been moved and artefacts added to create a story.",
+        "Fiorelli’s plaster casts used to create the display at the Garden of the Fugitives is another example of display that has been accused of being constructed to tell a story.",
+        "Herculaneum’s skeletal remains at the boatshed are replicas, demonstrating an attempt to tackle issues of conservation but not necessarily issues of display because, as Estelle Lazer argues, the issue of displaying human remains has not been as contested in the Italian context.",
+        "Technological developments such as 3D scanning, virtual reality and animation allow tourists to engage with the impact of the eruption without the presence of physical human remains.",
+        "Human remains have always been a part of what has attracted tourists to Pompeii and more recently Herculaneum. Tourism in turn helps with efforts to conserve the sites.",
+        "Casts have been a feature of exhibitions that have educated the public on the history of the sites."
+      ]
+    },
+    {
+      "number": "5(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option A: New Kingdom Egypt society to the death of Amenhotep III",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the tombs of this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "Royal tombs were located in the Valley of the Kings and were made by cutting into the rock cliffs of the surrounding landscape. The architectural layout of the tombs was intended to mimic the journey to the Underworld and religious texts (eg The Book of the Dead). The tombs of government officials differed in their design, focusing on rebirth, the deceased’s achievements and depictions of everyday life. The tombs were also cut into rock but were located in the Nile Valley. In both royal and non-royal tombs religious ceremonies were painted in the tomb’s interior including the Opening of the Mouth ceremony, in which the deceased’s senses are reanimated. Tombs were filled with grave goods needed for the afterlife including food, clothing and ushabtis.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "5(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option A: New Kingdom Egypt society to the death of Amenhotep III",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of crafts and industry during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "As a bartering society, the yields provided from each grain harvest was directly linked to the economy.",
+        "Value of occupations, crafts, and industries for building programs of the New Kingdom pharaohs including the construction and design of temples, tombs, and palaces. Building programs include the Temple of Luxor and obelisks at the Temple of Karnak.",
+        "Artisans including sculptors, painters, architects and goldsmiths contributed to the elaborate tombs of both royal and non-royal members of Egyptian society, as shown through the paintings in the tomb of the vizier Rhekmire. Tomb contents including wooden chests and jewellery demonstrate the range of crafts within the society."
+      ]
+    },
+    {
+      "number": "5(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option A: New Kingdom Egypt society to the death of Amenhotep III",
+      "marks": 12,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "What does evidence reveal about the nature and role of the army during this period? Support your answer with reference to Source E and other relevant sources.",
+      "stimulus": "Source E: Block from a relief depicting a battle\n[Photograph: painted stone relief block in red, black and white showing figures in a battle scene; spears are visible and most figures wear kilts; the edges of the block are broken and uneven]",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "10–12",
+          "text": "Demonstrates a well-developed understanding of what evidence reveals about the nature and role of the army during this period ; Demonstrates detailed knowledge relevant to the question ; Integrates evidence from Source E and a range of relevant sources to support the response ; Communicates effectively using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates a clear understanding of what evidence reveals about the nature and role of the army during this period ; Demonstrates knowledge relevant to the question ; Uses evidence from Source E and other relevant sources ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of what evidence reveals about the nature and role of the army during this period ; Demonstrates some knowledge relevant to the question ; Refers to Source E and/or other source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to Source E and/or other source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The army was a hired profession during the New Kingdom; individuals were either conscripted or volunteered. Mercenaries were also part of the army. The ‘Autobiography of Ahmose, Son of Ibana’ describes how successful campaigns earned him gold, lands and slaves.",
+        "Source E depicts members of the army included in a battle. Spears are shown in the relief which was a common weapon used. The majority of men within the relief are shown to only wear a kilt, and are not wearing shoes showing they were likely foot soldiers and not of high rank.",
+        "The ‘Sphynx Stela’ of Amenhotep II, erected at Giza, shows military training especially chariot driving and archery.",
+        "The army was structured into divisions of 5000 made up of groups of about 200.",
+        "The ‘warrior king’ inscriptions and reliefs used by pharaohs such as Thutmose I’s records of the Nubia campaign demonstrate the increase of the Egyptian empire including gaining control of Nubia, Palestine and Syria.",
+        "Fortresses and garrisons including the Sinai fortress uncovered along the route from Egypt to Palestine, which included residential space for the army shows their role in maintaining the empire. This includes the maintenance of foreign relations and management of threats.",
+        "Inscriptions depicting Amenhotep III’s expedition to Nubia and Hatshepsut’s Punt expedition recorded in her mortuary temple demonstrate Egyptians travelling to acquire resources which the army would have assisted with through protection and collection of resources."
+      ]
+    },
+    {
+      "number": "6(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option B: New Kingdom Egypt society during the Ramesside period",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the tombs of this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "6(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option B: New Kingdom Egypt society during the Ramesside period",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of economic exchange during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "6(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option B: New Kingdom Egypt society during the Ramesside period",
+      "marks": 12,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "What does evidence reveal about the role of the administrative and military elites during this period? Support your answer with reference to Source F and other relevant sources.",
+      "stimulus": "Source F: Kneeling statue of Yuny, chief royal scribe to Seti I\n[Photograph: light-coloured stone statue of a kneeling man with a shoulder-length wig, a broad collar and a pleated garment, beside a shrine-like niche with a small standing figure inside; carved hieroglyphic inscriptions cover the base and the sides of the shrine; plain grey background]",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "10–12",
+          "text": "Demonstrates a well-developed understanding of what evidence reveals about the role of the administrative and military elites during this period ; Demonstrates detailed knowledge and understanding relevant to the question ; Integrates evidence from Source F and a range of relevant sources to support the response ; Communicates effectively using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates a clear understanding of what evidence reveals about the role of the administrative and military elites during this period ; Demonstrates knowledge and understanding relevant to the question ; Uses evidence from Source F and other relevant sources ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of what evidence reveals about the role of the administrative and military elites during this period ; Demonstrates some knowledge relevant to the question ; Refers to Source F and/or other sources ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to Source F and/or other source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "7(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option C: Society in Israel from Solomon to the fall of Samaria",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the art produced during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "7(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option C: Society in Israel from Solomon to the fall of Samaria",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of economic exchange during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "7(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option C: Society in Israel from Solomon to the fall of Samaria",
+      "marks": 12,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "What does evidence reveal about the nature and role of the army during this period? Support your answer with reference to Source G and other relevant sources.",
+      "stimulus": "Source G: Remains of defensive city walls, Israel c. 970–721 BCE\n[Photograph: outdoor view of low stone wall remains and a paved passage with a narrow channel running down the middle; dry grass in the foreground, a green hillside with trees behind]",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "10–12",
+          "text": "Demonstrates a well-developed understanding of what evidence reveals about the nature and role of the army during this period ; Demonstrates detailed knowledge and understanding relevant to the question ; Integrates evidence from Source G and a range of relevant sources to support the response ; Communicates effectively using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates a clear understanding of what evidence reveals about the nature and role of the army during this period ; Demonstrates knowledge and understanding relevant to the question ; Uses evidence from Source G and other relevant sources ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of what evidence reveals about the nature and role of the army during this period ; Demonstrates some knowledge relevant to the question ; Refers to Source G and/or other sources ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to Source G and/or other source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "8(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option D: Persian society at the time of Darius and Xerxes",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the architecture of palace complexes from this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "8(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option D: Persian society at the time of Darius and Xerxes",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of economic exchange during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "8(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option D: Persian society at the time of Darius and Xerxes",
+      "marks": 12,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "What does evidence reveal about the role and image of kings during this period? Support your answer with reference to Source H and other relevant sources.",
+      "stimulus": "Source H: Relief of Xerxes\n[Photograph: carved stone relief on a tall stone pillar or doorway, photographed from ground level beside large dressed stone blocks; a figure is carved near the top and bands of small standing figures are carved below; bright sunlight falls on the stone at the right]\nApproved under CC BY-SA 4.0\nhttps://upload.wikimedia.org/wikipedia/commons/8/8b/IranPersepolisHalle100S%C3%A4ulen3.jpg",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "10–12",
+          "text": "Demonstrates a well-developed understanding of what evidence reveals about the roles and images of the king during this period ; Demonstrates detailed knowledge and understanding relevant to the question ; Integrates evidence from Source H and a range of relevant sources to support the response ; Communicates effectively using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates a clear understanding of what evidence reveals about the roles and images of the king during this period ; Demonstrates knowledge and understanding relevant to the question ; Uses evidence from Source H and other relevant sources ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of what evidence reveals about the roles and images of the king during this period ; Demonstrates some knowledge relevant to the question ; Refers to Source H and/or other sources ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to Source H and/or other source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "9(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option E: Society in China during the Han Dynasty 206 BC − AD 220",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the writing and literature from this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "9(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option E: Society in China during the Han Dynasty 206 BC − AD 220",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of agriculture during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "10(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option F: Bronze Age – Minoan Crete",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the writing from this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "The Minoans developed two distinct scripts during their Bronze Age civilisation. The earlier systems, known as Cretan Hieroglyphic, consisted of pictographic symbols appearing primarily on seal stones and short inscriptions. This script was replaced with Linear A. Linear A is a syllabic writing system. However, it remains undeciphered. The script appears in over 1,400 inscriptions found throughout Crete and other Aegean sites, primarily on day tablets, stone vessels and religious objects. The texts seem to record administrative information, religious dedications and possibly personal names.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "10(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option F: Bronze Age – Minoan Crete",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of economic exchange during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Palace economies, for example, Knossos, Phaistos and Malia functioned as both administrative headquarters and redistribution centres.",
+        "The palace centres controlled agricultural production, craft and trade activities.",
+        "Large storage facilities, called magazines, held surplus goods, for example, oil and grain.",
+        "Minoan Crete was a commercial hub.",
+        "The Minoans established extensive maritime trade networks connecting Crete with Egypt, the Levant, Anatolia and the Greek mainland.",
+        "Archaeological evidence reveals the Minoans exported high-quality luxury goods including fine pottery, metalwork, textiles and olive oil.",
+        "The Minoans imported copper, tin, gold, ivory and exotic stones.",
+        "Cretan sites reveal the Minoans had access to luxury items from distant lands.",
+        "The extensive trade network not only brought material wealth but also facilitated cultural exchange."
+      ]
+    },
+    {
+      "number": "11(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option G: Spartan society to the Battle of Leuctra 371 BC",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the marriage customs of this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "Spartan marriage customs were unique from other Greek city-states in the period. Spartan men and women married when they had reached their prime, believed to be 18 for women and 20 for men, when men became warriors. Customs such as ‘the bride capture’ involved the bride being dressed as a man, having her head shaved and being laid in the dark on a mattress. The Spartan male would discreetly sneak away from the mess to be with the bride before returning undetected. The use of stealth to visit a wife would continue until the age of 30 as Spartan men continued to live in their barracks until this age.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "11(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option G: Spartan society to the Battle of Leuctra 371 BC",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of helots and perioiki during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "It is believed that the law giver Lycurgus banned Spartans from engaging in agricultural labour, commerce and trade in this period, therefore making the role of helots and perioiki vital during this period.",
+        "Helots were state owned enslaved people that worked the kleroi, providing agricultural labour for their Spartan masters. They were required to pay the state and their master a large amount of what was produced. This was used to pay the military mess quota that all Spartiate men needed to contribute to maintain their citizenship.",
+        "Helot women were responsible for spinning, weaving and domestic chores, which freed Spartan women from these activities.",
+        "The perioiki were the only ones engaged in trade, commerce, craftsmanship and fishing in this period. This included creating goods such as pottery and metalwork, engaging in trade for materials the Spartans needed such as bronze and copper, and manufacturing weapons and armour.",
+        "Both helots and perioiki played a military support role in the period. Helots functioned as attendants to spartan soldiers and at times as light armed skirmishers. Perioiki fought as hoplites in times of military emergency."
+      ]
+    },
+    {
+      "number": "12(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option H: Athenian society in the time of Pericles",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe festivals celebrated during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a description relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some description relevant to the question ; May use some historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some information relevant to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option H: Athenian society in the time of Pericles",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the importance of economic exchange during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an informed explanation relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation relevant to the question ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Ancient Societies",
+      "prescribedText": "Option H: Athenian society in the time of Pericles",
+      "marks": 12,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "What does evidence reveal about the role and status of women in Athenian society during this period? Support your answer with reference to Source L and other relevant sources.",
+      "stimulus": "Source L: Terracotta pelike (jar)\n[Photograph: black-glazed two-handled terracotta jar on a white plinth; on one side an orange-red figure in a long draped garment and a headdress holds a small round object in one raised hand beside a rectangular stand]",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "10–12",
+          "text": "Demonstrates a well-developed understanding of what evidence reveals about the roles and status of women during this period ; Demonstrates detailed knowledge and understanding relevant to the question ; Integrates evidence from Source L and a range of relevant sources to support the response ; Communicates effectively using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates a clear understanding of what evidence reveals about the roles and status of women during this period ; Demonstrates knowledge and understanding relevant to the question ; Uses evidence from Source L and other relevant sources ; Communicates using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of what evidence reveals about the roles and status of women during this period ; Demonstrates some knowledge relevant to the question ; Refers to Source L and/or other sources ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to Source L and/or other source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option A: Egypt – Hatshepsut",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Hatshepsut’s relationship with officials and nobles.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option A: Egypt – Hatshepsut",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Hatshepsut agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option B: Egypt – Akhenaten",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Aten worship during the reign of Akhenaten.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option B: Egypt – Akhenaten",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Akhenaten agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option C: The Near East – Sennacherib",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of technological innovations during the reign of Sennacherib.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option C: The Near East – Sennacherib",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Sennacherib agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option D: The Near East – Xerxes",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of religious policy during the reign of Xerxes.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option D: The Near East – Xerxes",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Xerxes agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option E: China – Qin Shihuangdi",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of wars of conquest during the reign of Qin Shihuangdi.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option E: China – Qin Shihuangdi",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Qin Shihuangdi agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option F: Greece – Pericles",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Pericles’ building program.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option F: Greece – Pericles",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Pericles agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option G: Greece – Alexander the Great",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Alexander’s relationship with the army and generals.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option G: Greece – Alexander the Great",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Alexander agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option H: Rome – Tiberius Gracchus",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Tiberius Gracchus’ relationship with the Senate and plebeians.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option H: Rome – Tiberius Gracchus",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Tiberius Gracchus agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option I: Rome – Julius Caesar",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Julius Caesar’s relationship with his army.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option I: Rome – Julius Caesar",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Julius Caesar agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option J: Rome – Agrippina the Younger",
+      "marks": 10,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the significance of Agrippina the Younger’s relationship with members of the imperial court.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "9–10",
+          "text": "Provides a well-developed and informed explanation relevant to the question ; Demonstrates detailed and accurate knowledge and understanding relevant to the question ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–8",
+          "text": "Provides an informed explanation relevant to the question ; Demonstrates accurate knowledge and understanding relevant to the question ; Communicates clearly using historical terms and concepts"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides an explanation relevant to the question ; Demonstrates some knowledge and understanding relevant to the question ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides some information relevant to the question ; May use some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–2",
+          "text": "Makes general statement(s) relevant to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Personalities in their Times",
+      "prescribedText": "Option J: Rome – Agrippina the Younger",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do ancient and modern interpretations of Agrippina the Younger agree? Support your answer using evidence from relevant sources.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a well-developed judgement about the extent to which ancient and modern interpretations agree ; Demonstrates detailed and accurate historical knowledge and understanding relevant to the question ; Integrates evidence from a wide range of relevant sources to support the response ; Communicates effectively using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a clear judgement about the extent to which ancient and modern interpretations agree ; Demonstrates accurate historical knowledge and understanding relevant to the question ; Uses evidence from a range of relevant sources to support the response ; Communicates clearly using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides some judgement about ancient and modern interpretations ; Demonstrates some historical knowledge and understanding relevant to the question ; Refers to relevant source(s) in the response ; Communicates using some appropriate historical terms and/or concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some historical knowledge and/or understanding relevant to the question ; May refer to source(s) in the response ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option A: New Kingdom Egypt to the Death of Thutmose IV",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the view that the success of internal developments was due to the contribution of prominent officials within Egypt in this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option A: New Kingdom Egypt to the Death of Thutmose IV",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was the army the key factor in the maintenance of the empire?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option B: New Kingdom Egypt – Amenhotep III to the Death of Ramesses II",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did the Battle of Kadesh shape foreign relations in this period?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option B: New Kingdom Egypt – Amenhotep III to the Death of Ramesses II",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the political and religious significance of building programs during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option C: The Ancient Levant – First Temple Period c. 970−586 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the significance of the Assyrian conquest of the northern Kingdom of Israel to developments in the Ancient Levant.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option C: The Ancient Levant – First Temple Period c. 970−586 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was the history of the Ancient Levant during this period shaped by its geopolitical location?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option D: Persia – Cyrus II to the Death of Darius III",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did the suppression of revolts and treatment of subject peoples contribute to the maintenance of the Persian Empire?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option D: Persia – Cyrus II to the Death of Darius III",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the view that the greatest strength of the Persian Empire lay in its administration, rather than its army.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "27(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option E: Imperial China – The Qin and Han 247−87 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the view that the Emperor Qin Shihuangdi was a more successful ruler than the Emperor Wudi.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "27(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option E: Imperial China – The Qin and Han 247−87 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did the power of the Han rely on the suppression of revolts?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option F: The Greek World 500−440 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did Greek preparations during the inter-war period contribute to the Greek victory against the Persians?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option F: The Greek World 500−440 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the significance of changing relations between Athens and its allies during this period.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "29(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option G: 4th-Century Greece to the Death of Philip II",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the view that the rise of Macedon was due more to Greek failure than Macedonian success.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "29(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option G: 4th-Century Greece to the Death of Philip II",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was the Battle of Chaeronea significant to Greek independence and the rise of Macedon?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option H: The Fall of the Roman Republic 78−31 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the view that the legacy of Sulla led to the fall of the Roman Republic.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option H: The Fall of the Roman Republic 78−31 BC",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was Caesar’s dictatorship a predictable outcome of developments in the late Republic?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option I: The Augustan Age 44 BC − AD 14",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the significance of the army during the Augustan Age.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option I: The Augustan Age 44 BC − AD 14",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did the imperial family contribute to the success of the Augustan principate?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option J: The Julio-Claudians AD 14−69",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did problems of succession shape the development of the principate in this period?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Historical Periods",
+      "prescribedText": "Option J: The Julio-Claudians AD 14−69",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate the view that the greatest strength of the empire under the Julio-Claudians lay in its administration, rather than its army.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant sources and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a well-developed and reasoned judgement relevant to the question ; Demonstrates deep historical knowledge and understanding relevant to the question ; Effectively constructs an argument supported by evidence from relevant sources ; Communicates ideas and information in a sustained, logical and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned judgement relevant to the question ; Demonstrates detailed historical knowledge and understanding relevant to the question ; Constructs an argument supported by reference to evidence from relevant sources ; Communicates ideas and information in a logical and structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides some judgement relevant to the question ; Demonstrates historical knowledge and understanding relevant to the question ; Supports the response with some reference to evidence from relevant source(s) ; Communicates in a structured response using some historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Demonstrates some knowledge and/or understanding relevant to the question ; May use evidence from relevant source(s) ; Communicates using some historical terms and/or concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Makes general statement(s) relevant to the question ; May refer to source(s) ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    }
+  ]
+}
