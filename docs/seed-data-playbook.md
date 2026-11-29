@@ -262,9 +262,8 @@ Fix these when a course is rebuilt on a new syllabus, not before.
 ## 7. What is left
 
 - **2026 HSC papers (published November 2026).** Done: Health and Movement Science, Business Studies, Legal Studies,
-  Biology, Modern History (#534, #535). Still to add, in order of candidature: English Standard and Advanced
-  (check which Paper 1 extracts NESA withheld), Chemistry and Physics (extracts with cropped figures are drafted in
-  the November session's scratchpad and are quick to redo), Ancient History, Economics, CAFS, Society and Culture,
+  Biology, Modern History, Physics, Chemistry (#534–#536). Still to add, in order of candidature: English Standard and Advanced
+  (check which Paper 1 extracts NESA withheld), Ancient History, Economics, CAFS, Society and Culture,
   Earth and Environmental Science, Geography, History Extension. The briefs are `past_extract_brief.md` and
   `past_writer_brief.md` in `.claude/skills/build-course-data/`; the PDFs are on
   `nsw.gov.au/…/hsc-exam-papers/<subject>/2026`.

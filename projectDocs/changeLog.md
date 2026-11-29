@@ -1,6 +1,6 @@
 # HSC AI Evaluator - Change Log
 
-## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Physics)
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Physics, Chemistry)
 
 - **Added (DATA_VERSION 2.79.0).** 19 past HSC questions from the 2026 Physics paper (2017 syllabus), each mapped
   to the 2025 dot point that covers it. Four printed figures ship as `scenarioImage` (21, 26, the 27 binding-energy
@@ -12,6 +12,15 @@
     surface"; 32 calls the ISS orbit elliptical while using a circular-orbit relation; 33(c) rounds 66 h ÷ 6.0 h to
     10).
   - Extract: `data/referencePapers/physics-2026-paper-and-guidelines.json`.
+- **Added.** 15 past HSC questions from the 2026 Chemistry paper (2017 syllabus), mapped onto the 2025 dot points
+  (21, 22 and 31(b) to Year 11). Eight printed figures and tables ship as `scenarioImage`. NESA's sample answers are
+  the full-mark exemplars; 32 and 35 get a written answer. Every number in a written answer was recomputed.
+  - Left out: multiple choice; parts answered by drawing a structure or diagram (23, 26(a), 28(a), 36) or a graph
+    (27); 33(a) and (b), on entropy and Gibbs free energy, which the 2025 syllabus does not cover.
+  - Marker notes flag slips in NESA's samples (25(c) says ethanol burns cleanly because "less oxygen is required";
+    30 misdescribes the dispersion-force difference). 25(b)'s printed octane energy density does not reproduce from
+    its own data (about 737 g L⁻¹ implied); the printed figure is used as given.
+  - Extract: `data/referencePapers/chemistry-2026-paper-and-guidelines.json`.
 - **Changed.** `docs/seed-data-playbook.md` §1 gains a snapshot of every course (questions, past questions, paper
   years, dot points with questions); §7 lists the 2026 papers still to add.
 
