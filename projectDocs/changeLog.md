@@ -1,5 +1,16 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Society and Culture)
+
+- **Added (DATA_VERSION 2.84.0).** 10 past HSC questions from the 2026 Society and Culture paper (2013 syllabus, the
+  same as the course): Section I short answers (9, 10) and the Section II depth-study parts (11–14, (a) and (b)).
+  NESA's sample answers are the full-mark exemplars where printed; the 15-mark (b) parts get a written answer of
+  about 500 words. Two 15-mark "Analyse" parts are stored as DISCUSS, the Tier 5 floor for their length.
+  - Marker notes flag slips in NESA's samples (13(a) gives "one in five" older Australians as isolated, where the
+    AIHW reports about 15% lonely, and loneliness is not isolation; 13(b) overstates a university–company
+    partnership).
+  - Extract: `data/referencePapers/society-and-culture-2026-paper-and-guidelines.json`.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Ancient History)
 
 - **Added (DATA_VERSION 2.83.0).** 60 past HSC questions from the 2026 Ancient History paper (2017 syllabus), mapped

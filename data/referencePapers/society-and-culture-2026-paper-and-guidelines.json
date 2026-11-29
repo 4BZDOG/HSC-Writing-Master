@@ -1,0 +1,417 @@
+{
+  "year": 2026,
+  "course": "Society and Culture",
+  "papers": [
+    "2026-hsc-society-and-culture.pdf",
+    "2026-hsc-society-and-culture-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–8",
+      "reason": "Section I multiple-choice"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "9",
+      "section": "I",
+      "sectionHeading": "Section I — Social and Cultural Continuity and Change",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How have communication technologies influenced resistance to social change? Support your answer with a relevant example.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Demonstrates a thorough understanding of how communication technologies have influenced resistance to social change ; Effectively integrates a relevant example"
+        },
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of how communication technologies have influenced resistance to social change ; Integrates a relevant example"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding of how communication technologies have influenced resistance to social change ; Makes reference to a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of communication technologies and/or resistance to change"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Communication technologies have been used to rapidly share ideas and engage citizens in political processes; however, they have also contributed to greater polarisation through individuals and groups expressing dissatisfaction about potential social change. For example, virtual ‘sit-ins’ were organised via online discussion forums and social media to resist Britain’s exit from the European Union. Digital protests saw large numbers of people simultaneously and repeatedly target government websites to disrupt services and raise issues associated with the proposed change. Using communication technologies to resist change is appealing due to ease of access, lack of repercussions and large-scale impact.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "10",
+      "section": "I",
+      "sectionHeading": "Section I — Social and Cultural Continuity and Change",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent does ONE social theory explain change at the meso level in ONE country?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Makes a well-informed judgement about the extent to which ONE social theory explains change at the meso level ; Integrates a detailed reference to ONE country"
+        },
+        {
+          "marks": "5–6",
+          "text": "Makes a judgement about the extent to which ONE social theory explains change at the meso level ; Integrates reference to ONE country"
+        },
+        {
+          "marks": "3–4",
+          "text": "Demonstrates a sound understanding about how ONE social theory explains change at the meso level ; Makes reference to ONE country"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of ONE social theory and/or change ; May refer to ONE country"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Functionalist theory views society as a complex system where interdependent institutions work together to promote solidarity, stability and social order.",
+        "For example, in Iceland:",
+        "The social value of gender equality has resulted in high rates of female leaders within the workplace (meso level) and has since been reinforced through policy. This has created social cohesion within both families and workplaces, also reducing conflict. Functionalism explains this pursuit of equality to some extent, as Icelandic society seeks to achieve social stability, but the theory does not consider previous power imbalances and feminist activism that triggered these policies.",
+        "Population decline in many small towns has resulted in reduced services available, such as schools (meso level) and local municipalities, reducing from 124 to 62 in the last 25 years. Functionalism adequately explains the changes and how a dynamic equilibrium is achieved when communities reorganise and adjust to preserve essential functions."
+      ]
+    },
+    {
+      "number": "11(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how commercialisation leads to global acceptance of popular culture. Support your answer with a relevant example.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed explanation of how commercialisation leads to global acceptance of popular culture ; Effectively integrates a relevant example"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an explanation of how commercialisation leads to global acceptance of popular culture ; Integrates a relevant example"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how commercialisation leads to global acceptance of popular culture ; Makes reference to a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of commercialisation and/or global acceptance of popular culture"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Commercialisation, where marketing and advertising is deliberately used to add value to a product, has been essential in transforming true crime from a niche genre to a globally accepted popular culture. True crime content began in 18th century novels, magazines and pamphlets, but now streaming services have commercialised this genre through marketing and subscription models to increase access and consumption. The true crime podcast ‘Serial’ was one of the earliest and fastest to reach 5 million downloads worldwide. Commercialisation of true crime is driven by the genre’s profitability and high audience engagement which encourages further production.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Compare the internal power structures of belief systems and ideologies. Support your answer with a relevant example.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed comparison of the internal power structures between belief systems and ideologies ; Effectively integrates a relevant example"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a comparison of the internal power structures between belief systems and ideologies ; Integrates a relevant example"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some comparison of the internal power structures between belief systems and ideologies ; Makes reference to a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of internal power structures and/or belief systems and/or ideologies"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Both belief systems and ideologies rely on power structures to maintain continuity of the philosophy and communication with adherents.\n\nWithin belief systems, rigid hierarchies seek to maintain order. Leaders are appointed, based on their deep knowledge and high status, to ensure adherence to, and continuity of, specific values, rituals and practices. For example, the Catholic denomination of Christianity holds the Pope as the overarching guardian of beliefs, while bishops and priests, who hold a lesser degree of power, influence adherents’ connection to traditions and culture at a community level.\n\nWhereas, in ideologies, structures are needed to promote the underlying principles, yet hierarchies and leadership may be more fluid given changes over time in an individual’s social influence.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how an individual’s identity can be influenced by social exclusion in Australia. Support your answer with a relevant example.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed explanation of how an individual’s identity can be influenced by social exclusion in Australia ; Effectively integrates a relevant example"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an explanation of how an individual’s identity can be influenced by social exclusion in Australia ; Integrates a relevant example"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how an individual’s identity can be influenced by social exclusion in Australia ; Makes reference to a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of individual identity and/or social exclusion"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The identity of any individual who has experienced social exclusion is negatively influenced due to lack of access to socially valued resources, such as employment. Older Australians (65 years+) face prejudice and discrimination in the workforce due to stereotyping about their ability to use technology. A person’s capacity to use technology has become essential to participating in work and making connections with others. As such, higher rates of unemployment amongst older Australians, and around one in five feeling socially isolated, can lead to an individual’s reduced sense of self and loss of belonging, therefore negatively influencing their identity.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Compare acquiescence and internalisation as responses to social influence. Support your answer with a relevant example.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed comparison of acquiescence and internalisation as responses to social influence. ; Effectively integrates a relevant example"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a comparison of acquiescence and internalisation as responses to social influence ; Integrates a relevant example"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some comparison of acquiescence and internalisation as responses to social influence ; Makes reference to a relevant example"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of acquiescence and/or internalisation and/or social influence"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Both acquiescence and internalisation stem from an individual’s motivation to conform to a larger group. Acquiescence is when an individual complies with a norm or expectation whilst not agreeing with the underlying value it represents. A person may acquiesce because they wish to please, avoid conflict or feel pressure, for example tagging property to fit in with deviant peer activities and gain acceptance by the wider group.\n\nHowever, internalisation is when an individual adopts the beliefs of others because they agree with them, as it aligns with their values and shapes their worldview. Acquiescence involves a behavioural change whereas internalisation involves a change in both behaviour and attitude.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "11(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the role of power and authority in controlling ONE popular culture.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply course concepts and language appropriate to the Depth Study",
+        "analyse relationships within and between social and cultural groups",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a comprehensive analysis of the role of power and authority in controlling ONE popular culture ; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples ; Presents a sustained, logical and cohesive response ; Effectively applies relevant course concepts and language"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a thorough analysis of the role of power and authority in controlling ONE popular culture ; Supports the response with detailed and accurate information and integrates appropriate examples ; Presents a logical and cohesive response ; Applies relevant course concepts and language"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides an analysis of the role of power and authority in controlling ONE popular culture ; Supports the response with relevant information and uses example(s) ; Presents an organised response using course concepts and language"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of power and/or authority and/or control in ONE popular culture ; Includes course concepts and/or language ; Refers to an example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Both power and authority play a role in controlling social media as a genre of cyber culture.",
+        "For example:",
+        "In Australia, the recent social media age restriction legislation reflects the government’s authority at the macro level of society. It controls access and consumption to users under 16 years old and companies may face penalties if they breach the new regulations.",
+        "Stakeholders such as fashion bloggers and influencers demonstrate their power to curate and promote trends that are then rapidly adopted by millions of users. Through viral trends like ‘get ready with me,’ influencers have used power to collaborate and promote and sell products. Such trends and collaborations control consumers’ interactions.",
+        "While users have some degree of power over their personal social media feeds, underlying algorithms implemented by social media companies control the nature and frequency of content appearing. Consumers have the power to control their interactions, but larger organisations have the authority to impose restrictions."
+      ]
+    },
+    {
+      "number": "12(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the significance of gender and the environment in the historical development of ONE belief system or ideology.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply course concepts and language appropriate to the Depth Study",
+        "analyse relationships within and between social and cultural groups",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a comprehensive assessment of the significance of gender and the environment in the historical development of ONE belief system or ideology ; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples ; Presents a sustained, logical and cohesive response ; Effectively applies relevant course concepts and language"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a thorough assessment of the significance of gender and the environment in the historical development of ONE belief system or ideology ; Supports the response with detailed and accurate information and integrates appropriate examples ; Presents a logical and cohesive response ; Applies relevant course concepts and language"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides an assessment of the significance of gender and the environment in the historical development of ONE belief system or ideology ; Supports the response with relevant information and uses example(s) ; Presents an organised response using course concepts and language"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of gender and/or environment and/or historical development of ONE belief system or ideology ; Includes course concepts and/or language ; Refers to an example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Capitalism as an ideology began around the 1600s and accelerated during the Industrial Revolution as notions of private ownership, profit and mass production became popular.",
+        "Gender has had minimal significance in the development of capitalism. This can be seen through:",
+        "Patriarchal social values perpetuating the division of labour preventing women from engaging in free market activities. Up until World War II female participation in the workforce was limited due to social expectations associated with domestic roles and responsibilities.",
+        "The pursuit of self-interest and accumulation of wealth has been challenged by contemporary social changes that have focused on reducing the gender pay gap and achieving equality.",
+        "The environment has been significant in the development of capitalism. For example:",
+        "Proximity to natural resources determined the location of settlements and trading routes. Cities such as London, developed rapidly during the Industrial Revolution and became a significant centre for capitalism. It continues to be an important location for global trade.",
+        "Globalisation has increased access to labour markets and services. The US ‘New Deal’ demonstrated the importance of the physical environment to create roads and parklands alongside financial centres such as Wall Street to dominate free-market trading."
+      ]
+    },
+    {
+      "number": "13(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the effectiveness of strategies aimed at achieving social cohesion that have been implemented in ONE country.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply course concepts and language appropriate to the Depth Study",
+        "analyse relationships within and between social and cultural groups",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a comprehensive assessment of the effectiveness of strategies aimed at achieving social cohesion implemented in ONE country ; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples ; Presents a sustained, logical and cohesive response ; Effectively applies relevant course concepts and language"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a thorough assessment of the effectiveness of strategies aimed at achieving social cohesion implemented in ONE country ; Supports the response with detailed and accurate information and integrates appropriate examples ; Presents a logical and cohesive response ; Applies relevant course concepts and language"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides an assessment of the effectiveness of strategies aimed at achieving social cohesion implemented in ONE country ; Supports the response with relevant information and uses example(s) ; Presents an organised response using course concepts and language"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of strategies and/or social cohesion implemented in ONE country ; Includes course concepts and/or language ; Refers to an example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "A socially cohesive society is one that actively promotes social inclusion. Effective social cohesion strategies target socially excluded individuals and groups, and rely on partnerships with government and/or community organisations.",
+        "Strategies aimed at achieving social cohesion for African Americans in the United States of America include:",
+        "The Confess Project – a partnership between Harvard University and Gillette successfully empowered Black barbers to become mental health advocates for their customers. Over 4000 barbers have successfully supported around 5 million African Americans to reduce the stigma surrounding mental health. This has reduced the prejudice of perceiving mental health as a social weakness.",
+        "The Congressional Black Caucus Foundation – empowered African Americans to undertake government internships. This resulted in the current congress being the most culturally diverse in USA history, with 66 African Americans elected. Such representation sees a wider range of voices and values reflected in political decisions and is therefore effective in improving social cohesion.",
+        "A multi-year agreement between CBS Television Studios and the National Association for the Advancement of Coloured People (NAACP) – ensures streamed content increases the visibility and impact of Black artists and stories. This strategy has successfully achieved social cohesion through providing diversified stories to shift stereotypes, improving inter-group relationships within communities."
+      ]
+    },
+    {
+      "number": "14(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Depth Studies",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the roles of privilege, values and norms in influencing members of ONE group.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "apply course concepts and language appropriate to the Depth Study",
+        "analyse relationships within and between social and cultural groups",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Provides a comprehensive analysis of the roles of privilege, values and norms in influencing members of ONE group ; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples ; Presents a sustained, logical and cohesive response ; Effectively applies relevant course concepts and language"
+        },
+        {
+          "marks": "10–12",
+          "text": "Provides a thorough analysis of the roles of privilege, values and norms in influencing members of ONE group ; Supports the response with detailed and accurate information and integrates appropriate examples ; Presents a logical and cohesive response ; Applies relevant course concepts and language"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides an analysis of the roles of privilege, values and norms in influencing members of ONE group ; Supports the response with relevant information and uses example(s) ; Presents an organised response using course concepts and language"
+        },
+        {
+          "marks": "4–6",
+          "text": "Demonstrates some understanding of privilege and/or values and/or norms and/or influencing members of ONE group ; Includes course concepts and/or language ; Refers to an example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Skull and Bones is a group of privileged Yale University graduates who have been effective in maintaining group values and norms since its development in 1832. As such, the behaviours and attitudes of members have been influenced.",
+        "Notions of privilege have influenced members of this group for decades. Only 15 graduates of Yale each year are approached to join. Members are predominantly privileged white protestant men and others operating at elite levels in their field, such as sport. Privilege is inextricably tied to elitist values that underpin member interactions and growing networks of support. The group is known for having a significant number of members who go on to hold powerful positions in politics, law, and media.",
+        "The values of unity, elitism, confidentiality and loyalty amongst members are created through limited membership, oaths, initiation and exclusive meetings. The few publicly available details about the society’s inner workings are evidence of the group’s values in practice.",
+        "Norms such as meeting at headquarters called the ‘tomb’ and a tradition of ‘crooking’ (stealing mementos) creates camaraderie and accountability among members. Initiations, including an oath of secrecy, and exclusive meetings are the mechanisms by which members are influenced and interact to build cohesion. Participating in rituals and ceremonies reinforces group values, notions of privilege and contributes to the group’s longevity."
+      ]
+    }
+  ]
+}

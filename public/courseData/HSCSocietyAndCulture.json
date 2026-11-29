@@ -8753,6 +8753,65 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-9",
+                    "question": "How have communication technologies influenced resistance to social change? Support your answer with a relevant example.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H1",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer explains a mechanism: communication technologies let people share ideas and organise quickly, so resistance to change can reach large numbers. It does not just list technologies.",
+                      "The example must be worked into the explanation. The NESA sample uses online forums and social media to resist Britain's exit from the European Union; the example earns its place by showing how the technology enabled the resistance.",
+                      "The example details in NESA's sample (virtual sit-ins, digital protests against government websites) were not independently checked here, so a marker should accept any relevant, accurate example."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes communication technologies in general and never says how they resist social change.",
+                      "Gives an example of a protest without linking it to communication technologies.",
+                      "Treats all change as resisted, so the answer never explains why some change is resisted."
+                    ],
+                    "keywords": [
+                      "communication technologies",
+                      "social change",
+                      "resist change",
+                      "digital protests",
+                      "online discussion forums",
+                      "political processes"
+                    ],
+                    "markingCriteria": "5 marks: Demonstrates a thorough understanding of how communication technologies have influenced resistance to social change; Effectively integrates a relevant example\n4 marks: Demonstrates a sound understanding of how communication technologies have influenced resistance to social change; Integrates a relevant example\n3 marks: Demonstrates some understanding of how communication technologies have influenced resistance to social change; Makes reference to a relevant example\n2 marks: Demonstrates a limited understanding of communication technologies and/or resistance to change\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-9-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Communication technologies have been used to rapidly share ideas and engage citizens in political processes; however, they have also contributed to greater polarisation through individuals and groups expressing dissatisfaction about potential social change. For example, virtual ‘sit-ins’ were organised via online discussion forums and social media to resist Britain’s exit from the European Union. Digital protests saw large numbers of people simultaneously and repeatedly target government websites to disrupt services and raise issues associated with the proposed change. Using communication technologies to resist change is appealing due to ease of access, lack of repercussions and large-scale impact.",
+                        "feedback": "Meets the top row: it explains how technologies spread ideas and enable resistance, and integrates the Brexit example by showing how online forums and social media organised the sit-ins.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-9-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Communication technologies let groups who oppose a social change share their views and organise quickly. For example, people opposing Britain’s exit from the European Union used online forums to organise protests. Communication technologies can therefore help people resist change.",
+                        "feedback": "Meets the 3-mark row: some understanding of how technologies help resist change, with the example referred to. The example is named but not integrated, so the explanation stays thin; explaining how speed and reach make resistance effective would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-9-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Communication technologies are used by many people today. Some people use them to talk about change.",
+                        "feedback": "Meets only the 1-mark row: it provides some relevant information, but there is no understanding of resistance to change and no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "9",
+                    "hscSection": "Section I — Social and Cultural Continuity and Change"
                   }
                 ]
               },
@@ -11117,6 +11176,65 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "10",
                     "hscSection": "Section I — Social and Cultural Continuity and Change"
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-10",
+                    "question": "To what extent does ONE social theory explain change at the meso level in ONE country?",
+                    "totalMarks": 7,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H1",
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "The top answer judges the extent to which functionalism explains the change, not whether it explains it. It names what the theory leaves out (power imbalances, feminist activism, conflict) and places the judgement at the end.",
+                      "The Iceland reference must be detailed and placed at the meso level. A workplace law or local services qualify; a general statement about Iceland does not.",
+                      "The NESA answers-could-include figures for Iceland (municipalities from 124 to 62) are only partly confirmed; a marker should not require those exact numbers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes functionalism at length and gives Iceland only a line, so the country reference is thin.",
+                      "Says functionalism explains everything, or nothing, with no judgement of the extent.",
+                      "Uses a micro-level example, such as one family's routine, when the question asks about the meso level."
+                    ],
+                    "keywords": [
+                      "functionalist theory",
+                      "meso level",
+                      "social order",
+                      "interdependent institutions",
+                      "equal pay certification",
+                      "power imbalances"
+                    ],
+                    "markingCriteria": "7 marks: Makes a well-informed judgement about the extent to which ONE social theory explains change at the meso level; Integrates a detailed reference to ONE country\n5-6 marks: Makes a judgement about the extent to which ONE social theory explains change at the meso level; Integrates reference to ONE country\n3-4 marks: Demonstrates a sound understanding about how ONE social theory explains change at the meso level; Makes reference to ONE country\n2 marks: Demonstrates some understanding of ONE social theory and/or change; May refer to ONE country\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-10-1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Functionalist theory explains much of the change at the meso level in Iceland, though not all of it. Functionalism views society as a system of interdependent institutions that work together to promote solidarity, stability and social order. Iceland’s equal pay certification law, in force from 1 January 2018, required employers with 25 or more employees to show that they pay men and women equally for work of equal value. This change fits functionalism because it restores order and reduces workplace conflict, and the policy was reinforced by institutions such as government and employers. Iceland’s councils have also reorganised: the number of municipalities has roughly halved in 25 years, and services were restructured so that essential functions such as schools could be preserved. Functionalism does not, however, explain the power imbalances and feminist activism that pushed these policies. Conflict theory explains these tensions more fully, so functionalism explains the change to a considerable but limited extent.",
+                        "feedback": "Meets the top row: it makes a judgement about the extent to which functionalism explains the meso-level change, and it integrates a detailed Iceland reference (the equal pay law and municipal reorganisation). To lift it further, the judgement would need to be better supported by weighing the theory's strengths against the evidence it leaves out.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-10-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Functionalist theory views society as a set of interdependent institutions that promote social stability. In Iceland, equal pay certification became compulsory for employers with 25 or more employees in 2018, so that men and women doing work of equal value are paid equally. This change at the meso level fits functionalism because it helped restore order in workplaces.",
+                        "feedback": "Meets the 3–4 row: a sound understanding of functionalism and a reference to Iceland at the meso level. It makes no judgement of extent; adding a weighing of what the theory explains and what it misses would lift it to the 5–6 row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-10-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Functionalism is a theory that looks at how society works together. Iceland has changed some laws about gender equality, and the theory may help explain this.",
+                        "feedback": "Meets the 2-mark row: some understanding of functionalism and a vague reference to Iceland, with no meso-level example. Naming the equal pay law and explaining how it restores order would lift it to the 3–4 row.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "10",
+                    "hscSection": "Section I — Social and Cultural Continuity and Change"
                   }
                 ]
               }
@@ -12363,6 +12481,66 @@
                     "hscQuestionNumber": "11(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-11a",
+                    "question": "Explain how commercialisation leads to global acceptance of popular culture. Support your answer with a relevant example.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H1",
+                      "H5",
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "The top answer explains the mechanism: marketing and advertising add value, and subscription models and streaming increase access and consumption, which encourages further production.",
+                      "The example has to show the explanation. 'Serial' shows how a commercial product spread across borders, so the example is integrated rather than just named.",
+                      "NESA's sample says 'Serial' was one of the fastest to reach 5 million downloads worldwide. Sources report an iTunes milestone counting downloads and streams, with timing varying by source, so the claim is looser than stated."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes true crime as popular without explaining how commercialisation spread it.",
+                      "Lists streaming services or podcasts as examples without saying how commercial marketing made them global.",
+                      "Confuses commercialisation with simply making money from a product."
+                    ],
+                    "keywords": [
+                      "commercialisation",
+                      "globally accepted popular culture",
+                      "popular culture",
+                      "true crime",
+                      "streaming services",
+                      "marketing and advertising"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed explanation of how commercialisation leads to global acceptance of popular culture; Effectively integrates a relevant example\n4 marks: Provides an explanation of how commercialisation leads to global acceptance of popular culture; Integrates a relevant example\n3 marks: Provides some explanation of how commercialisation leads to global acceptance of popular culture; Makes reference to a relevant example\n2 marks: Demonstrates a limited understanding of commercialisation and/or global acceptance of popular culture\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-11a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Commercialisation, where marketing and advertising is deliberately used to add value to a product, has been essential in transforming true crime from a niche genre to a globally accepted popular culture. True crime content began in 18th century novels, magazines and pamphlets, but now streaming services have commercialised this genre through marketing and subscription models to increase access and consumption. The true crime podcast ‘Serial’ was one of the earliest and fastest to reach 5 million downloads worldwide. Commercialisation of true crime is driven by the genre’s profitability and high audience engagement which encourages further production.",
+                        "feedback": "Meets the top row: it explains how marketing, subscription models and streaming turn true crime into a global popular culture, and integrates 'Serial' as an example of that mechanism.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-11a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Commercialisation uses marketing and advertising to sell products, and this has helped true crime become popular. Streaming services have made true crime easier to access. For example, the podcast ‘Serial’ reached many listeners around the world. Because the genre is profitable, companies keep making more of it.",
+                        "feedback": "Meets the 3-mark row: some explanation of commercialisation and a reference to an example. The example is named but its link to global acceptance is only asserted; showing how the commercial model reached audiences across borders would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-11a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "True crime is a popular genre and companies make money from it. Many people watch it on streaming services.",
+                        "feedback": "Meets only the 1-mark row: some relevant information, with no explanation of how commercialisation leads to global acceptance and no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "11(a)",
+                    "hscSection": "Section II — Depth Studies"
                   }
                 ]
               },
@@ -13157,6 +13335,67 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "11(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-11b",
+                    "question": "Analyse the role of power and authority in controlling ONE popular culture.",
+                    "totalMarks": 15,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H1"
+                    ],
+                    "markerNotes": [
+                      "The top answer defines power and authority separately, places each at a level of society, and weighs them against each other. That is what analyse asks for.",
+                      "Use the Australian law as the macro-level example of authority, and describe it accurately: it stops under-16s holding accounts on age-restricted platforms, and eSafety calls it a delay rather than a ban.",
+                      "Users and influencers show power at the micro and meso levels, and algorithms show power that users cannot see. An answer that covers only the government or only users misses the analysis."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes social media's features or popularity without saying who holds power or authority over it.",
+                      "Treats power and authority as the same thing and never separates legitimate rule-making from influence.",
+                      "Calls the Australian law a ban, or says it bans social media for all users."
+                    ],
+                    "keywords": [
+                      "power and authority",
+                      "popular culture",
+                      "cyber culture",
+                      "micro, meso and macro levels",
+                      "stakeholders",
+                      "consumers"
+                    ],
+                    "markingCriteria": "13-15 marks: Provides a comprehensive analysis of the role of power and authority in controlling ONE popular culture; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples; Presents a sustained, logical and cohesive response; Effectively applies relevant course concepts and language\n10-12 marks: Provides a thorough analysis of the role of power and authority in controlling ONE popular culture; Supports the response with detailed and accurate information and integrates appropriate examples; Presents a logical and cohesive response; Applies relevant course concepts and language\n7-9 marks: Provides an analysis of the role of power and authority in controlling ONE popular culture; Supports the response with relevant information and uses example(s); Presents an organised response using course concepts and language\n4-6 marks: Demonstrates some understanding of power and/or authority and/or control in ONE popular culture; Includes course concepts and/or language; Refers to an example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-11b-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Power and authority play distinct but connected roles in controlling social media, a genre of cyber culture. Power is the capacity to shape what people see and do, while authority is the legitimate right to make and enforce rules. Social media shows how both operate at the micro, meso and macro levels of society, and how control is shared between governments, companies, influencers and users. Social media is a useful case because it involves every level at once.\n\nAt the macro level, government holds authority over the platform through law. In Australia, the Online Safety Amendment (Social Media Minimum Age) Act 2024 took effect on 10 December 2025 and requires age-restricted platforms to take reasonable steps to keep under-16s from holding accounts. Platforms that fail to do so may face penalties of up to $109.2 million AUD. This legislation shows authority exercised through formal rules, backed by penalties, that limit young people’s access to and consumption of popular culture. The law therefore sets a boundary within which every other form of control operates.\n\nCompanies hold a different kind of power. Underlying algorithms decide the nature and frequency of the content that appears in each user’s feed. Users have some degree of power over their personal feeds, but these algorithms shape what becomes popular and what is seen, often without users noticing. The platform therefore controls the flow of trends, even though it does not make most of the content itself.\n\nInfluencers and fashion bloggers demonstrate power at the meso level. Their ability to curate and promote trends means that a viral trend, such as ‘get ready with me’ videos, can be rapidly adopted by millions of users. Influencers have used this power to collaborate with brands and to promote and sell products. Their power depends on audiences trusting them, so it is personal rather than formal. Such trends and collaborations control consumers’ interactions, because viewers follow the styles and purchases of those they admire. Trends of this kind are powerful because many users repeat them, which makes an influencer’s choice a collective decision.\n\nUsers hold the least power, although it is real. A user can choose whom to follow, what to like and what to share, and this gives them some control over their own interactions. Users can also form communities that challenge a trend, which shows that power can be exercised from below. However, that choice operates within boundaries set by companies and governments. A consumer can reject a trend, but cannot change the algorithm or the law that governs the platform.\n\nThe tension between these groups is central to the analysis. Governments, companies and influencers compete for control of attention, while consumers respond in ways that can reinforce or resist that control. Authority is concentrated in institutions that make and enforce rules, while power is spread across the many actors who shape the content people consume. Social media therefore shows that controlling a popular culture is the work of a network of stakeholders whose influence operates at different levels of society. Understanding these levels together shows that no single group controls social media.",
+                        "feedback": "Meets the top row: it analyses power and authority across the micro, meso and macro levels, uses the 2025 Australian law and influencer trends as detailed examples, and presents a sustained, logical argument that weighs the groups against each other.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-11b-2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Social media is a genre of cyber culture, and power and authority both help control it. The Australian government has authority through the social media minimum age law, which stops under-16s from holding accounts on age-restricted platforms. This shows authority at the macro level. Companies also have power because their algorithms decide what content people see. Users can choose who they follow, but they have less control than companies. Influencers have power too because they can make trends popular. For example, the ‘get ready with me’ trend has been adopted by many people, and influencers have used it to sell products. Overall, power and authority both control social media, with the government and companies having the most control and users having the least. These groups all influence the way social media is used.",
+                        "feedback": "Meets the 7–9 row: it provides an analysis of power and authority, supports it with relevant examples, and presents an organised response using course concepts. It does not weigh the groups against each other in depth or explain how the micro-level power of users is limited, which would lift it to the 10–12 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-11b-3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Social media is controlled by people with power. Governments can make laws about social media, for example the age limit for under-16s in Australia. Companies also control what people see. Influencers have a lot of power.",
+                        "feedback": "Meets the 4–6 row: some understanding of power and authority, some course concepts, and an example referred to. It is descriptive and does not analyse how the groups relate, so it stays at the lower end of the band.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply course concepts and language appropriate to the Depth Study\n• analyse relationships within and between social and cultural groups\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "11(b)",
+                    "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -15128,6 +15367,67 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-12a",
+                    "question": "Compare the internal power structures of belief systems and ideologies. Support your answer with a relevant example.",
+                    "totalMarks": 5,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H1",
+                      "H5",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer compares the two kinds of structure, rigid hierarchy in belief systems against more fluid leadership in ideologies, and then uses an example to show the difference.",
+                      "The example must do comparative work. The Catholic hierarchy (Pope, bishops, priests) shows a rigid structure; placing it beside an ideology's flexible leadership makes the comparison.",
+                      "A student who describes one side only, or lists features of both without comparing them, falls to the 3-mark row."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes belief systems and ideologies separately, with no comparison.",
+                      "Says ideologies have no leaders, which the NESA answer does not say.",
+                      "Gives a religious example without linking it to internal power structures."
+                    ],
+                    "keywords": [
+                      "belief systems",
+                      "ideologies",
+                      "power structures",
+                      "rigid hierarchies",
+                      "continuity",
+                      "adherents"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed comparison of the internal power structures between belief systems and ideologies; Effectively integrates a relevant example\n4 marks: Provides a comparison of the internal power structures between belief systems and ideologies; Integrates a relevant example\n3 marks: Provides some comparison of the internal power structures between belief systems and ideologies; Makes reference to a relevant example\n2 marks: Demonstrates a limited understanding of internal power structures and/or belief systems and/or ideologies\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-12a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Both belief systems and ideologies rely on power structures to maintain continuity of the philosophy and communication with adherents.\n\nWithin belief systems, rigid hierarchies seek to maintain order. Leaders are appointed, based on their deep knowledge and high status, to ensure adherence to, and continuity of, specific values, rituals and practices. For example, the Catholic denomination of Christianity holds the Pope as the overarching guardian of beliefs, while bishops and priests, who hold a lesser degree of power, influence adherents’ connection to traditions and culture at a community level.\n\nWhereas, in ideologies, structures are needed to promote the underlying principles, yet hierarchies and leadership may be more fluid given changes over time in an individual’s social influence.",
+                        "feedback": "Meets the top row: it compares rigid hierarchies in belief systems with the more fluid structures of ideologies, and integrates the Catholic example to show how authority is held and passed on.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-12a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Belief systems and ideologies both have leaders who hold power. In belief systems, religious leaders often hold authority, such as priests and bishops who guide members. In ideologies, leaders can also hold power, though this is more flexible. For example, the Pope leads the Catholic Church.",
+                        "feedback": "Meets the 3-mark row: some comparison of internal power structures and a reference to an example. The contrast is stated but not developed; explaining why belief systems keep rigid hierarchies while ideologies allow fluid leadership would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-12a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Belief systems and ideologies have power structures. Some have leaders.",
+                        "feedback": "Meets only the 1-mark row: some relevant information, with no comparison and no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "12(a)",
+                    "hscSection": "Section II — Depth Studies"
                   }
                 ]
               },
@@ -15365,6 +15665,68 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-12b",
+                    "question": "Assess the significance of gender and the environment in the historical development of ONE belief system or ideology.",
+                    "totalMarks": 15,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H2",
+                      "H1",
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "The top answer judges the significance of each factor across time, which is what assess asks for. It treats the environment as the more consistent factor and gender as the more uneven one, and gives reasons for both.",
+                      "Historical claims must be accurate and specific. The top answer uses the Industrial Revolution's British origins, Weber's 1904–05 argument and Australian workforce data, and it notes the limits of each.",
+                      "NESA's answers-could-include claim that gender had 'minimal significance' in capitalism contradicts its own bullet on patriarchal values. A student who repeats it without explanation should not reach the top rows."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes capitalism's history without linking it to gender or the environment.",
+                      "Makes a sweeping claim about gender with no date, place or example.",
+                      "Treats the environment as geography alone, without explaining how natural resources and trade shaped capitalism."
+                    ],
+                    "keywords": [
+                      "historical development",
+                      "Industrial Revolution",
+                      "natural resources",
+                      "patriarchal social values",
+                      "gender pay gap",
+                      "domestic roles"
+                    ],
+                    "markingCriteria": "13-15 marks: Provides a comprehensive assessment of the significance of gender and the environment in the historical development of ONE belief system or ideology; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples; Presents a sustained, logical and cohesive response; Effectively applies relevant course concepts and language\n10-12 marks: Provides a thorough assessment of the significance of gender and the environment in the historical development of ONE belief system or ideology; Supports the response with detailed and accurate information and integrates appropriate examples; Presents a logical and cohesive response; Applies relevant course concepts and language\n7-9 marks: Provides an assessment of the significance of gender and the environment in the historical development of ONE belief system or ideology; Supports the response with relevant information and uses example(s); Presents an organised response using course concepts and language\n4-6 marks: Demonstrates some understanding of gender and/or environment and/or historical development of ONE belief system or ideology; Includes course concepts and/or language; Refers to an example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-12b-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Capitalism is an ideology built on private ownership, the pursuit of profit and the accumulation of capital through markets. Its historical development shows that both the environment and gender shaped how it spread, although their significance changed over time. The environment was the more consistent influence, while gender’s influence was more uneven.\n\nThe environment was central to the early development of capitalism. The Industrial Revolution began in Britain in the mid-1700s, with the 1760s as a commonly cited starting point, and it was supported by a farming system that could feed a growing population. Britain also had the materials to make machines and the fuel to power them. Proximity to natural resources determined where settlements and trading routes developed, and this gave capitalism a material base. The Industrial Revolution then spread to Europe and the United States, showing that access to resources and trade routes was important to capitalism’s growth. By mid-century Britain had earned the nickname ‘workshop of the world’, which shows how an economy built on resources and transport could dominate trade.\n\nGender has been significant too, although its role is more contested. Patriarchal social values limited women’s participation in free-market work up until World War II, as social expectations linked women to domestic roles and responsibilities. The war tested these expectations. In Australia, women’s workforce participation increased by about a third between 1939 and 1943 as women moved into factories and farms. However, historians disagree about how lasting this change was. A 2020 University of Adelaide PhD thesis on South Australia found that workplace participation rose during the war, but not at the rate suggested by the popular ‘watershed’ story.\n\nContemporary social changes have challenged the gender division within capitalism. Efforts to reduce the gender pay gap and achieve equality show that gender continues to shape how markets operate. Ideas about work and status can be as important as physical resources. Max Weber’s The Protestant Ethic and the Spirit of Capitalism, published in 1904–05, linked capitalist attitudes to Calvinist doctrines, although critics noted that capitalist enterprises existed before Calvin, so the link between belief and capitalism is itself contested. Weber did not deny that capitalist enterprises existed earlier, so his argument concerns the spirit of capitalism rather than its origins. R.H. Tawney later kept the general thesis but argued that Calvinist theology mainly set the stage for the ethic of hard work and individualism.\n\nOverall, the environment was the more consistent influence on capitalism’s early development, because natural resources and trade routes made industrialisation possible. Gender was a more uneven influence: it limited women’s participation for generations, yet wartime change and later reforms show that its significance shifted. Assessed together, the two factors show that capitalism developed through the interaction of material conditions and social values. The answer depends on the period studied: the environment matters most during the Industrial Revolution, while gender matters more in the twentieth-century workforce.",
+                        "feedback": "Meets the top row: it assesses the significance of gender and the environment in capitalism's historical development, supports the judgement with specific detail (the Industrial Revolution, Weber, Australian workforce data), and presents a sustained argument with a clear final assessment.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-12b-2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Capitalism developed during the Industrial Revolution, which began in Britain in the mid-1700s. The environment mattered because Britain had the materials to make machines and the fuel to power them, and proximity to natural resources shaped where trading routes developed. Gender also mattered because patriarchal social values kept women out of paid work until World War II. For example, in Australia women’s workforce participation increased by about a third between 1939 and 1943. Efforts to reduce the gender pay gap show that gender still influences capitalism. Overall, both the environment and gender have been significant to capitalism’s historical development, and the environment seems the more important of the two.",
+                        "feedback": "Meets the 7–9 row: it provides an assessment of significance, supports it with relevant information and examples, and presents an organised response. The judgement about the environment is asserted rather than argued and the gender claim is general; supporting the judgement with the Weber and wartime evidence would lift it to the 10–12 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-12b-3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Capitalism is an ideology about private ownership and making profit. The Industrial Revolution began in Britain and used natural resources like fuel. Women did not do much paid work before World War II because of their roles at home. Gender and the environment are both important to capitalism.",
+                        "feedback": "Meets the 4–6 row: some understanding of gender, the environment and historical development, with course concepts and an example referred to. It states that both factors matter without assessing their significance, so it stays at the bottom of the band.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply course concepts and language appropriate to the Depth Study\n• analyse relationships within and between social and cultural groups\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "12(b)",
+                    "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -17752,6 +18114,66 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-13a",
+                    "question": "Explain how an individual’s identity can be influenced by social exclusion in Australia. Support your answer with a relevant example.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H1",
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "The top answer explains a mechanism: exclusion from socially valued resources affects belonging and self-concept, and so identity. It does not just describe exclusion.",
+                      "The example has to show the link to identity. Older Australians who struggle with technology show exclusion from work and connection, which affects how they see themselves.",
+                      "NESA's sample says 'around one in five' older Australians feel socially isolated. AIHW reports about 15 per cent of people aged 65 and over reporting loneliness in 2024, and loneliness is not the same as social isolation, so the figure overstates it."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists forms of exclusion without linking any to identity.",
+                      "Says exclusion always harms identity, with no explanation of how.",
+                      "Uses an overseas example when the question asks about Australia."
+                    ],
+                    "keywords": [
+                      "social exclusion",
+                      "identity",
+                      "socially valued resources",
+                      "prejudice and discrimination",
+                      "stereotyping",
+                      "belonging"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed explanation of how an individual’s identity can be influenced by social exclusion in Australia; Effectively integrates a relevant example\n4 marks: Provides an explanation of how an individual’s identity can be influenced by social exclusion in Australia; Integrates a relevant example\n3 marks: Provides some explanation of how an individual’s identity can be influenced by social exclusion in Australia; Makes reference to a relevant example\n2 marks: Demonstrates a limited understanding of individual identity and/or social exclusion\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-13a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The identity of any individual who has experienced social exclusion is negatively influenced due to lack of access to socially valued resources, such as employment. Older Australians (65 years+) face prejudice and discrimination in the workforce due to stereotyping about their ability to use technology. A person’s capacity to use technology has become essential to participating in work and making connections with others. As such, higher rates of unemployment amongst older Australians, and around one in five feeling socially isolated, can lead to an individual’s reduced sense of self and loss of belonging, therefore negatively influencing their identity.",
+                        "feedback": "Meets the top row: it explains how exclusion from socially valued resources affects belonging and self-concept, and integrates an Australian example. The 'one in five' statistic is overstated (see marker notes), so a student should not copy it.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-13a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Social exclusion can influence an individual’s identity in Australia because people who are excluded from socially valued resources may feel that they do not belong. For example, older Australians who struggle with technology may find it harder to get work, which can affect how they see themselves.",
+                        "feedback": "Meets the 3-mark row: some explanation of how exclusion influences identity and a reference to an example. The link to identity is asserted rather than traced step by step; explaining how loss of belonging changes self-concept would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-13a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Social exclusion happens in Australia. Some people feel left out of society, and this can affect them.",
+                        "feedback": "Meets only the 1-mark row: some relevant information, with no explanation of how identity is influenced and no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "13(a)",
+                    "hscSection": "Section II — Depth Studies"
                   }
                 ]
               }
@@ -18251,6 +18673,69 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-13b",
+                    "question": "Assess the effectiveness of strategies aimed at achieving social cohesion that have been implemented in ONE country.",
+                    "totalMarks": 15,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H9",
+                      "H1",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer judges effectiveness: it names what each strategy achieves and what evidence is missing. It states the limits of the evidence rather than assuming success.",
+                      "Use details that can be verified. The Confess Project's Gillette support and the Harvard interview study are real; the 'partnership' wording and the 5 million reach figure in NESA's answers-could-include are overstated or unconfirmed.",
+                      "A student who cites the claim that the Congressional Black Caucus Foundation's internships produced 'the most culturally diverse' Congress with 66 African Americans elected has no verified evidence for it, and the causal link to internships is not shown."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes a programme without judging whether it worked.",
+                      "Claims the programme solved the problem, with no evidence.",
+                      "Uses a strategy aimed at the wider public and does not explain how it targets excluded groups or promotes cohesion."
+                    ],
+                    "keywords": [
+                      "social cohesion",
+                      "social inclusion",
+                      "stereotypes",
+                      "community organisations",
+                      "partnerships",
+                      "inter-group relationships"
+                    ],
+                    "markingCriteria": "13-15 marks: Provides a comprehensive assessment of the effectiveness of strategies aimed at achieving social cohesion implemented in ONE country; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples; Presents a sustained, logical and cohesive response; Effectively applies relevant course concepts and language\n10-12 marks: Provides a thorough assessment of the effectiveness of strategies aimed at achieving social cohesion implemented in ONE country; Supports the response with detailed and accurate information and integrates appropriate examples; Presents a logical and cohesive response; Applies relevant course concepts and language\n7-9 marks: Provides an assessment of the effectiveness of strategies aimed at achieving social cohesion implemented in ONE country; Supports the response with relevant information and uses example(s); Presents an organised response using course concepts and language\n4-6 marks: Demonstrates some understanding of strategies and/or social cohesion implemented in ONE country; Includes course concepts and/or language; Refers to an example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-13b-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Social cohesion depends on social inclusion, and effective strategies reach excluded groups through partnerships between government and community organisations. In the United States, African Americans have faced stigma and under-representation in several areas. Two strategies show both the promise and the limits of this approach: a community mental health programme run through barbershops, and a media partnership that aims to change how Black stories are told.\n\nThe Confess Project was launched in Arkansas in 2016 by Lorenzo Lewis, who set out to make barbershops a source of mental health support for Black men and boys. The programme trains barbers to listen to their clients and reduce the stigma around mental health. Gillette became involved in 2020 to help grow the barber network, and Harvard researchers interviewed 32 barbers from the programme in late 2020. The interviews described barbers as community change agents and gatekeepers, which suggests that the programme works through trusted relationships. Reported reach has grown: one 2024 account counted more than 4,000 barbers and beauty professionals, and a 2025 update listed 35 states and 63 cities. Because it reaches people through relationships they already trust, the strategy can reach groups that formal services often miss. The barbershop is a place of routine conversation, which is why barbers are seen as trusted figures.\n\nHowever, its effect is hard to measure. The Harvard work is an interview study rather than an evaluation of mental health outcomes, and the reach figures come from the programme and the media rather than independent audits. Claims that it has reached millions of people should be treated with caution until they are independently verified. A fairer test would compare clients’ mental health outcomes before and after training, which the published interviews do not provide.\n\nThe partnership between CBS Television Studios and the NAACP, the civil rights organisation, was announced in July 2020. It is a multi-year agreement to develop scripted, unscripted and documentary content, and it followed public criticism of the network’s lack of diversity. Its aim is to shift stereotypes by making Black artists and stories more visible to mass audiences, which can improve inter-group relationships. Its effectiveness depends on what is produced and how audiences respond, and the sources I found did not show the programmes the deal produced or any audience evaluation. Media representation is a slower route to cohesion than community programmes, because changes in what audiences watch take time and depend on the productions that follow.\n\nThe two strategies work in different ways. The barbershop programme changes attitudes within communities through trusted local relationships, while the media agreement changes the wider public’s perceptions through representation. Both are effective at including particular groups, but their effect on social cohesion across the country is limited by weak evidence and the scale of reach. Its strongest feature is that it uses trusted figures in African American communities, while its weakest feature is that its reach cannot yet be confirmed. The most effective approach would combine community-based services with representation in public institutions and media, evaluated against measurable outcomes.",
+                        "feedback": "Meets the top row: it assesses how effective two strategies are, supports the judgement with detailed and checkable information, and presents a sustained, logical argument that states the limits of the evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-13b-2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The Confess Project trains barbers to talk with their clients about mental health, which is a community strategy for social cohesion in the United States. It reaches African American men through a trusted local figure, and Harvard researchers have studied the programme. The CBS and NAACP agreement is another strategy, because it aims to show Black artists and stories on television. Both strategies try to reduce stereotypes and improve relationships between groups. However, they are hard to measure, and it is not clear whether they have changed social cohesion across the country. The strategies are useful, but more evidence is needed to judge how effective they are.",
+                        "feedback": "Meets the 7–9 row: it provides an assessment of effectiveness, supports it with relevant information and examples, and presents an organised response. The judgement that the strategies are useful is general; testing it against the evidence on reach and outcomes would lift it to the 10–12 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-13b-3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Social cohesion means people getting along with each other. In the United States, the Confess Project helps African American men talk about mental health through barbers. CBS and the NAACP made an agreement to make television shows about Black artists. These strategies are good for African Americans.",
+                        "feedback": "Meets the 4–6 row: some understanding of strategies for social cohesion, course concepts and an example referred to. It asserts that the strategies are good without assessing effectiveness, so it stays at the bottom of the band.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply course concepts and language appropriate to the Depth Study\n• analyse relationships within and between social and cultural groups\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "13(b)",
+                    "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -19843,6 +20328,66 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "14(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-14a",
+                    "question": "Compare acquiescence and internalisation as responses to social influence. Support your answer with a relevant example.",
+                    "totalMarks": 5,
+                    "verb": "COMPARE",
+                    "linkedOutcomes": [
+                      "H1",
+                      "H3",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer compares the two responses on the key difference: acquiescence changes behaviour, while internalisation changes behaviour and attitude.",
+                      "The example must do comparative work. The tagging example shows acquiescence; the answer should set internalisation against it rather than describe it separately.",
+                      "Acquiescence and internalisation are both responses to social influence, so the top answer shows what they share before showing how they differ."
+                    ],
+                    "commonStudentErrors": [
+                      "Defines acquiescence and internalisation separately with no comparison.",
+                      "Treats internalisation as the same as acquiescence.",
+                      "Mentions social influence but does not link it to either response."
+                    ],
+                    "keywords": [
+                      "acquiescence",
+                      "internalisation",
+                      "conform",
+                      "values",
+                      "norm",
+                      "behavioural change"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed comparison of acquiescence and internalisation as responses to social influence.; Effectively integrates a relevant example\n4 marks: Provides a comparison of acquiescence and internalisation as responses to social influence; Integrates a relevant example\n3 marks: Provides some comparison of acquiescence and internalisation as responses to social influence; Makes reference to a relevant example\n2 marks: Demonstrates a limited understanding of acquiescence and/or internalisation and/or social influence\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-14a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Both acquiescence and internalisation stem from an individual’s motivation to conform to a larger group. Acquiescence is when an individual complies with a norm or expectation whilst not agreeing with the underlying value it represents. A person may acquiesce because they wish to please, avoid conflict or feel pressure, for example tagging property to fit in with deviant peer activities and gain acceptance by the wider group.\n\nHowever, internalisation is when an individual adopts the beliefs of others because they agree with them, as it aligns with their values and shapes their worldview. Acquiescence involves a behavioural change whereas internalisation involves a change in both behaviour and attitude.",
+                        "feedback": "Meets the top row: it compares acquiescence and internalisation on what they share and where they differ, and integrates the tagging example to show acquiescence in practice.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-14a-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Acquiescence and internalisation are both responses to social influence. Acquiescence means a person complies with a group norm without agreeing with it, such as joining in to fit in with friends. Internalisation means a person adopts the group’s beliefs. For example, a teenager may adopt their friends’ views on a topic.",
+                        "feedback": "Meets the 3-mark row: some comparison of the two responses and a reference to an example. The contrast is stated but not explained; showing that internalisation changes attitudes as well as behaviour would lift it to the 4-mark row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-14a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Acquiescence and internalisation are ways that people respond to other people. Groups can make people change.",
+                        "feedback": "Meets only the 1-mark row: some relevant information, with no comparison and no example.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "14(a)",
+                    "hscSection": "Section II — Depth Studies"
                   }
                 ]
               },
@@ -20992,6 +21537,68 @@
                     "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply course concepts and language appropriate to the Depth Study\n• analyse relationships within and between social and cultural groups\n• present a sustained, logical and cohesive response",
                     "isPastHSC": true,
                     "hscYear": 2021,
+                    "hscQuestionNumber": "14(b)",
+                    "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-hsc-2026-14b",
+                    "question": "Analyse the roles of privilege, values and norms in influencing members of ONE group.",
+                    "totalMarks": 15,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H1",
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "The top answer analyses how the three factors work together: privilege brings access and status, values bind members, and norms and rituals turn values into practice.",
+                      "Use the group's rituals as evidence. Initiation, the oath of secrecy and the 'tomb' show influence; a bare statement that the group influences its members is not an analysis.",
+                      "Limit claims to what is publicly documented. Britannica confirms the 1832 founding and the fifteen new members chosen each spring; accounts of the group's internal life are limited and the answer should say so."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes the group's history without analysing how privilege, values or norms influence members.",
+                      "Treats privilege, values and norms as one idea.",
+                      "Makes sweeping claims about members' secrets or crimes with no evidence."
+                    ],
+                    "keywords": [
+                      "privilege",
+                      "values",
+                      "norms",
+                      "cohesion",
+                      "elitism",
+                      "initiation"
+                    ],
+                    "markingCriteria": "13-15 marks: Provides a comprehensive analysis of the roles of privilege, values and norms in influencing members of ONE group; Supports the response with a breadth of detailed and accurate information and effectively integrates appropriate examples; Presents a sustained, logical and cohesive response; Effectively applies relevant course concepts and language\n10-12 marks: Provides a thorough analysis of the roles of privilege, values and norms in influencing members of ONE group; Supports the response with detailed and accurate information and integrates appropriate examples; Presents a logical and cohesive response; Applies relevant course concepts and language\n7-9 marks: Provides an analysis of the roles of privilege, values and norms in influencing members of ONE group; Supports the response with relevant information and uses example(s); Presents an organised response using course concepts and language\n4-6 marks: Demonstrates some understanding of privilege and/or values and/or norms and/or influencing members of ONE group; Includes course concepts and/or language; Refers to an example(s)\n1-3 marks: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sac-hsc-2026-14b-1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Skull and Bones is a secret society at Yale University. It is credited to William Huntington Russell and Alphonso Taft, who formed it in 1832, and it chooses fifteen new members each spring. Its members are shaped by privilege, values and norms that operate together. Privilege gives members access to networks and status, values bind them into a shared identity, and norms and rituals turn those values into everyday practice.\n\nPrivilege is central to the group’s influence. Membership is limited, and members are drawn from the elite of the university and of their fields, such as sport. Many members go on to hold powerful positions in politics, law and media, so the networks they form at Yale continue after graduation. Privilege therefore influences members not only during their time at university but in the careers and connections they build afterwards. Membership itself signals status, and members are expected to protect the standing that the group gives them. Their networks can also shape careers in ways that outlast any single member’s membership of the group.\n\nValues shape how members think and behave. The group’s values of unity, elitism, confidentiality and loyalty are created and reinforced through limited membership, oaths, initiation and exclusive meetings. These mechanisms teach members that belonging to the group is a sign of commitment and that the group’s interests come first. Because the society’s inner workings are rarely made public, shared secrecy also strengthens loyalty. Values are therefore practised, not only stated, which makes them powerful influences on members’ attitudes.\n\nNorms guide behaviour in everyday group life. Members meet at a headquarters called the ‘tomb’, and the tradition of ‘crooking’, in which mementos are stolen, creates camaraderie and accountability among members. These norms may seem trivial, but they bind members together through shared experience. Initiation, including an oath of secrecy, and exclusive meetings are the mechanisms through which members are influenced and build cohesion. Participating in rituals and ceremonies reinforces both the group’s values and the sense of privilege. Norms of this kind mean that loyalty is tested in small, repeated acts rather than in a single decision.\n\nPrivilege, values and norms also interact. A member who has been granted privilege is more likely to adopt the group’s values, because those values justify the advantage, and norms such as the oath make those values visible. Together they form a cycle in which membership brings status, status reinforces commitment, and commitment sustains the group’s longevity since 1832. This interaction makes the group’s influence hard to separate into individual parts.\n\nHowever, the group’s influence should not be overstated. Much of what is known about the society comes from limited public sources, and accounts from members are scarce. Some of the influence may reflect privileges members already had before they joined rather than the group itself. The group’s influence is therefore strongest where membership confers real advantages that members would not otherwise have.\n\nOverall, privilege, values and norms each shape members of Skull and Bones, and their combined effect explains how the group maintains cohesion and continuity across nearly two centuries.",
+                        "feedback": "Meets the top row: it analyses the roles of privilege, values and norms in influencing members, supports the analysis with detailed and checkable information and examples, and presents a sustained, logical response that acknowledges the limits of the evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-14b-2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Skull and Bones is a secret society at Yale University, formed in 1832. Privilege affects members because membership is limited and many members go on to hold powerful positions in politics, law and media. The group also has values such as unity, elitism, confidentiality and loyalty, which are taught through initiation, oaths and exclusive meetings. Norms such as the tradition of crooking, where members steal mementos from one another, build camaraderie. For example, the oath of secrecy shapes how members behave in the group. These values and norms help the group stay together, which shows how members are influenced. Taken together, privilege gives members a reason to join, while values and norms keep them committed. However, public information about the group is limited, so the analysis has to rely on a small number of sources.",
+                        "feedback": "Meets the 7–9 row: it provides an analysis of privilege, values and norms, supports it with relevant information and examples, and presents an organised response. It lists the three factors more than it weighs them against each other; a sustained analysis of how they interact would lift it to the 10–12 row.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sac-hsc-2026-14b-3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Skull and Bones is a secret society at Yale University. Members are privileged because they are chosen from elite students. The group has values like loyalty and norms like meeting at a building called the tomb. These things influence members to stay in the group.",
+                        "feedback": "Meets the 4–6 row: some understanding of privilege, values and norms, course concepts and an example referred to. It describes the factors and asserts influence without analysing how they work, so it stays at the bottom of the band.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Your answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• apply course concepts and language appropriate to the Depth Study\n• analyse relationships within and between social and cultural groups\n• present a sustained, logical and cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
                     "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
