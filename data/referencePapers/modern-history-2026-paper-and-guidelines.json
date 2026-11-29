@@ -1,0 +1,1928 @@
+{
+  "year": 2026,
+  "course": "Modern History",
+  "papers": [
+    "2026-hsc-modern-history.pdf",
+    "2026-hsc-modern-history-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "22(c)",
+      "reason": "Source H withheld for copyright (same printed notice)."
+    },
+    {
+      "number": "23(c)",
+      "reason": "Source I withheld for copyright (same printed notice)."
+    },
+    {
+      "number": "24(c)",
+      "reason": "Source J withheld for copyright (same printed notice)."
+    }
+  ],
+  "edits": [
+    "2: row 4 'Clearly describes how Source A shows Nazi ideology in practice' -> 'Describes clearly how Source A shows Nazi ideology in practice'",
+    "2: stimulus line added after the photograph credit: 'The photograph is printed in the 2026 HSC Modern History paper: https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/modern-history/2026'",
+    "21(c): Source G extract text replaced by its heading and attribution as printed, a neutral summary of what the extract says, and a line linking the printed extract (used by permission of Bloomsbury Publishing Plc); the footnote on 'alienating' goes with the extract text",
+    "4: Source C photograph (© bpk-Fotoarchiv) not republished; description, caption, credit and a link to the paper instead"
+  ],
+  "images": {},
+  "questions": [
+    {
+      "number": "1",
+      "section": "I",
+      "sectionHeading": "Section I — Power and Authority in the Modern World 1919−1946",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline the contribution of ONE prominent individual to the Nazi state.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Outlines the contribution of ONE prominent individual to the Nazi state"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates an understanding of the contribution of ONE prominent individual to the Nazi state"
+        },
+        {
+          "marks": "1",
+          "text": "Provides basic information about ONE individual in the Nazi State"
+        }
+      ],
+      "sampleAnswer": "Josef Goebbels was a key figure in the Nazi Regime from 1933–39. As the Minister for Propaganda and Public Enlightenment he was responsible for overseeing communication and culture for the Nazi Party. He was able to censor and control news and was a master at producing the message that represented Hitler as Germany’s saviour.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "2",
+      "section": "I",
+      "sectionHeading": "Section I — Power and Authority in the Modern World 1919−1946",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Describe how Source A shows Nazi ideology in practice. Support your answer with your own knowledge.",
+      "stimulus": "Source A\nPhotograph of communist political prisoners arriving at the Oranienburg concentration camp, Germany, 1933\n[Photograph: black-and-white; men in civilian suits stand in a line at the right on a cobbled ground in front of barbed wire, while uniformed men in peaked caps and high boots stand at the left and centre; the uniformed man at the centre holds papers; a building with a steep roof and trees are behind the fence.]\nCourtesy of DIZ Muenchen GmbH / Sueddeutsche Zeitung Photo\nReproduced with permission\nThe photograph is printed in the 2026 HSC Modern History paper: https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/modern-history/2026",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Describes clearly how Source A shows Nazi ideology in practice ; Integrates relevant evidence from Source A and own knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Describes how Source A shows Nazi ideology in practice ; Integrates evidence from Source A and may use own knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Identifies how Source A shows Nazi ideology in practice ; Provides some evidence"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Source A shows the SA guards processing communist prisoners on their arrival at Oranienburg concentration camp. One aspect of Nazi ideology was that communism posed a threat to Germany, and they used the Reichstag Fire as evidence of this. The Reichstag Fire Decree allowed the police and the SA to arrest communists who were then sent to concentration camps such as Oranienburg and Dachau.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "3",
+      "section": "I",
+      "sectionHeading": "Section I — Power and Authority in the Modern World 1919−1946",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain the problems Source B raises for a historian investigating the initial consolidation of Nazi power.",
+      "stimulus": "Source B\nA pro-Nazi article reporting on the Night of the Long Knives. The Daily Mail, London, 2 and 3 July 1934\nHerr Adolf Hitler, the German Chancellor, has saved his country . . . [H]e has delivered Germany from men who had become a danger to the unity of the German people and to the order of the state. With lightning rapidity he has caused them to be removed from high office, to be arrested, and put to death. The names of the men who have been shot by his orders are already known. Hitler’s love of Germany has triumphed over private friendships and fidelity* to comrades who had stood shoulder to shoulder with him in the fight for Germany’s future.\n* fidelity loyalty and support\nExtract from Reporting on Hitler: Rothay Reynolds and the British Press in Nazi Germany\nBy Will Wainewright 2017, Biteback Publishing, pp 138–139",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Provides a thorough explanation of the problems Source B raises for an historian investigating the initial consolidation of Nazi power ; Integrates relevant evidence from Source B to support the response ; Communicates ideas logically using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "5",
+          "text": "Provides a sound explanation of the problems Source B raises for an historian investigating the initial consolidation of Nazi power ; Uses evidence from Source B to support the response ; Communicates ideas using a range of appropriate historical terms and concepts"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides a basic understanding of the problems Source B raises for an historian investigating the initial consolidation of Nazi power ; Provides evidence from Source B ; Uses appropriate historical terms and concepts"
+        },
+        {
+          "marks": "2",
+          "text": "Refers to some elements of Source B ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Makes a general statement(s) about Source B"
+        }
+      ],
+      "sampleAnswer": "Source B is a report on the Night of Long Knives for a British newspaper, but it is not known who wrote the article, when it was written, or how the journalist came to their conclusions. The motive of the journalist appears to be to glorify Hitler and increase support for him. The journalist provides no detail or evidence of their claims such as Hitler ‘saved his country’ or ‘triumphed over private friendships’. The article misleads readers about who was targeted by the attack. While the Night of Long Knives was essential to the initial consolidation of power, the article is not explicit on who was targeted, or its impact on the SA or army. The article is problematic because of the journalist’s mischaracterisation of the event.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "4",
+      "section": "I",
+      "sectionHeading": "Section I — Power and Authority in the Modern World 1919−1946",
+      "marks": 12,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Analyse methods used by the Nazi state to exercise control in Germany. Integrate Sources C and D to support your answer.",
+      "stimulus": "Source C\nPhotograph of members of the Gestapo and the Schutzpolizei (Secret Police) who occupied and searched the Berlin headquarters of the German Communist Party, 23 February 1933\n[Photograph: black-and-white; an office with shelves of files and documents behind a long desk covered in papers, folders, a box, a tin and a white jug; at left a uniformed officer in a peaked cap stands by an open door; a man in a flat cap stands at the desk while a man in a dark jacket reaches up to the shelves; at right a uniformed officer in a peaked cap looks down at papers in his hands; a poster is on the far right wall.]\n© bpk-Fotoarchiv / Carl Weinrother\nThe photograph is printed in the 2026 HSC Modern History paper: https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/modern-history/2026\n\nSource D\nExtract from The Nazi Conscience, by Professor Claudia Koonz, published in 2003\nDue to copyright restrictions, this material cannot be displayed until permission has been obtained.",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "10–12",
+          "text": "Provides a comprehensive analysis of methods used by the Nazi state to exercise control in Germany ; Effectively integrates evidence from Source C and D to support response ; Presents a well-structured, logical, and cohesive response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "7–9",
+          "text": "Provides an analysis of methods used by the Nazi state to exercise control in Germany ; Integrates evidence from Source C and D to support response ; Presents a structured response using appropriate historical terms and concepts"
+        },
+        {
+          "marks": "4–6",
+          "text": "Describes methods used by the Nazi state to exercise control in Germany ; Makes some reference to Source C and/or D ; Communicates using some historical terms and concepts"
+        },
+        {
+          "marks": "1–3",
+          "text": "Makes a general statement(s) in relation to the question ; May use some historical terms and/or concepts"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Gleichschaltung in the early period helped eliminate other groups and organisations that could have provided opposition as seen in Source D.",
+        "Repression such as the Banning of Trade Unions helped control workers.",
+        "Terror against opposition groups such as the KPD as seen in Source C eliminated organised resistance.",
+        "Laws made Nazi measures appear legitimate and provided a framework for measures taken against groups such as the Jews.",
+        "Propaganda reinforced and amplified ideology, shaped public opinion, and demonised groups. Examples could include the Führerprinzip, antisemitic posters, Nuremburg Rallies, or public addresses.",
+        "Censorship suppressed alternative ideologies and thought, and controlled information eg the Editorial Law to control the media.",
+        "Incentives such as subsidised holidays for workers had some success in winning over the workers."
+      ]
+    },
+    {
+      "number": "5(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was the failure of the soldier settlement scheme a reflection of broader challenges faced by Australia following WWI?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "5(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "The Australian Government successfully managed the domestic issues created by the Great Depression. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "6(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was resistance to Japan the most significant factor for ongoing tensions between the Chinese Communist Party and Guomindang?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "6(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "The Yan’an (Yenan) period was the most important influence on the development of the ideology of Maoism. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "7(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent were attempts at unifying India successful between 1947 and 1964?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "7(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Growing corruption in India was the most significant contributor to economic instability under Indira Gandhi. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "8(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was the role and influence of the army important to the 1965 coup in Indonesia?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "8(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "External challenges posed the biggest threat to the leadership of Suharto in Indonesia. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "9(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent were political systems and government affected by the Seiyukai and other political forces in the 1920s?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "9(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Emperor Hirohito played a significant role in the growth of Japanese imperialism. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "10(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was the creation of the USSR driven by Bolshevik ideology?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The creation of the USSR was driven to a significant extent by Bolshevik ideology, particularly Marxist−Leninist beliefs surrounding proletarian unity, centralised governance and the destruction of nationalism and class divisions. However, the establishment of the Soviet Union in 1922 was also shaped by pragmatic political and economic pressures arising from the Civil War, foreign intervention, and the Bolsheviks’ need to consolidate control over the former Russian Empire. Ultimately ideology provided the framework and justification for the USSR’s creation while necessity determined its final structure and implementation.",
+        "The Russian Civil War accelerated and shaped the formation of the USSR. The conflict fragmented the former Russian Empire, and the Bolsheviks tightened their political and administrative control to defeat the Whites and resist foreign intervention forces.",
+        "Lenin and the Bolsheviks used Marxist−Leninist ideology to justify the establishment of a ‘one party state’ and the dictatorship of the proletariat. Centralised authority was viewed as necessary to transform Russia into a socialist society and suppress counter-revolutionary opposition.",
+        "Marxist ideology promoted internationalism and rejected traditional nationalism, which Bolsheviks viewed as a bourgeois force that suppressed the working class. This encouraged unification of different Soviet Republics.",
+        "Lenin argued for voluntary unification and the USSR was presented as a federation of equal soviets reflecting Marxist ideals of socialist cooperation.",
+        "Economic devastation after the Civil War also encouraged unification. War Communism damaged rural industry, agriculture, and transport networks. A unified Marxist state allowed for centralised economic planning and coordinated resource distribution under the New Economic Policy.",
+        "Bolshevik ideology also shaped foreign policy and international relations for the USSR. The leadership presented the creation of the USSR as a liberation of workers rather than imperial conquest, helping the USSR gain greater international legitimacy, including British recognition in 1922."
+      ]
+    },
+    {
+      "number": "10(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Social and cultural change was an essential feature of Stalin’s totalitarian control over the USSR. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Social and cultural change came about in a gradual manner and were only made possible by Stalin’s significant policies of centralising political and economic control over the USSR. Once a stronger position was established in the power struggle, a greater focus was placed in the 1930s for Socialism in One Country under the ideological vision of Stalinism. Specific policy and programs would rally support over time, despite the significant issues that Stalin faced to unify the diverse population of Soviet Russia.",
+        "A return to a more traditionalist role of women that repealed any progress made by earlier Bolshevik governments. This would reverse their social and material value and contributions to the state. Family policies put significant restrictions on a woman’s life to assert more control in line with Stalinist ideology.",
+        "Socialist realism would play a vital role in reforming the national identity as happy, productive and utilitarian. The prevalence of industry and workers mirrored economic policy.",
+        "Art and Literature would be guided by Stalinist ideology to indirectly influence cultural values that celebrated the ordinary person. It included the rewriting of history and the elevation of communist progress.",
+        "Entertainment and popular music were reformed in places such as Gorky Park and cinemas moved beyond the ideology of the state and towards romance and fun, cultivating a sense of abundance under Stalin.",
+        "Stalin would pursue a vigorous attempt to improve his image through a targeted propaganda campaign to achieve a Cult of Personality as he stylised himself as Lenin’s successor through photographic manipulation. This would continue through the 1930s in massive public displays of devotion to Stalin.",
+        "Propaganda was promoted to elevate the heroism of the worker, reinforced in iconography and a unified identity such as the Stakhanovites and Stalin’s image of the Man of Steel.",
+        "By decree, Stalin would forbid churches to engage in any activities with the people outside of worship. This would create a more devoted faith to Stalin and the USSR, rather than personal faith towards the church.",
+        "Education laws emphasised mathematics, physics and chemistry over the liberal arts. Education would be a means to instil conservative values aligned to Stalinism and continue through to universities."
+      ]
+    },
+    {
+      "number": "11(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was war production the most important influence on economic growth in America to 1941?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "11(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "The social and economic hardships of the Great Depression were experienced equally across all groups in America. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(a)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent were political and religious issues the main causes of tension with Iraq between 1979 and 1989?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(b)",
+      "section": "II",
+      "sectionHeading": "Section II — National Studies",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "The leadership of Mohammad Reza Shah Pahlavi was the most significant cause of the collapse of the monarchy in 1979. Evaluate the accuracy of this statement.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including specific evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did the leadership of South Vietnam and the USA contribute to the development of the conflict to 1964?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Up to 1964, the leadership of both South Vietnam and the United States were the key forces for the development of conflict. Diem’s policies alienated the South Vietnamese public and fuelled domestic resistance. US presidents driven by belief in the domino theory and containment, continually interfered and militarised the conflict and undermined the South Vietnamese government.",
+        "Diem’s refusal to hold the reunification elections set by the 1954 Geneva Accords ended hope for a peaceful resolution.",
+        "Diem alienated rural communities through policies such as Agroville and the Strategic Hamlets program, driving peasants to support the growing communist insurgency (Viet Cong).",
+        "Diem stacked his government with family members which bred corruption. He discriminated against the Buddhist majority, undermining support among the public.",
+        "Driven by the ideology of the domino theory, that any communist victory in Sout-east Asia would cause surrounding nations to fall and containment, US policymakers viewed Vietnam as a vital battleground to hold in the Cold War. This led to a commitment to intervention.",
+        "Under President Eisenhower, and later expanded by President Kennedy, the US provided billions of dollars in aid and increased the number of military ‘advisers’ to the ARVN.",
+        "The US saw Diem as a liability and approved a military coup in 1963. Diem’s assassination left a leadership vacuum in Saigon that resulted in a series of unstable and weak military regimes.",
+        "The US under Lyndon Johnson intensified covert operations against North Vietnam.",
+        "The presence of US destroyers provoked the Gulf of Tonkin incident, allowing Johnson to push the Gulf of Tonkin Resolution through Congress, granting him open-ended authority to wage war."
+      ]
+    },
+    {
+      "number": "13(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the role of nationalism to the Communist victory in Vietnam.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Nationalism was a primary catalyst during the conflict in Vietnam. It provided a clear ideological and political imperative to drive out the American forces in the region.",
+        "Ho Chi Minh was able to galvanise the Vietminh and various groups to unite under the banner of anti-French and later anti-US sentiment.",
+        "The strength of the Nationalist Allies developed by Ho Chi Minh allowed for a sustained, long-term war.",
+        "Ho was used as a national symbol and was complemented by effective propaganda which highlighted the struggle and promoted resilience and determination among the North Vietnamese.",
+        "Agricultural policies allowed the Vietnamese to be independent from the Soviet Union and China in maintaining and supporting food supply during the war – complementary to national principles: Co-operativisation plans stabilises the economy. Their supported guerilla strategies which were so effective against US forces.",
+        "Factors against include US policies and a splintering of public support of the war effort, which also spread to Australia. The American public became fatigued by the long war.",
+        "The nationalist sentiment was synonymous with tactics adopted by the NVA to win support of the countryside, as evidenced by the CuChi tunnels and supply lines that infiltrated deep into the countryside.",
+        "This is juxtaposed with US presidents who had no appreciation of Ho Chi Minh’s devotion to a unified country. In addition, the US Strategic Hamlets Program and the impersonal and destructive impact of bombing campaigns like Rolling Thunder proved a failure."
+      ]
+    },
+    {
+      "number": "14(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was Allied leadership a contributing factor to Japanese defeat in the Pacific?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the role of imperialism on the outbreak of the conflict in the Pacific to 1942.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was Allied leadership a contributing factor to victory in the conflict in Europe?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the impact of Nazi ideology on the course of the European War to 1942.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent was American leadership a contributing factor to the origins and development of the Cold War up to 1968?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the impact of geopolitical developments on the policy of détente.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the role of Saddam Hussein’s leadership on the origins and development of the First Gulf War.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did occupation in Iraq affect attempts at nation building between 2003 and 2011?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18(a)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent did Palestinian and Israeli leadership achieve success in their attempts at peacemaking between 1987 and 1996?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18(b)",
+      "section": "III",
+      "sectionHeading": "Section III — Peace and Conflict",
+      "marks": 25,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the role of the 1967 (Six Day) War on the development of the Arab−Israeli conflict.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "use relevant evidence and interpretation to support your response",
+        "communicate ideas and information using historical terms and concepts appropriately",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "21–25",
+          "text": "Provides a sophisticated and sustained judgement which demonstrates an extensive understanding of the issue(s) raised in the question ; Supports the argument with extensive and accurate historical knowledge and understanding including relevant evidence and interpretation ; Communicates through a well-structured, logical and cohesive response using a wide range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "16–20",
+          "text": "Provides a reasoned and sustained judgement which demonstrates a sound understanding of the issue(s) raised in the question ; Uses a range of relevant and accurate historical information which may include interpretation to support the judgement ; Communicates through a structured and logical response using a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "11–15",
+          "text": "Provides a judgement which demonstrates some understanding of the issue(s) raised in the question ; Presents a range of accurate historical information in the context of the question ; Communicates through a structured response using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–10",
+          "text": "Describes and/or narrates a range of historical information in the context of the question ; Communicates using some relevant historical terms and concepts"
+        },
+        {
+          "marks": "1–5",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe Aung Sun’s role in the move towards an independent Burma.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description that addresses the question utilising specific and accurate historical knowledge"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a clear description that addresses the question using relevant and accurate historical knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description in response to the question using relevant historical knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a basic description in response to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the consequences of Ne Win’s resignation on the pro-democracy movement in Burma.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an in-depth explanation which clearly addresses the question ; Supports the explanation with specific, relevant and accurate historical information ; Organises ideas in a logical and well-structured manner ; Uses a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation which addresses the question ; Supports the explanation with relevant and accurate historical information ; Organises ideas in a logical and structured manner ; Uses relevant historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation in response to the question ; Provides relevant and accurate historical information ; Organises ideas in a logical manner ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a basic explanation or narration with some relevance ; May use historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(c)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 12,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "To what extent was the Tatmadaw the main obstacle to the pro-democracy movement in Burma? In your answer, make reference to Source E.",
+      "stimulus": "Source E\nSince gaining independence in 1948 . . . the Tatmadaw, has remained deeply embedded in the country’s social, economic, and political landscape. However, its presence in international headlines is rarely linked to national defense or public service . . . For decades, the Tatmadaw has ruled through fear, violence, and repression, not only positioning itself as an entity above its civilians but also as a guardian of the people or protector of Buddhism in Myanmar.\nTIN SHINE AUNG\nAuthoritarian Legacy: Myanmar’s Military and the Failure of Professionalization\nSmall Wars Journal, 2025\nLicensed under CC BY-NC-SA",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "11–12",
+          "text": "Makes an insightful and sustained judgement that clearly addresses the question ; Uses detailed, specific, relevant and accurate historical information to support their judgement ; Makes explicit and relevant reference to the source to support the judgement ; Communicates ideas in a logical and well-structured form which uses a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "9–10",
+          "text": "Makes a well-reasoned judgement that addresses the question ; Uses relevant and accurate historical information to support their judgement ; Makes explicit reference to the source ; Communicates ideas in a logical and structured form using relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "6–8",
+          "text": "Makes a judgement that addresses the question ; Uses relevant and accurate historical information ; Makes reference to the source ; Communicates ideas in a logical and structured form using some historical terms and concepts"
+        },
+        {
+          "marks": "3–5",
+          "text": "Provides a description or narration ; May make reference to the source ; Uses some relevant historical detail including terms and concepts in their response"
+        },
+        {
+          "marks": "1–2",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the purpose of the Destruction of the ‘Four Olds’ campaign in the Cultural Revolution.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description that addresses the question utilising specific and accurate historical knowledge"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a clear description that addresses the question using relevant and accurate historical knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description in response to the question using relevant historical knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a basic description in response to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the reasons for the rehabilitation of Deng Xiaoping.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an in-depth explanation which clearly addresses the question ; Supports the explanation with specific, relevant and accurate historical information ; Organises ideas in a logical and well-structured manner ; Uses a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation which addresses the question ; Supports the explanation with relevant and accurate historical information ; Organises ideas in a logical and structured manner ; Uses relevant historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation in response to the question ; Provides relevant and accurate historical information ; Organises ideas in a logical manner ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a basic explanation or narration with some relevance ; May use historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(c)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 12,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Evaluate the responses of the Chinese Communist Party’s (CCP) leadership to the demands for political and economic reform to 1989. In your answer, make reference to Source F.",
+      "stimulus": "Source F\nWorkers and students precipitated* this massing of military force by demonstrating inside the city for more political expression and against nepotism** and rampant corruption in the Chinese Communist Party (CCP). For weeks the CCP senior leadership was divided about how to handle the demonstrations. The political divisions in the highest ranks of the Party paralyzed decisionmaking and reflected . . . outright disagreement . . . over the use of the military to suppress the unrest.\n* precipitated make something happen suddenly\n** nepotism officials using power for the advantage of their family\nLARRY M WORTZEL\nChinese National Security Decisionmaking Under Stress\nStrategic Studies Institute, US Army War College, 2005\nAndrew Scobell Dr and Larry M. Wortzel Dr\nAdapted extract from Chinese National Security: Decisionmaking Under Stress\nhttps://press.armywarcollege.edu/monographs/31",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "11–12",
+          "text": "Makes an insightful and sustained judgement that clearly addresses the question ; Uses detailed, specific, relevant and accurate historical information to support their judgement ; Makes explicit and relevant reference to the source to support the judgement ; Communicates ideas in a logical and well-structured form which uses a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "9–10",
+          "text": "Makes a well-reasoned judgement that addresses the question ; Uses relevant and accurate historical information to support their judgement ; Makes explicit reference to the source ; Communicates ideas in a logical and structured form using relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "6–8",
+          "text": "Makes a judgement that addresses the question ; Uses relevant and accurate historical information ; Makes reference to the source ; Communicates ideas in a logical and structured form using some historical terms and concepts"
+        },
+        {
+          "marks": "3–5",
+          "text": "Provides a description or narration ; May make reference to the source ; Uses some relevant historical detail including terms and concepts in their response"
+        },
+        {
+          "marks": "1–2",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the aims of the Freedom Rides in the USA.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description that addresses the question utilising specific and accurate historical knowledge"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a clear description that addresses the question using relevant and accurate historical knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description in response to the question using relevant historical knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a basic description in response to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "The Freedom Rides were designed to directly challenge the non-enforcement of US Supreme Court rulings that declared segregated public transportation unconstitutional. They also exposed the violent defiance of federal law by Southern states, forcing the federal government to intervene. The rides aimed to empower local, student-led movements and demonstrate that non-violent, direct action could create ‘good trouble’ to shake up the status quo, even in the face of violent opposition from white mobs and police. Activists wanted to expose the brutal reality of Jim Crow laws in the Deep South, specifically targeting bus terminal waiting rooms, water fountains and lunch counters.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the challenges created for the Civil Rights Movement by its opposition.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an in-depth explanation which clearly addresses the question ; Supports the explanation with specific, relevant and accurate historical information ; Organises ideas in a logical and well-structured manner ; Uses a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation which addresses the question ; Supports the explanation with relevant and accurate historical information ; Organises ideas in a logical and structured manner ; Uses relevant historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation in response to the question ; Provides relevant and accurate historical information ; Organises ideas in a logical manner ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a basic explanation or narration with some relevance ; May use historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(c)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 12,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Evaluate the significance of the attitudes of US presidents to the Civil Rights Movement. In your answer, make reference to Source G.",
+      "stimulus": "Source G\nBROOKS AND STARKS\nAfrican Americans and the Presidents\nBloomsbury Publishing, 2019\nExtract from African Americans and the Presidents: Politics and Policies from Washington to Trump\nBy F. Erik Brooks and Glenn L. Starks (2019), ABC-CLIO\nUsed by permission of Bloomsbury Publishing Plc\nSummary: The extract says that US presidents felt civil rights for Black people was being advanced too quickly, and that they were not ready to enact federal laws for several reasons. It notes that this era occurred during the height of the Cold War, when the country was also dealing with domestic issues such as poverty and infrastructure growth. It also says that Southern support was needed to be elected, and that most presidents did not want to risk alienating half the country over civil rights.\nThe full extract is printed in the 2026 HSC Modern History paper: https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/modern-history/2026",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "11–12",
+          "text": "Makes an insightful and sustained judgement that clearly addresses the question ; Uses detailed, specific, relevant and accurate historical information to support their judgement ; Makes explicit and relevant reference to the source to support the judgement ; Communicates ideas in a logical and well-structured form which uses a range of relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "9–10",
+          "text": "Makes a well-reasoned judgement that addresses the question ; Uses relevant and accurate historical information to support their judgement ; Makes explicit reference to the source ; Communicates ideas in a logical and structured form using relevant historical terms and concepts appropriately"
+        },
+        {
+          "marks": "6–8",
+          "text": "Makes a judgement that addresses the question ; Uses relevant and accurate historical information ; Makes reference to the source ; Communicates ideas in a logical and structured form using some historical terms and concepts"
+        },
+        {
+          "marks": "3–5",
+          "text": "Provides a description or narration ; May make reference to the source ; Uses some relevant historical detail including terms and concepts in their response"
+        },
+        {
+          "marks": "1–2",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the influence of BRIC (Brazil, Russia, India, China) as a new centre of global power between 1989 and 2011.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description that addresses the question utilising specific and accurate historical knowledge"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a clear description that addresses the question using relevant and accurate historical knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description in response to the question using relevant historical knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a basic description in response to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the challenges faced by the United Nations as an international peacekeeper.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an in-depth explanation which clearly addresses the question ; Supports the explanation with specific, relevant and accurate historical information ; Organises ideas in a logical and well-structured manner ; Uses a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation which addresses the question ; Supports the explanation with relevant and accurate historical information ; Organises ideas in a logical and structured manner ; Uses relevant historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation in response to the question ; Provides relevant and accurate historical information ; Organises ideas in a logical manner ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a basic explanation or narration with some relevance ; May use historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The nature of international conflict has changed significantly in this time period making it difficult for the United Nations to maintain a consistent approach. This reflects the advancement of technology in warfare and the changing political landscape of global conflict.",
+        "State sovereignty in international affairs blurs the authority of the United Nations in acting effectively in conflict zones. The General Assembly must also work with the Security Council to try and resolve conflicts peacefully.",
+        "The authority and divisions in strategy are significantly different amongst the Security Council body, with mandates often conflicting with permanent member interests and ideologies. This is further complicated by the power of VETO.",
+        "The international peacekeeping efforts often have to deal with complicated internal civil wars that have long term and deeply rooted cultural and political complications.",
+        "Rules of engagement for peacekeeping forces limits their ability to effectively manage hostile and dangerous situations to carry out mission objectives when deployed.",
+        "Logistical and financial responsibility to conduct peacekeeping missions is often inadequate to deal with the scope and scale of peacekeeping."
+      ]
+    },
+    {
+      "number": "23(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the role of the USA’s state programs in addressing civilian fears of nuclear threats and fallout to 2011.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description that addresses the question utilising specific and accurate historical knowledge"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a clear description that addresses the question using relevant and accurate historical knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description in response to the question using relevant historical knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a basic description in response to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the issues in the use of Maralinga for British nuclear tests and state secrecy.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an in-depth explanation which clearly addresses the question ; Supports the explanation with specific, relevant and accurate historical information ; Organises ideas in a logical and well-structured manner ; Uses a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation which addresses the question ; Supports the explanation with relevant and accurate historical information ; Organises ideas in a logical and structured manner ; Uses relevant historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation in response to the question ; Provides relevant and accurate historical information ; Organises ideas in a logical manner ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a basic explanation or narration with some relevance ; May use historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(a)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the significance of the Sharpeville massacre on broadening resistance to Apartheid.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a clear description that addresses the question utilising specific and accurate historical knowledge"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a clear description that addresses the question using relevant and accurate historical knowledge"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description in response to the question using relevant historical knowledge"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a basic description in response to the question"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(b)",
+      "section": "IV",
+      "sectionHeading": "Section IV — Change in the Modern World",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how independent black states were used as a method of control by South African governments.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate historical knowledge and understanding relevant to the question",
+        "communicate ideas and information logically",
+        "use historical terms and concepts appropriately"
+      ],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides an in-depth explanation which clearly addresses the question ; Supports the explanation with specific, relevant and accurate historical information ; Organises ideas in a logical and well-structured manner ; Uses a range of relevant historical terms and concepts"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an explanation which addresses the question ; Supports the explanation with relevant and accurate historical information ; Organises ideas in a logical and structured manner ; Uses relevant historical terms and concepts"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation in response to the question ; Provides relevant and accurate historical information ; Organises ideas in a logical manner ; Uses some historical terms and concepts"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a basic explanation or narration with some relevance ; May use historical terms and concepts"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant historical information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    }
+  ]
+}
