@@ -1,5 +1,20 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Physics)
+
+- **Added (DATA_VERSION 2.79.0).** 19 past HSC questions from the 2026 Physics paper (2017 syllabus), each mapped
+  to the 2025 dot point that covers it. Four printed figures ship as `scenarioImage` (21, 26, the 27 binding-energy
+  table, 31), each with a text version. NESA's sample answers are the full-mark exemplars, verbatim; lower samples
+  show a named slip (unit not converted, wrong angle function, rounding too early), each checked by calculation.
+  - Left out: multiple choice; 23, 30 and 34, whose figures NESA withheld for copyright; 33(b), answered by
+    constructing a graph.
+  - Marker notes flag slips in NESA's samples (25 calls the muon's proper lifetime its lifetime "at Earth's
+    surface"; 32 calls the ISS orbit elliptical while using a circular-orbit relation; 33(c) rounds 66 h ÷ 6.0 h to
+    10).
+  - Extract: `data/referencePapers/physics-2026-paper-and-guidelines.json`.
+- **Changed.** `docs/seed-data-playbook.md` §1 gains a snapshot of every course (questions, past questions, paper
+  years, dot points with questions); §7 lists the 2026 papers still to add.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Biology, Modern History)
 
 - **Added (DATA_VERSION 2.78.0).** 15 past HSC questions from the 2026 Biology paper (2017 syllabus), each mapped to

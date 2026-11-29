@@ -1,0 +1,591 @@
+{
+  "year": 2026,
+  "course": "Physics",
+  "papers": [
+    "2026-hsc-physics.pdf",
+    "2026-hsc-physics-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    },
+    {
+      "number": "23",
+      "reason": "Stimulus (Geiger–Marsden diagram) withheld for copyright"
+    },
+    {
+      "number": "30(a)",
+      "reason": "Stimulus (two-slit set-up and screen figure) withheld for copyright"
+    },
+    {
+      "number": "30(b)",
+      "reason": "Shares the withheld two-slit stimulus, so the part cannot be given in full"
+    },
+    {
+      "number": "33(b)",
+      "reason": "Asks the student to construct a graph of activity against time; a drawn graph cannot be answered as text"
+    },
+    {
+      "number": "34",
+      "reason": "Stimulus (Figure 1 set-up and Figure 2 screen image) withheld for copyright"
+    }
+  ],
+  "edits": [
+    "28: row 3 'Correctly predicts whether' -> 'Predicts correctly whether' (row must open with a third-person verb)"
+  ],
+  "questions": [
+    {
+      "number": "21(a)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Calculate the speed of the motorcycle when the centripetal force on the stone is equal to its weight.",
+      "stimulus": "A motorcycle has a tyre with a radius of 320 mm. A small stone is stuck in a groove of the tyre. The tyre is rolling without slipping.\n\nStimulus: Diagram of a motorcycle wheel seen from the side. An arrow labelled Motion of motorcycle points left. The radius is marked from the centre to the rim as R = 320 mm. A magnified circle, joined to the rim by a line, shows a small stone sitting in a groove of the tyre, labelled Stone.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates the speed of the motorcycle when F_c = F_w"
+        },
+        {
+          "marks": "1",
+          "text": "Performs a relevant calculation"
+        }
+      ],
+      "sampleAnswer": "F_w = mg = F_c = mv²/r\nv = √(9.8 × 0.32)\n= 1.8 m s⁻¹",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(b)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Describe the trajectory of the stone if it is released from the tyre at the position shown and travels unobstructed until it hits the road.",
+      "stimulus": "A motorcycle has a tyre with a radius of 320 mm. A small stone is stuck in a groove of the tyre. The tyre is rolling without slipping.\n\nStimulus: Diagram of a motorcycle wheel seen from the side. An arrow labelled Motion of motorcycle points left. The radius is marked from the centre to the rim as R = 320 mm. A magnified circle, joined to the rim by a line, shows a small stone sitting in a groove of the tyre, labelled Stone.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Describes the trajectory of the stone"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The stone will initially fly out horizontally to the left, then follow a parabolic path until it hits the ground.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO strategies that are used to reduce energy losses in transformers.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Explains TWO strategies that are used to reduce energy losses in transformers"
+        },
+        {
+          "marks": "3",
+          "text": "Explains ONE strategy that is used to reduce energy losses in transformers ; Describes another strategy that reduces energy losses in transformers"
+        },
+        {
+          "marks": "2",
+          "text": "Explains ONE strategy for reducing energy losses in transformers ; OR ; Outlines strategies that reduce energy losses in transformers"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "A strategy to reduce energy losses in transformers is to use laminations in the core to reduce the size of eddy currents formed and thus the resistive heat losses. Another strategy is to use highly conductive materials in the windings to reduce resistive heat losses.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(a)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Show that the maximum height reached by the ball is 4.6 m.",
+      "stimulus": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Shows that the maximum height reached by the ball was 4.6 m"
+        },
+        {
+          "marks": "1",
+          "text": "Performs a relevant calculation"
+        }
+      ],
+      "sampleAnswer": "At the midpoint of the ball’s flight, it will reach maximum height. Considering the second half of its flight,\ns_y = v_y t + ½ a_y t²\n= 0 + ½ × 1.6 × 2.4²\n= 4.6 m",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(b)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Calculate the ball’s launch angle.",
+      "stimulus": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates the ball’s launch angle"
+        },
+        {
+          "marks": "1",
+          "text": "Performs a relevant calculation"
+        }
+      ],
+      "sampleAnswer": "v_x = s_x / t\n= 38 / 4.8\n= 7.9 m s⁻¹\ncos θ = 7.9 / 8.8\nθ = cos⁻¹(7.9 / 8.8)\nθ = 26°",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(c)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Qualitatively account for these differences.",
+      "stimulus": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.\n\nWhen a similar ball is hit with the same launch velocity on Earth as on the Moon, the horizontal and vertical components of the ball’s flight on Earth are different.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Accounts qualitatively for differences in horizontal and vertical components of the ball’s flight"
+        },
+        {
+          "marks": "2",
+          "text": "Accounts for a difference in the horizontal or vertical component of the ball’s flight ; OR ; Outlines differences in both the horizontal and vertical components of the ball’s flight"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Since the Earth’s gravity is stronger than the Moon’s, the ball will be pulled downward with greater weight force resulting in a shorter time of flight and lower maximum height.\n\nThe air in the Earth’s atmosphere will cause friction on the ball, slowing both the horizontal and vertical components, thus reducing the horizontal distance travelled.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how experimental evidence supports ONE of these principles.",
+      "stimulus": "Einstein used thought experiments to develop the principles of time dilation and length contraction. These principles have been confirmed in real experiments.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Explains how experimental evidence supports ONE of Einstein’s principles"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines how experimental evidence links ONE of Einstein’s principles"
+        },
+        {
+          "marks": "2",
+          "text": "Identifies relevant experimental evidence"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Observations of cosmic-origin muons support Einstein’s principle of time dilation. At Earth’s surface muons have an average lifetime of approximately 2.2 µs, but muons created in the upper atmosphere, traveling at 0.999c, take approximately 49.21 µs to reach Earth’s surface. This difference can be explained where 2.2 µs is the muon’s proper lifetime, while 49.21 µs is the dilated lifetime due to their relativistic speed.",
+      "answersCouldInclude": [
+        "Atomic clocks (Hafele–Keating experiment)",
+        "Evidence from cosmological studies"
+      ]
+    },
+    {
+      "number": "26(a)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Calculate the magnitude of the current I₂ if the force between the conductors was found to be 2.0 × 10⁻⁴ N repulsive.",
+      "stimulus": "Apparatus was set up as shown.\n\nTwo parallel conductors of length 40 cm are placed 5 mm apart on a flat surface. A different current flows through each conductor, as shown.\n\nStimulus: Diagram, labelled NOT TO SCALE, of two parallel straight conductors drawn vertically side by side. A 5 mm gap is marked between them, and a dimension line to the right of the right-hand conductor is labelled 40 cm. Each conductor is joined by a lead to a terminal box with ⊕ and ⊖ terminals; the left box is labelled I₁ and the right box I₂. Below the diagram: I₁ = 2.5 A and I₂ = unknown.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates magnitude of the current I₂"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some steps towards a calculation"
+        }
+      ],
+      "sampleAnswer": "F/l = μ₀/2π × I₁I₂/r\n2.0 × 10⁻⁴ / 0.4 = (4π × 10⁻⁷)/(2π) × (2.5 × I₂)/0.005\nI₂ = 5.0 A",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26(b)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain why the force between the two conductors is repulsive. Support your answer with a diagram.",
+      "stimulus": "Apparatus was set up as shown.\n\nTwo parallel conductors of length 40 cm are placed 5 mm apart on a flat surface. A different current flows through each conductor, as shown.\n\nStimulus: Diagram, labelled NOT TO SCALE, of two parallel straight conductors drawn vertically side by side. A 5 mm gap is marked between them, and a dimension line to the right of the right-hand conductor is labelled 40 cm. Each conductor is joined by a lead to a terminal box with ⊕ and ⊖ terminals; the left box is labelled I₁ and the right box I₂. Below the diagram: I₁ = 2.5 A and I₂ = unknown.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains why the force between the two conductors is repulsive ; Draws an appropriate diagram"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the force between the two conductors and draws a relevant diagram ; OR ; Draws an appropriate diagram"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Consider the magnetic field due only to current I₂. It’s directed into the page on the left-hand side. Using the Right-hand rule, I₁ will experience a repulsive force to the left.\n\nSimilarly, I₂ will experience a force to the right due to the field from I₁.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "27",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Determine the energy released in this nuclear reaction. Include a nuclear equation in your answer.",
+      "stimulus": "Certain main sequence stars produce energy through the CNO cycle. In this cycle, nitrogen-15 absorbs a proton, which then produces carbon-12 and an alpha particle.\n\nThe binding energy per nucleon for some nuclei is provided in the table.\n\nStimulus: Table with two columns, Nucleus and Binding energy per nucleon (MeV), and four rows: O-16 with 7.98; N-15 with 7.70; C-12 with 7.68; He-4 with 7.07.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Calculates energy released in the nuclear reaction and provides a relevant nuclear equation"
+        },
+        {
+          "marks": "2",
+          "text": "Calculates energy released in the nuclear reaction ; OR ; Provides a nuclear equation and shows a partially correct calculation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "¹⁵N + ¹H → ¹²C + ⁴He\nTotal energy released = Total energy of products – Total energy of reactants\nTotal energy released = 12 × 7.68 + 4 × 7.07 − 15 × 7.70 = 4.94 MeV",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Use calculations to predict whether the asteroid will escape from the Sun’s gravitational field.",
+      "stimulus": "An asteroid, presently at 8.21 × 10⁹ km from the Sun, is moving away from the Sun at 26.4 km s⁻¹. The Sun has a mass of 2.0 × 10³⁰ kg and a radius of 6.96 × 10⁸ m.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Predicts correctly whether the asteroid will escape from the Sun’s gravitational field using calculations"
+        },
+        {
+          "marks": "2",
+          "text": "Predicts whether the asteroid will escape from the Sun’s gravitational field using calculation(s) with minor error(s)"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "U = −GMm/r\n= −(6.67 × 10⁻¹¹ × 2.0 × 10³⁰ × m)/(8.21 × 10¹²)\n|U| = m × 1.62 × 10⁷ J/kg\nK = ½mv²\n= ½m × (26.4 × 10³)²\nK = m × 3.48 × 10⁸ J/kg\nK is greater than the energy required to overcome U.\n∴ The object will escape the Sun’s gravitational field.",
+      "answersCouldInclude": [
+        "Escape velocity at the asteroid’s altitude"
+      ]
+    },
+    {
+      "number": "29",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the accuracy of this statement using your understanding of physics principles.",
+      "stimulus": "Consider this statement.\n\nThe motion of a charged particle in a magnetic field can be described in a similar way to the motion of a projectile in a gravitational field.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough assessment of the accuracy of the statement ; Relates the motion of both objects to their interaction with fields"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound assessment of the statement ; Describes the motion of the objects in the fields"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a limited assessment of the statement ; Outlines some physics principles that support the assessment"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some features of a charged particle moving in a magnetic field and/or a projectile in a gravitational field"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The statement is partially accurate. The initial motion of the projectile and charged particle are determined by the same factors (initial speed of the object and strength and direction of the field). However, an object at rest can still be impacted by a gravitational field, whereas a charged particle must be moving to be impacted by an external magnetic field.\n\nWith regards to the forces involved, the force in a uniform gravitational field is constant in magnitude and direction, while the force in a uniform magnetic field is constant in magnitude but perpendicular to the path of motion (Lorentz force). The acceleration of a projectile is constant in both magnitude and direction, while the acceleration of a charged particle in a magnetic field has a constant magnitude and changing direction. This leads to the trajectory of a projectile being parabolic and charged particles in a magnetic field being circular.",
+      "answersCouldInclude": [
+        "Orbital motion"
+      ]
+    },
+    {
+      "number": "31",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain TWO improvements that could be made to this experiment to test the hypothesis.",
+      "stimulus": "An experiment was conducted to investigate the motion of a very strong rare-earth magnet moving through pipes of identical dimensions but made of different materials.\n\nStudents hypothesised that due to the production of eddy currents, the magnet would fall slowest through the copper pipe.\n\nThe time taken for the magnet to fall through each pipe was measured using a stopwatch and recorded in the table below.\n\nStimulus: Diagram of three vertical pipes of the same length, labelled Copper, Aluminium and PVC plastic, with a length of 1 m marked beside them. Table titled Time taken to fall (s), with columns Trial, Copper, Aluminium and PVC plastic: Trial 1 gives 10, 8 and 0.5; Trial 2 gives 18, 11 and 1.1; Trial 3 gives 14, 14 and 0.8; Average gives 14, 11 and 0.8.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Explains TWO improvements that could be made to the experiment to test the hypothesis"
+        },
+        {
+          "marks": "3",
+          "text": "Explains an improvement that could be made to the experiment to test the hypothesis"
+        },
+        {
+          "marks": "2",
+          "text": "Describes improvements that could be made to the experiment to test the hypothesis"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The data in the table is highly variable, so more trials for each pipe type would decrease the effect of random error, improving consistency and making the average time more reliable.\n\nUsing more sophisticated technology, such as light gates, to measure the time of each trial would remove error due to reaction time in measurement and increase the accuracy.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess the accuracy of this statement. Include suitable physics principles and calculations in your answer.",
+      "stimulus": "Astronauts aboard the International Space Station orbit Earth every 92.5 minutes at an altitude of 429 km above Earth’s surface. A common belief is outlined in the statement:\nAstronauts float because there is no gravity in space.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a comprehensive assessment of the statement ; Uses physics principles to quantitatively and qualitatively addresses the nature of gravity in space and the effects of gravity on an orbiting body"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides a sound assessment of the statement ; Uses physics principles to quantitatively and qualitatively addresses the nature of gravity in space and the effects of gravity on an orbiting body"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some assessment of the statement ; Quantitatively OR qualitatively describes the nature of gravity in space and the effects of gravity on an orbiting body"
+        },
+        {
+          "marks": "2–3",
+          "text": "Describes the nature of gravity in space ; OR ; Outlines the effects of gravity on an orbiting body"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The statement is inaccurate because there is gravity in space. Any massive object has a gravitational field that extends an infinite distance from that object, although the field strength g is proportional to 1/r² so an object’s gravity becomes very weak at great distances.\n\nThe International Space Station (ISS) orbits at an altitude of 429 km above the Earth’s surface, giving an orbital radius of 6.8 × 10⁶ m. Substituting into the relevant equation,\nF = GMm/r²\na = GM/r²\n= (6.67 × 10⁻¹¹ × 6.0 × 10²⁴)/(6.8 × 10⁶)²\n= 8.7 m s⁻²\n\nThe Earth’s gravitational field is 8.7 m s⁻² aboard the ISS, slightly weaker than it is at the Earth’s surface.\n\nAstronauts ‘float’ within the ISS because the Earth’s gravity causes both the astronauts and the ISS to continuously fall towards the centre of the Earth at the same rate. Weight, the force due to gravity, prevents the ISS and its astronauts from flying away from the Earth by constantly changing their direction and establishing a stable, elliptical orbit. With an acceleration due to gravity of 8.7 m s⁻² and an orbital radius of 6.8 × 10⁶ m, the ISS requires an orbital velocity:\na_c = v²/r\n8.7 = v²/(6.8 × 10⁶)\nv = √(8.7 × 6.8 × 10⁶)\n= 7.7 × 10³ m s⁻¹",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "33(a)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Calculate the decay constant for Mo-99.",
+      "stimulus": "Molybdenum-99 (Mo-99) is a radioisotope used to produce the gamma-ray emitting medical radioisotope technetium-99m (Tc-99m). Mo-99 decays by beta-decay to produce Tc-99m. Mo-99 is produced in a reactor in Sydney and then delivered to medical facilities throughout Australia where the Tc-99m is extracted and used as needed.\n\nThe half-life of Mo-99 is 66 hours.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates the decay constant for Mo-99 with an appropriate unit"
+        },
+        {
+          "marks": "1",
+          "text": "Performs a relevant calculation"
+        }
+      ],
+      "sampleAnswer": "λ = ln(2)/t₁/₂ = ln(2)/(66 × 60 × 60) = 2.9 × 10⁻⁶ s⁻¹",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "33(c)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain why Mo-99 is delivered from the reactor to medical facilities rather than Tc-99m. Include a relevant calculation to support your answer.",
+      "stimulus": "Molybdenum-99 (Mo-99) is a radioisotope used to produce the gamma-ray emitting medical radioisotope technetium-99m (Tc-99m). Mo-99 decays by beta-decay to produce Tc-99m. Mo-99 is produced in a reactor in Sydney and then delivered to medical facilities throughout Australia where the Tc-99m is extracted and used as needed.\n\nThe half-life of Mo-99 is 66 hours.\n\nThe decay constant of Tc-99m is 3.2 × 10⁻⁵ s⁻¹.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Provides an explanation for why Mo-99 is delivered rather than Tc-99m and includes a relevant calculation"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a description for why Mo-99 is delivered rather than Tc-99m and includes a relevant calculation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The half-life of Tc-99m is\nt₁/₂ = ln(2)/(3.2 × 10⁻⁵ s⁻¹) = 2.2 × 10⁴ s = 6.0 hours.\n\nThe half-life of Mo-99 is 10 times longer than Tc-99m. Assuming that it will take hours to days to deliver from the reactor to medical facilities, this makes a significant difference to how many half-lives have elapsed. For example, if it is transported as Tc-99m it will quickly decay to an unusable form by the time it arrives. However, if it is transported as Mo-99 there will be more Mo-99 on delivery that can decay to produce Tc-99m for use in the medical facilities.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "35(a)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Calculate the voltage required for a 100 m long particle accelerator to accelerate ²⁰⁸Pb⁸²⁺ ions from rest to a speed of 0.01c. Relativistic effects should be ignored in this calculation.",
+      "stimulus": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.\n\nLinear particle accelerators ‘feed’ larger particle colliders with high-speed heavy ions by using electric fields to accelerate charged particles.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Calculates the voltage required"
+        },
+        {
+          "marks": "2",
+          "text": "Makes progress towards calculating the voltage"
+        },
+        {
+          "marks": "1",
+          "text": "Performs a relevant calculation"
+        }
+      ],
+      "sampleAnswer": "v = 0.01c\n= 0.01 × 3.00 × 10⁸\n= 3.00 × 10⁶ m s⁻¹\nK = ½mv²\n= ½ × 3.482 × 10⁻²⁵ × (3.00 × 10⁶)²\n= 1.57 × 10⁻¹² J\nW = qV\n1.57 × 10⁻¹² = 82 × 1.602 × 10⁻¹⁹ × V\nV = 1.57 × 10⁻¹² / (82 × 1.602 × 10⁻¹⁹)\n= 1.2 × 10⁵ V",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "35(b)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Calculate the resultant relativistic momentum of a ²⁰⁸Pb⁸²⁺ ion in the circular accelerator.",
+      "stimulus": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.\n\nThe ²⁰⁸Pb⁸²⁺ ion passes from a linear into a circular accelerator, where it achieves a speed of 0.99c.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates the resultant relativistic momentum"
+        },
+        {
+          "marks": "1",
+          "text": "Performs an appropriate step"
+        }
+      ],
+      "sampleAnswer": "p_v = m₀v / √(1 − v²/c²)\n= 3.482 × 10⁻²⁵ × (0.99 × 3.00 × 10⁸) / √(1 − 0.99²/1²)\n= 7.33 × 10⁻¹⁶ kg m s⁻¹",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "35(c)",
+      "section": "II",
+      "sectionHeading": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does studying high-energy collisions in particle accelerators help scientists to understand the early universe?",
+      "stimulus": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the significance of high-energy collisions in understanding the early universe ; Links high-energy collisions in particle accelerators to conditions in the early universe"
+        },
+        {
+          "marks": "2",
+          "text": "Explains the significance of high-energy collisions in understanding the early universe ; OR ; Links high-energy collisions in particle accelerators to conditions in the early universe"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "High-energy collisions in particle accelerators recreate the extremely energetic conditions in the universe shortly after the Big Bang. By creating a hot mixture of particles and antiparticles, these experiments inform us of how very hot matter behaves. This allows scientists to infer what our universe was like, shortly after the big bang.",
+      "answersCouldInclude": []
+    }
+  ],
+  "images": {
+    "21(a)": {
+      "page": 15,
+      "alt": "Motorcycle wheel with its radius marked R = 320 mm and the direction of motion arrowed to the left, with an inset showing a stone stuck in a groove of the tyre.",
+      "file": "phy-2026-21a.png"
+    },
+    "21(b)": {
+      "page": 15,
+      "alt": "Motorcycle wheel with its radius marked R = 320 mm and the direction of motion arrowed to the left, with an inset showing a stone stuck in a groove of the tyre.",
+      "file": "phy-2026-21a.png"
+    },
+    "26(a)": {
+      "page": 20,
+      "alt": "Two parallel conductors 40 cm long and 5 mm apart, each joined to a terminal box, with I₁ = 2.5 A and I₂ = unknown.",
+      "file": "phy-2026-26a.png"
+    },
+    "26(b)": {
+      "page": 20,
+      "alt": "Two parallel conductors 40 cm long and 5 mm apart, each joined to a terminal box, with I₁ = 2.5 A and I₂ = unknown.",
+      "file": "phy-2026-26a.png"
+    },
+    "27": {
+      "page": 22,
+      "alt": "Table of binding energy per nucleon in MeV for O-16, N-15, C-12 and He-4.",
+      "file": "phy-2026-27.png"
+    },
+    "31": {
+      "page": 26,
+      "alt": "Three pipes labelled Copper, Aluminium and PVC plastic beside a 1 m marker, above a table of fall times for three trials and their average.",
+      "file": "phy-2026-31.png"
+    }
+  }
+}
