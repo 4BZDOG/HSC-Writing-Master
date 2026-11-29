@@ -1,5 +1,16 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The past-question checker reads History's shared marking tables)
+
+- **Fixed.** `check_past_questions.py` labelled each criteria table with the last "Question N" heading above it.
+  History marking guidelines print one table for a range ("Questions 5–12"), narrowed by "Part (a)/(b)/(c)", so every
+  shared table inherited the wrong question and Modern and Ancient History essays were compared against another
+  section's table (a 5-mark part against a 12-mark table). Each table now carries a scope (first and last question,
+  part, sub-part), and a question is matched to its own table, then its part's table across the range, then the
+  range's shared table, narrowest first. On the 2026 papers Modern History goes from 44 reports to 1 (a deliberate
+  verb-first rewording) and Ancient History from 52 to 0; every other course reports exactly as before. A corrupted
+  row is caught on each path (Ancient History 6(c) own table, 10(a) part table, 24(b) range table).
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Geography)
 
 - **Added (DATA_VERSION 2.86.0).** 10 past HSC questions from the 2026 Geography paper (2022 syllabus, the same as the
