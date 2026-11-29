@@ -37,6 +37,7 @@ import {
   CREATOR_FOOTER,
   CREATOR_PRIMARY_BUTTON,
 } from '../utils/creatorChrome';
+import { marksLabel } from '../utils/marksLabel';
 
 interface SampleAnswerGeneratorModalProps {
   isOpen: boolean;
@@ -491,7 +492,7 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
                     onClick={() => !isLoading && toggleMark(option.mark)}
                     disabled={isLoading}
                     aria-pressed={isSelected}
-                    aria-label={`${option.mark} of ${prompt.totalMarks} marks, Band ${option.band}${
+                    aria-label={`${option.mark} of ${marksLabel(prompt.totalMarks)}, Band ${option.band}${
                       hasAnswers ? ` (${option.count} already written)` : ''
                     }`}
                     className={`
@@ -612,7 +613,7 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
                     <>
                       The AI will generate a response specifically tailored to achieve{' '}
                       <strong>
-                        {selectedMarks[0]}/{prompt.totalMarks} marks
+                        {selectedMarks[0]}/{marksLabel(prompt.totalMarks)}
                       </strong>
                       .
                       {selectedMarks[0] === 0
@@ -700,7 +701,7 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
             // answer itself, and marker's feedback on the mark.
             messages={[
               `Working out what '${prompt.verb}' asks for`,
-              `Matching the length to ${progress?.mark ?? selectedMarks[0]} of ${prompt.totalMarks} marks`,
+              `Matching the length to ${progress?.mark ?? selectedMarks[0]} of ${marksLabel(prompt.totalMarks)}`,
               'Using the syllabus terms for this topic',
               'Writing the answer',
               'Writing marker feedback',

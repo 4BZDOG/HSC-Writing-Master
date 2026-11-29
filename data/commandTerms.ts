@@ -1,4 +1,5 @@
 import { CommandTermInfo, PromptVerb } from '../types';
+import { marksLabel } from '../utils/marksLabel';
 
 export const TIER_GROUPS = [
   {
@@ -1041,7 +1042,7 @@ export const lengthMismatchNote = (verb: PromptVerb | string, totalMarks: number
     );
   }
   return (
-    `${info.term} can only show ${bands} band${bands === 1 ? '' : 's'} across ${totalMarks} marks, ` +
+    `${info.term} can only show ${bands} band${bands === 1 ? '' : 's'} across ${marksLabel(totalMarks)}, ` +
     `so a few marks would read as the same result. Use ${lifted}, or split the question into parts.`
   );
 };

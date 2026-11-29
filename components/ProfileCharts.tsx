@@ -4,6 +4,7 @@ import { BAND_NAMES, getBandConfig, getBandInkRgb, getBandRgb } from '../utils/r
 import { commandTerms, commandTermsList, TIER_GROUPS, tierShortLabel } from '../data/commandTerms';
 import type { PromptVerb } from '../types';
 import { foldVerbsIntoTiers, formatBand, type TierProfile } from '../utils/classAnalytics';
+import { marksLabel } from '../utils/marksLabel';
 import {
   bandRowY,
   bandSeries,
@@ -191,7 +192,7 @@ const rungPct = (band: number): number => (bandRowY(band, PLOT_H, PAD_Y) / PLOT_
 
 const attemptTitle = (a: ScoredAttempt, i: number, n: number): string =>
   `Attempt ${i + 1} of ${n} · ${formatAttemptWhen(a.at)} · ${formatVerbLabel(a.verb)} · Band ${a.band}${
-    a.mark !== null && a.totalMarks !== null ? ` · ${a.mark} of ${a.totalMarks} marks` : ''
+    a.mark !== null && a.totalMarks !== null ? ` · ${a.mark} of ${marksLabel(a.totalMarks)}` : ''
   }`;
 
 /**

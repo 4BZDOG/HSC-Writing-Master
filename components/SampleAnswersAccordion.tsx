@@ -131,6 +131,7 @@ import {
 } from '../services/entitlements';
 import { PlusLockChip } from './UpgradeModal';
 import type { SyllabusKeywordContext } from '../services/geminiService';
+import { marksLabel } from '../utils/marksLabel';
 
 /** Words in an exemplar, counted the way the live word guide counts a draft. */
 const countWords = (text: string | undefined): number =>
@@ -498,7 +499,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
               {/* The mark is in the gutter, but a screen reader reads the row from
                   its disclosure, so the mark is named here as well. */}
               <span className="sr-only">
-                {group.mark}/{prompt.totalMarks} marks,{' '}
+                {group.mark}/{marksLabel(prompt.totalMarks)},{' '}
               </span>
               <span className={SAMPLE_ROW_HEAD}>
                 <span className={SAMPLE_ROW_META}>
@@ -1037,8 +1038,8 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
 
   const subtitle =
     groupedAnswers.length > 0
-      ? `${prompt.totalMarks} marks · ${totalSamples} exemplar${totalSamples === 1 ? '' : 's'} · ${groupedAnswers.length} level${groupedAnswers.length === 1 ? '' : 's'}`
-      : `${prompt.totalMarks} marks · No exemplars yet`;
+      ? `${marksLabel(prompt.totalMarks)} · ${totalSamples} exemplar${totalSamples === 1 ? '' : 's'} · ${groupedAnswers.length} level${groupedAnswers.length === 1 ? '' : 's'}`
+      : `${marksLabel(prompt.totalMarks)} · No exemplars yet`;
 
   /** Opens the panel, then the row at `mark`. The one way both an outside request
    *  and a freshly generated exemplar open the panel, so they cannot drift. */

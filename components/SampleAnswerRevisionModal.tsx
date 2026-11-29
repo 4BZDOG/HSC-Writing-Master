@@ -19,6 +19,7 @@ import AiErrorNotice from './AiErrorNotice';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
+import { marksLabel } from '../utils/marksLabel';
 
 interface SampleAnswerRevisionModalProps {
   isOpen: boolean;
@@ -225,7 +226,7 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
                 id={originalLabelId}
                 className={`block text-sm font-semibold mb-3 ${bandConfig.text}`}
               >
-                Original answer ({sampleToRevise.mark}/{prompt.totalMarks} marks)
+                Original answer ({sampleToRevise.mark}/{marksLabel(prompt.totalMarks)})
               </p>
               <div
                 role="region"
@@ -280,9 +281,9 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
                   <p>
                     <strong>Verb Constraint:</strong> '{prompt.verb}' caps the maximum standard at{' '}
                     <strong>Band {getTargetBand(prompt.totalMarks, commandTermInfo.tier)}</strong>.
-                    Even with {targetMark}/{prompt.totalMarks} marks, the revised answer will be
-                    written to Band {getTargetBand(prompt.totalMarks, commandTermInfo.tier)} depth,
-                    not higher.
+                    Even with {targetMark}/{marksLabel(prompt.totalMarks)}, the revised answer will
+                    be written to Band {getTargetBand(prompt.totalMarks, commandTermInfo.tier)}{' '}
+                    depth, not higher.
                   </p>
                 </div>
               )}

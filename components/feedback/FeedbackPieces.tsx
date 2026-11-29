@@ -8,6 +8,7 @@ import {
   KEYWORD_HIGHLIGHT_CLASS,
 } from '../../utils/renderUtils';
 import { LADDER_SOLID } from '../../utils/ladderChrome';
+import { marksLabel } from '../../utils/marksLabel';
 import {
   FEEDBACK_CARD,
   FEEDBACK_HEADING,
@@ -190,7 +191,7 @@ export const CriterionMeter: React.FC<{ mark: number; maxMark: number }> = ({ ma
     <div
       className="h-1.5 w-full rounded-full bg-slate-950/10 dark:bg-white/15 overflow-hidden"
       role="img"
-      aria-label={`${mark} of ${maxMark} marks awarded`}
+      aria-label={`${mark} of ${marksLabel(maxMark)} awarded`}
     >
       <div
         className={`h-full rounded-full transition-all duration-700 ${LADDER_SOLID}`}

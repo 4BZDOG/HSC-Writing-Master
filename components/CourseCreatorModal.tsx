@@ -336,7 +336,7 @@ const CourseCreatorModal: React.FC<CourseCreatorModalProps> = ({
               >
                 {/* Year 11 and Year 12 have entirely separate outcomes. */}
                 <div
-                  role="tablist"
+                  role="group"
                   aria-label="Outcome year"
                   className="flex items-center gap-1 p-1 rounded-xl bg-slate-100 dark:bg-[rgb(var(--color-bg-surface-inset))]/50"
                 >
@@ -347,12 +347,10 @@ const CourseCreatorModal: React.FC<CourseCreatorModalProps> = ({
                       <button
                         key={y.id}
                         type="button"
-                        role="tab"
-                        id={`outcome-year-tab-${y.id}`}
-                        aria-selected={selected}
+                        aria-pressed={selected}
                         aria-controls="outcome-year-panel"
                         onClick={() => setOutcomeYear(y.id)}
-                        // The selected tab carries a border as well as a
+                        // The selected year carries a border as well as a
                         // lighter fill: in the light theme white-on-slate-100
                         // alone is too near a difference to read at a glance.
                         className={`min-h-11 sm:min-h-0 flex-1 flex items-center justify-center gap-2 py-2 px-3 rounded-lg text-sm font-semibold border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
@@ -424,12 +422,7 @@ const CourseCreatorModal: React.FC<CourseCreatorModalProps> = ({
                   </div>
                 </div>
 
-                <div
-                  role="tabpanel"
-                  id="outcome-year-panel"
-                  aria-labelledby={`outcome-year-tab-${outcomeYear}`}
-                  className="space-y-3"
-                >
+                <div id="outcome-year-panel" className="space-y-3">
                   {outcomes.map((outcome, index) => (
                     // The code and its remove button share the first line, and the
                     // description takes the row's full width under them. Beside a

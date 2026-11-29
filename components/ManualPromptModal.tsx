@@ -6,6 +6,7 @@ import { CourseOutcome, Prompt, PromptVerb, ScenarioImageRef } from '../types';
 import { refineManualPrompt } from '../services/geminiService';
 import { isFeatureLocked, requestUpgrade } from '../services/entitlements';
 import { getTierBandConfig, getTierScaleConfig, renderFormattedText } from '../utils/renderUtils';
+import { marksLabel } from '../utils/marksLabel';
 import {
   getCommandTermsForMarks,
   getCommandTermInfo,
@@ -583,7 +584,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
                         aria-hidden="true"
                       />
                       <p className="text-xs text-amber-300 light:text-amber-700 leading-relaxed">
-                        <strong>{marks} marks</strong> is outside the typical range for{' '}
+                        <strong>{marksLabel(marks)}</strong> is outside the typical range for{' '}
                         <strong>&apos;{activeVerb.term}&apos;</strong> ({activeVerb.markRange[0]}–
                         {activeVerb.markRange[1]} marks).{' '}
                         {pinnedVerb
@@ -850,7 +851,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
                       {result.verb}
                     </div>
                     <div className="t-label px-3 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/20">
-                      {result.totalMarks} marks
+                      {marksLabel(result.totalMarks)}
                     </div>
                     <div className="t-label px-3 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/20">
                       Max band{' '}
@@ -1044,7 +1045,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
               message="Polishing your question"
               messages={[
                 'Reading your idea',
-                `Sizing it for ${marks} marks`,
+                `Sizing it for ${marksLabel(marks)}`,
                 pinnedVerb ? `Keeping your verb, '${pinnedVerb}'` : 'Choosing a command verb',
                 includeScenario ? 'Writing a scenario' : 'Sharpening the question',
                 'Drafting the marking guidelines',
