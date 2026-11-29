@@ -10,7 +10,8 @@ extract.json: verbatim parts (see the extraction brief: number, section, section
 writer.json: {"<number>": {"dpId", "verb", "linkedOutcomes", "keywords", "markerNotes", "commonStudentErrors",
   "samples": [{"mark", "answer", "feedback", "source"?}], "numberLabel"?: "1(a)–(n)", "skip"?: "<reason>"}}.
   numberLabel merges parts that differ only by prescribed text into the one question built from this part
-  (the others are skipped with "merged into <number>"); such a question carries no hscText. The full-mark sample is NESA's
+  (the others are skipped with "merged into <number>"); such a question carries no hscText. An extract's "images"
+  map ({"<number>": {"file", "alt"}}) attaches each cropped figure in public/courseData/images/ as scenarioImage. The full-mark sample is NESA's
   own answer (source HSC_EXEMPLAR) where the guideline prints one; the builder enforces that.
 
 Each question becomes `prompt-<prefix>-hsc-<year>-<number slug>` on its dot point, with the provenance fields the
@@ -160,6 +161,18 @@ for q in ext['questions']:
         prompt['hscText'] = q['prescribedText'].strip()
     if not prompt['scenario']:
         del prompt['scenario']
+    # a cropped figure the extract names ({"images": {"<number>": {"file": "bio-2026-23.png", "alt": "…"}}}) ships as
+    # the question's stimulus image; the scenario keeps the text version for the marker
+    img = (ext.get('images') or {}).get(key) or (ext.get('images') or {}).get(num)
+    if img and img.get('file'):
+        import os
+        path = os.path.join(os.path.dirname(os.path.abspath(a.course)), 'images', img['file'])
+        if not os.path.exists(path):
+            problems.append(f'{num}: image {img["file"]} not in public/courseData/images/')
+        if not img.get('alt', '').strip():
+            problems.append(f'{num}: image {img["file"]} has no alt text')
+        prompt['scenarioImage'] = {'id': pid, 'alt': img.get('alt', '').strip(), 'updatedAt': 0,
+                                   'src': f'courseData/images/{img["file"]}'}
     dp['prompts'].append(prompt)
     built += 1
 
