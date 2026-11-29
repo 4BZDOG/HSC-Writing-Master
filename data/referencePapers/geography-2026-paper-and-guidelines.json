@@ -1,0 +1,240 @@
+{
+  "year": 2026,
+  "course": "Geography",
+  "papers": ["2026-hsc-geography.pdf", "2026-hsc-geography-mg.pdf"],
+  "skipped": [
+    { "number": "1–15", "reason": "Section I multiple-choice" },
+    { "number": "16(a)", "reason": "needs the Stimulus Booklet (kept in data/referencePapers only, as earlier years)" },
+    { "number": "16(b)", "reason": "needs the Stimulus Booklet (kept in data/referencePapers only, as earlier years)" },
+    { "number": "17(a)", "reason": "needs the Stimulus Booklet (kept in data/referencePapers only, as earlier years)" },
+    { "number": "17(b)", "reason": "needs the Stimulus Booklet (kept in data/referencePapers only, as earlier years)" },
+    { "number": "19(a)", "reason": "needs the Stimulus Booklet (kept in data/referencePapers only, as earlier years)" },
+    { "number": "22(c)", "reason": "needs the Stimulus Booklet (kept in data/referencePapers only, as earlier years)" }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "18(a)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE change that is currently occurring in the global economic activity as a result of technology.",
+      "stimulus": "Answer parts (a)–(b) with reference to a global economic activity.",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "3", "text": "Outlines ONE change that is currently occurring in the global economic activity as a result of technology" },
+        { "marks": "2", "text": "Shows some understanding of a change that is currently occurring in the global economic activity" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "Artificial intelligence is technology that affects the tourism industry. AI can create personalised itineraries for travellers which eliminates the need for tourism providers and subsequent employment.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18(b)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how the global economic activity may respond to economic and political influences in the future.",
+      "stimulus": "Answer parts (a)–(b) with reference to a global economic activity.",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "5", "text": "Provides a thorough explanation of how the global economic activity may respond to economic and political influences in the future" },
+        { "marks": "4", "text": "Provides a sound explanation of how the global economic activity may respond to economic and political influences in the future" },
+        { "marks": "3", "text": "Provides some explanation of how the global economic activity may respond to economic and political influences in the future" },
+        { "marks": "2", "text": "Outlines economic or political influences on the global economic activity" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "Consumers starting to return to pre-covid levels of spending is an economic influence affecting tourism. This means that the tourism industry must respond to a higher demand for hospitality services with dynamic pricing, expanding recruitment and personalised experiences. However, due to the current political instability of the world and terrorism threats, many tourists are choosing to travel in their own country as it is perceived as safer. Due to these reasons, the tourism industry needs to respond with enhanced security measures, financial incentives and promotion of domestic tourism.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(b)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How can ecosystems be both vulnerable and resilient to ecological stresses? Support your answer with a relevant example.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "6", "text": "Demonstrates a thorough understanding of how ecosystems can be both vulnerable and resilient to ecological stresses" },
+        { "marks": "5", "text": "Demonstrates a sound understanding of how ecosystems can be both vulnerable and resilient to ecological stresses" },
+        { "marks": "4", "text": "Demonstrates some understanding of how ecosystems can be both vulnerable and resilient to ecological stresses" },
+        { "marks": "2–3", "text": "Outlines how ecosystems respond to stress" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "Ecosystems can be both vulnerable and resilient because they may be susceptible to the scale, rate, and type of some changes but may be capable of bouncing back from others. For example, the Great Barrier Reef is vulnerable to sea temperature warming that has occurred in the last decade as it has been severe, sustained and repeated. With consistent ocean temperatures above 25°C, coral polyps expel zooxanthellae in a process called bleaching. Whilst coral can bounce back with zooxanthellae colonisation if temperatures drop within a month, if the drop takes too long the coral dies off. In contrast, when a major cyclone affects the Great Barrier Reef and some coral is torn from the reefs, this can actually lead to improved biodiversity as slower growing but sturdier coral get a chance to compete.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(a)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how a population trend has affected a large city outside Australia.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "4", "text": "Explains how a population trend has affected a large city outside Australia" },
+        { "marks": "3", "text": "Describes an effect of a population trend on a large city outside Australia" },
+        { "marks": "2", "text": "Outlines a population trend affecting a large city" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "Rapid population growth has affected Mexico City by creating traffic congestion and housing shortages. Mexico City has an inadequate public transportation system which means that there is major traffic congestion due to the sheer number of people living in the city. There is also a housing shortage in Mexico City with a lack of affordable housing. This has led to slum type areas being established.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(b)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Why is it difficult to achieve both a high level of human wellbeing and a small ecological footprint in a settlement? Support your answer with reference to one or more settlements you have studied that have achieved both.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "5", "text": "Demonstrates a thorough understanding of why it is difficult to achieve both a high level of human wellbeing and a small ecological footprint in a settlement ; Integrates reference to one or more settlements that have achieved both" },
+        { "marks": "4", "text": "Demonstrates some understanding of the difficulty of achieving both a high level of human wellbeing and a small ecological footprint in a settlement ; Makes reference to one or more settlements" },
+        { "marks": "3", "text": "Describes characteristics of human wellbeing and a small ecological footprint" },
+        { "marks": "2", "text": "Outlines characteristics of human wellbeing OR a small ecological footprint" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "It is difficult to achieve both a high level of wellbeing and a small ecological footprint. The reasons include wealth and education, as these opportunities often lead to higher carbon emissions through transport and manufacturing operations. San Jose is one settlement that has both a high level of wellbeing and a small ecological footprint. This is because government funding prioritises renewable energy and environmental protection which is important to the San Jose residents. It is also difficult to achieve a high level of wellbeing and a small ecological footprint because it involves balancing consumption with environmental sustainability. Ljubljana was titled Europe’s green capital, as it encourages cycling and electric public transport, together with green spaces. This is shown to increase human wellbeing as people are able to access employment opportunities whilst reducing carbon emissions.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(a)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Discuss TWO strategies used to achieve sustainability in ecosystems.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "5", "text": "Discusses TWO strategies used to achieve sustainability in ecosystems" },
+        { "marks": "4", "text": "Discusses ONE strategy and describes a second strategy used to achieve sustainability in ecosystems" },
+        { "marks": "3", "text": "Discusses ONE strategy OR describes TWO strategies used to achieve sustainability in ecosystems" },
+        { "marks": "2", "text": "Describes ONE strategy or outlines TWO strategies used to achieve sustainability in ecosystems" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "Two strategies used to achieve sustainability in ecosystems are zoning and eco-tourism. Some argue that zoning some areas for more and others for less human impact, for example, across the Great Barrier Reef, allows conservation, resilience, science and recreation to occur successfully in parallel. Others argue, for example with some national parks, that conservation zones lead to weed and pest infestations. With eco-tourism, some people argue the user fees generated can be put into other management initiatives. Others argue that tourism is over development, which often negatively affects flora and fauna and overall ecosystem health.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(b)",
+      "section": "II",
+      "sectionHeading": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate a strategy for the sustainable management of ONE place within a larger urban settlement.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        { "marks": "5", "text": "Demonstrates an extensive understanding of a strategy for the sustainable management of ONE place within a larger urban settlement ; Provides a comprehensive judgement of the strategy" },
+        { "marks": "4", "text": "Demonstrates a thorough understanding of a strategy for the sustainable management of ONE place within a larger urban settlement ; Makes a judgement of the strategy" },
+        { "marks": "3", "text": "Describes a strategy for the sustainable management of ONE place within a larger urban settlement" },
+        { "marks": "2", "text": "Demonstrates some understanding of the management of an urban place" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "The Absolute-Zero strategy for Barangaroo has been very successful in terms of inclusion of solar panels, improving energy efficiency, but arguably less successful in terms of carbon offsets. Buildings were designed with a large number of solar panels, successfully generating power for public areas and water recycling plants. Some of the buildings have green roofs, dramatically reducing insulation needs. Other very successful efficiency measures include using harbour water for air conditioning, and the use of high performance glass and smart blinds. Arguably Barangaroo can improve their offset program as many business products have embedded carbon.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(a)",
+      "section": "III",
+      "sectionHeading": "Section III (20 marks). Allow about 35 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the characteristics of the ecosystem.",
+      "stimulus": "Answer parts (a)–(c) with reference to ONE ecosystem that you have studied.",
+      "assessedOn": [
+        "apply geographical knowledge and understanding relevant to the question",
+        "communicate ideas and information using geographical terms and concepts appropriately",
+        "use relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        { "marks": "4", "text": "Provides a thorough description of the characteristics of the ecosystem" },
+        { "marks": "3", "text": "Provides a sound description of the characteristics of the ecosystem" },
+        { "marks": "2", "text": "Provides some description of the characteristics of the ecosystem" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "A coral reef is an aquatic ecosystem that is made up of colonies of tiny corals known as polyps. These polyps build up the reef structure over many years and are considered complex and fragile. They are located in clear, warm and shallow tropical oceans and require sunlight for growth and optimal health. They provide a home to a variety of marine species such as fish and molluscs.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22(b)",
+      "section": "III",
+      "sectionHeading": "Section III (20 marks). Allow about 35 minutes for this section.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Assess how human-induced modifications can affect the ecosystem.",
+      "stimulus": "Answer parts (a)–(c) with reference to ONE ecosystem that you have studied.",
+      "assessedOn": [
+        "apply geographical knowledge and understanding relevant to the question",
+        "communicate ideas and information using geographical terms and concepts appropriately",
+        "use relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        { "marks": "6", "text": "Provides an assessment of how human-induced modifications can affect the ecosystem" },
+        { "marks": "5", "text": "Provides some judgement of how human-induced modifications can affect the ecosystem" },
+        { "marks": "4", "text": "Explains how human-induced modifications can affect the ecosystem" },
+        { "marks": "2–3", "text": "Outlines some human-induced modifications that can affect an ecosystem" },
+        { "marks": "1", "text": "Provides some relevant information" }
+      ],
+      "sampleAnswer": "Human-induced modifications can very negatively affect coral reef ecosystems. Agricultural practices such as farming near the Great Barrier Reef create toxic runoff which contains sediment and chemicals. This leaches into the corals, causing the reef system to develop algal blooms which suffocate the coral with toxins and prevent sunlight from reaching it, severely disrupting the food chain and reducing oxygen production. In addition, blast fishing in the Makassar Strait causes significant damage to coral reefs, often turning the hard skeletons into rubble and preventing recovery and future growth. This practice significantly weakens biodiversity and creates habitat loss as all biotic species in the reef are killed indiscriminately, disrupting the equilibrium of the ecosystem and reducing resilience.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23",
+      "section": "IV",
+      "sectionHeading": "Section IV (20 marks). Allow about 35 minutes for this section.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse the human and physical processes that have shaped the identity of ONE rural place you have studied.",
+      "stimulus": "",
+      "assessedOn": [
+        "apply geographical knowledge and understanding relevant to the question",
+        "communicate ideas and information using geographical terms and concepts appropriately",
+        "use relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response",
+        "present a sustained, logical and cohesive response"
+      ],
+      "criteria": [
+        { "marks": "17–20", "text": "Demonstrates a comprehensive understanding of the human and physical processes that have shaped the identity of ONE rural place ; Provides a thorough analysis of the human and physical processes that have shaped the identify of ONE rural place ; Integrates relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response ; Presents a sustained, logical and cohesive response using appropriate geographical ideas, terms and concepts" },
+        { "marks": "13–16", "text": "Demonstrates a well-developed understanding of the human and physical processes that have shaped the identity of ONE rural place ; Provides some analysis of the human and physical processes that have shaped the identify of ONE rural place ; Refers to relevant examples, geographical information and the Stimulus Booklet where appropriate to support the response ; Presents a logical response using appropriate geographical terms and concepts" },
+        { "marks": "9–12", "text": "Demonstrates a sound understanding of the human and physical processes that have shaped the identity of ONE rural place ; Describes the human and physical processes that have shaped the identify of ONE rural place ; Refers to examples, geographical information and the Stimulus Booklet where appropriate ; Presents a structured response using appropriate geographical concepts" },
+        { "marks": "5–8", "text": "Demonstrates some understanding of human and/or physical processes that can shape the identity of rural places ; May refer to examples, geographical information and/or the Stimulus Booklet ; Uses some geographical terms" },
+        { "marks": "1–4", "text": "Demonstrates a basic understanding of processes that shape places" }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Human processes including: land use changes",
+        "Human processes including: cultural heritage and local traditions",
+        "Human processes including: population change",
+        "Human processes including: connectedness to nature",
+        "Human processes including: political and economic links to other places",
+        "Physical processes including: climate and weather patterns",
+        "Physical processes including: topography and terrain",
+        "Physical processes including: resource dependence – for example mining, fishing, agriculture",
+        "Identity of a rural place including: strengthening the unique character of the place",
+        "Identity of a rural place including: defining the place",
+        "Identity of a rural place including: distinguishing how the rural place differs from that of an urban area."
+      ]
+    }
+  ]
+}

@@ -1,5 +1,14 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Geography)
+
+- **Added (DATA_VERSION 2.86.0).** 10 past HSC questions from the 2026 Geography paper (2022 syllabus, the same as the
+  course): the Section II parts answerable from the paper itself and the Section III essay (23, a rural place, with a
+  written answer on Griffith and the Murrumbidgee Irrigation Area). As in earlier years, parts that need the
+  Stimulus Booklet (16(a)–17(b), 19(a), 22(c)) are kept in `data/referencePapers/` only. Marker notes flag slips in
+  NESA's samples (22(b) says sediment "suffocates the coral with toxins"; GBRMPA and AIMS describe reduced light and
+  smothering). Extract: `data/referencePapers/geography-2026-paper-and-guidelines.json`.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Earth and Environmental Science; History Extension on hold)
 
 - **Added (DATA_VERSION 2.85.0).** 16 past HSC questions from the 2026 Earth and Environmental Science paper (2017
