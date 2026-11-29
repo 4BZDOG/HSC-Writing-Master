@@ -11174,7 +11174,8 @@
                       "community legal centre",
                       "public pressure",
                       "investigative reporting",
-                      "legal advice"
+                      "legal advice",
+                      "address disputes"
                     ],
                     "linkedOutcomes": [
                       "LST-11-05",
@@ -11195,7 +11196,7 @@
                         "id": "prompt-ls-11-disputes-under-the-law-3-3-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "A community legal centre is a non-government organisation that can give the residents free legal advice about their rights and the steps available to them. Where the problem affects many people, it may also support a test case or a campaign for change. The media can address the dispute by investigative reporting that brings the problem to public attention, which can create public pressure on the agency to respond. Media coverage cannot decide the outcome of the dispute, however, so the residents would still need a formal complaint or review to obtain a remedy.",
+                        "answer": "A community legal centre is a non-government organisation that can give the residents free legal advice about their rights and the steps available to them. Where the problem affects many people, it may also support a test case or a campaign for change. The media can address disputes like this one by investigative reporting that brings the problem to public attention, which can create public pressure on the agency to respond. Media coverage cannot decide the outcome of the dispute, however, so the residents would still need a formal complaint or review to obtain a remedy.",
                         "feedback": "Full marks: describes two distinct ways the bodies help, explains how each operates in the scenario, and recognises the limit of media coverage.",
                         "band": 2
                       },
@@ -11705,7 +11706,8 @@
                       "recommendations",
                       "government response",
                       "law reform",
-                      "enforcement"
+                      "enforcement",
+                      "Financial Services Industry"
                     ],
                     "linkedOutcomes": [
                       "LST-11-06",
@@ -14507,7 +14509,8 @@
                       "family background",
                       "substance abuse",
                       "rational choice",
-                      "mental health"
+                      "mental health",
+                      "criminal behaviour"
                     ],
                     "markingCriteria": "6 marks: Explains several factors affecting criminal behaviour, showing how each influences offending, with accurate examples and a link to the individual or society\n5 marks: Explains several factors with accurate examples and some clear reasoning\n4 marks: Explains at least two factors with some reasoning\n3 marks: Describes factors affecting criminal behaviour with limited explanation\n2 marks: Identifies factors without explanation\n1 mark: Makes a general statement about why people commit crime",
                     "sampleAnswers": [
@@ -19543,7 +19546,8 @@
                       "International Covenant on Civil and Political Rights",
                       "International Covenant on Economic, Social and Cultural Rights",
                       "binding treaties",
-                      "ratification"
+                      "ratification",
+                      "Foundational instruments"
                     ],
                     "markingCriteria": "4 marks: Describes the three instruments of the International Bill of Human Rights (the Universal Declaration of Human Rights and the two Covenants) accurately, and explains that the Covenants are binding treaties on states that ratify them while the Universal Declaration is not a binding treaty\n3 marks: Describes all three instruments with some accuracy but does not clearly identify which are binding\n2 marks: Describes two instruments accurately\n1 mark: Names one instrument or makes a general statement about human rights",
                     "sampleAnswers": [
@@ -21383,7 +21387,8 @@
                       "Federal Court",
                       "NCAT",
                       "Sex Discrimination Act 1984 (Cth)",
-                      "human rights"
+                      "human rights",
+                      "Australian courts"
                     ],
                     "markingCriteria": "6 marks: Explains how the Federal Court and the NSW Civil and Administrative Tribunal respond to breaches of anti-discrimination law, including conciliation, the power to award compensation or make orders, and the limits of each body, applied accurately to both parts of the scenario\n5 marks: Explains how two courts or tribunals respond to breaches with accurate examples of remedies, and applies this to the scenario\n4 marks: Explains one response with accurate detail and an example of a remedy\n3 marks: Describes a court or tribunal's role in human rights breaches with limited accuracy\n2 marks: Identifies a court or tribunal without explanation\n1 mark: Makes a basic statement about courts and human rights",
                     "sampleAnswers": [
@@ -24647,7 +24652,9 @@
                       "responsible lending",
                       "disclosure",
                       "hardship",
-                      "ASIC"
+                      "ASIC",
+                      "statutory regulation",
+                      "credit services"
                     ],
                     "markingCriteria": "4 marks: Describes the National Credit Code and the National Consumer Credit Protection Act 2009 (Cth), ASIC's role in licensing credit providers through the Australian credit licence, responsible lending obligations, and disclosure or hardship obligations, using accurate terms\n3 marks: Describes three elements of the statutory regulation with limited accuracy or detail\n2 marks: Describes two elements in general terms\n1 mark: Identifies one element of regulation",
                     "sampleAnswers": [
@@ -24655,7 +24662,7 @@
                         "id": "sa-ls-128-1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Credit services are regulated mainly by the National Consumer Credit Protection Act 2009 (Cth), which includes the National Credit Code. The Code requires clear disclosure before a contract is entered into, including the interest rate, fees and total cost of the credit. Lenders must also meet responsible lending obligations, making reasonable inquiries and assessing whether a proposed contract is unsuitable. Credit providers must hold an Australian credit licence, issued by ASIC, which enforces these obligations. The Code also gives borrowers hardship protections, so a lender must respond to a hardship notice and consider options such as changing repayments.",
+                        "answer": "Credit services are subject to statutory regulation, mainly under the National Consumer Credit Protection Act 2009 (Cth), which includes the National Credit Code. The Code requires clear disclosure before a contract is entered into, including the interest rate, fees and total cost of the credit. Lenders must also meet responsible lending obligations, making reasonable inquiries and assessing whether a proposed contract is unsuitable. Credit providers must hold an Australian credit licence, issued by ASIC, which enforces these obligations. The Code also gives borrowers hardship protections, so a lender must respond to a hardship notice and consider options such as changing repayments.",
                         "feedback": "The statutory framework is named, and the disclosure, responsible lending, licensing and hardship obligations are described with accurate terms. ASIC's licensing and enforcement role is included, so the answer covers the elements the top band requires.",
                         "band": 2
                       },
@@ -26552,7 +26559,8 @@
                       "private life",
                       "state intervention",
                       "Family Law Act 1975",
-                      "protective orders"
+                      "protective orders",
+                      "family relationships"
                     ],
                     "markingCriteria": "6 marks: Justifies a clear position on the extent of legal regulation, supported by at least two reasons such as the protection of vulnerable members from family violence and the clarity of rights and obligations for couples, addresses the opposing argument about private life, and reaches a supported conclusion\n5 marks: Justifies a position with two accurate reasons and some reference to the opposing view\n4 marks: Justifies a position with two reasons, with limited reference to the opposing view\n3 marks: Gives one reason in support of a position\n2 marks: Makes a statement of position with minimal reasoning\n1 mark: Makes a general statement about family law",
                     "sampleAnswers": [
@@ -27209,7 +27217,8 @@
                       "shared responsibilities",
                       "Aboriginal and Torres Strait Islander Peoples",
                       "best interests",
-                      "Family Law Act 1975"
+                      "Family Law Act 1975",
+                      "family structures"
                     ],
                     "markingCriteria": "8 marks: Discusses how kinship, community and shared responsibilities interconnect in Aboriginal and Torres Strait Islander family structures, evaluates the extent to which family law and child protection law reflect these connections with accurate reference to the best interests principle and placement principles, applies the discussion to the scenario, and reaches a supported view\n6-7 marks: Discusses the interconnections and the extent of legal recognition with relevant legal detail, with some application to the scenario, though the view is brief or under-supported\n4-5 marks: Describes kinship, community and shared responsibilities with some discussion of legal recognition, with limited legal detail\n2-3 marks: Describes at least one connection or legal element with minimal discussion\n1 mark: Makes a general statement about Aboriginal and Torres Strait Islander families without legal reference",
                     "sampleAnswers": [
@@ -27262,7 +27271,8 @@
                       "community",
                       "shared responsibilities",
                       "extended family",
-                      "obligations"
+                      "obligations",
+                      "family structures"
                     ],
                     "markingCriteria": "2 marks: Defines kinship as a network of family relationships based on ties, obligations and responsibilities, including extended family and community roles\n1 mark: Gives a partial or general definition of kinship",
                     "sampleAnswers": [
@@ -27270,7 +27280,7 @@
                         "id": "sa-ls-162-1",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Kinship, for Aboriginal and Torres Strait Islander Peoples, is a network of relationships based on family ties, with obligations to one another, extending to the community and Elders. These shared responsibilities determine who cares for children.",
+                        "answer": "Kinship, for Aboriginal and Torres Strait Islander Peoples, is a network of relationships based on family ties, with obligations to one another, extending to the community and Elders. These shared responsibilities shape family structures and determine who cares for children.",
                         "feedback": "Kinship is defined as a network of relationships based on family ties, with obligations, shared responsibilities and a community role. The definition is precise, which earns both marks.",
                         "band": 2
                       },
@@ -28011,7 +28021,8 @@
                       "Working With Children Check",
                       "consent",
                       "court order",
-                      "placement principle"
+                      "placement principle",
+                      "Legal requirements"
                     ],
                     "markingCriteria": "5 marks: Describes the legal requirements and legal effect of each of foster care, kinship care and adoption, including assessment, checks, consent and court orders, with accurate reference to the placement principles for Aboriginal and Torres Strait Islander children\n4 marks: Describes the requirements for at least two of the three arrangements with accurate detail and some explanation of their legal effect\n3 marks: Describes the requirements for one or two arrangements with some accuracy and limited explanation\n2 marks: Identifies one arrangement with minimal legal detail\n1 mark: Makes a general statement about caring for children",
                     "sampleAnswers": [
@@ -28983,7 +28994,8 @@
                       "property settlement",
                       "contributions",
                       "future needs",
-                      "Family Law Act 1975 (Cth)"
+                      "Family Law Act 1975 (Cth)",
+                      "financial matters"
                     ],
                     "markingCriteria": "4 marks: Describes the steps a court takes to identify property, assess contributions and future needs and decide whether the outcome is just and equitable, with accurate reference to the Family Law Act 1975 (Cth) and to financial agreements\n3 marks: Describes at least two steps or factors with accurate detail\n2 marks: Describes one step or factor with some accuracy\n1 mark: Makes a general statement about property division",
                     "sampleAnswers": [
@@ -29463,7 +29475,8 @@
                       "child protection",
                       "parental rights",
                       "removal",
-                      "restoration"
+                      "restoration",
+                      "government departments"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained analysis of how government departments and the Children's Court balance the safety and wellbeing of children with family rights, linking the least intrusive response, the paramount consideration and the review of orders, with precise legal reference\n5-7 marks: Analyses the balance between child safety and family rights in the work of the agency and the court, with accurate detail and some link to the child's best interests\n3-4 marks: Describes the roles of the agency and the court with some analysis of how they balance safety and family rights\n1-2 marks: Makes a basic or general statement about child protection and families",
                     "sampleAnswers": [
@@ -30515,7 +30528,8 @@
                       "contract of sale",
                       "exchange of contracts",
                       "deposit",
-                      "cooling-off period"
+                      "cooling-off period",
+                      "selling property"
                     ],
                     "markingCriteria": "5 marks: Distinguishes clearly between private treaty and auction sales on how the price is set, when the buyer becomes bound, the role of negotiation and competition, and the consumer protection that applies\n4 marks: Distinguishes the two methods on at least two points with accurate detail\n3 marks: Describes both methods with some accuracy and a limited distinction\n2 marks: Identifies one feature of either method with minimal explanation\n1 mark: Makes a general statement about selling property",
                     "sampleAnswers": [
@@ -30523,7 +30537,7 @@
                         "id": "sa-ls-203-1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Private treaty and auction differ mainly in how the price is set and when the sale becomes binding. A sale by private treaty is negotiated directly between the seller, often through an agent, and the buyer. The seller sets an asking price, offers are made and terms are negotiated until the parties agree. A sale by auction is a public process in which bidders compete openly, and the property goes to the highest bidder, who is generally bound when the bid is accepted. The consumer protections also differ: the cooling-off period that applies to many residential contracts generally does not apply to auction sales. Under a private treaty, the buyer has more time to check the contract of sale before the exchange of contracts.",
+                        "answer": "When selling property, private treaty and auction differ mainly in how the price is set and when the sale becomes binding. A sale by private treaty is negotiated directly between the seller, often through an agent, and the buyer. The seller sets an asking price, offers are made and terms are negotiated until the parties agree. A sale by auction is a public process in which bidders compete openly, and the property goes to the highest bidder, who is generally bound when the bid is accepted. The consumer protections also differ: the cooling-off period that applies to many residential contracts generally does not apply to auction sales. Under a private treaty, the buyer has more time to check the contract of sale before the exchange of contracts.",
                         "feedback": "Full marks: distinguishes the methods on price-setting, negotiation and competition, when the buyer is bound, and consumer protection.",
                         "band": 4
                       },
@@ -32033,7 +32047,8 @@
                       "irregular income",
                       "deposit savings",
                       "rising rents",
-                      "borrowing capacity"
+                      "borrowing capacity",
+                      "securing housing"
                     ],
                     "markingCriteria": "3 marks: Outlines two distinct financial barriers to securing housing, each with an accurate explanation of how it limits access\n2 marks: Outlines one financial barrier accurately, or two barriers with limited explanation\n1 mark: Identifies a financial barrier without any explanation",
                     "sampleAnswers": [
@@ -33023,7 +33038,8 @@
                       "outreach services",
                       "specialist homelessness services",
                       "Housing First",
-                      "funding agreements"
+                      "funding agreements",
+                      "federal governments"
                     ],
                     "markingCriteria": "5 marks: Describes two distinct measures by state and federal governments, explaining how each meets the needs of people experiencing homelessness, with accurate examples\n4 marks: Describes two measures accurately, with some explanation of how each meets need\n3 marks: Describes two measures with accuracy but limited explanation of their purpose\n2 marks: Describes one measure accurately, or identifies two measures without description\n1 mark: Makes a general statement about government support",
                     "sampleAnswers": [

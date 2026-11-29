@@ -15726,7 +15726,8 @@
                       "USD",
                       "weighted basket",
                       "trading partners",
-                      "major trading partners"
+                      "major trading partners",
+                      "Australian dollar"
                     ],
                     "markingCriteria": "3 marks: Demonstrates a clear understanding of how the Australian dollar can depreciate against the TWI even as it appreciates against the USD\n2 marks: Demonstrates some understanding of how the Australian dollar can depreciate against the TWI even as it appreciates against the USD\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -16325,7 +16326,8 @@
                       "informal economy",
                       "non-market sector",
                       "environmental degradation",
-                      "wellbeing"
+                      "wellbeing",
+                      "resource base"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained analysis of how the exclusions from GDP limit it as a measure of economic wellbeing, weighing the effect of each exclusion on the interpretation of growth and reaching a reasoned judgement on its usefulness\n5-7 marks: Analyses at least three limitations with accurate evidence and a link to wellbeing\n3-4 marks: Describes limitations of GDP with some accuracy\n1-2 marks: Makes a basic or general statement about GDP",
                     "sampleAnswers": [
@@ -19424,7 +19426,7 @@
                       "tables",
                       "unemployment data",
                       "trend",
-                      "conclusion",
+                      "employment",
                       "time series line graphs",
                       "column charts",
                       "bar charts",
@@ -20116,7 +20118,8 @@
                       "aggregate supply",
                       "price level",
                       "real GDP",
-                      "inflation"
+                      "inflation",
+                      "supply graphs"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained analysis, supported by correctly labelled AD-AS graphs, of demand-pull and cost-push inflation, showing the shifts, the new equilibrium and the effect on real GDP, and reaching a reasoned conclusion about the policy implications\n5-7 marks: Analyses both types of inflation with accurate graphs or description of the shifts and their effects\n3-4 marks: Describes demand-pull or cost-push inflation with some accuracy\n1-2 marks: Makes a basic or general statement about inflation graphs",
                     "sampleAnswers": [
@@ -20124,7 +20127,7 @@
                         "id": "sa-ec-22-1",
                         "source": "AI",
                         "mark": 8,
-                        "answer": "On an AD-AS graph with real GDP on the horizontal axis and the price level on the vertical axis, demand-pull inflation is shown by a rightward shift of the aggregate demand curve, from AD1 to AD2. The new equilibrium has a higher price level and higher real GDP, as the economy moves up the short-run aggregate supply curve. This occurs when demand exceeds the economy's capacity to produce, so firms raise prices to ration output, as in Harrowdene when higher government spending and household borrowing increased demand. Cost-push inflation is shown by a leftward shift of the short-run aggregate supply curve, from SRAS1 to SRAS2, because higher costs reduce the quantity firms are willing to supply at each price. The new equilibrium has a higher price level and lower real GDP, which is the case in Harrowdene's energy shortage, where higher energy costs reduce output as well as raising prices. The difference matters for policy. Demand-pull inflation can be reduced by slowing demand, which lowers the price level, although output may also slow. Cost-push inflation combines inflation with weaker output, so raising interest rates to reduce inflation may further slow growth and raise unemployment. The policy choice therefore involves a trade-off between inflation and output, and policy makers must identify which shock is driving inflation before choosing a response. A useful way to test which shock is operating is to compare the movement in real GDP with the movement in the price level. If both rise, demand is likely to be the main driver, while if the price level rises as real GDP falls, supply shocks are more likely. The test is not always decisive, because some events shift both curves at once, so economists look for evidence from wages, costs and spending before deciding.",
+                        "answer": "On the AD-AS demand and supply graphs with real GDP on the horizontal axis and the price level on the vertical axis, demand-pull inflation is shown by a rightward shift of the aggregate demand curve, from AD1 to AD2. The new equilibrium has a higher price level and higher real GDP, as the economy moves up the short-run aggregate supply curve. This occurs when demand exceeds the economy's capacity to produce, so firms raise prices to ration output, as in Harrowdene when higher government spending and household borrowing increased demand. Cost-push inflation is shown by a leftward shift of the short-run aggregate supply curve, from SRAS1 to SRAS2, because higher costs reduce the quantity firms are willing to supply at each price. The new equilibrium has a higher price level and lower real GDP, which is the case in Harrowdene's energy shortage, where higher energy costs reduce output as well as raising prices. The difference matters for policy. Demand-pull inflation can be reduced by slowing demand, which lowers the price level, although output may also slow. Cost-push inflation combines inflation with weaker output, so raising interest rates to reduce inflation may further slow growth and raise unemployment. The policy choice therefore involves a trade-off between inflation and output, and policy makers must identify which shock is driving inflation before choosing a response. A useful way to test which shock is operating is to compare the movement in real GDP with the movement in the price level. If both rise, demand is likely to be the main driver, while if the price level rises as real GDP falls, supply shocks are more likely. The test is not always decisive, because some events shift both curves at once, so economists look for evidence from wages, costs and spending before deciding.",
                         "feedback": "Full marks: both shifts are drawn and labelled, the change in real GDP and the price level is stated for each, the Harrowdene example is applied, and the policy trade-off is analysed.",
                         "band": 4
                       },
@@ -23012,7 +23015,8 @@
                       "private costs",
                       "social costs",
                       "pollution",
-                      "marginal social cost"
+                      "marginal social cost",
+                      "market failure"
                     ],
                     "markingCriteria": "2 marks: Demonstrates an understanding of how negative externalities may arise due to market failure\n1 mark: Makes a correct statement about negative externalities and/or market failure",
                     "sampleAnswers": [
@@ -23185,7 +23189,8 @@
                       "positive externality",
                       "social cost",
                       "social benefit",
-                      "market outcome"
+                      "market outcome",
+                      "natural environment"
                     ],
                     "markingCriteria": "6 marks: Interprets correctly the demand and supply graphs showing a negative externality from production and a positive externality from consumption, identifying the private and social curves, the deadweight loss and the market outcome, with clear labelling\n5 marks: Interprets both graphs with accurate labelling and the market outcome\n4 marks: Interprets one graph accurately with the market outcome\n3 marks: Describes the graphs with some accuracy\n2 marks: Identifies a feature of one graph\n1 mark: Makes a general statement about externalities graphs",
                     "sampleAnswers": [
@@ -23193,7 +23198,7 @@
                         "id": "sa-ec-43-1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The two demand and supply graphs show how externalities cause the market to depart from the socially efficient outcome. For the paper mill in Dunmere (Hypothetical), the private supply curve reflects the mill's own costs, while the social cost curve lies above it by the external cost of pollution to the river's users. The market equilibrium, where private supply meets demand, produces a quantity greater than the socially efficient level, where social cost equals demand, so overproduction occurs and a deadweight loss arises between the two quantities. This negative externality means the market outcome is too high. For rooftop solar panels, the social benefit curve lies above the private demand curve, because each household's consumption reduces emissions and grid costs for others. This positive externality means the market equilibrium is below the socially efficient quantity, so underconsumption occurs, and a deadweight loss arises from the unrealised benefits. Labelling each curve and both quantities is essential, because the marker must see which quantity is the market outcome and which is the efficient one. Both graphs show the case for correcting the market: a charge on the first, and a subsidy for the second, would move each market towards the efficient quantity.",
+                        "answer": "The two demand and supply graphs show how externalities cause the market to depart from the socially efficient outcome. For the paper mill in Dunmere (Hypothetical), the private supply curve reflects the mill's own costs, while the social cost curve lies above it by the external cost of pollution to the river's users and the natural environment. The market equilibrium, where private supply meets demand, produces a quantity greater than the socially efficient level, where social cost equals demand, so overproduction occurs and a deadweight loss arises between the two quantities. This negative externality means the market outcome is too high. For rooftop solar panels, the social benefit curve lies above the private demand curve, because each household's consumption reduces emissions and grid costs for others. This positive externality means the market equilibrium is below the socially efficient quantity, so underconsumption occurs, and a deadweight loss arises from the unrealised benefits. Labelling each curve and both quantities is essential, because the marker must see which quantity is the market outcome and which is the efficient one. Both graphs show the case for correcting the market: a charge on the first, and a subsidy for the second, would move each market towards the efficient quantity.",
                         "feedback": "Full marks: both graphs are interpreted with the private and social curves, the market outcome and the efficient quantity are identified for each, and the deadweight loss is explained.",
                         "band": 4
                       },
@@ -23299,7 +23304,8 @@
                       "physical costs",
                       "transition costs",
                       "productivity",
-                      "agriculture"
+                      "agriculture",
+                      "Australian economy"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained, criteria-based assessment of the economic costs of climate change to Australia, weighing physical costs, transition costs and productivity effects, and reaching a reasoned judgement on the most significant costs\n6-7 marks: Assesses at least two costs with accurate evidence and attempts a judgement\n4-5 marks: Assesses one cost with accurate evidence and suggests a conclusion\n2-3 marks: Describes the economic costs of climate change with some relevant detail, or identifies a cost without assessing it\n1 mark: Makes a basic or general statement about climate change",
                     "sampleAnswers": [
@@ -23307,7 +23313,7 @@
                         "id": "sa-ec-44-1",
                         "source": "AI",
                         "mark": 8,
-                        "answer": "Climate change imposes economic costs on Ocean Reach (Hypothetical) through physical damage, transition costs and productivity losses, and these costs fall unevenly across the town. Physical costs include damage from drought, storms and reef loss, which reduce farm output and the value of tourism. Reef damage threatens the tourism that depends on the reef and beaches, while drought reduces agricultural output and raises the cost of water and insurance. Productivity costs arise as heat stress reduces the output of outdoor work, which affects labour across the town's agricultural and construction activity. Transition costs arise as the power station closes, causing job losses and requiring investment in new industries to replace the main employer. These costs are unevenly distributed, falling most heavily on the farms and on the power station's workers, while the tourism sector can recover if the reef is protected. The physical costs also compound, because each drought reduces the capacity of farms to absorb the next one, so losses rise faster than the immediate damage suggests. Insurance premiums for coastal property may also rise, which affects the value of homes near the beach. Heat stress affects the productivity of outdoor workers, which may reduce hours and income for households that already have less financial buffer. In my assessment, the transition cost is the most significant in the short term, because it falls on the main employer's workforce in one place, although the physical costs grow over time as warming increases. The transition costs are also a question of timing, because the closure of a major employer reduces local spending and the income of local businesses before replacement industries can be established, which makes the briefing's ten-year horizon more pressing. A firm judgement depends on the timing of the closure and on how quickly new industries can be established, which the briefing does not give.",
+                        "answer": "Climate change imposes economic costs on Ocean Reach (Hypothetical), part of the Australian economy, through physical damage, transition costs and productivity losses, and these costs fall unevenly across the town. Physical costs include damage from drought, storms and reef loss, which reduce farm output and the value of tourism. Reef damage threatens the tourism that depends on the reef and beaches, while drought reduces agricultural output and raises the cost of water and insurance. Productivity costs arise as heat stress reduces the output of outdoor work, which affects labour across the town's agricultural and construction activity. Transition costs arise as the power station closes, causing job losses and requiring investment in new industries to replace the main employer. These costs are unevenly distributed, falling most heavily on the farms and on the power station's workers, while the tourism sector can recover if the reef is protected. The physical costs also compound, because each drought reduces the capacity of farms to absorb the next one, so losses rise faster than the immediate damage suggests. Insurance premiums for coastal property may also rise, which affects the value of homes near the beach. Heat stress affects the productivity of outdoor workers, which may reduce hours and income for households that already have less financial buffer. In my assessment, the transition cost is the most significant in the short term, because it falls on the main employer's workforce in one place, although the physical costs grow over time as warming increases. The transition costs are also a question of timing, because the closure of a major employer reduces local spending and the income of local businesses before replacement industries can be established, which makes the briefing's ten-year horizon more pressing. A firm judgement depends on the timing of the closure and on how quickly new industries can be established, which the briefing does not give.",
                         "feedback": "Full marks: physical, transition and productivity costs are assessed with the scenario's evidence, their distribution is noted, and a reasoned judgement is reached on the most significant costs and the evidence needed to firm it up.",
                         "band": 5
                       },
@@ -24309,7 +24315,8 @@
                       "counter-cyclical",
                       "government spending",
                       "taxation",
-                      "business cycle"
+                      "business cycle",
+                      "economic management"
                     ],
                     "markingCriteria": "6 marks: Explains clearly fiscal policy as a macroeconomic, demand-side, counter-cyclical tool, showing that government spending and taxation are adjusted to offset the business cycle, with a precise example of expansionary and contractionary action\n5 marks: Explains the tool and its counter-cyclical purpose with accurate example\n4 marks: Explains fiscal policy as a counter-cyclical tool with accurate detail\n3 marks: Describes fiscal policy with some accuracy\n2 marks: Identifies government spending or taxation as fiscal policy\n1 mark: Makes a general statement about government budgets",
                     "sampleAnswers": [
@@ -24317,7 +24324,7 @@
                         "id": "sa-ec-49-1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Fiscal policy is the use of government spending and taxation to manage the economy. It is a macroeconomic tool because it affects total demand across the whole economy, and a demand-side tool because it works mainly by changing aggregate demand. It is counter-cyclical, meaning it moves against the business cycle. In Tarvale (Hypothetical), output has fallen for two quarters and unemployment has risen, so an expansionary policy would bring forward infrastructure spending and cut taxes to boost demand. Once demand is strong, a contractionary policy would reduce spending or raise taxes to slow demand and limit inflation. Both work through the budget balance: expansion widens the deficit or narrows the surplus, and contraction does the reverse. Its effectiveness depends on timing, because projects take time to start, and on coordination with the central bank's interest rate decisions. Governments also consider the size of the deficit they can sustain, which limits how far spending can rise.",
+                        "answer": "Fiscal policy is the use of government spending and taxation for economic management. It is a macroeconomic tool because it affects total demand across the whole economy, and a demand-side tool because it works mainly by changing aggregate demand. It is counter-cyclical, meaning it moves against the business cycle. In Tarvale (Hypothetical), output has fallen for two quarters and unemployment has risen, so an expansionary policy would bring forward infrastructure spending and cut taxes to boost demand. Once demand is strong, a contractionary policy would reduce spending or raise taxes to slow demand and limit inflation. Both work through the budget balance: expansion widens the deficit or narrows the surplus, and contraction does the reverse. Its effectiveness depends on timing, because projects take time to start, and on coordination with the central bank's interest rate decisions. Governments also consider the size of the deficit they can sustain, which limits how far spending can rise.",
                         "feedback": "Full marks: fiscal policy is explained as a macroeconomic, demand-side, counter-cyclical tool, with expansionary and contractionary examples from the scenario.",
                         "band": 3
                       },
@@ -25318,7 +25325,8 @@
                       "retiring debt",
                       "trade-off",
                       "interest savings",
-                      "budget flexibility"
+                      "budget flexibility",
+                      "Australian Government debt"
                     ],
                     "linkedOutcomes": [
                       "ECO-12-01",
@@ -25338,7 +25346,7 @@
                         "id": "prompt-ec-56-n1-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "The main trade-off is between an uncertain return and a certain saving. Contributing the $5 billion budget surplus to a sovereign investment fund builds an asset that is invested over many years, so the government may earn returns that help meet future obligations. However, returns depend on market performance, and the fund's value can fall in a downturn, so the benefit is not guaranteed. Retiring debt, by contrast, reduces the bonds on which interest must be paid. The interest savings are certain, and they free future revenue that would otherwise go to debt servicing. Whether the fund is preferable depends on whether its expected return is higher than the interest rate on the debt. If it is, the fund may add more to future wealth; if it is not, repaying debt gives the better outcome. Either choice should be judged against the budget flexibility the government wants.",
+                        "answer": "The main trade-off is between an uncertain return and a certain saving. Contributing the $5 billion budget surplus to a sovereign investment fund builds an asset that is invested over many years, so the government may earn returns that help meet future obligations. However, returns depend on market performance, and the fund's value can fall in a downturn, so the benefit is not guaranteed. Retiring Australian Government debt, by contrast, reduces the bonds on which interest must be paid. The interest savings are certain, and they free future revenue that would otherwise go to debt servicing. Whether the fund is preferable depends on whether its expected return is higher than the interest rate on the debt. If it is, the fund may add more to future wealth; if it is not, repaying debt gives the better outcome. Either choice should be judged against the budget flexibility the government wants.",
                         "feedback": "Full marks: the answer weighs the uncertain returns of the fund against the certain interest savings from debt repayment, and reaches a judgement that depends on the expected return relative to the debt's interest rate.",
                         "band": 2
                       },
@@ -25897,7 +25905,8 @@
                       "crowding out",
                       "net foreign debt",
                       "current account deficit",
-                      "fiscal sustainability"
+                      "fiscal sustainability",
+                      "Australian Government"
                     ],
                     "markingCriteria": "17-20 marks: Synthesises own knowledge and understanding with the information provided, to develop a sustained, logical and cohesive response; Integrates relevant economic terms, concepts, relationships and theory; Demonstrates a clear and comprehensive understanding of the effects of the sustained budget deficits on economic growth and external stability in the Australian economy\n13-16 marks: Synthesises own knowledge and understanding with the information provided, to develop a logical and cohesive response; Applies relevant economic terms, concepts, relationships and theory; Demonstrates a sound understanding of the effects of the budget deficits on economic growth and external stability in the Australian economy\n9-12 marks: Uses own knowledge and understanding with the information provided, to develop a coherent response; Uses relevant economic terms, concepts, relationships and theory; Sketches the effects of the budget deficits on economic growth and external stability in the Australian economy OR; Demonstrates a sound understanding of the effects of the budget deficits on either economic growth OR external stability in the Australian economy\n5-8 marks: Presents a generalised response; Uses some economic terms and concepts; Sketches some aspects of the effects of budget deficits on economic growth and/or external stability\n1-4 marks: Presents a limited response; Uses some economic terms and concepts; Lists some aspects of budget deficits or economic growth or external stability",
                     "sampleAnswers": [
@@ -26159,7 +26168,8 @@
                       "policy lags",
                       "political considerations",
                       "global influences",
-                      "credit ratings"
+                      "credit ratings",
+                      "Australian Government debt"
                     ],
                     "markingCriteria": "6 marks: Explains clearly the limitations to the effectiveness of fiscal policy, including policy lags, political considerations, global influences, the size of government debt and credit ratings, with precise examples of how each constrains policy\n5 marks: Explains at least four limitations with accurate examples\n4 marks: Explains two or three limitations with accurate detail\n3 marks: Describes limitations of fiscal policy with some accuracy\n2 marks: Identifies a limitation of fiscal policy\n1 mark: Makes a general statement about policy limits",
                     "sampleAnswers": [
@@ -26167,7 +26177,7 @@
                         "id": "sa-ec-62-1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Fiscal policy has several limitations. Policy lags are the first: the inside lag, from recognising a downturn to spending, is long because the stimulus must be designed and passed by parliament. In the scenario, the $15 billion package may therefore arrive after a recovery has begun, when it adds demand that is less needed. Political considerations also limit it, because governments may favour popular measures over those that stabilise the economy, and reversing spending is politically difficult. Global influences constrain domestic measures, because a sharp fall in world demand for exports can outweigh a stimulus. The relative size of government debt is a further constraint, because more borrowing raises interest costs and reduces the room to fund a stimulus. Credit ratings add to this, since a downgrade following a warning would raise borrowing costs and limit the scope for deficits. The agencies' warning means the stimulus must be well targeted and temporary, or its benefit could be offset by higher borrowing costs.",
+                        "answer": "Fiscal policy has several limitations. Policy lags are the first: the inside lag, from recognising a downturn to spending, is long because the stimulus must be designed and passed by parliament. In the scenario, the $15 billion package may therefore arrive after a recovery has begun, when it adds demand that is less needed. Political considerations also limit it, because governments may favour popular measures over those that stabilise the economy, and reversing spending is politically difficult. Global influences constrain domestic measures, because a sharp fall in world demand for exports can outweigh a stimulus. The relative size of Australian Government debt is a further constraint, because more borrowing raises interest costs and reduces the room to fund a stimulus. Credit ratings add to this, since a downgrade following a warning would raise borrowing costs and limit the scope for deficits. The agencies' warning means the stimulus must be well targeted and temporary, or its benefit could be offset by higher borrowing costs.",
                         "feedback": "Full marks: each limitation is explained with its mechanism, the policy lag is linked to the scenario's stimulus, and the debt and credit rating constraints are shown to limit the scope for a stimulus.",
                         "band": 3
                       },
@@ -26279,7 +26289,8 @@
                       "counter-cyclical",
                       "cash rate",
                       "Reserve Bank of Australia",
-                      "business cycle"
+                      "business cycle",
+                      "economic management"
                     ],
                     "markingCriteria": "6 marks: Explains clearly monetary policy as a macroeconomic, demand-side, counter-cyclical tool, showing how the Reserve Bank adjusts the cash rate to offset the business cycle, with a precise example of an expansionary and a contractionary action\n5 marks: Explains the tool and its counter-cyclical purpose with accurate example\n4 marks: Explains monetary policy as a counter-cyclical tool with accurate detail\n3 marks: Describes monetary policy with some accuracy\n2 marks: Identifies the cash rate or interest rates as monetary policy\n1 mark: Makes a general statement about interest rates",
                     "sampleAnswers": [
@@ -26287,7 +26298,7 @@
                         "id": "sa-ec-63-1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Monetary policy is a macroeconomic tool because it affects the whole economy through aggregate demand, rather than particular markets or industries. It is demand-side because the Reserve Bank changes the cash rate to influence spending, not the supply capacity of the economy. It is counter-cyclical because it moves against the business cycle: in a downturn the Reserve Bank lowers the cash rate, which reduces the cost of borrowing and encourages spending, while in a boom it raises the cash rate. In the scenario, falling business investment, rising unemployment and inflation below the target band point to a cut in the cash rate, an expansionary action. In 2020, for example, the Reserve Bank cut the cash rate to a record low of 0.10 per cent in November to support demand during the COVID-19 downturn. If inflation rose above the band in a boom, a higher cash rate would raise the cost of loans and slow spending on housing and business investment, which is contractionary. The effect depends on how households and firms respond, so the policy stabilises demand over the cycle, although it takes time to work.",
+                        "answer": "Monetary policy is a macroeconomic tool for economic management because it affects the whole economy through aggregate demand, rather than particular markets or industries. It is demand-side because the Reserve Bank changes the cash rate to influence spending, not the supply capacity of the economy. It is counter-cyclical because it moves against the business cycle: in a downturn the Reserve Bank lowers the cash rate, which reduces the cost of borrowing and encourages spending, while in a boom it raises the cash rate. In the scenario, falling business investment, rising unemployment and inflation below the target band point to a cut in the cash rate, an expansionary action. In 2020, for example, the Reserve Bank cut the cash rate to a record low of 0.10 per cent in November to support demand during the COVID-19 downturn. If inflation rose above the band in a boom, a higher cash rate would raise the cost of loans and slow spending on housing and business investment, which is contractionary. The effect depends on how households and firms respond, so the policy stabilises demand over the cycle, although it takes time to work.",
                         "feedback": "Full marks: each term is explained accurately, the transmission to demand is shown, and the answer gives precise expansionary and contractionary examples of the cash rate.",
                         "band": 3
                       },
@@ -27016,7 +27027,8 @@
                       "foreign investors",
                       "interest rates",
                       "foreign exchange market",
-                      "domestic currency"
+                      "domestic currency",
+                      "exchange rate"
                     ],
                     "markingCriteria": "3 marks: Demonstrates a clear understanding of the impact of an increase in a country’s cash rate on its exchange rate\n2 marks: Outlines the impact of an increase in a country’s cash rate on its exchange rate\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -27245,7 +27257,8 @@
                       "full employment",
                       "relevant data",
                       "inflation target",
-                      "trade-off"
+                      "trade-off",
+                      "RBA’s economic objectives"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained, criteria-based assessment of the effectiveness of monetary policy in achieving price stability and full employment, using relevant data, weighing the lags, the influence of other factors and the trade-off between the two objectives, and reaching a supported judgement\n6-7 marks: Assesses the effectiveness of monetary policy in achieving the objectives with accurate evidence and some consideration of other factors\n4-5 marks: Describes how the cash rate changes affected inflation and unemployment, with some reference to evidence\n2-3 marks: Makes a basic statement about the effect of cash rate changes\n1 mark: Makes a general statement that monetary policy affects the economy",
                     "sampleAnswers": [
@@ -27253,7 +27266,7 @@
                         "id": "sa-ec-69-1",
                         "source": "AI",
                         "mark": 8,
-                        "answer": "The effectiveness of monetary policy in achieving the Reserve Bank's objectives has been partial, and the evidence is strongest for supporting employment and weakest for controlling inflation during supply shocks. The review's relevant data show that inflation moved back towards the band and unemployment fell over the period, which suggests that the cuts supported demand. Cuts to the cash rate work through the transmission channels, lowering borrowing costs, raising asset prices and reducing the exchange rate, which increase spending and employment. Support for full employment is the clearer success, because lower rates helped to reduce unemployment substantially from its peak. However, the employment effect is slower and less certain than the inflation effect. Firms and households respond gradually, and labour markets adjust over time, so the fall in unemployment may partly reflect the broader recovery rather than the cash rate cuts alone. The price stability objective is harder to judge. Inflation moved back towards the band, but its movement was also influenced by supply factors, such as energy and import prices, which monetary policy cannot offset directly. When inflation is driven by supply rather than demand, a rate increase slows output and employment to reduce prices, which creates a trade-off between the two objectives. The review therefore needs to separate the effect of the cash rate from these other influences. There are also lags. The effect of a rate change on inflation often takes a year or more, so a policy that appears effective after three years may reflect decisions made earlier. The review should also consider whether the cuts were implemented early enough, because a late response may have allowed unemployment to rise further before the policy took effect. Comparing the outcome with what would have happened without the cuts, using a counterfactual, would give a stronger basis for judgement. Overall, monetary policy was effective in supporting demand and employment and in helping inflation return towards the band, but its effectiveness is uncertain during supply shocks, and the judgement depends on the period and the measures used.",
+                        "answer": "The effectiveness of monetary policy in achieving the RBA’s economic objectives has been partial, and the evidence is strongest for supporting employment and weakest for controlling inflation during supply shocks. The review's relevant data show that inflation moved back towards the band and unemployment fell over the period, which suggests that the cuts supported demand. Cuts to the cash rate work through the transmission channels, lowering borrowing costs, raising asset prices and reducing the exchange rate, which increase spending and employment. Support for full employment is the clearer success, because lower rates helped to reduce unemployment substantially from its peak. However, the employment effect is slower and less certain than the inflation effect. Firms and households respond gradually, and labour markets adjust over time, so the fall in unemployment may partly reflect the broader recovery rather than the cash rate cuts alone. The price stability objective is harder to judge. Inflation moved back towards the band, but its movement was also influenced by supply factors, such as energy and import prices, which monetary policy cannot offset directly. When inflation is driven by supply rather than demand, a rate increase slows output and employment to reduce prices, which creates a trade-off between the two objectives. The review therefore needs to separate the effect of the cash rate from these other influences. There are also lags. The effect of a rate change on inflation often takes a year or more, so a policy that appears effective after three years may reflect decisions made earlier. The review should also consider whether the cuts were implemented early enough, because a late response may have allowed unemployment to rise further before the policy took effect. Comparing the outcome with what would have happened without the cuts, using a counterfactual, would give a stronger basis for judgement. Overall, monetary policy was effective in supporting demand and employment and in helping inflation return towards the band, but its effectiveness is uncertain during supply shocks, and the judgement depends on the period and the measures used.",
                         "feedback": "Full marks: the answer weighs the evidence for each objective, separates monetary policy from supply factors and the recovery, notes the lags and the trade-off, and reaches a supported judgement.",
                         "band": 5
                       },
@@ -29383,7 +29396,8 @@
                       "workforce size",
                       "workforce skills",
                       "skilled migration",
-                      "vocational training"
+                      "vocational training",
+                      "Australian workforce"
                     ],
                     "markingCriteria": "6 marks: Explains clearly how education and training funding and migration policy improve the size and skills of the Australian workforce, with precise examples such as vocational training and skilled migration programs and the trade-offs involved\n5 marks: Explains both education and training and migration policy with accurate examples\n4 marks: Explains one of these policies with accurate detail\n3 marks: Describes workforce policies with some accuracy\n2 marks: Identifies a training or migration policy\n1 mark: Makes a general statement about workforce development",
                     "sampleAnswers": [
@@ -29392,7 +29406,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer explains how training and migration each affect the size and the skills of the workforce, uses precise examples, and identifies the trade-off in timing between the two policies.",
-                        "answer": "Education and training funding raises workforce skills by improving the productivity of existing workers. Government subsidies for vocational training, delivered through TAFE institutes and registered training organisations, lower the cost of gaining a qualification, so more people complete courses in trades and health care. Higher skill levels increase productivity, which raises wages and keeps workers employed as industries change. Migration policy affects workforce size directly. Skilled migration visas bring in workers who fill vacancies in occupations where local supply is short, increasing the number of people employed and the output the economy can produce. Migrants also bring skills that local workers may lack. Education funding and migration are complementary: training builds the domestic pipeline over several years, while migration fills immediate gaps. Funding can also target under-represented groups, such as young people and people returning after long absences, which widens the pool of skilled workers. Migration policy can be adjusted quickly, which makes it useful when a specific shortage is urgent, although it must be balanced against housing and infrastructure pressures. Both policies therefore improve workforce size and skills, although the benefits of training take longer to appear than those of migration.",
+                        "answer": "Education and training funding raises skills in the Australian workforce by improving the productivity of existing workers. Government subsidies for vocational training, delivered through TAFE institutes and registered training organisations, lower the cost of gaining a qualification, so more people complete courses in trades and health care. Higher skill levels increase productivity, which raises wages and keeps workers employed as industries change. Migration policy affects workforce size directly. Skilled migration visas bring in workers who fill vacancies in occupations where local supply is short, increasing the number of people employed and the output the economy can produce. Migrants also bring skills that local workers may lack. Education funding and migration are complementary: training builds the domestic pipeline over several years, while migration fills immediate gaps. Funding can also target under-represented groups, such as young people and people returning after long absences, which widens the pool of skilled workers. Migration policy can be adjusted quickly, which makes it useful when a specific shortage is urgent, although it must be balanced against housing and infrastructure pressures. Both policies therefore improve workforce size and skills, although the benefits of training take longer to appear than those of migration.",
                         "band": 3
                       },
                       {
@@ -30157,7 +30171,8 @@
                       "Indigenous knowledge",
                       "cultural burning",
                       "partnerships",
-                      "Aboriginal and Torres Strait Islander Peoples"
+                      "Aboriginal and Torres Strait Islander Peoples",
+                      "water management Practices"
                     ],
                     "markingCriteria": "4 marks: Describes accurately the role of Aboriginal and Torres Strait Islander land and water management practices in environmental policy, including caring for Country, with examples of how they inform policy and outcomes\n3 marks: Describes the role of these practices with accurate detail and one example\n2 marks: Identifies land and water management practices with some accuracy\n1 mark: Makes a general statement about Indigenous environmental knowledge",
                     "sampleAnswers": [
@@ -30202,7 +30217,8 @@
                       "cultural burning",
                       "environmental policy",
                       "Indigenous knowledge",
-                      "Aboriginal and Torres Strait Islander Peoples"
+                      "Aboriginal and Torres Strait Islander Peoples",
+                      "water management Practices"
                     ],
                     "linkedOutcomes": [
                       "ECO-12-01",
@@ -30909,7 +30925,8 @@
                       "greenhouse gas emissions",
                       "Paris Agreement",
                       "net zero",
-                      "domestic policy"
+                      "domestic policy",
+                      "domestic government policy"
                     ],
                     "markingCriteria": "6 marks: Explains clearly the role of Australia's international agreements and national emissions targets, including the Paris Agreement and the 2030 and net zero targets, and the extent to which they shape domestic policy, with precise examples\n5 marks: Explains the role of agreements and targets with accurate detail and an example of influence on policy\n4 marks: Explains one agreement or target with accurate detail\n3 marks: Describes international agreements and targets with some accuracy\n2 marks: Identifies an agreement or target\n1 mark: Makes a general statement about climate policy",
                     "sampleAnswers": [
@@ -30918,7 +30935,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer explains the Paris Agreement, the 2030 and net zero targets, and how they shape domestic policy, with precise examples and a clear account of the limits to their direct influence.",
-                        "answer": "Australia's international agreements and national targets shape its greenhouse gas emissions policy in several ways. Under the Paris Agreement, Australia commits to emissions reductions that it reports to the international community, and it sets a national target of 43 per cent below 2005 levels by 2030, which is legislated in the Climate Change Act 2022. The Act also sets a goal of net zero emissions by 2050. These targets influence domestic policy because the government must design programs that can achieve them, and it must report progress. For electricity generators, the targets shape the Safeguard Mechanism, which sets declining emissions baselines for large facilities, so that emissions reductions become a compliance requirement. The commitments also influence the design of the Emissions Reduction Fund, which pays for projects that reduce emissions. However, the influence of international agreements on domestic policy is indirect. The Paris Agreement does not impose penalties on a country that misses its target, so domestic policy depends on the government's choice to legislate, fund and enforce the measures that reach the target. The government also reports progress internationally, which creates pressure to keep domestic policy consistent with the commitments. The agreements therefore set the direction of policy, while domestic law determines what firms must actually do.",
+                        "answer": "Australia's international agreements and national targets shape its greenhouse gas emissions policy in several ways. Under the Paris Agreement, Australia commits to emissions reductions that it reports to the international community, and it sets a national target of 43 per cent below 2005 levels by 2030, which is legislated in the Climate Change Act 2022. The Act also sets a goal of net zero emissions by 2050. These targets influence domestic government policy because the government must design programs that can achieve them, and it must report progress. For electricity generators, the targets shape the Safeguard Mechanism, which sets declining emissions baselines for large facilities, so that emissions reductions become a compliance requirement. The commitments also influence the design of the Emissions Reduction Fund, which pays for projects that reduce emissions. However, the influence of international agreements on domestic policy is indirect. The Paris Agreement does not impose penalties on a country that misses its target, so domestic policy depends on the government's choice to legislate, fund and enforce the measures that reach the target. The government also reports progress internationally, which creates pressure to keep domestic policy consistent with the commitments. The agreements therefore set the direction of policy, while domestic law determines what firms must actually do.",
                         "band": 3
                       },
                       {
@@ -31025,7 +31042,8 @@
                       "emissions trends",
                       "Safeguard Mechanism",
                       "renewable energy",
-                      "progress"
+                      "progress",
+                      "Australia’s policies"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained, criteria-based assessment of the effectiveness of Australia's policies in achieving greenhouse gas emission targets, using data on emissions trends, weighing the contribution of each policy and reaching a reasoned judgement on progress\n6-7 marks: Assesses the effectiveness of at least one policy with evidence and suggests a conclusion on progress towards the target\n4-5 marks: Describes emissions policies and targets with some relevant detail and a limited assessment\n2-3 marks: Identifies a policy or target with limited detail\n1 mark: Makes a basic or general statement about emissions policy",
                     "sampleAnswers": [
@@ -31034,7 +31052,7 @@
                         "source": "AI",
                         "mark": 8,
                         "feedback": "Full marks: the answer assesses the contribution of each policy with evidence on emissions trends, weighs their strengths and gaps, and reaches a reasoned judgement on progress towards the 2030 target.",
-                        "answer": "The effectiveness of policies in achieving Australia's greenhouse gas emission targets, including the 2030 target of 43 per cent below 2005 levels, depends on the policy and the sector. Emissions trends show that the electricity sector has made the most progress, supported by renewable energy policies that have reduced the emissions intensity of electricity generation. The Safeguard Mechanism has also been effective for large industrial facilities, because it sets declining baselines that the facilities must meet or manage through their own reductions or through purchased credits. The Emissions Reduction Fund has a more limited role. It pays for projects that abate emissions and has funded many of them, but it does not set a limit on total emissions, so its contribution depends on how many projects are funded and whether they would have occurred anyway. This means its contribution is harder to verify than that of a binding limit. Progress in sectors that are not covered by a binding limit, or that depend on voluntary action, has been slower and less certain. Progress also depends on factors outside policy, such as the cost of renewable technology and the rate at which households and businesses adopt new equipment, so the reduction cannot be attributed wholly to government programs. The data need to be read with care: a fall in emissions in one sector may reflect lower economic activity rather than a policy effect, so a sound assessment separates the two. Taken as a whole, the evidence suggests that binding requirements should be extended before the government relies on voluntary and credit-based measures to close the remaining gap. The overall judgement is that the policies are effective where they create binding requirements, but that the 2030 target depends on extending binding requirements to more of the economy, and on maintaining the investment needed to keep the current pace of change.",
+                        "answer": "The effectiveness of Australia’s policies in achieving Australia's greenhouse gas emission targets, including the 2030 target of 43 per cent below 2005 levels, depends on the policy and the sector. Emissions trends show that the electricity sector has made the most progress, supported by renewable energy policies that have reduced the emissions intensity of electricity generation. The Safeguard Mechanism has also been effective for large industrial facilities, because it sets declining baselines that the facilities must meet or manage through their own reductions or through purchased credits. The Emissions Reduction Fund has a more limited role. It pays for projects that abate emissions and has funded many of them, but it does not set a limit on total emissions, so its contribution depends on how many projects are funded and whether they would have occurred anyway. This means its contribution is harder to verify than that of a binding limit. Progress in sectors that are not covered by a binding limit, or that depend on voluntary action, has been slower and less certain. Progress also depends on factors outside policy, such as the cost of renewable technology and the rate at which households and businesses adopt new equipment, so the reduction cannot be attributed wholly to government programs. The data need to be read with care: a fall in emissions in one sector may reflect lower economic activity rather than a policy effect, so a sound assessment separates the two. Taken as a whole, the evidence suggests that binding requirements should be extended before the government relies on voluntary and credit-based measures to close the remaining gap. The overall judgement is that the policies are effective where they create binding requirements, but that the 2030 target depends on extending binding requirements to more of the economy, and on maintaining the investment needed to keep the current pace of change.",
                         "band": 5
                       },
                       {
@@ -31442,7 +31460,9 @@
                       "macroeconomic policy",
                       "microeconomic policy",
                       "short-term objectives",
-                      "longer-term objectives"
+                      "longer-term objectives",
+                      "coordinated mix",
+                      "longer-term economic objectives"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained discussion of the need for a coordinated policy mix to achieve short-term and longer-term objectives and to respond to shocks, weighing the roles of macroeconomic and microeconomic policy and reaching a reasoned view\n6-7 marks: Discusses the need for coordination with accurate examples of how the two types of policy complement one another\n4-5 marks: Discusses one type of policy and its need for coordination with accurate detail\n2-3 marks: Describes macroeconomic and microeconomic policies with limited discussion of why coordination is needed\n1 mark: Makes a brief statement about economic policy that is only loosely relevant to the question",
                     "sampleAnswers": [
@@ -31451,7 +31471,7 @@
                         "source": "AI",
                         "mark": 8,
                         "feedback": "Full marks: the answer sets out the short-term and long-term objectives, explains how macroeconomic and microeconomic policies complement one another in response to the shock, and reaches a reasoned view on the need for coordination.",
-                        "answer": "A coordinated policy mix of macroeconomic and microeconomic policy is needed because the government faces short-term objectives and longer-term objectives that different policies address. In the short term, the slowdown in demand calls for macroeconomic policy. Monetary policy can lower the cash rate to support spending, while fiscal policy can target spending where demand is weakest. However, the rise in fuel prices adds to inflation, so demand policy must be calibrated to keep inflation within the 2 to 3 per cent target over time, and a policy that stimulates demand too strongly can create inflation. Microeconomic policy addresses the longer-term problem. Reforms that improve productivity, such as investment in skills, infrastructure and competition, raise the economy's capacity to produce, which allows demand to grow without pushing up prices. These reforms take several years to take effect, so they cannot solve the short-term slowdown on their own. An economic shock to fuel prices also affects the cost structure of firms and households, and some microeconomic measures, such as improving fuel supply chains or helping firms adjust, can reduce the length of the shock's effects. The need for coordination is clear: macroeconomic policy manages the short-term demand problem and the inflation risk, while microeconomic policy raises capacity over time. Timing is also important. A stimulus that arrives after the economy has recovered can add to inflation, so the government needs to review its demand measures as the shock evolves. Coordination also requires institutions that work together, such as a budget process that does not undo the central bank's decisions, so that policies do not pull in opposite directions. The government's credibility matters as well, because firms and households set prices and wages on the basis of their expectations about inflation. Used together, the two types of policy achieve both objectives more effectively than either would alone.",
+                        "answer": "A coordinated mix of macroeconomic and microeconomic policy is needed because the government faces short-term objectives and longer-term economic objectives that different policies address. In the short term, the slowdown in demand calls for macroeconomic policy. Monetary policy can lower the cash rate to support spending, while fiscal policy can target spending where demand is weakest. However, the rise in fuel prices adds to inflation, so demand policy must be calibrated to keep inflation within the 2 to 3 per cent target over time, and a policy that stimulates demand too strongly can create inflation. Microeconomic policy addresses the longer-term problem. Reforms that improve productivity, such as investment in skills, infrastructure and competition, raise the economy's capacity to produce, which allows demand to grow without pushing up prices. These reforms take several years to take effect, so they cannot solve the short-term slowdown on their own. An economic shock to fuel prices also affects the cost structure of firms and households, and some microeconomic measures, such as improving fuel supply chains or helping firms adjust, can reduce the length of the shock's effects. The need for coordination is clear: macroeconomic policy manages the short-term demand problem and the inflation risk, while microeconomic policy raises capacity over time. Timing is also important. A stimulus that arrives after the economy has recovered can add to inflation, so the government needs to review its demand measures as the shock evolves. Coordination also requires institutions that work together, such as a budget process that does not undo the central bank's decisions, so that policies do not pull in opposite directions. The government's credibility matters as well, because firms and households set prices and wages on the basis of their expectations about inflation. Used together, the two types of policy achieve both objectives more effectively than either would alone.",
                         "band": 5
                       },
                       {
@@ -31487,7 +31507,8 @@
                       "economic shock",
                       "monetary policy",
                       "fiscal policy",
-                      "exchange rate"
+                      "exchange rate",
+                      "coordinated mix"
                     ],
                     "linkedOutcomes": [
                       "ECO-12-07",
@@ -31507,7 +31528,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer matches each policy to the part of the shock it addresses, shows the trade-off that makes a single policy insufficient, and reaches a supported conclusion.",
-                        "answer": "A coordinated policy mix is needed because the economic shock affects several objectives at once, and no single policy can address them all. The fall in export income reduces demand in the export regions, so unemployment rises. Macroeconomic policy, such as monetary policy, can respond to weaker demand by lowering the cash rate, which supports spending and jobs. However, the depreciation of the exchange rate raises the price of imports, so inflation may rise even as demand weakens. Lowering the cash rate further could add to inflation, so monetary policy alone involves a trade-off between employment and price stability. Fiscal policy can address demand more directly, by targeting spending on regions where jobs have been lost, avoiding a broad stimulus that adds to inflation. Microeconomic policy is also needed, because it addresses the structural part of the problem. Reforms that help workers move into new industries and improve firm productivity reduce the structural unemployment that cyclical policy cannot fix. The policy mix should also be sequenced. A fiscal stimulus introduced before the inflation pressure has eased may compound the problem, whereas targeted microeconomic reform can begin at once without adding to demand. Each policy addresses a different part of the shock, so using them together is more effective than any one policy alone.",
+                        "answer": "A coordinated mix of policies is needed because the economic shock affects several objectives at once, and no single policy can address them all. The fall in export income reduces demand in the export regions, so unemployment rises. Macroeconomic policy, such as monetary policy, can respond to weaker demand by lowering the cash rate, which supports spending and jobs. However, the depreciation of the exchange rate raises the price of imports, so inflation may rise even as demand weakens. Lowering the cash rate further could add to inflation, so monetary policy alone involves a trade-off between employment and price stability. Fiscal policy can address demand more directly, by targeting spending on regions where jobs have been lost, avoiding a broad stimulus that adds to inflation. Microeconomic policy is also needed, because it addresses the structural part of the problem. Reforms that help workers move into new industries and improve firm productivity reduce the structural unemployment that cyclical policy cannot fix. The policy mix should also be sequenced. A fiscal stimulus introduced before the inflation pressure has eased may compound the problem, whereas targeted microeconomic reform can begin at once without adding to demand. Each policy addresses a different part of the shock, so using them together is more effective than any one policy alone.",
                         "band": 5
                       },
                       {
@@ -33162,7 +33183,8 @@
                       "economic growth",
                       "low-income countries",
                       "market access",
-                      "trade liberalisation"
+                      "trade liberalisation",
+                      "trade protection"
                     ],
                     "markingCriteria": "5 marks: Demonstrates a comprehensive understanding of the effects of a reduction in global trade protection on the global distribution of income\n4 marks: Demonstrates a sound understanding of the effects of a reduction in global trade protection on the global distribution of income\n3 marks: Demonstrates some understanding of the effect(s) of a reduction in global trade protection on the global distribution of income\n2 marks: Describes some aspects of the effect of global trade protection on global income\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -33404,7 +33426,8 @@
                       "consumer spending",
                       "domestic producer revenue",
                       "foreign producer revenue",
-                      "import-competing market"
+                      "import-competing market",
+                      "import-competing domestic markets"
                     ],
                     "markingCriteria": "6 marks: Interprets accurately the effects of a tariff on an import-competing market, showing the change in the domestic price, the quantity of imports, government revenue, consumer spending, domestic producer revenue and foreign producer revenue, with a clear conclusion\n5 marks: Interprets the effects on at least five of these variables with accurate reasoning\n4 marks: Interprets the effects on at least three variables with accurate reasoning\n3 marks: Describes the effects of a tariff with some accuracy\n2 marks: Identifies one effect of a tariff\n1 mark: Makes a general statement about tariffs",
                     "sampleAnswers": [
@@ -33413,7 +33436,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer shows the domestic price rise, the fall in imports, government revenue, consumer spending, domestic producer revenue and foreign producer revenue, and concludes that consumers and foreign producers lose while domestic producers and the government gain.",
-                        "answer": "The tariff raises the domestic price from the world price of $20 to $30, because importers must pay the $10 tariff on each unit. At $30, domestic quantity demanded falls from 80 thousand to 70 thousand units, and domestic producers supply 20 thousand units, up from 10 thousand. Imports therefore fall from 70 thousand units to 50 thousand units. Government revenue is the tariff multiplied by imports, which is $10 x 50 thousand, or $500 000. Total consumer spending rises from $1.6 million to $2.1 million, because consumers pay a higher price for fewer units. Domestic producer revenue rises from $200 000 to $600 000, since they sell more units at a higher price. Foreign producer revenue falls from $1.4 million to $1.0 million, because they sell 20 thousand fewer units at the same world price. The tariff also creates a deadweight loss in this import-competing market. Consumers lose more than the gain to producers and government, because some consumption is lost when the price rises and some domestic output costs more than imports would. The size of the tariff matters: a larger tariff would raise the price further and reduce imports more. The conclusion is that the tariff transfers income from consumers and foreign producers to domestic producers and the government, and reduces imports.",
+                        "answer": "In import-competing domestic markets, the tariff raises the domestic price from the world price of $20 to $30, because importers must pay the $10 tariff on each unit. At $30, domestic quantity demanded falls from 80 thousand to 70 thousand units, and domestic producers supply 20 thousand units, up from 10 thousand. Imports therefore fall from 70 thousand units to 50 thousand units. Government revenue is the tariff multiplied by imports, which is $10 x 50 thousand, or $500 000. Total consumer spending rises from $1.6 million to $2.1 million, because consumers pay a higher price for fewer units. Domestic producer revenue rises from $200 000 to $600 000, since they sell more units at a higher price. Foreign producer revenue falls from $1.4 million to $1.0 million, because they sell 20 thousand fewer units at the same world price. The tariff also creates a deadweight loss in this import-competing market. Consumers lose more than the gain to producers and government, because some consumption is lost when the price rises and some domestic output costs more than imports would. The size of the tariff matters: a larger tariff would raise the price further and reduce imports more. The conclusion is that the tariff transfers income from consumers and foreign producers to domestic producers and the government, and reduces imports.",
                         "band": 4
                       },
                       {
@@ -33519,7 +33542,8 @@
                       "consumer spending",
                       "domestic producer revenue",
                       "foreign producer revenue",
-                      "import-competing market"
+                      "import-competing market",
+                      "import-competing domestic markets"
                     ],
                     "markingCriteria": "6 marks: Interprets accurately the effects of a quota on an import-competing market, showing the change in the domestic price, the quantity of imports, total consumer spending, domestic producer revenue and foreign producer revenue, with a clear conclusion\n5 marks: Interprets the effects on at least four of these variables with accurate reasoning\n4 marks: Interprets the effects on at least three variables with accurate reasoning\n3 marks: Describes the effects of a quota with some accuracy\n2 marks: Identifies one effect of a quota\n1 mark: Makes a general statement about quotas",
                     "sampleAnswers": [
@@ -33528,7 +33552,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer interprets the domestic price, imports, consumer spending, domestic producer revenue and foreign producer revenue with figures, and identifies who receives the quota rent.",
-                        "answer": "The size of the quota limits imports to 30 thousand units, so the domestic price must rise until domestic demand and domestic supply together equal 30 thousand more than domestic supply alone. Solving 100 - P = (P - 10) + 30 gives P = $40, so the domestic price rises from the world price of $20 to $40. At $40, domestic quantity demanded is 60 thousand units and domestic producers supply 30 thousand units, so imports are 30 thousand units, down from 70 thousand units. Total consumer spending rises from $1.6 million to $2.4 million. Domestic producer revenue rises from $200 000 to $1.2 million, since they sell 30 thousand units at $40 rather than 10 thousand at $20. Foreign producer revenue falls from $1.4 million to $600 000, because foreign producers sell 30 thousand units at the world price of $20. In this import-competing market, the quota gives the government no revenue, because the gap between domestic and world prices is a quota rent that goes to whoever holds the import licences. Because the quota fixes imports, a change in demand would move the domestic price rather than the volume imported. The quota therefore gives large gains to domestic producers and to licence holders, and it costs consumers and foreign producers.",
+                        "answer": "The size of the quota limits imports to 30 thousand units, so the domestic price must rise until domestic demand and domestic supply together equal 30 thousand more than domestic supply alone. Solving 100 - P = (P - 10) + 30 gives P = $40, so the domestic price rises from the world price of $20 to $40. At $40, domestic quantity demanded is 60 thousand units and domestic producers supply 30 thousand units, so imports are 30 thousand units, down from 70 thousand units. Total consumer spending rises from $1.6 million to $2.4 million. Domestic producer revenue rises from $200 000 to $1.2 million, since they sell 30 thousand units at $40 rather than 10 thousand at $20. Foreign producer revenue falls from $1.4 million to $600 000, because foreign producers sell 30 thousand units at the world price of $20. In import-competing domestic markets, the quota gives the government no revenue, because the gap between domestic and world prices is a quota rent that goes to whoever holds the import licences. Because the quota fixes imports, a change in demand would move the domestic price rather than the volume imported. The quota therefore gives large gains to domestic producers and to licence holders, and it costs consumers and foreign producers.",
                         "band": 4
                       },
                       {
@@ -33693,7 +33717,8 @@
                       "domestic producer revenue",
                       "foreign producer revenue",
                       "consumer spending",
-                      "import-competing market"
+                      "import-competing market",
+                      "import-competing domestic markets"
                     ],
                     "markingCriteria": "6 marks: Interprets accurately the effects of a production subsidy on an import-competing market, showing the change in the domestic price and quantity, consumer spending, domestic producer revenue, the cost to government and foreign producer revenue, with a clear conclusion\n5 marks: Interprets the effects on at least four of these variables with accurate reasoning\n4 marks: Interprets the effects on at least three variables with accurate reasoning\n3 marks: Describes the effects of a production subsidy with some accuracy\n2 marks: Identifies one effect of a subsidy\n1 mark: Makes a general statement about subsidies",
                     "sampleAnswers": [
@@ -33702,7 +33727,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer shows the unchanged domestic price, the rise in domestic output, the fall in imports, the cost to government and the change in foreign producer revenue, with figures and a clear conclusion.",
-                        "answer": "In this import-competing market, the subsidy does not change the domestic price, because the economy can buy any quantity at the $20 world price. Consumers therefore buy 80 thousand units, and total consumer spending remains $1.6 million. Production subsidies shift domestic supply to the right: at $20, domestic producers now supply 15 thousand units instead of 10 thousand, so domestic producer revenue from the market rises from $200 000 to $300 000. Imports fall from 70 thousand units to 65 thousand units, because the extra domestic supply replaces some imports. The cost to government is the subsidy multiplied by the output it supports, which is $5 x 15 000 = $75 000. Foreign producers lose sales, and foreign producer revenue falls from $1.4 million to $1.3 million. The subsidy also encourages production in an industry where the economy lacks a comparative advantage, so resources used for the extra output could earn more elsewhere. Compared with a tariff, the subsidy leaves the domestic price unchanged, so consumers do not face higher prices, but taxpayers bear the cost. The conclusion is that the subsidy protects domestic producers at a cost to taxpayers, leaves consumer spending unchanged and reduces imports by 5 thousand units.",
+                        "answer": "In import-competing domestic markets, the subsidy does not change the domestic price, because the economy can buy any quantity at the $20 world price. Consumers therefore buy 80 thousand units, and total consumer spending remains $1.6 million. Production subsidies shift domestic supply to the right: at $20, domestic producers now supply 15 thousand units instead of 10 thousand, so domestic producer revenue from the market rises from $200 000 to $300 000. Imports fall from 70 thousand units to 65 thousand units, because the extra domestic supply replaces some imports. The cost to government is the subsidy multiplied by the output it supports, which is $5 x 15 000 = $75 000. Foreign producers lose sales, and foreign producer revenue falls from $1.4 million to $1.3 million. The subsidy also encourages production in an industry where the economy lacks a comparative advantage, so resources used for the extra output could earn more elsewhere. Compared with a tariff, the subsidy leaves the domestic price unchanged, so consumers do not face higher prices, but taxpayers bear the cost. The conclusion is that the subsidy protects domestic producers at a cost to taxpayers, leaves consumer spending unchanged and reduces imports by 5 thousand units.",
                         "band": 4
                       },
                       {
@@ -33979,7 +34004,8 @@
                       "world price",
                       "equilibrium price",
                       "exporters",
-                      "importers"
+                      "importers",
+                      "supply graphs"
                     ],
                     "markingCriteria": "6 marks: Interprets correctly a demand and supply graph of the world market for an export subsidy, showing the shift of the exporting country's supply, the lower world price and the effect on the importing country and exporters, with clear labelling\n5 marks: Interprets the graph with accurate labelling and at least three effects\n4 marks: Interprets the graph with accurate shifts and one effect\n3 marks: Describes an export subsidy on the world market with some accuracy\n2 marks: Identifies an effect of an export subsidy\n1 mark: Makes a general statement about export subsidies",
                     "sampleAnswers": [
@@ -33988,7 +34014,7 @@
                         "source": "AI",
                         "mark": 6,
                         "feedback": "Full marks: the answer shows the rightward shift of the exporter's supply, the lower world price and the gain to importers, and it identifies the losses to other exporters and the cost to the subsidising government.",
-                        "answer": "Export subsidies shift the exporting country's supply curve to the right, because exporters receive the subsidy on each tonne sold overseas and are willing to supply more at each price. On the world market, the world supply curve shifts right by the extra quantity supplied, so the market moves along the world demand curve to a new equilibrium with a lower world price and a larger quantity traded. Starting from the equilibrium price, the world price falls, so importers gain: they buy more wheat at a lower price, which increases their consumer surplus. Exporters in other countries lose, because the lower world price reduces their revenue and they sell less. The subsidising country's farmers gain, because they receive the world price plus the subsidy on each tonne, while the government bears a cost equal to the subsidy multiplied by the quantity exported. The size of the effect depends on the exporter's share of world trade: a large exporter can lower the world price noticeably, while a small exporter has little effect and mainly pays the subsidy itself. The graph therefore shows a transfer from the subsidising government and other exporters to importers and subsidised farmers, with a loss to the world as a whole, because the subsidy encourages production that would not occur at the undistorted price.",
+                        "answer": "Export subsidies shift the exporting country's supply curve to the right, because exporters receive the subsidy on each tonne sold overseas and are willing to supply more at each price. On the world market, the world supply curve shifts right by the extra quantity supplied, so the market moves along the world demand curve to a new equilibrium with a lower world price and a larger quantity traded. Starting from the equilibrium price, the world price falls, so importers gain: they buy more wheat at a lower price, which increases their consumer surplus. Exporters in other countries lose, because the lower world price reduces their revenue and they sell less. The subsidising country's farmers gain, because they receive the world price plus the subsidy on each tonne, while the government bears a cost equal to the subsidy multiplied by the quantity exported. The size of the effect depends on the exporter's share of world trade: a large exporter can lower the world price noticeably, while a small exporter has little effect and mainly pays the subsidy itself. The demand and supply graphs therefore show a transfer from the subsidising government and other exporters to importers and subsidised farmers, with a loss to the world as a whole, because the subsidy encourages production that would not occur at the undistorted price.",
                         "band": 4
                       },
                       {
@@ -34364,7 +34390,8 @@
                       "AANZFTA",
                       "free trade agreements",
                       "market access",
-                      "service suppliers"
+                      "service suppliers",
+                      "multilateral trade"
                     ],
                     "markingCriteria": "3 marks: Describes an implication of Australia’s participation in ONE multilateral trade agreement\n2 marks: Outlines an implication of participation in a multilateral trade agreement\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -34427,7 +34454,8 @@
                       "effectiveness",
                       "multilateral agreements",
                       "dispute settlement",
-                      "consensus"
+                      "consensus",
+                      "multilateral free trade agreements"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained, criteria-based assessment of the role and effectiveness of the WTO in facilitating multilateral agreements and resolving disputes, weighing its achievements against the difficulties of reaching consensus and enforcing rulings, and reaching a reasoned judgement\n6-7 marks: Assesses the WTO's role in one area with accurate evidence and suggests a conclusion\n4-5 marks: Describes the WTO and its functions in both areas with some relevant detail\n2-3 marks: Identifies a WTO function with limited detail\n1 mark: Makes a basic or general statement about the WTO",
                     "sampleAnswers": [
@@ -34436,7 +34464,7 @@
                         "source": "AI",
                         "mark": 8,
                         "feedback": "Full marks: the answer assesses the WTO's role in both negotiation and dispute resolution, weighs its achievements against the difficulty of reaching consensus and enforcing rulings, and reaches a reasoned judgement.",
-                        "answer": "The WTO, which began operating in 1995 and replaced the General Agreement on Tariffs and Trade, has a role in facilitating multilateral agreements and in resolving disputes, and its effectiveness differs between the two. In negotiation, the WTO has produced important agreements, including the Trade Facilitation Agreement, which entered into force in 2017 and simplifies customs procedures. However, its broader negotiations, such as the Doha Round launched in 2001, have made slow progress because decisions are made by consensus and many members have conflicting interests. Consensus gives every member a voice, but it allows a small number of members to block agreement. In trade disputes, the WTO's dispute settlement process has a structured sequence of consultations, panels and appeals, and it has resolved many disputes, which gives members a legal forum rather than unilateral retaliation. However, since December 2019 the Appellate Body has been unable to hear appeals because appointments to it have been blocked, so a panel ruling can be appealed into a void. This weakens the enforcement of rulings. The WTO's rules provide a common framework that reduces the risk of trade wars, because members can point to agreed principles when they challenge a measure. This is a significant achievement even where negotiations stall. The organisation also monitors trade policies and publishes trade data, which adds transparency for all members, including small economies with few resources to analyse other countries' policies. Its influence in negotiation depends on the willingness of major members to compromise, so its record reflects the interests of its largest economies as much as its rules. The judgement is that the WTO remains effective as a forum for rules and dispute resolution, but its ability to produce new multilateral agreements and to enforce rulings is limited, so members increasingly turn to regional and bilateral agreements.",
+                        "answer": "The WTO, which began operating in 1995 and replaced the General Agreement on Tariffs and Trade, has a role in facilitating multilateral free trade agreements and in resolving disputes, and its effectiveness differs between the two. In negotiation, the WTO has produced important agreements, including the Trade Facilitation Agreement, which entered into force in 2017 and simplifies customs procedures. However, its broader negotiations, such as the Doha Round launched in 2001, have made slow progress because decisions are made by consensus and many members have conflicting interests. Consensus gives every member a voice, but it allows a small number of members to block agreement. In trade disputes, the WTO's dispute settlement process has a structured sequence of consultations, panels and appeals, and it has resolved many disputes, which gives members a legal forum rather than unilateral retaliation. However, since December 2019 the Appellate Body has been unable to hear appeals because appointments to it have been blocked, so a panel ruling can be appealed into a void. This weakens the enforcement of rulings. The WTO's rules provide a common framework that reduces the risk of trade wars, because members can point to agreed principles when they challenge a measure. This is a significant achievement even where negotiations stall. The organisation also monitors trade policies and publishes trade data, which adds transparency for all members, including small economies with few resources to analyse other countries' policies. Its influence in negotiation depends on the willingness of major members to compromise, so its record reflects the interests of its largest economies as much as its rules. The judgement is that the WTO remains effective as a forum for rules and dispute resolution, but its ability to produce new multilateral agreements and to enforce rulings is limited, so members increasingly turn to regional and bilateral agreements.",
                         "band": 5
                       },
                       {
@@ -34538,7 +34566,8 @@
                       "global economy",
                       "trade liberalisation",
                       "dispute settlement",
-                      "trade barriers"
+                      "trade barriers",
+                      "World Trade Organization"
                     ],
                     "markingCriteria": "2 marks: Sketches in general terms TWO roles of the World Trade Organization\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -35005,7 +35034,8 @@
                       "costs and benefits",
                       "technology transfer",
                       "profit repatriation",
-                      "market power"
+                      "market power",
+                      "global economy"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained discussion of the costs and benefits of foreign direct investment and transnational corporations to the global economy, weighing capital, technology and employment benefits against profit repatriation, market power and environmental and labour concerns, and reaching a reasoned view\n6-7 marks: Discusses at least two benefits and two costs of FDI and transnational corporations with accurate examples\n4-5 marks: Discusses costs or benefits with accurate detail and some reference to the other\n2-3 marks: Describes FDI and transnational corporations and identifies a benefit or cost, with limited discussion of its effect on the global economy\n1 mark: Minimal relevant response",
                     "sampleAnswers": [
@@ -35120,7 +35150,8 @@
                       "access to capital",
                       "volatility",
                       "financial crisis contagion",
-                      "costs and benefits"
+                      "costs and benefits",
+                      "global economy"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained discussion of the costs and benefits of international portfolio investment, weighing liquidity and access to capital against volatility and contagion, and reaching a reasoned view on how the risks should be managed\n6-7 marks: Discusses at least two benefits and two costs of portfolio investment with accurate examples and explains their effect on the global economy\n4-5 marks: Discusses benefits or costs with accurate detail and some reference to the other\n2-3 marks: Describes portfolio investment and identifies one benefit or cost, with limited discussion of its effect on the global economy\n1 mark: Minimal relevant response",
                     "sampleAnswers": [
@@ -35452,7 +35483,8 @@
                       "floating exchange rate",
                       "foreign exchange market",
                       "equilibrium exchange rate",
-                      "shifts"
+                      "shifts",
+                      "supply graphs"
                     ],
                     "markingCriteria": "6 marks: Constructs and interprets a correctly labelled demand and supply graph of the foreign exchange market, showing how the equilibrium exchange rate is determined and how shifts in demand or supply change it, with a clear conclusion\n5 marks: Constructs and interprets the graph with accurate labelling and the effect of at least one shift\n4 marks: Constructs the graph with accurate labelling and interprets the equilibrium\n3 marks: Describes the determination of the exchange rate with some accuracy\n2 marks: Identifies demand and supply for currency\n1 mark: Makes a general statement about currency values",
                     "sampleAnswers": [
@@ -35460,7 +35492,7 @@
                         "id": "sa-ec-116-1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The value of a currency under a floating exchange rate is set where demand and supply in the foreign exchange market are equal. On the graph, the vertical axis shows the exchange rate, expressed as US dollars per Australian dollar, and the horizontal axis shows the quantity of Australian dollars traded. The demand curve for Australian dollars slopes downwards, because at a lower exchange rate Australian goods and assets are cheaper for foreign buyers, so the quantity demanded rises. The supply curve slopes upwards, because a higher exchange rate makes foreign goods cheaper for Australians, so more dollars are supplied. The equilibrium exchange rate is where the two curves intersect. If demand for the dollar rises, for example because higher interest rates attract foreign investment, the demand curve shifts to the right, the equilibrium rate rises and the dollar appreciates. If supply rises, for example because Australians buy more imports, the supply curve shifts to the right, the equilibrium rate falls and the dollar depreciates. A change in the exchange rate itself causes a movement along the curves, whereas a change in other factors causes a shift. The graph therefore shows that the value of a currency is set by market forces and changes when demand or supply shifts.",
+                        "answer": "The value of a currency under a floating exchange rate is set where demand and supply in the foreign exchange market are equal. On the demand and supply graphs, the vertical axis shows the exchange rate, expressed as US dollars per Australian dollar, and the horizontal axis shows the quantity of Australian dollars traded. The demand curve for Australian dollars slopes downwards, because at a lower exchange rate Australian goods and assets are cheaper for foreign buyers, so the quantity demanded rises. The supply curve slopes upwards, because a higher exchange rate makes foreign goods cheaper for Australians, so more dollars are supplied. The equilibrium exchange rate is where the two curves intersect. If demand for the dollar rises, for example because higher interest rates attract foreign investment, the demand curve shifts to the right, the equilibrium rate rises and the dollar appreciates. If supply rises, for example because Australians buy more imports, the supply curve shifts to the right, the equilibrium rate falls and the dollar depreciates. A change in the exchange rate itself causes a movement along the curves, whereas a change in other factors causes a shift. The graph therefore shows that the value of a currency is set by market forces and changes when demand or supply shifts.",
                         "feedback": "Full marks: the graph is labelled with the exchange rate and quantity, the slopes and equilibrium are explained, and both shifts are interpreted for appreciation and depreciation.",
                         "band": 4
                       },
@@ -36211,7 +36243,8 @@
                       "appreciation",
                       "depreciation",
                       "exporters",
-                      "importers"
+                      "importers",
+                      "Australian economy"
                     ],
                     "markingCriteria": "8 marks: Makes a sustained analysis of the effects of exchange rate movements on households, businesses, the government and the Australian economy, distinguishing the effects of appreciation and depreciation and weighing the gains and losses for each group, with a reasoned conclusion\n5-7 marks: Analyses the effects on at least three of these groups with accurate examples\n3-4 marks: Describes effects of exchange rate movements with some accuracy\n1-2 marks: Makes a basic or general statement about the exchange rate",
                     "sampleAnswers": [
@@ -36219,7 +36252,7 @@
                         "id": "sa-ec-119-1",
                         "source": "AI",
                         "mark": 8,
-                        "answer": "Exchange rate movements affect the economy through their effects on prices and competitiveness, and the effects differ between depreciation and appreciation. A depreciation makes Australian exports cheaper for foreign buyers and raises the Australian-dollar price of imports, which helps exporters and firms that compete with imports, such as local manufacturers and tourism businesses that attract overseas visitors. For households, depreciation raises the cost of imported goods, fuel and overseas travel, which reduces real incomes for those who buy such goods, and it can add to inflation through higher import prices. The effect is felt most by low-income households, which spend a larger share of their income on fuel and essentials, so the distribution of the cost matters as well as its size. For the government, depreciation can increase export income and tax revenue from profitable exporters, but higher import costs and the cost of servicing foreign currency debt can increase spending. Appreciation has the opposite effects. Imports become cheaper, which helps households and importers and can ease inflationary pressure, but exporters and import-competing firms face greater competition and lower returns when measured in Australian dollars. The government can gain from cheaper imports while losing export revenue. Government finances are also affected by the mix of exports, since a depreciation helps most when exports are diverse and are priced in foreign currency. The economy-wide effect depends on the balance of these changes and on the stage of the business cycle. A depreciation during a slowdown may support activity more than one during a boom. During a slowdown, firms that gain from a cheaper currency can expand without competing for scarce workers, and the higher cost of imports weighs less on households that are already cutting discretionary spending. The net effect is therefore rarely uniform, and the analysis must consider who gains and who loses.",
+                        "answer": "Exchange rate movements affect the economy through their effects on prices and competitiveness, and the effects differ between depreciation and appreciation. A depreciation makes Australian exports cheaper for foreign buyers and raises the Australian-dollar price of imports, which helps exporters and firms that compete with imports, such as local manufacturers and tourism businesses that attract overseas visitors. For households, depreciation raises the cost of imported goods, fuel and overseas travel, which reduces real incomes for those who buy such goods, and it can add to inflation through higher import prices. The effect is felt most by low-income households, which spend a larger share of their income on fuel and essentials, so the distribution of the cost matters as well as its size. For the government, depreciation can increase export income and tax revenue from profitable exporters, but higher import costs and the cost of servicing foreign currency debt can increase spending. Appreciation has the opposite effects. Imports become cheaper, which helps households and importers and can ease inflationary pressure, but exporters and import-competing firms face greater competition and lower returns when measured in Australian dollars. The government can gain from cheaper imports while losing export revenue. Government finances are also affected by the mix of exports, since a depreciation helps most when exports are diverse and are priced in foreign currency. The effect on the Australian economy depends on the balance of these changes and on the stage of the business cycle. A depreciation during a slowdown may support activity more than one during a boom. During a slowdown, firms that gain from a cheaper currency can expand without competing for scarce workers, and the higher cost of imports weighs less on households that are already cutting discretionary spending. The net effect is therefore rarely uniform, and the analysis must consider who gains and who loses.",
                         "feedback": "Full marks: the answer analyses effects on households, businesses and government for both depreciation and appreciation, and explains why the net effect depends on the balance of changes.",
                         "band": 4
                       },
@@ -36441,7 +36474,8 @@
                       "balance of payments",
                       "Australian dollar",
                       "net primary income",
-                      "terms of trade"
+                      "terms of trade",
+                      "Australian economy"
                     ],
                     "markingCriteria": "17-20 marks: Synthesises own knowledge and understanding with the information provided, to develop a sustained, logical and cohesive response; Integrates relevant economic terms, concepts, relationships and theories; Makes a well-informed judgement about the impact of exchange rate fluctuations on the external stability of the Australian economy\n13-16 marks: Synthesises own knowledge and understanding with the information provided, to develop a logical and cohesive response; Applies relevant economic terms, concepts, relationships and theories; Makes some judgement about the impact of exchange rate fluctuations on the external stability of the Australian economy\n9-12 marks: Uses own knowledge and understanding with the information provided, to develop a coherent response; Uses relevant economic terms, concepts, relationships and theories; Demonstrates some understanding of the impact of exchange rate fluctuations on components of external stability\n5-8 marks: Presents a generalised response; Uses some economic terms; Sketches in general terms some aspects of the impacts of exchange rate fluctuations on the Australian economy\n1-4 marks: Presents a limited response; Uses some economic terms; Lists some aspects of exchange rate fluctuations",
                     "sampleAnswers": [
@@ -38078,7 +38112,8 @@
                       "loss and damage",
                       "small island states",
                       "insurance",
-                      "climate finance"
+                      "climate finance",
+                      "economic costs"
                     ],
                     "linkedOutcomes": [
                       "ECO-12-07",
@@ -38097,7 +38132,7 @@
                         "id": "prompt-ec-126-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Two measures would best address the global equity issues created by climate change, given the fund's limited money. The first is to direct a large share of the fund to adaptation finance for infrastructure such as sea walls, drainage and resilient housing. This reduces losses before they occur and addresses the fact that small island states have little capacity to finance defences themselves, while infrastructure that protects a whole community avoids paying compensation one household at a time. Its limitation is that infrastructure is costly and slow to build, so it does not help communities hit by an immediate disaster. The second is a pooled insurance scheme funded as climate finance, which provides rapid payments after a disaster and spreads the cost across contributing countries. Its advantage is speed, and contributions linked to each country's historical emissions would reflect responsibility for climate change, so the countries most responsible for the risk carry a larger share. Its limitation is that premiums may be unaffordable for the poorest members, so contributions would need subsidies. On balance, the board should prioritise adaptation infrastructure for long-term protection and fund a smaller insurance scheme for emergencies, because the combination addresses both prevention and loss and damage.",
+                        "answer": "Two measures would best address the global equity issues created by climate change, given the fund's limited money. The first is to direct a large share of the fund to adaptation finance for infrastructure such as sea walls, drainage and resilient housing. This reduces losses before they occur and addresses the fact that small island states have little capacity to finance defences themselves, while infrastructure that protects a whole community avoids paying compensation one household at a time. Its limitation is that infrastructure has high economic costs and is slow to build, so it does not help communities hit by an immediate disaster. The second is a pooled insurance scheme funded as climate finance, which provides rapid payments after a disaster and spreads the cost across contributing countries. Its advantage is speed, and contributions linked to each country's historical emissions would reflect responsibility for climate change, so the countries most responsible for the risk carry a larger share. Its limitation is that premiums may be unaffordable for the poorest members, so contributions would need subsidies. On balance, the board should prioritise adaptation infrastructure for long-term protection and fund a smaller insurance scheme for emergencies, because the combination addresses both prevention and loss and damage.",
                         "feedback": "Full marks: two measures are recommended and justified by equity and capacity to adapt, each with a trade-off, and the final recommendation is reasoned from the board's constraints.",
                         "band": 5
                       },
@@ -38373,7 +38408,8 @@
                       "tax concessions",
                       "living standards",
                       "inequality",
-                      "regional areas"
+                      "regional areas",
+                      "economic development"
                     ],
                     "markingCriteria": "4 marks: Demonstrates a comprehensive understanding regarding the effectiveness of a strategy used to promote economic development in a country other than Australia\n3 marks: Demonstrates an understanding regarding the effectiveness of a strategy used to promote economic development in a country other than Australia\n2 marks: Sketches a strategy which could promote economic development in a country other than Australia\n1 mark: Makes a relevant statement of a strategy which could promote economic development in a country other than Australia",
                     "sampleAnswers": [
@@ -38726,7 +38762,8 @@
                       "floating exchange rate",
                       "policy flexibility",
                       "strong institutions",
-                      "services sector"
+                      "services sector",
+                      "Australian economy"
                     ],
                     "markingCriteria": "6 marks: Explains clearly the factors contributing to the resilience of the Australian economy against external shocks, including a floating exchange rate, flexible monetary and fiscal policy, strong institutions and a diverse services sector, with precise examples\n5 marks: Explains at least three factors with accurate examples\n4 marks: Explains two factors with accurate detail\n3 marks: Describes resilience factors with some accuracy\n2 marks: Identifies a factor of resilience\n1 mark: Makes a general statement about the economy",
                     "sampleAnswers": [
@@ -38771,7 +38808,8 @@
                       "monetary policy",
                       "financial regulation",
                       "export diversification",
-                      "cash rate"
+                      "cash rate",
+                      "Australian economy"
                     ],
                     "linkedOutcomes": [
                       "ECO-12-06",
@@ -38792,7 +38830,7 @@
                         "id": "prompt-ec-130-n1-s1",
                         "source": "AI",
                         "mark": 8,
-                        "answer": "Of the factors in the briefing, the floating exchange rate is probably the most important for absorbing an external shock, but the answer depends on the nature of the shock, and the other factors are complements rather than substitutes. The exchange rate is a direct buffer. When export prices fall or foreign investors withdraw funds, the dollar tends to depreciate, which raises the Australian-dollar value of export earnings, lowers the foreign-currency price of exports and reduces the need for large falls in domestic wages and prices. The buffer works best when the shock is to export prices, since the currency then adjusts in the sectors that were hit. Monetary policy supports demand only if the central bank can act. An independent RBA that can lower the cash rate has more room to respond to a fall in demand, but monetary policy works with a lag and cannot offset a loss of confidence in the banking system. The effectiveness of the cash rate also depends on how quickly lower rates pass through to borrowing costs, which means the effect on demand arrives after the shock has already hit. Strong financial institutions, including a sound banking system and prudent regulation, are therefore essential to keep credit flowing and to prevent a shock becoming a financial crisis. The senator's argument that export diversification was most important has some force, because a broad services base, including education and tourism, reduces dependence on any single commodity. However, a diversified base takes time to build and does not by itself stabilise prices or confidence. Weighing these points, the exchange rate is the most direct first line of adjustment, while sound institutions and flexible policy determine whether the shock is contained. A shock that is large and sustained may overwhelm all four features, so the judgement holds most clearly for moderate shocks. The judgement is that the features work together, and resilience depends on all of them.",
+                        "answer": "Of the factors in the briefing, the floating exchange rate is probably the most important for absorbing an external shock to the Australian economy, but the answer depends on the nature of the shock, and the other factors are complements rather than substitutes. The exchange rate is a direct buffer. When export prices fall or foreign investors withdraw funds, the dollar tends to depreciate, which raises the Australian-dollar value of export earnings, lowers the foreign-currency price of exports and reduces the need for large falls in domestic wages and prices. The buffer works best when the shock is to export prices, since the currency then adjusts in the sectors that were hit. Monetary policy supports demand only if the central bank can act. An independent RBA that can lower the cash rate has more room to respond to a fall in demand, but monetary policy works with a lag and cannot offset a loss of confidence in the banking system. The effectiveness of the cash rate also depends on how quickly lower rates pass through to borrowing costs, which means the effect on demand arrives after the shock has already hit. Strong financial institutions, including a sound banking system and prudent regulation, are therefore essential to keep credit flowing and to prevent a shock becoming a financial crisis. The senator's argument that export diversification was most important has some force, because a broad services base, including education and tourism, reduces dependence on any single commodity. However, a diversified base takes time to build and does not by itself stabilise prices or confidence. Weighing these points, the exchange rate is the most direct first line of adjustment, while sound institutions and flexible policy determine whether the shock is contained. A shock that is large and sustained may overwhelm all four features, so the judgement holds most clearly for moderate shocks. The judgement is that the features work together, and resilience depends on all of them.",
                         "feedback": "Full marks: the answer weighs the exchange rate, monetary policy, financial institutions and export diversification against the nature of the shock, and reaches a supported judgement.",
                         "band": 6
                       },
@@ -38888,7 +38926,8 @@
                       "global demand",
                       "resilience",
                       "export diversification",
-                      "commodity dependence"
+                      "commodity dependence",
+                      "Australia’s economy"
                     ],
                     "linkedOutcomes": [
                       "ECO-12-04",
@@ -38907,7 +38946,7 @@
                         "id": "prompt-ec-131-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The shift towards services and away from import-exposed manufacturing has made the economy somewhat more resilient, although it has not removed exposure to global demand. Services exports, including education and tourism, are sold to many buyers, so a fall in one market is less likely to reduce total export income sharply. This structural change is a form of export diversification, and it has also reduced exposure to foreign competition in industries that faced imports. However, mining remains the largest earner of export income, as the scenario notes, so commodity dependence still ties export earnings to commodity prices and to the demand of major trading partners. Service exports are also sensitive to global conditions, because tourism and international education depend on travel and on the incomes of overseas buyers, and a global downturn can reduce both. The structural shift therefore spreads risk rather than eliminating it. The judgement is that the changes have improved resilience to shocks that hit manufacturing, but the economy still depends on global demand, so the net effect on resilience is moderate rather than decisive.",
+                        "answer": "The shift towards services and away from import-exposed manufacturing has made Australia’s economy somewhat more resilient, although it has not removed exposure to global demand. Services exports, including education and tourism, are sold to many buyers, so a fall in one market is less likely to reduce total export income sharply. This structural change is a form of export diversification, and it has also reduced exposure to foreign competition in industries that faced imports. However, mining remains the largest earner of export income, as the scenario notes, so commodity dependence still ties export earnings to commodity prices and to the demand of major trading partners. Service exports are also sensitive to global conditions, because tourism and international education depend on travel and on the incomes of overseas buyers, and a global downturn can reduce both. The structural shift therefore spreads risk rather than eliminating it. The judgement is that the changes have improved resilience to shocks that hit manufacturing, but the economy still depends on global demand, so the net effect on resilience is moderate rather than decisive.",
                         "feedback": "Full marks: the answer weighs the resilience gained from a broader services base against the continued dependence on commodities and global demand, and reaches a supported judgement.",
                         "band": 5
                       },
@@ -39016,7 +39055,8 @@
                       "fossil fuel",
                       "renewable energy",
                       "climate change",
-                      "foreign markets"
+                      "foreign markets",
+                      "global economy"
                     ],
                     "markingCriteria": "5 marks: Provides a comprehensive explanation of how current trends in the global economy may change the structure of industry in Australia\n4 marks: Provides a sound explanation of how current trends in the global economy may change the structure of industry in Australia\n3 marks: Provides some explanation of how current trend(s) in the global economy may change the structure of industry in Australia\n2 marks: Provides relevant statements about industry change(s) and/or current trend(s) in the global economy\n1 mark: Provides some relevant information",
                     "sampleAnswers": [

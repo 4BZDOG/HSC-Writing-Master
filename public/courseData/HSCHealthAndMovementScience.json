@@ -1181,7 +1181,8 @@
                       "help-seeking behaviours",
                       "connectedness",
                       "peer support",
-                      "stress management"
+                      "stress management",
+                      "health issue"
                     ],
                     "linkedOutcomes": [
                       "HM-11-01",
@@ -1201,7 +1202,7 @@
                         "id": "prompt-hms-11-health-for-individuals-and-communities-3-3-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Self-efficacy is a student's belief that they can carry out a behaviour, such as asking for help, when stress builds up. Mei could encourage classmates to build it through small successes, a practical step in stress management. Help-seeking behaviours are the actions students take to get support, such as speaking to a trusted teacher or counsellor. Connectedness and peer support make these actions easier.",
+                        "answer": "Self-efficacy is a student's belief that they can carry out a behaviour, such as asking for help, when stress builds up. Mei could encourage classmates to build it through small successes, a practical step in managing this health issue. Help-seeking behaviours are the actions students take to get support, such as speaking to a trusted teacher or counsellor. Connectedness and peer support make these actions easier.",
                         "feedback": "Two skills are described clearly, and each is linked to students who keep stress private. Connectedness and peer support extend the answer without padding it.",
                         "band": 2
                       },
@@ -1236,7 +1237,8 @@
                       "connectedness",
                       "peer support",
                       "sleep hygiene",
-                      "wellbeing"
+                      "wellbeing",
+                      "health issue"
                     ],
                     "linkedOutcomes": [
                       "HM-11-06",
@@ -1256,7 +1258,7 @@
                         "id": "prompt-hms-11-health-for-individuals-and-communities-3-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Tom's self-efficacy is the starting point. If he believes he can influence his friends' habits, he is more likely to raise the issue and suggest a change, such as a phone-free hour before bed. Sleep hygiene, such as a regular bedtime and dimmed screens, gives him practical changes he can model rather than only lecture. His sense of purpose also matters, because a clear goal, such as playing well in the next season, gives his friends a reason to change habits they might otherwise dismiss. Connectedness adds further strength, since friends who trust Tom are more likely to listen to him than to a teacher or parent. The protection is not guaranteed. Some friends may resist, so Tom must respect their choices while still speaking up. Peer support works best when it is shared, so he could invite a few friends to try the change together. Over time, a group that sleeps better and is less irritable at school is better placed to protect its own health and wellbeing.",
+                        "answer": "Tom's self-efficacy is the starting point for tackling this health issue. If he believes he can influence his friends' habits, he is more likely to raise the issue and suggest a change, such as a phone-free hour before bed. Sleep hygiene, such as a regular bedtime and dimmed screens, gives him practical changes he can model rather than only lecture. His sense of purpose also matters, because a clear goal, such as playing well in the next season, gives his friends a reason to change habits they might otherwise dismiss. Connectedness adds further strength, since friends who trust Tom are more likely to listen to him than to a teacher or parent. The protection is not guaranteed. Some friends may resist, so Tom must respect their choices while still speaking up. Peer support works best when it is shared, so he could invite a few friends to try the change together. Over time, a group that sleeps better and is less irritable at school is better placed to protect its own health and wellbeing.",
                         "feedback": "Each skill is explained and applied to friends' health, and the answer weighs the limits of peer influence. The sleep focus connects directly to the researched issue.",
                         "band": 5
                       },
@@ -4037,7 +4039,8 @@
                       "major causes",
                       "cardiovascular disease",
                       "mental health conditions",
-                      "burden of disease"
+                      "burden of disease",
+                      "current health status"
                     ],
                     "linkedOutcomes": [
                       "HM-12-01",
@@ -4058,7 +4061,7 @@
                         "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-1-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Morbidity is the illness, injury or disability in a population, while mortality is the number of deaths. Cardiovascular disease is one of the major causes of mortality in Australia. Mental health conditions are among the major causes of morbidity, as they account for a large share of the total burden of disease.",
+                        "answer": "Morbidity is the illness, injury or disability in a population, which reflects its current health status, while mortality is the number of deaths. Cardiovascular disease is one of the major causes of mortality in Australia. Mental health conditions are among the major causes of morbidity, as they account for a large share of the total burden of disease.",
                         "feedback": "Distinguishes the two terms accurately and gives a relevant condition for each. The link between mental health conditions and the burden of disease is stated, which secures full marks.",
                         "band": 2
                       },
@@ -4510,7 +4513,8 @@
                       "cancer",
                       "protective factors",
                       "physical activity",
-                      "chronic condition"
+                      "chronic condition",
+                      "health reports"
                     ],
                     "linkedOutcomes": [
                       "HM-12-01",
@@ -4531,7 +4535,7 @@
                         "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-4-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Prevalence is the proportion of a population living with a chronic condition, including both new and existing cases, at a given time. Incidence is the number of new cases of a condition that develop within a set period, such as one year. Regular physical activity is a protective factor for cancer, as it is associated with a lower risk of some cancers, including bowel cancer.",
+                        "answer": "In health reports, prevalence is the proportion of a population living with a chronic condition, including both new and existing cases, at a given time. Incidence is the number of new cases of a condition that develop within a set period, such as one year. Regular physical activity is a protective factor for cancer, as it is associated with a lower risk of some cancers, including bowel cancer.",
                         "feedback": "Defines both terms precisely and gives a relevant protective factor for cancer, which meets the full-mark row.",
                         "band": 2
                       },
@@ -4628,7 +4632,9 @@
                       "functional ability",
                       "well-being",
                       "chronic disease",
-                      "aged care"
+                      "aged care",
+                      "Australia’s health",
+                      "non-government agencies"
                     ],
                     "linkedOutcomes": [
                       "HM-12-01"
@@ -4648,7 +4654,7 @@
                         "id": "prompt-hms-12-health-in-an-australian-and-global-context-1-5-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Healthy ageing is the process of developing and maintaining the functional ability that enables well-being in older age, as defined by the World Health Organization. One challenge of an ageing population is the rising demand for aged care and for the management of chronic disease, which places pressure on the health system.",
+                        "answer": "Healthy ageing is the process of developing and maintaining the functional ability that enables well-being in older age, as defined by the World Health Organization. One challenge of an ageing population is the rising demand for aged care and for the management of chronic disease, which places pressure on Australia’s health system and on the non-government agencies that deliver aged care.",
                         "feedback": "Gives the WHO definition accurately and identifies a specific challenge linked to the health system. This meets the full-mark row.",
                         "band": 2
                       },
@@ -8144,7 +8150,8 @@
                       "pre-season",
                       "in-season",
                       "off-season",
-                      "training volume"
+                      "training volume",
+                      "yearly training program"
                     ],
                     "linkedOutcomes": [
                       "HM-12-05"
@@ -8164,7 +8171,7 @@
                         "id": "prompt-hms-12-training-for-improved-performance-3-2-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Peaking is a planned period in which the runner reaches peak fitness and form for a major race, and it usually occurs late in the in-season phase. Tapering is the reduction of training volume before the race, which allows fatigue to clear while fitness is kept. Both occur in the in-season, whereas the pre-season builds base fitness and the off-season allows recovery.",
+                        "answer": "Peaking is a planned period in which the runner reaches peak fitness and form for a major race, and it usually occurs late in the in-season phase. Tapering is the reduction of training volume before the race, which allows fatigue to clear while fitness is kept. In the yearly training program, both occur in the in-season, whereas the pre-season builds base fitness and the off-season allows recovery.",
                         "feedback": "Both terms are defined accurately and their phase is stated, which meets the top row. The link to the race in the final month makes the answer specific to the scenario.",
                         "band": 2
                       },

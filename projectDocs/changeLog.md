@@ -1,5 +1,22 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (Missing Terms cleared: the rule stops proposing fragments)
+
+- **Fixed.** Missing Terms proposed phrases that are not terms, which Add Terms would have put on students' lists: a
+  pronoun phrase ("his army"), an evaluative word before the noun ("key concern", "higher quality", "lower prices"), a
+  dangling participle or adverb after it ("damage due", "skills required", "country studied") and the front of a
+  longer name ("International Bill" of Rights, "Torres Strait Islander advisory"). In `utils/syllabusTermGaps.ts`
+  pronouns now end a phrase, `NOT_A_TERM_START` and `NOT_A_TERM_END` bar a phrase's first and last word, and
+  `NOT_A_TERM` lists 30 observed fragments. Words that begin real terms are left alone ("current account", "national
+  income", "standard deviation", "relative humidity", "optimal temperature"); `tests/unit/syllabusTermFragments.test.ts`
+  holds both sides.
+- **Changed (DATA_VERSION 2.88.0).** Add Terms applied across the library: 165 terms on 159 questions, appended only
+  and capped at 10 (two full lists swapped a weak entry: Economics "conclusion" → "employment", Software Engineering
+  "Database" → "web request"). Missing Terms now reads 0. 84 written full-mark answers were edited minimally (net
+  -1 to +14 words) to use the term just added; NESA's own samples (22) are verbatim and unchanged, and six written
+  answers were left where the term would not read naturally (natural gas, online training, two "secondary-source
+  investigation", a Rwanda-only answer, and a Legal Studies answer where "federal governments" would be wrong).
+
 ## [Unreleased] - 2026-11-29 (Content Studio pass on the new content)
 
 - **Checked.** The 276 new questions (the 2026 past questions and the HMS extended responses) against every Content

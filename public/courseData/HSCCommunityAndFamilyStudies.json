@@ -849,7 +849,8 @@
                       "safety and security",
                       "love and belonging",
                       "esteem",
-                      "self-actualisation"
+                      "self-actualisation",
+                      "human needs"
                     ],
                     "linkedOutcomes": [
                       "P6.1"
@@ -868,7 +869,7 @@
                         "id": "prompt-cafs-11-1-1-7-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Maslow’s hierarchy is usually shown as five levels, with the most basic at the base. The first level is physiological needs, such as food, water, sleep and shelter, which must be met for survival. The second level is safety needs, including security, stability and protection from harm. The third level is love and belonging, which covers friendship, family and acceptance by groups. The fourth level is esteem, which is the need for respect, confidence and recognition. At the top is self-actualisation, the drive to reach one’s full potential. In Maslow’s view, a lower need generally must be at least partly satisfied before a higher need becomes a strong motivator.",
+                        "answer": "Maslow’s hierarchy of human needs is usually shown as five levels, with the most basic at the base. The first level is physiological needs, such as food, water, sleep and shelter, which must be met for survival. The second level is safety needs, including security, stability and protection from harm. The third level is love and belonging, which covers friendship, family and acceptance by groups. The fourth level is esteem, which is the need for respect, confidence and recognition. At the top is self-actualisation, the drive to reach one’s full potential. In Maslow’s view, a lower need generally must be at least partly satisfied before a higher need becomes a strong motivator.",
                         "feedback": "Lists all five levels in order with a short description of each. This is a full-mark response.",
                         "band": 2
                       },
@@ -11071,7 +11072,8 @@
                       "integrity",
                       "plagiarism",
                       "verifying data",
-                      "secondary data"
+                      "secondary data",
+                      "conducting research"
                     ],
                     "markingCriteria": "4 marks: Demonstrates a sound understanding of the importance of crediting sources of data when conducting research\n3 marks: Demonstrates some understanding of the importance of crediting sources of data when conducting research\n2 marks: Demonstrates a limited understanding of crediting sources of data when conducting research\n1 mark: Provides some relevant information",
                     "sampleAnswers": [
@@ -11192,7 +11194,8 @@
                       "ethical behaviour",
                       "anonymity",
                       "data storage",
-                      "research participants"
+                      "research participants",
+                      "conducting research"
                     ],
                     "markingCriteria": "4 marks: Provides a thorough description about how to ensure privacy when conducting research on a sensitive topic; Provides relevant examples\n3 marks: Provides a sound description about how to ensure privacy when conducting research on a sensitive topic; Provides an example(s)\n2 marks: Provides some information about privacy and/or conducting research and/or a sensitive topic\n1 mark: Provides relevant information",
                     "sampleAnswers": [
@@ -19901,7 +19904,8 @@
                       "transition to adulthood",
                       "purpose",
                       "legal recognition",
-                      "ceremony"
+                      "ceremony",
+                      "adolescent rites"
                     ],
                     "markingCriteria": "4 marks: Provides a thorough description about the meaning and purpose of adolescent rites of passage; Provides relevant examples\n3 marks: Provides a sound description about the meaning and purpose of adolescent rites of passage; Provides an example(s)\n2 marks: Provides some information about the meaning and/or purpose of adolescent rites of passage\n1 mark: Provides relevant information",
                     "sampleAnswers": [
