@@ -11196,7 +11196,7 @@
                         "id": "prompt-ls-11-disputes-under-the-law-3-3-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "A community legal centre is a non-government organisation that can give the residents free legal advice about their rights and the steps available to them. Where the problem affects many people, it may also support a test case or a campaign for change. The media can address the dispute by investigative reporting that brings the problem to public attention, which can create public pressure on the agency to respond. Media coverage cannot decide the outcome of the dispute, however, so the residents would still need a formal complaint or review to obtain a remedy.",
+                        "answer": "A community legal centre is a non-government organisation that can give the residents free legal advice about their rights and the steps available to them. Where the problem affects many people, it may also support a test case or a campaign for change. The media can address disputes like this one by investigative reporting that brings the problem to public attention, which can create public pressure on the agency to respond. Media coverage cannot decide the outcome of the dispute, however, so the residents would still need a formal complaint or review to obtain a remedy.",
                         "feedback": "Full marks: describes two distinct ways the bodies help, explains how each operates in the scenario, and recognises the limit of media coverage.",
                         "band": 2
                       },
@@ -24662,7 +24662,7 @@
                         "id": "sa-ls-128-1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Credit services are regulated mainly by the National Consumer Credit Protection Act 2009 (Cth), which includes the National Credit Code. The Code requires clear disclosure before a contract is entered into, including the interest rate, fees and total cost of the credit. Lenders must also meet responsible lending obligations, making reasonable inquiries and assessing whether a proposed contract is unsuitable. Credit providers must hold an Australian credit licence, issued by ASIC, which enforces these obligations. The Code also gives borrowers hardship protections, so a lender must respond to a hardship notice and consider options such as changing repayments.",
+                        "answer": "Credit services are subject to statutory regulation, mainly under the National Consumer Credit Protection Act 2009 (Cth), which includes the National Credit Code. The Code requires clear disclosure before a contract is entered into, including the interest rate, fees and total cost of the credit. Lenders must also meet responsible lending obligations, making reasonable inquiries and assessing whether a proposed contract is unsuitable. Credit providers must hold an Australian credit licence, issued by ASIC, which enforces these obligations. The Code also gives borrowers hardship protections, so a lender must respond to a hardship notice and consider options such as changing repayments.",
                         "feedback": "The statutory framework is named, and the disclosure, responsible lending, licensing and hardship obligations are described with accurate terms. ASIC's licensing and enforcement role is included, so the answer covers the elements the top band requires.",
                         "band": 2
                       },
@@ -27280,7 +27280,7 @@
                         "id": "sa-ls-162-1",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Kinship, for Aboriginal and Torres Strait Islander Peoples, is a network of relationships based on family ties, with obligations to one another, extending to the community and Elders. These shared responsibilities determine who cares for children.",
+                        "answer": "Kinship, for Aboriginal and Torres Strait Islander Peoples, is a network of relationships based on family ties, with obligations to one another, extending to the community and Elders. These shared responsibilities shape family structures and determine who cares for children.",
                         "feedback": "Kinship is defined as a network of relationships based on family ties, with obligations, shared responsibilities and a community role. The definition is precise, which earns both marks.",
                         "band": 2
                       },
@@ -30537,7 +30537,7 @@
                         "id": "sa-ls-203-1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Private treaty and auction differ mainly in how the price is set and when the sale becomes binding. A sale by private treaty is negotiated directly between the seller, often through an agent, and the buyer. The seller sets an asking price, offers are made and terms are negotiated until the parties agree. A sale by auction is a public process in which bidders compete openly, and the property goes to the highest bidder, who is generally bound when the bid is accepted. The consumer protections also differ: the cooling-off period that applies to many residential contracts generally does not apply to auction sales. Under a private treaty, the buyer has more time to check the contract of sale before the exchange of contracts.",
+                        "answer": "When selling property, private treaty and auction differ mainly in how the price is set and when the sale becomes binding. A sale by private treaty is negotiated directly between the seller, often through an agent, and the buyer. The seller sets an asking price, offers are made and terms are negotiated until the parties agree. A sale by auction is a public process in which bidders compete openly, and the property goes to the highest bidder, who is generally bound when the bid is accepted. The consumer protections also differ: the cooling-off period that applies to many residential contracts generally does not apply to auction sales. Under a private treaty, the buyer has more time to check the contract of sale before the exchange of contracts.",
                         "feedback": "Full marks: distinguishes the methods on price-setting, negotiation and competition, when the buyer is bound, and consumer protection.",
                         "band": 4
                       },

@@ -8162,7 +8162,7 @@
                         "id": "prompt-phy-11-fundamentals-of-mechanics-5-14-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Place two trolleys on a level track, with one trolley stationary. Launch the other so that it collides with the stationary one, and measure each trolley's mass and its velocity just before and after the collision using light gates or a motion sensor. Compare the total momentum before the collision with the total momentum after it for each trial, to test the conservation of momentum within the uncertainty of the measurements. Repeat the trials to check consistency. A source of error is friction on the track, which removes momentum from the trolleys, and timing error in the light gates, which affects the measured velocities.",
+                        "answer": "In this practical investigation, place two trolleys on a level track, with one trolley stationary. Launch the other so that it collides with the stationary one, and measure each trolley's mass and its velocity just before and after the collision using light gates or a motion sensor. Compare the total momentum before the collision with the total momentum after it for each trial, to test the conservation of momentum within the uncertainty of the measurements. Repeat the trials to check consistency. A source of error is friction on the track, which removes momentum from the trolleys, and timing error in the light gates, which affects the measured velocities.",
                         "feedback": "Gives a complete method with measurements taken before and after, a comparison of total momentum, repeated trials and a named source of error, so it meets the top row.",
                         "band": 2
                       },
@@ -24842,7 +24842,7 @@
                         "id": "sa-phy-hsc-2020-34a-1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Work done equals charge times potential difference, W = qΔV. For q₁ the electric field is V/d over a distance d/2, so W₁ = qV/2. For q₂ the plate separation is 2d, so the electric field is V/2d over 3d/2, giving W₂ = 3qV/4. Although the voltage is unchanged, q₂ moves through a larger potential difference, so the work done on q₂ is 1.5 times that on q₁.",
+                        "answer": "For a charged particle, work done equals charge times potential difference, W = qΔV. For q₁ the electric field is V/d over a distance d/2, so W₁ = qV/2. For q₂ the plate separation is 2d, so the electric field is V/2d over 3d/2, giving W₂ = 3qV/4. Although the voltage is unchanged, q₂ moves through a larger potential difference, so the work done on q₂ is 1.5 times that on q₁.",
                         "feedback": "Meets the 3 row: correctly compares the work done using W = qΔV for each particle, with the field strength and distance for each figure.",
                         "band": 3
                       },
@@ -26233,7 +26233,7 @@
                         "id": "prompt-phy-12-electromagnetism-2-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The force on a current-carrying conductor is directly proportional to the magnetic field strength, so a stronger field produces a larger force, provided the conductor is at the same angle and carries the same current. The force also depends on the angle between the conductor and the field. When the conductor lies along the field, the angle is zero and the force is zero, since no part of the conductor is at right angles to the field. As the conductor is rotated towards right angles, the magnitude of the force increases, and it is largest when the conductor is perpendicular to the field. The change is not linear: the force follows the sine of the angle, growing most rapidly close to zero degrees and levelling off near ninety degrees.",
+                        "answer": "The force on a current-carrying conductor is directly proportional to the magnetic field strength and to the conductor length, so a stronger field produces a larger force, provided the conductor is at the same angle and carries the same current. The force also depends on the angle between the conductor and the field. When the conductor lies along the field, the angle is zero and the force is zero, since no part of the conductor is at right angles to the field. As the conductor is rotated towards right angles, the magnitude of the force increases, and it is largest when the conductor is perpendicular to the field. The change is not linear: the force follows the sine of the angle, growing most rapidly close to zero degrees and levelling off near ninety degrees.",
                         "feedback": "Meets the 6-mark row: analyses the proportionality to field strength, the sine dependence and the zero and maximum cases, including the shape of the change.",
                         "band": 4
                       },
@@ -36119,7 +36119,7 @@
                         "id": "prompt-phy-12-matter-energy-and-the-cosmos-1-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "When the plates are switched on, the beam bends upwards towards the positive plate. This shows that the rays are attracted to positive charge, so they must carry negative charge. The electric field exerts a force on each ray towards the positive plate, so the path curves. When the magnet applies a magnetic field at right angles to the beam, the beam curves again, in a direction set by the field and the direction of travel. A magnetic force acts only on moving charges, so this deflection shows the rays are moving charged particles. Together the two deflections show that cathode rays are negatively charged particles in motion, and that both the electric field and the magnetic field act on them. Neither deflection would occur for a neutral beam or for light, so the evidence points to a stream of charged particles.",
+                        "answer": "When the plates in the low-pressure tube are switched on, the beam bends upwards towards the positive plate. This shows that the rays are attracted to positive charge, so they must carry negative charge. The electric field exerts a force on each ray towards the positive plate, so the path curves. When the magnet applies a magnetic field at right angles to the beam, the beam curves again, in a direction set by the field and the direction of travel. A magnetic force acts only on moving charges, so this deflection shows the rays are moving charged particles. Together the two deflections show that cathode rays are negatively charged particles in motion, and that both the electric field and the magnetic field act on them. Neither deflection would occur for a neutral beam or for light, so the evidence points to a stream of charged particles.",
                         "feedback": "Analyses both deflections and links them to a negative charge in motion, which meets the 6-mark row.",
                         "band": 4
                       },

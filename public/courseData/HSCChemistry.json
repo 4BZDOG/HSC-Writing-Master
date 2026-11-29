@@ -4291,7 +4291,7 @@
                         "id": "prompt-chem-11-properties-and-structure-of-matter-1-2-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Because of its solubility in water, the coloured dye dissolves when the plant material is soaked, which is the first step in extracting dyes from plants. The liquid is then strained through a woven basket. The gaps in the weave hold back the solid plant fibres, while the dye solution passes through. This filtration leaves the dye in the liquid, separate from the plant fibres in the basket.",
+                        "answer": "Because of its solubility in water, the coloured dye dissolves when the plant material is soaked, which is the first step in extracting dyes from plants. The liquid is then strained through a woven basket, as in Aboriginal methods. The gaps in the weave hold back the solid plant fibres, while the dye solution passes through. This filtration leaves the dye in the liquid, separate from the plant fibres in the basket.",
                         "feedback": "Meets the 3-mark row by describing both steps and referring to solubility. The description is complete for this question.",
                         "band": 2
                       },
@@ -7019,7 +7019,7 @@
                         "id": "prompt-chem-11-properties-and-structure-of-matter-3-5-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Element X would attract a shared pair of electrons less strongly than oxygen. Electronegativity decreases down Group 16, so X, which is in Period 3, has a lower electronegativity than oxygen, which sits higher in the same group. The atomic radius of X is larger than that of oxygen because X has three electron shells rather than two, so the bonding pair sits further from its nucleus. X does have a greater nuclear charge, but its outer electrons are shielded by the inner shells, so the attraction on the shared pair is weaker. Oxygen's smaller atomic radius places the bonding electrons closer to its nucleus, so the pull on them is stronger. The overall comparison therefore depends on both trends acting together, with the extra shells and shielding outweighing the increase in nuclear charge. In a bond with hydrogen, the shared pair would therefore be shifted less towards X than it is towards oxygen.",
+                        "answer": "Element X would attract a shared pair of electrons less strongly than oxygen. Electronegativity decreases down Group 16 of the periodic table, so X, which is in Period 3, has a lower electronegativity than oxygen, which sits higher in the same group. The atomic radius of X is larger than that of oxygen because X has three electron shells rather than two, so the bonding pair sits further from its nucleus. X does have a greater nuclear charge, but its outer electrons are shielded by the inner shells, so the attraction on the shared pair is weaker. Oxygen's smaller atomic radius places the bonding electrons closer to its nucleus, so the pull on them is stronger. The overall comparison therefore depends on both trends acting together, with the extra shells and shielding outweighing the increase in nuclear charge. In a bond with hydrogen, the shared pair would therefore be shifted less towards X than it is towards oxygen.",
                         "feedback": "Meets the 6-mark row by linking electronegativity, atomic radius, shielding and nuclear charge to justify the comparison.",
                         "band": 5
                       },
@@ -7428,7 +7428,7 @@
                         "id": "prompt-chem-11-properties-and-structure-of-matter-4-4-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Each magnesium atom contributes two valence electrons to the delocalised electrons, compared with the one that each sodium atom contributes. The magnesium metal cations are also smaller and more highly charged than sodium cations, so the electrostatic attraction between the cations and the delocalised electrons is stronger. More energy is needed to overcome this metallic bonding, so magnesium has the higher melting point.",
+                        "answer": "Magnesium and sodium are metallic elements. Each magnesium atom contributes two valence electrons to the delocalised electrons, compared with the one that each sodium atom contributes. The magnesium metal cations are also smaller and more highly charged than sodium cations, so the electrostatic attraction between the cations and the delocalised electrons is stronger. More energy is needed to overcome this metallic bonding, so magnesium has the higher melting point.",
                         "feedback": "Compares both factors and names the electrostatic attraction, which meets the 3-mark row.",
                         "band": 3
                       },
@@ -20793,7 +20793,7 @@
                         "id": "prompt-chem-12-equilibrium-3-5-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Colourimetry measures how much light the solution absorbs, and the absorbance is proportional to the concentration of the complex over the calibration range. A calibration series of standard solutions of the iron(III) thiocyanate complex, of known concentration, is measured to plot a graph of absorbance against concentration. The equilibrium mixtures are then measured under the same conditions, and their absorbance is read from the graph to find the equilibrium concentration of the complex.",
+                        "answer": "Colourimetry measures how much light the solution absorbs, and the absorbance is proportional to the concentration of the complex over the calibration range. A calibration series of standard solutions of the iron(III) thiocyanate complex, of known concentration, is measured to plot a graph of absorbance against concentration. The thiocyanate equilibrium mixtures are then measured under the same conditions, and their absorbance is read from the graph to find the equilibrium concentration of the complex.",
                         "feedback": "Meets the 3-mark row by describing the calibration series and linking the absorbance of the mixtures to the equilibrium concentration.",
                         "band": 2
                       },
@@ -20847,7 +20847,7 @@
                         "id": "prompt-chem-12-equilibrium-3-5-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The method uses a colourimeter and a calibration series. Prepare standard solutions of the iron(III) thiocyanate complex of known concentration, measure the absorbance of each, and plot a calibration graph of absorbance against concentration. Prepare the equilibrium mixtures with an excess of iron(III) nitrate, so that most of the thiocyanate ion is converted to the complex. Because the iron(III) concentration then stays close to its starting value, it can be taken as the initial value. The equilibrium concentration of the complex is read from the calibration graph using the absorbance of each mixture. The equilibrium concentration of the thiocyanate ion is then the initial amount of thiocyanate minus the amount that has formed as complex. Controls should include a blank solution, with the same iron(III) solution but no thiocyanate, to set the colourimeter to zero, and the mixtures should be left to reach equilibrium at a constant temperature before measurement.",
+                        "answer": "The method uses a colourimeter and a calibration series. Prepare standard solutions of the iron(III) thiocyanate complex of known concentration, measure the absorbance of each, and plot a calibration graph of absorbance against concentration. Prepare the thiocyanate equilibrium mixtures with an excess of iron(III) nitrate, so that most of the thiocyanate ion is converted to the complex. Because the iron(III) concentration then stays close to its starting value, it can be taken as the initial value. The equilibrium concentration of the complex is read from the calibration graph using the absorbance of each mixture. The equilibrium concentration of the thiocyanate ion is then the initial amount of thiocyanate minus the amount that has formed as complex. Controls should include a blank solution, with the same iron(III) solution but no thiocyanate, to set the colourimeter to zero, and the mixtures should be left to reach equilibrium at a constant temperature before measurement.",
                         "feedback": "Meets the 6-mark row by giving a sequence of steps and justifying the calibration, the excess reagent and the controls.",
                         "band": 4
                       },
@@ -22731,7 +22731,7 @@
                         "id": "prompt-chem-12-acid-base-reactions-1-5-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Arrhenius defined a base as a substance that produces hydroxide ions in water, so ammonia, which has no hydroxide ions, was not classed as a base by his theory. The Brønsted–Lowry theory defines a base as a proton acceptor, and ammonia accepts a proton from water to form ammonium ions and hydroxide ions. This limitation of Arrhenius's theory, which only explains acids and bases in aqueous solution, led to the broader Brønsted–Lowry theory.",
+                        "answer": "Arrhenius defined a base as a substance that produces hydroxide ions in water, so ammonia, which has no hydroxide ions, was not classed as a base by his theory. The Brønsted–Lowry theory defines a base as a proton acceptor, and ammonia accepts a proton from water to form ammonium ions and hydroxide ions. This limitation of Arrhenius’s theory, which only explains acids and bases in aqueous solution, led to the broader Brønsted–Lowry theory.",
                         "feedback": "Meets the 3-mark row by explaining why the Arrhenius definition excludes ammonia and how the proton view includes it. The limitation is clearly named.",
                         "band": 3
                       },
@@ -35819,7 +35819,7 @@
                         "id": "prompt-chem-12-applying-chemical-ideas-2-12-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The student sets up each galvanic cell by placing two different metal electrodes, each in a solution of its own ions, and connects the two solutions with a salt bridge. The electrodes are joined to a voltmeter, and the reading gives the cell potential. Repeating this with each pair of electrodes allows the student to compare the potential of each galvanic cell, keeping the concentrations and temperature the same.",
+                        "answer": "In this practical investigation, the student sets up each galvanic cell by placing two different metal electrodes, each in a solution of its own ions, and connects the two solutions with a salt bridge. The electrodes are joined to a voltmeter, and the reading gives the cell potential. Repeating this with each pair of electrodes allows the student to compare the potential of each galvanic cell, keeping the concentrations and temperature the same.",
                         "feedback": "Meets the 3-mark row by describing the set-up of each cell and the voltmeter reading, with the conditions kept constant for comparison.",
                         "band": 2
                       },
