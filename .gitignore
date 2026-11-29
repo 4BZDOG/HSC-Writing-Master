@@ -49,3 +49,7 @@ courseData/exported/
 
 # Vercel CLI link state (`vercel link` writes orgId / projectId here)
 .vercel
+
+# Python bytecode from the content tools; agent worktrees
+__pycache__/
+.claude/worktrees/
