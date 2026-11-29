@@ -1,5 +1,28 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Economics, English Standard, English Advanced)
+
+- **Added (DATA_VERSION 2.82.0).**
+  - **Economics: 14 questions** (2009-syllabus paper on the 2025 dot points): Section II (21–24, NESA's sample
+    answers verbatim; 21(a)'s supply-and-demand graph ships as `scenarioImage`) and both Section IV essays (27, 28),
+    each with a written answer of about 650–700 words stated as at late 2026 (ABS June quarter 2026 current account,
+    the Climate Change Act 2022 targets, the Safeguard Mechanism, the New Vehicle Efficiency Standard). Section III
+    (25, 26) is left out: NESA withheld its stimulus for copyright. Marker notes flag slips in NESA's samples (24(a)'s
+    guidelines credit the Fair Work Commission with the National Employment Standards, which are in the Fair Work
+    Act). 21(a)'s sample prints the multiplication sign as a Symbol-font "´"; it is written ×.
+  - **English Standard: 3 questions**: Paper 1 Section II (Texts and Human Experiences) and Paper 2 Modules A and B,
+    each on "your prescribed text", with 20/12/5 exemplars labelled by text (The Merchant of Venice, Pygmalion, A
+    Midsummer Night's Dream). Module C is left out: NESA withheld 3(a)'s stimulus, and 3(b) reflects on the 3(a)
+    piece.
+  - **English Advanced: 3 questions**: Paper 1 Section II and Paper 2 Modules A (King Richard III and Looking for
+    Richard) and B (Emma). Module C is left out (stimulus withheld).
+  - Every quotation in the English exemplars (29, all 8 words or fewer) was checked word for word against a full
+    text (Folger Shakespeare Library, Standard Ebooks).
+  - Extracts in `data/referencePapers/` (`economics-2026-…`, `english-standard-2026-papers-…`,
+    `english-advanced-2026-papers-…`).
+- **Changed.** `build_past.py` carries an exemplar's `prescribedText` through and refuses an image path that is not a
+  bare file name.
+
 ## [Unreleased] - 2026-11-29 (Health and Movement Science: extended responses in the style of its first paper)
 
 - **Reviewed.** The 138 app-written HMS questions against the 2026 HSC paper, the course's first. They are consistent

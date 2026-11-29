@@ -1,0 +1,145 @@
+{
+  "year": 2026,
+  "course": "English Advanced",
+  "papers": [
+    "2026-hsc-english-advanced-paper-1.pdf",
+    "2026-hsc-english-advanced-paper-1-mg.pdf",
+    "2026-hsc-english-advanced-paper-2.pdf",
+    "2026-hsc-english-advanced-paper-2-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "key": "p1-1–5",
+      "number": "1–5",
+      "reason": "Paper 1 Section I: kept in data/referencePapers only, as earlier years"
+    },
+    {
+      "key": "p2-3",
+      "number": "3",
+      "reason": "Stimulus withheld for copyright (NESA: 'Due to copyright restrictions, this material cannot be displayed until permission has been obtained.')"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "key": "p1-6",
+      "number": "6",
+      "section": "II",
+      "sectionHeading": "Paper 1, Section II — Texts and Human Experiences (20 marks). Allow about 45 minutes.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does the composer of your prescribed text offer you opportunities to examine assumptions about human strength and vulnerability? In your response, make close reference to your prescribed text.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate understanding of human experiences in texts",
+        "analyse, explain and assess the ways human experiences are represented in texts",
+        "organise, develop and express ideas using language appropriate to audience, purpose and context"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Explains skilfully how the composer of their prescribed text offers them opportunities to examine assumptions about human strength and vulnerability ; Presents a perceptive response supported by well-chosen textual references from the prescribed text ; Writes a coherent and sustained response using language appropriate to audience, purpose and context"
+        },
+        {
+          "marks": "13–16",
+          "text": "Explains effectively how the composer of their prescribed text offers them opportunities to examine assumptions about human strength and vulnerability ; Presents a thoughtful response supported by relevant textual references from the prescribed text ; Writes an organised response using language appropriate to audience, purpose and context"
+        },
+        {
+          "marks": "9–12",
+          "text": "Explains how the composer of their prescribed text offers them opportunities to examine assumptions about human strength and vulnerability ; Presents a response supported by some textual references from the prescribed text ; Writes a response using variable control of language appropriate to audience, purpose and context"
+        },
+        {
+          "marks": "5–8",
+          "text": "Expresses limited understanding of how the composer of their prescribed text offers opportunities to examine assumptions about human strength and vulnerability ; Describes aspects of the prescribed text ; Writes a response with limited control of language"
+        },
+        {
+          "marks": "1–4",
+          "text": "Refers to the prescribed text in a minimal way ; Attempts to compose a response"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "key": "p2-1",
+      "number": "1",
+      "section": "I",
+      "sectionHeading": "Paper 2, Section I — Module A: Textual Conversations (20 marks). Allow about 40 minutes.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Compare how the complexities of moral ambiguity are explored between and within your two prescribed texts. In your response, make close reference to the pair of prescribed texts that you have studied in Module A.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate understanding of how composers are influenced by another text’s concepts and values",
+        "evaluate the relationships between texts and contexts",
+        "organise, develop and express ideas using language appropriate to audience, purpose and form"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Compares skilfully how the complexities of moral ambiguity are explored between and within the prescribed texts ; Demonstrates a well-informed understanding of context, form, language and ideas using well-selected and detailed references to the idea of moral ambiguity and the prescribed texts ; Composes an insightful response using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "13–16",
+          "text": "Compares effectively how the complexities of moral ambiguity are explored between and within the prescribed texts ; Demonstrates an informed understanding of context, form, language and ideas using detailed references to the idea of moral ambiguity and the prescribed texts ; Composes an effective response using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "9–12",
+          "text": "Explains how the complexities of moral ambiguity are explored between and/or within the prescribed texts ; Demonstrates a sound understanding of context, form, language and ideas using references to the idea of moral ambiguity and/or the prescribed texts ; Composes a sound response using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "5–8",
+          "text": "Describes some aspects of the prescribed text(s) ; Demonstrates some understanding of context, form, language and ideas using limited textual references ; Composes a limited response to the question"
+        },
+        {
+          "marks": "1–4",
+          "text": "Attempts to describe aspects of the prescribed text(s) ; Attempts to compose a response to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "key": "p2-2",
+      "number": "2",
+      "section": "II",
+      "sectionHeading": "Paper 2, Section II — Module B: Critical Study of Literature (20 marks). Allow about 40 minutes.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How are ideas about stability and disruption investigated through the imaginative aspects of your prescribed text? In your response, make close reference to your prescribed text.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate an informed understanding of the ideas expressed in the text",
+        "evaluate the text’s distinctive language and stylistic qualities",
+        "organise, develop and express ideas using language appropriate to audience, purpose and form"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Explains skilfully how ideas about stability and disruption are investigated through the imaginative aspects of their prescribed text ; Demonstrates a well-informed understanding of context, form, language and ideas using well-selected and detailed references to the prescribed text ; Composes an insightful response using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "13–16",
+          "text": "Explains effectively how ideas about stability and disruption are investigated through the imaginative aspects of their prescribed text ; Demonstrates an informed understanding of context, form, language, and ideas using detailed references to the prescribed text ; Composes an effective response using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "9–12",
+          "text": "Explains how ideas about stability and disruption are investigated through the imaginative aspects of their prescribed text ; Demonstrates a sound understanding of context, form, language and ideas using references to the prescribed text ; Composes a sound response using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "5–8",
+          "text": "Describes in a limited manner how ideas about stability and disruption are investigated through the imaginative aspects of their prescribed text ; Demonstrates some knowledge of the prescribed text with limited textual references ; Composes a limited response"
+        },
+        {
+          "marks": "1–4",
+          "text": "Attempts to describe some aspects of the prescribed text ; Attempts to compose a response to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    }
+  ]
+}

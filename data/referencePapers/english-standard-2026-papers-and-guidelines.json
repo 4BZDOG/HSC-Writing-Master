@@ -1,0 +1,183 @@
+{
+  "year": 2026,
+  "course": "English Standard",
+  "papers": [
+    "2026-hsc-english-standard-paper-1.pdf",
+    "2026-hsc-english-standard-paper-1-mg.pdf",
+    "2026-hsc-english-standard-paper-2.pdf",
+    "2026-hsc-english-standard-paper-2-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "key": "p1-1–5",
+      "number": "1–5",
+      "reason": "Paper 1 Section I: kept in data/referencePapers only, as earlier years"
+    },
+    {
+      "key": "p2-3(a)",
+      "number": "3(a)",
+      "reason": "Stimulus withheld for copyright (NESA: 'Due to copyright restrictions, this material cannot be displayed until permission has been obtained.')"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "key": "p1-6",
+      "number": "6",
+      "section": "II",
+      "sectionHeading": "Paper 1, Section II — Texts and Human Experiences (20 marks). Allow about 45 minutes.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does the composer of your prescribed text offer you opportunities to examine assumptions about human strength and vulnerability? In your response, make close reference to your prescribed text.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate understanding of human experiences in texts",
+        "analyse, explain and assess the ways human experiences are represented in texts",
+        "organise, develop and express ideas using language appropriate to audience, purpose and context"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Explains skilfully how the composer of their prescribed text offers them opportunities to examine assumptions about human strength and vulnerability ; Presents a perceptive response supported by well-chosen textual references from the prescribed text ; Writes a coherent and sustained response using language appropriate to audience, purpose and context"
+        },
+        {
+          "marks": "13–16",
+          "text": "Explains effectively how the composer of their prescribed text offers them opportunities to examine assumptions about human strength and vulnerability ; Presents a thoughtful response supported by relevant textual references from the prescribed text ; Writes an organised response using language appropriate to audience, purpose and context"
+        },
+        {
+          "marks": "9–12",
+          "text": "Explains how the composer of their prescribed text offers them opportunities to examine assumptions about human strength and vulnerability ; Presents a response supported by some textual references from the prescribed text ; Writes a response using variable control of language appropriate to audience, purpose and context"
+        },
+        {
+          "marks": "5–8",
+          "text": "Expresses limited understanding of how the composer of their prescribed text offers opportunities to examine assumptions about human strength and vulnerability ; Describes aspects of the prescribed text ; Writes a response with limited control of language"
+        },
+        {
+          "marks": "1–4",
+          "text": "Refers to the prescribed text in a minimal way ; Attempts to compose a response"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "key": "p2-1",
+      "number": "1",
+      "section": "I",
+      "sectionHeading": "Paper 2, Section I — Module A: Language, Identity and Culture (20 marks). Allow about 40 minutes.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse how the language of your prescribed text reflects and shapes diverse cultural perspectives. In your response, make close reference to your prescribed text.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate understanding of how ideas about language, identity and culture are expressed through texts",
+        "demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups",
+        "organise, develop and express ideas using language appropriate to audience, purpose and form"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Analyses in a highly effective manner how the language of their prescribed text reflects and shapes diverse cultural perspectives ; Presents a highly effective response using relevant, detailed references to the prescribed text ; Organises, develops and expresses ideas effectively using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "13–16",
+          "text": "Analyses effectively how the language of their prescribed text reflects and shapes diverse cultural perspectives ; Presents an effective response using relevant references to the prescribed text ; Organises, develops and expresses ideas competently using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "9–12",
+          "text": "Explains competently how the language of their prescribed text reflects and shapes diverse cultural perspectives ; Presents a competent response using adequate references to the prescribed text ; Organises, develops and expresses ideas adequately using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "5–8",
+          "text": "Describes aspects of the prescribed text with some reference to the question ; Presents a response using limited reference to the prescribed text ; Attempts to organise a response in a limited way"
+        },
+        {
+          "marks": "1–4",
+          "text": "Attempts to describe aspects of the text ; Attempts to organise a response in an elementary way"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "key": "p2-2",
+      "number": "2",
+      "section": "II",
+      "sectionHeading": "Paper 2, Section II — Module B: Close Study of Literature (20 marks). Allow about 40 minutes.",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does your prescribed text enhance your appreciation of the relationship between observations and feelings? In your response, make close reference to your prescribed text.",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate understanding of a text’s distinctive qualities and how these shape meaning",
+        "organise, develop and express ideas using language appropriate to audience, purpose and form"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Explains in a highly effective manner how their prescribed text enhances their appreciation of the relationship between observations and feelings ; Presents a highly effective response using relevant, detailed references to the prescribed text ; Organises, develops and expresses ideas highly effectively using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "13–16",
+          "text": "Explains effectively how their prescribed text enhances their appreciation of the relationship between observations and feelings ; Presents an effective response using relevant references to the prescribed text ; Organises, develops and expresses ideas effectively using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "9–12",
+          "text": "Explains competently how their prescribed text enhances their appreciation of the relationship between observations and feelings ; Presents a competent response using appropriate references to the prescribed text ; Organises and expresses ideas competently using language appropriate to audience, purpose and form"
+        },
+        {
+          "marks": "5–8",
+          "text": "Describes aspects of the prescribed text with some reference to the question ; Presents a response with limited reference to the prescribed text ; Attempts to organise a response in a limited way"
+        },
+        {
+          "marks": "1–4",
+          "text": "Attempts to describe aspects of the text ; Attempts to organise a response in an elementary way"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "key": "p2-3(b)",
+      "number": "3(b)",
+      "section": "III",
+      "sectionHeading": "Paper 2, Section III — Module C: The Craft of Writing (20 marks). Allow about 40 minutes.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how you have used language devices in part (a) to explore the joy of a moment of unexpected beauty.",
+      "stimulus": "",
+      "assessedOn": [
+        "craft language to address the demands of the question",
+        "use language appropriate to audience, purpose and form to shape meaning"
+      ],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Explains effectively how they have used language devices in part (a), using well-selected textual references ; Explains effectively how they have used language devices in part (a) to explore the joy of a moment of unexpected beauty ; Demonstrates effective control of language"
+        },
+        {
+          "marks": "4",
+          "text": "Explains competently how they have used language devices in part (a), using relevant textual references ; Explains competently how they have used language devices in part (a) to explore the joy of a moment of unexpected beauty ; Demonstrates competent control of language"
+        },
+        {
+          "marks": "3",
+          "text": "Describes how they have used language devices in part (a), using some textual references ; Describes how they have used language devices in part (a) to explore the joy of a moment of unexpected beauty ; Demonstrates sound control of language"
+        },
+        {
+          "marks": "2",
+          "text": "Attempts to explain the use of language devices in part (a) ; Attempts to explain the joy of a moment of unexpected beauty"
+        },
+        {
+          "marks": "1",
+          "text": "Attempts to respond to the question"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    }
+  ]
+}
