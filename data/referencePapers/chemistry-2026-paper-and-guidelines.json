@@ -1,0 +1,603 @@
+{
+  "year": 2026,
+  "course": "Chemistry",
+  "papers": [
+    "2026-hsc-chemistry.pdf",
+    "2026-hsc-chemistry-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    },
+    {
+      "number": "23",
+      "reason": "Requires a labelled diagram of the dissociation of NaCl drawn in the answer space; cannot be answered as text."
+    },
+    {
+      "number": "26(a)",
+      "reason": "Requires drawing structures A and B in the boxes provided."
+    },
+    {
+      "number": "27",
+      "reason": "Requires plotting the conductivity graph on the printed grid and using it in the Ksp calculation; a drawn graph."
+    },
+    {
+      "number": "28(a)",
+      "reason": "Requires drawing monomers A and B in the boxes provided."
+    },
+    {
+      "number": "36",
+      "reason": "Requires drawing the structural formula of the unknown substance in the box provided; cannot be answered as text."
+    }
+  ],
+  "edits": [
+    "33(a): row 1 'Correctly calculates Gibbs free energy and states reaction is spontaneous' -> 'Calculates Gibbs free energy correctly and states reaction is spontaneous'"
+  ],
+  "images": {
+    "24": {
+      "page": 17,
+      "alt": "Graph of pH against volume of acid added for the acetic acid/sodium acetate buffer, with X marked on the volume axis.",
+      "file": "chem-2026-24.png"
+    },
+    "25(a)": {
+      "page": 18,
+      "alt": "Table of heat of combustion, density and combustion energy for ethanol and octane.",
+      "file": "chem-2026-25.png"
+    },
+    "25(b)": {
+      "page": 18,
+      "alt": "Table of heat of combustion, density and combustion energy for ethanol and octane.",
+      "file": "chem-2026-25.png"
+    },
+    "25(c)": {
+      "page": 18,
+      "alt": "Table of heat of combustion, density and combustion energy for ethanol and octane.",
+      "file": "chem-2026-25.png"
+    },
+    "26(b)": {
+      "page": 20,
+      "alt": "Two reaction pathways from 1-methylcyclopentene, with Structures A and B as blank boxes and Structure C drawn.",
+      "file": "chem-2026-26b.png"
+    },
+    "28(b)": {
+      "page": 24,
+      "alt": "Structural formula of PET drawn as a repeating unit in brackets with subscript n.",
+      "file": "chem-2026-28b.png"
+    },
+    "29": {
+      "page": 25,
+      "alt": "Table of burette volumes for four titration trials, with the titre row.",
+      "file": "chem-2026-29.png"
+    },
+    "30": {
+      "page": 26,
+      "alt": "Structural formulae of propanone and propanamide side by side.",
+      "file": "chem-2026-30.png"
+    },
+    "32": {
+      "page": 28,
+      "alt": "Reaction scheme for propanol and butanoic acid giving propyl butanoate and water, with concentrated sulfuric acid above the arrow.",
+      "file": "chem-2026-32.png"
+    },
+    "33(a)": {
+      "page": 30,
+      "alt": "Table with ΔH and ΔS values for the combustion of glucose.",
+      "file": "chem-2026-33.png"
+    },
+    "33(b)": {
+      "page": 30,
+      "alt": "Table with ΔH and ΔS values for the combustion of glucose.",
+      "file": "chem-2026-33.png"
+    },
+    "35": {
+      "page": 32,
+      "alt": "Table of test results for solutions A to G with six test columns and a key of symbols.",
+      "file": "chem-2026-35.png"
+    }
+  },
+  "questions": [
+    {
+      "number": "21",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Complete the balanced net ionic equation for this reaction using the spaces provided.",
+      "stimulus": "When cadmium ions and sulfide ions are combined, a yellow precipitate of cadmium(II) sulfide is formed.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Provides the correct ionic equation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Cd²⁺(aq) + S²⁻(aq) → CdS(s)",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe a method, including the required equipment, to collect all relevant data needed to accurately determine the heat of neutralisation using aqueous solutions of 1.00 mol L⁻¹ HNO₃ and 1.00 mol L⁻¹ KOH. No calculations are required.",
+      "stimulus": "The neutralisation reaction between nitric acid (HNO₃) and potassium hydroxide (KOH) is exothermic.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Describes a method that includes the relevant equipment and data measurements to accurately determine the heat of neutralisation"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines a method that includes the relevant data measurements, but some equipment inappropriate or missing OR Outlines a method that includes most relevant data measurements"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines a step to collect a relevant data measurement with a relevant piece of equipment"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "1. Measure out equal volumes (or masses) of each solution using measuring cylinder/pipette (or mass balance)\n2. Measure the initial temperatures using a thermometer\n3. Combine the two solutions into a single insulated container\n4. Measure the temperature reached after combining the solutions",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain the shape of the curve between 0 mL and X mL of acid added, with reference to the buffer system.",
+      "stimulus": "A beaker contained a buffer solution of acetic acid/sodium acetate at pH = 4.5. While a strong acid was being added to the buffer solution, the pH was measured and recorded, resulting in the graph shown.\nStimulus: Graph with a vertical axis labelled pH, marked 0 and 4.5, and a horizontal axis labelled Volume of acid added (mL), marked 0 and X. The curve starts at pH 4.5 at 0 mL, falls gradually as the volume increases, meets a dotted vertical line dropped from the curve at X, then falls steeply to the horizontal axis just beyond X.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the shape of the curve with reference to the buffer equilibrium, and the component acid/base conjugate pair"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the shape of the curve with reference to a broad buffer system"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "When acid is added, the added H⁺ ions react with the conjugate base (acetate) present in the buffer to form the weak acid (acetic acid). This shifts the equilibrium towards the acid form of the buffer, consuming H⁺ ions, resisting any change in pH. This explains the plateau feature observed initially.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Outline how ethanol could be produced from renewable resources. Include a relevant chemical equation in your answer.",
+      "stimulus": "E10 is a fuel that contains a variety of hydrocarbons, including octane, with 10% added ethanol. The table compares the properties of both ethanol and octane.\nStimulus: Table with a first column that has no heading and holds the row labels, and three headed columns: Heat of combustion (kJ mol⁻¹), Density (g L⁻¹) and Combustion energy (kJ L⁻¹). Row Ethanol: 1367; 789; 23 412. Row Octane: 5470; 750; 35 293.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines how ethanol can be produced from renewable resources with a relevant equation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Ethanol can be produced by fermenting waste products from the agricultural industry. By adding yeast to plant material in the absence of oxygen the sugar will be converted to ethanol. The ethanol can be distilled and then added to the petrol.\nC₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain the effect of adding 10% (v/v) ethanol to octane in terms of overall energy produced from combustion. Include a calculation in your answer.",
+      "stimulus": "E10 is a fuel that contains a variety of hydrocarbons, including octane, with 10% added ethanol. The table compares the properties of both ethanol and octane.\nStimulus: Table with a first column that has no heading and holds the row labels, and three headed columns: Heat of combustion (kJ mol⁻¹), Density (g L⁻¹) and Combustion energy (kJ L⁻¹). Row Ethanol: 1367; 789; 23 412. Row Octane: 5470; 750; 35 293.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the effect of adding ethanol to octane and includes a relevant calculation"
+        },
+        {
+          "marks": "2",
+          "text": "Explains the effect of adding ethanol to octane"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "An ethanol molecule has less carbon to carbon bonds than octane. Thus, the amount of energy released when ethanol is burnt is lower per mole. As there is only 10% ethanol in E10 the effect is small. The energy released by burning 1 L of E10 would be 34 104.9 kJ compared to 35 293 kJ for octane.\n\nEnergy released from 1 L of E10\n\n0.9 × 35 293 + 0.1 × 23 412 = 34 104.9 kJ",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25(c)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Compare E10 fuel with octane, with reference to TWO environmental considerations.",
+      "stimulus": "E10 is a fuel that contains a variety of hydrocarbons, including octane, with 10% added ethanol. The table compares the properties of both ethanol and octane.\nStimulus: Table with a first column that has no heading and holds the row labels, and three headed columns: Heat of combustion (kJ mol⁻¹), Density (g L⁻¹) and Combustion energy (kJ L⁻¹). Row Ethanol: 1367; 789; 23 412. Row Octane: 5470; 750; 35 293.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Compares the two fuels with reference to TWO environmental factors"
+        },
+        {
+          "marks": "2",
+          "text": "Compares the two fuels with reference to ONE environmental factor"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Octane is produced from fossil fuels which are mined from the ground. Removing the fossil fuels causes significant damage to the site where they are extracted. On the other hand, producing ethanol for E10 from waste products of agriculture reduces landfill and utilises waste that would otherwise not be used, thereby reducing mining damage.\n\nThe adding of the shorter ethanol molecule to E10 fuel reduces incomplete combustion as less oxygen is required. Thus, during high energy demands, such as initial acceleration of a vehicle, less toxic carbon monoxide and soot are released relative to burning just octane.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Account for an expected spectroscopic difference in the IR and NMR (proton or carbon) spectra that would be observed between the final products of pathway 1 (Structure A) and pathway 2 (Structure C).\nSpectroscopic difference 1 (IR):\nSpectroscopic difference 2 (NMR):",
+      "stimulus": "Reaction pathways 1 and 2 use the same reaction conditions but describe two possible outcomes.\nStimulus: Two reaction pathways, each starting from 1-methylcyclopentene, a five-membered carbon ring with a CH₃ group on one carbon of a C=C double bond. Pathway 1: 1-methylcyclopentene, with H₂O and H⁺ written above the arrow, gives Structure A, a blank box; Structure A, with H⁺ / MnO₄⁻ written above the arrow, gives No reaction. Pathway 2: 1-methylcyclopentene, with H₂O and H⁺ written above the arrow, gives Structure B, a blank box; Structure B, with H⁺ / MnO₄⁻ written above the arrow, gives Structure C, drawn as a five-membered carbon ring with a CH₃ group on one ring carbon next to a ring carbon bearing a C=O (carbonyl) group, labelled (1-methylcyclopentanone).",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Accounts for a spectroscopic difference in IR and NMR observed between the final products of pathways 1 and 2"
+        },
+        {
+          "marks": "2",
+          "text": "Accounts for one spectroscopic difference in IR or NMR observed between the final products of pathways 1 and 2 OR Outlines two spectroscopic differences observed between the final products of pathways 1 and 2"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "IR: Final product of pathway 1 would show an alcohol signal (3230−3550, broad), whereas the final product for pathway 2 shows no alcohol, but does show a signal for the carbonyl group (1620−1680, sharp).\n\nNMR: Pathway 1 would yield a tertiary alcohol with symmetry, meaning only 4 carbon and 4 proton environments (4 signals each) + the alcohol proton environment would be likely down shifted.\n\nPathway 2 first forms a secondary alcohol allowing oxidation to a ketone. Therefore, it is asymmetrical with 6 carbon environments and 5 hydrogen environments.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "By accident, a third substance, ethanol, was added during the synthesis process for a batch of PET. Explain how this would affect the average polymer chain length.",
+      "stimulus": "PET (polyethylene terephthalate) is a condensation polymer.\nStimulus: Structural formula labelled PET, drawn as a repeating unit in brackets with subscript n. Reading left to right inside the brackets: a C=O group, a benzene ring, a second C=O group, an O, two CH₂ groups and a final O.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the effect of ethanol on average polymer chain length"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the effect of ethanol on average polymer chain length"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Ethanol contains only one alcohol group (−−OH; hydroxyl group). Once ethanol reacts with the acid monomer, the polymer chain can no longer continue to grow. Therefore there will be a greater number of shorter polymer chains produced overall, and so the average polymer chain length will decrease.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "29",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 5,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Determine the molecular formula of the hydrated oxalic acid including the number of water molecules.",
+      "stimulus": "The number of moles of water in solid diprotic hydrated oxalic acid (H₂C₂O₄ • nH₂O) was determined using the following procedure.\n• 6.00 g of hydrated oxalic acid was dissolved in 250.0 mL of 0.500 mol L⁻¹ KOH.\n• 25.0 mL of the solution was pipetted into a conical flask.\n• The aliquot was titrated with 0.100 mol L⁻¹ HCl.\n• A total of four titrations were completed.\nThe results of the titrations were recorded.\nStimulus: Table headed Burette volume (mL), with columns Trial 1, Trial 2, Trial 3 and Trial 4. Row Titre: 33.00, 29.60, 29.80 and 29.70.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Determines the correct formula of hydrated oxalic acid including all calculations based on the correct average titre"
+        },
+        {
+          "marks": "4",
+          "text": "Provides substantially correct calculations"
+        },
+        {
+          "marks": "3",
+          "text": "Provides partially correct calculations"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a relevant step of the calculation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Avg titre = 29.7 mL\n\nStep 1: Calculate excess KOH in sample\nn(HCl) = 0.1 × 0.0297 = 0.00297 mol\nn(KOH sample) = 0.00297 mol (ratio 1 : 1)\n\nStep 2: Calculate total excess KOH\nScale Factor = 250 / 25 = 10\nn(total excess) = 0.00297 × 10 = 0.0297 mol\n\nStep 3: Calculate reacted KOH\nn(initial KOH) = 0.5 × 0.250 = 0.125 mol\nn(reacted) = 0.125 − 0.0297 = 0.0953 mol\n\nStep 4: Moles of acid\nReaction: H₂C₂O₄ + 2KOH → K₂C₂O₄ + 2H₂O (ratio 1 : 2)\nn(acid) = 0.0953 / 2 = 0.04765 mol\n\nStep 5: Formula mass and water\nM(hydrated) = 6.00 / 0.04765 = 125.9 g mol⁻¹\nM(anhydrous H₂C₂O₄) = 90.0\nMass of water = 125.9 − 90.0 = 35.9\nMoles of water = 35.9 / 18 = 1.99 ≈ 2\n\nFormula = H₂C₂O₄ • 2H₂O",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain why propanamide has a higher boiling point than propanone, with reference to the strength of all intermolecular forces present in both compounds.",
+      "stimulus": "Propanone and propanamide both have the same number of carbon atoms. However, propanamide has a significantly higher boiling point.\nStimulus: Two structural formulae side by side, labelled Propanone (left) and Propanamide (right). Propanone: a C=O carbonyl carbon with an H₃C group on one side and a CH₃ group on the other. Propanamide: an H₃C group bonded to a CH₂ group, which is bonded to a carbonyl carbon double-bonded to O; the carbonyl carbon is also bonded to NH₂.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains why propanamide has a higher boiling point with reference to hydrogen bonding, dipole−dipole forces and dispersion forces"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a substantially correct explanation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Propanamide contains the NH₂ functional group which is able to form hydrogen bonds with the oxygen atoms of neighbouring molecules. Due to the polar nature of these forces the energy required to break these is higher than other intermolecular forces. On the other hand, propanone does not have the ability to form hydrogen bonds. Although the C=O functional group in the ketone is polar, it can only form weaker dipole−dipole forces which require less energy to break. Additionally, propanamide has NH in place of an H, meaning a greater number of electrons, and therefore higher dispersion forces present resulting in higher boiling point for propanamide.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Calculate the [OH⁻] of a 0.75 mol L⁻¹ aqueous solution of sodium hypochlorite, stating any assumptions made in your working.\n(Kb for ClO⁻ = 3.45 × 10⁻⁷)",
+      "stimulus": "Hydrochloric acid and the base, sodium hypochlorite (NaClO), are usually stored separately, as they will react to produce toxic chlorine gas, as well as water and sodium chloride.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Calculates the correct [OH⁻] of the 0.75 mol L⁻¹ sodium hypochlorite solution"
+        },
+        {
+          "marks": "2",
+          "text": "Provides substantially correct calculations"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "[ClO⁻] = 0.75 mol L⁻¹\nClO⁻(aq) + H₂O(l) ⇌ HClO(aq) + OH⁻(aq)\nKb = 3.45 × 10⁻⁷\nKb = [HClO][OH⁻] / [ClO⁻] = x² / 0.75\nAssume [HClO] = [OH⁻] = x\nAssume x is small, so 0.75 − x ≈ 0.75\n∴ [OH⁻] = 5.09 × 10⁻⁴ mol L⁻¹",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "A 2.5 L solution of 12.0 mol L⁻¹ hydrochloric acid was accidentally combined with 1.00 L of 0.75 mol L⁻¹ solution of sodium hypochlorite. Calculate the maximum volume of chlorine gas (at 25°C and 100 kPa) that would be released from this accident. Include a relevant balanced chemical equation, with states shown.",
+      "stimulus": "Hydrochloric acid and the base, sodium hypochlorite (NaClO), are usually stored separately, as they will react to produce toxic chlorine gas, as well as water and sodium chloride.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Calculates correct maximum volume of Cl₂ ; Provides a correctly balanced chemical equation including all correct states"
+        },
+        {
+          "marks": "3",
+          "text": "Provides partially correct calculations and chemical equation"
+        },
+        {
+          "marks": "2",
+          "text": "Provides relevant steps"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "2HCl(aq) + NaClO(aq) → NaCl(aq) + H₂O(l) + Cl₂(g)\n\nn(HCl) = 12.0 × 2.5 = 30 mol\n\nn(NaClO) = 0.75 × 1.00 = 0.75 mol\n\nFrom the chemical equation n(Cl₂) = n(NaClO) (limiting reagent)\n\n∴ n(Cl₂) = 0.75 mol\n∴ V(Cl₂) = 0.75 × 24.79 (molar volume at 25°C and 100 kPa)\n= 18.6 L",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 7,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "With reference to collision theory and the effect of temperature on equilibrium reactions, justify the conditions used in the school laboratory to maximise the yield of propyl butanoate. In your answer, explain TWO safety considerations (other than the use of personal protective equipment) when conducting this experiment.",
+      "stimulus": "Propyl butanoate can be produced in a school laboratory using propanol and butanoic acid.\nThe reaction mixture is heated under reflux in the presence of concentrated sulfuric acid for at least 30 minutes. The products are separated using a separating funnel.\nStimulus: Reaction scheme: propanol + butanoic acid, with concentrated sulfuric acid written above a reversible arrow, giving propyl butanoate + water. ΔH = −3.6 kJ mol⁻¹ is written to the right of the products.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Justifies the conditions used to maximise the yield, with reference to collision theory, equilibrium, temperature ; Explains TWO safety considerations"
+        },
+        {
+          "marks": "6",
+          "text": "Justifies most of the conditions used to maximise the yield ; Describes TWO safety considerations"
+        },
+        {
+          "marks": "4–5",
+          "text": "Demonstrates a sound understanding of the conditions used to maximise the yield ; Identifies TWO safety considerations"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines some condition(s) needed to produce an ester"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Excess of alcohol/acid – additional molecules of reactant will increase the number of successful collisions driving the equilibrium to product formation",
+        "Concentrated sulfuric acid – acts as a catalyst speeding up both reactions, reaching equilibrium faster",
+        "Concentrated sulfuric acid – dehydrating agent will remove water, which is a product, driving equilibrium towards product formation",
+        "Slightly exothermic but adding heat, per collision theory, helps molecules overcome activation energy",
+        "Refluxing – reactants are volatile and will vaporise therefore driving the equilibrium to the left; refluxing prevents them from evaporating",
+        "The use of a heat mantle would reduce risk of combustion since reactants are flammable",
+        "Concentrated sulfuric acid is corrosive therefore this should be added by a teacher within a controlled environment in small quantities",
+        "A fumehood should be used when measuring out reactants as they are volatile and can cause headaches"
+      ]
+    },
+    {
+      "number": "33(a)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "By calculating Gibbs free energy (ΔG) for the combustion of glucose, determine whether the reaction is spontaneous at 298 K.",
+      "stimulus": "The combustion of glucose (C₆H₁₂O₆) results in the formation of carbon dioxide and water.\nThe changes in enthalpy (ΔH) and entropy (ΔS) for this reaction under standard conditions (25°C, 100 kPa) are shown in the table.\nStimulus: Table with two headed columns, ΔH and ΔS, and one data row: −2803 kJ mol⁻¹ under ΔH and 262 J mol⁻¹ K⁻¹ under ΔS.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Calculates Gibbs free energy correctly and states reaction is spontaneous"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "ΔG = ΔH − TΔS°\n= −2803 − 298 × 0.262\n= −2881 kJ mol⁻¹\n\nFor a reaction to be spontaneous ΔG < 0, thus the reaction is spontaneous at 298 K.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "33(b)",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "With reference to changes in enthalpy, entropy, bond energy and Gibbs free energy, explain why the combustion of glucose is not an equilibrium reaction.",
+      "stimulus": "The combustion of glucose (C₆H₁₂O₆) results in the formation of carbon dioxide and water.\nThe changes in enthalpy (ΔH) and entropy (ΔS) for this reaction under standard conditions (25°C, 100 kPa) are shown in the table.\nStimulus: Table with two headed columns, ΔH and ΔS, and one data row: −2803 kJ mol⁻¹ under ΔH and 262 J mol⁻¹ K⁻¹ under ΔS.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains why combustion of glucose is not an equilibrium reaction in terms of enthalpy, entropy, bond energy and Gibbs free energy"
+        },
+        {
+          "marks": "2",
+          "text": "Describes why combustion of glucose is not an equilibrium reaction"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The combustion reaction releases a large amount of energy (enthalpy) as the chemical bonds of the products store significantly less energy than the chemical bonds of the reactants. The combustion of glucose has less moles of reactants than moles of products, significantly increasing the entropy. As a result of the increase in entropy and the release of energy, (ΔH < 0), Gibbs free energy does not equal zero and therefore the reaction cannot be classified as an equilibrium reaction.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "34",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Determine the concentration in parts per million (ppm) of phosphate ions in the water sample.",
+      "stimulus": "An agricultural water sample contains phosphate ions. An analysis to quantify the concentration of phosphate ions is carried out using the following procedure.\n1. A 25.0 mL sample of water is collected (assume its density is 1.00 g mL⁻¹).\n2. Excess cobalt(II) nitrate (aq) is added, forming a precipitate of cobalt(II) phosphate.\n3. Gravimetric filtration is conducted with the product being dried to constant mass prior to being weighed, with a final mass of cobalt(II) phosphate of 0.842 g.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Calculates number of moles, mass and concentration (ppm) of phosphate ions in the water sample"
+        },
+        {
+          "marks": "3",
+          "text": "Calculates moles, mass and concentration (ppm) of phosphate ions in the water sample with minor errors"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some steps of the calculation of phosphate ions in the water sample"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "3Co²⁺ + 2PO₄³⁻ → Co₃(PO₄)₂\nTherefore, 2 : 1 ratio of phosphate ions to cobalt(II) phosphate precipitate\n\nMM(Co₃(PO₄)₂) = 366.74 g mol⁻¹\nn(Co₃(PO₄)₂) = 0.842 / 366.74 = 2.30 × 10⁻³ mol\nn(PO₄³⁻) = 2 × 2.30 × 10⁻³ mol\nm(PO₄³⁻) = (4.60 × 10⁻³) × (94.97) = 0.436 g\n\n% PO₄³⁻ = 0.436 / 25 × 100 = 1.74%\n∴ C(PO₄³⁻) in water sample = 17 400 ppm\n\nOR: Alternative working once mass determined.\n\n0.436 g = 436 mg in 0.025 L\nC(PO₄³⁻) = 436 / 0.025 = 17 440 mg L⁻¹\n= 17 440 ppm",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "35",
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "marks": 8,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Where possible, identify the seven unknown ions, justifying the identification.\nWhere needed, recommend an additional test to help identify the ions.",
+      "stimulus": "A student was asked to identify seven unique ions within aqueous solutions, labelled A, B, C, D, E, F and G.\nThe student was told that the solutions were either sodium salts of anions or nitrate salts of metallic cations.\nThe anions (sodium salts) could be CO₃²⁻, Cl⁻, I⁻ or PO₄³⁻.\nThe cations (nitrate salts) could be Ba²⁺, Cu²⁺, Mg²⁺ or Pb²⁺.\nObservations and results of tests are recorded in the table.\nStimulus: Table with a header row, Addition of …, over six test columns: pH (Test 1), NH₃ (dropwise) (Test 2), HCl (Test 3), Na₂CO₃ (Test 4), Ba(NO₃)₂ (Test 5) and AgNO₃ (Test 6). Row A: pH >7; NH₃ –; HCl Bubbles formed; Na₂CO₃ –; Ba(NO₃)₂ W; AgNO₃ W. Row B: pH 7; NH₃ –; HCl –; Na₂CO₃ –; Ba(NO₃)₂ –; AgNO₃ Y. Row C: pH ≫7; NH₃ –; HCl –; Na₂CO₃ –; Ba(NO₃)₂ W; AgNO₃ Y. Row D: pH 7; NH₃ Pale BL dissolves to dark blue solution; HCl –; Na₂CO₃ GR to BG; Ba(NO₃)₂ –; AgNO₃ –. Row E: pH 7; NH₃ Faint W; HCl W; Na₂CO₃ W; Ba(NO₃)₂ –; AgNO₃ –. Row F: pH 7; NH₃ Faint W; HCl –; Na₂CO₃ W; Ba(NO₃)₂ –; AgNO₃ –. Row G: pH 7; NH₃ Faint W; HCl –; Na₂CO₃ W; Ba(NO₃)₂ –; AgNO₃ –. Key below the table: – = no visible reaction; W = white precipitate; Y = yellow precipitate; GR = green precipitate; BL = blue precipitate; BG = blue-green precipitate; Faint = not much precipitate.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Identifies all ions for which tests are conclusive ; Provides sufficient justifications ; Recommends a necessary alternative test"
+        },
+        {
+          "marks": "6–7",
+          "text": "Identifies most ions for which tests are conclusive ; Provides most relevant justifications ; Recommends a necessary alternative test"
+        },
+        {
+          "marks": "4–5",
+          "text": "Identifies most ions for which tests are conclusive ; Provides some justifications"
+        },
+        {
+          "marks": "2–3",
+          "text": "Identifies some ions for which tests are conclusive ; Provides reason(s)"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "A is CO₃²⁻. Carbonates react with acid to form carbon dioxide gas.",
+        "B and C must also be anions as they react with cations.",
+        "D, E, F and G must be cations as they react with anions or ammonia. Ammonia solution is a source of hydroxide ions.",
+        "B is either I⁻ or PO₄³⁻. A yellow precipitate is formed with silver, but as there is no precipitate with Ba²⁺, it must be I⁻.",
+        "C is PO₄³⁻. The solution is basic, it forms a yellow precipitate with Ag⁺, and a white precipitate with Ba²⁺.",
+        "D is Cu²⁺. It forms a pale blue precipitate with OH⁻ (from the NH₃ solution) which dissolves in excess NH₃ to form the blue Cu(NH₃)₄²⁺ complex.",
+        "E is consistent with Pb²⁺, as it forms a white precipitate with chloride ions. The chlorides of the other possible cations are soluble.",
+        "F and G are either Mg²⁺ or Ba²⁺. They both form insoluble carbonates. Cu²⁺ and Pb²⁺ have already been identified as solutions D and E.",
+        "To distinguish between Mg²⁺ and Ba²⁺ a flame test should be used: Mg²⁺ is colourless, Ba²⁺ is green."
+      ]
+    }
+  ]
+}

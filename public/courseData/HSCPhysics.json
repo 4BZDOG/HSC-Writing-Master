@@ -18927,6 +18927,71 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-31",
+                    "question": "Explain TWO improvements that could be made to this experiment to test the hypothesis.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "PY-12WS-05",
+                      "PY-12WS-06"
+                    ],
+                    "markerNotes": [
+                      "The table supports the first improvement: copper trials range from 10 s to 18 s, an 8 s spread, so the variation is random and more trials improve the average. The second targets the stopwatch and reaction time, a timing error that repeating the trials does not remove.",
+                      "A candidate who says \"use a more accurate timer\" has named a change without saying which error it removes. The top row needs the error each change addresses, not an instrument name alone."
+                    ],
+                    "commonStudentErrors": [
+                      "Suggests changes unrelated to the hypothesis, such as a longer pipe, when the question is about eddy currents.",
+                      "Says repeating the trials removes reaction-time error, which mixes random and systematic error.",
+                      "Says \"be more careful\" or \"do it again\" without naming a change to the method."
+                    ],
+                    "keywords": [
+                      "more trials",
+                      "random error",
+                      "light gates",
+                      "reaction time",
+                      "average time",
+                      "highly variable"
+                    ],
+                    "markingCriteria": "4 marks: Explains TWO improvements that could be made to the experiment to test the hypothesis\n3 marks: Explains an improvement that could be made to the experiment to test the hypothesis\n2 marks: Describes improvements that could be made to the experiment to test the hypothesis\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-31-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "The data in the table is highly variable, so more trials for each pipe type would decrease the effect of random error, improving consistency and making the average time more reliable.\n\nUsing more sophisticated technology, such as light gates, to measure the time of each trial would remove error due to reaction time in measurement and increase the accuracy.",
+                        "feedback": "Meets the top row: explains two improvements, more trials to reduce the random error shown by the 8 s spread, and light gates to remove reaction-time error, each with its effect on the average or the accuracy.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-31-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Repeat the experiment more times to get better results. Use a more accurate timer.",
+                        "feedback": "Meets the 2-mark row: describes two improvements, but neither is explained. Explaining why more trials help, and why light gates help, would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-31-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The experiment could be improved.",
+                        "feedback": "Meets the 1-mark row: a relevant but general statement with no change named. Naming a specific change to the method, such as more trials, would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "An experiment was conducted to investigate the motion of a very strong rare-earth magnet moving through pipes of identical dimensions but made of different materials.\n\nStudents hypothesised that due to the production of eddy currents, the magnet would fall slowest through the copper pipe.\n\nThe time taken for the magnet to fall through each pipe was measured using a stopwatch and recorded in the table below.\n\nStimulus: Diagram of three vertical pipes of the same length, labelled Copper, Aluminium and PVC plastic, with a length of 1 m marked beside them. Table titled Time taken to fall (s), with columns Trial, Copper, Aluminium and PVC plastic: Trial 1 gives 10, 8 and 0.5; Trial 2 gives 18, 11 and 1.1; Trial 3 gives 14, 14 and 0.8; Average gives 14, 11 and 0.8.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "31",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+                    "scenarioImage": {
+                      "id": "prompt-phy-hsc-2026-31",
+                      "alt": "Three pipes labelled Copper, Aluminium and PVC plastic beside a 1 m marker, above a table of fall times for three trials and their average.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-2026-31.png"
+                    }
                   }
                 ]
               },
@@ -20292,6 +20357,63 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-24c",
+                    "question": "Qualitatively account for these differences.",
+                    "totalMarks": 3,
+                    "verb": "ACCOUNT",
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Two causes need separate accounts. Gravity: the Moon's weaker field gives a smaller weight force, so the vertical velocity changes more slowly and the flight is longer and higher. Air: friction on Earth slows both components, so the horizontal distance is shorter.",
+                      "The stem asks for a qualitative account, so no calculation is needed. A candidate who recalculates the Earth flight with g = 9.8 m s⁻² has spent time without adding to the account."
+                    ],
+                    "commonStudentErrors": [
+                      "Says the Moon ball travels further because there is less gravity, with no link to the time of flight or the horizontal component.",
+                      "Gives gravity as the only difference, so the air-resistance account of the horizontal distance is missing."
+                    ],
+                    "keywords": [
+                      "gravity",
+                      "weight force",
+                      "time of flight",
+                      "maximum height",
+                      "friction",
+                      "horizontal distance"
+                    ],
+                    "markingCriteria": "3 marks: Accounts qualitatively for differences in horizontal and vertical components of the ball’s flight\n2 marks: Accounts for a difference in the horizontal or vertical component of the ball’s flight; OR; Outlines differences in both the horizontal and vertical components of the ball’s flight\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-24c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Since the Earth’s gravity is stronger than the Moon’s, the ball will be pulled downward with greater weight force resulting in a shorter time of flight and lower maximum height.\n\nThe air in the Earth’s atmosphere will cause friction on the ball, slowing both the horizontal and vertical components, thus reducing the horizontal distance travelled.",
+                        "feedback": "Meets the top row: accounts for the vertical difference through the stronger weight force and the shorter time of flight, and for the horizontal difference through friction slowing both components.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-24c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Earth has stronger gravity, so the ball falls sooner and the flight is shorter. Air also slows the ball.",
+                        "feedback": "Meets the 2-mark row: accounts for one difference, the shorter time of flight from stronger gravity, and only outlines the air. Saying that friction slows the horizontal motion, and so shortens the distance, would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-24c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Moon has less gravity than Earth, and there is air on Earth.",
+                        "feedback": "Meets the 1-mark row: relevant facts about gravity and air, but neither is linked to a change in the flight. Explaining how a weaker weight force changes the vertical motion would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.\n\nWhen a similar ball is hit with the same launch velocity on Earth as on the Moon, the horizontal and vertical components of the ball’s flight on Earth are different.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(c)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -20414,12 +20536,111 @@
               {
                 "id": "dp-phy-12-advanced-mechanics-1-3",
                 "description": "Calculate the time of flight, maximum height, range and final velocity of a projectile using s⃗ = u⃗t + (1 / 2)a⃗t², v⃗ = u⃗ + a⃗t and v⃗² = u⃗² + 2a⃗s⃗",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-phy-hsc-2026-24a",
+                    "question": "Show that the maximum height reached by the ball is 4.6 m.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "At the top of the flight the vertical velocity is zero, so the rise takes half the flight time, 2.4 s. The sample uses the second half of the flight, which starts from rest at the top; this is the cleanest route to the target.",
+                      "This is a show-that stem, so the working must reach 4.6 m by a stated route. Writing 4.6 m without the substitution does not show it, since the value is already given in the question."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses the full 4.8 s in ½at², giving 18.4 m, which is four times the target rather than double it.",
+                      "Uses Earth's g = 9.8 m s⁻² rather than the Moon's 1.6 m s⁻² given in the stem."
+                    ],
+                    "keywords": [
+                      "maximum height",
+                      "midpoint",
+                      "second half",
+                      "v_y",
+                      "a_y",
+                      "s_y = v_y t + ½ a_y t²"
+                    ],
+                    "markingCriteria": "2 marks: Shows that the maximum height reached by the ball was 4.6 m\n1 mark: Performs a relevant calculation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-24a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "At the midpoint of the ball’s flight, it will reach maximum height. Considering the second half of its flight,\ns_y = v_y t + ½ a_y t²\n= 0 + ½ × 1.6 × 2.4²\n= 4.6 m",
+                        "feedback": "Meets the top row: finds that the maximum height is reached at the midpoint of the flight, then shows s_y = ½ × 1.6 × 2.4² = 4.6 m. The target is reached by stated working.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-24a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "s = ½ × 9.8 × 2.4²\n= 28.2 m",
+                        "feedback": "Meets the 1-mark row: performs a relevant kinematics calculation on the second half of the flight. It uses Earth's g = 9.8 m s⁻² rather than the Moon's 1.6 m s⁻², giving 28.2 m, which does not match the target. Using 1.6 m s⁻² gives 4.6 m and reaches the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(a)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  }
+                ]
               },
               {
                 "id": "dp-phy-12-advanced-mechanics-1-4",
                 "description": "Solve problems involving projectiles to analyse the relationships between launch angle, initial velocity, launch height, maximum height, time of flight, final velocity and horizontal range",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-phy-hsc-2026-24b",
+                    "question": "Calculate the ball’s launch angle.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Horizontal velocity is constant over the flight because no horizontal force acts, so v_x = s_x / t gives the component directly. The angle then comes from cos θ = v_x / u with the launch speed u = 8.8 m s⁻¹.",
+                      "Rounding v_x to 7.9 before dividing gives 26.1°; the unrounded value gives 25.9°. Both round to 26°, so the final answer should be given to the nearest degree and the rounding kept out of the working."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses sin θ = v_x / u rather than cos θ, which gives about 64°.",
+                      "Divides the range by the launch speed, 38 / 8.8 = 4.3, which is greater than 1 and so has no angle."
+                    ],
+                    "keywords": [
+                      "v_x",
+                      "s_x / t",
+                      "cos θ",
+                      "cos⁻¹",
+                      "θ"
+                    ],
+                    "markingCriteria": "2 marks: Calculates the ball’s launch angle\n1 mark: Performs a relevant calculation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-24b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "v_x = s_x / t\n= 38 / 4.8\n= 7.9 m s⁻¹\ncos θ = 7.9 / 8.8\nθ = cos⁻¹(7.9 / 8.8)\nθ = 26°",
+                        "feedback": "Meets the top row: finds v_x = s_x / t = 7.9 m s⁻¹ and uses cos θ = v_x / u to give θ = 26°. Each step is shown, so the angle can be traced.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-24b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "cos θ = 38 / 8.8\nθ = cos⁻¹(38 / 8.8)",
+                        "feedback": "Meets the 1-mark row: sets up a relevant cosine relation, but divides the horizontal range (38 m) by the launch speed, so the ratio is 4.3 and no angle exists. Finding v_x = 38 / 4.8 first, then cos θ = v_x / 8.8, reaches the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "An astronaut hit a golf ball on a level part of the Moon, where g_Moon = 1.6 m s⁻². The ball was hit with a launch velocity of 8.8 m s⁻¹ and it travelled for 4.8 seconds before landing on the Moon’s surface 38 m away. Assume there is no air on the Moon.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "24(b)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  }
+                ]
               },
               {
                 "id": "dp-phy-12-advanced-mechanics-1-5",
@@ -21416,6 +21637,60 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-21b",
+                    "question": "Describe the trajectory of the stone if it is released from the tyre at the position shown and travels unobstructed until it hits the road.",
+                    "totalMarks": 2,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "The stone leaves along the tangent to the circle, which at the position shown is horizontal and to the left, the direction of the motorcycle. A trajectory that starts pointing outward from the centre is wrong.",
+                      "A full description has two phases: the horizontal start, then the parabolic fall under gravity alone. Naming the shape as parabolic, not just curved, separates the top row from a general description."
+                    ],
+                    "commonStudentErrors": [
+                      "Says the stone flies radially outward from the centre of the wheel.",
+                      "Describes a straight line to the road, or says the stone keeps moving in a circle after release."
+                    ],
+                    "keywords": [
+                      "initially",
+                      "horizontally",
+                      "parabolic path",
+                      "hits the ground",
+                      "to the left"
+                    ],
+                    "markingCriteria": "2 marks: Describes the trajectory of the stone\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-21b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The stone will initially fly out horizontally to the left, then follow a parabolic path until it hits the ground.",
+                        "feedback": "Meets the top row: describes the horizontal start to the left and the parabolic path to the ground, which together give the trajectory. Naming the start direction and the parabolic shape is what the top row needs.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-21b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It travels in a curve and then falls to the road.",
+                        "feedback": "Meets the 1-mark row: gives relevant information that the stone falls to the road, but the trajectory is vague. It names no starting direction and does not say the path is parabolic; stating both would reach the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A motorcycle has a tyre with a radius of 320 mm. A small stone is stuck in a groove of the tyre. The tyre is rolling without slipping.\n\nStimulus: Diagram of a motorcycle wheel seen from the side. An arrow labelled Motion of motorcycle points left. The radius is marked from the centre to the rim as R = 320 mm. A magnified circle, joined to the rim by a line, shows a small stone sitting in a groove of the tyre, labelled Stone.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(b)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+                    "scenarioImage": {
+                      "id": "prompt-phy-hsc-2026-21b",
+                      "alt": "Motorcycle wheel with its radius marked R = 320 mm and the direction of motion arrowed to the left, with an inset showing a stone stuck in a groove of the tyre.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-2026-21a.png"
+                    }
                   }
                 ]
               },
@@ -22024,7 +22299,62 @@
               {
                 "id": "dp-phy-12-advanced-mechanics-2-11",
                 "description": "Solve quantitative problems involving uniform circular motion",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-phy-hsc-2026-21a",
+                    "question": "Calculate the speed of the motorcycle when the centripetal force on the stone is equal to its weight.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "The top row rewards the force balance written as a statement, F_c = F_w, before any number is substituted. A bare substitution into v = √(gr) does not show it.",
+                      "The stimulus gives the radius as 320 mm, and the sample converts it to 0.32 m. A candidate who keeps millimetres gets a speed about 32 times too large, so the unit of every substituted value needs checking."
+                    ],
+                    "commonStudentErrors": [
+                      "Substitutes the radius as 320 in v = √(9.8 × r), giving 56 m s⁻¹.",
+                      "Writes the centripetal force as mv/r rather than mv²/r, and cannot rearrange it to a speed."
+                    ],
+                    "keywords": [
+                      "F_c",
+                      "F_w",
+                      "mv²/r",
+                      "√(9.8 × 0.32)",
+                      "1.8 m s⁻¹"
+                    ],
+                    "markingCriteria": "2 marks: Calculates the speed of the motorcycle when F_c = F_w\n1 mark: Performs a relevant calculation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-21a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "F_w = mg = F_c = mv²/r\nv = √(9.8 × 0.32)\n= 1.8 m s⁻¹",
+                        "feedback": "Meets the top row: sets F_c = F_w, so mv²/r = mg, and substitutes the radius as 0.32 m to reach 1.8 m s⁻¹. This is NESA's own answer; keeping the radius in metres and showing the balance is what the top row checks.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-21a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "v = √(9.8 × 320)\n= 56.0 m s⁻¹",
+                        "feedback": "Meets the 1-mark row: performs a relevant calculation from the centripetal condition, but substitutes the radius in millimetres (320) rather than 0.32 m. The result is about 32 times the correct 1.8 m s⁻¹. Converting the radius first, and writing F_c = F_w, would reach the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "A motorcycle has a tyre with a radius of 320 mm. A small stone is stuck in a groove of the tyre. The tyre is rolling without slipping.\n\nStimulus: Diagram of a motorcycle wheel seen from the side. An arrow labelled Motion of motorcycle points left. The radius is marked from the centre to the rim as R = 320 mm. A magnified circle, joined to the rim by a line, shows a small stone sitting in a groove of the tyre, labelled Stone.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21(a)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+                    "scenarioImage": {
+                      "id": "prompt-phy-hsc-2026-21a",
+                      "alt": "Motorcycle wheel with its radius marked R = 320 mm and the direction of motion arrowed to the left, with an inset showing a stone stuck in a groove of the tyre.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-2026-21a.png"
+                    }
+                  }
+                ]
               },
               {
                 "id": "dp-phy-12-advanced-mechanics-2-12",
@@ -22393,6 +22723,64 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2025-36.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-28",
+                    "question": "Use calculations to predict whether the asteroid will escape from the Sun’s gravitational field.",
+                    "totalMarks": 3,
+                    "verb": "PREDICT",
+                    "linkedOutcomes": [
+                      "PY-12-01",
+                      "PY-11-01"
+                    ],
+                    "markerNotes": [
+                      "The sample compares energies per kilogram, K = 3.48 × 10⁸ J kg⁻¹ with |U| = 1.62 × 10⁷ J kg⁻¹, so the mass cancels. A candidate who keeps m as a symbol and shows it cancelling has the same answer; one who uses a numerical mass without reason has not explained the comparison.",
+                      "The Sun's radius (6.96 × 10⁸ m) is not needed at a distance of 8.21 × 10¹² m, and the sample rightly uses the distance from the Sun's centre. Using the radius as r is a set-up error that reverses the prediction."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses 8.21 × 10⁹ as the distance in metres without converting from km, giving |U| about 1.6 × 10¹⁰ J kg⁻¹ and the wrong prediction.",
+                      "Uses the Sun's radius as r, giving |U| about 1.9 × 10¹¹ J kg⁻¹, and predicts that the asteroid cannot escape.",
+                      "Uses 26.4 in m s⁻¹ without converting from km s⁻¹, making K a million times too small."
+                    ],
+                    "keywords": [
+                      "U = −GMm/r",
+                      "K = ½mv²",
+                      "|U|",
+                      "energy required to overcome U",
+                      "escape"
+                    ],
+                    "markingCriteria": "3 marks: Predicts correctly whether the asteroid will escape from the Sun’s gravitational field using calculations\n2 marks: Predicts whether the asteroid will escape from the Sun’s gravitational field using calculation(s) with minor error(s)\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-28-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "U = −GMm/r\n= −(6.67 × 10⁻¹¹ × 2.0 × 10³⁰ × m)/(8.21 × 10¹²)\n|U| = m × 1.62 × 10⁷ J/kg\nK = ½mv²\n= ½m × (26.4 × 10³)²\nK = m × 3.48 × 10⁸ J/kg\nK is greater than the energy required to overcome U.\n∴ The object will escape the Sun’s gravitational field.",
+                        "feedback": "Meets the top row: calculates U = −GMm/r and K = ½mv² with the speed in m s⁻¹, compares them per kilogram, and predicts escape. The comparison and its conclusion are what the row needs.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-28-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "K = ½mv² = m × 3.5 × 10⁸ J kg⁻¹\n|U| = m × 1.6 × 10⁷ J kg⁻¹\nK is much bigger, so it will escape.",
+                        "feedback": "Meets the 2-mark row: predicts escape from two energies with the right orders of magnitude, but the potential is not written from U = −GMm/r with its numbers, and \"much bigger\" replaces the comparison. Showing the substitution and stating K > |U| would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-28-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The asteroid is moving away from the Sun, so it will probably escape.",
+                        "feedback": "Meets the 1-mark row: a relevant but unsupported prediction, with no energy calculation. Calculating the kinetic and potential energies per kilogram would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "An asteroid, presently at 8.21 × 10⁹ km from the Sun, is moving away from the Sun at 26.4 km s⁻¹. The Sun has a mass of 2.0 × 10³⁰ kg and a radius of 6.96 × 10⁸ m.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "28",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -23798,6 +24186,64 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-32",
+                    "question": "Assess the accuracy of this statement. Include suitable physics principles and calculations in your answer.",
+                    "totalMarks": 8,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "A top answer assesses the claim, that gravity is present at 429 km so the statement is inaccurate, and quantifies it. The sample gives g at the orbital radius 6.8 × 10⁶ m as 8.7 m s⁻², then the orbital speed v = √(8.7 × 6.8 × 10⁶) ≈ 7.7 × 10³ m s⁻¹. Calculating g alone is a middle-row answer.",
+                      "The sample calls the ISS orbit \"elliptical\". The orbit is close to circular, and the sample's own calculation uses a circular-orbit relation (a_c = v²/r). The word is a factual slip; markers should not reward it, and candidates should describe the orbit as circular or nearly circular."
+                    ],
+                    "commonStudentErrors": [
+                      "Accepts the statement as correct because there is no gravity in space, without a field value at 429 km.",
+                      "Uses the Earth's radius (6.37 × 10⁶ m) rather than the orbital radius (6.8 × 10⁶ m), giving about 9.9 m s⁻², the surface value rather than the orbit value.",
+                      "Puts the altitude 429 km into the formula as the radius, giving a field of about 2200 m s⁻²."
+                    ],
+                    "keywords": [
+                      "orbital radius",
+                      "field strength g",
+                      "F = GMm/r²",
+                      "a_c = v²/r",
+                      "continuously fall",
+                      "orbital velocity"
+                    ],
+                    "markingCriteria": "8 marks: Provides a comprehensive assessment of the statement; Uses physics principles to quantitatively and qualitatively addresses the nature of gravity in space and the effects of gravity on an orbiting body\n6-7 marks: Provides a sound assessment of the statement; Uses physics principles to quantitatively and qualitatively addresses the nature of gravity in space and the effects of gravity on an orbiting body\n4-5 marks: Provides some assessment of the statement; Quantitatively OR qualitatively describes the nature of gravity in space and the effects of gravity on an orbiting body\n2-3 marks: Describes the nature of gravity in space; OR; Outlines the effects of gravity on an orbiting body\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-32-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 8,
+                        "answer": "The statement is inaccurate because there is gravity in space. Any massive object has a gravitational field that extends an infinite distance from that object, although the field strength g is proportional to 1/r² so an object’s gravity becomes very weak at great distances.\n\nThe International Space Station (ISS) orbits at an altitude of 429 km above the Earth’s surface, giving an orbital radius of 6.8 × 10⁶ m. Substituting into the relevant equation,\nF = GMm/r²\na = GM/r²\n= (6.67 × 10⁻¹¹ × 6.0 × 10²⁴)/(6.8 × 10⁶)²\n= 8.7 m s⁻²\n\nThe Earth’s gravitational field is 8.7 m s⁻² aboard the ISS, slightly weaker than it is at the Earth’s surface.\n\nAstronauts ‘float’ within the ISS because the Earth’s gravity causes both the astronauts and the ISS to continuously fall towards the centre of the Earth at the same rate. Weight, the force due to gravity, prevents the ISS and its astronauts from flying away from the Earth by constantly changing their direction and establishing a stable, elliptical orbit. With an acceleration due to gravity of 8.7 m s⁻² and an orbital radius of 6.8 × 10⁶ m, the ISS requires an orbital velocity:\na_c = v²/r\n8.7 = v²/(6.8 × 10⁶)\nv = √(8.7 × 6.8 × 10⁶)\n= 7.7 × 10³ m s⁻¹",
+                        "feedback": "Meets the top row: assesses the statement as inaccurate, quantifies gravity at the orbit (8.7 m s⁻²) and the orbital speed, and explains that the station and astronauts fall together.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-32-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The statement is wrong because gravity acts in orbit. At 429 km the field is about 8.7 m s⁻², most of its surface value, so the station and astronauts are in free fall. Astronauts float because they fall around the Earth together with the station.",
+                        "feedback": "Meets the 5-mark row: gives the quantitative field at the orbit and the free-fall idea, but no orbital speed and no link to circular motion. Adding v = √(gr), giving about 7.7 × 10³ m s⁻¹, would reach the top rows.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-32-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "There is gravity in space. Astronauts float because they are falling.",
+                        "feedback": "Meets the 2-mark row: describes the presence of gravity and an effect on the orbiting body in outline only. It has no calculation and does not explain why falling does not bring them to Earth. A value for g at the station and a link to the orbital speed would lift it.",
+                        "band": 2
+                      }
+                    ],
+                    "scenario": "Astronauts aboard the International Space Station orbit Earth every 92.5 minutes at an altitude of 429 km above Earth’s surface. A common belief is outlined in the statement:\nAstronauts float because there is no gravity in space.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "32",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -24637,6 +25083,62 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2020-34a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-35a",
+                    "question": "Calculate the voltage required for a 100 m long particle accelerator to accelerate ²⁰⁸Pb⁸²⁺ ions from rest to a speed of 0.01c. Relativistic effects should be ignored in this calculation.",
+                    "totalMarks": 3,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "The energy route is the top row: the work qV done on the ion equals the kinetic energy it gains from rest. The 100 m length is not needed for the voltage; it gives only the average field, E = V/d ≈ 1.2 × 10³ V m⁻¹, if asked.",
+                      "The charge is set by the 82 protons, so q = 82 × 1.602 × 10⁻¹⁹ C. The 126 neutrons are a distractor, and the ion has no electrons, so its charge is +82e."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses the mass number 208 for the charge, giving q = 208 × 1.602 × 10⁻¹⁹ C.",
+                      "Leaves out the ½ in K = ½mv², which doubles the voltage to about 2.4 × 10⁵ V.",
+                      "Uses 0.01 as a speed in m s⁻¹ rather than 3.00 × 10⁶ m s⁻¹, giving a voltage of about 10⁻¹² V."
+                    ],
+                    "keywords": [
+                      "W = qV",
+                      "K = ½mv²",
+                      "0.01c",
+                      "1.2 × 10⁵ V"
+                    ],
+                    "markingCriteria": "3 marks: Calculates the voltage required\n2 marks: Makes progress towards calculating the voltage\n1 mark: Performs a relevant calculation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-35a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "v = 0.01c\n= 0.01 × 3.00 × 10⁸\n= 3.00 × 10⁶ m s⁻¹\nK = ½mv²\n= ½ × 3.482 × 10⁻²⁵ × (3.00 × 10⁶)²\n= 1.57 × 10⁻¹² J\nW = qV\n1.57 × 10⁻¹² = 82 × 1.602 × 10⁻¹⁹ × V\nV = 1.57 × 10⁻¹² / (82 × 1.602 × 10⁻¹⁹)\n= 1.2 × 10⁵ V",
+                        "feedback": "Meets the top row: converts 0.01c to 3.00 × 10⁶ m s⁻¹, finds K = 1.57 × 10⁻¹² J, and solves W = qV with q = 82 × 1.602 × 10⁻¹⁹ C to give V = 1.2 × 10⁵ V. Each step is shown.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-35a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "K = ½ × 3.482 × 10⁻²⁵ × (3.00 × 10⁶)² = 1.57 × 10⁻¹² J\nW = qV, so V = 1.57 × 10⁻¹² / q",
+                        "feedback": "Meets the 2-mark row: the kinetic energy is correct and the energy route is set up, but the charge is not substituted in coulombs, so no voltage is found. Writing q = 82 × 1.602 × 10⁻¹⁹ C and dividing gives 1.2 × 10⁵ V, the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-35a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "V = 1.57 × 10⁻¹² / 82 = 1.9 × 10⁻¹⁴ V",
+                        "feedback": "Meets the 1-mark row: performs a relevant division from W = qV, but divides by the number 82 rather than the charge 82 × 1.602 × 10⁻¹⁹ C, so the voltage is about 6 × 10¹⁸ times too small. Multiplying 82 by the elementary charge in coulombs gives 1.2 × 10⁵ V.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.\n\nLinear particle accelerators ‘feed’ larger particle colliders with high-speed heavy ions by using electric fields to accelerate charged particles.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "35(a)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -25428,6 +25930,64 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2019-33.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-29",
+                    "question": "Assess the accuracy of this statement using your understanding of physics principles.",
+                    "totalMarks": 5,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement that holds both sides: the initial motion is governed by the same factors, but a mass at rest still feels gravity, while a charge at rest feels no magnetic force. Both points should appear before the verdict.",
+                      "The two uniform fields differ in direction. The gravitational force is constant in magnitude and direction; the magnetic force is constant in magnitude but always perpendicular to velocity. That perpendicularity is why the path is circular and not parabolic."
+                    ],
+                    "commonStudentErrors": [
+                      "Says the statement is fully accurate or fully wrong, without weighing the same-factors point against the difference in force.",
+                      "Says a magnetic field changes the particle's speed, when the perpendicular force does no work and the speed is constant.",
+                      "Calls the magnetic path parabolic, as for a projectile, without noting the constant perpendicular force."
+                    ],
+                    "keywords": [
+                      "partially accurate",
+                      "uniform gravitational field",
+                      "uniform magnetic field",
+                      "Lorentz force",
+                      "parabolic",
+                      "circular"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough assessment of the accuracy of the statement; Relates the motion of both objects to their interaction with fields\n4 marks: Provides a sound assessment of the statement; Describes the motion of the objects in the fields\n3 marks: Provides a limited assessment of the statement; Outlines some physics principles that support the assessment\n2 marks: Provides some features of a charged particle moving in a magnetic field and/or a projectile in a gravitational field\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-29-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The statement is partially accurate. The initial motion of the projectile and charged particle are determined by the same factors (initial speed of the object and strength and direction of the field). However, an object at rest can still be impacted by a gravitational field, whereas a charged particle must be moving to be impacted by an external magnetic field.\n\nWith regards to the forces involved, the force in a uniform gravitational field is constant in magnitude and direction, while the force in a uniform magnetic field is constant in magnitude but perpendicular to the path of motion (Lorentz force). The acceleration of a projectile is constant in both magnitude and direction, while the acceleration of a charged particle in a magnetic field has a constant magnitude and changing direction. This leads to the trajectory of a projectile being parabolic and charged particles in a magnetic field being circular.",
+                        "feedback": "Meets the top row: makes a qualified judgement that the statement is partially accurate, weighs the shared initial factors against the rest-state difference, and relates the constant forces to the parabolic and circular paths.",
+                        "band": 5
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-29-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The statement is partly right. Both move in a curve when a force acts on them, but gravity pulls on objects at rest while magnetic forces only act on moving charges.",
+                        "feedback": "Meets the 3-mark row: a limited assessment that outlines the rest-state difference. It does not compare the forces in the two uniform fields or the paths they give, which the top rows need: a constant gravitational force gives a parabola, and a constant perpendicular magnetic force gives a circle.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-29-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gravity and magnetism both make things move, so the statement is accurate.",
+                        "feedback": "Meets the 1-mark row: relevant but vague, with no physics principle, and an assessment that overlooks the differences. Naming the force in each field, and whether it acts on mass or charge, would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Consider this statement.\n\nThe motion of a charged particle in a magnetic field can be described in a similar way to the motion of a projectile in a gravitational field.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "29",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -25664,6 +26224,69 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-26b",
+                    "question": "Explain why the force between the two conductors is repulsive. Support your answer with a diagram.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "The explanation works through the field: each current sits in the field of the other, and the right-hand rule gives the direction of the force on each conductor. A diagram without the field and force arrows does not show the mechanism.",
+                      "The sample names both forces, to the left on I₁ and to the right on I₂, which are equal and opposite. A candidate who gives the force on one conductor only has described a force, not its mutual pairing."
+                    ],
+                    "commonStudentErrors": [
+                      "Says the conductors repel \"because both carry current\", which would also predict attraction for parallel currents.",
+                      "Applies a magnet rule, like poles repelling, to currents rather than to the magnetic fields they produce.",
+                      "Draws the current directions correctly but leaves out the magnetic field, so the diagram shows no mechanism."
+                    ],
+                    "keywords": [
+                      "magnetic field",
+                      "Right-hand rule",
+                      "repulsive force",
+                      "field from I₁",
+                      "into the page"
+                    ],
+                    "markingCriteria": "3 marks: Explains why the force between the two conductors is repulsive; Draws an appropriate diagram\n2 marks: Describes the force between the two conductors and draws a relevant diagram; OR; Draws an appropriate diagram\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-26b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Consider the magnetic field due only to current I₂. It’s directed into the page on the left-hand side. Using the Right-hand rule, I₁ will experience a repulsive force to the left.\n\nSimilarly, I₂ will experience a force to the right due to the field from I₁.",
+                        "feedback": "Meets the top row: uses the field of I₂ at I₁ and the right-hand rule to give a repulsive force on I₁ to the left, and the equal force on I₂ to the right.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-26b-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The currents flow in opposite directions, so each conductor sits in the other's magnetic field and the force is repulsive. A sketch with arrows for the two forces would show this.",
+                        "feedback": "Meets the 2-mark row: describes the repulsion through the opposite currents and the other conductor's field, and refers to a sketch without drawing it. Stating the direction of the field at each conductor by the right-hand rule, and drawing it, would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-26b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The conductors repel because they both carry current.",
+                        "feedback": "Meets the 1-mark row: a relevant statement, but it misses that repulsion needs opposite current directions, and it gives no field or force direction. Relating the current directions to the fields, with the right-hand rule, would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Apparatus was set up as shown.\n\nTwo parallel conductors of length 40 cm are placed 5 mm apart on a flat surface. A different current flows through each conductor, as shown.\n\nStimulus: Diagram, labelled NOT TO SCALE, of two parallel straight conductors drawn vertically side by side. A 5 mm gap is marked between them, and a dimension line to the right of the right-hand conductor is labelled 40 cm. Each conductor is joined by a lead to a terminal box with ⊕ and ⊖ terminals; the left box is labelled I₁ and the right box I₂. Below the diagram: I₁ = 2.5 A and I₂ = unknown.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26(b)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+                    "scenarioImage": {
+                      "id": "prompt-phy-hsc-2026-26b",
+                      "alt": "Two parallel conductors 40 cm long and 5 mm apart, each joined to a terminal box, with I₁ = 2.5 A and I₂ = unknown.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-2026-26a.png"
+                    }
                   }
                 ]
               },
@@ -26205,6 +26828,60 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-26a",
+                    "question": "Calculate the magnitude of the current I₂ if the force between the conductors was found to be 2.0 × 10⁻⁴ N repulsive.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Use F/l = μ₀I₁I₂/(2πr) for two long parallel conductors. The separation must be converted to 0.005 m, and the force to a force per metre, 2.0 × 10⁻⁴ N ÷ 0.4 m = 5.0 × 10⁻⁴ N m⁻¹, before the current is found.",
+                      "Check by substitution: (4π × 10⁻⁷ ÷ 2π) × (2.5 × 5.0) ÷ 0.005 = 5.0 × 10⁻⁴ N m⁻¹, which matches the force per metre, so I₂ = 5.0 A is confirmed."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses 5 mm as 5 in the separation term, which makes I₂ 1000 times too large (5000 A).",
+                      "Omits the 2π in the denominator, giving I₂ ≈ 31 A."
+                    ],
+                    "keywords": [
+                      "F/l",
+                      "μ₀/2π",
+                      "I₁I₂/r",
+                      "I₂ = 5.0 A",
+                      "4π × 10⁻⁷"
+                    ],
+                    "markingCriteria": "2 marks: Calculates magnitude of the current I₂\n1 mark: Provides some steps towards a calculation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-26a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "F/l = μ₀/2π × I₁I₂/r\n2.0 × 10⁻⁴ / 0.4 = (4π × 10⁻⁷)/(2π) × (2.5 × I₂)/0.005\nI₂ = 5.0 A",
+                        "feedback": "Meets the top row: sets up F/l = μ₀/2π × I₁I₂/r, converts the force to a force per metre and the separation to 0.005 m, and solves to I₂ = 5.0 A with no skipped steps.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-26a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "F/l = μ₀/2π × I₁I₂/r\n2.0 × 10⁻⁴ / 0.4 = 5.0 × 10⁻⁴ N m⁻¹",
+                        "feedback": "Meets the 1-mark row: sets up the force-per-length relation and correctly finds 5.0 × 10⁻⁴ N m⁻¹, but does not substitute I₁ = 2.5 A and r = 0.005 m or solve for I₂. Solving the equation gives 5.0 A, the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Apparatus was set up as shown.\n\nTwo parallel conductors of length 40 cm are placed 5 mm apart on a flat surface. A different current flows through each conductor, as shown.\n\nStimulus: Diagram, labelled NOT TO SCALE, of two parallel straight conductors drawn vertically side by side. A 5 mm gap is marked between them, and a dimension line to the right of the right-hand conductor is labelled 40 cm. Each conductor is joined by a lead to a terminal box with ⊕ and ⊖ terminals; the left box is labelled I₁ and the right box I₂. Below the diagram: I₁ = 2.5 A and I₂ = unknown.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "26(a)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+                    "scenarioImage": {
+                      "id": "prompt-phy-hsc-2026-26a",
+                      "alt": "Two parallel conductors 40 cm long and 5 mm apart, each joined to a terminal box, with I₁ = 2.5 A and I₂ = unknown.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-2026-26a.png"
+                    }
                   }
                 ]
               },
@@ -29014,6 +29691,64 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2022-22.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-22",
+                    "question": "Explain TWO strategies that are used to reduce energy losses in transformers.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "PY-12-02",
+                      "PY-11-03"
+                    ],
+                    "markerNotes": [
+                      "Two strategies, each with its mechanism. Laminations act on eddy currents induced in a solid core, and conductive windings act on resistive heating in the coils. The top row needs both mechanisms, not just two names.",
+                      "A laminated core is made of thin sheets insulated from one another and set parallel to the flux, which limits the size of each eddy-current loop. Laminations reduce the currents rather than stop them, so an answer that says they stop eddy currents overstates it."
+                    ],
+                    "commonStudentErrors": [
+                      "Names a strategy without saying which loss it reduces, such as \"use laminations\" alone.",
+                      "Describes the energy change in the transformer, from electrical to magnetic, rather than a way of reducing a loss.",
+                      "Says laminations reduce resistive heating, mixing up the eddy-current and resistive mechanisms."
+                    ],
+                    "keywords": [
+                      "energy losses",
+                      "laminations",
+                      "eddy currents",
+                      "resistive heat losses",
+                      "highly conductive materials",
+                      "windings"
+                    ],
+                    "markingCriteria": "4 marks: Explains TWO strategies that are used to reduce energy losses in transformers\n3 marks: Explains ONE strategy that is used to reduce energy losses in transformers; Describes another strategy that reduces energy losses in transformers\n2 marks: Explains ONE strategy for reducing energy losses in transformers; OR; Outlines strategies that reduce energy losses in transformers\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-22-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "A strategy to reduce energy losses in transformers is to use laminations in the core to reduce the size of eddy currents formed and thus the resistive heat losses. Another strategy is to use highly conductive materials in the windings to reduce resistive heat losses.",
+                        "feedback": "Meets the top row: explains two strategies, each linked to a named loss. Laminations reduce the size of eddy currents, and highly conductive windings reduce resistive heat losses.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-22-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Laminations in the core reduce energy losses. Better materials in the windings also help.",
+                        "feedback": "Meets the 2-mark row: outlines two strategies without a mechanism for either. Explaining one of them through eddy currents or resistive heating would reach the next row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-22-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Transformers have a core and windings. Energy is lost as heat.",
+                        "feedback": "Meets the 1-mark row: relevant background about the core, the windings and heat, with no strategy named. Naming one strategy and the loss it reduces would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "22",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -34955,7 +35690,57 @@
               {
                 "id": "dp-phy-12-nature-of-light-4-6",
                 "description": "Solve quantitative problems involving t = t₀ / √(1 − v² / c²), lv = l₀√(1 − v² / c²) and pv = m₀v / √(1 − v² / c²)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-phy-hsc-2026-35b",
+                    "question": "Calculate the resultant relativistic momentum of a ²⁰⁸Pb⁸²⁺ ion in the circular accelerator.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-03",
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "The top row uses p = m₀v / √(1 − v²/c²). At 0.99c the factor 1/√(1 − v²/c²) is about 7.09, so the momentum is about seven times the classical value of 1.03 × 10⁻¹⁶ kg m s⁻¹. A candidate who uses m₀v alone has stopped at the lower row.",
+                      "The sample's second line writes 1 − 0.99²/1², with c taken as 1 in the ratio. That is a dimensionless v/c, so either form should be accepted; marking should turn on the relativistic factor, not the notation."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses p = m₀v, the classical formula, with no relativistic factor.",
+                      "Uses 0.99 as the speed in m s⁻¹, making the momentum about 3 × 10⁸ times too small.",
+                      "Puts the square root in the numerator, or drops it, so the factor is wrong."
+                    ],
+                    "keywords": [
+                      "m₀v",
+                      "√(1 − v²/c²)",
+                      "0.99 × 3.00 × 10⁸",
+                      "7.33 × 10⁻¹⁶ kg m s⁻¹"
+                    ],
+                    "markingCriteria": "2 marks: Calculates the resultant relativistic momentum\n1 mark: Performs an appropriate step",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-35b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "p_v = m₀v / √(1 − v²/c²)\n= 3.482 × 10⁻²⁵ × (0.99 × 3.00 × 10⁸) / √(1 − 0.99²/1²)\n= 7.33 × 10⁻¹⁶ kg m s⁻¹",
+                        "feedback": "Meets the top row: applies p = m₀v / √(1 − v²/c²) with v = 0.99c = 2.97 × 10⁸ m s⁻¹ and gives 7.33 × 10⁻¹⁶ kg m s⁻¹. The relativistic factor is the step that earns the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-35b-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "p = m₀v = 3.482 × 10⁻²⁵ × (0.99 × 3.00 × 10⁸)\n= 1.03 × 10⁻¹⁶ kg m s⁻¹",
+                        "feedback": "Meets the 1-mark row: performs a relevant momentum calculation, but uses the classical m₀v, which omits the factor 1/√(1 − v²/c²) of about 7.09 at 0.99c. The value is about seven times too small; including the factor gives 7.33 × 10⁻¹⁶ kg m s⁻¹, the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.\n\nThe ²⁰⁸Pb⁸²⁺ ion passes from a linear into a circular accelerator, where it achieves a speed of 0.99c.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "35(b)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  }
+                ]
               },
               {
                 "id": "dp-phy-12-nature-of-light-4-7",
@@ -35419,6 +36204,64 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "26",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–33 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-25",
+                    "question": "Explain how experimental evidence supports ONE of these principles.",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "NESA's sample says muons at Earth's surface have a lifetime of 2.2 µs. That figure is the proper lifetime, measured in the muon's own rest frame, and it does not depend on where the muon is. A candidate should not repeat the \"at Earth's surface\" wording as a definition.",
+                      "The 49.21 µs in the sample follows from the Lorentz factor at 0.999c: γ = 1/√(1 − 0.999²) ≈ 22.4, and 2.2 µs × 22.4 ≈ 49.2 µs. A dilated value given without the speed or γ is unsupported."
+                    ],
+                    "commonStudentErrors": [
+                      "Says muons \"live longer\" because they move fast, with no lifetime values to compare.",
+                      "Uses the 2.2 µs value as the lifetime of the muon in the upper atmosphere, reversing the proper and dilated lifetimes.",
+                      "Explains length contraction rather than time dilation, or uses both principles without evidence for either."
+                    ],
+                    "keywords": [
+                      "time dilation",
+                      "muons",
+                      "proper lifetime",
+                      "dilated lifetime",
+                      "relativistic speed",
+                      "upper atmosphere"
+                    ],
+                    "markingCriteria": "4 marks: Explains how experimental evidence supports ONE of Einstein’s principles\n3 marks: Outlines how experimental evidence links ONE of Einstein’s principles\n2 marks: Identifies relevant experimental evidence\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-25-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Observations of cosmic-origin muons support Einstein’s principle of time dilation. At Earth’s surface muons have an average lifetime of approximately 2.2 µs, but muons created in the upper atmosphere, traveling at 0.999c, take approximately 49.21 µs to reach Earth’s surface. This difference can be explained where 2.2 µs is the muon’s proper lifetime, while 49.21 µs is the dilated lifetime due to their relativistic speed.",
+                        "feedback": "Meets the top row: explains how the muon lifetimes support time dilation, comparing the 2.2 µs proper lifetime with the 49.21 µs dilated lifetime at 0.999c, and names the principle being supported.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-25-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Muons from the upper atmosphere reach the ground. This is evidence for time dilation because they are fast.",
+                        "feedback": "Meets the 2-mark row: identifies relevant experimental evidence, cosmic-ray muons, but gives no values, so the link to time dilation is asserted rather than explained. Adding the 2.2 µs rest lifetime and the longer observed lifetime would reach the next row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-25-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Particles from space are seen at the surface, so relativity is supported.",
+                        "feedback": "Meets the 1-mark row: a general statement that is relevant but names no principle and no measurement. Naming time dilation and the muon lifetimes would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Einstein used thought experiments to develop the principles of time dilation and length contraction. These principles have been confirmed in real experiments.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "25",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               }
@@ -38682,6 +39525,64 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–34 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-35c",
+                    "question": "How does studying high-energy collisions in particle accelerators help scientists to understand the early universe?",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the link, not just a description: collisions of heavy ions produce a hot mixture of particles and antiparticles, which shows how very hot matter behaves, and so what the early universe was like. A candidate who describes the collisions without the early-universe link has stopped at the lower row.",
+                      "The sample says the collisions recreate the conditions of the early universe. Those conditions are matched only for an extremely brief time, so \"similar conditions\" is the more accurate wording; markers should not penalise either form."
+                    ],
+                    "commonStudentErrors": [
+                      "Says accelerators \"recreate the Big Bang\", which overstates a brief match of conditions.",
+                      "Lists particles found at accelerators without saying why the high energy matters for the early universe.",
+                      "Uses galaxy spectra or the expansion of the universe as the accelerator evidence, which is a different line of evidence."
+                    ],
+                    "keywords": [
+                      "High-energy collisions",
+                      "particle accelerators",
+                      "hot mixture",
+                      "particles and antiparticles",
+                      "very hot matter",
+                      "Big Bang"
+                    ],
+                    "markingCriteria": "3 marks: Explains the significance of high-energy collisions in understanding the early universe; Links high-energy collisions in particle accelerators to conditions in the early universe\n2 marks: Explains the significance of high-energy collisions in understanding the early universe; OR; Links high-energy collisions in particle accelerators to conditions in the early universe\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-35c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "High-energy collisions in particle accelerators recreate the extremely energetic conditions in the universe shortly after the Big Bang. By creating a hot mixture of particles and antiparticles, these experiments inform us of how very hot matter behaves. This allows scientists to infer what our universe was like, shortly after the big bang.",
+                        "feedback": "Meets the top row: explains that high-energy collisions recreate early-universe conditions, so the hot mixture of particles and antiparticles shows how very hot matter behaves, and so what the early universe was like.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-35c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Collisions make hot matter like the early universe, so scientists can study it.",
+                        "feedback": "Meets the 2-mark row: links accelerator collisions to early-universe conditions, but does not explain what the hot matter shows. Explaining that the hot mixture of particles and antiparticles shows how very hot matter behaves would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-35c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Particle accelerators are used to smash particles together.",
+                        "feedback": "Meets the 1-mark row: a relevant description of an accelerator, with no reference to the early universe. Adding the link to conditions shortly after the Big Bang would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Heavy ions are sometimes used in particle research. The ²⁰⁸Pb⁸²⁺ ion contains 82 protons, 126 neutrons, no electrons, and has a rest mass of 3.482 × 10⁻²⁵ kg.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "35(c)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               },
@@ -40148,7 +41049,56 @@
               {
                 "id": "dp-phy-12-matter-energy-and-the-cosmos-2-12",
                 "description": "Solve problems involving radioactive decay using λ = ln(2) / T½",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-phy-hsc-2026-33a",
+                    "question": "Calculate the decay constant for Mo-99.",
+                    "totalMarks": 2,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "The unit is the test here. The stimulus gives the half-life in hours, so the sample converts 66 h to 66 × 60 × 60 s before dividing. The top row needs the value in s⁻¹.",
+                      "The part asks for the decay constant of Mo-99 only. The Tc-99m constant in the stimulus belongs to part (c), so a candidate who uses it here has the wrong nuclide."
+                    ],
+                    "commonStudentErrors": [
+                      "Converts hours to minutes only, using 66 × 60 s, which gives a value 60 times too large.",
+                      "Inverts the relation to λ = t₁/₂ / ln(2), giving about 95 h.",
+                      "Gives 2.9 × 10⁻⁶ with no unit, or with a unit other than s⁻¹."
+                    ],
+                    "keywords": [
+                      "λ = ln(2)/t₁/₂",
+                      "ln(2)",
+                      "66 × 60 × 60",
+                      "s⁻¹"
+                    ],
+                    "markingCriteria": "2 marks: Calculates the decay constant for Mo-99 with an appropriate unit\n1 mark: Performs a relevant calculation",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-33a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "λ = ln(2)/t₁/₂ = ln(2)/(66 × 60 × 60) = 2.9 × 10⁻⁶ s⁻¹",
+                        "feedback": "Meets the top row: uses λ = ln(2)/t₁/₂ with t₁/₂ in seconds, which the unit s⁻¹ depends on, and gives 2.9 × 10⁻⁶ s⁻¹. The conversion to seconds is the step that makes the unit right.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-33a-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "λ = ln(2)/66\n= 0.0105 h⁻¹",
+                        "feedback": "Meets the 1-mark row: performs the relevant calculation correctly, but leaves the half-life in hours, so the unit is h⁻¹ rather than s⁻¹. Converting 66 h to 66 × 60 × 60 s gives 2.9 × 10⁻⁶ s⁻¹, the top row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Molybdenum-99 (Mo-99) is a radioisotope used to produce the gamma-ray emitting medical radioisotope technetium-99m (Tc-99m). Mo-99 decays by beta-decay to produce Tc-99m. Mo-99 is produced in a reactor in Sydney and then delivered to medical facilities throughout Australia where the Tc-99m is extracted and used as needed.\n\nThe half-life of Mo-99 is 66 hours.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "33(a)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  }
+                ]
               },
               {
                 "id": "dp-phy-12-matter-energy-and-the-cosmos-2-13",
@@ -40489,6 +41439,63 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-33c",
+                    "question": "Explain why Mo-99 is delivered from the reactor to medical facilities rather than Tc-99m. Include a relevant calculation to support your answer.",
+                    "totalMarks": 3,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "A top answer gives both parts: the calculation, t₁/₂ = ln(2)/λ = 6.0 hours for Tc-99m, and the reason, that a parent with a half-life of days can be shipped while the Tc-99m it feeds forms on site. A calculation alone, or a reason alone, does not reach the top row.",
+                      "The sample says the Mo-99 half-life is \"10 times longer\" than the Tc-99m half-life. 66 h ÷ 6.0 h ≈ 11, so the ratio is a factual slip in the sample; markers should accept \"about 11 times\" and not require the sample's figure."
+                    ],
+                    "commonStudentErrors": [
+                      "Uses the Tc-99m decay constant as if it were a half-life, or omits ln 2, giving 3.2 × 10⁻⁵ s as the answer.",
+                      "Says Tc-99m is delivered because it is cheaper or safer, with no reference to its short half-life.",
+                      "Gives the Tc-99m half-life in seconds and never compares it with the delivery time in hours or days."
+                    ],
+                    "keywords": [
+                      "half-life",
+                      "half-lives",
+                      "medical facilities",
+                      "unusable form",
+                      "Mo-99"
+                    ],
+                    "markingCriteria": "3 marks: Provides an explanation for why Mo-99 is delivered rather than Tc-99m and includes a relevant calculation\n2 marks: Provides a description for why Mo-99 is delivered rather than Tc-99m and includes a relevant calculation\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-33c-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The half-life of Tc-99m is\nt₁/₂ = ln(2)/(3.2 × 10⁻⁵ s⁻¹) = 2.2 × 10⁴ s = 6.0 hours.\n\nThe half-life of Mo-99 is 10 times longer than Tc-99m. Assuming that it will take hours to days to deliver from the reactor to medical facilities, this makes a significant difference to how many half-lives have elapsed. For example, if it is transported as Tc-99m it will quickly decay to an unusable form by the time it arrives. However, if it is transported as Mo-99 there will be more Mo-99 on delivery that can decay to produce Tc-99m for use in the medical facilities.",
+                        "feedback": "Meets the top row: calculates the Tc-99m half-life as 6.0 hours and explains that the longer half-life of Mo-99 lets Tc-99m form on site before use. The comparison with the delivery time completes the reason.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-33c-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "t₁/₂ = ln(2)/(3.2 × 10⁻⁵) = 2.2 × 10⁴ s = 6.0 hours\nMo-99 is therefore delivered instead because it is longer-lived.",
+                        "feedback": "Meets the 2-mark row: calculates the Tc-99m half-life correctly and describes Mo-99 as longer-lived, but does not say what the short half-life does to a delivery taking hours to days. Stating that Tc-99m would decay before arrival, and that Mo-99 keeps forming Tc-99m on site, would reach the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-33c-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Tc-99m decays quickly, so it cannot be delivered from the reactor.",
+                        "feedback": "Meets the 1-mark row: a relevant but unquantified statement, with no calculation and no comparison with the half-life of Mo-99. Adding the Tc-99m half-life as a calculation would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Molybdenum-99 (Mo-99) is a radioisotope used to produce the gamma-ray emitting medical radioisotope technetium-99m (Tc-99m). Mo-99 decays by beta-decay to produce Tc-99m. Mo-99 is produced in a reactor in Sydney and then delivered to medical facilities throughout Australia where the Tc-99m is extracted and used as needed.\n\nThe half-life of Mo-99 is 66 hours.\n\nThe decay constant of Tc-99m is 3.2 × 10⁻⁵ s⁻¹.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "33(c)",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
                   }
                 ]
               }
@@ -41927,6 +42934,69 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "36",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–36 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-hsc-2026-27",
+                    "question": "Determine the energy released in this nuclear reaction. Include a nuclear equation in your answer.",
+                    "totalMarks": 3,
+                    "verb": "CALCULATE",
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "The sample works with total binding energy: the number of nucleons multiplied by the binding energy per nucleon, on each side of the reaction. Products minus reactants gives 120.44 − 115.50 = 4.94 MeV, the energy released. Candidates should show the multiplication by the mass numbers.",
+                      "The equation balances mass number (15 + 1 = 12 + 4) and charge (7 + 1 = 6 + 2), with the proton written as ¹H. A candidate who writes an unbalanced equation has not met the equation requirement, even if the energy value is right."
+                    ],
+                    "commonStudentErrors": [
+                      "Subtracts the per-nucleon values directly, 7.68 + 7.07 − 7.70 = 7.05 MeV, without multiplying by the mass numbers.",
+                      "Writes a product with the wrong mass number, or leaves the proton out, so the nucleon count does not balance.",
+                      "Reverses products and reactants and reports a negative energy, which would read as energy absorbed."
+                    ],
+                    "keywords": [
+                      "Total energy released",
+                      "Total energy of products",
+                      "Total energy of reactants",
+                      "MeV",
+                      "¹⁵N + ¹H → ¹²C + ⁴He"
+                    ],
+                    "markingCriteria": "3 marks: Calculates energy released in the nuclear reaction and provides a relevant nuclear equation\n2 marks: Calculates energy released in the nuclear reaction; OR; Provides a nuclear equation and shows a partially correct calculation\n1 mark: Provides some relevant information",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-phy-hsc-2026-27-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "¹⁵N + ¹H → ¹²C + ⁴He\nTotal energy released = Total energy of products – Total energy of reactants\nTotal energy released = 12 × 7.68 + 4 × 7.07 − 15 × 7.70 = 4.94 MeV",
+                        "feedback": "Meets the top row: writes the balanced equation and gives the energy as products minus reactants, using the table values multiplied by the mass numbers, to reach 4.94 MeV.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-27-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "¹⁵N + ¹H → ¹²C + ⁴He\nEnergy released = 7.68 + 7.07 − 7.70 = 7.05 MeV",
+                        "feedback": "Meets the 2-mark row: the equation is correct and the calculation is partly right, but the per-nucleon values are not multiplied by the nucleon numbers, so 7.05 MeV is wrong. Multiplying each value by its mass number, 12 × 7.68 + 4 × 7.07 − 15 × 7.70, gives 4.94 MeV, the top row.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-phy-hsc-2026-27-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "¹⁵N + ¹H → ¹²C + ⁴He\nThe reaction releases energy.",
+                        "feedback": "Meets the 1-mark row: writes a correct equation and states that energy is released, but gives no energy value from the table. Totalling the binding energy of each side from the table would reach the 2-mark row.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Certain main sequence stars produce energy through the CNO cycle. In this cycle, nitrogen-15 absorbs a proton, which then produces carbon-12 and an alpha particle.\n\nThe binding energy per nucleon for some nuclei is provided in the table.\n\nStimulus: Table with two columns, Nucleus and Binding energy per nucleon (MeV), and four rows: O-16 with 7.98; N-15 with 7.70; C-12 with 7.68; He-4 with 7.07.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "27",
+                    "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section",
+                    "scenarioImage": {
+                      "id": "prompt-phy-hsc-2026-27",
+                      "alt": "Table of binding energy per nucleon in MeV for O-16, N-15, C-12 and He-4.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-2026-27.png"
+                    }
                   }
                 ]
               },
