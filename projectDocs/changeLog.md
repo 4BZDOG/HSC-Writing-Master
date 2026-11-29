@@ -1,5 +1,22 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (Content Studio pass on the new content)
+
+- **Checked.** The 276 new questions (the 2026 past questions and the HMS extended responses) against every Content
+  Studio filter, using the studio's own predicates (`buildAuditTree`, `AUDIT_FILTERS`). No marking guide, sample,
+  outcome, guide-format, verb, quality or off-syllabus-term findings.
+- **Changed (DATA_VERSION 2.87.0).**
+  - **Missing Terms:** the studio's Add Terms rule applied to 45 questions (51 terms, each from the dot point's own
+    wording, lists capped at 10). "his army" (Ancient History 2026 21(a)) is left off, as a phrase rather than a term.
+    Seven written full-mark answers now use their added term; NESA's own samples are verbatim and unchanged.
+  - **Verb Not In Question:** four Economics past questions that open "Evaluate" (2021 25 and 26, 2023 27 and 28) were
+    tagged ASSESS; now EVALUATE, as the nine fixed in 2.68.0.
+  - **Exemplar Mismatch:** the 10-mark exemplars on CAFS 2026 30(c), 31(c) and 32(c) rewritten to about 280–310
+    words (they were 98–128), 32(c)'s using the terms its question names; two 5-mark CAFS and two EES lower exemplars
+    lengthened. EES 2026 23 and 27(a) still show: NESA's full-mark answers are 27 and 15 words, and a lower exemplar
+    has to stay shorter.
+- Library-wide the filters now read: Verb Not In Question 4 → 0, Exemplar Mismatch 12 → 7, Missing Terms 307 → 262.
+
 ## [Unreleased] - 2026-11-29 (The past-question checker reads History's shared marking tables)
 
 - **Fixed.** `check_past_questions.py` labelled each criteria table with the last "Question N" heading above it.

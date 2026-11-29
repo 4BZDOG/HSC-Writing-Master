@@ -27612,8 +27612,8 @@
                         "id": "sa-ees-hsc-2026-31a-2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Seismometers detect earthquakes, which gives warning before shaking reaches coastal areas.",
-                        "feedback": "Meets the middle row: it justifies a technology and outlines a hazard, but does not say how the warning minimises the impact at location X.",
+                        "answer": "Tsunami buoys are suitable at location X because earthquakes there can generate tsunami waves that inundate coastal areas. The buoys detect changes in pressure on the seafloor and give early warning of these waves.",
+                        "feedback": "Meets the 3-mark row: it justifies tsunami buoys at location X and outlines the tsunami waves they warn of. Explaining how the early warning gives people time to evacuate, and so reduces harm, would lift it to the 4-mark row.",
                         "band": 4
                       },
                       {
@@ -36018,8 +36018,8 @@
                         "id": "sa-ees-hsc-2026-27b-2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Reusable cups would cut the 29% of disposable coffee cups going to landfill. Recycling bins for paper and cans would also reduce general waste, but staff may not sort them properly.",
-                        "feedback": "Meets the 4–5 row: two options with sound knowledge and a judgement, but the judgements are not clearly based on sustainability criteria and the second option is not explained.",
+                        "answer": "Reusable coffee cups would be a sustainable option for this office. Disposable coffee cups make up 29% of the waste audited, so replacing them would reduce landfill. The option depends on staff bringing their own cups, which limits how much waste it removes.\n\nClearly marked recycling bins for paper and aluminium drink containers would also be sustainable. Recycling these items reduces the general waste going to landfill and reduces the need for raw materials.",
+                        "feedback": "Meets the 4–5 mark row: sound knowledge of two options, each with a judgement on sustainability, and the coffee cups are tied to the 29% audit figure. Using the 31% paper and 10% aluminium shares to show how much the bins would divert from landfill, and naming a limit such as staff sorting, would lift it to the 6-mark row.",
                         "band": 4
                       },
                       {
