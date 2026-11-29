@@ -1,5 +1,20 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Earth and Environmental Science; History Extension on hold)
+
+- **Added (DATA_VERSION 2.85.0).** 16 past HSC questions from the 2026 Earth and Environmental Science paper (2017
+  syllabus), mapped onto the 2025 dot points as the 2019–2025 papers were (23 to a Year 11 dot point). Six printed
+  figures ship as `scenarioImage` (waste pie graph, rainfall anomaly, earthquake map, mass-extinction graph,
+  supercontinent cycle, barramundi histogram), each with a text version. NESA's sample answers are the full-mark
+  exemplars.
+  - Left out: multiple choice; 26 (a flow chart to complete); 28(b), calculation only (science stays written);
+    30 and 32, whose sources NESA withheld; 28(a), on weather and climate, which no 2025 dot point covers.
+  - One ladder row reworded to open with its verb (29: "Describe how" → "Describes how").
+  - Extract: `data/referencePapers/earth-and-environmental-science-2026-paper-and-guidelines.json`.
+- **Not added: History Extension 2026.** Both questions turn on sources NESA withheld for copyright (Q1 Sources A
+  and B, Q2 the statement in Source C), so neither is answerable as printed. Noted in the seed playbook to recheck
+  for a copyright-cleared reissue.
+
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Society and Culture, Community and Family Studies)
 
 - **Added (DATA_VERSION 2.84.0).** 10 past HSC questions from the 2026 Society and Culture paper (2013 syllabus, the

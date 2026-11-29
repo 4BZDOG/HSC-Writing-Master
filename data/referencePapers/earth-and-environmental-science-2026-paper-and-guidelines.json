@@ -1,0 +1,579 @@
+{
+  "year": 2026,
+  "course": "Earth and Environmental Science",
+  "papers": [
+    "2026-hsc-earth-and-environmental-science.pdf",
+    "2026-hsc-earth-and-environment-science-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I multiple-choice"
+    },
+    {
+      "number": "26",
+      "reason": "Construct a flow chart: answered by drawing a flow chart"
+    },
+    {
+      "number": "28(b)",
+      "reason": "Calculation only: 'Calculate the total annual rainfall in 2021.'"
+    },
+    {
+      "number": "30",
+      "reason": "Source 1 withheld for copyright ('Due to copyright restrictions, this material cannot be displayed'); the part says 'Refer to both sources'"
+    },
+    {
+      "number": "32",
+      "reason": "Source 2 withheld for copyright; the part asks students to evaluate each of the sources"
+    }
+  ],
+  "edits": [
+    "29: ladder row 2 reworded to open with a third-person verb, as the app requires: \"Describe how\" -> \"Describes how\""
+  ],
+  "images": {
+    "27(a)": {
+      "page": 18,
+      "alt": "Pie graph of the percentages of four office waste types: paper 31%, disposable coffee cups 29%, aluminium drink cans 10% and general waste 30%.",
+      "file": "ees-2026-waste-pie-graph.png"
+    },
+    "28(c)": {
+      "page": 20,
+      "alt": "Bar chart of annual rainfall anomaly in millimetres for Southwestern Australia from 1900 to 2025, with bars above zero light grey and bars below zero dark grey.",
+      "file": "ees-2026-rainfall-anomaly.png"
+    },
+    "31(a)": {
+      "page": 24,
+      "alt": "Map of the Indo-Australian region showing plate boundaries, plate names and the direction of plate movement, with points X and Y marked.",
+      "file": "ees-2026-earthquake-map.png"
+    },
+    "31(b)": {
+      "page": 24,
+      "alt": "Map of the Indo-Australian region showing plate boundaries, plate names and the direction of plate movement, with points X and Y marked.",
+      "file": "ees-2026-earthquake-map.png"
+    },
+    "33(a)": {
+      "page": 28,
+      "alt": "Line graph of extinction rate in families per million years against millions of years ago, with five labelled peaks and the Geological Time Scale periods beneath.",
+      "file": "ees-2026-mass-extinction-graph.png"
+    },
+    "33(b)": {
+      "page": 28,
+      "alt": "Line graph of extinction rate in families per million years against millions of years ago, with five labelled peaks and the Geological Time Scale periods beneath.",
+      "file": "ees-2026-mass-extinction-graph.png"
+    },
+    "35": {
+      "page": 32,
+      "alt": "Line graph of seawater depth on the continental shelf and the number of continents over 600 million years, with the stages of the supercontinent cycle labelled above.",
+      "file": "ees-2026-supercontinent-cycle.png"
+    },
+    "36": {
+      "page": 33,
+      "alt": "Stacked histogram of the number of male and female barramundi in each 50 mm size class from about 150 mm to 1100 mm.",
+      "file": "ees-2026-barramundi-histogram.png"
+    },
+    "27(b)": {
+      "page": 18,
+      "alt": "Pie graph of the percentages of four office waste types: paper 31%, disposable coffee cups 29%, aluminium drink cans 10% and general waste 30%.",
+      "file": "ees-2026-waste-pie-graph.png"
+    }
+  },
+  "questions": [
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "21",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE physical impact of hailstorms on an ecosystem.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE physical impact of hailstorms on an ecosystem"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Falling ice chunks strips fruit from trees.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "22",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how ONE human activity can affect the frequency of landslides.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how ONE human activity affects the frequency of landslides"
+        },
+        {
+          "marks": "2",
+          "text": "Describes how ONE human activity affects landslides"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Planting trees along a hillside will stabilise the slope as the roots hold the soil in place, reducing the number of landslides that occur.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "23",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Justify the need to involve traditional owners in the planning procedures of a mine.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Justifies a reason for involving traditional owners in the planning procedures of a mine"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how traditional owners may be involved in the planning procedures of a mine"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Mining companies would benefit from consulting with the local traditional owners during the planning stage to identify culturally significant sites and prevent any irreversible damage from occurring.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "24",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe TWO ways in which the cryosphere will change due to this rapid warming.",
+      "stimulus": "Scientists have found that temperatures in the Arctic are increasing rapidly.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes TWO changes to the cryosphere due to rapid warming"
+        },
+        {
+          "marks": "2",
+          "text": "Describes ONE change to the cryosphere due to rapid warming OR Identifies TWO changes to the cryosphere"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Each year, sea ice is melting faster than it can be replaced. Glaciers are retreating further and more rapidly than in previous years.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "25",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO changes to plants that allowed them to conquer the land.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Explains how TWO changes to plants allowed them to conquer the land"
+        },
+        {
+          "marks": "3",
+          "text": "Explains how ONE change to plants allowed them to conquer the land AND describes another"
+        },
+        {
+          "marks": "2",
+          "text": "Explains how ONE change to plants allowed them to conquer the land OR Outlines TWO changes of plants"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The development of xylem cells strengthened the stems of plants, which hold them upright against the force of gravity. The development of a root system provides a way for plants to absorb water from soil, since they are no longer surrounded by water.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "27(a)",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Justify the type of graph chosen to display the data.",
+      "stimulus": "An organisation conducted an audit of the types of solid waste in their office at the end of a week. The results are shown in the pie graph.\nStimulus: Pie graph titled 'Percentage of each waste type'. Four slices, clockwise from 12 o'clock: Paper 31%; Disposable coffee cups 29%; Aluminium drink cans 10%; General waste 30%. Key: Paper (dotted fill), Disposable coffee cups (wavy-line fill), Aluminium drink cans (vertical-line fill), General waste (solid grey fill).",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Gives a valid reason to represent this type of data with a pie graph"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The types of waste are categorical and percentages are as a proportion of a whole.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "27(b)",
+      "marks": 6,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Evaluate the sustainability of TWO named waste management options for this office.",
+      "stimulus": "An organisation conducted an audit of the types of solid waste in their office at the end of a week. The results are shown in the pie graph.\nStimulus: Pie graph titled 'Percentage of each waste type'. Four slices, clockwise from 12 o'clock: Paper 31%; Disposable coffee cups 29%; Aluminium drink cans 10%; General waste 30%. Key: Paper (dotted fill), Disposable coffee cups (wavy-line fill), Aluminium drink cans (vertical-line fill), General waste (solid grey fill).",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Demonstrates thorough knowledge and understanding of TWO waste management options for this office ; Makes clearly supported judgements based on criteria for sustainability"
+        },
+        {
+          "marks": "4–5",
+          "text": "Demonstrates sound knowledge and understanding of TWO waste management options for this office ; Makes a judgement(s) based on criteria"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates sound knowledge and understanding of ONE waste management option and makes a judgement OR Demonstrates some knowledge of waste management options"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some knowledge of a waste management option"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Encouraging office staff to bring in their own reusable coffee cups to avoid single-use coffee cups from going to landfill is a highly effective waste management option as it would reduce the organisational waste by up to 29%, and therefore extend the life of landfill areas.\n\nProviding clearly marked recycling bins for paper and aluminium drink containers will help to reduce the amount of general waste going to landfill. This would be a highly effective strategy as by recycling these products, the items can be reprocessed which reduces the need for raw materials and preserves those resources for the future.",
+      "answersCouldInclude": [
+        "Level of staff participation",
+        "Cost of implementation",
+        "Size of office as a restriction",
+        "Hygiene issues for composting"
+      ]
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "28(a)",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Distinguish between weather and climate.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Distinguishes between weather and climate"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Weather describes the short-term variations of the atmosphere whereas climate describes long-term trends.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "28(c)",
+      "marks": 2,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain the trend in rainfall inferred by the anomaly data.",
+      "stimulus": "The graph shows rainfall anomaly changes over the years 1900–2025. Rainfall anomaly refers to the difference between observed and average rainfall.\nStimulus: Bar chart titled 'Annual rainfall anomaly* Southwestern Australia (1900 to 2025)'. One bar per year from 1900 to 2025. Y-axis: Rainfall anomaly (mm), from −200 to 400 in steps of 100. X-axis: Year, labelled 1900 to 2020 in steps of 10. Bars above 0 are light grey and bars below 0 are dark grey. The tallest bar is about +380 mm in 1918; the lowest is about −215 mm in 1941; the 2021 bar, labelled with an arrow, is about +125 mm. Footnote: *Rainfall anomaly based on average rainfall (1961–1990) of 651.0 mm.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Explains the trend in the rainfall"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The anomaly has become more negative which indicates that the amount of rainfall has decreased over time.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "29",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how a change in the geosphere allowed scientists to determine when photosynthesis first developed.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how a change in the geosphere allowed scientists to determine when photosynthesis first developed"
+        },
+        {
+          "marks": "2",
+          "text": "Describes how a change in the geosphere allowed scientists to determine when photosynthesis first developed"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Banded iron formations (BIFs) are formed from the reactions in the ocean between oxygen and iron forming iron oxide. Oxygen is produced by photosynthesis, therefore scientists can use these formations as evidence that photosynthetic life had developed before BIFs began forming.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "31(a)",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Justify how a suitable technology can minimise an impact of earthquakes at location X.",
+      "stimulus": "The map identifies two areas, X and Y, that experience frequent earthquakes.\nStimulus: Map of the Indo-Australian region. Land is grey. Thick black lines mark plate boundaries, dashed lines mark other boundaries, and small arrows along the boundaries show direction of movement (key: Direction of movement). Plate labels: Eurasian Plate (north), Philippine Plate (north-east), Pacific Plate (east), African Plate (west), Indo–Australian Plate (centre, over Australia), Antarctic Plate (south). Two boxed points: X, in the sea north of Australia beside the thick boundary near Java; Y, south of Australia on the thick boundary.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Justifies how a suitable technology minimises an impact of earthquakes at location X"
+        },
+        {
+          "marks": "3",
+          "text": "Justifies the use of a technology AND Outlines an impact of earthquakes OR Outlines how a suitable technology minimises an impact of earthquakes at location X"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines a technology associated with earthquakes"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Tsunami buoys detect changes in pressure on the seafloor and provide early warnings of impending tsunami waves to coastal areas. This technology can provide citizens with enough time to evacuate areas that would be inundated by the waves and save lives.",
+      "answersCouldInclude": [
+        "Mass dampers",
+        "Base isolators",
+        "Automated shut-off systems"
+      ]
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "31(b)",
+      "marks": 5,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Account for a similarity and a difference in the depth of the focus of earthquakes at X and Y.",
+      "stimulus": "The map identifies two areas, X and Y, that experience frequent earthquakes.\nStimulus: Map of the Indo-Australian region. Land is grey. Thick black lines mark plate boundaries, dashed lines mark other boundaries, and small arrows along the boundaries show direction of movement (key: Direction of movement). Plate labels: Eurasian Plate (north), Philippine Plate (north-east), Pacific Plate (east), African Plate (west), Indo–Australian Plate (centre, over Australia), Antarctic Plate (south). Two boxed points: X, in the sea north of Australia beside the thick boundary near Java; Y, south of Australia on the thick boundary.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Accounts for a similarity AND a difference in the depth of earthquake foci with reference to the boundary types at the two locations"
+        },
+        {
+          "marks": "4",
+          "text": "Accounts for a similarity OR a difference in the depth of earthquake foci with reference to the boundary types at the two locations"
+        },
+        {
+          "marks": "3",
+          "text": "Describes a similarity OR a difference in earthquakes at the two locations and identifies the boundary types at the two locations"
+        },
+        {
+          "marks": "2",
+          "text": "Identifies the boundary type at both location X and Y OR Identifies a similarity OR a difference in earthquakes at the two locations"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Location X is at a convergent boundary and location Y is at a divergent boundary. Because stress is built up at these boundary types, they both experience shallow focused earthquakes. However, deep focused earthquakes will only occur at location X because one plate subducts beneath another into the mantle, causing friction along the length of the subducting plate.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "33(a)",
+      "marks": 1,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "What is the relationship between these major mass extinction events and the structure of the Geological Time Scale?",
+      "stimulus": "Mass extinction events are a feature of the geological record. The graph identifies five major mass extinction events during the Phanerozoic eon.\nStimulus: Line graph of extinction rate (families per million years) on the y-axis, 0 to 20, against millions of years ago (Mya) on the x-axis, from 500 on the left to 0 on the right. Key: Background extinctions (grey band up to about 5 families per million years). Five boxed peaks: 1 about 19 at about 440 Mya; 2 about 10 at about 360 Mya; 3 about 16 at about 250 Mya; 4 about 11 at about 200 Mya; 5 about 16 at about 65 Mya. Boxes for Geological Time Scale periods sit under the x-axis, in order from left: Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous, Paleogene, Neogene.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "1",
+          "text": "States the relationship between major mass extinction events and the structure of the Geological Time Scale"
+        }
+      ],
+      "sampleAnswer": "These mass extinction events occur at the boundaries on the Geological Time Scale.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "33(b)",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "How have scientists used fossil evidence and dating techniques to identify extinction rates over geological time? Refer to the graph in your answer.",
+      "stimulus": "Mass extinction events are a feature of the geological record. The graph identifies five major mass extinction events during the Phanerozoic eon.\nStimulus: Line graph of extinction rate (families per million years) on the y-axis, 0 to 20, against millions of years ago (Mya) on the x-axis, from 500 on the left to 0 on the right. Key: Background extinctions (grey band up to about 5 families per million years). Five boxed peaks: 1 about 19 at about 440 Mya; 2 about 10 at about 360 Mya; 3 about 16 at about 250 Mya; 4 about 11 at about 200 Mya; 5 about 16 at about 65 Mya. Boxes for Geological Time Scale periods sit under the x-axis, in order from left: Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous, Paleogene, Neogene.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the use of fossil evidence AND dating techniques to identify extinction rates over geological time ; Refers to a component of the graph"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of fossil evidence AND a dating technique to identify extinction rates over geological time ; Refers to the graph"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a sound understanding of fossil evidence OR a dating technique"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Scientists use changes in the number and type of fossils within rock strata over time to identify extinction rates. Mass extinctions are identified when the extinction rate increases above the background rate of 5 families per million years, for example at the End-Ordovician (445 mya) when the rate rose to ~19 families per million years. The timing of these events can be dated using relative dating, determined by the position of fossils in rock layers, and absolute dating techniques through radiometrically dating rock layers to produce a numerical age.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "34",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse this statement with reference to TWO concepts studied in the Earth and Environmental Science course.\nConcepts may include:\n• sustainability\n• resource management\n• climate science.",
+      "stimulus": "‘For everyone to simply live, we must all live more simply.’",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Demonstrates a comprehensive knowledge and understanding of the statement with reference to TWO relevant concepts studied ; Relates both concepts to implications of the statement"
+        },
+        {
+          "marks": "6–7",
+          "text": "Demonstrates a thorough knowledge and understanding of the statement with reference to TWO relevant concepts studied ; Makes some links to implications of the statement"
+        },
+        {
+          "marks": "4–5",
+          "text": "Demonstrates a sound knowledge and understanding of the statement with reference to TWO relevant concepts studied AND explains the statement OR Demonstrates a thorough knowledge and understanding of the statement with reference to ONE relevant concept studied and relates this concept to the implications of the statement"
+        },
+        {
+          "marks": "2–3",
+          "text": "Demonstrates some knowledge of relevant concept(s) studied"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Sustainability is often defined as using resources in a way that meets the needs of today without compromising the needs of future generations. To achieve this, we should seek to use less resources in order to meet our daily needs through living more simply. Strategies to achieve this goal would be to reduce, reuse and recycle the resources that we do have available to us, such as having shorter showers to reduce water usage, on-selling unwanted goods that are still in reasonable condition and refusing plastic bags when shopping. By doing this, we reduce our resource use and better achieve sustainability.\n\nBy reducing our personal resource use, as a community we can also reduce the impacts of the transport, mining and manufacturing of these goods and services. For example, coal mining impacts the environment as the open-pit mines destroy habitats from land clearing and burning coal to generate electricity produces carbon dioxide that contributes to the enhanced greenhouse effect. Most impacts are being experienced by people who have contributed very little, if at all, to the enhanced greenhouse effect.\n\nTherefore, living more simply by buying fewer things would mean less is produced, needing less electricity and generating less greenhouse gases, to reduce the impact on those most vulnerable and sustain our resources for future generations.",
+      "answersCouldInclude": [
+        "Water pollution issues",
+        "Habitat removal / destruction",
+        "Impact of mining",
+        "Aboriginal and/or Torres Strait Islander Peoples’ practices"
+      ]
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "35",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain the relationship between the plate tectonic supercycle and climate OR evolution. Refer to data from the graph to support your answer.",
+      "stimulus": "The graph shows changes to the depth of seawater and number of continents during stages of the plate tectonic supercycle.\nStimulus: Line graph titled 'The supercontinent cycle'. X-axis: Millions of years ago (Mya), from 600 on the left to 0 on the right. Left y-axis: Depth of seawater on continental shelf (metres), from −100 to 500 in steps of 100. Right y-axis: Number of continents, 1 to 5. Solid line (depth of seawater): about −50 m at 600 Mya, about 480 m near 520 Mya, about 370 m near 450 Mya, about 400 m near 410 Mya, about 340 m between 370 and 340 Mya, falling steeply to about 0 m near 300 Mya, about −40 m from 280 to 180 Mya, about 80 m near 150 Mya, about 470 m near 80 Mya, and about 250 m at 0 Mya. Dashed line (number of continents): 5 from about 530 to 480 Mya, 4 from about 430 to 370 Mya, 3 near 330 Mya, 1 by about 280 Mya and until about 160 Mya, 5 from about 100 to 60 Mya, and 4 from about 40 Mya to 0. Phase labels above the graph, with arrows: Break-up (about 600 to 430 Mya), Assembly (about 430 to 280 Mya), Supercontinent (about 280 to 160 Mya), Break-up (about 160 to 0 Mya).",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Thoroughly explains the relationship between the plate tectonic supercycle and climate OR evolution ; Provides evidence in the form of data from the graph"
+        },
+        {
+          "marks": "3",
+          "text": "Explains the relationship between the plate tectonic supercycle and climate OR evolution ; Refers to the graph"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the relationship between the plate tectonic supercycle and climate OR evolution"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The break-up of a supercontinent was associated with increased volcanic activity and the release of greenhouse gases which led to global warming and the melting of ice caps. This resulted in rising sea levels of up to 500 m once the supercontinent reached its maximum break-up with five continents.",
+      "answersCouldInclude": []
+    },
+    {
+      "section": "II",
+      "sectionHeading": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section.",
+      "number": "36",
+      "marks": 5,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Using the information in the graph, justify the need for these size restrictions to sustainably manage barramundi.",
+      "stimulus": "Barramundi is a commercially important fish that begins life as a male and can transition to a female between 4–8 years old.\nThe graph shows a stacked histogram of the number of male and female barramundi in each size class of a population.\nStimulus: Stacked histogram titled 'Number of male and female barramundi in each size class of a population'. X-axis: Length (mm), 0 to 1100 in steps of 100. Y-axis: Number of barramundi, 0 to 60 in steps of 10. Key: Male (grey) and Female (white), stacked with male below female. Each bar is a 50 mm size class, from about 150 mm to about 1100 mm. The tallest bar, centred on about 600 mm, totals about 62 (about 54 male, 8 female). The bar centred on about 800 mm totals about 38 (26 male, 12 female). The bar centred on about 900 mm totals about 23 (9 male, 14 female). Bars below about 400 mm total 5 or fewer each, and bars above about 1000 mm total 4 or fewer each.\nFishing regulations in Western Australia state that caught barramundi can only be kept if they are between 550 and 800 mm in length.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Justifies the lower and upper limits of the size restriction in terms of sustainability ; Outlines information shown in the graph with reference to the size and number of males AND females"
+        },
+        {
+          "marks": "4",
+          "text": "Justifies a size restriction in terms of sustainability ; Outlines information shown in the graph with reference to the size and number of males AND females"
+        },
+        {
+          "marks": "3",
+          "text": "Identifies some reasons for the size restriction ; Outlines information shown in the graph with reference to the size AND/OR number of barramundi"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of catch restrictions OR Outlines information shown in the graph with reference to the size AND/OR number of barramundi"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The lower limit of 550 mm protects the juveniles from being caught. This means that males can grow into the next generation, and some will turn into females. Within the range of 550−800 mm there are more males than females. Above 800 mm, the number of female fish increases relative to the number of males which decreases as they transition to female, so having this restriction protects the larger fish from being caught, allowing them to breed and keeping the barramundi population at sustainable levels.",
+      "answersCouldInclude": []
+    }
+  ]
+}

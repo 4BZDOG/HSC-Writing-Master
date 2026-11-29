@@ -264,7 +264,9 @@ Fix these when a course is rebuilt on a new syllabus, not before.
 - **2026 HSC papers (published November 2026).** Done: Health and Movement Science, Business Studies, Legal Studies,
   Biology, Modern History, Physics, Chemistry, Economics, English Standard and Advanced, Ancient History, Society and Culture, CAFS (#534–#539).
   Still to add, in order of candidature:
-  Earth and Environmental Science, Geography, History Extension. The briefs are `past_extract_brief.md` and
+  Earth and Environmental Science, Geography. **History Extension 2026** is on hold: both questions turn on sources
+  NESA withheld for copyright (Q1 Sources A–B, Q2 Source C's statement), so neither is answerable as printed; the
+  extract and a draft writer file were made, and the paper is worth rechecking for a copyright-cleared reissue. The briefs are `past_extract_brief.md` and
   `past_writer_brief.md` in `.claude/skills/build-course-data/`; the PDFs are on
   `nsw.gov.au/…/hsc-exam-papers/<subject>/2026`.
 - **Modern History essays and `check_past_questions.py`.** The checker matches Section II–III essays against the
