@@ -146,7 +146,9 @@ for q in ext['questions']:
         'markingCriteria': ladder(q['criteria']),
         'sampleAnswers': [
             {'id': f'sa-{a.prefix}-hsc-{year}-{slug(key)}-{i + 1}', 'source': s.get('source', 'AI'), 'mark': s['mark'],
-             'answer': s['answer'].strip(), 'feedback': s.get('feedback', '').strip()}
+             'answer': s['answer'].strip(), 'feedback': s.get('feedback', '').strip(),
+             # a question on "your prescribed text" labels each exemplar with the text it was written on
+             **({'prescribedText': s['prescribedText'].strip()} if s.get('prescribedText') else {})}
             for i, s in enumerate(samples)
         ],
         'scenario': scenario(q),
