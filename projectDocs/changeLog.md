@@ -1,6 +1,6 @@
 # HSC AI Evaluator - Change Log
 
-## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Society and Culture)
+## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Society and Culture, Community and Family Studies)
 
 - **Added (DATA_VERSION 2.84.0).** 10 past HSC questions from the 2026 Society and Culture paper (2013 syllabus, the
   same as the course): Section I short answers (9, 10) and the Section II depth-study parts (11–14, (a) and (b)).
@@ -10,6 +10,12 @@
     AIHW reports about 15% lonely, and loneliness is not isolation; 13(b) overstates a university–company
     partnership).
   - Extract: `data/referencePapers/society-and-culture-2026-paper-and-guidelines.json`.
+- **Added.** 19 past HSC questions from the 2026 Community and Family Studies paper (amended 2022 syllabus, the
+  same as the course): Section I Part B (21–29) and the three Section II options, each as parts (a)–(c) as in 2025.
+  NESA's sample answers are the full-mark exemplars where printed; 28 and the 15-mark (c) parts get a written answer
+  (about 500 words). Marker notes flag slips in NESA's guidelines (30(c) lists the Aged Care Act 2024 as a NSW Act;
+  it is Commonwealth and commenced 1 November 2025; 32(c) names "Workplace Health and Safety" for the Work Health and
+  Safety Act 2011). Extract: `data/referencePapers/community-and-family-studies-2026-paper-and-guidelines.json`.
 
 ## [Unreleased] - 2026-11-29 (The 2026 HSC papers: Ancient History)
 

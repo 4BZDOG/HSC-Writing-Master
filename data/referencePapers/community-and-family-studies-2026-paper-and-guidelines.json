@@ -1,0 +1,738 @@
+{
+  "year": 2026,
+  "course": "Community and Family Studies",
+  "papers": [
+    "2026-hsc-cafs.pdf",
+    "2026-hsc-cafs-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–20",
+      "reason": "Section I Part A multiple-choice (Question 20 also uses images withheld for copyright)"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "21",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how terminology used by the community can affect ONE group you have studied.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a thorough explanation of how terminology used by the community can affect ONE group"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of how terminology used by the community can affect ONE group"
+        },
+        {
+          "marks": "2",
+          "text": "Provides an outline of terminology used by the community and/or affect on ONE group"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Group: People with disabilities\n\nPeople with disabilities is the correct terminology that should be used, because it acknowledges ‘person first language’, putting priority on the person rather than ‘disabled people’. By using the correct terminology this promotes self-esteem and self-worth, increasing wellbeing. Negative terminology that is outdated, derogatory and patronising reinforces stereotypes and exclusion causing isolation, reduced confidence and self-esteem.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "22",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the advantages and limitations of TWO sources of data used when conducting research.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough description of the advantages and limitations of TWO sources of data used when conducting research"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound description of the advantages and limitations of TWO sources of data used when conducting research"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines the advantage(s) and limitation(s) of source(s) of data used when conducting research"
+        },
+        {
+          "marks": "2",
+          "text": "Identifies advantage(s) and/or limitation(s) of data used when conducting research"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Using individuals means there is access to expert opinions and/or detailed firsthand information, increasing credibility and depth of research findings. However, if relying on one individual, it might result in a narrow or biased perspective.\n\nUsing groups allows for a wider range of perspectives and experiences. Group discussions allow others to build on each other's ideas, resulting in more detailed responses. However, they can be time consuming and difficult to schedule, causing logistical challenges. If the group is from a narrow cohort, it may not reflect wider views.",
+      "answersCouldInclude": [
+        "Print sources",
+        "Digital sources"
+      ]
+    },
+    {
+      "number": "23",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How can the characteristics of a dependant affect the roles of the parent or carer?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Demonstrates a thorough understanding of how the characteristics of a dependent affect the roles of the parent or carer"
+        },
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of how the characteristics of a dependent affect the roles of the parent or carer"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding of how the characteristics of a dependent affect the roles of the parent or carer"
+        },
+        {
+          "marks": "2",
+          "text": "Provides some characteristics of a dependent and/or parent and/or carer"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The age of a child affects the time needed to meet their physical needs. A newborn is completely dependent. An older child requires less support in this area as they become more independent. A parent and/or carer would spend their time monitoring a younger child to ensure safety, whereas parents of older children, as their skills and ability develop, will devote time on building mutual trust and negotiating decisions. If the child has a disability or special needs, then early intervention may be needed. Parents would spend time building their skills to support their child’s development.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(a)",
+      "key": "24a",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe ONE inequity issue faced by the group.",
+      "stimulus": "Answer parts (a) and (b) of the question in relation to ONE of the following Category B groups.\nAged\nCulturally and Linguistically Diverse communities\nAboriginal and Torres Strait Islander Peoples\nPeople with disabilities\nLesbian, Gay, Bisexual, Transgender, Queer, Intersex, Asexual plus (LGBTQIA+) communities\nSole parents\nHomeless people",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Provides a description of ONE inequity issue faced by the group"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE inequity issue faced by the group"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Group: Aged\n\nAn inequity issue is discrimination in the workforce. Older workers may be viewed as frail, lacking competence or not having the technological skills to adapt to change. This type of stereotyping based on age can lead to them being overlooked for promotional positions or not being considered for employment opportunities.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "24(b)",
+      "key": "24b",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the effectiveness of ONE strategy in improving equity of the group.",
+      "stimulus": "Answer parts (a) and (b) of the question in relation to ONE of the following Category B groups.\nAged\nCulturally and Linguistically Diverse communities\nAboriginal and Torres Strait Islander Peoples\nPeople with disabilities\nLesbian, Gay, Bisexual, Transgender, Queer, Intersex, Asexual plus (LGBTQIA+) communities\nSole parents\nHomeless people",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a thorough explanation of the effectiveness of ONE strategy in improving equity in the group"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of the effectiveness of ONE strategy in improving equity in the group"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of a strategy and/or equity in the group"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Anti-discrimination laws need to be enforced to address discrimination against the aged. This would ensure that older Australians are judged on their skills rather than stereotypes.\n\nThese laws ensure that there are consequences for being overlooked for promotions or age-based bias when hiring. These consequences include fines, financial compensation and loss of reputation for the company. While these laws provide a framework to protect older workers, there are still gaps between the law and the reality of the workforce. For example, an employer may state the person is ‘overqualified’ rather than they are ‘too old’.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "25",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does the focus of a research project determine the type of data collected? Include an example of a research question OR hypothesis to support your answer.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Demonstrates a thorough understanding of how the focus of a research project determines the type of data collected ; Provides a relevant example of a research question OR hypothesis"
+        },
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of how the focus of a research project determines the type of data collected ; Provides an example of a research question OR hypothesis"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of how a research question OR hypothesis determines the type of data collected"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of research questions/hypothesis and/or type of data"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "If the focus of research is a research question or hypothesis is numerical in nature, such as ‘Social media use is higher in adolescence compared to young adults’, comparing age to usage, it will need to collect primary, quantitative data. However, if researching the feelings and opinions of ‘How has the experience of social media restrictions emotionally impacted a single adolescent?’ qualitative primary data will be collected.",
+      "answersCouldInclude": [
+        "Research questions and hypothesis can rely on a combination of both qualitative and quantitative data.",
+        "When a target sample group is inaccessible, a researcher may rely on secondary data."
+      ]
+    },
+    {
+      "number": "26",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how ONE type of formal support service could assist the wellbeing of these parents. Use examples to support your answer.",
+      "stimulus": "First-time parents Terrie and Jay are feeling overwhelmed with the responsibility of caring for a newborn.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Provides a thorough explanation of how ONE type of formal support service could assist the wellbeing of first-time parents in the scenario ; Provides detailed relevant examples"
+        },
+        {
+          "marks": "5",
+          "text": "Provides a sound explanation of how ONE type of formal support service could assist the wellbeing of first-time parents in the scenario ; Provides relevant examples"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how a formal support service could assist the wellbeing of first-time parents ; Provides example(s)"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines a formal support service and/or the wellbeing of first-time parents"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Tresillian is a health care service that could provide knowledge, skills and confidence for Terrie and Jay. If they are struggling with feeding or settling a baby, Tresillian provide residential stay programs to assist with settling techniques and developing a sleep routine for a newborn.\nTresillian can have a positive impact on their emotional wellbeing by providing practical skills and strategies to improve their parents confidence in their ability. The cost of accessing Tresillian can vary depending on the services provided, which can have a negative impact on first-time parents economic wellbeing.",
+      "answersCouldInclude": [
+        "Health care: general practitioners, community health care centres",
+        "Education services: Breastfeeding Association",
+        "Financial support services: Centrelink: newborn upfront payment, parental paid leave",
+        "Childcare services: family day care, long day care",
+        "Respite care services: Karitane",
+        "Counselling services: Parent help line, counsellors, Reachout Australia"
+      ]
+    },
+    {
+      "number": "27",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Analyse how ethical behaviours when conducting research could assist with the reliability and validity of a research project.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough analysis of how ethical behaviours when conducting research can assist with the reliability and validity of a research project ; Provides relevant examples"
+        },
+        {
+          "marks": "6",
+          "text": "Provides a sound analysis of how ethical behaviours when conducting research can assist with reliability and validity ; Provides examples"
+        },
+        {
+          "marks": "4–5",
+          "text": "Explains the relationship between ethical behaviours AND reliability and/or validity ; Provides example(s)"
+        },
+        {
+          "marks": "2–3",
+          "text": "Demonstrates some understanding of ethical behaviour and/or reliability and/or validity"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "A researcher acting ethically when conducting research must exhibit integrity by reporting data accurately without omitting inconvenient findings to protect reliability; altering or selecting data to support a personal bias introduces systematic error, making the study impossible for others to replicate consistently and therefore provide reliable data. Bias directly compromises validity, as subjective data collection means the research measures personal prejudice rather than the actual research focus.\n\nFurthermore, maintaining participant privacy and respect guarantees that individuals feel safe and comfortable providing honest, accurate responses when conducting/using primary research methodologies such as questionnaires or interviews. If participants feel unsafe or judged, they may provide false or desired answers to protect themselves, which alters the data. Therefore, strict adherence to ethical behaviours eliminates distortion, ensuring the final data is both stable over time and truly measures what it claims to measure.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "28",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Discuss the possible impact of this legislative change on the roles of adoptive parents.",
+      "stimulus": "Use the extract from the NSW Government ‘Integrated Birth Certificate’ fact sheet, published 2024, to answer the question that follows.\n\nAmendment to the Adoption Act 2000\n\nPrior to this legislative amendment, in NSW, following an adoption, the adopted person was only issued with a post-adoptive birth certificate. This records the adopted person’s adoptive parents in place of that person’s (biological) parents at birth.\n\nAn Integrated Birth Certificate is a new form of birth certificate that includes information about an adopted person’s parents and older siblings at birth, and their parents and siblings after adoption.\n\nThe availability of an Integrated Birth Certificate for adopted people enhances modern open adoption practice in NSW.\n\n© NSW Department of Communities and Justice",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a comprehensive discussion of the possible impacts of this legislative change on the roles of adoptive parents"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides a thorough discussion of the possible impacts of this legislative change on the roles of adoptive parents"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation of the possible impacts of this legislative change on the role(s) of adoptive parents"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides an outline on adoption and/or this legislative change and/or roles of adoptive parents"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Adoptive parents cannot hide from the child that they are adopted",
+        "Can support adoptive parents to help child with identity building",
+        "Can assist by creating a better health profile and adoptive parents can make informed decisions",
+        "Adoptive parents can help the child to connect with cultural background.",
+        "Satisfy child’s health needs in medical instances, as their biological parents can offer a full medical history",
+        "Building a positive relationship between the adoptive parent/child as their relationship can be built on openness and trust when the child is age appropriate",
+        "Promote cultural wellbeing as the child’s cultural background and family history is openly shared leading to opportunities to join cultural groups"
+      ]
+    },
+    {
+      "number": "29",
+      "section": "I",
+      "sectionHeading": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part.",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent is this statement true for the TWO groups you have studied?",
+      "stimulus": "Answer the question in relation to TWO of the following groups.\nYouth\nAged\nCulturally and Linguistically Diverse communities\nAboriginal and Torres Strait Islander Peoples\nPeople with disabilities\nRural and remote families\nLesbian, Gay, Bisexual, Transgender, Queer, Intersex, Asexual plus (LGBTQIA+) communities\nSole parents\nHomeless people\n\n‘To achieve wellbeing, a sense of identity should be prioritised over all other specific needs.’",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Demonstrates extensive knowledge and understanding of prioritising specific needs for TWO groups studied ; Provides valid judgements of this statement in relation to TWO groups studied"
+        },
+        {
+          "marks": "6–7",
+          "text": "Demonstrates thorough knowledge and understanding of prioritising specific needs for TWO groups studied ; Provides a well-informed judgement of this statement in relation to TWO groups studied"
+        },
+        {
+          "marks": "4–5",
+          "text": "Demonstrates sound knowledge and understanding of prioritising specific needs for TWO groups studied ; Provides some judgement of this statement in relation to group(s) studied"
+        },
+        {
+          "marks": "2–3",
+          "text": "Demonstrates some understanding of specific needs for group(s) studied"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "A need is considered a priority if it is the primary basis for an individual to be able to satisfy other needs and therefore achieve wellbeing. To state that sense of identity is considered the most important need for all groups can be questioned. For the aged, those 65+ years, sense of identity might have come from a long successful career and with retirement or the loss of a partner in older age. It could be true that sense of identity is diminishing and should be prioritised. However, for many aged, disrupted sensory pathways to the brain, means they are vulnerable to falls, or mistreatment in care leading to security and safety needs taking greater priority.\n\nFor homeless rough sleepers, exposure to the elements will bring health issues including pneumonia, that deteriorate if not managed, thus health needs that include access to medical services is an important need. However, The Wayside Chapel, an organisation that supports rough sleepers sees ‘everyone as a person to be met, not a problem to be solved’ highlighting that sense of identity must be successfully prioritised first before attempting to satisfy any other needs.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30(a)",
+      "key": "30a",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does out-of-school care protect the welfare of children?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of how out-of-school care protects the welfare of children"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding of how out-of-school care protects the welfare of children"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of out-of-school care and/or protecting the welfare of children"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Out-of-school care assumes duty of care by providing supervision for children before and after school, during pupil-free days and during school holidays. They are governed by strict legislation, and their standard of care is regulated and monitored to ensure children are in a safe environment. Out-of-school care centres sets rules for children as they supervise activities like cooking, creative arts and educational games.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30(b)",
+      "key": "30b",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how community organisations protect individuals and families in society. Support your answer with relevant examples.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Provides a thorough explanation on how community organisations protect individuals and families in society ; Provides relevant examples"
+        },
+        {
+          "marks": "5",
+          "text": "Provides a sound explanation on how community organisations protect individuals and families in society ; Provides relevant examples"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an outline of how community organisations protect individuals and families in society ; Provides example(s)"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of community organisations and/or protecting individuals and families in society"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Community organisations are formal structures that work alongside government legislation to support and protect individuals and families in society. They also aim to improve the social health for individual and families in the community. Reach Out Australia is an anonymous and confidential community organisation that supports young people. It provides a safe place where young people can express themselves, gain a deeper understanding and perspective on what’s happening in their lives and connect with people to provide judgement free support. When young people feel safe, they can engage safely and respectfully in society. The St Vincent de Paul Society offers a range of services designed to assist people. These include counselling as well as access to professional service providers and long-term programs.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "30(c)",
+      "key": "30c",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent has legislation set guidelines for socially acceptable behaviour across the life span?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of societal influences on wellbeing relevant to the question",
+        "apply the skills of critical thinking and analysis",
+        "communicate ideas and information using relevant examples",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Demonstrates extensive knowledge and understanding about legislation across the life span ; Provides well-informed judgments on the extent to which legislation sets guidelines for socially acceptable behaviour ; Provides clear links to the effect on the wellbeing of individuals across the life span ; Presents a logical and cohesive response using relevant examples and appropriate terminology"
+        },
+        {
+          "marks": "10–12",
+          "text": "Demonstrates thorough knowledge and understanding about legislation across the life span ; Provides a judgment on the extent to which legislation sets guidelines for socially acceptable behaviour ; Provides links to the effect on the wellbeing of individuals across the life span ; Presents a cohesive response using relevant examples"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates sound knowledge and understanding about legislation across the life span ; Provides links between legislation and how it sets guidelines for socially acceptable behaviour ; Presents a clear response using relevant example(s)"
+        },
+        {
+          "marks": "4–6",
+          "text": "Provides some information about legislation and/or guidelines of socially acceptable behaviour ; Provides example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The role of legislation is to support individuals and families in contemporary society and set guidelines for socially acceptable behaviour. The creation of laws and their governance support the protection of the community by determining norms and enforcing individuals within society to modify their behaviour. This assists society to function effectively and safely.",
+        "Child protection",
+        "Education and school attendance laws",
+        "Travel restraints",
+        "Product safety and consumer standards laws",
+        "Licensing drivers",
+        "School attendance",
+        "Access to tobacco and alcohol",
+        "Gambling regulations",
+        "Right to vote",
+        "Legal age for sexual relationships and marriage",
+        "Workplace protection",
+        "The Family Law Act 1975 (Cth) and amendments",
+        "The Marriage Act 1961 (Cth) and amendments",
+        "Crimes Legislation Amendment (Coercive Control) Act 2022 (NSW)",
+        "Crimes (Domestic and Personal Violence) Act 2007 (NSW)",
+        "Superannuation Guarantee (Administration) Act 1992 (Cth)",
+        "Aged Care Act 2024 (NSW)",
+        "Anti-Discrimination Act 1977 (NSW)"
+      ]
+    },
+    {
+      "number": "31(a)",
+      "key": "31a",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How can culture influence an individual’s acceptance of technology?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding about how culture can influence an individual’s acceptance of technology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding about how culture can influence an individual’s acceptance of technology"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of how culture and/or an individual’s acceptance of technology"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Acceptance of technology is about whether the tool aligns with a group’s traditions, values and beliefs. Some cultures may resist technology if they feel it threatens traditional skills. Other cultures accept technologies to communicate with family members across the world. This creates a continual connection with family that can strengthen bonds. The use of language translators also assists with closing the language gaps and barriers.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(b)",
+      "key": "31b",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how technological advancements have developed as a response to social problems. Support your answer with relevant examples.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Provides a thorough explanation of how technological advancements have developed as a response to social problems ; Provides relevant examples"
+        },
+        {
+          "marks": "5",
+          "text": "Provides a sound explanation of how technological advancements have developed as a response to social problems ; Provides relevant examples"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an outline of how technological advancements have developed as a response to social problems ; Provides example(s)"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding about technological advancements and/or social problems"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Communication technologies such as telehealth have allowed for interactions that previously were impacted by distance. Telehealth has increased accessibility and equity for rural and remote families and people with disabilities that may not physically be able to attend appointments.\n\nElectric cars, buses and light rail systems have been developed to help deal with the environmental problem of air pollution. Less carbon emissions have a positive impact on the environment as well as assisting people with respiratory health issues.\n\nOnline grocery shopping has been developed to address time poor individuals and families whilst also supporting the physical wellbeing of the elderly or those with limited mobility who may find traditional shopping difficult.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "31(c)",
+      "key": "31c",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent have the developments in information and communication technologies created issues in society?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of societal influences on wellbeing relevant to the question",
+        "apply the skills of critical thinking and analysis",
+        "communicate ideas and information using relevant examples",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Demonstrates extensive knowledge and understanding of information and communication technologies ; Provides well-informed judgements on the extent to which developments in information and communication technologies have created issues in society ; Provides clear links to the effect on the wellbeing ; Presents a logical and cohesive response using relevant examples and appropriate terminology"
+        },
+        {
+          "marks": "10–12",
+          "text": "Demonstrates thorough knowledge and understanding of information and communication technologies ; Provides a judgement on the extent to which developments in information and communication technologies have created issues in society ; Provides links to the effect on the wellbeing ; Presents a cohesive response using relevant examples"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates sound knowledge of information and communication technologies ; Provides links between developments in information and communication technology and issues in society ; Presents a clear response using relevant example(s)"
+        },
+        {
+          "marks": "4–6",
+          "text": "Provides some information about information and/or communication technology and/or issues ; Provides example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The large amount of information and personal data that is stored via devices and cloud storage systems can lead to issues related to privacy with information and images shared without consent. This can have a negative impact on physical and emotional wellbeing.",
+        "Real time alerts, security cameras and GPS tracking systems have improved safety. Wearable technologies and smart devices allow for parents and children to keep in touch, which has a positive impact on their emotional wellbeing. The digital landscape has also increased the incidence of online bullying, exposure to inappropriate content and harassment, which has a negative impact on mental health.",
+        "ICT system developments such as two factor authentication and face identification have led to improvements in the safeguarding of information. This is to ensure personal and financial data is kept safe.",
+        "Misinformation and fake news have blurred the lines with what is accurate or false information. However, instant and real time access to information via educational websites can help improve educational outcomes.",
+        "The constant bombardment of information via email and notifications can lead to anxiety and decreased attention spans. Alternatively, the large volume of data can provide an endless supply of professional, learning and entertainment sources.",
+        "The distribution of intellectual property via digital platforms has meant that music and literature can reach global audiences through ICT platforms, which has a positive impact on an individual's economic wellbeing. Plagiarism and the increased use of AI can produce the opposite effect, creating copyright issues which can have a negative effect."
+      ]
+    },
+    {
+      "number": "32(a)",
+      "key": "32a",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "How does gender influence labour force participation?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a sound understanding of how gender has influenced labour force participation"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some understanding of how gender has influenced labour force participation"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates a limited understanding of how gender has influenced labour force participation"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "For both males and females, labour force participation rates increase rapidly following school and university. During childbearing years female participation rates decline while work is paused to care for children. Following this, participation rates slightly increase and then remain steady until retirement, however participation may include different working patterns needed for flexibility to manage their multiple roles. For males, participation remains relatively steady across their lifespan as their career is established, creating financial stability. Later in life there is a sharp decline where both males and females exit the labour force altogether for retirement.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32(b)",
+      "key": "32b",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 6,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how work contributes to the satisfaction of specific needs. Support your answer with relevant examples.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "6",
+          "text": "Provides a thorough explanation on how work contributes to the satisfaction of specific needs ; Provide relevant examples"
+        },
+        {
+          "marks": "5",
+          "text": "Provides a sound explanation on how work contributes to the satisfaction of specific needs ; Provides relevant examples"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an outline on how work contributes to the satisfaction of specific needs ; Provide example(s)"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of how work contributes to satisfying specific needs"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Work can provide income stability allowing individuals to pay their bills, mortgage and provide food and clothing to meet adequate standard of living needs. This also helps individuals and families afford to pay for health needs such as medication or gym memberships. Workplace safety laws create processes in the workplace allowing people to enhance security and safety needs.\n\nThe explosion of new employment types, such as social media as a way of earning an income means that sense of identity needs can be met by allowing individuals to express themselves and pursue their passions. This can also mean on the job training and learning to create content, thus education needs can also be met.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "32(c)",
+      "key": "32c",
+      "section": "II",
+      "sectionHeading": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
+      "marks": 15,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "To what extent do workplace structures assist in managing the demands of family and work?",
+      "stimulus": "",
+      "assessedOn": [
+        "demonstrate knowledge and understanding of societal influences on wellbeing relevant to the question",
+        "apply the skills of critical thinking and analysis",
+        "communicate ideas and information using relevant examples",
+        "present a logical and cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "13–15",
+          "text": "Demonstrates extensive knowledge and understanding about workplace structures ; Provides well-informed judgements on the extent to which workplace structures assist in managing the demands of family and work ; Provides clear links to the effect on individual and family wellbeing ; Presents a logical and cohesive response using relevant examples and appropriate terminology"
+        },
+        {
+          "marks": "10–12",
+          "text": "Demonstrates thorough knowledge and understanding about workplace structures ; Provides a judgement on the extent to which workplace structures assist in managing the demands of family and work ; Provides links to the effect on individual and family wellbeing ; Presents a cohesive response using relevant examples"
+        },
+        {
+          "marks": "7–9",
+          "text": "Demonstrates a sound knowledge and understanding about workplace structures ; Provides links between workplace structures and managing the demands of family and work ; Presents a clear response using relevant example(s)"
+        },
+        {
+          "marks": "4–6",
+          "text": "Provides some information about workplace structures and/or the work demands on families ; Provides example(s)"
+        },
+        {
+          "marks": "1–3",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Workplace Health and Safety (WHS) laws ensure safe working environments, without the added physical or emotional strain of workplace injury, helping them maintain stable routines at home and maintaining a regular source of income.",
+        "Equal Employment Opportunity (EEO) legislation protects against discrimination (eg pregnancy, caregiving roles), supporting emotional and economic wellbeing for employees with family commitments.",
+        "Awards outline minimum pay, hours, and break entitlements, supporting predictable routines needed for childcare, school pickups, and family life. This helps individuals to coordinate childcare, school schedules and household duties more effectively.",
+        "Grievance procedures allow you to raise issues such as unfair rostering or denied leave ensuring your family responsibilities are respected. Additionally, this ensures that family demands are not overlooked and can be balanced with work expectations.",
+        "Includes job share, part-time work, working from home, flexible start/finish times, compressed weeks, and adjustable rosters. These structures strongly assist individuals in managing school schedules, daycare hours, appointments, and caring roles. Flexibility is one of the most impactful supports for balancing family and work.",
+        "Parental leave, carers leave, personal leave, family and domestic violence leave, and compassionate leave allow employees to prioritise family during important or stressful times, reducing financial pressure and supporting life circumstances and transitions.",
+        "Carers leave assists with sick children, elderly parents, and family crises, and reduces conflict between work attendance and essential caregiving and other family responsibilities.",
+        "On-site childcare and prayer rooms alleviate work-family conflict by minimising time pressures, allowing individuals to meet caregiving and religious commitments during the day without the stress of additional travel.",
+        "Full kitchen access allows staff to prepare cost-effective, healthy meals at work, optimising their time management and financial budgets while easing the pressure of domestic chores during busy mornings and evenings."
+      ]
+    }
+  ]
+}
