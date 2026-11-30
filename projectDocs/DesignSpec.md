@@ -740,6 +740,18 @@ lowercase, so a `ch` cap renders about 1.35× its number in characters: `68ch`
 measured 89, `56ch` measured 74–76. That is why the reverted cap looked correct
 in characters while being wrong on screen.
 
+**2026-11-30. Widescreen: the workspace grows at 1880px.** Most use is on a 1920×1080
+monitor, and at 1600px the prompt card was 626px with the scenario and figure below its
+fold. From 1880px the page cap rises to 1920px (`min-[1880px]:max-w-[1920px]` on the
+`App.tsx` main and on `HEADER_INNER`, so the header and body stay in step), and the
+workspace goes 6/12 : 6/12 (`min-[1880px]:col-span-6`) instead of 5/12 : 7/12. Both cards
+are then 896px at 1880 and 916px at 1920, and at 2560 the 320px margins are the cap's, not
+the grid's. The threshold is measured, not chosen by eye: at 876px (a 1840 cap) the
+writing card's header wrapped its tool tray or stat bar to a second line, and both
+headers grew from 94px to 137px, which costs writing lines. Below 1880px nothing moves,
+so 1280, 1366, 1440 and 1600 are unchanged. The prompt's reading text now fills 916px,
+about 100 characters a line in the serif, which the measure section already accepts.
+
 ### Weight
 
 Weight carries hierarchy, so it has to mean something. One step per job:

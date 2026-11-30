@@ -49,7 +49,7 @@ export const HEADER_BAR =
  *  signed-in role reflows everything beneath it. Vertical centring comes from
  *  `items-center` on the fixed-height box, so there is no padding to tune. */
 export const HEADER_INNER =
-  'relative z-10 px-4 sm:px-6 lg:px-8 h-full w-full max-w-[1600px] mx-auto ' +
+  'relative z-10 px-4 sm:px-6 lg:px-8 h-full w-full max-w-[1600px] min-[1880px]:max-w-[1920px] mx-auto ' +
   'flex flex-nowrap items-center justify-between gap-x-3';
 
 /** The brand block at the rail's left: the scale-and-wordmark stack, then the
