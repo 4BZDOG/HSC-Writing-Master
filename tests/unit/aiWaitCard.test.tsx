@@ -63,6 +63,17 @@ describe('LoadingIndicator', () => {
     expect(screen.getByRole('figure', { name: CHART_TITLE })).toBeTruthy();
   });
 
+  it('hides the results chart when the caller opts out, and keeps the margin note', () => {
+    render(<LoadingIndicator task="enrichment" message="Transcribing" resultsChart={false} />);
+    expect(screen.queryByText(CHART_TITLE)).toBeNull();
+    expect(tipShown('enrichment')).toBe(true);
+  });
+
+  it('shows the chart on a reading wait when resultsChart is not given', () => {
+    render(<LoadingIndicator task="enrichment" message="Reading" />);
+    expect(screen.getByText(CHART_TITLE)).toBeTruthy();
+  });
+
   it('shows the chart on a default AI wait, not on a plain data load', () => {
     const { unmount } = render(<LoadingIndicator message="Discovering terminology..." />);
     expect(screen.getByText(CHART_TITLE)).toBeTruthy();
@@ -93,6 +104,16 @@ describe('LoadingIndicator', () => {
     render(<LoadingIndicator messages={['Loading usage data…']} duration={2} />);
     expect(document.querySelector('blockquote')).toBeNull();
     expect(screen.queryByText(/working with/i)).toBeNull();
+  });
+
+  it('names the engine a call is pinned to, in place of the admin selection', () => {
+    render(<LoadingIndicator task="enrichment" message="Reading" engine="Gemini 3 Flash" />);
+    expect(screen.getByText('Working with Gemini 3 Flash')).toBeTruthy();
+  });
+
+  it('keeps the admin-selected engine line when no engine is given', () => {
+    render(<LoadingIndicator task="enrichment" message="Reading" />);
+    expect(screen.getByText(/^Working with /)).toBeTruthy();
   });
 
   it('only states an expected time when the caller gave one', () => {

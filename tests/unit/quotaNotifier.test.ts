@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach, vi } from 'vitest';
 import {
   observeQuota,
   subscribeQuotaWarnings,
+  getLastObservedQuota,
   _resetQuotaListeners,
 } from '../../services/quotaNotifier';
 import { STORAGE_KEYS } from '../../utils/storageUtils';
@@ -10,6 +11,15 @@ describe('quotaNotifier', () => {
   beforeEach(() => {
     localStorage.clear();
     _resetQuotaListeners();
+  });
+
+  it('remembers the last usage the proxy reported, and nothing before one arrives', () => {
+    expect(getLastObservedQuota()).toBeNull();
+    observeQuota({ used: 12, limit: 30 });
+    observeQuota({ used: 13, limit: 30 });
+    expect(getLastObservedQuota()).toEqual({ used: 13, limit: 30 });
+    observeQuota({ used: 'x' } as unknown as { used: number; limit: number });
+    expect(getLastObservedQuota()).toEqual({ used: 13, limit: 30 });
   });
 
   it('notifies subscribers when a threshold is crossed', () => {

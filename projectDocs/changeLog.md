@@ -1,5 +1,25 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-30 (Handwritten answers, round 2: a real wait card, paragraphs that wrap, a fair price)
+
+- **Changed.** The transcription wait is the app's shared AI wait card (`LoadingIndicator`, inline in the dialog):
+  "Transcribing your answer", four paced steps, a clock with "Usually about …" scaled to the page count, and
+  "Working with Gemini 3 Flash". Two new optional props: `engine` (names the model when a call is pinned, as this one
+  is) and `resultsChart` (off here; the 2025 results chart belongs on the longer waits).
+- **Changed.** Handwritten line breaks no longer reach the answer. The model is told to join each paragraph's lines
+  and keep only the student's own paragraph breaks, dot points and numbered items; `reflowTranscription`
+  (`services/handwritingService.ts`) does the same to anything that slips through. Code mode keeps every line break
+  and indent. A transcription now asks for a 512-token thinking budget: it is a copy job.
+- **Changed.** A transcription costs **1 unit plus 1 per page** of the daily AI allowance (free 30, Plus 150), not 1.
+  Pages are counted on the server from the request itself (a photo is a page; a PDF counts its page objects), at
+  most 10 pages and 5 files. The units are spent up front by the new `consume_ai_quota_units(p_units)` RPC, which
+  refuses a call that would not fit without spending anything, and are given back by
+  `refund_ai_quota_units(p_user, p_units)` (service role only) when the provider call fails. The dialog shows the cost
+  beside Transcribe ("Uses 3 of your daily AI calls") and disables it when the last known allowance cannot cover it.
+  Pricing rationale and numbers: `projectDocs/cost-model.md` §8 (about A$0.003 a page on Gemini 3 Flash).
+- **Deploy.** Re-apply `supabase/schema.sql` to add the two RPCs. Until then the proxy falls back to charging one unit
+  per transcription.
+
 ## [Unreleased] - 2026-11-30 (Handwritten answers: photograph the page, check the text, then mark it)
 
 - **Added.** Handwritten answer upload, a Plus feature (`handwritingUpload`). An offer on the empty writing page

@@ -12,6 +12,7 @@
  * The numbers live in utils/handwritingLimits.ts, which the server reads too.
  */
 import {
+  countHandwritingPages,
   HANDWRITING_IMAGE_MAX_EDGE,
   HANDWRITING_MAX_FILES,
   HANDWRITING_MAX_INLINE_CHARS,
@@ -74,7 +75,7 @@ export const handwritingMimeFor = (
 };
 
 export interface HandwritingFileCheck {
-  /** The files that may be sent, in the order they were given, at most the limit. */
+  /** The files that may be sent, in the order given, at most the file limit. The page cap is checked by the modal. */
   ok: File[];
   /** Plain-English reasons for every file left out. Empty when all are fine. */
   errors: string[];
@@ -106,7 +107,7 @@ export const validateHandwritingFiles = (files: File[]): HandwritingFileCheck =>
     }
     if (ok.length >= HANDWRITING_MAX_FILES) {
       errors.push(
-        `${file.name} was not added. You can send up to ${HANDWRITING_MAX_FILES} pages at a time.`
+        `${file.name} was not added. You can send up to ${HANDWRITING_MAX_FILES} files at a time.`
       );
       continue;
     }
@@ -207,4 +208,74 @@ export const joinTranscription = (
   if (mode === 'replace') return text;
   const before = current.trimEnd();
   return before ? `${before}\n\n${text}` : text;
+};
+
+/**
+ * Pages the chosen files will be sent as, counted before anything is sent so the
+ * cost line can show them. A photo is one page; a PDF is read and counted the
+ * way the server counts it (`countHandwritingPages`). Files we do not accept are
+ * skipped, as `prepareHandwritingParts` would refuse them.
+ */
+export const countPagesInFiles = async (files: File[]): Promise<number> => {
+  const parts: HandwritingInlinePart[] = [];
+  for (const file of files) {
+    const mime = handwritingMimeFor(file);
+    if (!mime) continue;
+    // A photo counts as one page whatever its bytes, so only a PDF is read.
+    const data = mime === 'application/pdf' ? await readAsBase64(file) : '';
+    parts.push({ inlineData: { mimeType: mime, data } });
+  }
+  return countHandwritingPages(parts);
+};
+
+/**
+ * A line that starts a list item: a dash, bullet or asterisk; `1.` or `1)`;
+ * `a)`, `(a)`, `i.`, `(iv)`. Such a line keeps its own line in the answer.
+ */
+const LIST_ITEM_LINE =
+  /^(?:[-•*–]\s|\(?\d{1,3}[.)]\s|\(?[a-zA-Z]\)\s|\(?[a-zA-Z][.)]\s|\(?[ivxIVX]{1,4}\)\s|[ivxIVX]{1,4}\.\s)/;
+
+/** One paragraph's lines joined into a single line, with the breaks that matter kept. */
+const reflowParagraph = (paragraph: string): string => {
+  const lines = paragraph
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => line.length > 0);
+  let out = '';
+  lines.forEach((line, index) => {
+    if (index === 0) {
+      out = line;
+      return;
+    }
+    const previous = lines[index - 1];
+    if (LIST_ITEM_LINE.test(line) || previous.endsWith(':')) {
+      out += `\n${line}`;
+    } else if (previous.endsWith('-') && /^[a-z]/.test(line)) {
+      // A hyphen at a line end before a lowercase letter: the word goes on as
+      // written. The model drops a split hyphen; a real one, like "well-", stays.
+      out += line;
+    } else {
+      out += ` ${line}`;
+    }
+  });
+  return out;
+};
+
+/**
+ * Makes a transcription wrap like prose. The model is told not to copy the
+ * line ends of the page; this is the safety net for when it does anyway.
+ *
+ * Within a paragraph (text between blank lines) the lines are joined with a
+ * space, except before a list item and after a line that ends with a colon.
+ * Blank lines between paragraphs are kept, and runs of them collapse to one.
+ * Code is returned untouched: its line breaks are the answer.
+ */
+export const reflowTranscription = (text: string, opts: { codeMode?: boolean } = {}): string => {
+  if (opts.codeMode) return text;
+  return text
+    .replace(/\r\n?/g, '\n')
+    .split(/\n\s*\n/)
+    .map(reflowParagraph)
+    .filter((paragraph) => paragraph.length > 0)
+    .join('\n\n');
 };

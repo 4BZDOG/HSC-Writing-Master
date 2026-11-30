@@ -47,7 +47,30 @@ describe('transcribeHandwriting', () => {
 
     const instruction = generateContentWithRetry.mock.calls[0][0].contents.parts[0].text;
     expect(instruction).toMatch(/keep indentation and line breaks exactly/i);
-    expect(instruction).not.toMatch(/blank line between paragraphs/);
+    expect(instruction).not.toMatch(/Join the lines of each paragraph/);
+  });
+
+  it('tells the model to drop the page line ends and join each paragraph into one line', async () => {
+    generateContentWithRetry.mockResolvedValue(reply({ text: 'x', illegibleCount: 0, notes: [] }));
+
+    await transcribeHandwriting(parts);
+
+    const instruction = generateContentWithRetry.mock.calls[0][0].contents.parts[0].text;
+    expect(instruction).toMatch(/Do not copy where the lines end on the page/);
+    expect(instruction).toMatch(/Join the lines of each paragraph into one line/);
+    expect(instruction).toMatch(/only where the student did/);
+    expect(instruction).toMatch(/Keep dot points and numbered items as separate lines/);
+    expect(instruction).toMatch(/join it with no hyphen, unless it is a genuinely hyphenated word/);
+    expect(instruction).not.toMatch(/Keep paragraph breaks/);
+  });
+
+  it('gives the transcription a small thinking budget, as a copy job needs', async () => {
+    generateContentWithRetry.mockResolvedValue(reply({ text: 'x', illegibleCount: 0, notes: [] }));
+
+    await transcribeHandwriting(parts);
+
+    const request = generateContentWithRetry.mock.calls[0][0];
+    expect(request.config.thinkingConfig).toEqual({ thinkingBudget: 512 });
   });
 
   it('parses the reply and normalises line endings and surrounding space', async () => {
