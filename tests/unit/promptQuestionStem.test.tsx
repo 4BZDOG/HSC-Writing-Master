@@ -5,10 +5,10 @@ import PromptDisplay from '../../components/PromptDisplay';
 import { Prompt, PromptVerb } from '../../types';
 
 /**
- * The question stem in the writing card. A one-line stem is one heading. A stem of
- * several lines keeps its first line as the heading (the ask) and draws the rest
- * beneath it as body text, so a long, structured stem does not read as one block
- * at heading weight.
+ * The question stem in the writing card. A one-line or plain stem is one heading.
+ * A structured stem (a list, code or a table after its first line) keeps its first
+ * line as the heading (the ask) and draws the rest beneath it as body text, so it
+ * does not read as one block at heading weight.
  */
 
 vi.mock('../../services/geminiService', () => ({
@@ -121,23 +121,30 @@ describe('the question stem', () => {
     expect(screen.getAllByRole('heading', { level: 2 })).toHaveLength(1);
   });
 
-  it('treats a stem that opens with a code fence as body text, with no ask line', () => {
+  it('keeps a stem that opens with a code fence whole, in the heading role', () => {
     const question = ['```python', 'import random', '```', 'Write the program that uses it.'].join(
       '\n'
     );
     render(<PromptDisplay {...propsFor(makePrompt(question))} />);
 
-    expect(screen.queryByRole('heading', { level: 2 })).toBeNull();
-    // The whole stem is the body, so the body element holds both the code and the ask.
-    const body = document.querySelector('div.leading-relaxed') as HTMLElement | null;
-    expect(body).not.toBeNull();
-    expect(body!.textContent).toContain('import random');
-    expect(body!.textContent).toContain('Write the program that uses it.');
+    const heading = screen.getByRole('heading', { level: 2 });
+    expect(heading.textContent).toContain('import random');
+    expect(heading.textContent).toContain('Write the program that uses it.');
+  });
+
+  it('keeps a plain stem of two lines whole in the heading, so its instruction is not demoted', () => {
+    const question = 'A cell in WasteUnits is empty.\nDescribe an error that could occur.';
+    render(<PromptDisplay {...propsFor(makePrompt(question))} />);
+
+    const heading = screen.getByRole('heading', { level: 2 });
+    expect(heading.textContent).toContain('A cell in WasteUnits is empty.');
+    expect(heading.textContent).toContain('Describe an error that could occur.');
+    expect(heading.style.fontSize).toBe(`${FONT_SIZE * 1.2}px`);
   });
 
   it('keeps the verb clickable in the body of a multi-line stem', () => {
     const onVerbClick = vi.fn();
-    const question = 'Assess the question below.\nWrite the program. Then WRITE a summary.';
+    const question = 'Assess the question below.\n- Write the program. Then WRITE a summary.';
     render(
       <PromptDisplay
         {...propsFor(makePrompt(question, { verb: 'WRITE' as PromptVerb }), { onVerbClick })}

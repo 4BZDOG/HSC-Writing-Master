@@ -74,6 +74,7 @@ import FlagContentModal from './FlagContentModal';
 import { TERM_CHIP_RESTING } from '../utils/termChrome';
 import { withIndefiniteArticle } from '../utils/grammar';
 import { canStepReadingSize, stepReadingSize } from '../utils/readingSize';
+import { splitQuestionStem } from '../utils/questionStem';
 import { capOutcomeLinks } from '../utils/outcomeCodes';
 
 interface PromptDisplayProps {
@@ -141,27 +142,6 @@ const QuestionHeading: React.FC<{
   ) : (
     <h2 {...rest}>{children}</h2>
   );
-
-/**
- * A stem split into its ask and its body. `head` is the heading's text, or null
- * when there is none; `body` is what is drawn beneath it, or null.
- *
- * A one-line stem is all head. A stem of several lines takes its first line as
- * the ask, which keeps the heading's size and weight, and draws the rest as body
- * text: a long, structured stem (a list of inputs, a worked example) is far easier
- * to read at body weight than at heading weight. A stem that opens with a code
- * fence has no ask line, so the whole of it is body.
- */
-const splitQuestionStem = (question: string): { head: string | null; body: string | null } => {
-  const trimmed = question.trim();
-  if (/^```/.test(trimmed)) return { head: null, body: trimmed };
-  const match = trimmed.match(/^([^\n]*)\n([\s\S]*)$/);
-  if (!match) return { head: trimmed, body: null };
-  // Drop only the blank lines between the ask and the body, so a code block's
-  // own indentation survives.
-  const body = match[2].replace(/^(?:[ \t]*\r?\n)+/, '').trimEnd();
-  return { head: match[1].trimEnd(), body: body || null };
-};
 
 const MeshOverlay = ({
   opacity = 'opacity-[0.03]',
