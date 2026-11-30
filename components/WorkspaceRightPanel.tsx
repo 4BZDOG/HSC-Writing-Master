@@ -25,6 +25,7 @@ import FreeEvalCounter from './FreeEvalCounter';
 import type { WorkspaceSyllabusHandlers } from '../hooks/useSyllabusData';
 import type { AppGeminiHandlers } from '../hooks/appHandlerTypes';
 import { MARKING_TOAST_SLOT, type ShowToast } from '../hooks/useToast';
+import { expectsCodeAnswer, promptInvolvesCode } from '../utils/codeAnswer';
 
 /** Apple keyboards say ⌘; everything else says Ctrl. Read once — it cannot
  *  change while the page is open. */
@@ -151,6 +152,18 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
     () => getPromptTermInfo(currentPrompt),
     [currentPrompt.verb, currentPrompt.bandCeiling, currentPrompt.totalMarks]
   );
+
+  // Code mode for the writing card (see utils/codeAnswer.ts). A question starts
+  // in it when its full-mark answer is code; the student's switch holds for that
+  // question only, so moving on returns to the question's own default.
+  const involvesCode = useMemo(() => promptInvolvesCode(currentPrompt), [currentPrompt]);
+  const [codeModeChoice, setCodeModeChoice] = useState<{ promptId: string; on: boolean } | null>(
+    null
+  );
+  const codeMode =
+    codeModeChoice?.promptId === currentPrompt.id
+      ? codeModeChoice.on
+      : involvesCode && expectsCodeAnswer(currentPrompt);
 
   // The band this prompt actually works toward — the verb's tier is the sole
   // ceiling (NESA-aligned), so a 3-mark Evaluate still targets Band 6.
@@ -567,6 +580,12 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             minFooterHeight={minFooterHeight}
             writingMode={writingMode}
             onWritingModeChange={onWritingModeChange}
+            codeMode={codeMode}
+            onCodeModeChange={
+              involvesCode
+                ? (on) => setCodeModeChoice({ promptId: currentPrompt.id, on })
+                : undefined
+            }
             footerCounter={footerCounter}
             footerProgress={footerProgress}
             footerAction={evaluateButton}

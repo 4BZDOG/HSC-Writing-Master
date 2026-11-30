@@ -531,6 +531,8 @@ describe('renderFormattedText — code questions', () => {
     );
     expect(labels).toEqual(['Python code', 'Pseudocode code', 'SQL code']);
     expect(codeBlockLabel('=SUM(A1:A3)')).toBe('Code');
+    expect(codeBlockLabel(' 1  BEGIN MAIN\n 2     Display x\n 3  END MAIN')).toBe('Pseudocode');
+    expect(codeBlockLabel('What is your name: Sam', 'output')).toBe('Output');
   });
 
   it('sets the block upright and keyboard-scrollable, apart from the italic prose', () => {

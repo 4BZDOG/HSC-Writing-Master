@@ -1,5 +1,20 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-30 (Code mode for answers written in code)
+
+- **Added.** Code mode on the writing card. A question whose full-mark answer is code (24 in Software Engineering
+  and Enterprise Computing) starts in it; any question that shows code (47) offers a switch in the card's toolbar,
+  held per question. In code mode the answer is set in monospace on every layer of the editor, so the caret stays on
+  the letter drawn; Tab indents four spaces; Enter keeps the line's indent and steps in after a line that opens a
+  block (Python's `:`, pseudocode `BEGIN`, `IF … THEN`, `WHILE`, `FOR`, `REPEAT`); autocorrect and auto-capitalise
+  are off, so a tablet does not turn `print` into `Print`. Shift+Tab still leaves the writing area. The switch stays
+  in Exam Mode: it is the shape of the page, not assistance.
+- **Fixed.** "Your response, as submitted" on the marking page collapsed a code answer's indentation (`pre-line`) and
+  read `total_cost` as a subscript. A question answered in code now shows the answer exactly as typed, in monospace.
+- **Changed (DATA_VERSION 2.91.0).** The 39 code blocks that named no language now do (Python, pseudocode, SQL, text,
+  output), so each is labelled correctly. The label's fallback also recognises NESA's line-numbered pseudocode, and
+  "Output" is a label for what a program printed.
+
 ## [Unreleased] - 2026-11-30 (Code and data questions for the two computing courses; code displays as code)
 
 - **Added (DATA_VERSION 2.90.0).** Software Engineering: 32 code questions, one per programming dot point that had

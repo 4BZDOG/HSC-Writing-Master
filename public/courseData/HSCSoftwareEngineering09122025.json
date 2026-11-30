@@ -600,7 +600,7 @@
                         "id": "prompt-swe-11-12-cp-oop-uop-stg11-03-n0-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nCanteen\nname : String\norders : Order list\n\nOrder\nstudent : String\nitem : String\nprice : Real\n```",
+                        "answer": "```text\nCanteen\nname : String\norders : Order list\n\nOrder\nstudent : String\nitem : String\nprice : Real\n```",
                         "feedback": "Meets the 2-mark row: both classes are drawn with attributes, but the methods and the relationship are missing.",
                         "band": 3
                       },
@@ -6981,7 +6981,7 @@
                     "question": "Analyse the test data set for the algorithm above. Identify two boundary values that the set does not test, and state the output the algorithm should give for each.",
                     "verb": "ANALYSE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A school's reporting program uses the algorithm below to check and grade an exam mark. The developer has tested the algorithm with the marks 35, 75 and 120.\n\n```\nBEGIN\n  INPUT mark\n  IF mark < 0 OR mark > 100 THEN\n    OUTPUT \"Invalid mark\"\n  ELSE\n    IF mark >= 50 THEN\n      OUTPUT \"Pass\"\n    ELSE\n      OUTPUT \"Fail\"\n    ENDIF\n  ENDIF\nEND\n```",
+                    "scenario": "Hypothetical: A school's reporting program uses the algorithm below to check and grade an exam mark. The developer has tested the algorithm with the marks 35, 75 and 120.\n\n```pseudocode\nBEGIN\n  INPUT mark\n  IF mark < 0 OR mark > 100 THEN\n    OUTPUT \"Invalid mark\"\n  ELSE\n    IF mark >= 50 THEN\n      OUTPUT \"Pass\"\n    ELSE\n      OUTPUT \"Fail\"\n    ENDIF\n  ENDIF\nEND\n```",
                     "markingCriteria": "4 marks: Analyses the test data set against each path and names two boundary values not tested, with the correct output for each\n3 marks: Analyses the test data set and names one boundary value not tested, with its correct output\n2 marks: Identifies that the test data set covers the paths but tests no boundary values\n1 mark: Identifies a value in the test data set as an invalid mark",
                     "keywords": [
                       "boundary values",
@@ -8494,7 +8494,7 @@
                         "id": "sa-se-hsc-2026-28-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 5,
-                        "answer": "```\ndef main():\n    print (\"Enter your encoded alphabet\")\n    enc_alphabet = input()\n    print (\"Enter the offset\")\n    offset = input()\n    password_Encoder(enc_alphabet, int(offset))\n\ndef password_Encoder(input_alphabet, total):\n    alphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n    checked_Total = 0\n\n    for index in range(10):\n        letter = input_alphabet[index]\n        alpha_index = alphabet.index(letter)\n        checked_Total = checked_Total + (index - alpha_index)\n\n\n    if (checked_Total == total):\n        print (\"SUCCESS\")\n    else:\n        print (\"FAILED\")\n\nif __name__ == \"__main__\":\n    main()\n```",
+                        "answer": "```python\ndef main():\n    print (\"Enter your encoded alphabet\")\n    enc_alphabet = input()\n    print (\"Enter the offset\")\n    offset = input()\n    password_Encoder(enc_alphabet, int(offset))\n\ndef password_Encoder(input_alphabet, total):\n    alphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n    checked_Total = 0\n\n    for index in range(10):\n        letter = input_alphabet[index]\n        alpha_index = alphabet.index(letter)\n        checked_Total = checked_Total + (index - alpha_index)\n\n\n    if (checked_Total == total):\n        print (\"SUCCESS\")\n    else:\n        print (\"FAILED\")\n\nif __name__ == \"__main__\":\n    main()\n```",
                         "feedback": "Meets the 5-mark row: it reads the alphabet and the sum, recalculates the offsets letter by letter, compares the two values and prints SUCCESS or FAILED.",
                         "band": 4
                       },
@@ -8502,7 +8502,7 @@
                         "id": "sa-se-hsc-2026-28-2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "```\ndef main():\n    alphabet = input(\"Enter the ten letter alphabet string: \")\n    received = int(input(\"Enter the sum of offsets: \"))\n    if received == 0:\n        print(\"SUCCESS\")\n    else:\n        print(\"FAILED\")\n\nmain()\n```",
+                        "answer": "```python\ndef main():\n    alphabet = input(\"Enter the ten letter alphabet string: \")\n    received = int(input(\"Enter the sum of offsets: \"))\n    if received == 0:\n        print(\"SUCCESS\")\n    else:\n        print(\"FAILED\")\n\nmain()\n```",
                         "feedback": "Meets the 3-mark row: it reads both inputs and prints SUCCESS or FAILED, but it compares the received sum with 0 and never recalculates the offsets, and the alphabet string is read but not used. Calculating each letter’s offset would lift it to 4.",
                         "band": 3
                       },
@@ -8510,7 +8510,7 @@
                         "id": "sa-se-hsc-2026-28-3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nalphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\nfor position in range(26):\n    print(position + 1, alphabet[position])\n```",
+                        "answer": "```python\nalphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\nfor position in range(26):\n    print(position + 1, alphabet[position])\n```",
                         "feedback": "Meets the 1-mark row: it shows the letter positions, but it reads no input, calculates no offset and prints no SUCCESS or FAILED message. Reading the string and the sum would lift it to 2.",
                         "band": 1
                       }
@@ -9560,7 +9560,7 @@
                         "id": "sa-se-hsc-2025-19-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 3,
-                        "answer": "Student input\n\n```\n# Input code\nusername = input(\"What is your username: \")\nusername = list(username)\npassword = username[0] + username[1] + username[2] + \"123\"\npw_check = input(\"What is your password: \")\nif (pw_check == password):\n    print(\"Welcome!\")\nelse:\n    print(\"Error! Your password did not follow the rules\")\n```\n\nStudent output\n\n```\n# Output\nWhat is your username: NESA\nWhat is your password: NES123\nWelcome!\n```",
+                        "answer": "Student input\n\n```python\n# Input code\nusername = input(\"What is your username: \")\nusername = list(username)\npassword = username[0] + username[1] + username[2] + \"123\"\npw_check = input(\"What is your password: \")\nif (pw_check == password):\n    print(\"Welcome!\")\nelse:\n    print(\"Error! Your password did not follow the rules\")\n```\n\nStudent output\n\n```output\n# Output\nWhat is your username: NESA\nWhat is your password: NES123\nWelcome!\n```",
                         "feedback": "Meets the 3-mark row with correct code: the password is built from the first three letters, username[0] + username[1] + username[2], plus '123', and the if statement tests `pw_check` == password. The output for 'NESA' shows 'NES123' followed by 'Welcome!', which matches the scenario.",
                         "band": 4
                       },
@@ -9568,7 +9568,7 @@
                         "id": "sa-se-hsc-2025-19-2",
                         "source": "HSC_EXEMPLAR",
                         "mark": 3,
-                        "answer": "```\nuName = input('What is your username?')\npassword = input('What is your password?')\npasswordP1 = uName[:3]\npasswordP1= passwordP1 + '123'\nif passwordP1 == password:\n      print ('Welcome!')\nelse:\n      print ('Incorrect password entered')\n```",
+                        "answer": "```python\nuName = input('What is your username?')\npassword = input('What is your password?')\npasswordP1 = uName[:3]\npasswordP1= passwordP1 + '123'\nif passwordP1 == password:\n      print ('Welcome!')\nelse:\n      print ('Incorrect password entered')\n```",
                         "feedback": "Meets the 3-mark row with correct code: uName[:3] takes the first three letters, adding '123' builds the expected password, and the if statement chooses between the welcome and error messages.",
                         "band": 4
                       },
@@ -9576,7 +9576,7 @@
                         "id": "sa-se-hsc-2025-19-3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nusername = input('What is your username?')\npassword = input('What is your password?')\ntemp = username + '123'\nif password == temp:\n    print('Welcome!')\nelse:\n    print('Incorrect password entered')\n```",
+                        "answer": "```python\nusername = input('What is your username?')\npassword = input('What is your password?')\ntemp = username + '123'\nif password == temp:\n    print('Welcome!')\nelse:\n    print('Incorrect password entered')\n```",
                         "feedback": "Meets the 2-mark row with a correct selection structure, if and else, but the password is built wrongly: username + '123' uses the whole username. To reach 3, take the first three letters with username[:3] before adding '123'.",
                         "band": 3
                       },
@@ -9584,7 +9584,7 @@
                         "id": "sa-se-hsc-2025-19-4",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nusername = input('What is your username?')\npassword = input('What is your password?')\nprint('Welcome!')\n```",
+                        "answer": "```python\nusername = input('What is your username?')\npassword = input('What is your password?')\nprint('Welcome!')\n```",
                         "feedback": "Meets the 1-mark row by reading the username and password from the user, which shows some understanding of the scenario and Python. To reach 2, add an if and else that compares the password with the rule, such as the first three letters of the username plus '123'.",
                         "band": 2
                       }
@@ -12288,7 +12288,7 @@
                         "band": 3
                       }
                     ],
-                    "scenario": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
+                    "scenario": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```pseudocode\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "30(a)"
@@ -16027,7 +16027,7 @@
                         "id": "sa-se-hsc-2025-21-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 4,
-                        "answer": "```\nSELECT Status, Category, COUNT(*) AS Number\nFROM Issues\nWHERE ((Category = 'Software') OR (Category = 'Hardware'))\nAND ((Status = 'Pending') OR (Status = 'Escalated'))\nGROUP BY Status, Category\nORDER BY COUNT(*) DESC\n```\n\nOutput\n\n| Status | Category | Number |\n|---|---|---|\n| Pending | Software | 2 |\n| Escalated | Hardware | 1 |\n| Escalated | Software | 1 |\n| Pending | Hardware | 1 |",
+                        "answer": "```sql\nSELECT Status, Category, COUNT(*) AS Number\nFROM Issues\nWHERE ((Category = 'Software') OR (Category = 'Hardware'))\nAND ((Status = 'Pending') OR (Status = 'Escalated'))\nGROUP BY Status, Category\nORDER BY COUNT(*) DESC\n```\n\nOutput\n\n| Status | Category | Number |\n|---|---|---|\n| Pending | Software | 2 |\n| Escalated | Hardware | 1 |\n| Escalated | Software | 1 |\n| Pending | Hardware | 1 |",
                         "feedback": "Meets the 4-mark row by filtering for 'Pending' and 'Escalated' within 'Software' and 'Hardware', counting with COUNT(*) grouped by 'Status, Category', and sorting with 'ORDER BY COUNT(*) DESC'.",
                         "band": 4
                       },
@@ -16035,7 +16035,7 @@
                         "id": "sa-se-hsc-2025-21-2",
                         "source": "HSC_EXEMPLAR",
                         "mark": 4,
-                        "answer": "```\nSELECT Category, Status, COUNT(*) AS \"Count\"FROM Issues\nWHERE Status = \"Pending\" OR Status = \"Escalated\"\nGROUP BY Status, Category\nORDER BY Count Desc\n```\n\nOutput\n\n| Category | Status | Count |\n|---|---|---|\n| Software | Pending | 2 |\n| Hardware | Escalated | 1 |\n| Software | Escalated | 1 |\n| Hardware | Pending | 1 |",
+                        "answer": "```sql\nSELECT Category, Status, COUNT(*) AS \"Count\"FROM Issues\nWHERE Status = \"Pending\" OR Status = \"Escalated\"\nGROUP BY Status, Category\nORDER BY Count Desc\n```\n\nOutput\n\n| Category | Status | Count |\n|---|---|---|\n| Software | Pending | 2 |\n| Hardware | Escalated | 1 |\n| Software | Escalated | 1 |\n| Hardware | Pending | 1 |",
                         "feedback": "Meets the 4-mark row by filtering on 'Pending' and 'Escalated', grouping by 'GROUP BY Status, Category', and sorting with 'Count Desc'. It does not filter on Category in the WHERE clause, but the grouping still returns counts for both Software and Hardware in this table.",
                         "band": 4
                       },
@@ -16043,7 +16043,7 @@
                         "id": "sa-se-hsc-2025-21-3",
                         "source": "HSC_EXEMPLAR",
                         "mark": 4,
-                        "answer": "```\nSELECT Category, Status, COUNT(JobID) AS Jobs\nFROM Issues\nWHERE (Status = ‘Pending’ OR Status = ‘Escalated’)\nGROUP BY Status, Category\nORDER BY Jobs DESC\n```",
+                        "answer": "```sql\nSELECT Category, Status, COUNT(JobID) AS Jobs\nFROM Issues\nWHERE (Status = ‘Pending’ OR Status = ‘Escalated’)\nGROUP BY Status, Category\nORDER BY Jobs DESC\n```",
                         "feedback": "Meets the 4-mark row by filtering on the 'Pending' and 'Escalated' statuses, grouping by Status and Category to count each pair, and sorting with 'ORDER BY Jobs DESC'. It does not name the Software and Hardware categories in a WHERE clause, but this table holds only those two categories.",
                         "band": 4
                       },
@@ -16051,7 +16051,7 @@
                         "id": "sa-se-hsc-2025-21-4",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nSELECT Category, Status, COUNT(*) AS Jobs\nFROM Issues AS i\nWHERE i.Status = 'Pending'\nGROUP BY Category, Status\n```",
+                        "answer": "```sql\nSELECT Category, Status, COUNT(*) AS Jobs\nFROM Issues AS i\nWHERE i.Status = 'Pending'\nGROUP BY Category, Status\n```",
                         "feedback": "Meets the 2-mark row: the query counts jobs by category and status with a correct 'GROUP BY Category, Status'. Its WHERE clause keeps only Pending jobs, so the escalated jobs are not counted, and the results are not sorted from highest to lowest. Including Escalated jobs and adding 'ORDER BY Jobs DESC' would cover most of the requirements.",
                         "band": 2
                       },
@@ -16059,7 +16059,7 @@
                         "id": "sa-se-hsc-2025-21-5",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nSELECT Status, Category\nFROM Issues\nWHERE Category = 'Software'\n```",
+                        "answer": "```sql\nSELECT Status, Category\nFROM Issues\nWHERE Category = 'Software'\n```",
                         "feedback": "Meets the 1-mark row by using SELECT and WHERE to pick jobs by category, which shows some understanding of SQL. To reach 2, count the jobs with COUNT and GROUP BY, and filter for the Pending and Escalated statuses.",
                         "band": 1
                       }
@@ -16105,7 +16105,7 @@
                         "id": "sa-se-hsc-2026-25-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 3,
-                        "answer": "```\nSELECT Animal, Location, COUNT(Animal) as TOTAL_NUM\nFROM Zoo\nWHERE Animal = \"Elephant\" or Animal = \"Goat\"\nGROUP BY Animal, Location\n```",
+                        "answer": "```sql\nSELECT Animal, Location, COUNT(Animal) as TOTAL_NUM\nFROM Zoo\nWHERE Animal = \"Elephant\" or Animal = \"Goat\"\nGROUP BY Animal, Location\n```",
                         "feedback": "Meets the 3-mark row: the query selects the two animals, groups the count by Animal and Location, and names the count `TOTAL_NUM`, which gives the printed output.",
                         "band": 4
                       },
@@ -16113,7 +16113,7 @@
                         "id": "sa-se-hsc-2026-25-2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nSELECT Animal, Location, COUNT(Animal) FROM Zoo\nWHERE Animal = 'Elephant' OR Animal = 'Goat'\nGROUP BY Animal, Location\n```",
+                        "answer": "```sql\nSELECT Animal, Location, COUNT(Animal) FROM Zoo\nWHERE Animal = 'Elephant' OR Animal = 'Goat'\nGROUP BY Animal, Location\n```",
                         "feedback": "Meets the 2-mark row: the filter and grouping are right, but the count column is not named `TOTAL_NUM`, so the output heading does not match. Adding AS `TOTAL_NUM` to the count would make it correct.",
                         "band": 3
                       },
@@ -16121,12 +16121,12 @@
                         "id": "sa-se-hsc-2026-25-3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nSELECT Animal, Location FROM Zoo\nWHERE Animal = 'Elephant' OR Animal = 'Goat'\n```",
+                        "answer": "```sql\nSELECT Animal, Location FROM Zoo\nWHERE Animal = 'Elephant' OR Animal = 'Goat'\n```",
                         "feedback": "Meets the 1-mark row: it selects the right animals and locations, but makes no count, so it lists each row rather than the totals. Adding COUNT and GROUP BY would lift it to 2.",
                         "band": 2
                       }
                     ],
-                    "scenario": "A zoo uses a database for its collection of over 30 different animals. It stores information on animal type and location on a map in a table called Zoo.\nRunning the following query will display the full contents of the database.\n```\nSELECT * FROM Zoo\n```\nStimulus: Table of the required output, with the column headings Animal, Location and `TOTAL_NUM` and four rows: Elephant, A3, 2; Elephant, A4, 2; Elephant, A5, 1; Goat, B7, 4.",
+                    "scenario": "A zoo uses a database for its collection of over 30 different animals. It stores information on animal type and location on a map in a table called Zoo.\nRunning the following query will display the full contents of the database.\n```sql\nSELECT * FROM Zoo\n```\nStimulus: Table of the required output, with the column headings Animal, Location and `TOTAL_NUM` and four rows: Elephant, A3, 2; Elephant, A4, 2; Elephant, A5, 1; Goat, B7, 4.",
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "25",
@@ -18803,7 +18803,7 @@
                       "2D grid indexing"
                     ],
                     "markingCriteria": "5 marks: Provides a correct python program that addresses the following requirements: creates a list of unique randomly generated numbers; processes the generated list correctly; uses selection and looping structures; provides correctly formatted output; uses inbuilt python functions\n4 marks: Provides a substantially correct python program that addresses most of the requirements\n3 marks: Provides a python program that addresses some of the requirements\n2 marks: Provides a python program that addresses one requirement\n1 mark: Shows some understanding of the problem",
-                    "scenario": "As part of a computer game, a program is needed to randomly place 15 diamonds on a 5 × 5 grid. Once the locations of the diamonds have been generated, the program outputs the 5 × 5 grid, with the location of each diamond signified by an ‘X’.\n\nAn example of the output required is shown below.\n\n```\n| X |   | X |   | X |\n|   | X |   |   | X |\n|   | X | X | X |   |\n| X |   | X |   |   |\n| X | X | X | X | X |\n```",
+                    "scenario": "As part of a computer game, a program is needed to randomly place 15 diamonds on a 5 × 5 grid. Once the locations of the diamonds have been generated, the program outputs the 5 × 5 grid, with the location of each diamond signified by an ‘X’.\n\nAn example of the output required is shown below.\n\n```text\n| X |   | X |   | X |\n|   | X |   |   | X |\n|   | X | X | X |   |\n| X |   | X |   |   |\n| X | X | X | X | X |\n```",
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "26",
@@ -18812,7 +18812,7 @@
                         "id": "sa-se-hsc-2025-26-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 5,
-                        "answer": "```\nimport random\n\nrandList = []\nfor x in range(15):\n   nextInt = random.randint(1,25)\n   while nextInt in randList:\n      nextInt = random.randint(1,25)\n   randList.append(nextInt)\n\npos = 0\nwhile pos < 25:\n  if pos in randList:\n      print (\"| X\", end=\" \")\n  else:\n      print (\"| \", end=\" \")\n  pos = pos + 1\n  if (pos % 5 == 0):\n      print(\"| \\n\")\n```",
+                        "answer": "```python\nimport random\n\nrandList = []\nfor x in range(15):\n   nextInt = random.randint(1,25)\n   while nextInt in randList:\n      nextInt = random.randint(1,25)\n   randList.append(nextInt)\n\npos = 0\nwhile pos < 25:\n  if pos in randList:\n      print (\"| X\", end=\" \")\n  else:\n      print (\"| \", end=\" \")\n  pos = pos + 1\n  if (pos % 5 == 0):\n      print(\"| \\n\")\n```",
                         "feedback": "Meets the 5-mark row by generating unique numbers with “while nextInt in randList” and building the grid with a selection inside a looping structure.",
                         "band": 4
                       },
@@ -18820,7 +18820,7 @@
                         "id": "sa-se-hsc-2025-26-2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "```\nimport random\n\ndiamonds = []\nfor i in range(15):\n    diamonds.append(random.randint(1, 25))\n\nfor pos in range(1, 26):\n    if pos in diamonds:\n        print('| X ', end='')\n    else:\n        print('|   ', end='')\nprint('|')\n```",
+                        "answer": "```python\nimport random\n\ndiamonds = []\nfor i in range(15):\n    diamonds.append(random.randint(1, 25))\n\nfor pos in range(1, 26):\n    if pos in diamonds:\n        print('| X ', end='')\n    else:\n        print('|   ', end='')\nprint('|')\n```",
                         "feedback": "Meets the 3-mark row by addressing some requirements: it builds a list of 15 random numbers with random.randint and checks each position with a for loop and an if. To reach 4 marks, the numbers must be unique, which randint does not guarantee, and the grid must print row by row rather than on one line.",
                         "band": 3
                       },
@@ -18828,7 +18828,7 @@
                         "id": "sa-se-hsc-2025-26-3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nimport random\n\ngrid = [[0] * 5 for row in range(5)]\nfor diamond in range(15):\n    # choose a random position for a diamond\n    position = random.randint(0, 24)\nprint(grid)\n```",
+                        "answer": "```python\nimport random\n\ngrid = [[0] * 5 for row in range(5)]\nfor diamond in range(15):\n    # choose a random position for a diamond\n    position = random.randint(0, 24)\nprint(grid)\n```",
                         "feedback": "Meets the 1-mark row by showing some understanding of the problem: it sets up a 5 by 5 grid and picks a random position for each of 15 diamonds. To reach 2 marks, the positions must be stored and used, so that a list of random numbers is actually built and then drawn on the grid.",
                         "band": 1
                       }
@@ -18836,7 +18836,7 @@
                   },
                   {
                     "id": "prompt-se-hsc-2026-31a",
-                    "question": "Write the Python code to display 15 of the comments at random with no comment appearing more than 3 times.\nYou may use the Python function\n```\nrandom.randint(a, b)\n```\nto generate a random number between the values a and b inclusive.\nIf you decide to use this function, copy and paste the following line as the first line of your code to import the required library:\n```\nimport random\n```",
+                    "question": "Write the Python code to display 15 of the comments at random with no comment appearing more than 3 times.\nYou may use the Python function\n```python\nrandom.randint(a, b)\n```\nto generate a random number between the values a and b inclusive.\nIf you decide to use this function, copy and paste the following line as the first line of your code to import the required library:\n```python\nimport random\n```",
                     "totalMarks": 4,
                     "verb": "CONSTRUCT",
                     "linkedOutcomes": [
@@ -18869,7 +18869,7 @@
                         "id": "sa-se-hsc-2026-31a-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 4,
-                        "answer": "```\nimport random\ncomments_list = [\"It is certain\",\"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\",\"Cannot predict now\",\"Concentrate and ask again\"]\ncomment_count = [0,0,0,0,0,0]\nindex = 0\nwhile index<15:\n    n = random.randint(0,5)\n    if comment_count[n] < 3:\n    print(comments_list[n])\n    comment_count[n] = comment_count[n] + 1\n    index = index + 1\n```",
+                        "answer": "```python\nimport random\ncomments_list = [\"It is certain\",\"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\",\"Cannot predict now\",\"Concentrate and ask again\"]\ncomment_count = [0,0,0,0,0,0]\nindex = 0\nwhile index<15:\n    n = random.randint(0,5)\n    if comment_count[n] < 3:\n    print(comments_list[n])\n    comment_count[n] = comment_count[n] + 1\n    index = index + 1\n```",
                         "feedback": "Meets the 4-mark row: it initialises counts, accepts a random comment only when its count is under 3, increments the count and displays the comment.",
                         "band": 4
                       },
@@ -18877,7 +18877,7 @@
                         "id": "sa-se-hsc-2026-31a-2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nimport random\ncomments_list = [\"It is certain\", \"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\", \"Cannot predict now\", \"Concentrate and ask again\"]\nfor index in range(15):\n    n = random.randint(0, 5)\n    print(comments_list[n])\n```",
+                        "answer": "```python\nimport random\ncomments_list = [\"It is certain\", \"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\", \"Cannot predict now\", \"Concentrate and ask again\"]\nfor index in range(15):\n    n = random.randint(0, 5)\n    print(comments_list[n])\n```",
                         "feedback": "Meets the 2-mark row: it chooses random comments and displays 15 of them, but it keeps no counts, so one comment can appear more than 3 times. Adding a count list and a check before printing would lift it to 3.",
                         "band": 2
                       },
@@ -18885,7 +18885,7 @@
                         "id": "sa-se-hsc-2026-31a-3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nimport random\ncomments_list = [\"It is certain\", \"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\", \"Cannot predict now\", \"Concentrate and ask again\"]\nprint(comments_list[random.randint(0, 5)])\n```",
+                        "answer": "```python\nimport random\ncomments_list = [\"It is certain\", \"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\", \"Cannot predict now\", \"Concentrate and ask again\"]\nprint(comments_list[random.randint(0, 5)])\n```",
                         "feedback": "Meets the 1-mark row: it displays one random comment, which is one requirement, but it does not loop to 15 or track any counts. Adding the loop and the counts would lift it to 2.",
                         "band": 1
                       }
@@ -19117,7 +19117,7 @@
                         "id": "sa-algo-doc-1-1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "This linear search is documented below with pseudocode and a flowchart, so other developers can follow its logic.\n\nPseudocode:\n```\nFUNCTION linear_search(list, target_item)\n  FOR EACH item IN list\n    IF item == target_item THEN\n      RETURN TRUE // or the index of the item\n    END IF\n  END FOR\n  RETURN FALSE // target_item was not found in the list\nEND FUNCTION\n```\n\nFlowchart:\nA flowchart would be drawn with a 'Start' terminator, followed by a process block for iterating through the list. A decision diamond would check 'item == target?'. The 'Yes' path leads to a process 'Return True' and then to an 'End' terminator. The 'No' path loops back to the next item. An arrow from the completed loop process leads to a 'Return False' process and then to the 'End' terminator.",
+                        "answer": "This linear search is documented below with pseudocode and a flowchart, so other developers can follow its logic.\n\nPseudocode:\n```pseudocode\nFUNCTION linear_search(list, target_item)\n  FOR EACH item IN list\n    IF item == target_item THEN\n      RETURN TRUE // or the index of the item\n    END IF\n  END FOR\n  RETURN FALSE // target_item was not found in the list\nEND FUNCTION\n```\n\nFlowchart:\nA flowchart would be drawn with a 'Start' terminator, followed by a process block for iterating through the list. A decision diamond would check 'item == target?'. The 'Yes' path leads to a process 'Return True' and then to an 'End' terminator. The 'No' path loops back to the next item. An arrow from the completed loop process leads to a 'Return False' process and then to the 'End' terminator.",
                         "feedback": "Constructs complete pseudocode for linear search, with the loop, comparison and returned values represented accurately, and describes a flowchart of the same logic, which meets the 5-mark row.",
                         "band": 4
                       },
@@ -19179,7 +19179,7 @@
                         "id": "sa-se-hsc-2025-17-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 3,
-                        "answer": "```\nBEGIN RiskRating\n      Total = 0\n      index = 0\n      REPEAT\n             Total = Total + Risks[index]\n             index = index + 1\n      UNTIL index = 10\n      IF Total > 35 THEN\n             Rating = “High”\n      ELSE\n             IF Total < 20 THEN\n                    Rating = “Low”\n             ELSE\n                    Rating = “Medium”\n             ENDIF\n      ENDIF\n      Display Rating\nEND RiskRating\n```",
+                        "answer": "```pseudocode\nBEGIN RiskRating\n      Total = 0\n      index = 0\n      REPEAT\n             Total = Total + Risks[index]\n             index = index + 1\n      UNTIL index = 10\n      IF Total > 35 THEN\n             Rating = “High”\n      ELSE\n             IF Total < 20 THEN\n                    Rating = “Low”\n             ELSE\n                    Rating = “Medium”\n             ENDIF\n      ENDIF\n      Display Rating\nEND RiskRating\n```",
                         "feedback": "Meets the 3-mark row with a substantially correct pseudocode algorithm: the REPEAT loop runs until “index = 10”, and the nested IF covers High, Low and Medium.",
                         "band": 4
                       },
@@ -19187,7 +19187,7 @@
                         "id": "sa-se-hsc-2025-17-2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nBEGIN RiskRating\n   Total = 0\n   index = 0\n   REPEAT\n      Total = Total + Risks[index]\n      index = index + 1\n   UNTIL index = 10\n   IF Total > 35 THEN\n      Rating = “High”\n   ELSE\n      Rating = “Low”\n   ENDIF\n   Display Rating\nEND RiskRating\n```",
+                        "answer": "```pseudocode\nBEGIN RiskRating\n   Total = 0\n   index = 0\n   REPEAT\n      Total = Total + Risks[index]\n      index = index + 1\n   UNTIL index = 10\n   IF Total > 35 THEN\n      Rating = “High”\n   ELSE\n      Rating = “Low”\n   ENDIF\n   Display Rating\nEND RiskRating\n```",
                         "feedback": "Meets the 2-mark row by addressing some aspects: the REPEAT loop totals all ten scores from Risks. To reach 3 marks, the selection must also rate totals from 20 to 35 as Medium, because this answer rates every total of 35 or less as Low.",
                         "band": 3
                       },
@@ -19195,7 +19195,7 @@
                         "id": "sa-se-hsc-2025-17-3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nBEGIN RiskRating\n   Total = 0\n   REPEAT\n      Total = Total + Risks\n   UNTIL Total > 35\n   Display Total\nEND RiskRating\n```",
+                        "answer": "```pseudocode\nBEGIN RiskRating\n   Total = 0\n   REPEAT\n      Total = Total + Risks\n   UNTIL Total > 35\n   Display Total\nEND RiskRating\n```",
                         "feedback": "Meets the 1-mark row by showing some understanding of the pseudocode, with a REPEAT loop that accumulates a total. To reach 2 marks, the loop must read each of the ten elements of Risks with an index, and the algorithm must give a risk rating rather than the total.",
                         "band": 2
                       }
@@ -19247,7 +19247,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
+                    "scenario": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```pseudocode\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "30(b)"
@@ -22086,7 +22086,7 @@
                         "id": "sa-oop-poly-band2",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nClass PolyRegression inherits Regression\n  function train()\n  function predict()\nEnd Class\n```",
+                        "answer": "```pseudocode\nClass PolyRegression inherits Regression\n  function train()\n  function predict()\nEnd Class\n```",
                         "feedback": "Provides some relevant information through the class names and inheritance link, which meets the 1-mark row. To reach 2 marks, identify the attributes of each class as well.",
                         "band": 1
                       }
@@ -22337,7 +22337,7 @@
                         "id": "sa-nn-code-band2",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nNet = new Network\nNet.layer = 1\nPrint Net.Predict()\n```",
+                        "answer": "```pseudocode\nNet = new Network\nNet.layer = 1\nPrint Net.Predict()\n```",
                         "feedback": "Provides some relevant information by creating an object and calling predict, which meets the 1-mark row. To reach 2 marks, add the layer with a library method call instead of setting a property.",
                         "band": 1
                       }
