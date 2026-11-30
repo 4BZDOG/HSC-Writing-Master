@@ -41,22 +41,17 @@ const EXTENSION_MIME: Record<string, HandwritingMimeType> = {
   pdf: 'application/pdf',
 };
 
-const ALLOWED = new Set<string>(HANDWRITING_MIME_TYPES);
+// Read at call time, not at module init: scripts/findModuleInitReads.mjs keeps
+// imported values out of top-level reads, so a chunk cycle cannot see them unset.
+const isAllowedMime = (mime: string): boolean =>
+  (HANDWRITING_MIME_TYPES as readonly string[]).includes(mime);
 
 /** Files a student is likely to drop, named the way they will see them. */
 const ACCEPTED_LIST = 'JPEG, PNG, WebP, HEIC or PDF';
 
 /** The `accept` attribute for the file picker. */
-export const HANDWRITING_ACCEPT = [
-  ...HANDWRITING_MIME_TYPES,
-  '.jpg',
-  '.jpeg',
-  '.png',
-  '.webp',
-  '.heic',
-  '.heif',
-  '.pdf',
-].join(',');
+export const handwritingAccept = (): string =>
+  [...HANDWRITING_MIME_TYPES, '.jpg', '.jpeg', '.png', '.webp', '.heic', '.heif', '.pdf'].join(',');
 
 const extensionOf = (name: string): string => {
   const dot = name.lastIndexOf('.');
@@ -73,7 +68,7 @@ export const handwritingMimeFor = (
   file: Pick<File, 'name' | 'type'>
 ): HandwritingMimeType | null => {
   const declared = file.type.toLowerCase() === 'image/jpg' ? 'image/jpeg' : file.type.toLowerCase();
-  if (declared && ALLOWED.has(declared)) return declared as HandwritingMimeType;
+  if (declared && isAllowedMime(declared)) return declared as HandwritingMimeType;
   if (declared && declared !== 'application/octet-stream') return null;
   return EXTENSION_MIME[extensionOf(file.name)] ?? null;
 };

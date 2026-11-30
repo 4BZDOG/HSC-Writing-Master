@@ -8,7 +8,7 @@ import { requestUpgrade } from '../services/entitlements';
 import { EvaluationLimitError, FeatureLockedError } from '../services/aiCore';
 import { transcribeHandwriting, type HandwritingTranscription } from '../services/geminiService';
 import {
-  HANDWRITING_ACCEPT,
+  handwritingAccept,
   HANDWRITING_TOO_LARGE_MESSAGE,
   handwritingMimeFor,
   joinTranscription,
@@ -240,7 +240,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                   ref={inputRef}
                   type="file"
                   multiple
-                  accept={HANDWRITING_ACCEPT}
+                  accept={handwritingAccept()}
                   className="hidden"
                   onChange={(e) => {
                     addFiles(Array.from(e.target.files ?? []));
