@@ -4,6 +4,7 @@ import {
   consumeAiQuota,
   consumeEvaluation,
   recordAiModelUsage,
+  refundAiQuotaUnits,
   refundEvaluation,
   resolveCallerIsStaff,
   resolveCallerPlan,
@@ -16,7 +17,8 @@ import {
   courseUnlocksEnabled,
   resolveCourseAccess,
 } from './_lib/courseAccess';
-import { freeTierMarkingModel, guardAiRequest } from './_lib/requestGuard';
+import { handwritingPagesOf, freeTierMarkingModel, guardAiRequest } from './_lib/requestGuard';
+import { HANDWRITING_FEATURE, handwritingUnits } from './_lib/handwriting';
 import { isEvaluationRequest, redactEvaluationResponse } from './_lib/entitlements';
 import {
   featureFromRequest,
@@ -62,6 +64,18 @@ interface ResponseLike {
 const headerValue = (raw: string | string[] | undefined): string | undefined =>
   Array.isArray(raw) ? raw[0] : raw;
 
+/**
+ * What a call costs against the daily AI allowance, in units. A handwritten-answer
+ * transcription costs its page-weighted units (api/_lib/handwriting.ts), counted
+ * from the request's own inline data; every other call is one unit, as before.
+ */
+const callUnits = (body: unknown): number => {
+  const request = body as { __feature?: unknown; contents?: unknown } | null | undefined;
+  return request?.__feature === HANDWRITING_FEATURE
+    ? handwritingUnits(handwritingPagesOf(request.contents))
+    : 1;
+};
+
 /** The provider model string the client stamped on the request (aiConfig
  *  spreads `{ provider, model }` onto every call). Used only for the usage
  *  tally; absent/non-string bodies yield undefined and are simply not counted. */
@@ -106,6 +120,10 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
   // authenticated callers — when auth is disabled (no Supabase) there is no
   // identity to meter, matching the auth gate.
   let quota: QuotaVerdict | null = null;
+  // AI units this call has spent, and the verified user who spent them, so a
+  // provider failure can give back a multi-unit charge (see the provider call below).
+  let unitsSpent = 0;
+  let unitsUserId: string | null = null;
   // Whether this call is a marking run, and whether its result has to be
   // trimmed to what the free tier has paid for (decided below, applied to the
   // provider response at the end of the handler).
@@ -279,7 +297,9 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       }
     }
 
-    quota = token ? await consumeAiQuota(token) : null;
+    // Charged before the provider call: a transcription's token count is unknown
+    // until the call returns, so its page-weighted price is fixed up front.
+    quota = token ? await consumeAiQuota(token, callUnits(forwardBody)) : null;
     if (quota && !quota.allowed) {
       // Both wordings must keep the "Daily AI limit" phrase — services/aiCore.ts
       // fast-fails (no retries) on /daily ai limit/i.
@@ -290,6 +310,12 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       await refundIfSpent();
       res.status(429).json({ error: message, quota });
       return;
+    }
+    // Units the verdict says were spent (absent: one). Recorded only for a
+    // multi-unit call, which is the only kind a provider failure refunds.
+    if (token && quota?.allowed && quota.units !== undefined && quota.units > 1) {
+      unitsSpent = quota.units;
+      unitsUserId = auth.userId;
     }
     // The call is going ahead and a unit has been spent — tally which model it
     // was for the dashboard's cost breakdown. Best-effort and reporting-only:
@@ -310,7 +336,10 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     kimi: process.env.KIMI_API_KEY,
   };
   const result = await runAiProxy(forwardBody, keys);
-  if (result.status !== 200) await refundIfSpent();
+  if (result.status !== 200) {
+    await refundIfSpent();
+    if (unitsUserId && unitsSpent > 1) await refundAiQuotaUnits(unitsUserId, unitsSpent);
+  }
 
   // Enforce the content paywall HERE, not in the UI. The client blurs locked
   // feedback, but blurred text is still in the DOM and readable in devtools —
@@ -349,7 +378,11 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     !Array.isArray(payload)
       ? {
           ...(payload as Record<string, unknown>),
-          __quota: { used: quota.used, limit: quota.limit },
+          __quota: {
+            used: quota.used,
+            limit: quota.limit,
+            ...(quota.units !== undefined && quota.units > 1 ? { units: quota.units } : {}),
+          },
         }
       : payload;
   res.status(result.status).json(body);
