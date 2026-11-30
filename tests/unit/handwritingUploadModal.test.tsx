@@ -1,0 +1,211 @@
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import React from 'react';
+import { render, screen, fireEvent, cleanup, waitFor } from '@testing-library/react';
+
+const transcribeHandwriting = vi.fn();
+vi.mock('../../services/geminiService', () => ({
+  transcribeHandwriting: (...args: unknown[]) => transcribeHandwriting(...args),
+}));
+
+const prepareHandwritingParts = vi.fn();
+vi.mock('../../services/handwritingService', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../../services/handwritingService')>();
+  return {
+    ...actual,
+    prepareHandwritingParts: (...args: unknown[]) => prepareHandwritingParts(...args),
+  };
+});
+
+const requestUpgrade = vi.fn();
+vi.mock('../../services/entitlements', () => ({
+  requestUpgrade: (...args: unknown[]) => requestUpgrade(...args),
+  isFeatureLocked: () => false,
+}));
+
+import HandwritingUploadModal from '../../components/HandwritingUploadModal';
+import { FeatureLockedError } from '../../services/aiCore';
+
+/**
+ * The transcription is the student's own handwriting, so the review step is
+ * where it becomes their response. These pin what each choice writes, and what
+ * a 402 does, with the service mocked at the edge.
+ */
+
+afterEach(() => {
+  cleanup();
+  vi.clearAllMocks();
+});
+
+beforeEach(() => {
+  vi.stubGlobal(
+    'URL',
+    Object.assign(URL, { createObjectURL: vi.fn(() => 'blob:x'), revokeObjectURL: vi.fn() })
+  );
+  prepareHandwritingParts.mockResolvedValue([
+    { inlineData: { mimeType: 'image/png', data: 'AAAA' } },
+  ]);
+});
+
+const page = (name = 'page1.png') => new File([new Uint8Array(8)], name, { type: 'image/png' });
+
+const renderModal = (props: Partial<React.ComponentProps<typeof HandwritingUploadModal>> = {}) => {
+  const onApply = vi.fn();
+  const onClose = vi.fn();
+  render(
+    <HandwritingUploadModal
+      initialFiles={[page()]}
+      value=""
+      onApply={onApply}
+      onClose={onClose}
+      {...props}
+    />
+  );
+  return { onApply, onClose };
+};
+
+const transcribe = async () => {
+  fireEvent.click(screen.getByRole('button', { name: 'Transcribe' }));
+  await waitFor(() => expect(screen.getByLabelText('Transcribed text')).toBeTruthy());
+};
+
+describe('HandwritingUploadModal', () => {
+  it('opens on the choose step with the dropped pages listed, and says how to photograph them', () => {
+    renderModal();
+    expect(screen.getByRole('dialog', { name: 'Handwritten answer' })).toBeTruthy();
+    expect(screen.getByText('page1.png')).toBeTruthy();
+    expect(screen.getByText(/Photograph each page flat, in good light/)).toBeTruthy();
+  });
+
+  it('refuses an unsupported file inline and does not list it', () => {
+    renderModal({ initialFiles: [] });
+    const input = document.querySelector('input[type="file"]') as HTMLInputElement;
+    const doc = new File(['x'], 'essay.docx', { type: 'application/msword' });
+    fireEvent.change(input, { target: { files: [doc] } });
+    expect(screen.getByRole('alert').textContent).toMatch(/essay\.docx/);
+    expect(screen.queryByText('essay.docx')).toBeNull();
+  });
+
+  it('is closed with Escape', () => {
+    const { onClose } = renderModal();
+    fireEvent.keyDown(document, { key: 'Escape' });
+    expect(onClose).toHaveBeenCalled();
+  });
+
+  it('replaces an empty response with the transcription', async () => {
+    transcribeHandwriting.mockResolvedValue({
+      text: 'Water evaporates.',
+      illegibleCount: 0,
+      notes: [],
+    });
+    const { onApply, onClose } = renderModal({ value: '' });
+
+    await transcribe();
+    fireEvent.click(screen.getByRole('button', { name: 'Use this text' }));
+
+    expect(onApply).toHaveBeenCalledWith('Water evaporates.');
+    expect(onClose).toHaveBeenCalled();
+  });
+
+  it('offers Replace and Add to the end when there is a response, and writes each correctly', async () => {
+    transcribeHandwriting.mockResolvedValue({ text: 'Second part.', illegibleCount: 0, notes: [] });
+    const { onApply } = renderModal({ value: 'First part.' });
+
+    await transcribe();
+    fireEvent.click(screen.getByRole('button', { name: 'Add to the end' }));
+    expect(onApply).toHaveBeenLastCalledWith('First part.\n\nSecond part.');
+
+    cleanup();
+    vi.clearAllMocks();
+    transcribeHandwriting.mockResolvedValue({ text: 'Second part.', illegibleCount: 0, notes: [] });
+    const again = renderModal({ value: 'First part.' });
+    await transcribe();
+    fireEvent.click(screen.getByRole('button', { name: 'Replace my response' }));
+    expect(again.onApply).toHaveBeenLastCalledWith('Second part.');
+  });
+
+  it('lets the student fix the transcription before it is used', async () => {
+    transcribeHandwriting.mockResolvedValue({
+      text: 'Wter evaporates.',
+      illegibleCount: 0,
+      notes: [],
+    });
+    const { onApply } = renderModal({ value: '' });
+
+    await transcribe();
+    fireEvent.change(screen.getByLabelText('Transcribed text'), {
+      target: { value: 'Water evaporates.' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Use this text' }));
+
+    expect(onApply).toHaveBeenCalledWith('Water evaporates.');
+  });
+
+  it('says how many [illegible] words to fix, and shows the notes', async () => {
+    transcribeHandwriting.mockResolvedValue({
+      text: 'The [illegible] cycle.',
+      illegibleCount: 2,
+      notes: ['Page 2 is cut off.'],
+    });
+    renderModal({ value: '' });
+
+    await transcribe();
+
+    expect(screen.getByText(/2 words could not be read/)).toBeTruthy();
+    expect(screen.getByText('Page 2 is cut off.')).toBeTruthy();
+  });
+
+  it('passes the codeMode flag and the pages to the service', async () => {
+    transcribeHandwriting.mockResolvedValue({ text: 'x', illegibleCount: 0, notes: [] });
+    renderModal({ codeMode: true });
+
+    await transcribe();
+
+    expect(prepareHandwritingParts).toHaveBeenCalledTimes(1);
+    expect(transcribeHandwriting).toHaveBeenCalledWith(expect.any(Array), { codeMode: true });
+  });
+
+  it('a 402 from the plan gate opens the upgrade prompt and closes', async () => {
+    transcribeHandwriting.mockRejectedValue(
+      new FeatureLockedError('Upgrade to use this', 'handwritingUpload', 'plus')
+    );
+    const { onClose, onApply } = renderModal();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Transcribe' }));
+
+    await waitFor(() => expect(requestUpgrade).toHaveBeenCalledWith('handwritingUpload'));
+    expect(onClose).toHaveBeenCalled();
+    expect(onApply).not.toHaveBeenCalled();
+  });
+
+  it("shows the server's words for a refused request, and a generic retry for anything else", async () => {
+    const refused = Object.assign(
+      new Error('Those pages are too large to send. Try fewer pages or a smaller photo.'),
+      { status: 413 }
+    );
+    transcribeHandwriting.mockRejectedValueOnce(refused);
+    renderModal();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Transcribe' }));
+    expect(await screen.findByText(/too large to send/)).toBeTruthy();
+
+    transcribeHandwriting.mockRejectedValueOnce(new TypeError('Failed to fetch'));
+    fireEvent.click(screen.getByRole('button', { name: 'Transcribe' }));
+    expect(await screen.findByText(/We could not read those pages/)).toBeTruthy();
+    expect(screen.queryByText(/Failed to fetch/)).toBeNull();
+  });
+
+  it('Cancel during the read returns to the choose step and discards the late reply', async () => {
+    let resolveReply: (v: unknown) => void = () => {};
+    transcribeHandwriting.mockReturnValue(new Promise((r) => (resolveReply = r)));
+    renderModal();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Transcribe' }));
+    await screen.findByText(/Reading your handwriting/);
+    fireEvent.click(screen.getByRole('button', { name: 'Cancel' }));
+    expect(screen.getByRole('button', { name: 'Transcribe' })).toBeTruthy();
+
+    resolveReply({ text: 'Late.', illegibleCount: 0, notes: [] });
+    await Promise.resolve();
+    expect(screen.queryByLabelText('Transcribed text')).toBeNull();
+  });
+});

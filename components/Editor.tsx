@@ -62,6 +62,7 @@ import ExamClockChip from './ExamClockChip';
 import { CODE_INDENT, codeNewline } from '../utils/codeAnswer';
 import { READING_SIZE_DEFAULT, canStepReadingSize, stepReadingSize } from '../utils/readingSize';
 import { EXAM_BOOKLET_BORDER } from '../utils/panelStyles';
+import { HandwritingUploadButton, HandwritingUploadDialog } from './HandwritingUploadButton';
 
 interface EditorProps {
   value: string;
@@ -135,6 +136,9 @@ interface EditorProps {
    *  AiBusyOverlay). It covers the definition row, the well and the footer,
    *  never the header — see where it is mounted below. */
   busyOverlay?: React.ReactNode;
+  /** The question being answered, handed to the handwriting transcription as
+   *  context so subject terms are read correctly. Never copied into the answer. */
+  questionText?: string;
 }
 
 const MeshOverlay = ({
@@ -363,6 +367,7 @@ const Editor = forwardRef<
       draftSaved,
       draftSaveFailed,
       busyOverlay,
+      questionText,
     },
     ref
   ) => {
@@ -770,7 +775,50 @@ const Editor = forwardRef<
       []
     );
 
+    // A file dropped on the writing card is a photo or PDF of a handwritten
+    // answer, not text, so it goes to the handwriting flow instead of being
+    // refused. Text drops and pastes are refused exactly as before.
+    const hasFiles = (e: React.DragEvent) =>
+      Array.from(e.dataTransfer?.types ?? []).includes('Files');
+
+    const [handwritingRequest, setHandwritingRequest] = useState<{
+      id: number;
+      files: File[];
+    } | null>(null);
+    const handwritingSeq = useRef(0);
+    const [fileDragging, setFileDragging] = useState(false);
+    const fileDragDepth = useRef(0);
+
+    const openHandwriting = (files: File[] = []) => {
+      if (disabled) return;
+      if (isFeatureLocked('handwritingUpload')) {
+        requestUpgrade('handwritingUpload');
+        return;
+      }
+      handwritingSeq.current += 1;
+      setHandwritingRequest({ id: handwritingSeq.current, files });
+    };
+
+    const routeFileDrop = (e: React.DragEvent) => {
+      e.preventDefault();
+      fileDragDepth.current = 0;
+      setFileDragging(false);
+      openHandwriting(Array.from(e.dataTransfer.files));
+    };
+
     const refuseTransfer = (e: React.ClipboardEvent | React.DragEvent) => {
+      if ('dataTransfer' in e && hasFiles(e)) {
+        e.stopPropagation(); // Handled here; the card's own drop handler would open it again.
+        routeFileDrop(e);
+        return;
+      }
+      // A photo pasted from the clipboard (a screenshot of a scanned page) goes
+      // the same way. Pasted text is still refused below.
+      if ('clipboardData' in e && e.clipboardData?.files?.length) {
+        e.preventDefault();
+        openHandwriting(Array.from(e.clipboardData.files));
+        return;
+      }
       if (!blockPaste) return;
       e.preventDefault();
       setPasteNotice(true);
@@ -833,7 +881,24 @@ const Editor = forwardRef<
         // only lit at high progress. Either way it is a gentle band-palette
         // shadow with light: variants, never colour under text. The wrapper's
         // existing box-shadow transition is already reduced-motion-safe.
-        className={`clip-stable flex flex-col w-full h-auto bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface overflow-hidden border-2 ${chroma.border} ${isExamMode ? '' : 'band-card-body'} shadow-lg ${readinessAccent ? readinessAccent.glow : chroma.glow} transition-[box-shadow,border-color,background-color] duration-700 ease-in-out ${className}`}
+        onDragEnter={(e) => {
+          if (!hasFiles(e) || disabled) return;
+          fileDragDepth.current += 1;
+          setFileDragging(true);
+        }}
+        onDragLeave={(e) => {
+          if (!hasFiles(e)) return;
+          fileDragDepth.current = Math.max(0, fileDragDepth.current - 1);
+          if (fileDragDepth.current === 0) setFileDragging(false);
+        }}
+        onDragOver={(e) => {
+          // Always take a file drop here, so the browser never opens the file.
+          if (hasFiles(e)) e.preventDefault();
+        }}
+        onDrop={(e) => {
+          if (hasFiles(e)) routeFileDrop(e);
+        }}
+        className={`clip-stable relative flex flex-col w-full h-auto bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface overflow-hidden border-2 ${chroma.border} ${isExamMode ? '' : 'band-card-body'} shadow-lg ${readinessAccent ? readinessAccent.glow : chroma.glow} transition-[box-shadow,border-color,background-color] duration-700 ease-in-out ${className}`}
         // Pinned to the question prompt's height: min and max are the same
         // value, so the writing area matches the card beside it exactly and a
         // response longer than that scrolls inside it. The fallback applies
@@ -1088,6 +1153,11 @@ const Editor = forwardRef<
                     disabled={!canStepReadingSize(internalFontSize, 1)}
                   />
                   <div className="w-px h-4 bg-white/20 mx-0.5 max-sm:hidden" />
+                  <HandwritingUploadButton
+                    locked={isFeatureLocked('handwritingUpload')}
+                    onOpen={() => openHandwriting()}
+                    disabled={disabled}
+                  />
                   <ToolbarButton
                     onClick={handleCopy}
                     icon={
@@ -1462,6 +1532,27 @@ const Editor = forwardRef<
             </div>
             {busyOverlay}
           </div>
+          {fileDragging && (
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-30 flex items-center justify-center p-6 bg-[rgb(var(--color-bg-surface))]/85 backdrop-blur-sm border-2 border-dashed border-[rgb(var(--color-accent))] rounded-surface"
+            >
+              <p className="t-label text-[rgb(var(--color-text-primary))] text-center">
+                Drop a photo or PDF of your handwritten answer
+              </p>
+            </div>
+          )}
+          {handwritingRequest && (
+            <HandwritingUploadDialog
+              key={handwritingRequest.id}
+              files={handwritingRequest.files}
+              value={value}
+              codeMode={codeMode}
+              questionText={questionText}
+              onApply={(next) => onChange(next)}
+              onClose={() => setHandwritingRequest(null)}
+            />
+          )}
         </div>
       </div>
     );

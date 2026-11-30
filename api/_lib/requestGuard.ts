@@ -33,7 +33,6 @@ import {
   HANDWRITING_MAX_FILES,
   HANDWRITING_MAX_INLINE_CHARS,
   HANDWRITING_MIME_TYPES,
-  HANDWRITING_MODEL,
 } from './handwriting';
 
 /** The provider and model pairs the app offers. Mirrors AI_MODELS. */
@@ -70,7 +69,9 @@ export const STUDENT_MAX_THINKING_BUDGET = 4_096;
  * request shape that carries bytes rather than text, so it gets its own rules.
  * It is refused for everything except the handwritten-answer transcription
  * (`__feature: 'handwritingUpload'`, see api/_lib/handwriting.ts), and even
- * there only for a student-sized, Gemini-pinned call. Staff are not held to it.
+ * there only for a student-sized Gemini call. Any of the app's Gemini models
+ * may read the pages (they all take images and PDFs): the client asks for
+ * HANDWRITING_MODEL, but its overload fallback can move a call to a sibling. Staff are not held to it.
  */
 interface InlinePart {
   inlineData: Record<string, unknown>;
@@ -132,13 +133,6 @@ const inlineDataRefusal = (
       ok: false,
       status: 400,
       error: 'Handwritten answers can only be read by Gemini. Reload the page and try again.',
-    };
-  }
-  if (body.model !== HANDWRITING_MODEL) {
-    return {
-      ok: false,
-      status: 400,
-      error: 'That AI model is not offered for handwritten answers. Reload the page and try again.',
     };
   }
   if (parts.length > HANDWRITING_MAX_FILES) {

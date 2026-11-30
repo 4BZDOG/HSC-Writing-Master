@@ -68,6 +68,21 @@ export const ImprovedAnswerResponseSchema = z
   })
   .passthrough();
 
+/**
+ * A handwritten answer read off photos or a PDF (`handwritingUpload`). `text`
+ * is the transcription, verbatim; `illegibleCount` is how many `[illegible]`
+ * marks it carries, so the student is told how many to check; `notes` are the
+ * model's remarks about the pages (blank page, a page cut off). Lenient on the
+ * counts and the notes, because a missing list should not lose the words.
+ */
+export const HandwritingTranscriptionSchema = z
+  .object({
+    text: z.string(),
+    illegibleCount: z.number().int().min(0).catch(0),
+    notes: z.array(z.string()).default([]),
+  })
+  .passthrough();
+
 export const GeneratedPromptResponseSchema = z
   .object({
     question: z.string().min(1),

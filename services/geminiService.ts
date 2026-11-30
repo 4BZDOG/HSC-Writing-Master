@@ -65,6 +65,7 @@ import {
 import {
   EvaluationResponseSchema,
   GeneratedPromptResponseSchema,
+  HandwritingTranscriptionSchema,
   ImprovedAnswerResponseSchema,
   SampleAnswerResponseSchema,
   QualityCheckResponseSchema,
@@ -88,6 +89,7 @@ export {
 import { resolveTarget } from './aiConfig';
 import { courseUnlocksEnabled } from './courseAccess';
 import { getSupabase } from './supabaseClient';
+import { HANDWRITING_FEATURE, HANDWRITING_MODEL } from '../utils/handwritingLimits';
 
 // Resolves a logical role to the active provider + model, spread onto each
 // request as `{ model, provider }`. The proxy routes by `provider`; defaults to
@@ -2611,4 +2613,80 @@ Rules:
   };
   const response = await generateContentWithRetry(request);
   return response.text || '';
+};
+
+export interface HandwritingTranscription {
+  text: string;
+  illegibleCount: number;
+  notes: string[];
+}
+
+/**
+ * Reads a student's handwritten answer off their photos or PDF and returns the
+ * words as written (`handwritingUpload`, Plus). Pinned to Gemini: the other
+ * provider adapters flatten parts to text, so they cannot see the page.
+ *
+ * The instruction is deliberately a copy job, not an editing job. The student's
+ * spelling and grammar are what gets marked, so nothing is corrected here.
+ */
+export const transcribeHandwriting = async (
+  parts: Array<{ inlineData: { mimeType: string; data: string } }>,
+  options: { questionText?: string; codeMode?: boolean } = {}
+): Promise<HandwritingTranscription> => {
+  const layout = options.codeMode
+    ? 'This is code. Keep indentation and line breaks exactly as written.'
+    : 'Keep paragraph breaks: a blank line between paragraphs.';
+  const context = options.questionText
+    ? `\nThe question it answers, for context only, to help you read subject terms (do not copy it out): "${options.questionText}"`
+    : '';
+
+  const instruction = `You are transcribing a student's handwritten response to an NSW HSC exam question. The images or PDF are the student's own pages.
+
+Transcribe the response exactly as it is written, in page order. This is a copy job, not an editing job: do NOT correct spelling, grammar, punctuation or word choice, even where the student has made a mistake. Their mistakes are part of what is marked.
+
+Rules:
+- ${layout}
+- Leave out text that is struck through.
+- Where the student has inserted text with a caret or arrow, put it where the arrow points.
+- Write [illegible] for any word you genuinely cannot read. Do not guess at it.
+- Leave out page furniture: page numbers, booklet headers, "Question 23 continued" lines, and the question itself if it has been copied out.
+- If the pages hold no handwritten response, return empty text and say so in notes.
+- Write any other remark about the pages (a page cut off, a page that is not an answer) in notes.
+- Use British/Australian English where you write notes.${context}
+
+Return JSON: { "text": string, "illegibleCount": number, "notes": string[] }.`;
+
+  const request = {
+    provider: 'gemini' as const,
+    model: HANDWRITING_MODEL,
+    __feature: HANDWRITING_FEATURE,
+    contents: {
+      parts: [{ text: instruction }, ...parts],
+    },
+    config: {
+      responseMimeType: 'application/json',
+      maxOutputTokens: 8192,
+      responseSchema: {
+        type: Type.OBJECT,
+        properties: {
+          text: { type: Type.STRING },
+          illegibleCount: { type: Type.INTEGER },
+          notes: { type: Type.ARRAY, items: { type: Type.STRING } },
+        },
+        required: ['text', 'illegibleCount', 'notes'],
+      },
+    },
+  };
+
+  const response = await generateContentWithRetry(request);
+  const parsed = safeJsonParse<unknown>(response.text || '');
+  if (parsed === null) {
+    throw new Error('The pages could not be read. Please try again.');
+  }
+  const data = validateAiResponse(HandwritingTranscriptionSchema, parsed, 'handwriting');
+  return {
+    text: data.text.replace(/\r\n?/g, '\n').trim(),
+    illegibleCount: data.illegibleCount,
+    notes: data.notes.map((note) => note.trim()).filter(Boolean),
+  };
 };

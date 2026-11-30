@@ -113,14 +113,12 @@ describe('a handwritten-answer transcription', () => {
     );
   });
 
-  it('refuses a Gemini model other than the pinned one', async () => {
-    refused(
-      await guardAiRequest(
-        handwritingCall([page()], { model: 'gemini-3.1-pro-preview' }),
-        notStaff
-      ),
-      400
+  it('accepts another of the app’s Gemini models (the overload fallback can move a call)', async () => {
+    const verdict = await guardAiRequest(
+      handwritingCall([page()], { model: 'gemini-3.1-pro-preview' }),
+      notStaff
     );
+    expect(verdict.ok).toBe(true);
   });
 
   it('lets staff through the handwriting limits, as it does every other student limit', async () => {
