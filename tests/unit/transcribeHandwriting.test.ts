@@ -1,0 +1,92 @@
+import { describe, it, expect, vi, beforeEach } from 'vitest';
+
+/**
+ * The transcription call is a `handwritingUpload` request: Gemini, pinned,
+ * tagged with the feature so the server can gate it. The provider is mocked
+ * below the service, so nothing here reaches the real API.
+ */
+const generateContentWithRetry = vi.fn();
+
+vi.mock('../../services/aiCore', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../../services/aiCore')>();
+  return { ...actual, generateContentWithRetry: (req: unknown) => generateContentWithRetry(req) };
+});
+
+import { transcribeHandwriting } from '../../services/geminiService';
+import { HANDWRITING_MODEL } from '../../utils/handwritingLimits';
+
+const parts = [{ inlineData: { mimeType: 'image/jpeg', data: 'QUJD' } }];
+
+const reply = (body: unknown) => ({ text: JSON.stringify(body) });
+
+beforeEach(() => {
+  generateContentWithRetry.mockReset();
+});
+
+describe('transcribeHandwriting', () => {
+  it('builds a pinned Gemini request tagged handwritingUpload, with the pages as inline parts', async () => {
+    generateContentWithRetry.mockResolvedValue(reply({ text: 'x', illegibleCount: 0, notes: [] }));
+
+    await transcribeHandwriting(parts, { questionText: 'Describe the water cycle.' });
+
+    const request = generateContentWithRetry.mock.calls[0][0];
+    expect(request.provider).toBe('gemini');
+    expect(request.model).toBe(HANDWRITING_MODEL);
+    expect(request.__feature).toBe('handwritingUpload');
+    expect(request.contents.parts.slice(1)).toEqual(parts);
+    expect(request.contents.parts[0].text).toMatch(/do NOT correct spelling/);
+    expect(request.contents.parts[0].text).toMatch(/Describe the water cycle/);
+    expect(request.config.responseMimeType).toBe('application/json');
+    expect(request.config.maxOutputTokens).toBe(8192);
+  });
+
+  it('asks for paragraph breaks in prose and exact layout in code', async () => {
+    generateContentWithRetry.mockResolvedValue(reply({ text: 'x', illegibleCount: 0, notes: [] }));
+
+    await transcribeHandwriting(parts, { codeMode: true });
+
+    const instruction = generateContentWithRetry.mock.calls[0][0].contents.parts[0].text;
+    expect(instruction).toMatch(/keep indentation and line breaks exactly/i);
+    expect(instruction).not.toMatch(/blank line between paragraphs/);
+  });
+
+  it('parses the reply and normalises line endings and surrounding space', async () => {
+    generateContentWithRetry.mockResolvedValue(
+      reply({
+        text: '  Water evaporates.\r\n\r\nIt condenses.  ',
+        illegibleCount: 2,
+        notes: [' Page 2 is cut off. ', ''],
+      })
+    );
+
+    const result = await transcribeHandwriting(parts);
+
+    expect(result).toEqual({
+      text: 'Water evaporates.\n\nIt condenses.',
+      illegibleCount: 2,
+      notes: ['Page 2 is cut off.'],
+    });
+  });
+
+  it('defaults a missing notes list, and an unreadable count, rather than losing the words', async () => {
+    generateContentWithRetry.mockResolvedValue(
+      reply({ text: 'Recovered.', illegibleCount: 'many' })
+    );
+
+    const result = await transcribeHandwriting(parts);
+
+    expect(result.text).toBe('Recovered.');
+    expect(result.illegibleCount).toBe(0);
+    expect(result.notes).toEqual([]);
+  });
+
+  it('throws a readable error when the reply is not JSON', async () => {
+    generateContentWithRetry.mockResolvedValue({ text: 'not json at all' });
+    await expect(transcribeHandwriting(parts)).rejects.toThrow(/could not be read/);
+  });
+
+  it('throws when the reply has no text field', async () => {
+    generateContentWithRetry.mockResolvedValue(reply({ notes: [] }));
+    await expect(transcribeHandwriting(parts)).rejects.toThrow();
+  });
+});

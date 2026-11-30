@@ -42,7 +42,8 @@ export type PremiumFeatureKey =
   | 'sampleAnswers'
   | 'examMode'
   | 'outcomeBriefing'
-  | 'cohortReports';
+  | 'cohortReports'
+  | 'handwritingUpload';
 
 /** Ascending order of generosity — used to compare two plans. */
 export const PLAN_ORDER: Plan[] = ['free', 'plus', 'school'];
@@ -86,6 +87,10 @@ const DEFAULT_FEATURE_MIN_PLAN: Record<PremiumFeatureKey, Plan> = {
   // priced above Plus. A teacher without a licence holds Plus and so is locked
   // out of it; the student's own progress report stays on `pdfExport`.
   cohortReports: 'school',
+  // Transcribing a photo or PDF of a handwritten answer. Every call is a
+  // vision-model inference on a file, which costs far more than a text call,
+  // so it is Plus rather than free. Typing and marking stay as they are.
+  handwritingUpload: 'plus',
 };
 
 // ---------------------------------------------------------------------------

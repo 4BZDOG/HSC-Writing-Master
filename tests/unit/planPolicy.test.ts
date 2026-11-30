@@ -76,6 +76,7 @@ describe('plan policy', () => {
   it('reads a paid feature tag off a proxied request, and nothing else', () => {
     expect(featureFromRequest({ __feature: 'aiContentStudio' })).toBe('aiContentStudio');
     expect(featureFromRequest({ __feature: 'answerUpgrades' })).toBe('answerUpgrades');
+    expect(featureFromRequest({ __feature: 'handwritingUpload' })).toBe('handwritingUpload');
     // Metered by count, not by plan — it has its own gate and must not be
     // caught by this one.
     expect(featureFromRequest({ __feature: 'evaluation' })).toBeNull();

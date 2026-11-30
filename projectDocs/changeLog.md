@@ -1,5 +1,22 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-30 (Handwritten answers: photograph the page, check the text, then mark it)
+
+- **Added.** Handwritten answer upload, a Plus feature (`handwritingUpload`). An offer on the empty writing page
+  ("Wrote it by hand?", with the Plus chip for a free student), a camera icon in the toolbar for Plus, and a photo or PDF dropped on the writing area (or a photo pasted from the clipboard), opens a dialog. The pages are
+  transcribed word for word: spelling, grammar and word choice are not corrected, because the transcription is what
+  gets marked. The student reviews the text, fixes any `[illegible]` words, and then replaces their response or adds
+  the text to the end. Nothing is inserted until they confirm.
+- **Added.** The transcription always runs on Gemini (`gemini-3-flash-preview`; the server takes any of the app's Gemini models, so the overload fallback still works), in every writing mode. Up to
+  5 files per transcription, and 4,000,000 base64 characters in total across all of them. Accepted files are JPEG, PNG,
+  WebP, HEIC/HEIF and PDF (PDFs up to 3 MB). Photos are downscaled in the browser to a 2000px longest edge before they
+  are sent.
+- **Changed.** Pasting or dropping text is still refused for students. Only files are routed to the upload. The server
+  refuses inline page data from a student on any call that is not `handwritingUpload`, and refuses the feature for any
+  provider other than Gemini, so the route cannot carry other material to the model. Staff are not affected.
+- **Changed.** `projectDocs/paywall-surface-inventory.md` records the offer, the toolbar button, the drop route and the prompt they open
+  (section 3f, rows 52 and 53), and the feature's row in section 2.
+
 ## [Unreleased] - 2026-11-30 (Code mode for answers written in code)
 
 - **Added.** Code mode on the writing card. A question whose full-mark answer is code (24 in Software Engineering

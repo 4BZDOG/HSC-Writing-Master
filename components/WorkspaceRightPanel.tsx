@@ -596,6 +596,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
               isEvaluating ? <EvaluationProgressBar verb={currentPrompt.verb} /> : undefined
             }
             blockPaste={blockPaste}
+            questionText={currentPrompt.question}
             draftSaved={draftSaved}
             draftSaveFailed={draftSaveFailed}
           />

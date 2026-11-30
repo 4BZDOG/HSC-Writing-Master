@@ -166,6 +166,13 @@ export const PREMIUM_FEATURES: Record<PremiumFeatureKey, PremiumFeatureMeta> = {
     // get: the report is only offered to staff accounts, whatever the plan.
     perk: 'Class and school progress reports as PDFs, for teacher and admin accounts',
   },
+  handwritingUpload: {
+    title: 'Handwritten Answers',
+    blurb:
+      'Write your answer by hand, as you will in the exam, then drop in a photo or PDF of the page. ' +
+      'It is turned into text, word for word, and marked like any typed answer.',
+    perk: 'Upload a photo or PDF of a handwritten answer to have it transcribed and marked',
+  },
 };
 
 // ---------------------------------------------------------------------------

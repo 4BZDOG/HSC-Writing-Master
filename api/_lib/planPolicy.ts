@@ -54,7 +54,8 @@ export type PremiumFeatureKey =
   | 'sampleAnswers'
   | 'examMode'
   | 'outcomeBriefing'
-  | 'cohortReports';
+  | 'cohortReports'
+  | 'handwritingUpload';
 
 export const PLAN_ORDER: Plan[] = ['free', 'plus', 'school'];
 
@@ -79,6 +80,10 @@ const DEFAULT_FEATURE_MIN_PLAN: Record<PremiumFeatureKey, Plan> = {
   // download here would protect nothing the app does not already show. The
   // server copy exists so the two halves stay pinned by the same test.
   cohortReports: 'school',
+  // Inference on images costs money (a vision model reading a photo of a page),
+  // so the transcription is Plus. Server-enforced: the proxy refuses a free
+  // caller's handwritingUpload call, see featureFromRequest and api/gemini.ts.
+  handwritingUpload: 'plus',
 };
 
 export const parseFeatureOverrides = (
