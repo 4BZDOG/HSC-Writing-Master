@@ -54,15 +54,23 @@ const uploadButton = () => screen.getByRole('button', { name: UPLOAD_NAME });
 const photo = () => new File(['x'], 'page.jpg', { type: 'image/jpeg' });
 
 describe('handwritten answer upload on the writing card', () => {
-  it('shows the lock chip and sends a free user to the upgrade prompt', () => {
+  it('offers a free user the feature on the empty page, with the Plus chip, and no toolbar button', () => {
     isFeatureLocked.mockImplementation((f: string) => f === 'handwritingUpload');
     renderEditor();
 
-    expect(uploadButton().textContent).toMatch(/Plus/);
-    fireEvent.click(uploadButton());
+    expect(screen.queryByRole('button', { name: UPLOAD_NAME })).toBeNull();
+    const offer = screen.getByRole('button', { name: /wrote it by hand/i });
+    expect(offer.textContent).toMatch(/Plus/);
+    fireEvent.click(offer);
 
     expect(requestUpgrade).toHaveBeenCalledWith('handwritingUpload');
     expect(screen.queryByRole('dialog')).toBeNull();
+  });
+
+  it('takes the offer off the page once the student has written something', () => {
+    renderEditor({ value: 'My answer' });
+    expect(screen.queryByRole('button', { name: /wrote it by hand/i })).toBeNull();
+    expect(uploadButton()).toBeTruthy();
   });
 
   it('opens the dialog from the button for a plan that includes it', async () => {

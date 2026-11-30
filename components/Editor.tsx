@@ -62,7 +62,11 @@ import ExamClockChip from './ExamClockChip';
 import { CODE_INDENT, codeNewline } from '../utils/codeAnswer';
 import { READING_SIZE_DEFAULT, canStepReadingSize, stepReadingSize } from '../utils/readingSize';
 import { EXAM_BOOKLET_BORDER } from '../utils/panelStyles';
-import { HandwritingUploadButton, HandwritingUploadDialog } from './HandwritingUploadButton';
+import {
+  HandwritingUploadButton,
+  HandwritingUploadDialog,
+  HandwritingWellPrompt,
+} from './HandwritingUploadButton';
 
 interface EditorProps {
   value: string;
@@ -789,9 +793,11 @@ const Editor = forwardRef<
     const [fileDragging, setFileDragging] = useState(false);
     const fileDragDepth = useRef(0);
 
+    const handwritingLocked = isFeatureLocked('handwritingUpload');
+
     const openHandwriting = (files: File[] = []) => {
       if (disabled) return;
-      if (isFeatureLocked('handwritingUpload')) {
+      if (handwritingLocked) {
         requestUpgrade('handwritingUpload');
         return;
       }
@@ -1153,11 +1159,9 @@ const Editor = forwardRef<
                     disabled={!canStepReadingSize(internalFontSize, 1)}
                   />
                   <div className="w-px h-4 bg-white/20 mx-0.5 max-sm:hidden" />
-                  <HandwritingUploadButton
-                    locked={isFeatureLocked('handwritingUpload')}
-                    onOpen={() => openHandwriting()}
-                    disabled={disabled}
-                  />
+                  {!handwritingLocked && (
+                    <HandwritingUploadButton onOpen={() => openHandwriting()} disabled={disabled} />
+                  )}
                   <ToolbarButton
                     onClick={handleCopy}
                     icon={
@@ -1255,6 +1259,12 @@ const Editor = forwardRef<
               onScroll={(e) => setScrolledDown(e.currentTarget.scrollTop > 0)}
               className="relative flex flex-col flex-grow w-full bg-[rgb(var(--color-bg-surface-inset))] overflow-y-auto custom-scrollbar scroll-stable min-h-0 focus-within:ring-2 focus-within:ring-inset focus-within:ring-[rgb(var(--color-accent))]/30"
             >
+              {!value && !disabled && (
+                <HandwritingWellPrompt
+                  locked={handwritingLocked}
+                  onOpen={() => openHandwriting()}
+                />
+              )}
               {/* A soft shade under the strip above, so a line scrolled up under it
                   fades out rather than being cut flat. Sticky rather than absolute:
                   an absolute child would scroll away with the text. It takes no
