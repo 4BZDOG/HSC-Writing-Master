@@ -14877,7 +14877,7 @@
                         "id": "sa-ec-hsc-2025-15b-1",
                         "source": "HSC_EXEMPLAR",
                         "mark": 4,
-                        "answer": "```\nSELECT      ProdN, SaleDate, TotalCost, LastN\nFROM        Customers, Products, Sales\nWHERE       Customers.CustID = Sales.CustID\n            AND Products.ProdID = Sales.ProdID\n            AND Products.Category = 'Electronics'\n            AND Sales.SaleDate < '17-01-2025'\nORDERBY SaleDate ASC\n```",
+                        "answer": "```sql\nSELECT      ProdN, SaleDate, TotalCost, LastN\nFROM        Customers, Products, Sales\nWHERE       Customers.CustID = Sales.CustID\n            AND Products.ProdID = Sales.ProdID\n            AND Products.Category = 'Electronics'\n            AND Sales.SaleDate < '17-01-2025'\nORDERBY SaleDate ASC\n```",
                         "feedback": "Meets the 4-mark row, a correct SQL query, by joining the three tables with 'Customers.CustID = Sales.CustID' and 'Products.ProdID = Sales.ProdID'. It filters with 'Products.Category = 'Electronics'' and 'Sales.SaleDate < '17-01-2025'', returns ProdN, SaleDate, TotalCost and LastN, and sorts them by SaleDate ascending.",
                         "band": 4
                       },
@@ -14885,7 +14885,7 @@
                         "id": "sa-ec-hsc-2025-15b-2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "```\nSELECT ProdN, SaleDate, TotalCost, LastN\nFROM Sales, Products, Customers\nWHERE Products.Category = 'Electronics'\nAND SaleDate < '17-01-2025'\n```",
+                        "answer": "```sql\nSELECT ProdN, SaleDate, TotalCost, LastN\nFROM Sales, Products, Customers\nWHERE Products.Category = 'Electronics'\nAND SaleDate < '17-01-2025'\n```",
                         "feedback": "Meets the 2-mark row by showing some understanding of SQL, with the right SELECT list, Electronics filter and date filter. To reach 3 marks it needs the join conditions (Customers.CustID = Sales.CustID and Products.ProdID = Sales.ProdID) and an ORDER BY SaleDate, because without the joins the rows are not matched.",
                         "band": 2
                       },
@@ -14893,7 +14893,7 @@
                         "id": "sa-ec-hsc-2025-15b-3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "```\nSELECT ProdN, SaleDate, TotalCost\nFROM Sales\nWHERE SaleDate < '17-01-2025'\n```",
+                        "answer": "```sql\nSELECT ProdN, SaleDate, TotalCost\nFROM Sales\nWHERE SaleDate < '17-01-2025'\n```",
                         "feedback": "Meets the 1-mark row by providing some relevant information: a SELECT with a date condition in the WHERE clause. To reach 2 marks it needs to show understanding of the problem, such as the Electronics filter on Products.Category, and it must take LastN from Customers.",
                         "band": 1
                       }

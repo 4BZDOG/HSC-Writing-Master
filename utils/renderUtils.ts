@@ -1522,6 +1522,8 @@ const LANGUAGE_LABEL: Record<string, string> = {
   // A printed table or data file the code reads, as opposed to the code itself.
   data: 'Data',
   text: 'Text',
+  // What a program printed, shown beside the code that printed it.
+  output: 'Output',
 };
 
 /**
@@ -1531,7 +1533,8 @@ const LANGUAGE_LABEL: Record<string, string> = {
  */
 export const codeBlockLabel = (code: string, lang = ''): string => {
   if (lang) return LANGUAGE_LABEL[lang] ?? lang.charAt(0).toUpperCase() + lang.slice(1);
-  if (/^\s*BEGIN\b/m.test(code) && /^\s*END\b/m.test(code)) return 'Pseudocode';
+  // NESA numbers its pseudocode lines (" 1  BEGIN MAIN"), so a line number may lead.
+  if (/^\s*(\d+\s+)?BEGIN\b/m.test(code) && /^\s*(\d+\s+)?END\b/m.test(code)) return 'Pseudocode';
   if (/^\s*(SELECT|INSERT INTO|UPDATE|DELETE FROM|CREATE TABLE)\b/im.test(code)) return 'SQL';
   if (/^\s*(def |import |from \w+ import |class \w+.*:\s*$|print\()/m.test(code)) return 'Python';
   return 'Code';

@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { EvaluationResult, Prompt, UserFeedback, HierarchyContext } from '../types';
 import { getBandConfig, renderFormattedText, VERB_HIGHLIGHT_CLASS } from '../utils/renderUtils';
+import { expectsCodeAnswer } from '../utils/codeAnswer';
 import {
   Settings2,
   Loader2,
@@ -426,9 +427,18 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
               </span>
             </div>
             <div className="p-6 sm:p-8">
-              <div className="font-serif leading-relaxed text-slate-700 dark:text-slate-300 whitespace-pre-line">
-                {renderFormattedText(userAnswer, prompt.keywords, prompt.verb)}
-              </div>
+              {/* A question answered in code shows the answer exactly as typed:
+                  pre-line would collapse Python's indentation, and the prose
+                  pass would read `total_cost` as a subscript. */}
+              {expectsCodeAnswer(prompt) && !/^\s*```/m.test(userAnswer) ? (
+                <pre className="font-mono text-[0.9em] leading-relaxed whitespace-pre-wrap break-words text-slate-700 dark:text-slate-300">
+                  {userAnswer}
+                </pre>
+              ) : (
+                <div className="font-serif leading-relaxed text-slate-700 dark:text-slate-300 whitespace-pre-line">
+                  {renderFormattedText(userAnswer, prompt.keywords, prompt.verb)}
+                </div>
+              )}
             </div>
           </section>
         )}

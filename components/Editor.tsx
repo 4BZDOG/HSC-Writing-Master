@@ -32,6 +32,7 @@ import {
   GraduationCap,
   X,
   Loader2,
+  CodeXml,
 } from 'lucide-react';
 import { PromptVerb, WritingMode } from '../types';
 import { getReadinessChroma, type ReadinessResult } from '../utils/draftReadiness';
@@ -58,6 +59,7 @@ import {
 } from '../utils/cardChrome';
 import HowToAnswer from './HowToAnswer';
 import ExamClockChip from './ExamClockChip';
+import { CODE_INDENT, codeNewline } from '../utils/codeAnswer';
 import { READING_SIZE_DEFAULT, canStepReadingSize, stepReadingSize } from '../utils/readingSize';
 import { EXAM_BOOKLET_BORDER } from '../utils/panelStyles';
 
@@ -102,6 +104,14 @@ interface EditorProps {
   onFooterResize?: (height: number) => void;
   minFooterHeight?: number;
   writingMode?: WritingMode;
+  /**
+   * Code mode: the answer is set in monospace, Tab indents four spaces, Enter
+   * keeps the line's indent, and spellcheck and autocorrect are off. See
+   * utils/codeAnswer.ts for when a question starts in it.
+   */
+  codeMode?: boolean;
+  /** Present when the student may switch code mode (the question involves code). */
+  onCodeModeChange?: (on: boolean) => void;
   onWritingModeChange?: (mode: WritingMode) => void;
   /** Whether everything typed has reached storage. See the footer. */
   draftSaved?: boolean;
@@ -283,7 +293,9 @@ const ToolbarButton: React.FC<{
   disabled?: boolean;
   /** Set when the button discloses further controls, for screen readers. */
   expanded?: boolean;
-}> = ({ onClick, icon, tooltip, active, disabled, expanded }) => (
+  /** Set when the button is an on/off switch, for screen readers. */
+  pressed?: boolean;
+}> = ({ onClick, icon, tooltip, active, disabled, expanded, pressed }) => (
   <button
     type="button"
     onClick={(e) => {
@@ -294,6 +306,7 @@ const ToolbarButton: React.FC<{
     title={tooltip}
     aria-label={tooltip}
     aria-expanded={expanded}
+    aria-pressed={pressed}
     className={`
             inline-flex items-center justify-center p-1.5 sm:min-w-8 sm:min-h-8 max-sm:size-11 rounded-lg transition-all duration-200
             ${
@@ -341,6 +354,8 @@ const Editor = forwardRef<
       minFooterHeight,
       writingMode = 'coach',
       onWritingModeChange,
+      codeMode = false,
+      onCodeModeChange,
       footerCounter,
       footerProgress,
       footerAction,
@@ -632,6 +647,22 @@ const Editor = forwardRef<
       insertText: (text: string) => insertText(text),
     }));
 
+    // Code mode's Tab and Enter write exactly what they are given at the caret:
+    // `insertText` pads a word with spaces for prose, which would put a stray
+    // space before a newline or inside an indent.
+    const insertVerbatim = (textToInsert: string) => {
+      const textarea = textareaRef.current;
+      if (!textarea) return;
+      const start = textarea.selectionStart;
+      const end = textarea.selectionEnd;
+      const text = textarea.value;
+      onChange(text.substring(0, start) + textToInsert + text.substring(end));
+      const caret = start + textToInsert.length;
+      requestAnimationFrame(() => {
+        if (textareaRef.current) textareaRef.current.setSelectionRange(caret, caret);
+      });
+    };
+
     const insertTextRef = useRef(insertText);
     insertTextRef.current = insertText;
 
@@ -653,7 +684,24 @@ const Editor = forwardRef<
       // focus moves back as it does everywhere else.
       if (e.key === 'Tab' && !e.shiftKey) {
         e.preventDefault();
-        insertText('  ');
+        if (codeMode) insertVerbatim(CODE_INDENT);
+        else insertText('  ');
+        return;
+      }
+
+      // Code mode: Enter keeps the line's indentation, and steps in after a
+      // line that opens a block, as a code editor does.
+      if (
+        codeMode &&
+        e.key === 'Enter' &&
+        !e.shiftKey &&
+        !e.metaKey &&
+        !e.ctrlKey &&
+        !e.altKey &&
+        !e.nativeEvent.isComposing
+      ) {
+        e.preventDefault();
+        insertVerbatim(codeNewline(textarea.value.slice(0, textarea.selectionStart)));
         return;
       }
 
@@ -770,8 +818,10 @@ const Editor = forwardRef<
     // line. The three stacked layers share these classes, so the phantom that
     // sizes the height still wraps exactly as the textarea does. `sm:px-7`
     // starts the words on the verb row's left edge.
-    const gridStackItemStyles =
-      'col-start-1 row-start-1 px-5 sm:px-7 pt-8 pb-8 font-serif leading-[1.8] whitespace-pre-wrap break-words overflow-hidden';
+    //
+    // Code mode swaps the serif for monospace on all three layers at once, so
+    // the caret still lands on the letter the highlights layer draws.
+    const gridStackItemStyles = `col-start-1 row-start-1 px-5 sm:px-7 pt-8 pb-8 ${codeMode ? 'font-mono [tab-size:4]' : 'font-serif'} leading-[1.8] whitespace-pre-wrap break-words overflow-hidden`;
 
     return (
       <div
@@ -977,6 +1027,21 @@ const Editor = forwardRef<
                   ever, while the controls a student does reach for (reading
                   size, focus mode) had to share the row with them. They fold
                   behind one button, which stays put once opened. */}
+                  {/* Offered only where the question involves code, and kept in
+                    Exam Mode: it is the shape of the page, not assistance. */}
+                  {onCodeModeChange && (
+                    <>
+                      <ToolbarButton
+                        onClick={() => onCodeModeChange(!codeMode)}
+                        icon={<CodeXml className="w-4 h-4" />}
+                        tooltip={codeMode ? 'Code mode on' : 'Code mode'}
+                        active={codeMode}
+                        pressed={codeMode}
+                        disabled={disabled}
+                      />
+                      <div className="w-px h-4 bg-white/20 mx-0.5 max-sm:hidden" />
+                    </>
+                  )}
                   {!isExamMode && (
                     <>
                       <ToolbarButton
@@ -1182,7 +1247,9 @@ const Editor = forwardRef<
               {/* How Tab behaves here, for a keyboard user. Visually hidden; the
                   textarea points at it. */}
               <span id={tabHintId} className="sr-only">
-                Tab inserts spaces. Press Shift+Tab to leave the writing area.
+                {codeMode
+                  ? 'Code mode: Tab indents four spaces and Enter keeps the indent. Press Shift+Tab to leave the writing area.'
+                  : 'Tab inserts spaces. Press Shift+Tab to leave the writing area.'}
               </span>
 
               {/* The ruling is painted by `.editor-ruling` in index.css, on a
@@ -1235,8 +1302,11 @@ const Editor = forwardRef<
                   onBlur={() => onSave?.()}
                   // A name for the field: the placeholder is painted transparent
                   // and is not one for assistive technology.
-                  aria-label="Your response"
+                  aria-label={codeMode ? 'Your response (code)' : 'Your response'}
                   aria-describedby={tabHintId}
+                  // Code is not prose: no tablet turning `print` into `Print`.
+                  autoCorrect={codeMode ? 'off' : undefined}
+                  autoCapitalize={codeMode ? 'off' : undefined}
                   placeholder={hintText}
                   disabled={disabled}
                   // The focus indicator moves to the scroll region around it
