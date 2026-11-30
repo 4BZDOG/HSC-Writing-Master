@@ -83,6 +83,10 @@ const ROW_LABELS: Record<PremiumFeatureKey, { label: string; note?: string }> = 
     label: 'Class & school reports',
     note: 'Progress reports for a whole class or school, as PDFs',
   },
+  handwritingUpload: {
+    label: 'Handwritten answers',
+    note: 'Photograph or scan your handwritten answer, then have it transcribed and marked',
+  },
   aiContentStudio: {
     label: 'AI Content Studio',
     // The role restriction belongs in the table, not just in the code: the plan

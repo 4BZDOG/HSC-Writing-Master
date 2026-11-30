@@ -28,6 +28,14 @@
  * without a provider.
  */
 
+import {
+  HANDWRITING_FEATURE,
+  HANDWRITING_MAX_FILES,
+  HANDWRITING_MAX_INLINE_CHARS,
+  HANDWRITING_MIME_TYPES,
+  HANDWRITING_MODEL,
+} from './handwriting';
+
 /** The provider and model pairs the app offers. Mirrors AI_MODELS. */
 export const ALLOWED_MODELS: ReadonlyArray<readonly [provider: string, model: string]> = [
   ['gemini', 'gemini-3-flash-preview'],
@@ -57,6 +65,117 @@ export const STUDENT_MAX_OUTPUT_TOKENS = 16_384;
 /** The most thinking the app asks for (marking); a student-sized call is held to it. */
 export const STUDENT_MAX_THINKING_BUDGET = 4_096;
 
+/**
+ * Inline file data (`inlineData` parts, a page photo or a PDF) is the one
+ * request shape that carries bytes rather than text, so it gets its own rules.
+ * It is refused for everything except the handwritten-answer transcription
+ * (`__feature: 'handwritingUpload'`, see api/_lib/handwriting.ts), and even
+ * there only for a student-sized, Gemini-pinned call. Staff are not held to it.
+ */
+interface InlinePart {
+  inlineData: Record<string, unknown>;
+}
+
+const isInlinePart = (part: unknown): part is InlinePart =>
+  !!part && typeof part === 'object' && 'inlineData' in part;
+
+/** The parts of `contents`, in both shapes: `{ parts }` or `[{ parts }, ...]`. */
+const partsOf = (contents: unknown): unknown[] => {
+  if (!contents || typeof contents !== 'object') return [];
+  const groups: unknown[] = Array.isArray(contents) ? contents : [contents];
+  return groups.flatMap((group) => {
+    const parts = group && typeof group === 'object' ? (group as { parts?: unknown }).parts : null;
+    return Array.isArray(parts) ? parts : [];
+  });
+};
+
+const inlinePartsOf = (contents: unknown): InlinePart[] => partsOf(contents).filter(isInlinePart);
+
+/**
+ * A copy of `contents` with each inline part's bytes removed (its mime type is
+ * kept). The text envelope is measured on this, so a page photo is not refused
+ * for the size of its base64 the way a prompt would be.
+ */
+const withoutInlineData = (contents: unknown): unknown => {
+  if (!contents || typeof contents !== 'object') return contents;
+  const strip = (group: unknown): unknown => {
+    if (!group || typeof group !== 'object') return group;
+    const parts = (group as { parts?: unknown }).parts;
+    if (!Array.isArray(parts)) return group;
+    return {
+      ...group,
+      parts: parts.map((part) =>
+        isInlinePart(part) ? { inlineData: { mimeType: part.inlineData?.mimeType ?? null } } : part
+      ),
+    };
+  };
+  return Array.isArray(contents) ? contents.map(strip) : strip(contents);
+};
+
+/**
+ * Refusal for a non-staff request carrying inline data, or null when the data
+ * is acceptable. Called only for non-staff callers.
+ */
+const inlineDataRefusal = (
+  body: GuardRequest & Record<string, unknown>,
+  provider: string,
+  parts: InlinePart[],
+  handwriting: boolean
+): GuardVerdict | null => {
+  if (!handwriting) {
+    return parts.length > 0
+      ? { ok: false, status: 400, error: 'Files can only be sent for a handwritten answer.' }
+      : null;
+  }
+  if (provider !== 'gemini') {
+    return {
+      ok: false,
+      status: 400,
+      error: 'Handwritten answers can only be read by Gemini. Reload the page and try again.',
+    };
+  }
+  if (body.model !== HANDWRITING_MODEL) {
+    return {
+      ok: false,
+      status: 400,
+      error: 'That AI model is not offered for handwritten answers. Reload the page and try again.',
+    };
+  }
+  if (parts.length > HANDWRITING_MAX_FILES) {
+    return {
+      ok: false,
+      status: 400,
+      error: `You can send up to ${HANDWRITING_MAX_FILES} pages at once.`,
+    };
+  }
+  let totalChars = 0;
+  for (const { inlineData } of parts) {
+    const mimeType = inlineData.mimeType;
+    if (
+      typeof mimeType !== 'string' ||
+      !(HANDWRITING_MIME_TYPES as readonly string[]).includes(mimeType)
+    ) {
+      return {
+        ok: false,
+        status: 400,
+        error: 'That file type is not supported. Use a JPEG, PNG, WebP, HEIC or PDF file.',
+      };
+    }
+    if (typeof inlineData.data !== 'string') {
+      return { ok: false, status: 400, error: 'That file could not be read. Try again.' };
+    }
+    totalChars += inlineData.data.length;
+  }
+  if (totalChars > HANDWRITING_MAX_INLINE_CHARS) {
+    return {
+      ok: false,
+      status: 413,
+      error: 'Those pages are too large to send. Try fewer pages or a smaller photo.',
+    };
+  }
+  return null;
+};
+
 export type GuardVerdict =
   | { ok: true; body: Record<string, unknown> }
   | { ok: false; status: number; error: string };
@@ -71,6 +190,7 @@ interface GuardRequest {
     thinkingConfig?: { thinkingBudget?: unknown } & Record<string, unknown>;
   } & Record<string, unknown>;
   __keyOverride?: Record<string, unknown>;
+  __feature?: unknown;
 }
 
 const isAllowedModel = (provider: string, model: unknown): boolean =>
@@ -99,9 +219,13 @@ export const freeTierMarkingModel = (
   return model;
 };
 
-/** The prompt's size: what the provider is sent, measured the same way for every provider. */
+/**
+ * The prompt's size: what the provider is sent, measured the same way for every
+ * provider. Inline file data is left out (see withoutInlineData): its size is
+ * capped on its own terms by the handwriting limits.
+ */
 export const promptChars = (body: GuardRequest): number =>
-  JSON.stringify(body.contents ?? '').length +
+  JSON.stringify(withoutInlineData(body.contents ?? '')).length +
   JSON.stringify(body.config?.systemInstruction ?? '').length;
 
 /**
@@ -144,6 +268,15 @@ export const guardAiRequest = async (
       status: 400,
       error: 'That AI model is not offered by this app. Reload the page and try again.',
     };
+  }
+
+  // Inline data is checked for non-staff callers only. Asked only when there is
+  // some to check, so a plain text call costs no lookup.
+  const inlineParts = inlinePartsOf(body.contents);
+  const handwriting = body.__feature === HANDWRITING_FEATURE;
+  if ((inlineParts.length > 0 || handwriting) && !(await isStaff())) {
+    const refusal = inlineDataRefusal(body, provider, inlineParts, handwriting);
+    if (refusal) return refusal;
   }
 
   const requestedOutput =
