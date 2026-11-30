@@ -985,7 +985,7 @@ const CODE_OPEN = '\uE000';
 const CODE_CLOSE = '\uE001';
 const INLINE_CODE_TOKEN = /\uE000(\d+)\uE001/;
 const INLINE_CODE_CLASS =
-  'rounded px-1 py-px font-mono text-[0.88em] not-italic font-normal bg-surface-inset text-primary border border-secondary';
+  'rounded-lg px-1 py-px font-mono text-[0.88em] not-italic font-normal bg-surface-inset text-primary border border-secondary';
 
 const liftInlineCode = (text: string): { text: string; spans: string[] } => {
   const spans: string[] = [];
@@ -1561,7 +1561,7 @@ const renderCodeBlock = (code: string, lang: string | undefined, key: string): R
       {
         'aria-hidden': true,
         className:
-          'border-b border-secondary px-3 py-1 font-sans text-[0.7rem] font-semibold uppercase tracking-wider text-secondary select-none',
+          't-label font-sans border-b border-secondary px-3 py-1 text-secondary select-none',
       },
       label
     ),
