@@ -191,7 +191,8 @@ import {
 // 2.89.0: 2026 HSC papers: Software Engineering (16) and Enterprise Computing (14) from NESA's online exams; 887 stems open with a sentence-case verb.
 // 2.90.0: 32 code questions for Software Engineering programming dot points, 34 data-stimulus questions for Enterprise Computing; code identifiers in prose marked as inline code.
 // 2.91.0: every code block in Software Engineering and Enterprise Computing names its language (39 fences tagged).
-export const DATA_VERSION = '2.91.0';
+// 2.92.0: Software Engineering and Enterprise Computing stems mark up their lists and code (17 questions); an Ancient History credit line joined to its copyright line.
+export const DATA_VERSION = '2.92.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

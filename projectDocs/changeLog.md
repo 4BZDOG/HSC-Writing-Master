@@ -1,5 +1,26 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-30 (Structured question stems and past-paper scenarios read cleanly)
+
+- **Fixed.** A structured question stem (a list, code or a table after its first line, such as 2026 Software
+  Engineering Q28's inputs and worked examples, or a Business Studies report's "In your report:" bullets) was drawn
+  whole as a heading. Its first line is now the heading and the rest is body text, on the writing card, in the
+  marking report header and on the locked-question notice (`utils/questionStem.ts`). A plain stem of two or three
+  lines stays one heading, so an instruction on its second line is not demoted. 26 shipped stems are structured.
+- **Fixed.** `•`, `–` (followed by a space) and `◊` at the start of a line render as list items with a hanging
+  indent, as `-` and `*` did; `◊` is one level deeper. A minus sign (`–5`) and an em dash stay text.
+- **Fixed.** A past paper's `Stimulus:` after a single line break (32 questions in SE, EC, Biology, Chemistry, Earth
+  and Environmental Science and Economics), and each further `Stimulus:` block, is split from the context, so the text
+  version written for the marker folds under "Read as text" beside the screenshot instead of showing as prose.
+- **Fixed.** "Your answer will be assessed on how well you:" criteria written one per line with `•` (about 2,000
+  past questions in the humanities) ran together as one item; each is now its own ticked item.
+- **Fixed.** A whole-line `[Image: …]`, `[Figure …]` or similar description beside a past paper's screenshot (139
+  scenarios) folds under "Read as text" with the stimulus text. Credit lines stay visible.
+- **Changed (DATA_VERSION 2.92.0).** Software Engineering and Enterprise Computing stems mark up their lists and
+  code without changing NESA's wording (SE 2026 Q28's requirements and examples, EC 2026 Q18 and Q26's lists,
+  pseudocode in two Year 11 SE scenarios, identifiers such as `WasteUnits`). Ancient History 2019 Q8(c)'s
+  "– V&A Images" credit is joined to its copyright line.
+
 ## [Unreleased] - 2026-11-30 (Handwritten answers: photograph the page, check the text, then mark it)
 
 - **Added.** Handwritten answer upload, a Plus feature (`handwritingUpload`). An offer on the empty writing page
