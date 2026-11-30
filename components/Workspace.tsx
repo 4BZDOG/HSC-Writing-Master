@@ -896,7 +896,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         }
       >
         {!isFocusMode && (
-          <div className="xl:col-span-5 xl:col-start-1 xl:row-start-1">
+          <div className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-1">
             <PromptDisplay
               prompt={currentPrompt}
               syllabus={syllabusPlacement}
@@ -1075,7 +1075,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         />
 
         {!isFocusMode && (
-          <div className="xl:col-span-5 xl:col-start-1 xl:row-start-2 self-start">
+          <div className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-2 self-start">
             {isExamMode ? (
               <ExamConditionsPlacard onBackToCoach={() => onWritingModeChange('coach')} />
             ) : (
