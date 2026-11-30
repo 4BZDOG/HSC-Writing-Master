@@ -265,10 +265,10 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                         <img
                           src={previews[index]}
                           alt=""
-                          className="w-12 h-12 rounded object-cover flex-shrink-0"
+                          className="w-12 h-12 rounded-lg object-cover flex-shrink-0"
                         />
                       ) : (
-                        <div className="w-12 h-12 rounded flex items-center justify-center flex-shrink-0 bg-[rgb(var(--color-bg-surface-light))]">
+                        <div className="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 bg-[rgb(var(--color-bg-surface-light))]">
                           <FileText className="w-5 h-5 text-[rgb(var(--color-text-muted))]" />
                         </div>
                       )}
