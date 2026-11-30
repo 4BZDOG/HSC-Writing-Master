@@ -28,7 +28,7 @@ const staff = vi.fn(async () => true);
 
 const refused = (verdict: GuardVerdict, status: number) => {
   expect(verdict).toMatchObject({ ok: false, status });
-  return verdict.ok ? '' : verdict.error;
+  return 'error' in verdict ? verdict.error : '';
 };
 
 describe('a handwritten-answer transcription', () => {
