@@ -4376,7 +4376,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-3-2-n0",
-                    "question": "DESCRIBE the skills of management that Lachlan Ng needs to lead his three shop supervisors, using examples from the scenario.",
+                    "question": "Describe the skills of management that Lachlan Ng needs to lead his three shop supervisors, using examples from the scenario.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Lachlan Ng has been promoted from head baker to operations manager of Harbour Bakehouse, a business with three cafe-bakeries and 32 staff. He has never supervised other managers, and he must now plan rosters, solve supply problems and keep the three shop supervisors motivated and working as a team.",
@@ -4428,7 +4428,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-3-2-n0-n1",
-                    "question": "ANALYSE how the skills of management needed by a general manager differ from those needed by a sales supervisor at Greenfield Irrigation Supplies.",
+                    "question": "Analyse how the skills of management needed by a general manager differ from those needed by a sales supervisor at Greenfield Irrigation Supplies.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Priya Raman owns Greenfield Irrigation Supplies, a store with 25 staff in Dubbo. She is choosing between promoting her current sales supervisor, who is strong with customers, and hiring an external general manager who has run a larger wholesale business. The general manager would be responsible for buying, staffing, finance and long-term planning.",
@@ -4487,7 +4487,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-3-3-n0",
-                    "question": "OUTLINE three skills of management that Sam Adeyemi needs to respond to the changes described in the scenario.",
+                    "question": "Outline three skills of management that Sam Adeyemi needs to respond to the changes described in the scenario.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Sam Adeyemi manages Riverbend Pottery Studio, a small business in Bathurst that sells handmade ceramics online and through two galleries. Online orders have risen, so some orders are now late. Sam must agree a roster that suits staff who want flexible hours, and decide whether to switch to a cheaper clay supplier whose delivery is less reliable.",
@@ -4540,7 +4540,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-3-3-n0-n1",
-                    "question": "DISCUSS how reconciling the conflicting interests of stakeholders should guide the manager of Harbourside Brewing Co. when deciding on extended opening hours.",
+                    "question": "Discuss how reconciling the conflicting interests of stakeholders should guide the manager of Harbourside Brewing Co. when deciding on extended opening hours.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Harbourside Brewing Co. is a 40-seat brewery in Hobart. Its owners want to open on Sunday evenings to increase sales, staff want predictable rosters and fair breaks, and residents in the street want less noise after 9 pm. The manager must make a recommendation on the extended hours.",
@@ -4600,7 +4600,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-3-4-n0",
-                    "question": "DESCRIBE how Coastal Kayak Hire could check whether it is achieving its business goals for this summer.",
+                    "question": "Describe how Coastal Kayak Hire could check whether it is achieving its business goals for this summer.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Coastal Kayak Hire is a two-owner business on the Central Coast that rents kayaks and paddleboards. Its goals for this summer are to increase bookings and to reduce the number of cancelled bookings. The owners record bookings in a spreadsheet and read customer reviews online.",
@@ -4654,7 +4654,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-3-4-n0-n1",
-                    "question": "APPLY the steps of goal setting to Coastal Kayak Hire's aim of reducing cancelled bookings over the summer.",
+                    "question": "Apply the steps of goal setting to Coastal Kayak Hire's aim of reducing cancelled bookings over the summer.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: Coastal Kayak Hire is a two-owner business on the Central Coast that rents kayaks and paddleboards. Its goals for this summer are to increase bookings and to reduce the number of cancelled bookings. The owners record bookings in a spreadsheet and read customer reviews online.",
@@ -4714,7 +4714,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-3-5-n0",
-                    "question": "DESCRIBE how the goals of profit and share price differ from the social and environmental goals of Tallowood Cabinets Ltd.",
+                    "question": "Describe how the goals of profit and share price differ from the social and environmental goals of Tallowood Cabinets Ltd.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Tallowood Cabinets Ltd is a publicly listed kitchen cabinet manufacturer with 40 staff in Newcastle. Its board has set five goals for the next three years: profit, market share, growth, share price, and social and environmental performance.",
@@ -4768,7 +4768,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-3-5-n0-n1",
-                    "question": "EXAMINE how a focus on growth in market share could affect Tallowood Cabinets Ltd's profit, share price and environmental goals.",
+                    "question": "Examine how a focus on growth in market share could affect Tallowood Cabinets Ltd's profit, share price and environmental goals.",
                     "verb": "EXAMINE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Tallowood Cabinets Ltd is a publicly listed kitchen cabinet manufacturer with 40 staff in Newcastle. Its board has set five goals for the next three years: profit, market share, growth, share price, and social and environmental performance.",
@@ -4828,7 +4828,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-3-6-n0",
-                    "question": "EXPLAIN why Mangrove Bicycle Co-op might pursue a mix of profit, social and environmental goals rather than profit alone.",
+                    "question": "Explain why Mangrove Bicycle Co-op might pursue a mix of profit, social and environmental goals rather than profit alone.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Mangrove Bicycle Co-op is a community-owned bicycle repair and sales business in Cairns with 12 volunteers and six paid staff. Its members want the co-op to remain financially viable, to employ local young people and to reduce waste from discarded parts.",
@@ -4882,7 +4882,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-3-6-n0-n1",
-                    "question": "JUSTIFY the mix of profit, social and environmental goals that Mangrove Bicycle Co-op should adopt over the next three years.",
+                    "question": "Justify the mix of profit, social and environmental goals that Mangrove Bicycle Co-op should adopt over the next three years.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Mangrove Bicycle Co-op is a community-owned bicycle repair and sales business in Cairns with 12 volunteers and six paid staff. Its members want the co-op to remain financially viable, to employ local young people and to reduce waste from discarded parts.",
@@ -4941,7 +4941,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-3-7-n0",
-                    "question": "DESCRIBE how mentoring and training can increase staff involvement at Ridgeway Print Works.",
+                    "question": "Describe how mentoring and training can increase staff involvement at Ridgeway Print Works.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Ridgeway Print Works is a 30-staff commercial printer in Ballarat. Its owner wants staff to suggest ways to reduce paper waste and speed up job turnaround, but many press operators have never been asked for their ideas. Some operators are new and have not yet been trained on the newer press.",
@@ -4995,7 +4995,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-3-7-n0-n1",
-                    "question": "APPLY the concept of staff involvement to design a plan that increases innovation in the job turnaround process at Ridgeway Print Works.",
+                    "question": "Apply the concept of staff involvement to design a plan that increases innovation in the job turnaround process at Ridgeway Print Works.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: Ridgeway Print Works is a 30-staff commercial printer in Ballarat. Its owner wants staff to suggest ways to reduce paper waste and speed up job turnaround, but many press operators have never been asked for their ideas. Some operators are new and have not yet been trained on the newer press.",
@@ -5061,7 +5061,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-4-1-n0",
-                    "question": "DESCRIBE two features of the classical approach to management shown at Illawarra Packaging.",
+                    "question": "Describe two features of the classical approach to management shown at Illawarra Packaging.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Illawarra Packaging is a Wollongong factory with 120 production workers. Its managers have introduced time-and-motion studies to set a standard time for each task, and supervisors now pay workers a piece rate. Every machine also has a written procedure that must be followed exactly.",
@@ -5114,7 +5114,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-4-1-n0-n1",
-                    "question": "ANALYSE the assumptions about workers that underpin the classical approach, using the scenario at Illawarra Packaging.",
+                    "question": "Analyse the assumptions about workers that underpin the classical approach, using the scenario at Illawarra Packaging.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Illawarra Packaging is a Wollongong factory with 120 production workers. Its managers have introduced time-and-motion studies to set a standard time for each task, and supervisors now pay workers a piece rate. Every machine also has a written procedure that must be followed exactly.",
@@ -5174,7 +5174,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-4-2-n0",
-                    "question": "OUTLINE how Helen Wardle carries out planning, organising and controlling at Sunridge Dental Clinic over the next six months.",
+                    "question": "Outline how Helen Wardle carries out planning, organising and controlling at Sunridge Dental Clinic over the next six months.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Helen Wardle owns Sunridge Dental Clinic, a six-staff practice in Penrith. Over the next six months she plans to add a second dental chair, reorganise appointment schedules to cut waiting times, and track monthly patient numbers against a target of 15 per cent growth.",
@@ -5228,7 +5228,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-4-2-n0-n1",
-                    "question": "DISCUSS how planning, organising and controlling depend on one another when Helen Wardle runs Sunridge Dental Clinic.",
+                    "question": "Discuss how planning, organising and controlling depend on one another when Helen Wardle runs Sunridge Dental Clinic.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Helen Wardle owns Sunridge Dental Clinic, a six-staff practice in Penrith. Over the next six months she plans to add a second dental chair, reorganise appointment schedules to cut waiting times, and track monthly patient numbers against a target of 15 per cent growth.",
@@ -5288,7 +5288,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-4-3-n0",
-                    "question": "DESCRIBE the levels and lines of authority in the hierarchical organisational structure of Bluestone Freight.",
+                    "question": "Describe the levels and lines of authority in the hierarchical organisational structure of Bluestone Freight.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Bluestone Freight is a Newcastle transport company with 180 staff. It has a managing director, three departmental managers for operations, sales and finance, and team leaders who supervise drivers and warehouse staff.",
@@ -5342,7 +5342,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-4-3-n0-n1",
-                    "question": "ANALYSE the advantages and disadvantages of Bluestone Freight's hierarchical organisational structure as the business grows.",
+                    "question": "Analyse the advantages and disadvantages of Bluestone Freight's hierarchical organisational structure as the business grows.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: Bluestone Freight is a Newcastle transport company with 180 staff and plans to open two depots in regional towns. It has a managing director, three departmental managers for operations, sales and finance, and team leaders who supervise drivers and warehouse staff.",
@@ -7442,7 +7442,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-12-n0",
-                    "question": "CALCULATE the working capital and the equity of Harbour Bakes from the balance sheet figures in the scenario.",
+                    "question": "Calculate the working capital and the equity of Harbour Bakes from the balance sheet figures in the scenario.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Harbour Bakes is a small bakery in Newcastle owned by two partners. Its balance sheet at 30 June shows current assets of $48,000, non-current assets of $210,000, current liabilities of $36,000 and non-current liabilities of $120,000.",
@@ -7496,7 +7496,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-12-n0-n1",
-                    "question": "ANALYSE what the balance sheet of Lantern Coffee reveals about its short-term liquidity and its long-term financial position.",
+                    "question": "Analyse what the balance sheet of Lantern Coffee reveals about its short-term liquidity and its long-term financial position.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Lantern Coffee is a café in Hobart run by its owner and four staff. At 30 June its balance sheet shows current assets of $40,000, non-current assets of $95,000, current liabilities of $52,000 (including a $30,000 bank overdraft) and non-current liabilities of $50,000 (a business loan). The owner is considering a further loan to buy a new coffee roaster.",
@@ -7556,7 +7556,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-13-n0",
-                    "question": "OUTLINE three main functions of human resources management for Redwood Physio.",
+                    "question": "Outline three main functions of human resources management for Redwood Physio.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Redwood Physio is a private physiotherapy practice in Geelong with 14 staff, including physiotherapists, receptionists and a practice manager. The practice has no dedicated human resources staff, so the practice manager currently handles recruitment, rosters, leave and performance reviews.",
@@ -7610,7 +7610,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-13-n0-n1",
-                    "question": "ASSESS how effectively the human resources function contributes to the performance of Coastal Crate Co.",
+                    "question": "Assess how effectively the human resources function contributes to the performance of Coastal Crate Co.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Coastal Crate Co makes surfboard fins at a factory on the Gold Coast and employs 60 staff. Staff turnover has risen this year, and new production workers receive no formal induction. The production manager makes most hiring decisions alone, and the owners have no dedicated human resources staff.",
@@ -7670,7 +7670,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-14-n0",
-                    "question": "OUTLINE the main steps in the recruitment process that Ridgeline Tiles should follow to fill a production supervisor position.",
+                    "question": "Outline the main steps in the recruitment process that Ridgeline Tiles should follow to fill a production supervisor position.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Ridgeline Tiles is a Wollongong business that makes ceramic floor tiles and employs 25 staff. Its owner needs a production supervisor and has never recruited for a management role before. The owner is considering whether to advertise the position widely.",
@@ -7724,7 +7724,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-14-n0-n1",
-                    "question": "JUSTIFY whether Ridgeline Tiles should use internal recruitment or external recruitment to fill the production supervisor position.",
+                    "question": "Justify whether Ridgeline Tiles should use internal recruitment or external recruitment to fill the production supervisor position.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Ridgeline Tiles' long-serving team leader, Dan, knows the production process well and is respected by the workers, but he has no formal supervisory training. The external applicants have management experience from larger factories but do not know the business's products or customers.",
@@ -7784,7 +7784,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-15-n0",
-                    "question": "DESCRIBE two training methods that Pinecrest Auto Repairs could use to prepare its mechanics for a new diagnostic system.",
+                    "question": "Describe two training methods that Pinecrest Auto Repairs could use to prepare its mechanics for a new diagnostic system.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Pinecrest Auto Repairs is a six-person mechanical workshop in Adelaide. It is adopting a new computer diagnostic system that none of its mechanics has used before, and the owner wants staff trained before the system is used on customers' cars.",
@@ -7838,7 +7838,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-15-n0-n1",
-                    "question": "ANALYSE the benefits and costs to Pinecrest Auto Repairs of providing training before the new diagnostic system is introduced.",
+                    "question": "Analyse the benefits and costs to Pinecrest Auto Repairs of providing training before the new diagnostic system is introduced.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Pinecrest's owner estimates that training the six mechanics will take two weeks, during which some paying jobs will be delayed. She is concerned that trained mechanics may leave for better-paid jobs elsewhere, and she believes the new system will reduce the diagnostic time for each car.",
@@ -7898,7 +7898,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-16-n0",
-                    "question": "CLASSIFY the main types of employment contract that Mill Street Bakery could offer its bakers, counter staff and delivery driver.",
+                    "question": "Classify the main types of employment contract that Mill Street Bakery could offer its bakers, counter staff and delivery driver.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Mill Street Bakery in Ballarat employs bakers who start before dawn, counter staff who work set weekday shifts and a delivery driver whose hours change with the season. The owner wants each role to have an employment contract that suits the hours it needs.",
@@ -7952,7 +7952,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-16-n0-n1",
-                    "question": "RECOMMEND the employment contract that Mill Street Bakery should offer its new delivery driver, with reasons.",
+                    "question": "Recommend the employment contract that Mill Street Bakery should offer its new delivery driver, with reasons.",
                     "verb": "RECOMMEND",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Mill Street Bakery needs a delivery driver for early runs from Monday to Friday and some Saturday deliveries. Deliveries rise in the summer tourist season, and the owner wants a stable workforce and fair treatment of the driver under the law.",
@@ -8012,7 +8012,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-17-n0",
-                    "question": "DEFINE voluntary separation and involuntary separation, giving one example of each from Tallowood Garden Centre.",
+                    "question": "Define voluntary separation and involuntary separation, giving one example of each from Tallowood Garden Centre.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Tallowood Garden Centre in Perth employs 18 staff. This year a senior supervisor resigned to move interstate, and the centre dismissed a sales assistant for repeated theft of stock after a formal warning process.",
@@ -8066,7 +8066,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-17-n0-n1",
-                    "question": "DIFFERENTIATE between the obligations Tallowood Garden Centre has when an employee resigns voluntarily and when an employee is made redundant.",
+                    "question": "Differentiate between the obligations Tallowood Garden Centre has when an employee resigns voluntarily and when an employee is made redundant.",
                     "verb": "DIFFERENTIATE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Tallowood Garden Centre plans to close its nursery section and make four employees redundant. Separately, a long-serving employee has given notice that she will resign to care for a parent. The owner wants to meet all of the legal and fair-process obligations in both cases.",
@@ -8126,7 +8126,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-5-18-n0",
-                    "question": "OUTLINE two features of ethical business behaviour that Bellbird Organics could show to its customers.",
+                    "question": "Outline two features of ethical business behaviour that Bellbird Organics could show to its customers.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Bellbird Organics is a small Blue Mountains business that sells organic fertiliser to garden retailers and home gardeners. The owners have learned that a competitor has been labelling its fertiliser as organic without the required certification.",
@@ -8180,7 +8180,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-5-18-n0-n1",
-                    "question": "EXAMINE the ethical issues Bellbird Organics faces in deciding whether to report a competitor's misleading organic labelling.",
+                    "question": "Examine the ethical issues Bellbird Organics faces in deciding whether to report a competitor's misleading organic labelling.",
                     "verb": "EXAMINE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The owners of Bellbird Organics have evidence that a competitor's fertiliser is labelled as organic without certification. Reporting the competitor could win customers, but it could also cost Bellbird a relationship with retailers that stock both companies, and a complaint may not succeed.",
@@ -8246,7 +8246,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-6-1-n0",
-                    "question": "DESCRIBE two ways that Dune Hill Pottery could respond to the external influences affecting its sales.",
+                    "question": "Describe two ways that Dune Hill Pottery could respond to the external influences affecting its sales.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Dune Hill Pottery is a studio in Byron Bay that sells handmade ceramics through its shop and online. Rising shipping costs and a new competitor selling cheaper imported ceramics have reduced its sales this year, and the studio's two potters have limited capital to invest.",
@@ -8300,7 +8300,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-6-1-n0-n1",
-                    "question": "DISCUSS whether Dune Hill Pottery should respond to these external influences by changing its internal operations or its marketing.",
+                    "question": "Discuss whether Dune Hill Pottery should respond to these external influences by changing its internal operations or its marketing.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Dune Hill Pottery has limited capital and only two potters, so a large investment in new equipment would be difficult. Its marketing relies on the shop and a small online following, and the owners are considering a new production system, a wider online range or a stronger marketing campaign.",
@@ -8360,7 +8360,7 @@
                 "prompts": [
                   {
                     "id": "prompt-bs-11-2-6-2-n0",
-                    "question": "EXPLAIN how Crestview Dental Clinic could go about managing change effectively when introducing its new booking system.",
+                    "question": "Explain how Crestview Dental Clinic could go about managing change effectively when introducing its new booking system.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Crestview Dental Clinic in Canberra has eight staff, including dentists, dental assistants and two receptionists. Next month it will replace its paper appointment book with an electronic booking and records system, and some receptionists are worried about losing familiar routines.",
@@ -8414,7 +8414,7 @@
                   },
                   {
                     "id": "prompt-bs-11-2-6-2-n0-n1",
-                    "question": "CONSTRUCT a change management plan that Crestview Dental Clinic could use to introduce its new booking system with minimal disruption to patients.",
+                    "question": "Construct a change management plan that Crestview Dental Clinic could use to introduce its new booking system with minimal disruption to patients.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Crestview Dental Clinic has eight staff and a busy appointment book. The receptionists are worried about the change, and the dentists are concerned that the new system might delay appointments in the first weeks.",

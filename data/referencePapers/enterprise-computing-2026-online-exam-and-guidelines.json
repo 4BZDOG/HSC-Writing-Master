@@ -1,0 +1,488 @@
+{
+  "year": 2026,
+  "course": "Enterprise Computing",
+  "papers": [
+    "2026-hsc-enterprise-computing.pdf",
+    "2026-hsc-enterprise-computing-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–12",
+      "reason": "Section I multiple-choice (Q12 is a matching table)"
+    },
+    {
+      "number": "13",
+      "reason": "Select-all tick-box interaction (six true/false checkboxes), not a written response"
+    },
+    {
+      "number": "14",
+      "reason": "Matching interaction (implementation method to situation)"
+    },
+    {
+      "number": "15",
+      "reason": "Matching interaction (expert system application to output)"
+    },
+    {
+      "number": "21(b)",
+      "reason": "Completing a relational schema diagram (attributes, keys and relationship types placed in boxes)"
+    },
+    {
+      "number": "22",
+      "reason": "Flowchart construction (drawing)"
+    },
+    {
+      "number": "24",
+      "reason": "Spreadsheet interaction: formulas in cells D11, F11 and F2 to F9, and a filter"
+    },
+    {
+      "number": "25",
+      "reason": "Data flow diagram construction (drawing)"
+    }
+  ],
+  "edits": [],
+  "images": {
+    "18": {
+      "file": "ec-2026-18-tables.png",
+      "alt": "The Employee table (EmpID, FirstName, LastName, PhoneNum; six rows) and the HR table (HrID, EmpID, Department, Salary; six rows)."
+    },
+    "21(a)": {
+      "file": "ec-2026-21-spreadsheet.png",
+      "alt": "Sample spreadsheet with seven columns (Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits) and four item rows, with the Salad row’s WasteUnits cell blank."
+    },
+    "21(c)": {
+      "file": "ec-2026-21-spreadsheet.png",
+      "alt": "Sample spreadsheet with seven columns (Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits) and four item rows, with the Salad row’s WasteUnits cell blank."
+    },
+    "26": {
+      "file": "ec-2026-26-slides.png",
+      "alt": "The five slides of the tournament visualisation slideshow in a grid: a country-ranks line graph; team statistics bar chart and live-prediction scoreboard; a player heat map and a passes-against-points scatter plot; a fan word cloud and fan sentiment donut chart; and a radar chart with a labelled player diagram."
+    }
+  },
+  "questions": [
+    {
+      "number": "16(a)",
+      "marks": 2,
+      "wordGuide": 40,
+      "stem": "How could using an autofill feature affect the privacy of patients’ data when checking in for an appointment?",
+      "stimulus": "A health clinic has implemented a system that analyses and records a patient’s health data on their arrival at the clinic.",
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Demonstrates an understanding of how using an autofill feature could affect the privacy of patients’ data when checking in for an appointment"
+        },
+        {
+          "marks": "1",
+          "text": "Demonstrates some understanding of the autofill feature"
+        }
+      ],
+      "sampleAnswer": "The autofill can inadvertently expose patient information. This feature can risk patient privacy as personal details, for example name, phone, email, address may be stored and displayed on shared or public devices.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(b)",
+      "marks": 3,
+      "wordGuide": 40,
+      "stem": "Describe an ethical issue that could arise from implementing this system.",
+      "stimulus": "A health clinic has implemented a system that analyses and records a patient’s health data on their arrival at the clinic.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes an ethical issue that could arise from implementing this system"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines an ethical issue that could arise from implementing this system"
+        },
+        {
+          "marks": "1",
+          "text": "Identifies an issue from implementing this system"
+        }
+      ],
+      "sampleAnswer": "If the system records inaccurate data, decisions can be made based upon incorrect information. This could lead to a misleading diagnosis and receiving the wrong treatment. As a result, the patient’s health may be at risk.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17",
+      "marks": 3,
+      "wordGuide": 80,
+      "stem": "Explain the benefits of data warehousing on the analysis and visualisation of data in this system.",
+      "stimulus": "A business hosts an annual multi-day event. Attendees register and book specific days, activities and sessions that they will attend. The business utilises an analytics system to analyse the collated data, to inform the organisation and management of future events.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the benefits of data warehousing on the analysis and visualisation of data in this system"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the benefits of data warehousing on the analysis and visualisation of data in this system"
+        },
+        {
+          "marks": "1",
+          "text": "Identifies a benefit of data warehousing"
+        }
+      ],
+      "sampleAnswer": "Data warehousing supports the new analytics and visualisation system by storing all event data, such as attendee registrations and session bookings, in a central database over multiple years. This allows the system to access large amounts of historical data to identify and display trends.\n\nThe data visualisation created by analysed data will help inform decision making in future events, including popular activities or session timing. The business can then use these insights, charts and graphs to better plan and manage future events.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18",
+      "marks": 3,
+      "wordGuide": null,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Write a SQL query to return employees in the IT department whose salaries are greater than $50 000, displaying:\nemployee’s first name and last name\nthe department they work in\nthe salary they earn.",
+      "stimulus": "A company plans to review employee salaries. Employees’ personal data is stored in the Employee table. Employees’ salaries and their departments are stored in the HR table.\nStimulus: Employee table, columns EmpID, FirstName, LastName, PhoneNum. Rows: 101, John, Smith, 423796782; 102, Priya, Patel, 425856683; 103, David, Woo, 426654562; 104, Sara, Wilson, 425829356; 105, Mohammad, Ebrahim, 422129354; 106, Kim, Jaques, 422829354.\nStimulus: HR table, columns HrID, EmpID, Department, Salary. Rows: 001, 105, IT, 72000; 002, 101, HR, 45000; 003, 104, IT, 51000; 004, 102, IT, 48000; 005, 103, HR, 85000; 006, 106, IT, 50000.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Provides a correct SQL query"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a SQL query that addresses most of the requirements"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of the problem or SQL"
+        }
+      ],
+      "sampleAnswer": "SELECT      FirstName, LastName, Department, Salary\nFROM        Employee, HR\nWHERE       Employee.EmpID = HR.EmpID\nAND         HR.Department = ‘IT’\nAND         HR.Salary > 50000",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(a)",
+      "marks": 2,
+      "wordGuide": 30,
+      "stem": "Outline how the sensors are used to collect data in this system.",
+      "stimulus": "A farming enterprise implements a smart agriculture system that uses Internet of Things (IoT) sensors to collect data related to environmental factors and crop health in real time. The results are presented in interactive dashboards and artificial intelligence is used to improve decision-making.",
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines how sensors are used to collect data in this system"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of data collection"
+        }
+      ],
+      "sampleAnswer": "The sensors in the smart agriculture system collect data by detecting and making changes in the physical environment such as soil moisture, light and temperature.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(b)",
+      "marks": 3,
+      "wordGuide": 60,
+      "stem": "Explain how artificial intelligence within this system can be used to assist the enterprise in making decisions over time.",
+      "stimulus": "A farming enterprise implements a smart agriculture system that uses Internet of Things (IoT) sensors to collect data related to environmental factors and crop health in real time. The results are presented in interactive dashboards and artificial intelligence is used to improve decision-making.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how artificial intelligence within this system can be used to assist the enterprise in making decisions over time"
+        },
+        {
+          "marks": "2",
+          "text": "Describes how artificial intelligence within this system can be used to assist the enterprise"
+        },
+        {
+          "marks": "1",
+          "text": "Outlines artificial intelligence data analysis features"
+        }
+      ],
+      "sampleAnswer": "Artificial intelligence analyses data from IoT sensors to recognise patterns in collected data. Using this information, the system applies rule-based reasoning to make automated decisions about outputs and schedules. Over time, AI refines these processes by comparing outcomes and adjusting recommendations, improving efficiency and production through more precise management of resources and operations within the Smart Agricultural System.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19(c)",
+      "marks": 4,
+      "wordGuide": 100,
+      "stem": "Explain how using IoT sensors and artificial intelligence impact the user interface and user experience in this system.",
+      "stimulus": "A farming enterprise implements a smart agriculture system that uses Internet of Things (IoT) sensors to collect data related to environmental factors and crop health in real time. The results are presented in interactive dashboards and artificial intelligence is used to improve decision-making.",
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Explains the impact of IoT and artificial intelligence on the UI and UX of this system"
+        },
+        {
+          "marks": "3",
+          "text": "Describes the impact of IoT and artificial intelligence on the UI and/or UX of this system"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how IoT and/or artificial intelligence impact the UI and/or UX of a system"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "IoT sensors collect live data on soil moisture, temperature and crop health. This impacts the interface because the system must present large amounts of sensor data through visualisations, graphs and alerts.\n\nAI, intelligent agents and predictive analytics improve the user experience by interpreting this data and recommending actions, such as when to water or investigate crop health. This reduces user workload and supports more efficient work practices and decision making. A consideration though is that the interface must be simple, accessible and reliable because poor data layout or inaccuracies would make the system hard to use and reduce user trust.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(a)",
+      "marks": 3,
+      "wordGuide": 40,
+      "stem": "Explain how prototyping can be used to inform the development of this app.",
+      "stimulus": "A grocery store is developing a new mobile app to allow customers to shop online, which includes a smart-cart feature. This feature will suggest additional products for purchasing. The cost will be automatically updated when the suggested product is added. The customers can edit or remove products from their selected products list at any time. The store manager will only approve the new mobile app when it is ready for use.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how prototyping can be used to inform the development of this app"
+        },
+        {
+          "marks": "2",
+          "text": "Describes how prototyping can be used to inform the development of this app"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Prototyping informs the development by allowing designs and features such as the smart cart to be tested. It helps gather feedback from users on their experiences with the app, identify problems early and make improvements to the grocery store app.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(b)",
+      "marks": 3,
+      "wordGuide": 80,
+      "stem": "Compare the suitability of the agile development approach to the outsourcing development approach for creating the smart-cart feature.",
+      "stimulus": "A grocery store is developing a new mobile app to allow customers to shop online, which includes a smart-cart feature. This feature will suggest additional products for purchasing. The cost will be automatically updated when the suggested product is added. The customers can edit or remove products from their selected products list at any time. The store manager will only approve the new mobile app when it is ready for use.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Compares the suitability of the agile development approach to the outsourcing development approach for creating the smart-cart feature"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the agile development approach and the outsourcing development approach for creating the smart-cart feature"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of development approach(es)"
+        }
+      ],
+      "sampleAnswer": "The agile approach is iterative and allows for changes based on feedback, whereas outsourcing involves employing an external party to create the feature. Agile aligns perfectly with the scenario as the feature will need to be improved based on real customer feedback. Agile allows the grocery store to launch a basic version of the smart-cart quickly and then refine its smart-cart suggestions feature based on customer feedback, whereas outsourcing will require contracting external parties for updates and feature changes resulting in a service charge.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20(c)",
+      "marks": 3,
+      "wordGuide": 80,
+      "stem": "Describe why acceptance testing is important before launching the grocery store app.",
+      "stimulus": "A grocery store is developing a new mobile app to allow customers to shop online, which includes a smart-cart feature. This feature will suggest additional products for purchasing. The cost will be automatically updated when the suggested product is added. The customers can edit or remove products from their selected products list at any time. The store manager will only approve the new mobile app when it is ready for use.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes why acceptance testing is important before launching the grocery store app"
+        },
+        {
+          "marks": "2",
+          "text": "Demonstrates some understanding of why acceptance testing is important before launching the grocery store app"
+        },
+        {
+          "marks": "1",
+          "text": "Provides reasons for acceptance testing ; Provides a feature of acceptance testing"
+        }
+      ],
+      "sampleAnswer": "Acceptance testing verifies that the system meets the agreed business needs. The store manager approves the launch if the system works as expected, and it is easy for customers to shop online while seeing suggestions/products. This helps to eliminate customer frustration and potential financial loss.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(a)",
+      "marks": 2,
+      "wordGuide": 60,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "A cell in WasteUnits is empty/blank.\nDescribe an error that could occur due to this missing value.",
+      "stimulus": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the “WasteUnits” field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Describes an error that could occur due to the missing value"
+        },
+        {
+          "marks": "1",
+          "text": "Identifies an error that could occur due to the missing value"
+        }
+      ],
+      "sampleAnswer": "An error in the analysis of waste could occur due to the cell being empty/blank. When a cell is empty/blank, there may be no such data available, data entry has not yet occurred, or a zero value has been inadvertently left blank. Other formulae which depend on a non-empty numerical value for this column may also produce unexpected errors.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21(c)",
+      "marks": 3,
+      "wordGuide": 75,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain the benefits of storing the data in a relational database rather than a spreadsheet.",
+      "stimulus": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the “WasteUnits” field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the benefits of storing the data in a relational database rather than a spreadsheet"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the benefits of storing the data in a relational database rather than a spreadsheet"
+        },
+        {
+          "marks": "1",
+          "text": "Provides a feature of storing data in a database or spreadsheet"
+        }
+      ],
+      "sampleAnswer": "Converting the spreadsheet into a relational database reduces data duplication, because item details and supplier names are stored once instead of repeated on every row. It improves data integrity, since primary keys and foreign keys ensure consistent item names, prices, and suppliers across all records. Finally, it enables more efficient querying and reporting, allowing the canteen to generate accurate summaries of sales, waste, and supplier activity without errors caused by inconsistent or repeated data.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "23",
+      "marks": 3,
+      "wordGuide": 95,
+      "stem": "Explain how computational thinking, particularly decomposition, helps to develop this new system.",
+      "stimulus": "A robotics company is developing a system that uses autonomous robots to improve inventory management in a warehouse.\nThese robots will navigate and locate stock within the warehouse, and seek the most efficient path whilst moving stock to designated locations for inventory management.",
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how computational thinking, particularly decomposition, helps to develop this new system"
+        },
+        {
+          "marks": "2",
+          "text": "Describes how computational thinking, particularly decomposition, helps to develop this new system"
+        },
+        {
+          "marks": "1",
+          "text": "Identifies a feature of computational thinking"
+        }
+      ],
+      "sampleAnswer": "Decomposition is a component of computational thinking that break down complex patterns into smaller manageable parts. In this complex warehouse system, engineers can separate the system into modules such as robot navigation, item detection, inventory tracking, and pathfinding. Each part can then be designed, coded, and tested individually before being linked together through identified trends and patterns.\n\nBy using decomposition, developers can focus on solving one problem at a time, which makes debugging and teamwork easier. It also means that updates or improvements can be made to one component without affecting the rest of the system.",
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "needsStimulus": false,
+      "kind": "text",
+      "assessedOn": [],
+      "answersCouldInclude": []
+    },
+    {
+      "number": "26",
+      "marks": 8,
+      "wordGuide": 300,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Assess the effectiveness of the tournament’s visualisation system in producing insights for viewers.\nIn your answer, consider:\nData integrity\nUser experience\nSocial and ethical issues.\nSupport your answer with reference to the slides.",
+      "stimulus": "The slideshow outlines the key features of a sporting tournament visualisation system. Visualisations are broadcast to viewers in real-time.\nStimulus: Slide 1, Sport tournament visualisation system. The tournament’s data team are developing a single interactive data dashboard for the general public and broadcast partners. It delivers real-time and engaging data visualisations. Line graph titled Country ranks, with a legend for USA (dotted green), Australia (solid blue), Spain (dashed grey) and New Zealand (solid red); no axis labels or values.\nStimulus: Slide 2, Team statistics. Team statistics are built from historical, live and predicted data. Left: bar chart titled Chance of being champions, with unlabelled bars for USA (longest), Australia, Spain and New Zealand (shortest). Right: panel titled Live prediction of winner during match, showing the score 2 — 1 above a bar split into Australia, a DRAW section and Spain, with DRAW labelled below the bar and 50 mins shown.\nStimulus: Slide 3, Individual statistics. Player data is collected by wearable trackers, camera and human observations. Left: heat map of player activity on a football pitch, with red and yellow areas mainly towards the right of the pitch, no labels and no scale. Right: scatter plot with Points/goals on the horizontal axis and Passes on the vertical axis; most points are blue and rise together, and a group of red points sits towards the upper right.\nStimulus: Slide 4, Live fan engagement. Dynamic visualisations aggregate data from the official app and other social media sources. Left: word cloud of football terms in mixed sizes and colours, including GOAL, football, Penalty, referee, OFFSIDE, RED CARD, free kick, corner, sub, striker, manager and futebol. Right: donut chart titled Fan sentiment with five segments labelled Very positive, Positive, Neutral, Negative and Very negative; no values.\nStimulus: Slide 5, Data control. The tournament’s organisers own all data and are the only collection source. All graphs and charts are copyrighted by the owners. Left: radar chart with axes Tackles, Passes, Carries, Goals, Touches and Shots, comparing Henry (blue) and Saha (red); no scale values. Right: team diagram on a pitch with players labelled Lee, Aydem, Silva, Pollan, Henry, Xu, Barakat, Sharma, Hassan, Saha and Anh.",
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Assesses the effectiveness of the visualisation system in producing insights for viewers, considering data integrity, user experience and social and ethical issues, with reference to the scenario"
+        },
+        {
+          "marks": "6–7",
+          "text": "Explains the effectiveness of the visualisation system in producing insights for viewers, considering data integrity, user experience and social and ethical issues, with reference to the scenario"
+        },
+        {
+          "marks": "4–5",
+          "text": "Describes the effectiveness of the visualisation system in producing insights for viewers, considering data integrity, user experience and social and ethical issues, with reference to the scenario"
+        },
+        {
+          "marks": "2–3",
+          "text": "Shows an understanding of feature(s) within the data visualisation system"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Data integrity:",
+        "Ownership",
+        "Storage.",
+        "Risk",
+        "Validation",
+        "Source",
+        "single source.",
+        "Bias in data collection, storage and analysis:",
+        "Accuracy",
+        "sensors/trackers, cameras, networks.",
+        "Audience",
+        "social media",
+        "unverified sources",
+        "language/cultural",
+        "checks of what is in word cloud.",
+        "Human observation collection",
+        "unconscious bias",
+        "missed data entry.",
+        "Patterns, graphs and charts:",
+        "Highlight trends",
+        "Outliers",
+        "Prediction",
+        "Types of charts/graphs for data",
+        "correct/best use",
+        "incorrect/bad use.",
+        "Social and ethical issues:",
+        "Copyright – tournament collects, processes and displays data",
+        "needing permission",
+        "broadcasts copyright.",
+        "Consent to social media being used in data validation",
+        "Bias in social media data collected eg language/nation, amount collected at a time",
+        "Players control of data eg privacy, reputation."
+      ],
+      "section": "II",
+      "sectionHeading": "Section II (68 marks). Questions 13–26.",
+      "assessedOn": []
+    }
+  ]
+}

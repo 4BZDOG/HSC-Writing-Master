@@ -8,6 +8,7 @@ import {
   renderBriefingText,
   renderEditorHighlights,
   renderFormattedText,
+  codeBlockLabel,
   type FormattedTextOptions,
   textContainsKeyword,
 } from '../../utils/renderUtils';
@@ -509,5 +510,60 @@ describe('renderFormattedText — fenced code', () => {
     const { container } = render(<>{renderFormattedText('```\nnot closed')}</>);
     expect(container.querySelector('pre')).toBeNull();
     expect(container.textContent).toContain('not closed');
+  });
+});
+
+/**
+ * Software Engineering puts code in front of students to trace, fix or extend. The code must read as code: upright
+ * monospace in a labelled panel, never the italic serif of the scenario around it, and never touched by the keyword,
+ * verb or maths passes. Inline `code` in prose gets the same protection.
+ */
+describe('renderFormattedText — code questions', () => {
+  const draw = (text: string, keywords?: string[]) =>
+    render(<div>{renderFormattedText(text, keywords, 'ANALYSE')}</div>).container;
+
+  it('labels a block from its fence, or from its shape when the fence names nothing', () => {
+    const c = draw(
+      '```python\nx = 1\n```\n\n```\nBEGIN\n  Display "Hi"\nEND\n```\n\n```\nSELECT name FROM Student;\n```'
+    );
+    const labels = [...c.querySelectorAll('[data-code-block]')].map((b) =>
+      b.getAttribute('aria-label')
+    );
+    expect(labels).toEqual(['Python code', 'Pseudocode code', 'SQL code']);
+    expect(codeBlockLabel('=SUM(A1:A3)')).toBe('Code');
+  });
+
+  it('sets the block upright and keyboard-scrollable, apart from the italic prose', () => {
+    const c = draw('Hypothetical: A shop totals its sales.\n```python\ntotal = 0\n```');
+    const block = c.querySelector('[data-code-block]')!;
+    expect(block.className).toContain('not-italic');
+    expect(block.className).toContain('border');
+    expect(block.querySelector('pre')?.getAttribute('tabindex')).toBe('0');
+    expect(block.querySelector('pre code')?.textContent).toBe('total = 0');
+  });
+
+  it('keeps keyword and verb highlighting out of the code', () => {
+    const c = draw('Analyse the loop below.\n```\nfor item in loop_list:\n    analyse(item)\n```', [
+      'loop',
+    ]);
+    const block = c.querySelector('[data-code-block]')!;
+    // Nothing inside the pre but its one <code>: no highlight spans, no verb button.
+    expect([...block.querySelectorAll('pre *')].map((n) => n.tagName)).toEqual(['CODE']);
+    expect(block.querySelector('pre')?.textContent).toBe(
+      'for item in loop_list:\n    analyse(item)'
+    );
+  });
+
+  it('draws inline code as code, so an underscore is not a subscript', () => {
+    const c = draw('The variable `pw_check` holds the input and `x^2` is not maths.');
+    const codes = [...c.querySelectorAll('code')].map((n) => n.textContent);
+    expect(codes).toEqual(['pw_check', 'x^2']);
+    expect(c.querySelector('sub, sup')).toBeNull();
+  });
+
+  it('draws inline code inside a table cell', () => {
+    const c = draw('| Field | Type |\n| --- | --- |\n| `student_id` | Integer |');
+    expect(c.querySelector('td code')?.textContent).toBe('student_id');
+    expect(c.querySelector('sub')).toBeNull();
   });
 });

@@ -114,7 +114,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-1-1-n0",
-                    "question": "OUTLINE how the student could use these observations to propose a question and hypotheses for a scientific investigation.",
+                    "question": "Outline how the student could use these observations to propose a question and hypotheses for a scientific investigation.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student notices that a strip of magnesium ribbon reacts with dilute hydrochloric acid much more vigorously on a warm afternoon than on a cold morning. The student also finds a secondary source that reports reaction data for magnesium and acid at several temperatures.",
@@ -170,7 +170,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-1-1-n0-n1",
-                    "question": "APPLY your knowledge of particle collisions to these observations to propose a testable question and hypotheses about a different factor, and explain how primary and secondary data could be used to test them.",
+                    "question": "Apply your knowledge of particle collisions to these observations to propose a testable question and hypotheses about a different factor, and explain how primary and secondary data could be used to test them.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 class observes that a whole effervescent tablet fizzes more slowly in cold water than in warm water. The class has collected primary data by timing the reaction at two temperatures, and has found a secondary source that reports the reaction of crushed tablets in the same water.",
@@ -233,7 +233,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-1-2-n0",
-                    "question": "DESCRIBE two features of the student's question that make it testable in a scientific investigation.",
+                    "question": "Describe two features of the student's question that make it testable in a scientific investigation.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student asks the question, 'Does magnesium react faster than zinc with hydrochloric acid?' and proposes the hypothesis, 'Magnesium reacts faster because it is heavier than zinc, so its atoms collide with the acid more often.'",
@@ -287,7 +287,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-1-2-n0-n1",
-                    "question": "ASSESS whether the reasoning in the student's hypothesis is supported by scientific knowledge of reactivity, and write a revised hypothesis that is supported by that knowledge.",
+                    "question": "Assess whether the reasoning in the student's hypothesis is supported by scientific knowledge of reactivity, and write a revised hypothesis that is supported by that knowledge.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 student asks, 'Does magnesium react faster than zinc with hydrochloric acid?' The student's hypothesis is: 'Magnesium reacts faster because it is heavier than zinc, so its atoms collide with the acid more often.' The student has a textbook table of the first ionisation energy of each metal, and magnesium has the lower value.",
@@ -349,7 +349,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-1-3-n0",
-                    "question": "EXPLAIN how the new evidence should change the student's hypothesis and the question for the next investigation.",
+                    "question": "Explain how the new evidence should change the student's hypothesis and the question for the next investigation.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student hypothesised that increasing the concentration of hydrochloric acid would increase the rate of its reaction with magnesium. In the trials, the rate increased as expected, but the reaction mixture also became noticeably warmer in the faster trials, and the student did not measure the temperature.",
@@ -403,7 +403,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-1-3-n0-n1",
-                    "question": "JUSTIFY the changes the student should make to the original question and hypothesis, using this new evidence.",
+                    "question": "Justify the changes the student should make to the original question and hypothesis, using this new evidence.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student tested the question, 'Does the surface area of magnesium affect the rate of its reaction with hydrochloric acid?' and proposed that powdered magnesium would react faster than ribbon because it has more surface area for collisions. The powder reacted much faster, but both samples, with the same mass of magnesium and excess acid in each trial, produced the same total volume of hydrogen gas at the end of the reaction.",
@@ -471,7 +471,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-2-1-n0",
-                    "question": "EXPLAIN why water temperature is the independent variable, why time is the dependent variable, and why the volume of water and the tablet size must be kept as controlled variables in this investigation.",
+                    "question": "Explain why water temperature is the independent variable, why time is the dependent variable, and why the volume of water and the tablet size must be kept as controlled variables in this investigation.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student investigates how the temperature of water affects the time taken for an effervescent tablet to dissolve. The student changes only the water temperature between trials, records the time each tablet takes to dissolve, and uses the same volume of water and the same tablet each time.",
@@ -526,7 +526,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-2-1-n0-n1",
-                    "question": "JUSTIFY the student's use of the same acid volume, the same mass of each metal and repeated trials as experimental controls in this valid scientific investigation.",
+                    "question": "Justify the student's use of the same acid volume, the same mass of each metal and repeated trials as experimental controls in this valid scientific investigation.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student investigates whether the type of metal affects the rate at which hydrogen gas bubbles are produced when metals react with dilute hydrochloric acid. The student uses the same volume and concentration of acid for each metal, the same mass of each metal, and repeats each trial three times while recording the volume of gas every 30 seconds.",
@@ -587,7 +587,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-2-2-n0",
-                    "question": "DESCRIBE two steps the student could take to make the primary data collected in this investigation reliable.",
+                    "question": "Describe two steps the student could take to make the primary data collected in this investigation reliable.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student measures the volume of hydrogen gas produced when magnesium reacts with dilute hydrochloric acid. The student uses a gas syringe and a stopwatch, and records the volume every 30 seconds in a table.",
@@ -642,7 +642,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-2-2-n0-n1",
-                    "question": "DISCUSS how the student's use of repeated trials, the same length of ribbon and the same stopwatch makes the primary data reliable, and identify one reason the data may still be unreliable.",
+                    "question": "Discuss how the student's use of repeated trials, the same length of ribbon and the same stopwatch makes the primary data reliable, and identify one reason the data may still be unreliable.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A different Year 11 student times how long a piece of magnesium ribbon takes to disappear in dilute hydrochloric acid. The student repeats the test three times using the same stopwatch and the same length of ribbon, and records the time when the ribbon can no longer be seen.",
@@ -703,7 +703,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-2-3-n0",
-                    "question": "OUTLINE two features of a secondary source that help a student judge the reliability of its data when planning an investigation.",
+                    "question": "Outline two features of a secondary source that help a student judge the reliability of its data when planning an investigation.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student is planning an investigation into the reactivity of metals and looks for secondary data in a range of sources before choosing the method.",
@@ -759,7 +759,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-2-3-n0-n1",
-                    "question": "JUSTIFY which of the two secondary sources the student should use when planning the investigation, referring to the reliability of each source.",
+                    "question": "Justify which of the two secondary sources the student should use when planning the investigation, referring to the reliability of each source.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student planning an investigation into the reactivity of metals finds two secondary sources. Source A is a school textbook written by a chemistry author, with a references list, that gives a reactivity order for several metals and describes the reactions. Source B is an unsigned web page with no date and no references, and its reactivity order differs from the textbook's order.",
@@ -821,7 +821,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-2-4-n0",
-                    "question": "DESCRIBE one potential hazard in this investigation and its associated risk to the student, as part of a risk assessment.",
+                    "question": "Describe one potential hazard in this investigation and its associated risk to the student, as part of a risk assessment.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 class plans to heat a small amount of ethanol in a spirit burner to warm a tin of water, and to record the temperature change of the water. The class will work at benches close to other students.",
@@ -876,7 +876,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-2-4-n0-n1",
-                    "question": "ASSESS the likelihood and severity of the risk from each potential hazard in this investigation, and recommend a control measure for the most serious associated risk.",
+                    "question": "Assess the likelihood and severity of the risk from each potential hazard in this investigation, and recommend a control measure for the most serious associated risk.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 student plans to react magnesium ribbon with dilute hydrochloric acid in a test tube, to collect the hydrogen gas and test it with a lit splint. The student will hold the test tube at the bench, pour the acid from a bottle, and bring the splint close to the tube opening.",
@@ -937,7 +937,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-2-5-n0",
-                    "question": "OUTLINE two items of equipment the student should select to measure the volume of hydrogen gas produced, and state why each is appropriate.",
+                    "question": "Outline two items of equipment the student should select to measure the volume of hydrogen gas produced, and state why each is appropriate.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student plans a scientific investigation into how the concentration of hydrochloric acid affects the rate at which magnesium reacts with it. The student needs to measure the volume of hydrogen gas produced at regular time intervals.",
@@ -993,7 +993,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-2-5-n0-n1",
-                    "question": "RECOMMEND the materials and technologies the student should select to compare the rates of two concentrations of hydrochloric acid, with reasons for each choice.",
+                    "question": "Recommend the materials and technologies the student should select to compare the rates of two concentrations of hydrochloric acid, with reasons for each choice.",
                     "verb": "RECOMMEND",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 student plans a scientific investigation to compare two concentrations of hydrochloric acid, one twice as concentrated as the other, reacting with equal masses of magnesium ribbon. The school laboratory has measuring cylinders, a gas syringe, a stopwatch and a data logger with a gas pressure sensor.",
@@ -1055,7 +1055,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-2-6-n0",
-                    "question": "DESCRIBE one ethical issue raised by the development of this pesticide and the people or organisms it affects.",
+                    "question": "Describe one ethical issue raised by the development of this pesticide and the people or organisms it affects.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A chemical company develops a new pesticide that kills crop-damaging insects effectively. Its test results show the pesticide also harms bees and aquatic organisms in nearby waterways, and the company has not yet decided how much of this data to publish.",
@@ -1109,7 +1109,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-2-6-n0-n1",
-                    "question": "DISCUSS the ethical issues raised when the company decides how much of its test data to publish, and how this affects farmers, regulators and the public.",
+                    "question": "Discuss the ethical issues raised when the company decides how much of its test data to publish, and how this affects farmers, regulators and the public.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The company's published report on the pesticide includes only the short-term results for bees, which show no major effect. Its unpublished data show that bee colonies near treated fields declined over two seasons, and the company is deciding whether to publish these results before seeking approval for wider use.",
@@ -3368,7 +3368,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-6-2-n0-n1",
-                    "question": "APPLY the collision model to explain why the powdered marble produces carbon dioxide faster than the lumps, then use the same reasoning to predict the effect of also heating the acid.",
+                    "question": "Apply the collision model to explain why the powdered marble produces carbon dioxide faster than the lumps, then use the same reasoning to predict the effect of also heating the acid.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student adds the same mass of marble (calcium carbonate) to two separate flasks of dilute hydrochloric acid at room temperature. In Flask A the marble is one large lump, and in Flask B it is ground into a fine powder. Carbon dioxide gas is produced in both flasks, but it is produced faster in Flask B.",
@@ -3430,7 +3430,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-6-3-n0",
-                    "question": "DESCRIBE two modifications the student should make to the investigation in response to this new evidence.",
+                    "question": "Describe two modifications the student should make to the investigation in response to this new evidence.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student investigated how temperature affects the rate of reaction between magnesium ribbon and hydrochloric acid, using one trial at each temperature. The first results suggested that the rate increases with temperature. A classmate then repeated the trials and found that the times at each temperature varied widely, and that the volume of acid had not been measured.",
@@ -3485,7 +3485,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-6-3-n0-n1",
-                    "question": "ASSESS how strongly the averaged results support the conclusion that rate increases with temperature, and justify one further modification the student should make before drawing a firm conclusion.",
+                    "question": "Assess how strongly the averaged results support the conclusion that rate increases with temperature, and justify one further modification the student should make before drawing a firm conclusion.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: After the repeated trials, the student found that the average time to produce the same volume of hydrogen gas was shorter at 60°C than at 20°C. The average at 40°C fell between these two values, but the spread of individual times at 40°C overlapped with both other temperatures. Only three temperatures were tested, all using the same batch of magnesium.",
@@ -3547,7 +3547,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-6-4-n0",
-                    "question": "EXPLAIN why the current model of the atom is both contestable and testable by further inquiry.",
+                    "question": "Explain why the current model of the atom is both contestable and testable by further inquiry.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student reads a textbook that describes the current model of the atom. The textbook also compares this model with earlier models, such as Dalton's solid sphere model, and notes that the current model may be revised.",
@@ -3602,7 +3602,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-6-4-n0-n1",
-                    "question": "DISCUSS how the changes from Dalton's model to the current model of the atom show that scientific knowledge is both contestable and testable.",
+                    "question": "Discuss how the changes from Dalton's model to the current model of the atom show that scientific knowledge is both contestable and testable.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 class compares Dalton's solid sphere model of the atom, Rutherford's nuclear model and the current electron-cloud model. Students are asked to identify what new evidence led to each change.",
@@ -3670,7 +3670,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-7-1-n0",
-                    "question": "OUTLINE the role of peer review in evaluating the team's conclusion before it is accepted by the scientific community.",
+                    "question": "Outline the role of peer review in evaluating the team's conclusion before it is accepted by the scientific community.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A research team submits a paper to a scientific journal, claiming that a new catalyst speeds up a reaction more than the catalysts currently used. Before the paper can be published, it is sent to other experts in the same field for review.",
@@ -3724,7 +3724,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-7-1-n0-n1",
-                    "question": "CONSTRUCT an evidence-based argument about whether the student's claim is supported, including what peer review would need to check before the claim is accepted.",
+                    "question": "Construct an evidence-based argument about whether the student's claim is supported, including what peer review would need to check before the claim is accepted.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student claims that a new iron-based catalyst makes hydrogen peroxide decompose faster than the manganese dioxide catalyst used in the school lab. The only evidence is that oxygen bubbles appeared sooner with the new catalyst in a single trial for each catalyst, and the two peroxide solutions were at different temperatures.",
@@ -3786,7 +3786,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-7-2-n0",
-                    "question": "DESCRIBE two features of a visual medium that would help the class see why the outer electron of a larger Group 1 atom is easier to lose.",
+                    "question": "Describe two features of a visual medium that would help the class see why the outer electron of a larger Group 1 atom is easier to lose.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student must explain to classmates why reactivity increases down Group 1 of the periodic table, using evidence from a demonstration. The student has to choose a visual medium to show the trend in atomic structure.",
@@ -3840,7 +3840,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-7-2-n0-n1",
-                    "question": "RECOMMEND the most appropriate medium for presenting this conclusion to the science fair visitors, and justify why it suits their audience and purpose.",
+                    "question": "Recommend the most appropriate medium for presenting this conclusion to the science fair visitors, and justify why it suits their audience and purpose.",
                     "verb": "RECOMMEND",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A team has investigated how the surface area of marble chips affects the rate of their reaction with hydrochloric acid, and found that the powdered marble produced gas faster than the lumps. They must now present this conclusion at a school science fair, where visitors read each display for only a few minutes.",
@@ -3901,7 +3901,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-7-3-n0",
-                    "question": "CLASSIFY each compound as ionic or covalent, and give its correct name using the rules of nomenclature.",
+                    "question": "Classify each compound as ionic or covalent, and give its correct name using the rules of nomenclature.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student's lab report labels three compounds, CuO, CO and FeCl₃, as 'copper oxide', 'carbon oxide' and 'iron chloride'. The report does not say whether each compound is ionic or covalent, and the teacher asks the student to correct it.",
@@ -3955,7 +3955,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-7-3-n0-n1",
-                    "question": "APPLY the rules of nomenclature and state symbols to correct the student's notes, naming the product and justifying the state symbol for each substance in the equation.",
+                    "question": "Apply the rules of nomenclature and state symbols to correct the student's notes, naming the product and justifying the state symbol for each substance in the equation.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student reacts solid copper(II) oxide with dilute hydrochloric acid and obtains a blue-green solution. The student's notes name the product 'copper chloride' and write the equation as CuO + 2HCl → CuCl₂ + H₂O, with no state symbols.",
@@ -4016,7 +4016,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-working-scientifically-7-4-n0",
-                    "question": "DESCRIBE two changes to the wording of this warning so that it suits a general household audience and uses correct scientific terminology.",
+                    "question": "Describe two changes to the wording of this warning so that it suits a general household audience and uses correct scientific terminology.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A council asks a local chemist to write a short warning for its newsletter about mixing bleach with ammonia-based window cleaner. Mixing these products can release toxic chloramine gases, but the draft warning says only that 'toxic fumes' may form.",
@@ -4071,7 +4071,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-7-4-n0-n1",
-                    "question": "ASSESS how well the newsletter uses evidence and scientific language for its audience and purpose, and JUSTIFY one change that would improve it.",
+                    "question": "Assess how well the newsletter uses evidence and scientific language for its audience and purpose, and JUSTIFY one change that would improve it.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's Year 7 newsletter explains why marble fizzes faster when crushed. It says: 'Crushing the marble makes the fizzing quicker because there is more stuff touching the acid. Hotter acid would be even quicker still.' The class results showed that powdered marble produced gas faster than the lumps.",
@@ -5072,7 +5072,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-7-n0",
-                    "question": "OUTLINE how carbon-14 is formed in the upper atmosphere by a nuclear reaction, and how its decay contributes to background radiation.",
+                    "question": "Outline how carbon-14 is formed in the upper atmosphere by a nuclear reaction, and how its decay contributes to background radiation.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Carbon-14 is one of the naturally occurring radioisotopes found in the environment. It is continuously produced in the upper atmosphere and taken up by living things, so its radiation forms part of natural background radiation.",
@@ -5128,7 +5128,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-7-n0-n1",
-                    "question": "ANALYSE why the background radiation in Town A is higher than in Town B, with reference to the naturally occurring radioisotopes in the rock and soil and the radon-222 they produce.",
+                    "question": "Analyse why the background radiation in Town A is higher than in Town B, with reference to the naturally occurring radioisotopes in the rock and soil and the radon-222 they produce.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Town A is built on granite, which contains higher concentrations of uranium-238, thorium-232 and potassium-40 than most sedimentary rock. Town B is built on sedimentary rock with much lower concentrations of these radioisotopes. Both towns are at sea level and have similar buildings.",
@@ -5190,7 +5190,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-8-n0",
-                    "question": "DESCRIBE the mass and the charge of alpha, beta and gamma radiation.",
+                    "question": "Describe the mass and the charge of alpha, beta and gamma radiation.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Radiation from unstable nuclei is commonly classified as alpha, beta or gamma radiation. Each type is emitted during radioactive decay, but the particles or waves involved differ in mass and charge.",
@@ -5246,7 +5246,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-8-n0-n1",
-                    "question": "DISTINGUISH between alpha, beta and gamma radiation by their mass and charge, and by how each is deflected when it passes between two oppositely charged plates.",
+                    "question": "Distinguish between alpha, beta and gamma radiation by their mass and charge, and by how each is deflected when it passes between two oppositely charged plates.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student directs a narrow beam of each type of radiation from a sealed source into the electric field between two oppositely charged plates. The student then observes how far each beam is deflected.",
@@ -5308,7 +5308,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-9-n0",
-                    "question": "OUTLINE the two conservation rules that every balanced nuclear equation must obey, and what each rule means for the particles in a nuclear decay or nuclear fission equation.",
+                    "question": "Outline the two conservation rules that every balanced nuclear equation must obey, and what each rule means for the particles in a nuclear decay or nuclear fission equation.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "In a nuclear equation, each nucleus or particle is written with its mass number as a superscript and its atomic number as a subscript. For example, a carbon-14 nucleus decays to a nitrogen-14 nucleus and a beta particle.",
@@ -5363,7 +5363,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-9-n0-n1",
-                    "question": "CONSTRUCT balanced nuclear equations for the alpha decay of radon-222 and for the nuclear fission of uranium-235 when it absorbs a neutron, and explain how each equation conserves mass number and atomic number.",
+                    "question": "Construct balanced nuclear equations for the alpha decay of radon-222 and for the nuclear fission of uranium-235 when it absorbs a neutron, and explain how each equation conserves mass number and atomic number.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Radon-222 has an atomic number of 86 and undergoes alpha decay to form polonium-218, which has an atomic number of 84. Uranium-235 has an atomic number of 92 and absorbs a neutron to form barium-141 (atomic number 56) and krypton-92 (atomic number 36), releasing three neutrons.",
@@ -5424,7 +5424,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-10-n0",
-                    "question": "EXPLAIN why technetium-99m, which emits gamma radiation and has a half-life of about six hours, is used for medical imaging.",
+                    "question": "Explain why technetium-99m, which emits gamma radiation and has a half-life of about six hours, is used for medical imaging.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Technetium-99m is a radioisotope widely used in medical imaging. It emits gamma radiation, and its half-life is about six hours.",
@@ -5479,7 +5479,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-10-n0-n1",
-                    "question": "ASSESS which of these two radioisotopes is more suitable for medical imaging, with reference to the type of radiation each emits and its half-life.",
+                    "question": "Assess which of these two radioisotopes is more suitable for medical imaging, with reference to the type of radiation each emits and its half-life.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A hospital must choose a radioisotope to tag a radiopharmaceutical for a diagnostic scan. It is considering technetium-99m, which emits gamma radiation and has a half-life of about six hours, and americium-241, which emits alpha radiation and has a half-life of about 432 years.",
@@ -5541,7 +5541,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-11-n0",
-                    "question": "OUTLINE the steps of a secondary-source investigation that would justify the use of cobalt-60 in industry, and the information you would record at each step.",
+                    "question": "Outline the steps of a secondary-source investigation that would justify the use of cobalt-60 in industry, and the information you would record at each step.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Cobalt-60 is a radioisotope that emits gamma radiation and has a half-life of about 5.3 years. It is used in industrial radiography to inspect steel welds for hidden flaws.",
@@ -5596,7 +5596,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-11-n0-n1",
-                    "question": "JUSTIFY the use of iodine-131 in medicine, using the information in the student's secondary-source notes.",
+                    "question": "Justify the use of iodine-131 in medicine, using the information in the student's secondary-source notes.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's secondary-source notes state that the thyroid gland absorbs iodine, that beta particles from iodine-131 travel only a short distance in tissue, and that iodine-131 has a half-life of about eight days and also emits gamma radiation.",
@@ -5658,7 +5658,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-12-n0",
-                    "question": "EXPLAIN how the gold foil experiment led by Ernest Rutherford changed understanding of the structure of the atom.",
+                    "question": "Explain how the gold foil experiment led by Ernest Rutherford changed understanding of the structure of the atom.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "In 1909, Hans Geiger and Ernest Marsden, working under Ernest Rutherford, fired alpha particles at a thin sheet of gold foil. Most particles passed straight through, while a small number were deflected through large angles.",
@@ -5714,7 +5714,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-12-n0-n1",
-                    "question": "ASSESS the extent to which the contributions of John Dalton, J.J. Thomson and Ernest Rutherford advanced understanding of the atom, including the limitations of each model.",
+                    "question": "Assess the extent to which the contributions of John Dalton, J.J. Thomson and Ernest Rutherford advanced understanding of the atom, including the limitations of each model.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Dalton proposed in the early 1800s that all atoms of an element are identical and that compounds form when atoms combine in fixed ratios. Thomson's discovery of the electron in 1897 led to a model of a positively charged sphere with electrons embedded in it. Rutherford's gold foil experiment in 1909 led to the nuclear model, with a small, dense, positive nucleus.",
@@ -5776,7 +5776,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-13-n0",
-                    "question": "COMPARE the energy of electrons in the 2s and 2p sublevels of a multi-electron atom, and the energy of electrons in two different orbitals within the 2p sublevel.",
+                    "question": "Compare the energy of electrons in the 2s and 2p sublevels of a multi-electron atom, and the energy of electrons in two different orbitals within the 2p sublevel.",
                     "verb": "COMPARE",
                     "totalMarks": 3,
                     "scenario": "Electrons occupy discrete energy levels, and each energy level contains one or more sublevels, labelled s, p, d and f. Each sublevel contains one or more orbitals, which are regions where an electron is most likely to be found.",
@@ -5830,7 +5830,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-13-n0-n1",
-                    "question": "APPLY the idea of discrete energy levels, sublevels and orbitals to explain why the emission spectrum of excited hydrogen atoms consists of a set of separate coloured lines.",
+                    "question": "Apply the idea of discrete energy levels, sublevels and orbitals to explain why the emission spectrum of excited hydrogen atoms consists of a set of separate coloured lines.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "When hydrogen gas in a discharge tube is energised, its atoms absorb energy and become excited. As electrons fall back to lower energy levels, the atoms emit light, which passed through a prism shows separate coloured lines rather than a continuous rainbow.",
@@ -5891,7 +5891,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-14-n0",
-                    "question": "DEMONSTRATE the spdf notation for a neutral sulfur atom, which has atomic number 16, by writing its full electron configuration in the order the sublevels are filled.",
+                    "question": "Demonstrate the spdf notation for a neutral sulfur atom, which has atomic number 16, by writing its full electron configuration in the order the sublevels are filled.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 3,
                     "scenario": "Sulfur is a non-metal in Group 16 of the periodic table. A neutral sulfur atom has 16 electrons, the same number as its 16 protons.",
@@ -5945,7 +5945,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-14-n0-n1",
-                    "question": "APPLY the rules for filling sublevels to write the spdf notation for chromium (atomic number 24) and for the Fe²⁺ ion of iron (atomic number 26), and explain why the chromium electron configuration does not follow the usual filling order.",
+                    "question": "Apply the rules for filling sublevels to write the spdf notation for chromium (atomic number 24) and for the Fe²⁺ ion of iron (atomic number 26), and explain why the chromium electron configuration does not follow the usual filling order.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Chromium and iron are transition metals. Chromium has atomic number 24, iron has atomic number 26, and the Fe²⁺ ion forms when iron loses two electrons.",
@@ -6006,7 +6006,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-15-n0",
-                    "question": "DESCRIBE how the highest energy level in the electron configuration of chlorine shows the period in which chlorine is placed on the periodic table.",
+                    "question": "Describe how the highest energy level in the electron configuration of chlorine shows the period in which chlorine is placed on the periodic table.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Chlorine has the electron configuration 1s² 2s² 2p⁶ 3s² 3p⁵ and is placed in Period 3 of the periodic table.",
@@ -6061,7 +6061,7 @@
                   },
                   {
                     "id": "prompt-chem-11-properties-and-structure-of-matter-2-15-n0-n1",
-                    "question": "DEDUCE the period and the block of each element from its electron configuration, and explain how the sublevel that the last electron enters determines the block.",
+                    "question": "Deduce the period and the block of each element from its electron configuration, and explain how the sublevel that the last electron enters determines the block.",
                     "verb": "DEDUCE",
                     "totalMarks": 6,
                     "scenario": "Two elements have the following electron configurations. Element 1 has 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹. Element 2 has 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s².",
@@ -10075,7 +10075,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-2-4-n0",
-                    "question": "OUTLINE the steps a student would follow in a practical investigation that compares the masses of equimolar amounts of two pure substances, including the information needed before any mass is measured.",
+                    "question": "Outline the steps a student would follow in a practical investigation that compares the masses of equimolar amounts of two pure substances, including the information needed before any mass is measured.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 11 student plans to compare the masses of equal amounts in moles of pure magnesium ribbon and pure zinc granules, using the same balance for both samples.",
@@ -10130,7 +10130,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-2-4-n0-n1",
-                    "question": "DISCUSS what a practical comparison of the masses of equimolar amounts of two pure substances can show about the number of particles in each sample, and why the samples must be pure for the conclusion to hold.",
+                    "question": "Discuss what a practical comparison of the masses of equimolar amounts of two pure substances can show about the number of particles in each sample, and why the samples must be pure for the conclusion to hold.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student weighs one mole of pure magnesium ribbon and one mole of pure zinc granules on the same balance, and reports that the zinc sample has a much greater mass than the magnesium sample. The class wants to use this result to draw a conclusion about the particles in each sample.",
@@ -10439,7 +10439,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-3-2-n0",
-                    "question": "EXPLAIN what the relationship C = n / V shows about the molar concentration of a solution when the same amount of solute is made up to a larger volume.",
+                    "question": "Explain what the relationship C = n / V shows about the molar concentration of a solution when the same amount of solute is made up to a larger volume.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Two students each dissolve the same amount of sodium chloride in water. The first student makes the solution up to 100 mL, and the second student makes the same amount of solute up to 250 mL.",
@@ -10492,7 +10492,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-3-2-n0-n1",
-                    "question": "ASSESS the effect of overfilling a volumetric flask on the molar concentration of the solution and on the moles of solute it contains, using C = n / V to support your judgement.",
+                    "question": "Assess the effect of overfilling a volumetric flask on the molar concentration of the solution and on the moles of solute it contains, using C = n / V to support your judgement.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student weighs a measured amount of copper(II) sulfate, dissolves it in water and transfers it to a 250 mL volumetric flask. The student then overfills the flask, so the liquid level is above the graduation mark.",
@@ -10671,7 +10671,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-3-5-n0",
-                    "question": "OUTLINE the steps a student follows to prepare a primary standard solution in a volumetric flask and then perform a dilution of it, identifying one property the solid must have to be a primary standard.",
+                    "question": "Outline the steps a student follows to prepare a primary standard solution in a volumetric flask and then perform a dilution of it, identifying one property the solid must have to be a primary standard.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student must prepare a solution of accurately known concentration for a titration. The teacher provides a high-purity, stable solid such as anhydrous sodium carbonate, together with a volumetric flask, a funnel, a balance, a pipette and distilled water.",
@@ -10725,7 +10725,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-3-5-n0-n1",
-                    "question": "EXAMINE how an error in weighing a primary standard, and an error in pipetting the stock solution, would each change the concentration of the final diluted primary standard solution.",
+                    "question": "Examine how an error in weighing a primary standard, and an error in pipetting the stock solution, would each change the concentration of the final diluted primary standard solution.",
                     "verb": "EXAMINE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student does not dry the primary standard before weighing it, so the solid has absorbed some water from the air. Later, the student pipettes a volume of the stock solution that is slightly smaller than the volume intended.",
@@ -10785,7 +10785,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-3-6-n0",
-                    "question": "DESCRIBE how pounding and leaching change the rate at which chemicals dissolve out of plant material and are released.",
+                    "question": "Describe how pounding and leaching change the rate at which chemicals dissolve out of plant material and are released.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A class compares two ways of extracting chemicals from the same native plant: one where the leaves are pounded before being soaked in water, and one where the whole leaves are briefly steeped in water. The class records how quickly the water takes on colour in each case.",
@@ -10839,7 +10839,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-3-6-n0-n1",
-                    "question": "ASSESS how effectively the choice between infusion, roasting, pounding and leaching allows a preparer to control the rate of chemical delivery from a plant.",
+                    "question": "Assess how effectively the choice between infusion, roasting, pounding and leaching allows a preparer to control the rate of chemical delivery from a plant.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is told that a plant's chemicals can be delivered quickly and strongly, or slowly over a longer period, depending on how the plant is prepared. The student has the plant material, hot and cold water, and a heat source available.",
@@ -10911,7 +10911,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-1-n0",
-                    "question": "OUTLINE the properties of an ideal gas that the particle theory predicts, and what each property says about the particles.",
+                    "question": "Outline the properties of an ideal gas that the particle theory predicts, and what each property says about the particles.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is asked to describe an ideal gas using only the particle theory, without referring to any gas law. The teacher wants the answer to focus on what the particles themselves are doing.",
@@ -10965,7 +10965,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-1-n0-n1",
-                    "question": "ANALYSE, using the particle theory, why an ideal gas can be compressed easily while a liquid of similar mass cannot be compressed by much.",
+                    "question": "Analyse, using the particle theory, why an ideal gas can be compressed easily while a liquid of similar mass cannot be compressed by much.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student compares a sealed syringe of gas with a syringe of water and pushes both plungers in. The gas compresses noticeably, while the water barely changes volume.",
@@ -11025,7 +11025,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-2-n0",
-                    "question": "OUTLINE what each variable in PV = nRT represents, and the units in which pressure and volume are measured in this course, for an ideal gas at standard temperature and pressure (STP).",
+                    "question": "Outline what each variable in PV = nRT represents, and the units in which pressure and volume are measured in this course, for an ideal gas at standard temperature and pressure (STP).",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is given a sealed container of an ideal gas and the equation PV = nRT, and must explain what each symbol stands for before applying the equation at standard temperature and pressure (STP). The student must also state the units used for each quantity.",
@@ -11079,7 +11079,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-2-n0-n1",
-                    "question": "ASSESS whether PV = nRT can accurately predict the behaviour of a real gas at standard temperature and pressure (STP), identifying the assumptions of the ideal gas model that a real gas may not meet.",
+                    "question": "Assess whether PV = nRT can accurately predict the behaviour of a real gas at standard temperature and pressure (STP), identifying the assumptions of the ideal gas model that a real gas may not meet.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student uses PV = nRT to predict the volume of a sample of a real gas at standard temperature and pressure (STP), and checks the prediction against a measured value that differs slightly. The student then asks whether the difference means the equation is wrong.",
@@ -11139,7 +11139,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-3-n0",
-                    "question": "DESCRIBE the relationship between pressure in kPa and volume in L for a closed gas system at constant temperature, including the shape of the curve on a pressure against volume graph.",
+                    "question": "Describe the relationship between pressure in kPa and volume in L for a closed gas system at constant temperature, including the shape of the curve on a pressure against volume graph.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student traps a fixed amount of air in a sealed syringe kept at room temperature. The student pushes the plunger in slowly, so the volume falls, and the pressure gauge reading rises.",
@@ -11193,7 +11193,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-3-n0-n1",
-                    "question": "INTERPRET the trend shown by pressure and volume readings for a closed gas system at constant temperature, in terms of how often gas particles strike the walls of the container.",
+                    "question": "Interpret the trend shown by pressure and volume readings for a closed gas system at constant temperature, in terms of how often gas particles strike the walls of the container.",
                     "verb": "INTERPRET",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A class records pressure readings in kPa for a fixed amount of gas at several volumes in L, with the temperature kept constant. The readings show that the pressure is higher at small volumes and lower at large volumes, and the change in pressure is larger as the volume becomes smaller.",
@@ -11253,7 +11253,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-4-n0",
-                    "question": "EXPLAIN why the temperature must be expressed in kelvin when describing how pressure in kPa changes with temperature for a closed gas system at constant volume.",
+                    "question": "Explain why the temperature must be expressed in kelvin when describing how pressure in kPa changes with temperature for a closed gas system at constant volume.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student heats a sealed flask of air at constant volume and records the pressure on a gauge at several temperatures measured on a thermometer in degrees Celsius. The student notices that the pressure readings do not rise in the same ratio as the Celsius temperatures.",
@@ -11307,7 +11307,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-4-n0-n1",
-                    "question": "JUSTIFY why a sealed aerosol can, with a fixed volume, may burst if it is left in a hot car, using the relationship between absolute temperature and pressure at constant volume.",
+                    "question": "Justify why a sealed aerosol can, with a fixed volume, may burst if it is left in a hot car, using the relationship between absolute temperature and pressure at constant volume.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A sealed aerosol can of propellant gas is left in a hot car. The can's volume is fixed, and the gas inside is treated as a closed gas system.",
@@ -11367,7 +11367,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-5-n0",
-                    "question": "PREDICT what happens to the volume of a fixed amount of gas in a closed gas system at constant pressure when its temperature in K is increased, and state the relationship that justifies the prediction.",
+                    "question": "Predict what happens to the volume of a fixed amount of gas in a closed gas system at constant pressure when its temperature in K is increased, and state the relationship that justifies the prediction.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A fixed amount of gas is kept in a container with a movable piston that holds the pressure at a constant value. A student then warms the container.",
@@ -11421,7 +11421,7 @@
                   },
                   {
                     "id": "prompt-chem-11-quantitative-chemistry-4-5-n0-n1",
-                    "question": "APPLY Charles's law to explain why a sealed, flexible bag of gas expands in warm water and shrinks in ice water, when the bag's internal pressure is kept equal to the atmospheric pressure.",
+                    "question": "Apply Charles's law to explain why a sealed, flexible bag of gas expands in warm water and shrinks in ice water, when the bag's internal pressure is kept equal to the atmospheric pressure.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student seals a fixed amount of gas in a flexible plastic bag. The bag expands freely, so its internal pressure stays equal to the atmospheric pressure outside, and the student places it first in warm water and then in ice water.",
@@ -11499,7 +11499,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-1-n0",
-                    "question": "DESCRIBE the features of a combustion reaction, and predict the products when propane burns completely in plenty of oxygen, using a balanced chemical equation.",
+                    "question": "Describe the features of a combustion reaction, and predict the products when propane burns completely in plenty of oxygen, using a balanced chemical equation.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student is asked to describe what happens when propane gas is burnt in a camp stove with plenty of oxygen. The teacher asks the student to write the reaction using the correct formulas and a balanced chemical equation.",
@@ -11553,7 +11553,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-1-n0-n1",
-                    "question": "CONSTRUCT a balanced chemical equation for the neutralisation of aqueous hydrochloric acid by aqueous sodium hydroxide, and predict the products, including their state symbols.",
+                    "question": "Construct a balanced chemical equation for the neutralisation of aqueous hydrochloric acid by aqueous sodium hydroxide, and predict the products, including their state symbols.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student adds sodium hydroxide solution to a beaker of hydrochloric acid, and the solution becomes warmer as it is neutralised. The teacher asks the student to write the equation for the reaction, with state symbols.",
@@ -11663,7 +11663,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-2-n0",
-                    "question": "OUTLINE the observations a student would record when copper carbonate is heated strongly in a test tube and the gas produced is passed into limewater, identifying the type of reaction demonstrated.",
+                    "question": "Outline the observations a student would record when copper carbonate is heated strongly in a test tube and the gas produced is passed into limewater, identifying the type of reaction demonstrated.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student places a small amount of green copper(II) carbonate powder in a dry test tube and heats it strongly with a Bunsen burner. The gas given off is passed into a test tube of limewater.",
@@ -11717,7 +11717,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-2-n0-n1",
-                    "question": "DISCUSS the safety and design features a student should include when conducting a laboratory experiment that demonstrates a neutralisation reaction between an acid and a base.",
+                    "question": "Discuss the safety and design features a student should include when conducting a laboratory experiment that demonstrates a neutralisation reaction between an acid and a base.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A class is asked to demonstrate neutralisation by mixing dilute hydrochloric acid with dilute sodium hydroxide in a beaker, using an indicator to show when the reaction is complete. The teacher wants the practical to be safe and to produce clear evidence.",
@@ -11777,7 +11777,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-3-n0",
-                    "question": "DEFINE a decomposition reaction in terms of its reactants and products.",
+                    "question": "Define a decomposition reaction in terms of its reactants and products.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A class is studying how a plant can be made safe to eat through preparation. Nardoo is a plant whose raw form is toxic to people, so the teacher asks students to link preparation to a type of chemical reaction, starting from a clear definition.",
@@ -11830,7 +11830,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-3-n0-n1",
-                    "question": "APPLY the definition of a decomposition reaction to explain how the removal of toxicity from nardoo during its traditional preparation fits this type of reaction.",
+                    "question": "Apply the definition of a decomposition reaction to explain how the removal of toxicity from nardoo during its traditional preparation fits this type of reaction.",
                     "verb": "APPLY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: Nardoo is a plant whose raw form is toxic to people. A teacher describes its traditional preparation as breaking down the toxic component into simpler substances that are not harmful.",
@@ -11890,7 +11890,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-4-n0",
-                    "question": "DESCRIBE the features of a precipitation reaction, including the state of the reactants and the form of the product that makes the reaction visible.",
+                    "question": "Describe the features of a precipitation reaction, including the state of the reactants and the form of the product that makes the reaction visible.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student mixes two clear aqueous solutions, and a white solid forms immediately. The teacher asks the student to describe the reaction before writing any ionic equations.",
@@ -11944,7 +11944,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-4-n0-n1",
-                    "question": "CONSTRUCT the full ionic equation and the net ionic equation for the precipitation reaction between aqueous silver nitrate and aqueous sodium chloride, identifying the spectator ions.",
+                    "question": "Construct the full ionic equation and the net ionic equation for the precipitation reaction between aqueous silver nitrate and aqueous sodium chloride, identifying the spectator ions.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student mixes equal volumes of aqueous silver nitrate and aqueous sodium chloride, and a white precipitate forms. The student must write the full ionic equation and then cancel the spectator ions to give the net ionic equation.",
@@ -12052,7 +12052,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-5-n0",
-                    "question": "OUTLINE how a student uses solubility rules to predict whether a precipitate forms when aqueous lead(II) nitrate is mixed with aqueous potassium iodide, and identifies the precipitate.",
+                    "question": "Outline how a student uses solubility rules to predict whether a precipitate forms when aqueous lead(II) nitrate is mixed with aqueous potassium iodide, and identifies the precipitate.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is given aqueous lead(II) nitrate and aqueous potassium iodide, and must predict whether a precipitate forms before mixing them in a test tube. The teacher asks for the identity of the precipitate and the reason, based on solubility rules.",
@@ -12106,7 +12106,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-5-n0-n1",
-                    "question": "ASSESS the usefulness of solubility rules for predicting the products of a precipitation reaction, and the limitations of relying on them without a laboratory test.",
+                    "question": "Assess the usefulness of solubility rules for predicting the products of a precipitation reaction, and the limitations of relying on them without a laboratory test.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student uses solubility rules to predict the precipitate in a mixture, and then tests the mixture in the laboratory. The student finds that a small amount of solid forms in a case where the rules were unclear.",
@@ -12166,7 +12166,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-6-n0",
-                    "question": "DESCRIBE the observations a student would record when a strip of copper is placed in aqueous silver nitrate, and identify the metal that is displaced in this metal displacement reaction.",
+                    "question": "Describe the observations a student would record when a strip of copper is placed in aqueous silver nitrate, and identify the metal that is displaced in this metal displacement reaction.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student places a clean strip of copper metal into a test tube of aqueous silver nitrate and leaves it for several minutes. Silver nitrate solution is colourless, and aqueous copper(II) ions are blue.",
@@ -12219,7 +12219,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-6-n0-n1",
-                    "question": "DISCUSS how a student should design this practical investigation so that the observations clearly show a metal displacement reaction rather than some other change.",
+                    "question": "Discuss how a student should design this practical investigation so that the observations clearly show a metal displacement reaction rather than some other change.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A class plans a practical investigation using strips of different metals in solutions of their salts. The teacher wants the results to show clearly that a displacement has taken place.",
@@ -12279,7 +12279,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-7-n0",
-                    "question": "DEFINE oxidation and reduction in terms of electron transfer, and state how each is shown by a change in oxidation state.",
+                    "question": "Define oxidation and reduction in terms of electron transfer, and state how each is shown by a change in oxidation state.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is asked to explain redox reactions in terms of what happens to electrons and oxidation numbers, not only in terms of oxygen or hydrogen being gained or lost. The teacher wants precise definitions.",
@@ -12333,7 +12333,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-7-n0-n1",
-                    "question": "ANALYSE the reaction 2Mg(s) + O2(g) → 2MgO(s), identifying the change in oxidation state of each element and which substance is oxidised and which is reduced, in terms of electron transfer.",
+                    "question": "Analyse the reaction 2Mg(s) + O2(g) → 2MgO(s), identifying the change in oxidation state of each element and which substance is oxidised and which is reduced, in terms of electron transfer.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student burns a ribbon of magnesium in oxygen to form magnesium oxide, and must complete a table of oxidation states before and after the reaction. The student also needs to state the electron transfer for each element.",
@@ -12393,7 +12393,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-8-n0",
-                    "question": "OUTLINE the electron transfer and the change in oxidation state of zinc and silver ions when zinc metal displaces silver from aqueous silver nitrate, as a metal displacement reaction.",
+                    "question": "Outline the electron transfer and the change in oxidation state of zinc and silver ions when zinc metal displaces silver from aqueous silver nitrate, as a metal displacement reaction.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student places a zinc strip in aqueous silver nitrate, and silver metal forms on the zinc. The teacher asks the student to describe the electron transfer and the oxidation state changes of the zinc and the silver ions.",
@@ -12446,7 +12446,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-8-n0-n1",
-                    "question": "DISTINGUISH between the oxidising agent and the reducing agent in a metal displacement reaction, using electron transfer and the change in oxidation state.",
+                    "question": "Distinguish between the oxidising agent and the reducing agent in a metal displacement reaction, using electron transfer and the change in oxidation state.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A magnesium strip is placed in aqueous copper(II) sulfate, and copper metal is displaced from solution. The teacher asks the student to identify which species is the oxidising agent and which is the reducing agent.",
@@ -12506,7 +12506,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-9-n0",
-                    "question": "PREDICT whether a metal displacement reaction occurs when zinc metal is placed in aqueous copper(II) sulfate, and state the products if it does.",
+                    "question": "Predict whether a metal displacement reaction occurs when zinc metal is placed in aqueous copper(II) sulfate, and state the products if it does.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student places a strip of zinc into aqueous copper(II) sulfate. The student uses the reactivity series to decide whether a metal displacement reaction will occur.",
@@ -12560,7 +12560,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-9-n0-n1",
-                    "question": "CONSTRUCT the two half-equations and the overall ionic equation for the metal displacement reaction between aluminium and aqueous copper(II) sulfate, with the electrons balanced.",
+                    "question": "Construct the two half-equations and the overall ionic equation for the metal displacement reaction between aluminium and aqueous copper(II) sulfate, with the electrons balanced.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A piece of aluminium foil is placed in aqueous copper(II) sulfate, and a red-brown deposit of copper forms on the foil. The student must write the half-equations and then combine them into the overall equation.",
@@ -12620,7 +12620,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-10-n0",
-                    "question": "OUTLINE how a student would compare the reactivity of magnesium, zinc and copper metals in dilute acid, and identify the observation that shows the most reactive metal.",
+                    "question": "Outline how a student would compare the reactivity of magnesium, zinc and copper metals in dilute acid, and identify the observation that shows the most reactive metal.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is given small pieces of magnesium, zinc and copper of equal size, and a set of test tubes containing the same volume of dilute hydrochloric acid. The student must record how each metal reacts with the acid at room temperature.",
@@ -12674,7 +12674,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-10-n0-n1",
-                    "question": "JUSTIFY the ranking of magnesium, zinc and copper in order of reactivity, using their reactions with dilute acid and the displacement of metals from solutions of other metal ions.",
+                    "question": "Justify the ranking of magnesium, zinc and copper in order of reactivity, using their reactions with dilute acid and the displacement of metals from solutions of other metal ions.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student observes that magnesium reacts vigorously with dilute acid, faster than zinc does. The student also sees that zinc reacts with dilute acid while copper does not, and that zinc metal becomes coated with copper when placed in copper(II) sulfate solution. The student then places copper metal in zinc sulfate solution and sees no reaction.",
@@ -12793,7 +12793,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-11-n0",
-                    "question": "OUTLINE the steps a student follows to construct a metal activity series from the observations of practical investigations.",
+                    "question": "Outline the steps a student follows to construct a metal activity series from the observations of practical investigations.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A class has recorded how five metals react with water, dilute acid and solutions of other metal ions. The teacher asks the class to rank the metals from most to least reactive using only their own practical observations.",
@@ -12846,7 +12846,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-11-n0-n1",
-                    "question": "ASSESS the extent to which a class-constructed metal activity series agrees with a secondary source, and suggest reasons for any differences between the two.",
+                    "question": "Assess the extent to which a class-constructed metal activity series agrees with a secondary source, and suggest reasons for any differences between the two.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A class's practical results place copper above zinc in its metal activity series, while a textbook placed zinc above copper. The class must explain how well the two series agree and why they may differ.",
@@ -12906,7 +12906,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-12-n0",
-                    "question": "DESCRIBE how the atomic radius, ionisation energy and electronegativity of the Group 1 metals change down the group, and the effect on metal reactivity.",
+                    "question": "Describe how the atomic radius, ionisation energy and electronegativity of the Group 1 metals change down the group, and the effect on metal reactivity.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student compares lithium, sodium and potassium, which are all Group 1 metals. The student has a data table of their atomic properties and is asked to describe the trends as the group is descended.",
@@ -12960,7 +12960,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-12-n0-n1",
-                    "question": "ANALYSE why metal reactivity increases down Group 1, relating it to the atomic radius, ionisation energy and electronegativity of the metal atoms.",
+                    "question": "Analyse why metal reactivity increases down Group 1, relating it to the atomic radius, ionisation energy and electronegativity of the metal atoms.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student observes that potassium reacts more vigorously with water than lithium does. The student wants to explain this using the atomic properties of the two metals, rather than only describing the observation.",
@@ -13020,7 +13020,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-13-n0",
-                    "question": "OUTLINE the features a student should look for in secondary sources when researching the impact of a chemical reaction in medicine or agriculture.",
+                    "question": "Outline the features a student should look for in secondary sources when researching the impact of a chemical reaction in medicine or agriculture.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is researching the impact of an antacid that neutralises stomach acid. The student must choose reliable secondary sources, such as textbooks, reputable websites and published reviews.",
@@ -13073,7 +13073,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-1-13-n0-n1",
-                    "question": "ASSESS the impact of using lime to neutralise acidic soil in agriculture, drawing on secondary sources to weigh the benefits against any limitations or risks.",
+                    "question": "Assess the impact of using lime to neutralise acidic soil in agriculture, drawing on secondary sources to weigh the benefits against any limitations or risks.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A farmer's soil test shows that the soil is acidic. A student reads two secondary sources about adding lime: one reports higher crop yields after liming, and the other warns about changes to nutrient availability when the soil becomes too alkaline.",
@@ -13139,7 +13139,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-2-1-n0",
-                    "question": "OUTLINE the three requirements for a successful collision in collision theory, and what each requirement contributes to the frequency of successful collisions.",
+                    "question": "Outline the three requirements for a successful collision in collision theory, and what each requirement contributes to the frequency of successful collisions.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is asked to explain why many collisions between reactant particles do not produce products. The teacher asks for the requirements of collision theory, starting from the first.",
@@ -13192,7 +13192,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-2-1-n0-n1",
-                    "question": "ANALYSE why a collision between two particles with enough energy can still fail to produce products, using collision theory, activation energy and molecular orientation.",
+                    "question": "Analyse why a collision between two particles with enough energy can still fail to produce products, using collision theory, activation energy and molecular orientation.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student models two particles that collide with more than the required energy, but they strike each other end on the wrong way and separate without reacting. The student wants to explain why no products are formed, using the requirements of collision theory.",
@@ -13252,7 +13252,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-2-2-n0",
-                    "question": "DESCRIBE how increasing the concentration of a reactant and increasing the temperature each change the frequency of successful collisions, and so the reaction rate, using collision theory.",
+                    "question": "Describe how increasing the concentration of a reactant and increasing the temperature each change the frequency of successful collisions, and so the reaction rate, using collision theory.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student uses a reactant solution at a higher concentration in one trial, and in a second trial warms the same reaction mixture. The student wants to explain both rate changes with collision theory.",
@@ -13306,7 +13306,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-2-2-n0-n1",
-                    "question": "DISCUSS how a catalyst and an increase in surface area both increase reaction rate using collision theory, and explain why the two factors act in different ways.",
+                    "question": "Discuss how a catalyst and an increase in surface area both increase reaction rate using collision theory, and explain why the two factors act in different ways.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student compares two reactions of the same reactants. One reaction has a catalyst added, and the other uses the same reactants ground into a fine powder to increase the surface area.",
@@ -13366,7 +13366,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-2-3-n0",
-                    "question": "OUTLINE how a student would measure the rate of the chemical reaction between sodium thiosulfate and hydrochloric acid, and the time measurement that shows how far the reaction has progressed.",
+                    "question": "Outline how a student would measure the rate of the chemical reaction between sodium thiosulfate and hydrochloric acid, and the time measurement that shows how far the reaction has progressed.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student mixes dilute sodium thiosulfate and dilute hydrochloric acid in a flask placed over a black cross on paper. The student measures how long the cross takes to disappear as sulfur forms and makes the solution cloudy.",
@@ -13420,7 +13420,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-2-3-n0-n1",
-                    "question": "EXAMINE the variables a student must control in this rate experiment, and how an uncontrolled variable such as temperature could make the measured rates invalid.",
+                    "question": "Examine the variables a student must control in this rate experiment, and how an uncontrolled variable such as temperature could make the measured rates invalid.",
                     "verb": "EXAMINE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: Two students measure the rate of the same reaction. One student's flask is warmer than the other's, and the teacher asks them to decide whether their results can be compared.",
@@ -13486,7 +13486,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-3-1-n0",
-                    "question": "DESCRIBE the energy changes in an exothermic reaction and in an endothermic reaction, including how the temperature of the surroundings changes in each case.",
+                    "question": "Describe the energy changes in an exothermic reaction and in an endothermic reaction, including how the temperature of the surroundings changes in each case.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student mixes two solutions in a polystyrene cup and records the temperature of the mixture. In one reaction the temperature rises, and in another it falls.",
@@ -13540,7 +13540,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-3-1-n0-n1",
-                    "question": "INTERPRET the described energy profile for an exothermic reaction, explaining what the reactant and product energy levels and the activation energy show about the energy change.",
+                    "question": "Interpret the described energy profile for an exothermic reaction, explaining what the reactant and product energy levels and the activation energy show about the energy change.",
                     "verb": "INTERPRET",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A described energy profile shows that the reactants start at a higher energy level than the products, and that the peak between them is well above the reactant level. The diagram is labelled to show the activation energy.",
@@ -13600,7 +13600,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-11-chemical-reactions-3-2-n0",
-                    "question": "OUTLINE the steps of a practical investigation in which a student measures the temperature change when magnesium reacts with dilute hydrochloric acid in a polystyrene cup, and state one variable that must be controlled.",
+                    "question": "Outline the steps of a practical investigation in which a student measures the temperature change when magnesium reacts with dilute hydrochloric acid in a polystyrene cup, and state one variable that must be controlled.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student has magnesium ribbon, dilute hydrochloric acid, a polystyrene cup and a thermometer. The teacher asks the student to record the energy changes as temperature readings.",
@@ -13654,7 +13654,7 @@
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-3-2-n0-n1",
-                    "question": "ASSESS the limitations of using a polystyrene cup to measure energy changes in endothermic and exothermic reactions.",
+                    "question": "Assess the limitations of using a polystyrene cup to measure energy changes in endothermic and exothermic reactions.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student measures the temperature change in an endothermic reaction and in an exothermic reaction, both in a polystyrene cup with a loose lid. The student notices that the temperatures do not return to the starting value quickly.",
@@ -16032,7 +16032,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-working-scientifically-4-2-n0",
-                    "question": "DESCRIBE the steps a student should take to make data recorded in mixed units, such as millilitres and litres, consistent before applying any quantitative process to it.",
+                    "question": "Describe the steps a student should take to make data recorded in mixed units, such as millilitres and litres, consistent before applying any quantitative process to it.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student records the volume of carbon dioxide collected in three trials as 45 mL, 52 mL and 0.048 L. The student plans to find the mean of the three trials and compare it with a published value given in litres.",
@@ -16086,7 +16086,7 @@
                   },
                   {
                     "id": "prompt-chem-12-working-scientifically-4-2-n0-n1",
-                    "question": "DISCUSS whether a mean of the three trials, taken only after the units are made consistent, is a valid basis for comparing the results with the published value, and what else the student should check before drawing a conclusion.",
+                    "question": "Discuss whether a mean of the three trials, taken only after the units are made consistent, is a valid basis for comparing the results with the published value, and what else the student should check before drawing a conclusion.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student's three trials, recorded as 45 mL, 52 mL and 0.048 L, are to be compared with a published value of 0.05 L for the same reaction. The student has not yet checked the method used in the published source.",
@@ -16146,7 +16146,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-working-scientifically-4-3-n0",
-                    "question": "DESCRIBE two representations a student could select to organise the temperature readings from a cooling investigation, and state what each one shows about the data.",
+                    "question": "Describe two representations a student could select to organise the temperature readings from a cooling investigation, and state what each one shows about the data.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student has measured the temperature of a cooling liquid every minute for 10 minutes in three trials, and has recorded the equipment settings and the sample used for each trial.",
@@ -16200,7 +16200,7 @@
                   },
                   {
                     "id": "prompt-chem-12-working-scientifically-4-3-n0-n1",
-                    "question": "DISCUSS the strengths and limitations of a graph, a table and a spreadsheet for organising the cooling data, and why a student should use more than one representation in a report.",
+                    "question": "Discuss the strengths and limitations of a graph, a table and a spreadsheet for organising the cooling data, and why a student should use more than one representation in a report.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student has entered the temperature readings for two cooling liquids, with three trials for each liquid, into a spreadsheet and plans to present the results in a report for a class.",
@@ -16260,7 +16260,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-working-scientifically-4-4-n0",
-                    "question": "OUTLINE the information a student must record from a website so that a value taken from it can be acknowledged in an accepted referencing style.",
+                    "question": "Outline the information a student must record from a website so that a value taken from it can be acknowledged in an accepted referencing style.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student takes the solubility of a salt at 20 °C from a government website and wants to use the value in a laboratory report.",
@@ -16312,7 +16312,7 @@
                   },
                   {
                     "id": "prompt-chem-12-working-scientifically-4-4-n0-n1",
-                    "question": "ASSESS the reliability of a student's extraction of data from a journal article, a government database and a video, and the adequacy of the referencing used to acknowledge each source.",
+                    "question": "Assess the reliability of a student's extraction of data from a journal article, a government database and a video, and the adequacy of the referencing used to acknowledge each source.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student has taken one value from a journal article, one from a government database and one stated in a video. The student has written a reference for the article and the database, but not for the video.",
@@ -21877,7 +21877,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-equilibrium-4-8-n0",
-                    "question": "PREDICT whether a precipitate forms when the two solutions are mixed, and explain your prediction using the ion product and the standard reference values for Ksp.",
+                    "question": "Predict whether a precipitate forms when the two solutions are mixed, and explain your prediction using the ion product and the standard reference values for Ksp.",
                     "verb": "PREDICT",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student mixes equal volumes of dilute lead(II) nitrate solution and potassium iodide solution at 25 °C. The student has determined the ion product for lead(II) iodide from the ion concentrations at the moment of mixing, and it is greater than the standard reference values for Ksp of lead(II) iodide at this temperature.",
@@ -21931,7 +21931,7 @@
                   },
                   {
                     "id": "prompt-chem-12-equilibrium-4-8-n0-n1",
-                    "question": "ANALYSE how the standard reference values for Ksp of silver chloride and silver iodide allow a student to predict which precipitate forms first when silver nitrate solution is added to a solution containing both chloride and iodide ions, and why a second precipitate also forms as more silver nitrate is added.",
+                    "question": "Analyse how the standard reference values for Ksp of silver chloride and silver iodide allow a student to predict which precipitate forms first when silver nitrate solution is added to a solution containing both chloride and iodide ions, and why a second precipitate also forms as more silver nitrate is added.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student has a solution containing equal, low concentrations of chloride ions and iodide ions. Silver nitrate solution is added slowly and with stirring, and the student knows the standard reference values for Ksp of silver chloride and silver iodide at the same temperature.",
@@ -22585,7 +22585,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-1-4-n0",
-                    "question": "OUTLINE the steps of a practical investigation that tests how well a digital pH probe and an indicator identify a strong acid and a weak acid of the same concentration, including the controls needed for a fair comparison.",
+                    "question": "Outline the steps of a practical investigation that tests how well a digital pH probe and an indicator identify a strong acid and a weak acid of the same concentration, including the controls needed for a fair comparison.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 12 class is given dilute hydrochloric acid and dilute ethanoic acid at the same concentration, along with a calibrated digital pH probe, universal indicator and a set of clean test tubes.",
@@ -22639,7 +22639,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-1-4-n0-n1",
-                    "question": "ASSESS the accuracy of a digital pH probe compared with an indicator in identifying a strong acid and a weak acid, referring to the limitations of each method and the controls that would make the comparison valid.",
+                    "question": "Assess the accuracy of a digital pH probe compared with an indicator in identifying a strong acid and a weak acid, referring to the limitations of each method and the controls that would make the comparison valid.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student records readings for two unlabelled acids. The probe reading for one acid is only slightly lower than the reading for the other, and the indicator colours of the two acids look almost the same.",
@@ -22939,7 +22939,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-1-n0",
-                    "question": "IDENTIFY the two conjugate acid–base pairs in the reaction NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq), and state the role that water plays in the forward reaction.",
+                    "question": "Identify the two conjugate acid–base pairs in the reaction NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq), and state the role that water plays in the forward reaction.",
                     "verb": "IDENTIFY",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 12 student writes the equation for ammonia dissolving in water, NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq), and needs to name each conjugate acid–base pair for a lab report.",
@@ -22993,7 +22993,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-1-n0-n1",
-                    "question": "ANALYSE how the hydrogen carbonate ion acts as both a Brønsted–Lowry acid and a Brønsted–Lowry base, using balanced equations, and explain why this makes the ion amphiprotic.",
+                    "question": "Analyse how the hydrogen carbonate ion acts as both a Brønsted–Lowry acid and a Brønsted–Lowry base, using balanced equations, and explain why this makes the ion amphiprotic.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 12 student is asked to explain why sodium hydrogen carbonate solution reacts with both hydrochloric acid and sodium hydroxide, and must write an equation for the hydrogen carbonate ion in each case.",
@@ -23172,7 +23172,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-2-n0",
-                    "question": "DESCRIBE the difference between a monoprotic acid and a diprotic acid, using a balanced equation for the first ionisation of sulfuric acid in water.",
+                    "question": "Describe the difference between a monoprotic acid and a diprotic acid, using a balanced equation for the first ionisation of sulfuric acid in water.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student is comparing nitric acid, which is monoprotic, with sulfuric acid, which is diprotic, and needs to write the first ionisation equation for sulfuric acid in water for a report.",
@@ -23225,7 +23225,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-2-n0-n1",
-                    "question": "DISCUSS how the successive ionisation of a triprotic acid, such as phosphoric acid, shown by balanced equations, explains why each later proton is removed less readily than the one before.",
+                    "question": "Discuss how the successive ionisation of a triprotic acid, such as phosphoric acid, shown by balanced equations, explains why each later proton is removed less readily than the one before.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is given a solution of phosphoric acid, which is triprotic, and is asked to write the three ionisation equations in order, from the first proton to the third.",
@@ -23285,7 +23285,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-3-n0",
-                    "question": "DESCRIBE how a student could compare the pH of a strong acid and a strong base across a range of concentrations, including how the solutions are prepared and how the pH is measured.",
+                    "question": "Describe how a student could compare the pH of a strong acid and a strong base across a range of concentrations, including how the solutions are prepared and how the pH is measured.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student has stock solutions of hydrochloric acid and sodium hydroxide, a digital pH probe, distilled water and a set of volumetric flasks.",
@@ -23338,7 +23338,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-3-n0-n1",
-                    "question": "ANALYSE the trend in pH that a student would expect as the concentration of a strong acid and of a strong base each decreases, explaining the link to hydrogen ion and hydroxide ion concentrations.",
+                    "question": "Analyse the trend in pH that a student would expect as the concentration of a strong acid and of a strong base each decreases, explaining the link to hydrogen ion and hydroxide ion concentrations.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student prepares a series of hydrochloric acid and sodium hydroxide solutions by diluting stock solutions in steps, and measures the pH of each solution with a digital pH probe.",
@@ -23522,7 +23522,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-7-n0",
-                    "question": "DESCRIBE the relationship between the ionisation constant for water, Kw, and the hydrogen ion and hydroxide ion concentrations in an aqueous solution.",
+                    "question": "Describe the relationship between the ionisation constant for water, Kw, and the hydrogen ion and hydroxide ion concentrations in an aqueous solution.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is told that the ionisation constant for water has a fixed value at a given temperature, and is asked how the hydrogen ion and hydroxide ion concentrations in any aqueous solution are linked.",
@@ -23575,7 +23575,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-7-n0-n1",
-                    "question": "DISCUSS what happens to the hydrogen ion and hydroxide ion concentrations when a small amount of dilute hydrochloric acid is added to pure water at a constant temperature, and why the value of Kw does not change.",
+                    "question": "Discuss what happens to the hydrogen ion and hydroxide ion concentrations when a small amount of dilute hydrochloric acid is added to pure water at a constant temperature, and why the value of Kw does not change.",
                     "verb": "DISCUSS",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: A student adds a small amount of dilute hydrochloric acid to a beaker of pure water at 25 °C and measures that the hydrogen ion concentration has increased.",
@@ -23639,7 +23639,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-9-n0",
-                    "question": "OUTLINE a practical investigation that compares the pH of a strong acid, a weak acid, a strong base and a weak base, all at the same concentration, including the controls that make the comparison fair.",
+                    "question": "Outline a practical investigation that compares the pH of a strong acid, a weak acid, a strong base and a weak base, all at the same concentration, including the controls that make the comparison fair.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student has solutions of hydrochloric acid, ethanoic acid, sodium hydroxide and ammonia solution, each at the same concentration, along with a calibrated digital pH probe and a set of clean beakers.",
@@ -23695,7 +23695,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-9-n0-n1",
-                    "question": "ASSESS the extent to which pH measurements at the same concentration show how far each acid and base ionises, referring to the limitations of pH measurements in this investigation.",
+                    "question": "Assess the extent to which pH measurements at the same concentration show how far each acid and base ionises, referring to the limitations of pH measurements in this investigation.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's results show that ethanoic acid and hydrochloric acid at the same concentration have different pH values, and that ammonia solution has a lower pH than sodium hydroxide solution at the same concentration.",
@@ -23755,7 +23755,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-10-n0",
-                    "question": "DEMONSTRATE, using an equilibrium model, the difference between a strong acid and a weak acid in water, referring to the position of equilibrium for each.",
+                    "question": "Demonstrate, using an equilibrium model, the difference between a strong acid and a weak acid in water, referring to the position of equilibrium for each.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student compares equal-concentration solutions of hydrochloric acid and ethanoic acid, and must use an equilibrium model to show why their pH values differ.",
@@ -23809,7 +23809,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-10-n0-n1",
-                    "question": "ASSESS the statement that sulfuric acid is a strong acid, using equilibrium models of its two ionisation steps to justify your judgement.",
+                    "question": "Assess the statement that sulfuric acid is a strong acid, using equilibrium models of its two ionisation steps to justify your judgement.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student states in a report that sulfuric acid is a strong acid, and the teacher asks the student to check this claim using the two ionisation steps of the acid.",
@@ -24122,7 +24122,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-11-n0",
-                    "question": "EXPLAIN the difference between the ionisation of hydrochloric acid and the dissociation of sodium hydroxide in water, using an ionic equation for each.",
+                    "question": "Explain the difference between the ionisation of hydrochloric acid and the dissociation of sodium hydroxide in water, using an ionic equation for each.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student writes two equations in a lab book, one for hydrochloric acid in water and one for solid sodium hydroxide dissolving in water, and is unsure whether each is ionisation or dissociation.",
@@ -24176,7 +24176,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-11-n0-n1",
-                    "question": "DISCUSS why an aqueous solution of sodium hydrogen carbonate is slightly basic, using ionic equations for both reactions of the hydrogen carbonate ion with water and the relative extent of each.",
+                    "question": "Discuss why an aqueous solution of sodium hydrogen carbonate is slightly basic, using ionic equations for both reactions of the hydrogen carbonate ion with water and the relative extent of each.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student tests a solution of sodium hydrogen carbonate with universal indicator and finds that it is a slightly blue colour, which indicates a basic solution rather than an acidic one. The student knows that the hydrogen carbonate ion can act as both an acid and a base in water.",
@@ -24236,7 +24236,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-12-n0",
-                    "question": "PREDICT whether the salt formed when ethanoic acid is neutralised by sodium hydroxide will make a solution that is acidic, basic or neutral, and write the balanced equation for the neutralisation reaction.",
+                    "question": "Predict whether the salt formed when ethanoic acid is neutralised by sodium hydroxide will make a solution that is acidic, basic or neutral, and write the balanced equation for the neutralisation reaction.",
                     "verb": "PREDICT",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student exactly neutralises a weak acid, ethanoic acid, with sodium hydroxide, a strong base, in a titration, and wants to know the nature of the salt solution at the equivalence point.",
@@ -24290,7 +24290,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-12-n0-n1",
-                    "question": "ANALYSE how the strengths of the acid and base in a neutralisation reaction determine whether the salt solution is neutral or acidic, using balanced equations for the salt formed in each case.",
+                    "question": "Analyse how the strengths of the acid and base in a neutralisation reaction determine whether the salt solution is neutral or acidic, using balanced equations for the salt formed in each case.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student neutralises hydrochloric acid with sodium hydroxide solution in one experiment, and hydrochloric acid with ammonia solution in another, and tests the pH of each salt solution at the equivalence point.",
@@ -24595,7 +24595,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-14-n0",
-                    "question": "OUTLINE the steps of a laboratory experiment that a student could use to determine the Ka of a weak acid such as ethanoic acid, including the measurements to be made.",
+                    "question": "Outline the steps of a laboratory experiment that a student could use to determine the Ka of a weak acid such as ethanoic acid, including the measurements to be made.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student has a solution of ethanoic acid of known concentration, a calibrated digital pH probe, a burette, a pipette and a supply of sodium hydroxide solution of known concentration.",
@@ -24649,7 +24649,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-14-n0-n1",
-                    "question": "ASSESS the reliability of a student's value for the Ka of a weak acid, found from pH measurements, identifying the sources of error and the controls that would improve the result.",
+                    "question": "Assess the reliability of a student's value for the Ka of a weak acid, found from pH measurements, identifying the sources of error and the controls that would improve the result.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's report gives a Ka for a weak acid found from one pH measurement of a solution that was made up three weeks earlier and stored in an open beaker, and the probe was not calibrated before use.",
@@ -24714,7 +24714,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-16-n0",
-                    "question": "DESCRIBE what a buffer is, and identify the weak acid and conjugate base that form an acidic buffer made from ethanoic acid and sodium ethanoate.",
+                    "question": "Describe what a buffer is, and identify the weak acid and conjugate base that form an acidic buffer made from ethanoic acid and sodium ethanoate.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student is asked to explain to a classmate what a buffer is, using an example of an acidic buffer made from ethanoic acid and sodium ethanoate.",
@@ -24768,7 +24768,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-16-n0-n1",
-                    "question": "DISCUSS the use of buffers in equilibrium systems, referring to the roles of the weak acid and its conjugate base in the response to added acid and added base, and to the limits of a buffer's capacity.",
+                    "question": "Discuss the use of buffers in equilibrium systems, referring to the roles of the weak acid and its conjugate base in the response to added acid and added base, and to the limits of a buffer's capacity.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A technician needs a solution whose pH stays nearly constant when small amounts of acid or base are added to a sample, and is choosing between a buffer and pure water.",
@@ -25016,7 +25016,7 @@
                 "prompts": [
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-17-n0",
-                    "question": "DESCRIBE a practical investigation to prepare an acidic buffer from ethanoic acid and sodium ethanoate, and how the student could demonstrate the properties of the buffer.",
+                    "question": "Describe a practical investigation to prepare an acidic buffer from ethanoic acid and sodium ethanoate, and how the student could demonstrate the properties of the buffer.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student has ethanoic acid and sodium ethanoate solutions of known concentration, a calibrated digital pH probe, distilled water, a dropper of dilute hydrochloric acid, a dropper of dilute sodium hydroxide and a set of beakers.",
@@ -25071,7 +25071,7 @@
                   },
                   {
                     "id": "prompt-chem-12-acid-base-reactions-2-17-n0-n1",
-                    "question": "ASSESS a student's claim that a buffer made from equal concentrations of ethanoic acid and sodium ethanoate will keep the pH unchanged after large additions of acid, referring to the properties of buffers in your answer.",
+                    "question": "Assess a student's claim that a buffer made from equal concentrations of ethanoic acid and sodium ethanoate will keep the pH unchanged after large additions of acid, referring to the properties of buffers in your answer.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's report claims that a buffer of ethanoic acid and sodium ethanoate will keep the pH unchanged no matter how much hydrochloric acid is added. The student supports the claim with the result of one test, in which only a small volume of acid was added.",

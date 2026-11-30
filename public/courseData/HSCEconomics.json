@@ -2196,7 +2196,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-3-n0",
-                    "question": "OUTLINE three assumptions of the production possibilities model.",
+                    "question": "Outline three assumptions of the production possibilities model.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 class is using a production possibilities model to show trade-offs in a small economy that produces food and machinery. Before drawing the curve, the teacher asks students to name the assumptions on which the model rests.",
@@ -2249,7 +2249,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-3-n0-n1",
-                    "question": "ASSESS how well the assumptions of the production possibilities model suit the adviser's analysis of Corvane.",
+                    "question": "Assess how well the assumptions of the production possibilities model suit the adviser's analysis of Corvane.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The economy of Corvane has a workforce that grows each year, and one manufacturer has adopted a new machine that raises its output per worker. A recent survey found that many of Corvane's factories are operating at about half their capacity. A government adviser wants to use a production possibilities model to show the trade-offs facing Corvane.",
@@ -2310,7 +2310,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-4-n0",
-                    "question": "CALCULATE the opportunity cost of one additional consumer good when Lenmere moves from point C to point D on its production possibilities schedule.",
+                    "question": "Calculate the opportunity cost of one additional consumer good when Lenmere moves from point C to point D on its production possibilities schedule.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The economy of Lenmere can produce consumer goods, such as food and clothing, and capital goods, such as machinery. Its production possibilities schedule shows these combinations: point A, 0 consumer goods and 12 capital goods; point B, 10 and 11; point C, 18 and 9; point D, 24 and 5; point E, 28 and 0. The schedule reflects the resources and technology the economy has at present.",
@@ -2427,7 +2427,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-5-n0",
-                    "question": "DESCRIBE the difference between an economy operating on its PPF and an economy operating inside its PPF.",
+                    "question": "Describe the difference between an economy operating on its PPF and an economy operating inside its PPF.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The economy of Dorvale produces food and furniture. In one year its factories and workers are fully employed, and in the following year many of its workers are unemployed and several factories are closed.",
@@ -2480,7 +2480,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-5-n0-n1",
-                    "question": "JUSTIFY whether the move from point X to point Y improves economic efficiency, and explain whether point Z could have been reached without technological advances or more resources.",
+                    "question": "Justify whether the move from point X to point Y improves economic efficiency, and explain whether point Z could have been reached without technological advances or more resources.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The economy of Arbeth produces food and manufactured goods. In 2030, unemployment is high and many factories are idle, so the economy produces at point X, which is inside its PPF. After a training program places many unemployed workers in jobs, it produces at point Y, which lies on its PPF. A year later, a new production technology raises output per worker, and the economy produces at point Z, which lies outside its original PPF.",
@@ -2541,7 +2541,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-6-n0",
-                    "question": "EXPLAIN why producing an extra unit of capital goods has an opportunity cost in consumer goods.",
+                    "question": "Explain why producing an extra unit of capital goods has an opportunity cost in consumer goods.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The government of Halvane is deciding how many of its economy's resources to use for building factories and roads, which are capital goods, and how many to use for producing food and clothing, which are consumer goods. The choice will affect how much households can buy this year.",
@@ -2595,7 +2595,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-6-n0-n1",
-                    "question": "DISCUSS the trade-off between producing consumer goods and capital goods for Halvane's future living standards.",
+                    "question": "Discuss the trade-off between producing consumer goods and capital goods for Halvane's future living standards.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Halvane's economy has spent most of its resources on food and clothing for several years. Its government is considering a larger program of factory and road building, which would reduce household consumption today and is expected to raise output in later years.",
@@ -2661,7 +2661,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-1-n0",
-                    "question": "DESCRIBE the role of the financial sector and the government sector in the circular flow of income model.",
+                    "question": "Describe the role of the financial sector and the government sector in the circular flow of income model.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 11 class is labelling a circular flow diagram for the economy of Port Adley. The diagram includes households, businesses, a financial sector made up of banks, a government and an international sector.",
@@ -2714,7 +2714,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-1-n0-n1",
-                    "question": "APPLY the circular flow of income model to trace how the extra export income moves through the household, business, financial, government and international sectors.",
+                    "question": "Apply the circular flow of income model to trace how the extra export income moves through the household, business, financial, government and international sectors.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Port Adley's mining businesses sell more minerals overseas in one year, and the extra income is paid to workers as higher wages and to owners as higher profits. Households save part of the higher income, pay part as tax, spend part on domestic goods and services, and spend part on imported goods.",
@@ -2774,7 +2774,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-2-n0",
-                    "question": "CLASSIFY each of the following flows as an injection or a leakage: investment spending by a firm on new machinery; household savings deposited in a bank; government spending on a new hospital; and wheat exported to another country.",
+                    "question": "Classify each of the following flows as an injection or a leakage: investment spending by a firm on new machinery; household savings deposited in a bank; government spending on a new hospital; and wheat exported to another country.",
                     "verb": "CLASSIFY",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 class is sorting four transactions recorded in the economy of Mordal during one year into injections and leakages from the circular flow of income. Each transaction moves money between households, businesses, the financial sector, the government or overseas buyers.",
@@ -2827,7 +2827,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-2-n0-n1",
-                    "question": "EXAMINE why a rise in exports is an injection but a rise in imports is a leakage in Mordal's circular flow of income.",
+                    "question": "Examine why a rise in exports is an injection but a rise in imports is a leakage in Mordal's circular flow of income.",
                     "verb": "EXAMINE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In Mordal, foreign tourists spend more on hotels and tours, while local households spend more on imported clothing and electronics in the same year. The two changes are of equal size.",
@@ -2887,7 +2887,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-3-n0",
-                    "question": "DESCRIBE the flows between the household sector and the business sector shown in the circular flow of income diagram for Brenhold.",
+                    "question": "Describe the flows between the household sector and the business sector shown in the circular flow of income diagram for Brenhold.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 class is given a circular flow of income diagram for the closed economy of Brenhold, which has no foreign trade. The figures in $ billion for one year are: businesses pay households $500 billion in wages, rent, interest and profit; households pay businesses $380 billion for goods and services; households save $70 billion in the financial sector; households pay $50 billion in taxes to the government; the financial sector lends $70 billion to businesses for investment; and the government spends $50 billion on goods and services from businesses.",
@@ -2941,7 +2941,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-3-n0-n1",
-                    "question": "INTERPRET the diagram to explain how the financial sector and the government sector connect household savings and taxes to spending by businesses in Brenhold.",
+                    "question": "Interpret the diagram to explain how the financial sector and the government sector connect household savings and taxes to spending by businesses in Brenhold.",
                     "verb": "INTERPRET",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The closed economy of Brenhold has no foreign trade. The figures in $ billion for one year are: businesses pay households $500 billion in wages, rent, interest and profit; households pay businesses $380 billion for goods and services, save $70 billion in the financial sector and pay $50 billion in taxes; the financial sector lends $70 billion to businesses for investment; and the government spends $50 billion on goods and services from businesses.",
@@ -3001,7 +3001,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-4-n0",
-                    "question": "CALCULATE the total leakages and the total injections in Velora, and use the formula S + T + M = I + G + X to state whether the economy is in equilibrium or disequilibrium.",
+                    "question": "Calculate the total leakages and the total injections in Velora, and use the formula S + T + M = I + G + X to state whether the economy is in equilibrium or disequilibrium.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The economy of Velora reports these flows for one year, in $ billion: household savings 90, taxation 60, imports 40, business investment 85, government spending 70 and exports 35. Its economists want to check the balance of the economy before the next budget.",
@@ -3115,7 +3115,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-5-n0",
-                    "question": "DESCRIBE the effect on the circular flow of income model of a fall in imports, with all other flows unchanged.",
+                    "question": "Describe the effect on the circular flow of income model of a fall in imports, with all other flows unchanged.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The economy of Mirrane is in equilibrium, with leakages and injections each equal to $150 billion. Imports then fall by $15 billion, and every other flow stays the same.",
@@ -3169,7 +3169,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-5-n0-n1",
-                    "question": "ANALYSE the effect of these two changes on the balance between injections and leakages in Tarrin, and on the overall level of national income.",
+                    "question": "Analyse the effect of these two changes on the balance between injections and leakages in Tarrin, and on the overall level of national income.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Tarrin's economy starts in equilibrium, with injections and leakages each equal to $200 billion. Business investment falls by $10 billion, and households increase their savings by $10 billion. No other flows change.",
@@ -3235,7 +3235,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-1-n0",
-                    "question": "CALCULATE the gross domestic product (GDP) of the economy of Pell using the expenditure approach, and calculate the dollar contribution of the private sector and the public sector.",
+                    "question": "Calculate the gross domestic product (GDP) of the economy of Pell using the expenditure approach, and calculate the dollar contribution of the private sector and the public sector.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: In the economy of Pell, the expenditure approach gives the following values for one year, in billions of dollars: household consumption $420, private business investment $130, government consumption and investment $160, exports $110 and imports $125. Household consumption and private business investment are private sector spending, and government consumption and investment is public sector spending.",
@@ -3290,7 +3290,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-1-n0-n1",
-                    "question": "ANALYSE how the contributions of the private sector and the public sector to GDP change between Year 1 and Year 2 in the economy of Pell, and explain what happens to total GDP.",
+                    "question": "Analyse how the contributions of the private sector and the public sector to GDP change between Year 1 and Year 2 in the economy of Pell, and explain what happens to total GDP.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In the economy of Pell, Year 1 spending values in billions of dollars are household consumption $400, private business investment $120, government consumption and investment $140, exports $100 and imports $110. In Year 2, private business investment falls to $90 and government consumption and investment rises to $170, while all other values are unchanged.",
@@ -3351,7 +3351,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-2-n0",
-                    "question": "OUTLINE two reasons why the government of Pell wants a higher level of real GDP over the next decade.",
+                    "question": "Outline two reasons why the government of Pell wants a higher level of real GDP over the next decade.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The government of Pell has set raising real GDP as its main economic goal for the next decade. Its advisers argue that sustained economic growth will benefit all residents of the country.",
@@ -3405,7 +3405,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-2-n0-n1",
-                    "question": "DISCUSS whether pursuing higher real GDP through the proposed expansion is always in the best interests of the economy of Pell.",
+                    "question": "Discuss whether pursuing higher real GDP through the proposed expansion is always in the best interests of the economy of Pell.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The government of Pell plans to expand coal mining output, which would create 1,200 jobs and raise tax revenue in the short term. Critics argue that the expansion would increase carbon emissions and put pressure on local water supplies.",
@@ -3465,7 +3465,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-3-n0",
-                    "question": "CALCULATE the value added of the business, and confirm its contribution to GDP using the income approach.",
+                    "question": "Calculate the value added of the business, and confirm its contribution to GDP using the income approach.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: An Aboriginal and Torres Strait Islander-owned tourism business in a regional town sells $800,000 of guided tours and cultural products in one year. It buys $300,000 of goods and services from other businesses, such as food, fuel and transport. It pays $260,000 in wages to its staff and keeps $240,000 as profit. Ignore taxes and depreciation.",
@@ -3519,7 +3519,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-3-n0-n1",
-                    "question": "ANALYSE how a new Aboriginal and Torres Strait Islander-owned tourism business in the town of Wadena could change GDP, household incomes and government revenue.",
+                    "question": "Analyse how a new Aboriginal and Torres Strait Islander-owned tourism business in the town of Wadena could change GDP, household incomes and government revenue.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The town of Wadena has a small economy with limited tourism. A new Aboriginal and Torres Strait Islander-owned tourism business adds $500,000 of value added each year. Of this, $300,000 is paid as wages to local workers and $200,000 is profit to its owners. The business buys its supplies mainly from local businesses.",
@@ -3580,7 +3580,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-4-n0",
-                    "question": "OUTLINE the stage of the business cycle that Pell is in during Quarter 2, Quarter 4 and Quarter 6, and identify the peak and the trough in the data.",
+                    "question": "Outline the stage of the business cycle that Pell is in during Quarter 2, Quarter 4 and Quarter 6, and identify the peak and the trough in the data.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: The economy of Pell records the following index of real GDP, with Quarter 0 equal to 100: Quarter 1 is 100.8, Quarter 2 is 101.4, Quarter 3 is 101.6, Quarter 4 is 101.3, Quarter 5 is 100.8, Quarter 6 is 100.9 and Quarter 7 is 101.3.",
@@ -3634,7 +3634,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-4-n0-n1",
-                    "question": "APPLY the stages of the business cycle to the economy of Carrow, and explain why real GDP in Quarter 7 remains below its Quarter 2 peak even though the economy is in expansion.",
+                    "question": "Apply the stages of the business cycle to the economy of Carrow, and explain why real GDP in Quarter 7 remains below its Quarter 2 peak even though the economy is in expansion.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The economy of Carrow records the following index of real GDP, with Quarter 0 equal to 100: Quarter 1 is 101.5, Quarter 2 is 103.0, Quarter 3 is 102.2, Quarter 4 is 101.0, Quarter 5 is 101.4, Quarter 6 is 102.1 and Quarter 7 is 102.7.",
@@ -3694,7 +3694,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-5-n0",
-                    "question": "DESCRIBE how unemployment and inflation are likely to change during this expansion, and how they would be expected to change if Pell moved into a contraction.",
+                    "question": "Describe how unemployment and inflation are likely to change during this expansion, and how they would be expected to change if Pell moved into a contraction.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The economy of Pell has moved from a trough into an expansion. Real GDP is rising, firms are hiring more workers and households are spending more.",
@@ -3748,7 +3748,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-5-n0-n1",
-                    "question": "DISCUSS whether the usual relationship between the business cycle, unemployment and inflation can always guide policy makers, with reference to stagflation.",
+                    "question": "Discuss whether the usual relationship between the business cycle, unemployment and inflation can always guide policy makers, with reference to stagflation.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In Carrow, the economy is in a late expansion. Unemployment has fallen for a year, but inflation has risen above the central bank's target range, and firms report higher costs after a supply shock from higher energy prices.",
@@ -3808,7 +3808,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-6-n0",
-                    "question": "CLASSIFY each of the four events as a demand-side or supply-side cause of a change in real GDP.",
+                    "question": "Classify each of the four events as a demand-side or supply-side cause of a change in real GDP.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: In the economy of Pell, four events occur in the same year: (1) household confidence falls sharply and households delay large purchases; (2) the central bank raises interest rates to slow inflation; (3) a drought reduces the wheat harvest; (4) a rise in world oil prices increases firms' production costs.",
@@ -3862,7 +3862,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-6-n0-n1",
-                    "question": "ANALYSE how a fall in business confidence can lead to a contraction in the business cycle, tracing the effects through business investment, employment and household incomes.",
+                    "question": "Analyse how a fall in business confidence can lead to a contraction in the business cycle, tracing the effects through business investment, employment and household incomes.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In the economy of Pell, a survey shows that business confidence has fallen sharply after an uncertain outlook for international trade. Many firms are reconsidering planned purchases of new equipment and expansions of their factories.",
@@ -3923,7 +3923,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-7-n0",
-                    "question": "DESCRIBE one effect of this contraction on households and one effect on businesses.",
+                    "question": "Describe one effect of this contraction on households and one effect on businesses.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The economy of Pell has entered a contraction. Real GDP has fallen for two quarters, unemployment has risen and household spending has slowed.",
@@ -3977,7 +3977,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-5-7-n0-n1",
-                    "question": "ASSESS the effects of this contraction on the government budget, and the extent to which automatic stabilisers reduce its impact on households and businesses.",
+                    "question": "Assess the effects of this contraction on the government budget, and the extent to which automatic stabilisers reduce its impact on households and businesses.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: During the contraction in Pell, tax revenue falls by $20 billion a year, while income support payments rise by $15 billion a year. The government makes no changes to tax rates or spending programs.",
@@ -5079,7 +5079,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-2-1-n0",
-                    "question": "OUTLINE how a rise in non-wage benefits, such as paid parental leave and flexible working hours, could affect the supply of labour from households.",
+                    "question": "Outline how a rise in non-wage benefits, such as paid parental leave and flexible working hours, could affect the supply of labour from households.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: The Brackhaven Regional Hospital has a shortage of experienced nurses, many of whom have young children. Hospital management is considering offering paid parental leave and flexible working hours to all nurses.",
@@ -5133,7 +5133,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-2-1-n0-n1",
-                    "question": "ANALYSE how changes in the population and in the education, training and skills of the workforce could affect the supply of labour from households in the Hypothetical region of Calder.",
+                    "question": "Analyse how changes in the population and in the education, training and skills of the workforce could affect the supply of labour from households in the Hypothetical region of Calder.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The region of Calder has an ageing population, with a growing share of residents aged over 65. A regional university has recently expanded its nursing and engineering courses, and many younger residents move to the capital for work.",
@@ -5193,7 +5193,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-2-2-n0",
-                    "question": "DESCRIBE how inadequate leave entitlements and the limited affordability and availability of care can discourage households from participating in the workforce.",
+                    "question": "Describe how inadequate leave entitlements and the limited affordability and availability of care can discourage households from participating in the workforce.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Sofia is a parent of two young children in the town of Marlow and has worked as an accountant for several years. Her employer offers only minimal paid leave, and the nearest long day care centre has a long waiting list and high fees.",
@@ -5247,7 +5247,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-2-2-n0-n1",
-                    "question": "DISCUSS how workplace inflexibility and workplace culture discourage households from participating in the workforce, and whether these are more significant than the affordability and availability of care.",
+                    "question": "Discuss how workplace inflexibility and workplace culture discourage households from participating in the workforce, and whether these are more significant than the affordability and availability of care.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A regional hospital network in Marlow reports difficulty recruiting and keeping experienced staff. Some workers say rigid rostering, short notice of shifts and a culture that discourages requests for flexible hours make it hard to stay, while others say the lack of affordable care is the real barrier.",
@@ -5313,7 +5313,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-1-n0",
-                    "question": "OUTLINE three roles that businesses, such as Mossgrove Dairy, play in the economy.",
+                    "question": "Outline three roles that businesses, such as Mossgrove Dairy, play in the economy.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Mossgrove Dairy is a private business in the rural town of Kellar that buys milk from local farms, processes it into cheese and employs about 120 people. It sells most of its cheese overseas.",
@@ -5367,7 +5367,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-1-n0-n1",
-                    "question": "DISCUSS the view that businesses are the main driver of economic growth, referring to the Hypothetical dairy case.",
+                    "question": "Discuss the view that businesses are the main driver of economic growth, referring to the Hypothetical dairy case.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Mossgrove Dairy has spent money on a new cheese factory and expects to employ 40 more workers. The regional council is considering tax concessions to attract more dairy processors, while local households argue that public spending on schools and roads matters more for growth.",
@@ -5427,7 +5427,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-2-n0",
-                    "question": "CALCULATE the accounting profit and the economic profit of the Hypothetical bakery in the scenario.",
+                    "question": "Calculate the accounting profit and the economic profit of the Hypothetical bakery in the scenario.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Crumb & Co is a bakery owned by Mariah. In one year it earns total revenue of $240,000 and pays explicit costs of $150,000 for wages, ingredients, rent and utilities. Mariah could have earned a salary of $60,000 as a manager elsewhere, and the $500,000 she has invested in the bakery could have earned $20,000 of interest.",
@@ -5481,7 +5481,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-2-n0-n1",
-                    "question": "ANALYSE why a profit-maximising business such as Crumb & Co might keep operating when its economic profit is zero.",
+                    "question": "Analyse why a profit-maximising business such as Crumb & Co might keep operating when its economic profit is zero.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In a later year, Crumb & Co earns an accounting profit of $80,000. Its implicit costs, being the forgone salary and the forgone interest, also total $80,000, so Mariah must decide whether to keep the bakery open or to take the salary and invest elsewhere.",
@@ -5541,7 +5541,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-3-n0",
-                    "question": "CLASSIFY each of the four Hypothetical businesses in the scenario as a public enterprise or a private enterprise, and as a primary, secondary or tertiary industry.",
+                    "question": "Classify each of the four Hypothetical businesses in the scenario as a public enterprise or a private enterprise, and as a primary, secondary or tertiary industry.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Greenfield Orchards is a family-owned farm that grows apples. Mintvale Steel is owned by shareholders and manufactures steel beams. The Northern Transit Authority is owned by the state government and runs bus services. Lakeside Accounting Partners is a firm of accountants owned by its partners.",
@@ -5595,7 +5595,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-3-n0-n1",
-                    "question": "DISTINGUISH between a public enterprise and a private enterprise in terms of ownership, objectives and funding, using the Northern Transit Authority as an example.",
+                    "question": "Distinguish between a public enterprise and a private enterprise in terms of ownership, objectives and funding, using the Northern Transit Authority as an example.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The Northern Transit Authority is a state-owned bus operator that must keep running services on less-used routes, even when fares do not cover their costs. A private bus company in the same city runs only the routes it expects to be profitable.",
@@ -5655,7 +5655,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-4-n0",
-                    "question": "CALCULATE the labour productivity of Ferncliff Furniture in each year, and then calculate the percentage change in labour productivity between the two years.",
+                    "question": "Calculate the labour productivity of Ferncliff Furniture in each year, and then calculate the percentage change in labour productivity between the two years.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Ferncliff Furniture employs ten workers, each working 30 hours a week, so the factory uses 300 hours of labour each week. In a typical week in Year 1 it produced 1,200 chairs, and in a typical week in Year 2, after new machines were installed, it produced 1,380 chairs.",
@@ -5709,7 +5709,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-4-n0-n1",
-                    "question": "DISCUSS how higher productivity can affect the profitability of Ferncliff Furniture and the living standards of its workers.",
+                    "question": "Discuss how higher productivity can affect the profitability of Ferncliff Furniture and the living standards of its workers.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Ferncliff Furniture's new machines have raised labour productivity by 15 per cent without changing the hours worked. Chair prices are set in a competitive market, and workers' wages are reviewed each year through a negotiated agreement.",
@@ -5769,7 +5769,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-5-n0",
-                    "question": "OUTLINE how technological innovation and capital deepening can increase the productivity of a business such as Ferncliff Furniture.",
+                    "question": "Outline how technological innovation and capital deepening can increase the productivity of a business such as Ferncliff Furniture.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Ferncliff Furniture has installed computer-controlled cutting machines, which are a new technology. It has also added a second assembly line, so each worker now works with more machinery and tools than before.",
@@ -5823,7 +5823,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-5-n0-n1",
-                    "question": "ANALYSE how internal and external economies and diseconomies of scale could affect the productivity of Ferncliff Furniture as it doubles its output.",
+                    "question": "Analyse how internal and external economies and diseconomies of scale could affect the productivity of Ferncliff Furniture as it doubles its output.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Ferncliff plans to build a larger factory to double its output. Managers expect bulk buying of timber and specialised machines to lower costs, but worry that a larger workforce will be harder to coordinate. Local furniture suppliers and the regional training college are also expanding.",
@@ -5884,7 +5884,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-6-n0",
-                    "question": "DESCRIBE the economies and diseconomies of scale shown by the long-run average cost (LRAC) schedule in the scenario, and identify the technical optimum.",
+                    "question": "Describe the economies and diseconomies of scale shown by the long-run average cost (LRAC) schedule in the scenario, and identify the technical optimum.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Tallow Foundry has estimated its long-run average cost (LRAC) of producing metal castings. LRAC is $20 per unit at 100 units per week, $14 at 200 units, $10 at 300 units, $8 at 400 units, $9 at 500 units and $11 at 600 units.",
@@ -5938,7 +5938,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-3-6-n0-n1",
-                    "question": "INTERPRET the schedule to explain why expanding output from 400 to 600 units per week would raise the cost of each unit, referring to diseconomies of scale and the technical optimum.",
+                    "question": "Interpret the schedule to explain why expanding output from 400 to 600 units per week would raise the cost of each unit, referring to diseconomies of scale and the technical optimum.",
                     "verb": "INTERPRET",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Tallow Foundry's long-run average cost (LRAC) schedule is as follows. LRAC is $20 per unit at 100 units per week, $14 at 200 units, $10 at 300 units, $8 at 400 units, $9 at 500 units and $11 at 600 units. The firm is considering an order that would take its output from 400 to 600 units per week.",
@@ -6004,7 +6004,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-4-1-n0",
-                    "question": "DESCRIBE the role of the minimum wage in determining the income that workers earn from their labour.",
+                    "question": "Describe the role of the minimum wage in determining the income that workers earn from their labour.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Priya works part-time in a café and is paid the minimum wage for each hour she works. Her employer also provides paid annual leave and a staff discount on food.",
@@ -6057,7 +6057,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-4-1-n0-n1",
-                    "question": "DISCUSS the likely effects of a rise in the minimum wage on the income earned by low-skilled workers and on the businesses that employ them.",
+                    "question": "Discuss the likely effects of a rise in the minimum wage on the income earned by low-skilled workers and on the businesses that employ them.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A government announces a rise in the minimum wage. Tomas owns a café that employs 12 low-skilled workers, all paid the minimum wage, and he is considering cutting staff hours, raising menu prices or buying self-ordering kiosks.",
@@ -6117,7 +6117,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-4-2-n0",
-                    "question": "OUTLINE one argument for and one argument against an equitable distribution of income from work.",
+                    "question": "Outline one argument for and one argument against an equitable distribution of income from work.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A community group in the town of Marlow is debating whether government should reduce pay differences between high-income and low-income workers. Supporters argue the current distribution is unfair, while opponents argue pay should reflect effort and productivity.",
@@ -6171,7 +6171,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-4-2-n0-n1",
-                    "question": "ASSESS the arguments for and against an equitable distribution of income from work in the Hypothetical town of Marlow.",
+                    "question": "Assess the arguments for and against an equitable distribution of income from work in the Hypothetical town of Marlow.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In Marlow, a community group is debating whether government should use tax and wage policy to narrow pay differences between high-income and low-income workers. Supporters point to rising living costs for low-paid families, while opponents warn that narrowing pay gaps could reduce the incentive to train for skilled roles.",
@@ -6231,7 +6231,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-household-and-business-sector-4-3-n0",
-                    "question": "DESCRIBE how a fall in the cost of machinery, relative to the cost of labour, could affect Bramwell Packaging's demand for labour.",
+                    "question": "Describe how a fall in the cost of machinery, relative to the cost of labour, could affect Bramwell Packaging's demand for labour.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Bramwell Packaging is a manufacturer that uses both workers and packing machines to produce its boxes. The cost of leasing automated packing machines has fallen, while its wage costs have stayed the same.",
@@ -6285,7 +6285,7 @@
                   },
                   {
                     "id": "prompt-eco-11-household-and-business-sector-4-3-n0-n1",
-                    "question": "ANALYSE how automation, changes in total output, profitability and government policy could together affect Bramwell Packaging's demand for labour.",
+                    "question": "Analyse how automation, changes in total output, profitability and government policy could together affect Bramwell Packaging's demand for labour.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Bramwell Packaging has installed AI-based quality control and an automated sorting line, and it expects total output to rise by 20 per cent over two years on the back of new export contracts. Its profits have risen, and the state government offers a hiring subsidy that pays part of the wages of each new worker a business employs.",
@@ -9731,7 +9731,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-1-1-n0",
-                    "question": "DESCRIBE the signalling and rationing functions of relative prices in a market economy.",
+                    "question": "Describe the signalling and rationing functions of relative prices in a market economy.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: After a drought reduces the avocado harvest, the price of avocados rises sharply relative to the price of other fruit in a market economy.",
@@ -9785,7 +9785,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-1-1-n0-n1",
-                    "question": "ANALYSE how the signalling, incentive and rationing functions of relative prices allow the price mechanism to coordinate the decisions of buyers and sellers in a market economy.",
+                    "question": "Analyse how the signalling, incentive and rationing functions of relative prices allow the price mechanism to coordinate the decisions of buyers and sellers in a market economy.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A flood damages the rice harvest in a market economy, and the price of rice rises from $2.00 to $3.20 per kilogram, while the price of pasta remains at $2.50 per kilogram.",
@@ -9846,7 +9846,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-1-2-n0",
-                    "question": "OUTLINE the role of the rule of law and the enforcement of property rights and contracts in the functioning of markets.",
+                    "question": "Outline the role of the rule of law and the enforcement of property rights and contracts in the functioning of markets.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Two traders in a small market town agree on a price for a shipment of timber, and one trader refuses to pay after the timber is delivered.",
@@ -9900,7 +9900,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-1-2-n0-n1",
-                    "question": "ASSESS the extent to which self-interest alone can coordinate market exchange without institutions such as the rule of law and the enforcement of contracts.",
+                    "question": "Assess the extent to which self-interest alone can coordinate market exchange without institutions such as the rule of law and the enforcement of contracts.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A farmers' market has no written rules, and stallholders have no legal way to recover payment from a buyer who takes produce and does not pay.",
@@ -9961,7 +9961,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-1-3-n0",
-                    "question": "DESCRIBE how factor markets and product markets are linked through the incomes of households and the output of businesses.",
+                    "question": "Describe how factor markets and product markets are linked through the incomes of households and the output of businesses.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A furniture business hires more carpenters and buys more timber after demand for its tables rises in the product market.",
@@ -10015,7 +10015,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-1-3-n0-n1",
-                    "question": "ANALYSE how a rise in demand for bread in product markets affects factor markets, including the demand for labour and the income earned by workers.",
+                    "question": "Analyse how a rise in demand for bread in product markets affects factor markets, including the demand for labour and the income earned by workers.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: After a local festival, demand for bread rises by 20 per cent in the product market, and bakeries respond by increasing output.",
@@ -10082,7 +10082,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-2-1-n0",
-                    "question": "DEFINE effective demand and give an example of a consumer who wants a good but has no effective demand for it.",
+                    "question": "Define effective demand and give an example of a consumer who wants a good but has no effective demand for it.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Amir would like to buy a new bicycle that costs $600, but his income is currently too low to pay for it and he has no savings.",
@@ -10135,7 +10135,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-2-1-n0-n1",
-                    "question": "ANALYSE how the individual demand schedules of three consumers combine to form market demand at $5 and at $4 per cup of coffee.",
+                    "question": "Analyse how the individual demand schedules of three consumers combine to form market demand at $5 and at $4 per cup of coffee.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Ana, Ben and Chloe are the only buyers of a particular coffee in a small market. At $5 per cup, Ana buys 2 cups, Ben buys 1 cup and Chloe buys none. At $4 per cup, Ana buys 3 cups, Ben buys 2 cups and Chloe buys 1 cup.",
@@ -10196,7 +10196,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-2-2-n0",
-                    "question": "OUTLINE the law of demand and the reason the demand curve is negatively sloping.",
+                    "question": "Outline the law of demand and the reason the demand curve is negatively sloping.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The price of a litre of milk falls at a supermarket, and no other conditions change.",
@@ -10250,7 +10250,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-2-2-n0-n1",
-                    "question": "ANALYSE why the fall in the price of petrol from $2.00 to $1.80 per litre is expected to increase the quantity of petrol demanded, using the income and substitution effects.",
+                    "question": "Analyse why the fall in the price of petrol from $2.00 to $1.80 per litre is expected to increase the quantity of petrol demanded, using the income and substitution effects.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The price of petrol at a regional service station falls from $2.00 to $1.80 per litre, while incomes and the prices of other fuels remain unchanged. Average daily sales rise from 40,000 litres to 42,400 litres.",
@@ -10311,7 +10311,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-2-3-n0",
-                    "question": "DESCRIBE how a fall in the price of a good produces an expansion of demand along the demand curve.",
+                    "question": "Describe how a fall in the price of a good produces an expansion of demand along the demand curve.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: The price of mangoes at a fruit market falls from $6 to $4 per kilogram, while consumer incomes and tastes do not change.",
@@ -10365,7 +10365,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-2-3-n0-n1",
-                    "question": "ANALYSE the contraction of demand for bus trips after a fare rise, showing why this is a movement along the demand curve and not a change in demand.",
+                    "question": "Analyse the contraction of demand for bus trips after a fare rise, showing why this is a movement along the demand curve and not a change in demand.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A city bus fare rises from $3.00 to $4.50 per trip. Incomes, tastes and the fares of other transport modes do not change, and daily trips fall from 20,000 to 16,000.",
@@ -10426,7 +10426,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-2-4-n0",
-                    "question": "DESCRIBE how a rise in household incomes causes a shift of the demand curve for a normal good.",
+                    "question": "Describe how a rise in household incomes causes a shift of the demand curve for a normal good.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Average household incomes in a regional town rise by 10 per cent, and households respond by buying more premium coffee at every price.",
@@ -10480,7 +10480,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-2-4-n0-n1",
-                    "question": "ANALYSE how a fall in the price of tea and an expected rise in the future price of coffee each shift the demand curve for coffee, including the direction of each shift.",
+                    "question": "Analyse how a fall in the price of tea and an expected rise in the future price of coffee each shift the demand curve for coffee, including the direction of each shift.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The price of tea falls by 20 per cent at all supermarkets, and news reports predict that the price of coffee will rise next month. Incomes, tastes and the current price of coffee are unchanged.",
@@ -10541,7 +10541,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-2-5-n0",
-                    "question": "OUTLINE the steps needed to construct a demand schedule and plot a demand curve from it.",
+                    "question": "Outline the steps needed to construct a demand schedule and plot a demand curve from it.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A bakery records how many loaves of sourdough it sells at three prices over one week: 20 loaves at $8, 30 loaves at $6 and 45 loaves at $4.",
@@ -10595,7 +10595,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-2-5-n0-n1",
-                    "question": "CONSTRUCT a demand schedule and demand graph from the cinema's data, then use them to explain the change in quantity demanded when the price falls from $20 to $12.",
+                    "question": "Construct a demand schedule and demand graph from the cinema's data, then use them to explain the change in quantity demanded when the price falls from $20 to $12.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A cinema records its weekly ticket sales at three prices: 500 tickets at $20, 700 tickets at $16, and 1,000 tickets at $12.",
@@ -10662,7 +10662,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-3-1-n0",
-                    "question": "OUTLINE the difference between individual supply and market supply.",
+                    "question": "Outline the difference between individual supply and market supply.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Mei is a single farmer who grows strawberries, and five other farmers in the same region also grow strawberries for the same market.",
@@ -10716,7 +10716,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-3-1-n0-n1",
-                    "question": "ANALYSE how the individual supply schedules of three bakeries combine to form market supply at $4 and at $6 per loaf.",
+                    "question": "Analyse how the individual supply schedules of three bakeries combine to form market supply at $4 and at $6 per loaf.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Bakery A, Bakery B and Bakery C are the only producers of sourdough loaves in a town. At $4 per loaf they offer 30, 20 and 10 loaves per day respectively, and at $6 per loaf they offer 45, 30 and 25 loaves per day.",
@@ -14019,7 +14019,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-8-8-n0",
-                    "question": "OUTLINE how income and wealth inequality in Carrow can contribute to market failure, using the dental clinic as an example.",
+                    "question": "Outline how income and wealth inequality in Carrow can contribute to market failure, using the dental clinic as an example.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: In the town of Carrow, households in the lowest-income tenth earn $450 per week or less. A private dental clinic charges $180 per visit, offers no concession pricing and has most of its patients in higher-income households. Many residents in the lowest-income tenth delay dental care until the problem becomes an emergency.",
@@ -14074,7 +14074,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-8-8-n0-n1",
-                    "question": "ASSESS the extent to which income and wealth inequality in Carrow amounts to market failure, rather than only an unfair distribution of income.",
+                    "question": "Assess the extent to which income and wealth inequality in Carrow amounts to market failure, rather than only an unfair distribution of income.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In Carrow, the wealthiest tenth of households hold most of the town's savings, while the lowest-income tenth earns $450 per week or less and has almost no savings. The private bus company runs only routes whose fares cover operating costs, so the lowest-income suburb is served by one bus an hour. Residents there say they struggle to reach jobs and the dental clinic in the town centre.",
@@ -14141,7 +14141,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-9-1-n0",
-                    "question": "DESCRIBE two reasons why governments intervene when there is market failure, using the scenario.",
+                    "question": "Describe two reasons why governments intervene when there is market failure, using the scenario.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: In a coastal city, fishers catch more fish each season than the fishery can replace, because no fisher pays for the damage that overfishing does to future catches. Separately, the city's street lighting is supplied by a private firm that cannot stop residents who do not pay from using the lights, so few firms are willing to supply it.",
@@ -14195,7 +14195,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-9-1-n0-n1",
-                    "question": "JUSTIFY the rationale for government intervention in the city's diesel bus market, using the concept of external costs.",
+                    "question": "Justify the rationale for government intervention in the city's diesel bus market, using the concept of external costs.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A city's diesel buses emit fumes, and the council's health data show that residents living near main roads report more respiratory illness than others. The bus operator sets fares and timetables by weighing only its private costs, such as fuel, wages and maintenance, against fare revenue.",
@@ -14256,7 +14256,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-9-2-n0",
-                    "question": "CLASSIFY each of the four measures as a tax, subsidy, regulation or nudge, and give one reason for each.",
+                    "question": "Classify each of the four measures as a tax, subsidy, regulation or nudge, and give one reason for each.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A council is considering four measures to reduce household waste: (1) a $2 charge on each single-use plastic bag sold at supermarkets; (2) a ban on selling single-use plastic cutlery; (3) a $50 rebate for households that buy a home composting unit; (4) a change to the default setting for green-waste collection, so that households are enrolled automatically unless they opt out.",
@@ -14310,7 +14310,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-9-2-n0-n1",
-                    "question": "DISTINGUISH between a $10 per tonne tax and a 500 tonne annual quota as ways to correct the external cost of dust, using the scenario.",
+                    "question": "Distinguish between a $10 per tonne tax and a 500 tonne annual quota as ways to correct the external cost of dust, using the scenario.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A cement factory in a regional town releases dust that imposes costs on nearby households, which the factory does not pay for. The factory currently releases 800 tonnes of dust per year. The council can either charge $10 per tonne of dust released, or limit the factory to 500 tonnes per year, with no trading of the limit between firms.",
@@ -14371,7 +14371,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-9-3-n0",
-                    "question": "CALCULATE the consumer price, the producer price and the tax revenue after the $6 per unit tax, using the demand and supply equations.",
+                    "question": "Calculate the consumer price, the producer price and the tax revenue after the $6 per unit tax, using the demand and supply equations.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: In a market for a good, weekly demand is Qd = 200 - 2P and weekly supply is Qs = 10P - 100, where P is the price in dollars per unit and Q is the quantity in units per week. Before any intervention the market is in equilibrium at a price of $25 per unit. The government then places a $6 per unit tax on sellers.",
@@ -14425,7 +14425,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-9-3-n0-n1",
-                    "question": "ANALYSE the effects of a binding minimum price of $28 per unit on the quantity traded, the surplus and producers' total revenue, using the demand and supply equations.",
+                    "question": "Analyse the effects of a binding minimum price of $28 per unit on the quantity traded, the surplus and producers' total revenue, using the demand and supply equations.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In the same market, weekly demand is Qd = 200 - 2P and weekly supply is Qs = 10P - 100, with equilibrium at $25 per unit and 150 units per week. To support producers, the government sets a minimum price of $28 per unit, which is a price floor.",
@@ -14486,7 +14486,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-9-4-n0",
-                    "question": "EXPLAIN two limitations of the government's proposed tax on sugary drinks, using the scenario.",
+                    "question": "Explain two limitations of the government's proposed tax on sugary drinks, using the scenario.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A state government plans a tax of $0.20 per litre on sugary drinks to reduce the external health costs of consumption. Officials' estimates of those external costs are uncertain. Retailers in border towns expect some customers to buy their drinks in the neighbouring state instead.",
@@ -14541,7 +14541,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-9-4-n0-n1",
-                    "question": "ASSESS whether a tax on sugary drinks is a more effective response to the market failure than mandatory warning labels, given the limitations of government intervention.",
+                    "question": "Assess whether a tax on sugary drinks is a more effective response to the market failure than mandatory warning labels, given the limitations of government intervention.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A state government compares two responses to the external health costs of sugary drinks. The first is a tax of $0.20 per litre, which officials estimate would reduce purchases by a larger share among buyers with a high price elasticity of demand. The second is mandatory front-of-pack warning labels with a public information campaign, which would reach all buyers but would not change the price. Officials also say their estimates of the external costs are uncertain.",
@@ -14602,7 +14602,7 @@
                 "prompts": [
                   {
                     "id": "prompt-eco-11-markets-9-5-n0",
-                    "question": "DEFINE rent-seeking and give one example of it from the scenario.",
+                    "question": "Define rent-seeking and give one example of it from the scenario.",
                     "verb": "DEFINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A state government limits the number of taxi licences to 1,200, and each licence can be sold to another operator. A taxi company spends money lobbying the government to keep the limit in place, and the price of its licences rises as the limit holds.",
@@ -14656,7 +14656,7 @@
                   },
                   {
                     "id": "prompt-eco-11-markets-9-5-n0-n1",
-                    "question": "ANALYSE two unintended consequences of the rent cap for the supply and quality of rental housing, using the scenario.",
+                    "question": "Analyse two unintended consequences of the rent cap for the supply and quality of rental housing, using the scenario.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A city council caps weekly rent for existing apartments at $300, while the market rent for comparable apartments is $380. Within a year, several landlords have converted their apartments to short-stay accommodation or sold them to owner-occupiers, and some landlords have deferred repairs on the apartments they still rent out.",

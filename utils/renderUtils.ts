@@ -975,12 +975,35 @@ const REGEX_FRACTION = new RegExp('(\\\\frac\\{[^{}]*\\}\\{[^{}]*\\})', 'g');
 const REGEX_BOLD = new RegExp('(\\*\\*.*?\\*\\*)', 'g');
 const REGEX_ITALIC = new RegExp('(\\*[^*]+\\*)', 'g');
 
+/**
+ * Inline `code`, lifted out of prose before any of the maths, keyword or verb
+ * passes can read it, and put back as a <code> element. The placeholder is a
+ * private-use character pair around the span's index, which none of the passes
+ * matches.
+ */
+const CODE_OPEN = '\uE000';
+const CODE_CLOSE = '\uE001';
+const INLINE_CODE_TOKEN = /\uE000(\d+)\uE001/;
+const INLINE_CODE_CLASS =
+  'rounded-lg px-1 py-px font-mono text-[0.88em] not-italic font-normal bg-surface-inset text-primary border border-secondary';
+
+const liftInlineCode = (text: string): { text: string; spans: string[] } => {
+  const spans: string[] = [];
+  const lifted = text.replace(/(?<!`)`([^`\n]+)`(?!`)/g, (_, code: string) => {
+    spans.push(code);
+    return `${CODE_OPEN}${spans.length - 1}${CODE_CLOSE}`;
+  });
+  return { text: lifted, spans };
+};
+
 const processInlineFormatting = (
   text: string,
   verbRegex: RegExp | null,
   keywordRegex: RegExp | null,
   /** Present when the command verb should open its guide — see VERB_TRIGGER_CLASS. */
-  onVerbClick?: () => void
+  onVerbClick?: () => void,
+  /** Inline `code` lifted out by `liftInlineCode`; its placeholders are drawn back as <code>. */
+  codeSpans: readonly string[] = []
 ): React.ReactNode[] => {
   // Every key carries its full position in the recursion. Each branch below
   // flattens its results into ONE sibling array, so a bare per-branch index
@@ -994,6 +1017,24 @@ const processInlineFormatting = (
   ): React.ReactNode[] => {
     if (typeof segment !== 'string') return [segment];
     if (!segment) return [];
+
+    // Inline code first, so nothing below reads it: `pw_check` must not become
+    // a subscript, nor a keyword inside it a highlight.
+    if (codeSpans.length && segment.includes(CODE_OPEN)) {
+      return segment
+        .split(INLINE_CODE_TOKEN)
+        .flatMap((part, i) =>
+          i % 2 === 1
+            ? [
+                React.createElement(
+                  'code',
+                  { key: `c${path}.${i}`, className: INLINE_CODE_CLASS, translate: 'no' },
+                  codeSpans[Number(part)] ?? ''
+                ),
+              ]
+            : processRecursively(part, `${path}.${i}`)
+        );
+    }
 
     // 0. Fraction — \frac{a}{b} renders as a real stacked fraction (numerator
     // / rule / denominator) rather than flattened "a/b" text, matching the
@@ -1367,7 +1408,8 @@ const renderTable = (
   key: number,
   verbRegex: RegExp | null,
   keywordRegex: RegExp | null,
-  onVerbClick?: () => void
+  onVerbClick?: () => void,
+  codeSpans: readonly string[] = []
 ): React.ReactNode => {
   const columns = Math.max(table.header.length, ...table.rows.map((r) => r.length));
   const alignFor = (col: number): string => ALIGN_CLASS[table.align[col] ?? 'left'];
@@ -1380,7 +1422,13 @@ const renderTable = (
         scope: 'col',
         className: `px-3 py-2 align-bottom t-label text-[rgb(var(--color-text-primary))] light:text-slate-900 border-b border-[rgb(var(--color-border-secondary))]/30 light:border-slate-300 ${alignFor(col)}`,
       },
-      processInlineFormatting(table.header[col] ?? '', verbRegex, keywordRegex, onVerbClick)
+      processInlineFormatting(
+        table.header[col] ?? '',
+        verbRegex,
+        keywordRegex,
+        onVerbClick,
+        codeSpans
+      )
     )
   );
 
@@ -1399,7 +1447,7 @@ const renderTable = (
             key: col,
             className: `px-3 py-2 align-top text-[rgb(var(--color-text-secondary))] light:text-slate-700 ${alignFor(col)}`,
           },
-          processInlineFormatting(row[col] ?? '', verbRegex, keywordRegex, onVerbClick)
+          processInlineFormatting(row[col] ?? '', verbRegex, keywordRegex, onVerbClick, codeSpans)
         )
       )
     )
@@ -1410,9 +1458,10 @@ const renderTable = (
     {
       key,
       // Its own scroller: a four-column comparison inside a modal must not push
-      // the page sideways.
+      // the page sideways. Upright sans with aligned digits: a table in a
+      // scenario is data to read, not the italic serif of the quotation round it.
       className:
-        'my-3 overflow-x-auto rounded-xl border border-[rgb(var(--color-border-secondary))]/20 light:border-slate-200 bg-black/10 light:bg-slate-50/80',
+        'my-3 not-italic font-sans tabular-nums overflow-x-auto rounded-xl border border-[rgb(var(--color-border-secondary))]/20 light:border-slate-200 bg-black/10 light:bg-slate-50/80',
     },
     React.createElement(
       'table',
@@ -1428,9 +1477,11 @@ const renderTable = (
  * `code` (the lines between the fences, without them). An opening fence with no
  * closing one is left as prose, so a stray ``` cannot swallow the rest.
  */
-const splitCodeFences = (text: string): { text: string; code?: string }[] => {
+type FencePart = { text: string; code?: string; lang?: string };
+
+const splitCodeFences = (text: string): FencePart[] => {
   const lines = text.split('\n');
-  const parts: { text: string; code?: string }[] = [];
+  const parts: FencePart[] = [];
   let prose: string[] = [];
   for (let i = 0; i < lines.length; i++) {
     if (/^\s*```/.test(lines[i])) {
@@ -1439,7 +1490,14 @@ const splitCodeFences = (text: string): { text: string; code?: string }[] => {
         if (prose.join('\n').trim())
           parts.push({ text: prose.join('\n').replace(/^\n+|\n+$/g, '') });
         prose = [];
-        parts.push({ text: '', code: lines.slice(i + 1, close).join('\n') });
+        parts.push({
+          text: '',
+          code: lines.slice(i + 1, close).join('\n'),
+          lang: lines[i]
+            .replace(/^\s*```/, '')
+            .trim()
+            .toLowerCase(),
+        });
         i = close;
         continue;
       }
@@ -1448,6 +1506,75 @@ const splitCodeFences = (text: string): { text: string; code?: string }[] => {
   }
   if (prose.join('\n').trim()) parts.push({ text: prose.join('\n').replace(/^\n+|\n+$/g, '') });
   return parts;
+};
+
+const LANGUAGE_LABEL: Record<string, string> = {
+  python: 'Python',
+  py: 'Python',
+  pseudocode: 'Pseudocode',
+  sql: 'SQL',
+  javascript: 'JavaScript',
+  js: 'JavaScript',
+  html: 'HTML',
+  css: 'CSS',
+  json: 'JSON',
+  assembly: 'Assembly',
+  // A printed table or data file the code reads, as opposed to the code itself.
+  data: 'Data',
+  text: 'Text',
+};
+
+/**
+ * The label on a code block's header. The fence's info string names it when it
+ * has one; most shipped fences carry none, so a few unmistakable shapes are
+ * recognised and anything else is plain "Code".
+ */
+export const codeBlockLabel = (code: string, lang = ''): string => {
+  if (lang) return LANGUAGE_LABEL[lang] ?? lang.charAt(0).toUpperCase() + lang.slice(1);
+  if (/^\s*BEGIN\b/m.test(code) && /^\s*END\b/m.test(code)) return 'Pseudocode';
+  if (/^\s*(SELECT|INSERT INTO|UPDATE|DELETE FROM|CREATE TABLE)\b/im.test(code)) return 'SQL';
+  if (/^\s*(def |import |from \w+ import |class \w+.*:\s*$|print\()/m.test(code)) return 'Python';
+  return 'Code';
+};
+
+/**
+ * A code block: a labelled, bordered panel set upright in monospace, so code
+ * never reads as the italic serif prose it sits in and a student can see at a
+ * glance where the program starts and stops. Wide lines scroll inside the
+ * panel, which takes keyboard focus so they can be scrolled without a mouse.
+ */
+const renderCodeBlock = (code: string, lang: string | undefined, key: string): React.ReactNode => {
+  const label = codeBlockLabel(code, lang);
+  return React.createElement(
+    'div',
+    {
+      key,
+      role: 'group',
+      'aria-label': `${label} code`,
+      translate: 'no',
+      'data-code-block': '',
+      className:
+        'my-3 overflow-hidden rounded-lg border border-secondary bg-surface-inset not-italic font-normal text-left tracking-normal',
+    },
+    React.createElement(
+      'div',
+      {
+        'aria-hidden': true,
+        className:
+          't-label font-sans border-b border-secondary px-3 py-1 text-secondary select-none',
+      },
+      label
+    ),
+    React.createElement(
+      'pre',
+      {
+        tabIndex: 0,
+        className:
+          'overflow-x-auto px-3 py-2 font-mono text-[0.85em] leading-snug whitespace-pre text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[rgb(var(--color-accent))]',
+      },
+      React.createElement('code', null, code)
+    )
+  );
 };
 
 export const renderFormattedText = (
@@ -1478,15 +1605,7 @@ export const renderFormattedText = (
       null,
       fenced.map((part, i) =>
         part.code !== undefined
-          ? React.createElement(
-              'pre',
-              {
-                key: `code${i}`,
-                className:
-                  'my-2 overflow-x-auto rounded-lg bg-surface-inset px-3 py-2 font-mono text-[0.85em] leading-snug whitespace-pre text-primary',
-              },
-              part.code
-            )
+          ? renderCodeBlock(part.code, part.lang, `code${i}`)
           : React.createElement(
               React.Fragment,
               { key: `text${i}` },
@@ -1507,7 +1626,10 @@ export const renderFormattedText = (
   // stacked fraction by `processInlineFormatting`, below) and NOT sup/sub
   // (kept as literal `^`/`_` for the `<sup>`/`<sub>` DOM step, which can
   // wrap arbitrary content unlike PDF's Unicode-table approach).
-  const expanded = expandMathSymbolTokens(expandVector(expandSqrt(stripInlineMathDollars(text))));
+  const lifted = liftInlineCode(text);
+  const expanded = expandMathSymbolTokens(
+    expandVector(expandSqrt(stripInlineMathDollars(lifted.text)))
+  );
 
   // 1. Split by lines to handle headings, lists, etc.
   const lines = expanded.split('\n');
@@ -1521,7 +1643,9 @@ export const renderFormattedText = (
     // anything that works a line at a time.
     const table = parseTable(lines, lineIdx);
     if (table) {
-      processedLines.push(renderTable(table, lineIdx, verbRegex, keywordRegex, onVerbClick));
+      processedLines.push(
+        renderTable(table, lineIdx, verbRegex, keywordRegex, onVerbClick, lifted.spans)
+      );
       lineIdx = table.end - 1;
       continue;
     }
@@ -1533,7 +1657,8 @@ export const renderFormattedText = (
         verbRegex,
         keywordRegex,
         onVerbClick,
-        LIST_GUTTER[options.listGutter ?? 'default']
+        LIST_GUTTER[options.listGutter ?? 'default'],
+        lifted.spans
       )
     );
   }
@@ -1579,7 +1704,8 @@ function renderLine(
   verbRegex: RegExp | null,
   keywordRegex: RegExp | null,
   onVerbClick: (() => void) | undefined,
-  gutter: ListGutter
+  gutter: ListGutter,
+  codeSpans: readonly string[] = []
 ): React.ReactNode {
   // Horizontal rule: --- or *** or ___
   if (/^[\s]*[-*_]{3,}[\s]*$/.test(line)) {
@@ -1595,7 +1721,13 @@ function renderLine(
   if (headingMatch) {
     const level = headingMatch[1].length;
     const headingText = headingMatch[2];
-    const parts = processInlineFormatting(headingText, verbRegex, keywordRegex, onVerbClick);
+    const parts = processInlineFormatting(
+      headingText,
+      verbRegex,
+      keywordRegex,
+      onVerbClick,
+      codeSpans
+    );
     const sizeClass = level === 1 ? 'text-lg' : level === 2 ? 'text-base' : 'text-sm';
     return React.createElement(
       'strong',
@@ -1623,7 +1755,7 @@ function renderLine(
     content = listMatch[3];
   }
 
-  const parts = processInlineFormatting(content, verbRegex, keywordRegex, onVerbClick);
+  const parts = processInlineFormatting(content, verbRegex, keywordRegex, onVerbClick, codeSpans);
 
   if (!isListItem) {
     return React.createElement('span', { key: lineIdx, className: 'block min-h-[1.5em]' }, parts);

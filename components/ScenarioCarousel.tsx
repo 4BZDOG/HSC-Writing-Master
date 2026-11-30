@@ -49,12 +49,13 @@ const ScenarioCarousel: React.FC<ScenarioCarouselProps> = ({
     <div key="text" className="relative animate-fade-in">
       {/* Decorative Quote Icon */}
       <Quote className="absolute -top-3 -left-2 w-6 h-6 text-slate-500/20 light:text-slate-500/30 transform rotate-180" />
-      <p
+      {/* A div, not a p: a scenario's code block or data table is block content. */}
+      <div
         className="text-[rgb(var(--color-text-primary))] light:text-slate-800 leading-relaxed font-serif italic pl-6 pr-2 break-words"
         style={{ fontSize: `${fontSize}px` }}
       >
         {renderFormattedText(scenarioText ?? '', keywords, verb)}
-      </p>
+      </div>
     </div>
   );
 

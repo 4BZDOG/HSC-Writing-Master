@@ -1,0 +1,488 @@
+{
+  "year": 2026,
+  "course": "Software Engineering",
+  "papers": [
+    "2026-hsc-software-engineering.txt (NESA online exam, text capture)",
+    "2026-hsc-software-engineering-mg.pdf"
+  ],
+  "skipped": [
+    {
+      "number": "1–14",
+      "reason": "multiple-choice questions (one mark each)"
+    },
+    {
+      "number": "15",
+      "reason": "select-all tick-box item, not a written response"
+    },
+    {
+      "number": "16",
+      "reason": "select-all tick-box item, not a written response"
+    },
+    {
+      "number": "17",
+      "reason": "select-all tick-box item, not a written response"
+    },
+    {
+      "number": "20(a)",
+      "reason": "one-of-four radio-button selection, not a written response"
+    },
+    {
+      "number": "23",
+      "reason": "stimulus withheld by NESA for copyright (weather forecasting material); the question cannot be answered as printed"
+    },
+    {
+      "number": "29(a)",
+      "reason": "Level 0 data flow diagram, answered by drawing"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "18",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain the role of the World Wide Web Consortium (W3C) for web application development.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains the role of W3C for web application development"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the role of W3C"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of the role of W3C"
+        }
+      ],
+      "sampleAnswer": "W3C allows interoperability through a consistent interpretation by web browsers. This means that the internet is open across political and geographical borders and can be equally accessed regardless of location. W3C standards guide the development of web software with security and open innovation in mind, making them important for an internet that is constantly evolving while still allowing for seamless communication regardless of platform or device being used."
+    },
+    {
+      "number": "19",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe measures that could have been taken throughout the project to reduce this client’s frustration.",
+      "stimulus": "In an evaluation meeting at the end of a software development project, the client expresses frustration that the development team did not listen to their ideas and the end product is missing some important features the client requested.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes measures that could have been taken throughout the development of the project to reduce the client’s frustration"
+        },
+        {
+          "marks": "2",
+          "text": "Identifies relevant measures that could have been taken throughout the development of the project to reduce the client’s frustration ; OR Describes ONE measure that could have been taken throughout the development of the project to reduce the client’s frustration"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of the need for communication between client and developer"
+        }
+      ],
+      "sampleAnswer": "Throughout the project, it is important that the client is involved and empowered. The generation of functionality requirements and performance expectations should be done with the client to ensure that the final product meets their expectations. Meetings with the client should be scheduled throughout the development process to allow them to offer their feedback on proposed designs, and allow for appropriate negotiation between client and developer to more clearly define the requirements and expectations."
+    },
+    {
+      "number": "20(b)",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the impact on guests if exception management is poorly implemented in the new application.",
+      "stimulus": "A new application is to be developed which will allow paying guests at a resort to choose one activity from a list of available activities offered each day.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes the impact on guests if exception management is poorly implemented in the new application"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines an issue associated with poor exception management implementation in the new application"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Exception management relates to the process of identifying and resolving unexpected error conditions in a system. It is important to reduce the stress on paying guests that might be caused by unexpected display of error messages that interrupt their normal use of the system, and which may include hard to follow instructions in order to proceed, or in the worst case, unexpected termination of the application they are using. The software should allow for a graceful detection and resolution of unexpected errors in a way which is hidden from guests, reduces frustration levels, and does not detract from their experience at the resort."
+    },
+    {
+      "number": "21",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how TCP/IP works to reliably deliver a message.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how TCP/IP works to reliably deliver a message"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how TCP or IP helps in the delivery of messages"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of web protocols"
+        }
+      ],
+      "sampleAnswer": "TCP/IP are both protocols associated with data transfer over the Internet. At the sender, TCP breaks the message into discrete IP packets, with each packet routed through a different pathway on the Internet before arriving at the receiver. At the receiving end TCP checks that all of the packets have arrived and reassembles them in order to recreate the full message. The job of IP is to ensure that each separate packet is sent to its correct address."
+    },
+    {
+      "number": "22",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how organisations can use penetration testing to increase the security of their software applications against both known and unknown vulnerabilities.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how organisations can use penetration testing to increase the security of their software applications and defend against both known and unknown vulnerabilities"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the benefit(s) of penetration testing"
+        },
+        {
+          "marks": "1",
+          "text": "Outlines a feature of penetration testing"
+        }
+      ],
+      "sampleAnswer": "Organisations can employ the same techniques as hackers to gain access to software applications to determine how secure their applications are. When vulnerabilities are found and software patches are applied, the same penetration test is repeated to determine if the software patch has worked. External penetration testers can be used to find vulnerabilities in the software applications that were not previously known."
+    },
+    {
+      "number": "24",
+      "section": "II",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Discuss the use of cryptography in the development of software solutions when applying the ‘security by design’ approach.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Discusses the use of cryptography in the development of software solutions when applying the ‘security by design’ approach"
+        },
+        {
+          "marks": "3",
+          "text": "Outlines positive and/or negative ways that cryptography is used in the development of software solutions when applying the ‘security by design’ approach"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines features of cryptography ; OR Outlines features of the ‘security by design’ approach"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "Cryptography can be used as part of a ‘security by design’ approach by building protection into software solutions from the beginning of development rather than adding it later. It makes data unreadable without the correct key, reducing the risk of information being intercepted or accessed by unauthorised users. The generation of hash values for passwords ensures they are unusable if intercepted. However, an over-reliance on encryption to solve all security problems is a risk because encrypted data may be vulnerable if software infrastructure is weak. Cryptography can also lead to increased system complexity which can cause new security vulnerabilities."
+    },
+    {
+      "number": "25",
+      "section": "II",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Write the SQL query that produces the following output.",
+      "stimulus": "A zoo uses a database for its collection of over 30 different animals. It stores information on animal type and location on a map in a table called Zoo.\nRunning the following query will display the full contents of the database.\n```\nSELECT * FROM Zoo\n```\nStimulus: Table of the required output, with the column headings Animal, Location and TOTAL_NUM and four rows: Elephant, A3, 2; Elephant, A4, 2; Elephant, A5, 1; Goat, B7, 4.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Provides an SQL query that produces the correct output"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a substantially correct SQL query that meets some of the requirements"
+        },
+        {
+          "marks": "1",
+          "text": "Provides a partial SQL query that addresses some of the requirements"
+        }
+      ],
+      "sampleAnswer": "```\nSELECT Animal, Location, COUNT(Animal) as TOTAL_NUM\nFROM Zoo\nWHERE Animal = \"Elephant\" or Animal = \"Goat\"\nGROUP BY Animal, Location\n```"
+    },
+    {
+      "number": "26(a)",
+      "section": "II",
+      "marks": 3,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "This data was used to train AI software to advise students on how to improve their exam results.\nWith reference to the information provided, explain how data source bias could result in this AI software producing inappropriate advice.",
+      "stimulus": "The following graph shows exam results from a class of 25 students plotted against the number of hours they studied for the exam.\nThe diagonal line in the chart shows the relationship between exam result and hours studied.\nStimulus: Scatter graph. The horizontal axis is labelled Hours studied and runs from 0 to 7, with a tick at each whole number. The vertical axis is labelled Exam result (%) and runs from 0 to 100 in steps of 20. Grey dots mark individual students. Values read off the graph are approximate: at 1 hour, about 41 and three dots between 55 and 60; at 2 hours, about 59, 65, 77 and 89; at 3 hours, about 32, 67, 80, 87, 89, 90 and 99; at 4 hours, about 81, 87 and 92; at 5 hours, about 72, 87, 93 and 97; at 6 hours, about 89 and 99. A straight black line rises from about 60 at 1 hour to about 99 at 6 hours.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how data source bias could result in this AI software producing inappropriate advice, with reference to the information provided"
+        },
+        {
+          "marks": "2",
+          "text": "Describes the relevance of data source bias to this AI software, with reference to the information provided"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of bias in data analysis"
+        }
+      ],
+      "sampleAnswer": "If the data used to train the AI system is not representative of the data expected once the system goes live, it will lead to erroneous output and adversely affect decisions made. In this case, if the sample used to collect the data is not from a broad enough sample of students (such as only from lower ability or higher performing students), or the data collection relies on self-reporting from students (where they may inflate the number of hours they reported studying for), then it may not correctly reflect the relationship between studying and performance for the wider community of students."
+    },
+    {
+      "number": "26(b)",
+      "section": "II",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Three ML regression models are:\n• linear\n• logistic\n• polynomial\nReferring to characteristics of each, justify why linear regression is the best model to show the relationship between hours studied and the exam result.",
+      "stimulus": "The following graph shows exam results from a class of 25 students plotted against the number of hours they studied for the exam.\nThe diagonal line in the chart shows the relationship between exam result and hours studied.\nStimulus: Scatter graph. The horizontal axis is labelled Hours studied and runs from 0 to 7, with a tick at each whole number. The vertical axis is labelled Exam result (%) and runs from 0 to 100 in steps of 20. Grey dots mark individual students. Values read off the graph are approximate: at 1 hour, about 41 and three dots between 55 and 60; at 2 hours, about 59, 65, 77 and 89; at 3 hours, about 32, 67, 80, 87, 89, 90 and 99; at 4 hours, about 81, 87 and 92; at 5 hours, about 72, 87, 93 and 97; at 6 hours, about 89 and 99. A straight black line rises from about 60 at 1 hour to about 99 at 6 hours.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Justifies why linear regression is the best model to show the relationship between hours studied and the exam result, with reference to characteristics of each"
+        },
+        {
+          "marks": "3",
+          "text": "Explains why linear regression is an appropriate machine learning (ML) algorithm to generate the diagonal line shown"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines some features of linear regression relevant to this graph"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of regression in ML"
+        }
+      ],
+      "sampleAnswer": "Linear regression is appropriate as the data set shows a linear related progression. The line included in the diagram does include some outliers, but they are evenly distributed above and below the line and much of the data set is closely bunched around the line.\n\nFor polynomial regression to be appropriate, the data would need to show a curved pattern, which in this case would be a flattening of results which is not present. Logistic regression is mainly appropriate for binary or categorical data, which is not present in this scenario."
+    },
+    {
+      "number": "27",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Justify the use of the WAgile approach in delivering this web application.",
+      "stimulus": "A global business that specialises in the timely delivery of a range of fresh produce requires an updated web application for capturing customer orders and collecting payments.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Justifies the use of the WAgile approach in delivering this web application"
+        },
+        {
+          "marks": "2",
+          "text": "Describes some relevant features of the WAgile approach in delivering this web application"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of the WAgile approach"
+        }
+      ],
+      "sampleAnswer": "Due to the size of the project, there would need to be clear requirements and development would need to be highly structured, usually relevant to the waterfall approach. However, due to the broad range of products and to allow the project to evolve to the changing requirements of the client, an agile approach is also appropriate as updates and new features can be included in a fraction of the time needed using waterfall only. Since this project needs features from both waterfall and agile, the WAgile approach would be the reasonable choice for developing this software."
+    },
+    {
+      "number": "28",
+      "section": "II",
+      "marks": 5,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Write the Python program that does the following.\nInputs\n– the ten (10) letter alphabet string\n– the correct sum of offsets.\nDetermines if the sum of offsets received is correct for the alphabet string received.\nDisplays \"SUCCESS\" if the calculated sum of offsets is correct, otherwise displays \"FAILED\".\nFor example:\n\"FBCDEAGHIJ\", \"3\"\nwould print \"FAILED\" as the only characters in their incorrect positions are F (−5) and A (+5) which results in a value of 0, not 3.\n\"FBCDEAGHIJ\", \"0\"\nwould print \"SUCCESS\".",
+      "stimulus": "A Python program is to be written to confirm that data is transmitted correctly. At the start of the transmission, ten (10) letters of the alphabet are sent as a string. The sum of offsets is calculated and sent to the receiving computer as a check.\nThe sum of offsets is calculated by determining how far away each letter is from its correct position in the alphabet. For example, if the inputted string starts with EAC then\n• E would be given −4 (E appears 4 letters before its correct position in the alphabet)\n• A would be given 1 (A appears 1 letter after its correct position in the alphabet)\n• C would be given 0 as it is in the right place.\nBecause −4 + 1 + 0 = −3, the sum of offsets for these three letters would be −3.\nThe correct position of letters in the alphabet are shown.\nStimulus: Two tables of letter positions. The first table has the numbers 1 to 13 across the top row with the letters A to M beneath them, in order. The second table has the numbers 14 to 26 across the top row with the letters N to Z beneath them, in order.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a Python program that correctly addresses all of the following requirements: – Inputs ◊ the alphabet string ◊ the correct sum of offsets ; – Recalculates the sum of offsets ; – Compares the two values ; – Outputs the correct message"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a substantially correct Python program that addresses most of the requirements including calculating the offset"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a relevant Python program that correctly addresses some of the requirements"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a Python program that achieves at least ONE of the requirements"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of the problem"
+        }
+      ],
+      "sampleAnswer": "```\ndef main():\n    print (\"Enter your encoded alphabet\")\n    enc_alphabet = input()\n    print (\"Enter the offset\")\n    offset = input()\n    password_Encoder(enc_alphabet, int(offset))\n\ndef password_Encoder(input_alphabet, total):\n    alphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n    checked_Total = 0\n\n    for index in range(10):\n        letter = input_alphabet[index]\n        alpha_index = alphabet.index(letter)\n        checked_Total = checked_Total + (index - alpha_index)\n\n\n    if (checked_Total == total):\n        print (\"SUCCESS\")\n    else:\n        print (\"FAILED\")\n\nif __name__ == \"__main__\":\n    main()\n```"
+    },
+    {
+      "number": "29(b)",
+      "section": "II",
+      "marks": 4,
+      "kind": "visual",
+      "needsStimulus": true,
+      "stem": "Explain how reinforcement learning can be used to improve the machine learning model so that in the game shown, a human player will not have the opportunity to use these consecutive moves again.",
+      "stimulus": "Interactive games can utilise machine learning to improve the experience for a human player playing against a computer.\nIn the game of Noughts and Crosses shown below, a human player is playing against a computer. The aim of the game is to get three of your symbols in a row either vertically, horizontally, or diagonally.\nIn this game, the human player is in a position to win after the 5 moves shown have been played.\nStimulus: Five Noughts and Crosses boards, numbered 1 to 5 in order. The legend shows a blue circle for Human and a blue cross for Computer. Board 1 has a Human circle in the top-left square. Board 2 adds a Computer cross in the top-middle square. Board 3 adds a Human circle in the centre square. Board 4 adds a Computer cross in the bottom-right square. Board 5 adds a Human circle in the middle-left square.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Explains how reinforcement learning can be used to improve the machine learning model so that in the game shown, a human player will not have the opportunity to use these consecutive moves again"
+        },
+        {
+          "marks": "3",
+          "text": "Describes the use of reinforcement learning to improve the machine learning model in the game shown"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines features of reinforcement learning"
+        },
+        {
+          "marks": "1",
+          "text": "Shows some understanding of reinforcement learning"
+        }
+      ],
+      "sampleAnswer": "Reinforcement learning is used to ‘punish’ or ‘reward’ the model, based on whether a move leads to the model winning or losing the game. The models’ AI sequence of moves leads to the computer losing the game. So this sequence of moves is removed as an option in subsequent games.\n\nThis ensures the ML model does not repeat the same mistake and lose in the same way in future. Likewise, if that move leads to a win, the move remains a viable in future games.\n\nFor more sophisticated game play, reinforcement learning should utilise a sequence of moves that have previously produced a win. When these moves are not available, the model should work towards the less desirable level of a draw."
+    },
+    {
+      "number": "30(a)",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Justify an appropriate method of confirming that IPaddress is for a valid receiver.",
+      "stimulus": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Justifies an appropriate method of confirming that IPaddress is for a valid receiver"
+        },
+        {
+          "marks": "2",
+          "text": "Describes ONE method of validation"
+        },
+        {
+          "marks": "1",
+          "text": "Identifies a relevant method of validation"
+        }
+      ],
+      "sampleAnswer": "One way of validating that the IPaddress entered by a sender is appropriate is by checking against a list of known or authorised receivers. This list could be held in an array, but it is more appropriate for the list of valid receivers to be held in a database that can be kept current with timely addition of new receivers, and removal of receivers that are obsolete. The connection between the python code and database can be done through the use of appropriate SQL commands."
+    },
+    {
+      "number": "30(b)",
+      "section": "II",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe the purpose of the subroutine doProcess1 in lines 14 to 21 using the value \"Send money!\" for data and generating the value of data2.",
+      "stimulus": "The following pseudocode documents the logic to get data from a sender and securely transmit it to a valid receiver.\n```\n 1  BEGIN MAIN\n 2     REPEAT\n 3        REPEAT\n 4           Get data, IPaddress from sender\n 5           correct = validate_receiver(IPaddress)\n 6           IF correct THEN\n 7              data2 = doProcess1(data)\n 8          ENDIF\n 9        UNTIL correct\n10        Send data2 to IPaddress\n11        Get moreData from sender\n12     UNTIL NOT moreData\n13  END MAIN\n\n14  BEGIN doProcess1(data)\n15     data2 = \"\"\n16     num = number of characters in data\n17     FOR count = 1 TO num\n18        data2[num − count + 1] = data[count]\n19     NEXT count\n20     RETURN data2\n21  END doProcess1\n```",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Describes the purpose of the subroutine doProcess1 in lines 14 to 21 using the value \"Send money!\" for data and generating the value of data2"
+        },
+        {
+          "marks": "1",
+          "text": "Outlines the purpose of the subroutine doProcess1"
+        }
+      ],
+      "sampleAnswer": "The purpose of the subroutine is to reverse the order of the characters in the variable ‘data’ (that is, the message received from the user). In the example given, the returned value for data2 would be \"!yenom dneS\""
+    },
+    {
+      "number": "31(a)",
+      "section": "II",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Write the Python code to display 15 of the comments at random with no comment appearing more than 3 times.\nYou may use the Python function\n```\nrandom.randint(a, b)\n```\nto generate a random number between the values a and b inclusive.\nIf you decide to use this function, copy and paste the following line as the first line of your code to import the required library:\n```\nimport random\n```",
+      "stimulus": "To play a game called ‘Prediction’, a person asks a question and waits for a software-generated response, which will be one of the following comments:\n• It is certain\n• Without a doubt\n• Signs point to yes\n• Absolutely not!\n• Cannot predict now\n• Concentrate and ask again\nEach question will generate a single comment.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Provides a Python program that correctly addresses all of the following: – initialise counts ; – choose a random number that has not been used 3 times ; – increment the count ; – display the appropriate comment(s)"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a substantially correct Python program that addresses most of the requirements, including choosing a random number that has not been used 3 times"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a Python program that addresses some of the requirements"
+        },
+        {
+          "marks": "1",
+          "text": "Provides a Python program that addresses at least ONE requirement"
+        }
+      ],
+      "sampleAnswer": "```\nimport random\ncomments_list = [\"It is certain\",\"Without a doubt\", \"Signs point to yes\", \"Absolutely not!\",\"Cannot predict now\",\"Concentrate and ask again\"]\ncomment_count = [0,0,0,0,0,0]\nindex = 0\nwhile index<15:\n    n = random.randint(0,5)\n    if comment_count[n] < 3:\n    print(comments_list[n])\n    comment_count[n] = comment_count[n] + 1\n    index = index + 1\n```"
+    },
+    {
+      "number": "31(b)",
+      "section": "II",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "A new version of the game allows for up to 100 different comments to be displayed, to a maximum of 3 times each.\nExplain how to design the algorithm to maximise the game’s efficiency when the game is used in a single session for 300 questions.",
+      "stimulus": "To play a game called ‘Prediction’, a person asks a question and waits for a software-generated response, which will be one of the following comments:\n• It is certain\n• Without a doubt\n• Signs point to yes\n• Absolutely not!\n• Cannot predict now\n• Concentrate and ask again\nEach question will generate a single comment.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Explains how to design the algorithm to maximise the game’s efficiency when the game is used in a single session for 300 questions"
+        },
+        {
+          "marks": "2",
+          "text": "Shows understanding of impact of the logic when there are a large number of iterations"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information"
+        }
+      ],
+      "sampleAnswer": "The initial comments would display quickly as there are few options that have reached their limit of 3 appearances at that point. If the generated comment has already reached the limit of 3, and the algorithm is designed to select a different comment, the program would become noticeably slower as there will need to be more frequent regeneration of comments. If the algorithm is designed such that comments that have reached their limit are excluded from further generation, then the execution of the code will become quicker as there will be less options to generate from."
+    }
+  ],
+  "images": {
+    "25": {
+      "file": "se-2026-zoo-output.png",
+      "page": 25,
+      "alt": "Table of the required output with columns Animal, Location and TOTAL_NUM and four rows: Elephant A3 2, Elephant A4 2, Elephant A5 1, Goat B7 4."
+    },
+    "26(a)": {
+      "file": "se-2026-exam-results-graph.png",
+      "page": 26,
+      "alt": "Scatter graph of exam result (%) against hours studied for 25 students, with a rising straight trend line."
+    },
+    "26(b)": {
+      "file": "se-2026-exam-results-graph.png",
+      "page": 26,
+      "alt": "Scatter graph of exam result (%) against hours studied for 25 students, with a rising straight trend line."
+    },
+    "28": {
+      "file": "se-2026-alphabet-positions.png",
+      "page": 28,
+      "alt": "Two tables pairing the positions 1 to 26 with the letters A to Z of the alphabet."
+    },
+    "29(b)": {
+      "file": "se-2026-noughts-crosses-boards.png",
+      "page": 29,
+      "alt": "Five Noughts and Crosses boards in sequence, with blue circles for the Human player and blue crosses for the Computer."
+    }
+  }
+}

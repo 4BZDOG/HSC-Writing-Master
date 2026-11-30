@@ -3971,7 +3971,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-2-6-n0",
-                    "question": "EXPLAIN how self-confidence, as a personal factor, can account for the different roles Priya adopts in two groups.",
+                    "question": "Explain how self-confidence, as a personal factor, can account for the different roles Priya adopts in two groups.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Priya is in two Year 11 groups. On the fundraising committee she takes charge of planning, but in her robotics team she usually waits for others to direct the work, even though her technical skills are strong.",
@@ -4026,7 +4026,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-2-6-n0-n1",
-                    "question": "ASSESS the extent to which personal factors, rather than the needs of the group, determine the role an individual adopts within a group.",
+                    "question": "Assess the extent to which personal factors, rather than the needs of the group, determine the role an individual adopts within a group.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Marco has years of experience in community theatre and is confident on stage. In his Year 11 drama group he is often given a backstage role, such as stage manager, even though he has asked to act. The director has said that the production needs someone to keep the schedule on track.",
@@ -4089,7 +4089,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-2-7-n0",
-                    "question": "OUTLINE the four social factors that could influence the role Sam adopts within the squad, giving an example of each.",
+                    "question": "Outline the four social factors that could influence the role Sam adopts within the squad, giving an example of each.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Sam joins a mixed Year 11 touch football squad at a new school. Within weeks he is put in the same position as the other new players, and his teammates' reactions begin to shape how he behaves on the field.",
@@ -4146,7 +4146,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-2-7-n0-n1",
-                    "question": "ANALYSE how gender expectations and media portrayals together could shape the role Aisha adopts within the debating team.",
+                    "question": "Analyse how gender expectations and media portrayals together could shape the role Aisha adopts within the debating team.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Aisha is a Year 11 student in a school debating team of six, most of whom are boys. Her coach has encouraged her to take the speaker role. Some teammates have said that debating is not really for girls, while the school newsletter regularly features boys as the team's leaders.",
@@ -4209,7 +4209,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-2-8-n0",
-                    "question": "EXPLAIN how one social factor, the acceptance Lena received from the cast, contributed to her sense of belonging.",
+                    "question": "Explain how one social factor, the acceptance Lena received from the cast, contributed to her sense of belonging.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Lena moves to a new town at the start of Year 11 and joins the school musical society. For her first month she feels like an outsider, but after the cast invites her to rehearsal lunches, she begins to feel that she belongs.",
@@ -4266,7 +4266,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-2-8-n0-n1",
-                    "question": "DISCUSS whether a sense of belonging within a group depends more on acceptance by group members or on shared interests.",
+                    "question": "Discuss whether a sense of belonging within a group depends more on acceptance by group members or on shared interests.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Two Year 11 students join the same community environmental group. Kofi is warmly welcomed by the members and quickly becomes friends with them, but he does not share their interest in the environment. Priya cares deeply about the cause but spends most meetings on the edge of conversations, because the other members seem to have formed their own friendships.",
@@ -4329,7 +4329,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-2-9-n0",
-                    "question": "DEMONSTRATE, using this example, how gender expectations can shape the specific roles individuals adopt within the group.",
+                    "question": "Demonstrate, using this example, how gender expectations can shape the specific roles individuals adopt within the group.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 group of friends is planning a school camp. The boys are expected to organise the transport, and the girls are expected to plan the meals, even though several members would prefer to swap.",
@@ -4385,7 +4385,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-2-9-n0-n1",
-                    "question": "ANALYSE how gender expectations can both limit and enable the specific roles individuals adopt within groups.",
+                    "question": "Analyse how gender expectations can both limit and enable the specific roles individuals adopt within groups.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A community garden group of eight volunteers has always had a male treasurer and a female secretary. When Tomas, a Year 11 student, offers to take on the secretary role, some members suggest he should stick to heavy lifting. Maya, also a Year 11 student, asks to lead the planting project and is accepted without comment.",
@@ -4447,7 +4447,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-2-10-n0",
-                    "question": "OUTLINE two advantages and two disadvantages of using observation for this research.",
+                    "question": "Outline two advantages and two disadvantages of using observation for this research.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 11 student plans to use observation to study how students share jobs in lunchtime group projects. She will watch groups from a corner of the library and record what each member does, without speaking to them.",
@@ -4504,7 +4504,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-2-10-n0-n1",
-                    "question": "CONSTRUCT an observation plan that sets out how Ben will conduct and record his observations of group roles, and how he will present his research findings.",
+                    "question": "Construct an observation plan that sets out how Ben will conduct and record his observations of group roles, and how he will present his research findings.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Ben is researching how roles are shared in his drama group of six Year 11 students. He can observe four weekly rehearsals, sitting at the edge of the room with a notebook, and must present his findings to his class.",
@@ -4567,7 +4567,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-2-11-n0",
-                    "question": "SUMMARISE the research findings by stating the main role adopted by each student and one pattern across the group.",
+                    "question": "Summarise the research findings by stating the main role adopted by each student and one pattern across the group.",
                     "verb": "SUMMARISE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student observed a study group of four Year 11 students across three sessions and tallied how often each member was seen in each role. Lena: leader 9, note-taker 3, encourager 2. Tomas: leader 1, note-taker 8, encourager 1. Maya: leader 3, note-taker 2, encourager 6. Jack: leader 1, note-taker 2, encourager 5.",
@@ -4624,7 +4624,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-2-11-n0-n1",
-                    "question": "JUSTIFY the choice of a table and a bar graph, rather than a written summary alone, for presenting these research findings to the class.",
+                    "question": "Justify the choice of a table and a bar graph, rather than a written summary alone, for presenting these research findings to the class.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The student must present her research findings on the specific roles of four group members to her Year 11 class. She can give a short oral presentation with a handout, and she has tallies for three sessions for each student.",
@@ -4693,7 +4693,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-3-1-n0",
-                    "question": "OUTLINE the five power bases that Hannah could use to influence her teammates, giving one example of each.",
+                    "question": "Outline the five power bases that Hannah could use to influence her teammates, giving one example of each.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Hannah is captain of a Year 11 netball team that is planning a fundraising tournament. Her teammates follow her instructions, and she also decides which players start each match and how the team's money is spent.",
@@ -4749,7 +4749,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-3-1-n0-n1",
-                    "question": "DISTINGUISH between the legitimate power held by Mei and the referent power held by Sam.",
+                    "question": "Distinguish between the legitimate power held by Mei and the referent power held by Sam.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: In a Year 11 volunteer group that runs the school canteen, Mei is the appointed coordinator who sets the roster. Sam has no formal position, but teammates copy his calm manner during busy lunch periods and often follow his lead because they admire the way he treats customers.",
@@ -4811,7 +4811,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-3-2-n0",
-                    "question": "EXPLAIN one likely impact of a coach using coercive power on the individuals in a school netball team.",
+                    "question": "Explain one likely impact of a coach using coercive power on the individuals in a school netball team.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A school netball coach responds to missed training by warning that players who miss another session will be removed from the team for the rest of the season. Several players now attend every session but seldom speak up during training.",
@@ -4866,7 +4866,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-3-2-n0-n1",
-                    "question": "ASSESS the impact of the power bases Lina uses on individuals and on the group's performance.",
+                    "question": "Assess the impact of the power bases Lina uses on individuals and on the group's performance.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Lina captains a Year 11 debating team of five. She sets the speaking order, gives extra speaking time to members who prepare well, and reminds the team that it could be removed from the competition if members miss meetings. The team has won two of its last six debates, and two members say they feel unsure about contributing ideas.",
@@ -4928,7 +4928,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-11-2-3-3-n0",
-                    "question": "DESCRIBE each of the four leadership styles represented by these committee members, and give one feature of each.",
+                    "question": "Describe each of the four leadership styles represented by these committee members, and give one feature of each.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 11 committee organising a school fete is debating how to run its meetings. One member wants the chair to decide everything alone, another wants a vote on every decision, a third wants members to get on with tasks with little direction, and a fourth wants the committee inspired by a shared vision.",
@@ -4983,7 +4983,7 @@
                   },
                   {
                     "id": "prompt-cafs-11-2-3-3-n0-n1",
-                    "question": "APPLY self-leadership and leadership adaptability to show how Oscar could lead the team through this change.",
+                    "question": "Apply self-leadership and leadership adaptability to show how Oscar could lead the team through this change.",
                     "verb": "APPLY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Oscar is the new captain of a Year 11 football team after a coach who used a strict, top-down approach left the school. About half the team is used to being told exactly what to do, while the others want more say. Oscar has to lead the first training session next week and wants to manage his own nerves beforehand.",
@@ -24787,7 +24787,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-12-6-1-5-n0",
-                    "question": "CALCULATE the labour force and the participation rate for this town, showing your working.",
+                    "question": "Calculate the labour force and the participation rate for this town, showing your working.",
                     "verb": "CALCULATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A regional town has 12,000 residents aged 15 years and over. Of these, 4,100 are employed full time, 2,500 are employed part time and 400 are unemployed and actively looking for work. All other residents aged 15 and over are not in the labour force.",
@@ -25017,7 +25017,7 @@
                   },
                   {
                     "id": "prompt-cafs-12-6-1-6-n0-n1",
-                    "question": "INTERPRET the council data to identify the current trends in labour force participation by gender and age.",
+                    "question": "Interpret the council data to identify the current trends in labour force participation by gender and age.",
                     "verb": "INTERPRET",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A regional council report compares labour force data over ten years. For women aged 25 to 54, the participation rate rose from 62 per cent to 74 per cent. For men aged 25 to 54, it moved from 91 per cent to 90 per cent. For people aged 55 to 64, the participation rate rose from 50 per cent to 66 per cent.",
@@ -25138,7 +25138,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-12-6-1-7-n0",
-                    "question": "ACCOUNT for the finding that people aged 20 to 24 are more likely to be employed part time than people aged 35 to 44.",
+                    "question": "Account for the finding that people aged 20 to 24 are more likely to be employed part time than people aged 35 to 44.",
                     "verb": "ACCOUNT",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A student researching labour force participation across the life span finds that people aged 20 to 24 are more likely to be employed part time than people aged 35 to 44, and that the unemployment rate is higher for the younger group.",
@@ -25194,7 +25194,7 @@
                   },
                   {
                     "id": "prompt-cafs-12-6-1-7-n0-n1",
-                    "question": "ANALYSE how unemployment and the move from full-time to part-time employment affect labour force participation for people aged 55 to 64.",
+                    "question": "Analyse how unemployment and the move from full-time to part-time employment affect labour force participation for people aged 55 to 64.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A researcher is examining labour force participation for people aged 55 to 64. Some of them have recently lost full-time jobs and are looking for work, while others have moved from full-time to part-time hours to ease into retirement.",
@@ -25257,7 +25257,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-12-6-1-8-n0",
-                    "question": "CLASSIFY the work pattern of each person using the terms full-time, part-time, casual, permanent, temporary, self-employed, shift work or seasonal.",
+                    "question": "Classify the work pattern of each person using the terms full-time, part-time, casual, permanent, temporary, self-employed, shift work or seasonal.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Four people describe their work to a careers adviser. Mai works 38 hours a week on an ongoing contract with paid leave and no set end date. Dev runs his own plumbing business, is paid per job and sets his own hours. Chloe is rostered at a cafe, with hours that change each week and no guaranteed minimum. Ali is employed for three months each year during the fruit harvest.",
@@ -25314,7 +25314,7 @@
                   },
                   {
                     "id": "prompt-cafs-12-6-1-8-n0-n1",
-                    "question": "DISCUSS the benefits and limitations of working remotely for Rosa.",
+                    "question": "Discuss the benefits and limitations of working remotely for Rosa.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Rosa is a parent of two primary school children. Her employer offers her the option of working remotely two days a week, with the other three days on site under a fixed roster.",
@@ -25700,7 +25700,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-12-6-2-2-n0",
-                    "question": "DESCRIBE one social factor that could influence the patterns of work Lina takes up.",
+                    "question": "Describe one social factor that could influence the patterns of work Lina takes up.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Lina, 27, is a sole parent of a preschool child. She has recently moved to a regional town where most jobs are seasonal or based on shifts.",
@@ -25756,7 +25756,7 @@
                   },
                   {
                     "id": "prompt-cafs-12-6-2-2-n0-n1",
-                    "question": "ANALYSE the relationship between the patterns of work held by Oscar and Hannah and the social factors that shape them.",
+                    "question": "Analyse the relationship between the patterns of work held by Oscar and Hannah and the social factors that shape them.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In a regional town where agriculture is the main industry, many residents work seasonally, and local employment is shaped by changing technology, the cost of childcare and limited public transport. Oscar, 58, works casually in a packing shed, while Hannah, 35, has moved from full-time to part-time work since the birth of her second child.",
@@ -26080,7 +26080,7 @@
                 "prompts": [
                   {
                     "id": "prompt-cafs-12-6-3-3-n0",
-                    "question": "DESCRIBE how TWO workplace structures could support Kate's return to work.",
+                    "question": "Describe how TWO workplace structures could support Kate's return to work.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: Kate works in an office and is returning from parental leave. She has asked her employer about working three days a week while her baby settles into childcare.",
@@ -26136,7 +26136,7 @@
                   },
                   {
                     "id": "prompt-cafs-12-6-3-3-n0-n1",
-                    "question": "ANALYSE how legislation, work conditions and workplace culture interact to determine whether Mustafa can use his carer's leave without disadvantage.",
+                    "question": "Analyse how legislation, work conditions and workplace culture interact to determine whether Mustafa can use his carer's leave without disadvantage.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Mustafa works in a warehouse covered by an award. He has taken carer's leave to attend his father's medical appointments, and his supervisor has said this will 'affect his chances' of promotion. The workplace has a grievance procedure available to staff.",
