@@ -142,6 +142,27 @@ const QuestionHeading: React.FC<{
     <h2 {...rest}>{children}</h2>
   );
 
+/**
+ * A stem split into its ask and its body. `head` is the heading's text, or null
+ * when there is none; `body` is what is drawn beneath it, or null.
+ *
+ * A one-line stem is all head. A stem of several lines takes its first line as
+ * the ask, which keeps the heading's size and weight, and draws the rest as body
+ * text: a long, structured stem (a list of inputs, a worked example) is far easier
+ * to read at body weight than at heading weight. A stem that opens with a code
+ * fence has no ask line, so the whole of it is body.
+ */
+const splitQuestionStem = (question: string): { head: string | null; body: string | null } => {
+  const trimmed = question.trim();
+  if (/^```/.test(trimmed)) return { head: null, body: trimmed };
+  const match = trimmed.match(/^([^\n]*)\n([\s\S]*)$/);
+  if (!match) return { head: trimmed, body: null };
+  // Drop only the blank lines between the ask and the body, so a code block's
+  // own indentation survives.
+  const body = match[2].replace(/^(?:[ \t]*\r?\n)+/, '').trimEnd();
+  return { head: match[1].trimEnd(), body: body || null };
+};
+
 const MeshOverlay = ({
   opacity = 'opacity-[0.03]',
   color = '%23ffffff',
@@ -534,10 +555,15 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
     ? prompt.scenario.replace(/\s+/g, ' ').trim()
     : 'Includes an image';
   const pastHsc = useMemo(() => getPastHscLabel(prompt), [prompt]);
+  // The stem's ask (the heading) and its body, for a stem of several lines.
+  const questionStem = useMemo(() => splitQuestionStem(prompt.question), [prompt.question]);
   // A past paper's scenario is drawn in the parts the paper prints it in.
   const pastHscScenario = useMemo(
-    () => (prompt.isPastHSC && prompt.scenario ? splitPastHscScenario(prompt.scenario) : null),
-    [prompt.isPastHSC, prompt.scenario]
+    () =>
+      prompt.isPastHSC && prompt.scenario
+        ? splitPastHscScenario(prompt.scenario, !!prompt.scenarioImage)
+        : null,
+    [prompt.isPastHSC, prompt.scenario, prompt.scenarioImage]
   );
   // Filler for the void a short question leaves — see the block that uses it.
   // Keyed off the absence of a real scenario rather than of the scenario
@@ -1146,25 +1172,44 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   {/* A stem that prints code (2026 SE Q31(a) gives students the
                     import line) holds a block, which an h2 cannot: it keeps the
                     heading role on a div instead. */}
-                  <QuestionHeading
-                    hasBlock={/^\s*```/m.test(prompt.question)}
-                    className="font-medium text-[rgb(var(--color-text-primary))] light:text-slate-900 font-serif tracking-tight break-words"
-                    style={{ fontSize: `${fontSize * 1.2}px`, lineHeight: 1.3 }}
-                  >
-                    {/* The verb opens its guide. It has always been drawn
-                      bold, accent-coloured and underlined — a hyperlink in
-                      everything but behaviour — while the only real trigger was
-                      a chip up in the header dressed exactly like the "4 Marks"
-                      and "Band 2" chips that state facts and do nothing. The
-                      affordance was on the wrong element. Not in Exam Mode,
-                      where the guide is assistance. */}
-                    {renderFormattedText(
-                      prompt.question,
-                      highlightKeywords,
-                      highlightVerb,
-                      examMode ? undefined : onVerbClick
-                    )}
-                  </QuestionHeading>
+                  {/* The verb opens its guide. It has always been drawn
+                    bold, accent-coloured and underlined — a hyperlink in
+                    everything but behaviour — while the only real trigger was
+                    a chip up in the header dressed exactly like the "4 Marks"
+                    and "Band 2" chips that state facts and do nothing. The
+                    affordance was on the wrong element. Not in Exam Mode,
+                    where the guide is assistance. The verb is clickable in the
+                    body too, wherever it appears. */}
+                  {questionStem.head !== null && (
+                    <QuestionHeading
+                      hasBlock={/^\s*```/m.test(questionStem.head)}
+                      className="font-medium text-[rgb(var(--color-text-primary))] light:text-slate-900 font-serif tracking-tight break-words"
+                      style={{ fontSize: `${fontSize * 1.2}px`, lineHeight: 1.3 }}
+                    >
+                      {renderFormattedText(
+                        questionStem.head,
+                        highlightKeywords,
+                        highlightVerb,
+                        examMode ? undefined : onVerbClick
+                      )}
+                    </QuestionHeading>
+                  )}
+                  {/* A div, not a p: the body can hold a list, a code block or a
+                    table, which a p cannot. Body weight, so a long stem reads as
+                    its instructions rather than as a second heading. */}
+                  {questionStem.body !== null && (
+                    <div
+                      className={`${questionStem.head !== null ? 'mt-3' : ''} font-normal text-[rgb(var(--color-text-primary))] light:text-slate-900 font-serif leading-relaxed break-words`}
+                      style={{ fontSize: `${fontSize}px` }}
+                    >
+                      {renderFormattedText(
+                        questionStem.body,
+                        highlightKeywords,
+                        highlightVerb,
+                        examMode ? undefined : onVerbClick
+                      )}
+                    </div>
+                  )}
                   {/* Curator controls: hover-revealed on pointer devices; on
                     phones (no hover) they sit in flow under the question
                     instead of absolutely positioned into the header. */}

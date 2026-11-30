@@ -463,6 +463,49 @@ describe('list markers in prose', () => {
     );
   });
 
+  it('renders a NESA • bullet as a list item, with the same marker and hang', () => {
+    const html = markup('• first point');
+
+    expect(html).toContain('min-width:1.5rem;margin-right:0.25rem');
+    expect(html).toContain('padding-left:calc(1.5rem + 0.25rem)');
+    const { container } = render(<div>{renderFormattedText('• first point')}</div>);
+    expect(container.textContent).toBe('•first point');
+  });
+
+  it('renders an en dash bullet (–) as a list item, with the same marker and hang', () => {
+    const html = markup('– the correct sum of offsets.');
+
+    expect(html).toContain('min-width:1.5rem;margin-right:0.25rem');
+    expect(html).toContain('padding-left:calc(1.5rem + 0.25rem)');
+    const { container } = render(
+      <div>{renderFormattedText('– the correct sum of offsets.')}</div>
+    );
+    expect(container.textContent).toBe('•the correct sum of offsets.');
+  });
+
+  it('indents a ◊ sub-bullet one nesting level deeper than the bullets around it', () => {
+    const html = markup('• parent point\n◊ sub point\n• next point');
+    // Each list item's row is the div with the padding for its level.
+    const levels = [...html.matchAll(/<div style="padding-left:(\d+)px">/g)].map((m) => m[1]);
+
+    expect(levels).toEqual(['0', '20', '0']);
+    expect(html).toContain('min-width:1.5rem;margin-right:0.25rem');
+  });
+
+  it('keeps a ◊ sub-bullet under an indented bullet one level deeper than that bullet', () => {
+    const levels = [
+      ...markup('  • parent\n  ◊ sub').matchAll(/<div style="padding-left:(\d+)px">/g),
+    ].map((m) => m[1]);
+
+    expect(levels).toEqual(['20', '40']);
+  });
+
+  it('does not treat an en dash minus, a unicode minus or an em dash as a list item', () => {
+    for (const text of ['–5 degrees', '−4 + 1', '— an aside', 'Inputs – the sum']) {
+      expect(markup(text), text).not.toContain('min-width');
+    }
+  });
+
   it('leaves a line that is not a list item as a plain block', () => {
     const html = markup('A sentence, not a list.');
 
