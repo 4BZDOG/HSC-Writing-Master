@@ -1,5 +1,27 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-11-30 (Code and data questions for the two computing courses; code displays as code)
+
+- **Added (DATA_VERSION 2.90.0).** Software Engineering: 32 code questions, one per programming dot point that had
+  none (3–5 marks; Python, NESA-style pseudocode, SQL with its tables, one pseudo-assembly), in the exam's forms:
+  trace and state output, find and fix the error, complete the function, write the query, design the test data.
+  Every Python fragment and answer was run and every SQL query run on its tables; pseudocode was hand-traced. Four
+  fragments fail on purpose (the failing test, merge-conflict markers, a fragment assuming an open database
+  connection, the type error the student must find). Enterprise Computing: 34 data-stimulus questions (4–5 marks), one
+  per dot point where a small invented table suits it (11 dot points left alone where data would be forced); every
+  figure in the answers was recomputed from its table.
+- **Changed.** Code in a question now reads as code and stands apart from the prose around it. A fenced block is a
+  bordered, upright monospace panel with a label from its fence or its shape (Python, Pseudocode, SQL, Assembly,
+  Data, else Code); wide lines scroll inside the panel, which takes keyboard focus; no keyword, verb or maths
+  formatting reaches inside it. Inline `code` is drawn as code too, so `pw_check` is no longer a subscript (45
+  identifiers in the shipped prose of both courses were marked as inline code). Tables in a scenario are set upright
+  with aligned digits rather than in the scenario's italic serif.
+- **Fixed.** The plain scenario (question card and carousel) was a `<p>`, which cannot hold a code block or a table;
+  the browser split it and the code inherited italics. It is a `<div>`. The one stem that prints code (2026 SE
+  Q31(a)) keeps its heading role on a div, since an `<h2>` cannot hold a block either.
+- **Fixed.** Seven Missing Terms found on this PR's questions (six on the 2026 SE/EC papers) added; NESA's samples
+  unchanged. Missing Terms and Off-Syllabus Terms read 0 library-wide.
+
 ## [Unreleased] - 2026-11-30 (The 2026 HSC papers: Software Engineering and Enterprise Computing)
 
 - **Added (DATA_VERSION 2.89.0).** The two online exams. NESA publishes no PDF paper for them; the 2026 questions

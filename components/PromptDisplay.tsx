@@ -127,6 +127,21 @@ interface PromptDisplayProps {
   showToast?: (message: string, type: ToastType) => void;
 }
 
+/** The question stem: an h2, or a div in the heading role when the stem holds a code block. */
+const QuestionHeading: React.FC<{
+  hasBlock: boolean;
+  className: string;
+  style: React.CSSProperties;
+  children: React.ReactNode;
+}> = ({ hasBlock, children, ...rest }) =>
+  hasBlock ? (
+    <div role="heading" aria-level={2} {...rest}>
+      {children}
+    </div>
+  ) : (
+    <h2 {...rest}>{children}</h2>
+  );
+
 const MeshOverlay = ({
   opacity = 'opacity-[0.03]',
   color = '%23ffffff',
@@ -1128,7 +1143,11 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                     70 characters a line, but the product owner ruled that a card
                     left empty down its right side reads as unfinished, so the
                     text runs to the card's padding. See DesignSpec §4, "Measure". */}
-                  <h2
+                  {/* A stem that prints code (2026 SE Q31(a) gives students the
+                    import line) holds a block, which an h2 cannot: it keeps the
+                    heading role on a div instead. */}
+                  <QuestionHeading
+                    hasBlock={/^\s*```/m.test(prompt.question)}
                     className="font-medium text-[rgb(var(--color-text-primary))] light:text-slate-900 font-serif tracking-tight break-words"
                     style={{ fontSize: `${fontSize * 1.2}px`, lineHeight: 1.3 }}
                   >
@@ -1145,7 +1164,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                       highlightVerb,
                       examMode ? undefined : onVerbClick
                     )}
-                  </h2>
+                  </QuestionHeading>
                   {/* Curator controls: hover-revealed on pointer devices; on
                     phones (no hover) they sit in flow under the question
                     instead of absolutely positioned into the header. */}
@@ -1360,7 +1379,9 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                             the text's width, and the thin rule on the paragraph carries
                             the quotation there instead. */}
                             <Quote className="absolute -top-3 -left-2 w-6 h-6 text-slate-500/20 light:text-slate-500/30 transform rotate-180 max-sm:hidden" />
-                            <p
+                            {/* A div, not a p: a scenario's code block or data
+                              table is block content, which a p cannot hold. */}
+                            <div
                               className="text-[rgb(var(--color-text-primary))] light:text-slate-800 leading-relaxed font-serif italic pl-6 pr-2 break-words max-sm:pl-2.5 max-sm:pr-0 max-sm:border-l-2 max-sm:border-white/20 light:max-sm:border-slate-300"
                               style={{ fontSize: `${fontSize}px` }}
                             >
@@ -1369,7 +1390,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                                 highlightKeywords,
                                 highlightVerb
                               )}
-                            </p>
+                            </div>
                           </div>
                         ) : (
                           /* Compact empty state — a single row, so a scenario-less
