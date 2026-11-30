@@ -1744,7 +1744,10 @@ function renderLine(
 
   // Check for Lists using new RegExp constructor.
   // Double escape backslashes for string literal: \\d+
-  const listMatch = line.match(new RegExp('^(\\s*)([\\*\\-]|\\d+\\.)\\s+(.*)'));
+  // NESA papers write bullets as • (and sometimes –, an en dash), and marking
+  // guides nest a sub-bullet as ◊. Each needs a space after it, so –5 and a
+  // minus sign stay plain text; the em dash (—) is deliberately not a marker.
+  const listMatch = line.match(new RegExp('^(\\s*)([\\*\\-•–◊]|\\d+\\.)\\s+(.*)'));
 
   let content = line;
   let isListItem = false;
@@ -1756,6 +1759,9 @@ function renderLine(
     indentLevel = listMatch[1].length;
     listMarker = listMatch[2];
     content = listMatch[3];
+    // A ◊ sub-bullet sits one nesting level (two columns, as a nested "  -"
+    // would) deeper than the bullets around it.
+    if (listMarker === '◊') indentLevel += 2;
   }
 
   const parts = processInlineFormatting(content, verbRegex, keywordRegex, onVerbClick, codeSpans);

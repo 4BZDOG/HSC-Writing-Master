@@ -13,7 +13,8 @@ import { useScenarioImage } from '../hooks/useScenarioImage';
  * A stimulus the paper prints as a table, chart or slideshow comes with its
  * screenshot (`image`): the screenshot is drawn where the stimulus is, and the
  * text it was held as (which is what the marker reads) folds away under "Read
- * as text".
+ * as text", with the figure's bracketed descriptions (`imageDescriptions`). With
+ * no screenshot, those descriptions are the figure, so they show in place.
  */
 const PastHscScenario: React.FC<{
   parts: PastHscScenarioParts;
@@ -31,6 +32,13 @@ const PastHscScenario: React.FC<{
       {/* One line of the paper per block: the renderer draws each newline as one. */}
       {renderFormattedText(parts.stimulus.lines.join('\n'), keywords, verb)}
     </blockquote>
+  ) : null;
+  const descriptions = parts.imageDescriptions?.length ? (
+    <div className="space-y-2 leading-relaxed break-words">
+      {parts.imageDescriptions.map((line, i) => (
+        <p key={i}>{line}</p>
+      ))}
+    </div>
   ) : null;
 
   return (
@@ -65,6 +73,15 @@ const PastHscScenario: React.FC<{
         </div>
       )}
 
+      {!image && descriptions && (
+        <div
+          className="text-[rgb(var(--color-text-primary))] light:text-slate-800 font-serif"
+          style={{ fontSize: `${fontSize}px` }}
+        >
+          {descriptions}
+        </div>
+      )}
+
       {image ? (
         <figure data-testid="past-hsc-figure" className="space-y-2">
           {loading ? (
@@ -83,12 +100,15 @@ const PastHscScenario: React.FC<{
           ) : (
             <p className="text-xs text-muted py-2">Image unavailable.</p>
           )}
-          {stimulusText && (
+          {(stimulusText || descriptions) && (
             <details className="text-sm">
               <summary className="cursor-pointer t-label text-slate-400 light:text-slate-600">
                 Read as text
               </summary>
-              <div className="mt-2">{stimulusText}</div>
+              <div className="mt-2 space-y-3">
+                {stimulusText}
+                {descriptions}
+              </div>
             </details>
           )}
         </figure>

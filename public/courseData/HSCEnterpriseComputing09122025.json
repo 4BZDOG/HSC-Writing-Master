@@ -8217,7 +8217,7 @@
                   },
                   {
                     "id": "prompt-ec-hsc-2026-26",
-                    "question": "Assess the effectiveness of the tournament’s visualisation system in producing insights for viewers.\nIn your answer, consider:\nData integrity\nUser experience\nSocial and ethical issues.\nSupport your answer with reference to the slides.",
+                    "question": "Assess the effectiveness of the tournament’s visualisation system in producing insights for viewers.\nIn your answer, consider:\n- Data integrity\n- User experience\n- Social and ethical issues.\nSupport your answer with reference to the slides.",
                     "totalMarks": 8,
                     "verb": "ASSESS",
                     "linkedOutcomes": [
@@ -12107,7 +12107,7 @@
                   },
                   {
                     "id": "prompt-ec-hsc-2026-21a",
-                    "question": "A cell in WasteUnits is empty/blank.\nDescribe an error that could occur due to this missing value.",
+                    "question": "A cell in `WasteUnits` is empty/blank.\nDescribe an error that could occur due to this missing value.",
                     "totalMarks": 2,
                     "verb": "DESCRIBE",
                     "linkedOutcomes": [
@@ -12148,7 +12148,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the “WasteUnits” field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
+                    "scenario": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the `WasteUnits` field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(a)",
@@ -14144,7 +14144,7 @@
                     "question": "Interpret the spreadsheet's correlation result for these two columns, and explain one limitation of using it to decide how many promotional emails to send next week.",
                     "verb": "INTERPRET",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A gym manager tests whether promotional emails relate to new sign-ups. The table shows the weekly figures for eight weeks. The spreadsheet's statistical analysis, using the CORREL function, returns 0.98 for the two columns.\n\n| Week | Emails sent | New sign-ups |\n| --- | --- | --- |\n| 1 | 120 | 14 |\n| 2 | 150 | 17 |\n| 3 | 90 | 9 |\n| 4 | 200 | 25 |\n| 5 | 170 | 19 |\n| 6 | 60 | 8 |\n| 7 | 180 | 22 |\n| 8 | 140 | 15 |",
+                    "scenario": "Hypothetical: A gym manager tests whether promotional emails relate to new sign-ups. The table shows the weekly figures for eight weeks. The spreadsheet's statistical analysis, using the `CORREL` function, returns 0.98 for the two columns.\n\n| Week | Emails sent | New sign-ups |\n| --- | --- | --- |\n| 1 | 120 | 14 |\n| 2 | 150 | 17 |\n| 3 | 90 | 9 |\n| 4 | 200 | 25 |\n| 5 | 170 | 19 |\n| 6 | 60 | 8 |\n| 7 | 180 | 22 |\n| 8 | 140 | 15 |",
                     "markingCriteria": "4 marks: Interprets the correlation of 0.98 with values from the table, explains one limitation of using it for the decision, and refers to a chart showing the relationship\n3 marks: Interprets the correlation and explains one limitation of using it, with reference to the data\n2 marks: Describes the correlation value or the spreadsheet function without interpreting it for the decision\n1 mark: Provides some relevant information about statistical analysis",
                     "keywords": [
                       "statistical analysis",
@@ -14776,7 +14776,7 @@
                   },
                   {
                     "id": "prompt-ec-08-4m",
-                    "question": "A database for a local sports club has a 'Players' table (PlayerID, PlayerName, TeamID) and a 'Teams' table (TeamID, TeamName). Outline how these tables are related and write a simple SQL query to list the names of all players on the 'Sharks' team.",
+                    "question": "A database for a local sports club has a `Players` table (PlayerID, PlayerName, TeamID) and a `Teams` table (TeamID, TeamName). Outline how these tables are related and write a simple SQL query to list the names of all players on the 'Sharks' team.",
                     "totalMarks": 4,
                     "verb": "OUTLINE",
                     "scenario": "Hypothetical: A local sports club stores its players and teams in a relational database. The club secretary needs a quick list of every player on the Sharks team for the season roster.",
@@ -14901,7 +14901,7 @@
                   },
                   {
                     "id": "prompt-ec-hsc-2026-18",
-                    "question": "Write a SQL query to return employees in the IT department whose salaries are greater than $50 000, displaying:\nemployee’s first name and last name\nthe department they work in\nthe salary they earn.",
+                    "question": "Write a SQL query to return employees in the IT department whose salaries are greater than $50 000, displaying:\n- employee’s first name and last name\n- the department they work in\n- the salary they earn.",
                     "totalMarks": 3,
                     "verb": "CONSTRUCT",
                     "linkedOutcomes": [
@@ -15013,7 +15013,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the “WasteUnits” field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
+                    "scenario": "A school canteen wants to analyse sales data in order to improve stock ordering and reduce waste.\nAll data is entered into a spreadsheet and items discarded are recorded in the `WasteUnits` field.\nBelow is a sample of the spreadsheet.\nStimulus: Spreadsheet sample, columns Date, ItemName, Category, UnitsSold, UnitPrice, Supplier, WasteUnits. Rows: 02-02-2026, Water, Drinks, 54, $2.00, AquaCo, 0; 03-02-2026, Muffin, BakedGoods, 32, $3.50, BakeHouse, 4; 03-02-2026, Salad, Meals, 19, $6.00, FreshCo, WasteUnits blank; 03-02-2026, Wrap, Meals, 15, $8.00, FreshCo, 5.",
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(c)",
