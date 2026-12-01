@@ -1,8 +1,9 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { EvaluationResult, Prompt, UserFeedback, HierarchyContext } from '../types';
 import { getBandConfig, renderFormattedText, VERB_HIGHLIGHT_CLASS } from '../utils/renderUtils';
 import { expectsCodeAnswer } from '../utils/codeAnswer';
+import { splitQuestionStem } from '../utils/questionStem';
 import {
   Settings2,
   Loader2,
@@ -74,6 +75,10 @@ interface EvaluationDisplayProps {
  * column beside the next step and the rewrite, so the top of the report is one
  * screen with no empty margin beside it.
  */
+/** The question's heading in the report header: the whole stem, or a structured stem's ask. */
+const QUESTION_HEAD_CLASS =
+  'text-xl md:text-2xl font-serif font-medium text-slate-900 dark:text-white leading-snug';
+
 const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
   result,
   prompt,
@@ -136,6 +141,12 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
   // Band N's canonical colour equals Tier N's, so the cap note wears the same
   // hue as the "Band N goal" card beside it (see getBandConfig / BandGoalCard).
   const capConfig = getBandConfig(maxBand);
+
+  const questionStem = useMemo(() => {
+    const stem = splitQuestionStem(prompt.question);
+    return { ...stem, headHoldsBlock: /^\s*```/m.test(stem.head ?? '') };
+  }, [prompt.question]);
+  const questionHead = renderFormattedText(questionStem.head ?? '', prompt.keywords, prompt.verb);
 
   // Auto-scroll the trail rail to its leaf on overflow, matching Breadcrumb.tsx:
   // the deepest segment (the exact dot point marked) is the most useful, but a
@@ -259,9 +270,22 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
             {marksLabel(prompt.totalMarks)}
           </span>
         </div>
-        <h2 className="text-xl md:text-2xl font-serif font-medium text-slate-900 dark:text-white leading-snug">
-          {renderFormattedText(prompt.question, prompt.keywords, prompt.verb)}
-        </h2>
+        {/* A structured stem keeps its first line as the heading and draws the rest
+            as body text beneath it, as the writing card does (see PromptDisplay). A
+            stem that opens with a code block is all head, in a div in the heading
+            role, since an h2 cannot hold a block. */}
+        {questionStem.headHoldsBlock ? (
+          <div role="heading" aria-level={2} className={QUESTION_HEAD_CLASS}>
+            {questionHead}
+          </div>
+        ) : (
+          <h2 className={QUESTION_HEAD_CLASS}>{questionHead}</h2>
+        )}
+        {questionStem.body !== null && (
+          <div className="font-normal font-serif text-base md:text-lg text-slate-800 dark:text-slate-200 leading-relaxed break-words">
+            {renderFormattedText(questionStem.body, prompt.keywords, prompt.verb)}
+          </div>
+        )}
         <HighlightKey hasVerb={!!prompt.verb} hasTerms={(prompt.keywords?.length ?? 0) > 0} />
       </header>
 

@@ -1841,7 +1841,7 @@
                   },
                   {
                     "id": "prompt-swe-11-12-cp-oop-pop-stg11-03-n0-n2",
-                    "question": "Construct three test cases for discount() that would detect the error in the function. For each test case, give the input, the expected output and what the test checks.",
+                    "question": "Construct three test cases for `discount()` that would detect the error in the function. For each test case, give the input, the expected output and what the test checks.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A shop's rule is that any order of $100 or more receives a 10% discount, so the customer pays 90% of the total. The developer has written this function, which must be unit tested before release:\n```python\ndef discount(total):\n    \"\"\"Return the amount to pay. Orders of 100 or more get 10% off.\"\"\"\n    if total > 100:\n        return total * 9 // 10\n    else:\n        return total\n\norder_total = 250\nprint('Amount to pay:', discount(order_total))\n```",
@@ -3489,7 +3489,7 @@
                     "question": "Apply the pseudocode in the scenario to trace the state variable and the motor after each of four button presses, starting with the motor off.",
                     "verb": "APPLY",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student is programming a mechatronic device, a small fan switched on and off by one push button on a microcontroller. The pseudocode runs on each press and uses a state variable, where 0 means off and 1 means on:\nIF state = 0 THEN\n    SET state TO 1\nELSE\n    SET state TO 0\nEND IF",
+                    "scenario": "Hypothetical: A student is programming a mechatronic device, a small fan switched on and off by one push button on a microcontroller. The pseudocode runs on each press and uses a state variable, where 0 means off and 1 means on:\n```pseudocode\nIF state = 0 THEN\n    SET state TO 1\nELSE\n    SET state TO 0\nEND IF\n```",
                     "markingCriteria": "4 marks: Applies the pseudocode to trace the state variable and motor after each of four presses, with the branch that causes each change\n3 marks: Applies the algorithm correctly for THREE of the four presses, with the state and motor stated for each\n2 marks: Traces TWO presses correctly, OR applies the IF logic with one error in the trace\n1 mark: Identifies that the state variable changes with each press",
                     "keywords": [
                       "Algorithms",
@@ -5217,7 +5217,7 @@
                     "question": "Demonstrate desk checking of the written algorithm using the inputs 3, 5 and 0. Record the values of total and count after each step, and state the output.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student has written the algorithm below to add up numbers entered by a user until a 0 is entered.\ntotal = 0\ncount = 0\nREAD number\nWHILE number <> 0\n  total = total + number\n  count = count + 1\n  READ number\nEND WHILE\nDISPLAY total",
+                    "scenario": "Hypothetical: A student has written the algorithm below to add up numbers entered by a user until a 0 is entered.\n```pseudocode\ntotal = 0\ncount = 0\nREAD number\nWHILE number <> 0\n  total = total + number\n  count = count + 1\n  READ number\nEND WHILE\nDISPLAY total\n```",
                     "markingCriteria": "4 marks: Traces the algorithm with inputs 3, 5 and 0, recording total and count after each step; States the output of 8 and its purpose\n3 marks: Traces the algorithm with mostly correct values, and states the output of 8\n2 marks: Traces one or two steps accurately, OR states the output of 8\n1 mark: Identifies an input or output in the written algorithm",
                     "keywords": [
                       "desk checking",
@@ -5446,7 +5446,7 @@
                   },
                   {
                     "id": "prompt-swe-11-12-cp-prf-alg-stg11-06-n0-n2",
-                    "question": "Distinguish between the function average() and the procedure `show_result()` in this algorithm, using how the main algorithm calls each one.",
+                    "question": "Distinguish between the function `average()` and the procedure `show_result()` in this algorithm, using how the main algorithm calls each one.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A teacher's algorithm finds the average mark for a student and then displays the result, using the Python code below.\n```python\ndef average(marks):\n    total = 0\n    for mark in marks:\n        total = total + mark\n    return total / len(marks)\n\ndef show_result(name, avg):\n    print(name, 'average:', avg)\n\nmarks = [60, 75, 90]\navg = average(marks)\nshow_result('Ava', avg)\n```",
@@ -5868,7 +5868,7 @@
                 "prompts": [
                   {
                     "id": "prompt-swe-11-12-cp-prf-dat-stg11-03-n0",
-                    "question": "Classify each of the six values below into its most appropriate standard data type: 'M', 'Maria', TRUE, 17, 3.75 and 14/03/2026.",
+                    "question": "Classify each of the six values below into its most appropriate standard data type: `'M'`, `'Maria'`, `TRUE`, `17`, `3.75` and `14/03/2026`.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A school records system stores each student's initial, first name, enrolment flag, age, grade point average and enrolment date. The development team must choose a data type for each field before creating the database tables.",
@@ -7040,7 +7040,7 @@
                 "prompts": [
                   {
                     "id": "prompt-swe-11-12-cp-prf-scd-stg11-07-n0",
-                    "question": "Classify each of the following typical errors as a syntax, logic or runtime error: a missing closing bracket; a loop that counts from 1 when the marks start at index 0; a misspelled keyword such as 'esle'; and dividing by a variable that holds 0 when the user enters 0.",
+                    "question": "Classify each of the following typical errors as a syntax, logic or runtime error: a missing closing bracket; a loop that counts from 1 when the marks start at index 0; a misspelled keyword such as `esle`; and dividing by a variable that holds 0 when the user enters 0.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A junior developer is reviewing four faults reported by testers in a student's program, and must identify the type of each fault before deciding how to fix it.",
@@ -8462,7 +8462,7 @@
                   },
                   {
                     "id": "prompt-se-hsc-2026-28",
-                    "question": "Write the Python program that does the following.\nInputs\n– the ten (10) letter alphabet string\n– the correct sum of offsets.\nDetermines if the sum of offsets received is correct for the alphabet string received.\nDisplays \"SUCCESS\" if the calculated sum of offsets is correct, otherwise displays \"FAILED\".\nFor example:\n\"FBCDEAGHIJ\", \"3\"\nwould print \"FAILED\" as the only characters in their incorrect positions are F (−5) and A (+5) which results in a value of 0, not 3.\n\"FBCDEAGHIJ\", \"0\"\nwould print \"SUCCESS\".",
+                    "question": "Write the Python program that does the following.\n- **Inputs**\n  - the ten (10) letter alphabet string\n  - the correct sum of offsets.\n- **Determines** if the sum of offsets received is correct for the alphabet string received.\n- **Displays** `SUCCESS` if the calculated sum of offsets is correct, otherwise displays `FAILED`.\n\n**For example:**\n- `\"FBCDEAGHIJ\", \"3\"` would print `FAILED` as the only characters in their incorrect positions are F (−5) and A (+5) which results in a value of 0, not 3.\n- `\"FBCDEAGHIJ\", \"0\"` would print `SUCCESS`.",
                     "totalMarks": 5,
                     "verb": "CONSTRUCT",
                     "linkedOutcomes": [
@@ -8515,7 +8515,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "A Python program is to be written to confirm that data is transmitted correctly. At the start of the transmission, ten (10) letters of the alphabet are sent as a string. The sum of offsets is calculated and sent to the receiving computer as a check.\nThe sum of offsets is calculated by determining how far away each letter is from its correct position in the alphabet. For example, if the inputted string starts with EAC then\n• E would be given −4 (E appears 4 letters before its correct position in the alphabet)\n• A would be given 1 (A appears 1 letter after its correct position in the alphabet)\n• C would be given 0 as it is in the right place.\nBecause −4 + 1 + 0 = −3, the sum of offsets for these three letters would be −3.\nThe correct position of letters in the alphabet are shown.\nStimulus: Two tables of letter positions. The first table has the numbers 1 to 13 across the top row with the letters A to M beneath them, in order. The second table has the numbers 14 to 26 across the top row with the letters N to Z beneath them, in order.",
+                    "scenario": "A Python program is to be written to confirm that data is transmitted correctly. At the start of the transmission, ten (10) letters of the alphabet are sent as a string. The sum of offsets is calculated and sent to the receiving computer as a check.\nThe sum of offsets is calculated by determining how far away each letter is from its correct position in the alphabet. For example, if the inputted string starts with `EAC` then\n• E would be given −4 (E appears 4 letters before its correct position in the alphabet)\n• A would be given 1 (A appears 1 letter after its correct position in the alphabet)\n• C would be given 0 as it is in the right place.\nBecause −4 + 1 + 0 = −3, the sum of offsets for these three letters would be −3.\nThe correct position of letters in the alphabet are shown.\nStimulus: Two tables of letter positions. The first table has the numbers 1 to 13 across the top row with the letters A to M beneath them, in order. The second table has the numbers 14 to 26 across the top row with the letters N to Z beneath them, in order.",
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "28",
@@ -14114,7 +14114,7 @@
                   },
                   {
                     "id": "prompt-1763120000003-web101",
-                    "question": "Analyse how a detailed version control history (e.g., a 'git log') can be used as a tool to improve both code quality and security.",
+                    "question": "Analyse how a detailed version control history (e.g., a `git log`) can be used as a tool to improve both code quality and security.",
                     "totalMarks": 6,
                     "verb": "ANALYSE",
                     "scenario": "Hypothetical: A major software bug has caused a production outage. A senior developer is tasked with not only fixing the bug but also preparing a post-mortem report. They need to analyse the project's Git history to identify the root cause, determine when the bug was introduced, and understand the context of the change to prevent future occurrences.",
@@ -15506,7 +15506,7 @@
                 "prompts": [
                   {
                     "id": "prompt-shell-grep-001",
-                    "question": "Construct a shell script command to search for all occurrences of the error code '500' within a web server log file named 'server.log' and save the output to a new file named 'errors.txt'.",
+                    "question": "Construct a shell script command to search for all occurrences of the error code `500` within a web server log file named `server.log` and save the output to a new file named `errors.txt`.",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A system administrator needs to quickly isolate critical server errors from a massive log file to investigate a crash.",
                     "linkedOutcomes": [
@@ -19170,7 +19170,7 @@
                       "total"
                     ],
                     "markingCriteria": "3 marks: Provides a substantially correct pseudocode algorithm\n2 marks: Provides a pseudocode algorithm that addresses some aspects of the problem\n1 mark: Shows some understanding of the problem or pseudocode",
-                    "scenario": "An algorithm is required by a school to rate the risk of a location for school excursions.\n\nA teacher completes a 10-question survey to assess potential hazards for the location. Each question is given a score from 1 (low) to 5 (high), and the scores are stored in a 10-element integer array called Risks.\n\nThe scores for each question are added to give a total risk score.\n\nThe excursion risk is rated as:\n- Low (total less than 20)\n- Medium (total between 20 – 35)\n- High (total above 35).",
+                    "scenario": "An algorithm is required by a school to rate the risk of a location for school excursions.\n\nA teacher completes a 10-question survey to assess potential hazards for the location. Each question is given a score from 1 (low) to 5 (high), and the scores are stored in a 10-element integer array called `Risks`.\n\nThe scores for each question are added to give a total risk score.\n\nThe excursion risk is rated as:\n- Low (total less than 20)\n- Medium (total between 20 – 35)\n- High (total above 35).",
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "17",

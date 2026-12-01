@@ -539,7 +539,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           : // The same columns in every mode: Exam Mode swaps the rail for its
             // conditions placard rather than widening this card, so the headers
             // of the two cards stay level.
-            'xl:col-span-7 xl:col-start-6 xl:row-start-1 xl:row-span-2'
+            'xl:col-span-7 xl:col-start-6 min-[1880px]:col-span-6 min-[1880px]:col-start-7 xl:row-start-1 xl:row-span-2'
       } flex flex-col gap-6 pt-0 self-start`}
     >
       {/* `self-start` on the column and no flex-1 here: this panel shares a

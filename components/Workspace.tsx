@@ -21,6 +21,7 @@ import Breadcrumb from './Breadcrumb';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
 import { findAndUpdateItem } from '../utils/stateUtils';
 import { getBandRgb } from '../utils/renderUtils';
+import { splitQuestionStem } from '../utils/questionStem';
 import {
   MIN_CARD_HEIGHT,
   isTwoColumnWidth,
@@ -104,34 +105,44 @@ const LockedQuestionNotice: React.FC<{ verb: string; marks: number; question: st
   verb,
   marks,
   question,
-}) => (
-  <div className="flex flex-col items-center justify-center min-h-[50vh] animate-fade-in px-4">
-    <div className="clip-stable max-w-xl w-full text-center p-10 rounded-surface bg-surface-elevated dark:bg-[rgb(var(--color-bg-surface))]/60 border border-amber-400/30 shadow-lg">
-      <div className="w-14 h-14 mx-auto mb-6 rounded-2xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center">
-        <Lock className="w-7 h-7 text-amber-500" />
+}) => {
+  // A structured stem keeps its first line as the heading; its list or table is
+  // drawn beneath as body text, so its line breaks survive (see PromptDisplay).
+  const stem = splitQuestionStem(question);
+  return (
+    <div className="flex flex-col items-center justify-center min-h-[50vh] animate-fade-in px-4">
+      <div className="clip-stable max-w-xl w-full text-center p-10 rounded-surface bg-surface-elevated dark:bg-[rgb(var(--color-bg-surface))]/60 border border-amber-400/30 shadow-lg">
+        <div className="w-14 h-14 mx-auto mb-6 rounded-2xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center">
+          <Lock className="w-7 h-7 text-amber-500" />
+        </div>
+        {/* amber-500 is 2.2:1 on the light card; the light step clears 4.5:1. */}
+        <p className="t-label text-amber-700 dark:text-amber-500 mb-3">
+          {verb} · {marks} {marks === 1 ? 'mark' : 'marks'} ·{' '}
+          {planLabelForFeature('advancedQuestions')}
+        </p>
+        <h3 className="text-lg font-serif leading-relaxed text-slate-800 dark:text-slate-200 mb-6 whitespace-pre-line">
+          {stem.head ?? ''}
+        </h3>
+        {stem.body !== null && (
+          <div className="text-base font-serif font-normal leading-relaxed text-slate-800 dark:text-slate-200 mb-6 whitespace-pre-line break-words text-left">
+            {stem.body}
+          </div>
+        )}
+        <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+          {describeAccess('advancedQuestions').explanation} Analyse, Evaluate and Discuss are the
+          higher-order questions. Your free plan covers every question up to tier{' '}
+          {freeTierLimits().maxQuestionTier}.
+        </p>
+        <button
+          onClick={() => requestUpgrade('advancedQuestions')}
+          className="t-label px-6 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 active:scale-[0.98] transition-all"
+        >
+          {describeAccess('advancedQuestions').ctaLabel}
+        </button>
       </div>
-      {/* amber-500 is 2.2:1 on the light card; the light step clears 4.5:1. */}
-      <p className="t-label text-amber-700 dark:text-amber-500 mb-3">
-        {verb} · {marks} {marks === 1 ? 'mark' : 'marks'} ·{' '}
-        {planLabelForFeature('advancedQuestions')}
-      </p>
-      <h3 className="text-lg font-serif leading-relaxed text-slate-800 dark:text-slate-200 mb-6">
-        {question}
-      </h3>
-      <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-        {describeAccess('advancedQuestions').explanation} Analyse, Evaluate and Discuss are the
-        higher-order questions. Your free plan covers every question up to tier{' '}
-        {freeTierLimits().maxQuestionTier}.
-      </p>
-      <button
-        onClick={() => requestUpgrade('advancedQuestions')}
-        className="t-label px-6 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 active:scale-[0.98] transition-all"
-      >
-        {describeAccess('advancedQuestions').ctaLabel}
-      </button>
     </div>
-  </div>
-);
+  );
+};
 
 interface WorkspaceProps {
   courses: Course[];
@@ -885,7 +896,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         }
       >
         {!isFocusMode && (
-          <div className="xl:col-span-5 xl:col-start-1 xl:row-start-1">
+          <div className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-1">
             <PromptDisplay
               prompt={currentPrompt}
               syllabus={syllabusPlacement}
@@ -1064,7 +1075,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         />
 
         {!isFocusMode && (
-          <div className="xl:col-span-5 xl:col-start-1 xl:row-start-2 self-start">
+          <div className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-2 self-start">
             {isExamMode ? (
               <ExamConditionsPlacard onBackToCoach={() => onWritingModeChange('coach')} />
             ) : (

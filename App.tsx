@@ -966,7 +966,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       <main
         id="main-content"
         tabIndex={-1}
-        className={`relative max-w-[1600px] mx-auto ${isFocusMode ? 'p-2 sm:p-4 pt-2' : 'p-4 sm:p-6 lg:p-8'} flex flex-col gap-6 transition-[padding] duration-500`}
+        className={`relative max-w-[1600px] min-[1880px]:max-w-[1920px] mx-auto ${isFocusMode ? 'p-2 sm:p-4 pt-2' : 'p-4 sm:p-6 lg:p-8'} flex flex-col gap-6 transition-[padding] duration-500`}
       >
         {isFocusMode && (
           // The exit pill and, on a desktop, the layout choice beside it. One
