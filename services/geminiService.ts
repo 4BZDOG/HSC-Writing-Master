@@ -2633,9 +2633,16 @@ export const transcribeHandwriting = async (
   parts: Array<{ inlineData: { mimeType: string; data: string } }>,
   options: { questionText?: string; codeMode?: boolean } = {}
 ): Promise<HandwritingTranscription> => {
+  // Prose wraps to the screen: the line ends on the page are not part of the answer.
+  // Code keeps every line break and indent, because they are the answer.
   const layout = options.codeMode
-    ? 'This is code. Keep indentation and line breaks exactly as written.'
-    : 'Keep paragraph breaks: a blank line between paragraphs.';
+    ? ['This is code. Keep indentation and line breaks exactly as written.']
+    : [
+        'Do not copy where the lines end on the page. Join the lines of each paragraph into one line, so the text wraps to the screen.',
+        'Start a new paragraph, with a blank line between, only where the student did: an indented first line, a blank line or clear gap, or a new point.',
+        'Keep dot points and numbered items as separate lines.',
+        'Where a word is split across a line end with a hyphen, join it with no hyphen, unless it is a genuinely hyphenated word.',
+      ];
   const context = options.questionText
     ? `\nThe question it answers, for context only, to help you read subject terms (do not copy it out): "${options.questionText}"`
     : '';
@@ -2645,7 +2652,7 @@ export const transcribeHandwriting = async (
 Transcribe the response exactly as it is written, in page order. This is a copy job, not an editing job: do NOT correct spelling, grammar, punctuation or word choice, even where the student has made a mistake. Their mistakes are part of what is marked.
 
 Rules:
-- ${layout}
+${layout.map((rule) => `- ${rule}`).join('\n')}
 - Leave out text that is struck through.
 - Where the student has inserted text with a caret or arrow, put it where the arrow points.
 - Write [illegible] for any word you genuinely cannot read. Do not guess at it.
@@ -2666,6 +2673,8 @@ Return JSON: { "text": string, "illegibleCount": number, "notes": string[] }.`;
     config: {
       responseMimeType: 'application/json',
       maxOutputTokens: 8192,
+      // Transcription is a copy job, not a reasoning one: a small budget keeps it quick and cheap.
+      thinkingConfig: { thinkingBudget: 512 },
       responseSchema: {
         type: Type.OBJECT,
         properties: {

@@ -64,6 +64,16 @@ const UPGRADE = { input: 1400, output: 400, thinking: 1500 };
 /** A light call on Flash (an outcome briefing, keywords): estimated. */
 const LIGHT = { input: 1500, output: 600, thinking: 500 };
 
+/**
+ * Handwritten-answer transcription, per page, on Flash. The page photo is about
+ * 1,100 input tokens (Gemini's image tokenisation at the 2,000-pixel edge the app
+ * sends), and the instruction is about 600 tokens, amortised across the pages of
+ * one answer. The reply is about 450 output tokens of text, with the low thinking
+ * budget (512) the transcription asks for. Estimated, not measured: check against
+ * the first real transcriptions' usage metadata.
+ */
+const HANDWRITING_PAGE = { image: 1100, promptAmortised: 600, output: 450 };
+
 // ---------------------------------------------------------------------------
 
 const audPerUsd = 1 / USD_PER_AUD;
@@ -88,6 +98,9 @@ export const callCostsAud = {
   markingFreeOnFlash: markingWith(FLASH, { rewrite: false }),
   upgrade: aud(usd(PRO, UPGRADE.input, UPGRADE.output + UPGRADE.thinking)),
   light: aud(usd(FLASH, LIGHT.input, LIGHT.output + LIGHT.thinking)),
+  handwritingPage: aud(
+    usd(FLASH, HANDWRITING_PAGE.image + HANDWRITING_PAGE.promptAmortised, HANDWRITING_PAGE.output)
+  ),
 };
 
 /** What one payment leaves after GST and Stripe, in AUD. */
@@ -147,6 +160,12 @@ out.push(
 );
 out.push(`| Answer upgrade | Gemini 3.1 Pro | ${cents(callCostsAud.upgrade)} |`);
 out.push(`| Light call (briefing, keywords) | Gemini 3 Flash | ${cents(callCostsAud.light)} |`);
+out.push(
+  `| Handwritten answer, per page (charged one unit; a light call is charged one unit too) | Gemini 3 Flash | ${cents(callCostsAud.handwritingPage)} |`
+);
+out.push(
+  `| Handwritten answer, 3 pages (charged 4 units: 1 + 3) | Gemini 3 Flash | ${cents(3 * callCostsAud.handwritingPage)} |`
+);
 
 out.push('\n### Net revenue a month, after GST and Stripe\n');
 out.push('| Plan | Net a month |');

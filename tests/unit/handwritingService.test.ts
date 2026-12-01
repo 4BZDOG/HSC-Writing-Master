@@ -5,6 +5,8 @@ import {
   prepareHandwritingParts,
   joinTranscription,
   inlineCharCount,
+  reflowTranscription,
+  countPagesInFiles,
   HANDWRITING_TOO_LARGE_MESSAGE,
 } from '../../services/handwritingService';
 import {
@@ -79,12 +81,11 @@ describe('validateHandwritingFiles', () => {
     expect(result.errors[0]).toMatch(/big\.pdf is larger than 3 MB/);
   });
 
-  it('takes at most the page limit and says which were left out', () => {
+  it('takes at most the file limit and says which were left out', () => {
     const pages = Array.from({ length: HANDWRITING_MAX_FILES + 2 }, (_, i) =>
       file(`p${i}.png`, 'image/png')
     );
     const result = validateHandwritingFiles(pages);
-    expect(result.ok).toHaveLength(HANDWRITING_MAX_FILES);
     expect(result.ok).toEqual(pages.slice(0, HANDWRITING_MAX_FILES));
     expect(result.errors).toHaveLength(2);
     expect(result.errors[0]).toMatch(/p5\.png was not added/);
@@ -173,5 +174,84 @@ describe('joinTranscription', () => {
 
   it('does not add a separator to an empty response', () => {
     expect(joinTranscription('   ', 'Only part.', 'append')).toBe('Only part.');
+  });
+});
+
+describe('reflowTranscription', () => {
+  it('joins the wrapped lines of a paragraph into one line', () => {
+    expect(reflowTranscription('Water evaporates from\nthe surface of the\nocean.')).toBe(
+      'Water evaporates from the surface of the ocean.'
+    );
+  });
+
+  it('keeps a blank line between paragraphs and collapses longer gaps to one', () => {
+    expect(reflowTranscription('One idea.\n\n\n\nAnother idea.')).toBe(
+      'One idea.\n\nAnother idea.'
+    );
+  });
+
+  it('keeps a break before dash, bullet and asterisk items', () => {
+    expect(reflowTranscription('Causes:\n- heat\n• wind\n* rain\nand cold')).toBe(
+      'Causes:\n- heat\n• wind\n* rain and cold'
+    );
+  });
+
+  it('keeps a break before numbered and lettered items, in every usual form', () => {
+    const input =
+      '1. First point\ncontinues here\n2) Second\na) sub\n(b) sub\niv. roman\n(iv) again';
+    expect(reflowTranscription(input)).toBe(
+      '1. First point continues here\n2) Second\na) sub\n(b) sub\niv. roman\n(iv) again'
+    );
+  });
+
+  it('keeps a break after a line that ends with a colon', () => {
+    expect(reflowTranscription('The steps are:\nheat it\ncool it')).toBe(
+      'The steps are:\nheat it cool it'
+    );
+  });
+
+  it('joins a hyphen at a line end before a lowercase letter, keeping the hyphen', () => {
+    expect(reflowTranscription('The well-\nknown rule')).toBe('The well-known rule');
+  });
+
+  it('joins with a space when the line ends in a dash before a capital', () => {
+    expect(reflowTranscription('Year 12-\nStudents sat it')).toBe('Year 12- Students sat it');
+  });
+
+  it('removes trailing spaces and reads Windows line endings', () => {
+    expect(reflowTranscription('One  \r\ntwo.\r\n\r\nThree   ')).toBe('One two.\n\nThree');
+  });
+
+  it('returns code exactly as written, every line break and indent kept', () => {
+    const code = 'if (x) {\n    y();\n\n\n  z();\n}\n';
+    expect(reflowTranscription(code, { codeMode: true })).toBe(code);
+  });
+
+  it('returns nothing for an empty transcription', () => {
+    expect(reflowTranscription('')).toBe('');
+    expect(reflowTranscription('\n\n  \n')).toBe('');
+  });
+});
+
+describe('countPagesInFiles', () => {
+  const pdfWithPages = (pages: number): string =>
+    `%PDF-1.4\n1 0 obj << /Type /Pages /Count ${pages} >> endobj\n` +
+    Array.from({ length: pages }, (_, i) => `${i + 2} 0 obj << /Type /Page >> endobj\n`).join('');
+
+  it('counts a photo as one page and a PDF as the page objects it holds', async () => {
+    const photo = file('p.jpg', 'image/jpeg');
+    const pdf = new File([pdfWithPages(3)], 'answer.pdf', { type: 'application/pdf' });
+    await expect(countPagesInFiles([photo, pdf])).resolves.toBe(4);
+  });
+
+  it('estimates a PDF with no readable page objects from its size', async () => {
+    const compressed = new File([new Uint8Array(300_000)], 'scan.pdf', {
+      type: 'application/pdf',
+    });
+    await expect(countPagesInFiles([compressed])).resolves.toBe(2);
+  });
+
+  it('counts nothing for no files', async () => {
+    await expect(countPagesInFiles([])).resolves.toBe(0);
   });
 });

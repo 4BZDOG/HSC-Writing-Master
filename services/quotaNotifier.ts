@@ -51,10 +51,21 @@ export const subscribeQuotaWarnings = (listener: Listener): (() => void) => {
  * the highest freshly-crossed threshold — and records it so the same threshold
  * stays quiet for the rest of the UTC day. Malformed snapshots are ignored.
  */
+let lastObserved: { used: number; limit: number } | null = null;
+
+/**
+ * The caller's usage as the proxy last reported it this session, or null before
+ * any authenticated reply has carried one. In memory only: it is a hint for the
+ * UI (how many calls are left), never a figure the server will accept.
+ */
+export const getLastObservedQuota = (): { used: number; limit: number } | null =>
+  lastObserved ? { ...lastObserved } : null;
+
 export const observeQuota = (snapshot: QuotaSnapshot | null | undefined): void => {
   if (!snapshot || typeof snapshot.used !== 'number' || typeof snapshot.limit !== 'number') {
     return;
   }
+  lastObserved = { used: snapshot.used, limit: snapshot.limit };
   const state = loadFired();
   const warning = evaluateQuotaWarning(snapshot, state.fired);
   if (!warning) return;
@@ -70,6 +81,7 @@ export const observeQuota = (snapshot: QuotaSnapshot | null | undefined): void =
 export const _resetQuotaListeners = (): void => {
   listeners.clear();
   noticeListeners.clear();
+  lastObserved = null;
 };
 
 // ---------------------------------------------------------------------------

@@ -45,17 +45,49 @@ export interface QuotaVerdict {
    * databases that pre-date the schools migration — treat as 'user'.
    */
   scope?: 'user' | 'school';
+  /**
+   * Units this call spent, from consume_ai_quota_units(). Absent on a verdict
+   * from the one-unit consume_ai_quota(), which is one unit when allowed. Only
+   * meaningful when `allowed`: a refused call spends nothing.
+   */
+  units?: number;
 }
 
 export const isQuotaEnabled = (): boolean =>
   Boolean(process.env.SUPABASE_URL && process.env.SUPABASE_ANON_KEY);
 
 /**
- * Spend one unit of the caller's daily budget. Returns null when quotas are
- * not enforceable (Supabase unconfigured, RPC missing, transient failure) —
- * the caller should treat null as "allowed".
+ * Whether a Supabase error means consume_ai_quota_units() is not in the database
+ * yet (the migration has not been applied). PostgREST reports a missing function
+ * as PGRST202 and Postgres as 42883. Matched on the function's own name, so a
+ * different error from the function (its own validation message, say) is not
+ * mistaken for a missing one.
  */
-export const consumeAiQuota = async (accessToken: string): Promise<QuotaVerdict | null> => {
+const isMissingUnitsFunction = (error: { code?: string; message?: string }): boolean => {
+  if (error.code === '42883' || error.code === 'PGRST202') return true;
+  const message = error.message ?? '';
+  return (
+    /does not exist|could not find the function/i.test(message) &&
+    message.includes('consume_ai_quota_units')
+  );
+};
+
+/**
+ * Spend `units` of the caller's daily budget. One unit (the default) is the
+ * one-unit consume_ai_quota() exactly as before; more than one goes through
+ * consume_ai_quota_units(). Returns null when quotas are not enforceable
+ * (Supabase unconfigured, RPC missing, transient failure) — the caller should
+ * treat null as "allowed", with nothing spent.
+ *
+ * Before the units migration is applied, a multi-unit call falls back to the
+ * one-unit RPC, so deploying the proxy ahead of the SQL still works. That charges
+ * one unit rather than `units`; the verdict says so (no `units` field), and the
+ * proxy refunds only what the verdict says was spent.
+ */
+export const consumeAiQuota = async (
+  accessToken: string,
+  units = 1
+): Promise<QuotaVerdict | null> => {
   const url = process.env.SUPABASE_URL;
   const anonKey = process.env.SUPABASE_ANON_KEY;
   if (!url || !anonKey) return null;
@@ -67,6 +99,22 @@ export const consumeAiQuota = async (accessToken: string): Promise<QuotaVerdict 
       auth: { persistSession: false },
       global: { headers: { Authorization: `Bearer ${accessToken}` }, fetch: timedFetch },
     });
+    if (units > 1) {
+      const { data, error } = await client.rpc('consume_ai_quota_units', { p_units: units });
+      if (!error && data && typeof (data as QuotaVerdict).allowed === 'boolean') {
+        return data as QuotaVerdict;
+      }
+      if (!error || !isMissingUnitsFunction(error)) {
+        console.warn(
+          '[quota] consume_ai_quota_units unavailable — allowing request (fail-open):',
+          error?.message ?? 'malformed response'
+        );
+        return null;
+      }
+      console.warn(
+        '[quota] consume_ai_quota_units not in the database yet — charging one unit instead'
+      );
+    }
     const { data, error } = await client.rpc('consume_ai_quota');
     if (error || !data || typeof (data as QuotaVerdict).allowed !== 'boolean') {
       console.warn(
@@ -79,6 +127,40 @@ export const consumeAiQuota = async (accessToken: string): Promise<QuotaVerdict 
   } catch (e) {
     console.warn('[quota] unexpected failure — allowing request (fail-open):', e);
     return null;
+  }
+};
+
+/**
+ * Give back units spent by consumeAiQuota(accessToken, units), when the provider
+ * call then fails before an answer exists. Best-effort, like refundEvaluation: a
+ * missed refund costs the student some calls, so every error is logged and
+ * swallowed rather than thrown into the request.
+ *
+ * Runs with the SERVICE ROLE, for the verified user id, because
+ * refund_ai_quota_units() is deliberately not callable by end users: a refund a
+ * student could call themselves would give back every unit they spend, and the
+ * daily allowance would never run out.
+ */
+export const refundAiQuotaUnits = async (userId: string, units: number): Promise<void> => {
+  const admin = getSupabaseAdmin();
+  if (!admin || units < 1) return;
+
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    const timeout = new Promise<{ error: { message: string } }>((resolve) => {
+      timer = setTimeout(() => resolve({ error: { message: 'timed out' } }), SUPABASE_TIMEOUT_MS);
+    });
+    const { error } = await Promise.race([
+      admin.rpc('refund_ai_quota_units', { p_user: userId, p_units: units }),
+      timeout,
+    ]);
+    if (error) {
+      console.warn('[quota] refund_ai_quota_units failed (units not returned):', error.message);
+    }
+  } catch (e) {
+    console.warn('[quota] refund_ai_quota_units failed (units not returned):', e);
+  } finally {
+    clearTimeout(timer);
   }
 };
 

@@ -29,9 +29,11 @@
  */
 
 import {
+  countHandwritingPages,
   HANDWRITING_FEATURE,
   HANDWRITING_MAX_FILES,
   HANDWRITING_MAX_INLINE_CHARS,
+  HANDWRITING_MAX_PAGES,
   HANDWRITING_MIME_TYPES,
 } from './handwriting';
 
@@ -91,6 +93,30 @@ const partsOf = (contents: unknown): unknown[] => {
 };
 
 const inlinePartsOf = (contents: unknown): InlinePart[] => partsOf(contents).filter(isInlinePart);
+
+/**
+ * Pages in a set of inline parts (an image is one, a PDF is its page count; see
+ * api/_lib/handwriting.ts). A malformed field counts as empty rather than throwing:
+ * the refusal path has already rejected anything malformed for non-staff, and
+ * staff are charged by what the parts hold.
+ */
+const pagesOfParts = (parts: InlinePart[]): number =>
+  countHandwritingPages(
+    parts.map(({ inlineData }) => ({
+      inlineData: {
+        mimeType: typeof inlineData.mimeType === 'string' ? inlineData.mimeType : '',
+        data: typeof inlineData.data === 'string' ? inlineData.data : '',
+      },
+    }))
+  );
+
+/**
+ * The pages a handwritten-answer request carries, from its `contents`. The proxy
+ * prices the call from this (api/gemini.ts), so it is computed on the server from
+ * the bytes the request really holds, never from a figure the client sends.
+ */
+export const handwritingPagesOf = (contents: unknown): number =>
+  pagesOfParts(inlinePartsOf(contents));
 
 /**
  * A copy of `contents` with each inline part's bytes removed (its mime type is
@@ -165,6 +191,16 @@ const inlineDataRefusal = (
       ok: false,
       status: 413,
       error: 'Those pages are too large to send. Try fewer pages or a smaller photo.',
+    };
+  }
+  // A PDF counts its pages, so the cap is on pages, not files (a 3-page PDF is
+  // three pages). Checked after the size, so a huge payload is refused before any
+  // of it is decoded to count.
+  if (pagesOfParts(parts) > HANDWRITING_MAX_PAGES) {
+    return {
+      ok: false,
+      status: 400,
+      error: `You can send up to ${HANDWRITING_MAX_PAGES} pages at once. Split a longer answer into two uploads.`,
     };
   }
   return null;

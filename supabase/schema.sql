@@ -1507,6 +1507,153 @@ begin
   return jsonb_build_object('allowed', true, 'used', v_used, 'limit', v_limit, 'scope', 'user');
 end; $$;
 
+-- Weighted AI spend (round 2, handwritten answers). A transcription costs
+-- several units of the daily allowance, charged BEFORE the provider call
+-- because the token count is unknown until after it (projectDocs/cost-model.md).
+-- The units are worked out on the server from the request's page count
+-- (api/_lib/handwriting.ts), never taken from the client.
+--
+-- consume_ai_quota_units(p_units) is consume_ai_quota() with a unit count. It is a
+-- NEW function, not a default-argument overload: an overload with a default would
+-- make the no-argument call ambiguous. Same two budgets, same order, same hand-back
+-- when the school pool is spent. A call that would take the caller past the limit
+-- is refused WITHOUT spending anything, so a refused transcription never leaves
+-- a partial charge behind.
+create or replace function public.consume_ai_quota_units(p_units integer)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare
+  v_user         uuid := auth.uid();
+  v_day          date := (now() at time zone 'utc')::date;
+  v_limit        integer;
+  v_used         integer;
+  v_school       uuid;
+  v_school_limit integer;
+  v_school_used  integer;
+begin
+  if v_user is null then
+    raise exception 'Not authenticated';
+  end if;
+  if p_units is null or p_units < 1 or p_units > 50 then
+    raise exception 'consume_ai_quota_units: p_units must be between 1 and 50';
+  end if;
+
+  v_limit := coalesce(public.resolve_ai_quota(v_user), 50);
+
+  if v_limit <= 0 then
+    return jsonb_build_object('allowed', false, 'used', 0, 'limit', 0, 'scope', 'user',
+                              'units', p_units);
+  end if;
+
+  select p.school_id, s.daily_ai_limit into v_school, v_school_limit
+    from public.profiles p
+    left join public.schools s on s.id = p.school_id
+   where p.id = v_user;
+
+  if v_school is not null and v_school_limit is not null and v_school_limit <= 0 then
+    return jsonb_build_object('allowed', false, 'used', 0, 'limit', 0, 'scope', 'school',
+                              'units', p_units);
+  end if;
+
+  -- A call larger than the whole personal allowance can never fit, so it is
+  -- refused before anything is written (the insert below would otherwise add
+  -- a row with more calls than the limit).
+  if p_units > v_limit then
+    select calls into v_used from public.ai_usage
+     where user_id = v_user and day = v_day;
+    return jsonb_build_object('allowed', false, 'used', coalesce(v_used, 0),
+                              'limit', v_limit, 'scope', 'user', 'units', p_units);
+  end if;
+
+  insert into public.ai_usage (user_id, day, calls)
+  values (v_user, v_day, p_units)
+  on conflict (user_id, day) do update
+    set calls = ai_usage.calls + p_units
+    where ai_usage.calls + p_units <= v_limit
+  returning calls into v_used;
+
+  if v_used is null then
+    select calls into v_used from public.ai_usage
+     where user_id = v_user and day = v_day;
+    return jsonb_build_object('allowed', false, 'used', coalesce(v_used, v_limit),
+                              'limit', v_limit, 'scope', 'user', 'units', p_units);
+  end if;
+
+  if v_school is not null and v_school_limit is not null then
+    insert into public.school_ai_usage (school_id, day, calls)
+    values (v_school, v_day, p_units)
+    on conflict (school_id, day) do update
+      set calls = school_ai_usage.calls + p_units
+      where school_ai_usage.calls + p_units <= v_school_limit
+    returning calls into v_school_used;
+
+    if v_school_used is null then
+      -- Pool exhausted: hand back the personal units spent above (same
+      -- transaction, so this can never under-count).
+      update public.ai_usage set calls = greatest(calls - p_units, 0)
+       where user_id = v_user and day = v_day;
+      select calls into v_school_used from public.school_ai_usage
+       where school_id = v_school and day = v_day;
+      return jsonb_build_object('allowed', false,
+                                'used', coalesce(v_school_used, v_school_limit),
+                                'limit', v_school_limit, 'scope', 'school',
+                                'units', p_units);
+    end if;
+  end if;
+
+  return jsonb_build_object('allowed', true, 'used', v_used, 'limit', v_limit,
+                            'scope', 'user', 'units', p_units);
+end; $$;
+
+revoke all on function public.consume_ai_quota_units(integer) from public, anon;
+grant execute on function public.consume_ai_quota_units(integer) to authenticated;
+
+-- Give back units spent by consume_ai_quota_units() when the provider call then
+-- fails before an answer exists. Takes them off p_user's own row for today, and
+-- off the school pool row when the school is pooled; never below zero.
+--
+-- SERVER ONLY. Callable by service_role and nobody else, the same as
+-- refund_evaluation(). A refund an end user could call would be an unlimited-quota
+-- hole: a signed-in student could give back every unit they spend, and the daily
+-- allowance would never run out. The API decides when a refund is owed and calls
+-- this with the service-role key (api/_lib/quota.ts refundAiQuotaUnits), passing
+-- the verified user id, never a token the user supplies.
+drop function if exists public.refund_ai_quota_units(integer);
+create or replace function public.refund_ai_quota_units(p_user uuid, p_units integer)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare
+  v_day         date := (now() at time zone 'utc')::date;
+  v_school      uuid;
+  v_used        integer;
+begin
+  if p_user is null then
+    raise exception 'refund_ai_quota_units: p_user is required';
+  end if;
+  if p_units is null or p_units < 1 or p_units > 50 then
+    raise exception 'refund_ai_quota_units: p_units must be between 1 and 50';
+  end if;
+
+  update public.ai_usage
+     set calls = greatest(calls - p_units, 0)
+   where user_id = p_user and day = v_day
+  returning calls into v_used;
+
+  select p.school_id into v_school
+    from public.profiles p
+    join public.schools s on s.id = p.school_id
+   where p.id = p_user and s.daily_ai_limit is not null;
+  if v_school is not null then
+    update public.school_ai_usage
+       set calls = greatest(calls - p_units, 0)
+     where school_id = v_school and day = v_day;
+  end if;
+
+  return jsonb_build_object('refunded', v_used is not null, 'used', coalesce(v_used, 0),
+                            'units', p_units);
+end; $$;
+
+revoke all on function public.refund_ai_quota_units(uuid, integer) from public, anon, authenticated;
+grant execute on function public.refund_ai_quota_units(uuid, integer) to service_role;
+
 -- Read-only status for UI display (does not consume). Supersedes §11: adds a
 -- `school` block (null for users not in a school) so the client can show the
 -- shared pool alongside the personal allowance.

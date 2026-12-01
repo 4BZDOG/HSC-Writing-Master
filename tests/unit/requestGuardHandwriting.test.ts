@@ -191,3 +191,40 @@ describe('promptChars', () => {
     expect(promptChars(withData)).toBe(promptChars(withoutData));
   });
 });
+
+describe('the page cap on a transcription', () => {
+  // A PDF is counted by its page objects, so a fixture of n of them is n pages.
+  const pdfOfPages = (pages: number): string =>
+    Buffer.from(
+      `%PDF-1.4\n` +
+        Array.from({ length: pages }, (_, i) => `${i + 3} 0 obj << /Type /Page >> endobj\n`).join(
+          ''
+        ),
+      'latin1'
+    ).toString('base64');
+  const pdf = (pages: number) => ({
+    inlineData: { mimeType: 'application/pdf', data: pdfOfPages(pages) },
+  });
+
+  it('accepts exactly ten pages across several files', async () => {
+    const verdict = await guardAiRequest(handwritingCall([pdf(5), pdf(3), page()]), notStaff);
+    expect(verdict.ok).toBe(true);
+  });
+
+  it('refuses eleven pages, with the split-your-answer message', async () => {
+    const verdict = await guardAiRequest(handwritingCall([pdf(6), pdf(5)]), notStaff);
+    const error = refused(verdict, 400);
+    expect(error).toBe(
+      'You can send up to 10 pages at once. Split a longer answer into two uploads.'
+    );
+  });
+
+  it('counts a long PDF as its pages, even when it is one file', async () => {
+    refused(await guardAiRequest(handwritingCall([pdf(11)]), notStaff), 400);
+  });
+
+  it('lets staff through the page cap, as it does the other student limits', async () => {
+    const verdict = await guardAiRequest(handwritingCall([pdf(12)]), staff);
+    expect(verdict.ok).toBe(true);
+  });
+});

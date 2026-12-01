@@ -243,3 +243,36 @@ To finish the change:
   decision, to test the same way.
 - **Watch the January 2027 change.** Gemini 3.8 Flash doubles in price on 1 January 2027. It is only the overload
   fallback here, so the effect is small. Re-check Gemini 3.1 Pro and 3 Flash at the same time.
+
+## 8. Handwritten answers: priced in units, charged up front
+
+A transcription reads the student's photos or PDF pages with Gemini 3 Flash, so it costs more than an ordinary call,
+and it is priced by page.
+
+- **The price:** `units = 1 + pages`, with a cap of 10 pages across all files (a PDF counts its pages). The base unit
+  covers the instruction, the reply and the review. One unit is one light call. The constants and the page counter
+  are in `utils/handwritingLimits.ts`, mirrored in `api/_lib/handwriting.ts`, and pinned by
+  `tests/unit/handwritingParity.test.ts`.
+- **What it really costs:** `node scripts/costModel.mjs` puts a page at about A$0.003 on Flash (about 1,700 input
+  tokens and 450 output, from the estimates in the script). A light call is about A$0.006. So one unit a page is
+  set somewhat above the modelled cost: a 3-page answer is charged 4 units, about A$0.023 of light calls, against
+  about A$0.010 modelled. The headroom covers what the estimate misses (dense handwriting, a large photo, thinking
+  variance) and keeps the rule simple to state. Once real `usageMetadata` is stored (section 7), tune
+  `HANDWRITING_UNITS_PER_PAGE` against it.
+- **Why charge before the call, not on the tokens after it:**
+  - **Predictable for the student.** The cost is known before they press Transcribe, and the choose step shows it
+    ("Uses 4 of your daily AI calls"). A token charge would be a number they learn only afterwards.
+  - **Enforced.** The proxy checks the allowance and spends the units in one database statement
+    (`consume_ai_quota_units`, schema §11). A call past the limit is refused with nothing spent, so no partial
+    charge is left behind. Token counts are unknown until the provider replies, so a charge after the call could
+    only be a debit that might take an account negative, or a limit checked against last time's usage.
+  - **Recoverable.** When the provider fails before an answer exists, the units are given back
+    (`refund_ai_quota_units`). A refusal before the call spends nothing.
+  - **The cost of the choice:** a call that is cheaper than its price is over-charged, which is the point of the
+    rounding above. A call that is dearer than its price, one whose photos were unusually large, is not caught
+    up. The overrun is small per call (a page is a few tenths of a cent), and the page cap keeps it bounded.
+- **What a student can spend:** the free allowance of 30 calls a day covers two 10-page transcriptions (11 units
+  each), or ten 2-page ones. A paid plan's 150 covers many.
+- **Before the migration is applied:** `consume_ai_quota_units` is missing on a database that has not been
+  re-applied. The proxy then falls back to one unit, so a deploy ahead of the SQL still works. The student is
+  under-charged until the migration runs, and the proxy never refunds more than it was told was spent.

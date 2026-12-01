@@ -76,6 +76,18 @@ interface LoadingIndicatorProps {
   quiz?: boolean;
   /** The command verb being marked. The quick check opens on a question about it. */
   verb?: string;
+  /**
+   * The engine label the card names in its "Working with …" line. Left out, the
+   * line shows the admin's selected engine for this task. A call pinned to one
+   * model (handwriting transcription) passes that model's label instead.
+   */
+  engine?: string;
+  /**
+   * Whether the card shows the 2025 HSC results chart. Left out, it follows the
+   * task (reading waits show it). Pass false where the chart is unrelated to the
+   * wait; the margin note still shows.
+   */
+  resultsChart?: boolean;
 }
 
 /**
@@ -349,6 +361,8 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
   noAi = false,
   quiz,
   verb,
+  engine,
+  resultsChart,
 }) => {
   // Without an estimate the steps are paced as a five-second job, but the card
   // does not SAY five seconds: several call sites leave it out, and "usually
@@ -390,7 +404,8 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
   // A random first note, so the same card does not open on the same sentence.
   const [noteOffset] = useState(() => Math.floor(Math.random() * notes.length));
   const note = notes[(noteOffset + Math.floor(elapsed / TIP_SECONDS)) % notes.length];
-  const showResultsChart = isAiWait && RESULTS_CHART_TASKS.includes(taskType);
+  const showResultsChart =
+    isAiWait && resultsChart !== false && RESULTS_CHART_TASKS.includes(taskType);
 
   // Walk the steps forward, pacing them across the expected duration and
   // holding on the last (a list that loops back reads as a glitch).
@@ -461,7 +476,7 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
             showResultsChart ? '' : '-mt-2'
           }`}
         >
-          Working with {engineLabel}
+          Working with {engine ?? engineLabel}
         </p>
       </>
     ) : null;
