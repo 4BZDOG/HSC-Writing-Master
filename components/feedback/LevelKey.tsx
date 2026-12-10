@@ -137,6 +137,9 @@ const LevelTile: React.FC<{
     >
       {mark}
     </span>
+    <span className="t-label leading-3 text-white tabular-nums whitespace-nowrap">
+      {mark === 1 ? '1 mark' : `${mark} marks`}
+    </span>
     <span className="t-label leading-3 text-white tabular-nums whitespace-nowrap">{footer}</span>
   </div>
 );

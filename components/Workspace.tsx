@@ -1018,6 +1018,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         )}
 
         <WorkspaceRightPanel
+          onOpenProgressReport={() => modalHandlers.openModal('progressReport')}
           isFocusMode={isFocusMode}
           focusMinHeight={
             focusSide

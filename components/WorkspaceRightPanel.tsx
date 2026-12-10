@@ -96,6 +96,8 @@ interface WorkspaceRightPanelProps {
   onElapsedChange?: (seconds: number) => void;
   /** For the undo offered after a rewrite replaces the draft. */
   showToast?: ShowToast;
+  /** Opens the progress report, where the student's answers are listed. */
+  onOpenProgressReport?: () => void;
 }
 
 const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
@@ -136,6 +138,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   draftElapsedSeconds,
   onElapsedChange,
   showToast,
+  onOpenProgressReport,
 }) => {
   const isExamMode = writingMode === 'exam';
   // The rewrite, the diff review and the PDF's change list are one feature.
@@ -709,6 +712,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           onSaveToSamples={handleSaveUserResponse}
           onFeedbackSubmit={geminiHandlers.handleFeedbackSubmit}
           hierarchy={hierarchyContext}
+          onOpenProgressReport={onOpenProgressReport}
         />
       )}
 

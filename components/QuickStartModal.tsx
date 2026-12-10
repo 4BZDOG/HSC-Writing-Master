@@ -228,8 +228,12 @@ const QuickStartModal: React.FC<QuickStartModalProps> = ({
                             <details className="group mt-3">
                               <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-lg text-xs font-semibold text-indigo-400 light:text-indigo-700 hover:underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
                                 <ChevronDown className="w-3.5 h-3.5 transition-transform group-open:rotate-180" />
-                                <span className="group-open:hidden">Show the detail</span>
-                                <span className="hidden group-open:inline">Hide the detail</span>
+                                <span className="group-open:hidden">
+                                  Show the detail for “{step.title}”
+                                </span>
+                                <span className="hidden group-open:inline">
+                                  Hide the detail for “{step.title}”
+                                </span>
                               </summary>
                               <ul className="mt-2.5 space-y-1.5">
                                 {step.detail.map((line) => (
