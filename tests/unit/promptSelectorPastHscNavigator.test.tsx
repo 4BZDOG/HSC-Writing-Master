@@ -157,7 +157,7 @@ const openPicker = (current: string): HTMLElement => {
 /** A press outside the list is how the picker closes; a click on the trigger would toggle it back open. */
 const closePicker = () => fireEvent.mouseDown(document.body);
 
-const pastHscSwitch = () => screen.getByRole('button', { name: 'Past HSC' });
+const pastHscSwitch = () => screen.getByRole('button', { name: 'Past HSC papers only' });
 
 describe('past HSC navigator', () => {
   it('hides topics with no past HSC question when on, and restores them when off', () => {
@@ -288,7 +288,7 @@ describe('past HSC navigator', () => {
       dotPointId: 'pd1',
     });
 
-    expect(screen.queryByRole('button', { name: 'Past HSC' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Past HSC papers only' })).toBeNull();
   });
 });
 

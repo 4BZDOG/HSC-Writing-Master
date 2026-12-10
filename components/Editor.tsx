@@ -26,8 +26,6 @@ import {
   Check,
   PenTool,
   Baseline,
-  ZoomIn,
-  ZoomOut,
   Compass,
   GraduationCap,
   X,
@@ -60,7 +58,7 @@ import {
 import HowToAnswer from './HowToAnswer';
 import ExamClockChip from './ExamClockChip';
 import { CODE_INDENT, codeNewline } from '../utils/codeAnswer';
-import { READING_SIZE_DEFAULT, canStepReadingSize, stepReadingSize } from '../utils/readingSize';
+import { READING_SIZE_DEFAULT } from '../utils/readingSize';
 import { EXAM_BOOKLET_BORDER } from '../utils/panelStyles';
 import {
   HandwritingUploadButton,
@@ -97,7 +95,6 @@ interface EditorProps {
   /** The workspace-wide reading size. One setting drives the prompt, the
    *  writing surface and the exemplars — see Workspace. */
   syncedFontSize?: number;
-  onFontSizeChange?: (size: number) => void;
   maxBand?: number; // Cap for color progression (1-6)
   /** The question's course band ceiling (see `Prompt.bandCeiling`). */
   bandCeiling?: number;
@@ -351,7 +348,6 @@ const Editor = forwardRef<
       progress = 0,
       readiness,
       syncedFontSize,
-      onFontSizeChange,
       maxBand = 6,
       bandCeiling,
       totalMarks,
@@ -530,8 +526,6 @@ const Editor = forwardRef<
     // of a given content is worth — see useChromeHeightReporter.
     useChromeHeightReporter(headerRef, headerContentRef, onHeaderResize);
     useChromeHeightReporter(footerRef, footerContentRef, onFooterResize);
-
-    const handleManualResize = (newSize: number) => onFontSizeChange?.(newSize);
 
     const insertText = (textToInsert: string) => {
       const textarea = textareaRef.current;
@@ -1146,19 +1140,6 @@ const Editor = forwardRef<
                       <div className="w-px h-4 bg-white/20 mx-0.5 max-sm:hidden" />
                     </>
                   )}
-                  <ToolbarButton
-                    onClick={() => handleManualResize(stepReadingSize(internalFontSize, -1))}
-                    icon={<ZoomOut className="w-4 h-4" />}
-                    tooltip="Decrease writing size"
-                    disabled={!canStepReadingSize(internalFontSize, -1)}
-                  />
-                  <ToolbarButton
-                    onClick={() => handleManualResize(stepReadingSize(internalFontSize, 1))}
-                    icon={<ZoomIn className="w-4 h-4" />}
-                    tooltip="Increase writing size"
-                    disabled={!canStepReadingSize(internalFontSize, 1)}
-                  />
-                  <div className="w-px h-4 bg-white/20 mx-0.5 max-sm:hidden" />
                   {!handwritingLocked && (
                     <HandwritingUploadButton onOpen={() => openHandwriting()} disabled={disabled} />
                   )}
@@ -1259,12 +1240,6 @@ const Editor = forwardRef<
               onScroll={(e) => setScrolledDown(e.currentTarget.scrollTop > 0)}
               className="relative flex flex-col flex-grow w-full bg-[rgb(var(--color-bg-surface-inset))] overflow-y-auto custom-scrollbar scroll-stable min-h-0 focus-within:ring-2 focus-within:ring-inset focus-within:ring-[rgb(var(--color-accent))]/30"
             >
-              {!value && !disabled && (
-                <HandwritingWellPrompt
-                  locked={handwritingLocked}
-                  onOpen={() => openHandwriting()}
-                />
-              )}
               {/* A soft shade under the strip above, so a line scrolled up under it
                   fades out rather than being cut flat. Sticky rather than absolute:
                   an absolute child would scroll away with the text. It takes no
@@ -1535,6 +1510,14 @@ const Editor = forwardRef<
                   nowhere else in the footer. The target band is stated once, in
                   the header chip above. */}
                 <div className="order-2 w-full flex items-center gap-3 lg:contents">
+                  {/* Only while the response is empty, as the offer always was. It is
+                      in the footer so the ruled lines stay clear for the first words. */}
+                  {!value && !disabled && (
+                    <HandwritingWellPrompt
+                      locked={handwritingLocked}
+                      onOpen={() => openHandwriting()}
+                    />
+                  )}
                   {footerProgress}
                   <div className="flex lg:order-2 max-lg:ml-auto">{footerAction}</div>
                 </div>

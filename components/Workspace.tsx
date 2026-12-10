@@ -1049,7 +1049,6 @@ const Workspace: React.FC<WorkspaceProps> = ({
           handleRunQualityCheck={handleRunQualityCheck}
           onToggleFocusMode={onToggleFocusMode}
           promptFontSize={promptFontSize}
-          onPromptFontSizeChange={setPromptFontSize}
           onHeaderResize={setEditorHeaderHeight}
           minHeaderHeight={syncedHeader}
           minEditorHeight={syncedTotal}

@@ -91,7 +91,10 @@ const ManifestImportModal: React.FC<ManifestImportModalProps> = ({
       setLocalDocs([...discoveredDocs]);
       const initialSelected = new Set<string>();
       discoveredDocs.forEach((d) => {
-        if (d.selected) initialSelected.add(d.id);
+        // A course with no questions yet is listed as coming soon, so it starts
+        // unticked. Otherwise "Add N syllabuses" would add courses with nothing in them.
+        const isComingSoon = d.type === 'course' && countQuestions(d.data as Course) === 0;
+        if (d.selected && !isComingSoon) initialSelected.add(d.id);
       });
       setSelectedIds(initialSelected);
       setError(null);

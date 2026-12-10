@@ -31,12 +31,11 @@ const renderCoach = () =>
       onWritingModeChange={() => {}}
       onToggleFocusMode={() => {}}
       syncedFontSize={18}
-      onFontSizeChange={() => {}}
     />
   );
 
 describe('the header tools', () => {
-  it.each(['Formatting (bold, italic)', 'Decrease writing size', 'Increase writing size', 'Copy'])(
+  it.each(['Formatting (bold, italic)', 'Copy'])(
     '%s is 32px square from sm up and 44px on a phone',
     (name) => {
       renderCoach();
