@@ -260,11 +260,6 @@ const OutcomeChip: React.FC<{
 
   return (
     <>
-      {/* The chip's meaning, said beside the code: a syllabus outcome, not a question number.
-          On a phone it stays for screen readers, because the footer has no room for it. */}
-      <span className="t-label self-center text-[rgb(var(--color-text-muted))] max-sm:sr-only">
-        Syllabus outcome
-      </span>
       <button
         ref={buttonRef}
         onClick={onOpen}
@@ -1602,7 +1597,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   type="button"
                   onClick={() => handleOutcomeClickInternal(linkedOutcomes[0])}
                   title="Open the outcome brief: what this question is assessing and what the marker is looking for"
-                  className={`${FOOTER_CHIP} flex-1 min-w-0 justify-between gap-2 px-3 band-fill border-[rgb(var(--band-rgb)/0.85)] ${bandConfig.text} text-xs font-bold hover:brightness-110`}
+                  className={`${FOOTER_CHIP} flex-1 min-w-max justify-between gap-2 px-3 band-fill border-[rgb(var(--band-rgb)/0.85)] ${bandConfig.text} text-xs font-bold hover:brightness-110`}
                 >
                   <span className="inline-flex items-center gap-2">
                     {/* A book, not a link: this opens a brief to read. */}
@@ -1632,8 +1627,14 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   role="group"
                   aria-label="Linked outcomes"
                   data-count={linkedOutcomes.length}
-                  className="outcome-footer-chips flex gap-2"
+                  className="outcome-footer-chips flex flex-wrap gap-2"
                 >
+                  {/* Said once for the group, not before each code: the codes say which
+                      outcomes apply. On a phone it stays for screen readers only, because
+                      the footer has no room for it. */}
+                  <span className="t-label self-center text-[rgb(var(--color-text-muted))] max-sm:sr-only">
+                    Syllabus outcome
+                  </span>
                   {linkedOutcomes.map((outcome) => (
                     <OutcomeChip
                       key={outcome.code}

@@ -281,11 +281,14 @@ test.describe('workspace card chrome', () => {
             clipped: b.scrollWidth > b.clientWidth + 1,
           })),
           // Nothing in the footer is a scroller, so nothing in it can be hidden.
+          // A label kept for screen readers only (sr-only, such as "Syllabus outcome"
+          // on a phone) is clipped to 1px on purpose, so a box that small is not a
+          // scroller and is left out. Its text is not cut off on screen.
           footerScrolls: [footer, ...Array.from(footer.querySelectorAll('*'))].some(
             (el) =>
               el.scrollWidth > el.clientWidth + 1 &&
               /(auto|scroll|hidden)/.test(getComputedStyle(el).overflowX) &&
-              el.clientWidth > 0
+              el.clientWidth > 2
           ),
         };
       });

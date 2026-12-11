@@ -193,7 +193,13 @@ test.describe('the free tier can see what it is held to', () => {
     await signIn(page, 'user');
     await clearOnboarding(page);
     await openPlanComparison(page);
-    await page.getByRole('button', { name: /Upgrade to Band 6 Plus/i }).click();
+    // Plus is not on sale, so the route out of the table reads Coming soon. Find it
+    // by the note beside it, so no other Coming soon control can be picked up.
+    await page
+      .getByText(/Upgrade when you want the full feedback/i)
+      .locator('xpath=..')
+      .getByRole('button', { name: 'Coming soon' })
+      .click();
     // Asked about the plan, not about one locked control, so the prompt leads with
     // the plan rather than with the headline of one feature.
     await expect(page.getByRole('dialog', { name: /What Band 6 Plus adds/i })).toBeVisible({
