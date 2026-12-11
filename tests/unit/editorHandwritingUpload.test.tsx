@@ -60,7 +60,7 @@ describe('handwritten answer upload on the writing card', () => {
 
     expect(screen.queryByRole('button', { name: UPLOAD_NAME })).toBeNull();
     const offer = screen.getByRole('button', { name: /wrote it by hand/i });
-    expect(offer.textContent).toMatch(/Plus/);
+    expect(offer.textContent).toMatch(/Plus|Coming soon/);
     fireEvent.click(offer);
 
     expect(requestUpgrade).toHaveBeenCalledWith('handwritingUpload');

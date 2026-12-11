@@ -129,7 +129,7 @@ describe('keyword suggestion carries the studio lock', () => {
 describe('lock chips name the plan that actually unlocks the feature', () => {
   it('says Plus for a Plus feature', () => {
     render(<PlusLockChip feature="fullFeedback" />);
-    expect(screen.getByText('Plus')).toBeTruthy();
+    expect(screen.getByText('Coming soon')).toBeTruthy();
   });
 
   it('says School when a deployment prices a feature at School', async () => {

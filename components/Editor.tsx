@@ -34,17 +34,11 @@ import {
 } from 'lucide-react';
 import { PromptVerb, WritingMode } from '../types';
 import { getReadinessChroma, type ReadinessResult } from '../utils/draftReadiness';
-import { STRIPE_PRICE_IDS, isFeatureLocked, requestUpgrade } from '../services/entitlements';
+import { isFeatureLocked, requestUpgrade } from '../services/entitlements';
 import { FREE_CARD_FLOOR, cappedCardHeight, freeCardMaxHeight } from '../utils/layoutConstants';
 import { useChromeHeightReporter } from '../hooks/useChromeHeightReporter';
 import { PlusLockChip } from './UpgradeModal';
 
-/** Plus has no Stripe price configured, so it is not on sale. The Exam control then
- *  says Coming soon rather than showing a lock that promises a purchase. Read when the
- *  lock renders, not at load, so a test that mocks the entitlements module without
- *  this export still loads. */
-const plusOnSale = (): boolean =>
-  Boolean(STRIPE_PRICE_IDS.plus_monthly || STRIPE_PRICE_IDS.plus_yearly);
 import { useOpenedOnce } from './PanelDisclosure';
 import { useSupportResource } from '../hooks/useSupportResource';
 import {
@@ -1082,20 +1076,13 @@ const Editor = forwardRef<
                               widest thing in this bar, and at 390px it pushed
                               focus mode off the end of a strip that scrolls
                               with nothing to say it does. */}
-                          {isFeatureLocked('examMode') &&
-                            (plusOnSale() ? (
-                              <PlusLockChip
-                                feature="examMode"
-                                compactOnPhone
-                                className="ml-0.5 max-sm:absolute max-sm:top-0 max-sm:right-0 max-sm:px-0"
-                              />
-                            ) : (
-                              /* Visible from sm up. A phone keeps the icon in its 44px control,
-                                 and the word is for screen readers only. */
-                              <span className="t-label ml-0.5 px-1.5 py-0.5 rounded-lg bg-white/15 text-white max-sm:sr-only">
-                                Coming soon
-                              </span>
-                            ))}
+                          {isFeatureLocked('examMode') && (
+                            <PlusLockChip
+                              feature="examMode"
+                              compactOnPhone
+                              className="ml-0.5 max-sm:absolute max-sm:top-0 max-sm:right-0 max-sm:px-0"
+                            />
+                          )}
                         </button>
                       </div>
                       <div className="w-px h-4 bg-white/20 mx-0.5 max-sm:hidden" />

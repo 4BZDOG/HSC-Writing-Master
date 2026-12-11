@@ -260,6 +260,11 @@ const OutcomeChip: React.FC<{
 
   return (
     <>
+      {/* The chip's meaning, said beside the code: a syllabus outcome, not a question number.
+          On a phone it stays for screen readers, because the footer has no room for it. */}
+      <span className="t-label self-center text-[rgb(var(--color-text-muted))] max-sm:sr-only">
+        Syllabus outcome
+      </span>
       <button
         ref={buttonRef}
         onClick={onOpen}
