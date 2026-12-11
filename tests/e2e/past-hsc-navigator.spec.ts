@@ -41,7 +41,7 @@ const closePicker = async (page: Page): Promise<void> => {
 };
 
 const pastHscSwitch = (page: Page): Locator =>
-  page.getByRole('button', { name: 'Past HSC', exact: true });
+  page.getByRole('button', { name: 'Past HSC papers only', exact: true });
 
 const yearGroup = (page: Page): Locator => page.getByRole('group', { name: 'Years' });
 

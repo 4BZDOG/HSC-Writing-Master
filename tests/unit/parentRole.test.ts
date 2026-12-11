@@ -102,6 +102,6 @@ describe('what a parent is offered for their own account', () => {
     const access = describeAccess('fullFeedback', studentUser);
 
     expect(access.cta).toBe('upgrade');
-    expect(access.ctaLabel).toMatch(/^Upgrade to /);
+    expect(access.ctaLabel).toMatch(/^(Upgrade to |Coming soon$)/);
   });
 });

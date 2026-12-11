@@ -602,7 +602,7 @@ const PastHscNavigator = ({
       <div className="flex flex-wrap items-center gap-2">
         <button type="button" onClick={onToggle} aria-pressed={on} className={pastHscChipClass(on)}>
           <Landmark className="w-3 h-3" aria-hidden="true" />
-          Past HSC
+          Past HSC papers only
         </button>
         {on && (
           <div role="group" aria-label="Years" className="flex flex-wrap items-center gap-1.5">
@@ -1732,7 +1732,10 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
   };
 
   return (
-    <div className={`flex flex-col ${RAIL_GUTTER} relative animate-fade-in`}>
+    // Capped at 1100px so the rail and its rows read as one column on a wide
+    // screen, rather than spanning the whole window with the labels far from
+    // their names. The rail stays: it shows the order of the four steps.
+    <div className={`flex flex-col ${RAIL_GUTTER} relative animate-fade-in max-w-[1100px]`}>
       <div
         data-rail-line
         className={`absolute ${RAIL_LINE_OFFSET} -translate-x-1/2 top-0 bottom-0 w-px light:w-0.5 bg-white/5 light:bg-slate-500 z-0`}

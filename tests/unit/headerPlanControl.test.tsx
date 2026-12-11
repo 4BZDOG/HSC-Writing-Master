@@ -131,7 +131,7 @@ describe('what it opens', () => {
   it('names itself in full for a screen reader at every width, where a phone shows only the crown', () => {
     renderHeader(makeUser('user'));
     const button = control()!;
-    expect(button.getAttribute('aria-label')).toBe('Upgrade to Band 6 Plus: see what it includes');
+    expect(button.getAttribute('aria-label')).toBe('Coming soon: see what it includes');
     // The visible label is hidden below `sm`; the crown is decorative.
     expect(button.querySelector('span')?.className).toContain('hidden sm:inline');
     expect(button.querySelector('svg')?.getAttribute('aria-hidden')).toBe('true');

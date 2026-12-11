@@ -228,8 +228,12 @@ const QuickStartModal: React.FC<QuickStartModalProps> = ({
                             <details className="group mt-3">
                               <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-lg text-xs font-semibold text-indigo-400 light:text-indigo-700 hover:underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
                                 <ChevronDown className="w-3.5 h-3.5 transition-transform group-open:rotate-180" />
-                                <span className="group-open:hidden">Show the detail</span>
-                                <span className="hidden group-open:inline">Hide the detail</span>
+                                <span className="group-open:hidden">
+                                  Show the detail for “{step.title}”
+                                </span>
+                                <span className="hidden group-open:inline">
+                                  Hide the detail for “{step.title}”
+                                </span>
                               </summary>
                               <ul className="mt-2.5 space-y-1.5">
                                 {step.detail.map((line) => (
@@ -328,28 +332,30 @@ const QuickStartModal: React.FC<QuickStartModalProps> = ({
               </>
             )}
           </div>
-          {!atEnd && (
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-20 flex items-end justify-center pb-2.5 bg-gradient-to-t from-[rgb(var(--color-bg-surface))] via-[rgb(var(--color-bg-surface))]/85 to-transparent"
-            >
-              <span className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold text-[rgb(var(--color-text-secondary))] bg-[rgb(var(--color-bg-surface-elevated))] border border-white/10 light:border-slate-400 shadow-sm">
-                <ChevronDown className="w-3.5 h-3.5" /> More below
-              </span>
-            </div>
-          )}
         </div>
 
         <div className="px-6 sm:px-8 py-4 border-t border-white/5 light:border-slate-200 shrink-0 flex items-center justify-between gap-4">
           <span className="t-label text-[rgb(var(--color-text-muted))]">
             Re-open any time from your profile
           </span>
-          <button
-            onClick={onClose}
-            className="t-label whitespace-nowrap min-h-11 px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg active:scale-[0.98] transition-all"
-          >
-            {tab === 'guide' ? 'Start writing' : 'Close'}
-          </button>
+          <div className="flex items-center gap-3">
+            {/* The cue that more steps follow. It sits in the footer, beside the
+                button, so it never covers the text of the step above it. */}
+            {!atEnd && (
+              <span
+                aria-hidden="true"
+                className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold text-[rgb(var(--color-text-secondary))] bg-[rgb(var(--color-bg-surface-elevated))] border border-white/10 light:border-slate-400 shadow-sm"
+              >
+                <ChevronDown className="w-3.5 h-3.5" /> More below
+              </span>
+            )}
+            <button
+              onClick={onClose}
+              className="t-label whitespace-nowrap min-h-11 px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg active:scale-[0.98] transition-all"
+            >
+              {tab === 'guide' ? 'Start writing' : 'Close'}
+            </button>
+          </div>
         </div>
       </div>
     </div>,

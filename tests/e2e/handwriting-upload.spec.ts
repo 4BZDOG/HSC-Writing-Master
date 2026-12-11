@@ -134,7 +134,7 @@ const fileDataTransfer = (page: Page, file: typeof PAGE_PNG) =>
   );
 
 test.describe('the handwritten-answer upload, on a free account', () => {
-  test('the empty writing area offers it with the Plus lock and opens the upgrade prompt', async ({
+  test('the empty writing area offers it with the Coming soon lock and opens the upgrade prompt', async ({
     page,
   }) => {
     await openWriting(page, 'user');
@@ -144,7 +144,8 @@ test.describe('the handwritten-answer upload, on a free account', () => {
     await expect(uploadButton(page)).toHaveCount(0);
     const offer = wellPrompt(page);
     await expect(offer).toBeVisible();
-    await expect(offer.getByText('Plus', { exact: true })).toBeVisible();
+    // Plus is not on sale yet, so its lock reads Coming soon, not Plus.
+    await expect(offer).toContainText('Coming soon');
 
     await offer.click();
     await expect(page.getByRole('dialog').filter({ hasText: 'Handwritten Answers' })).toBeVisible();

@@ -99,7 +99,7 @@ const renderPicker = () =>
     />
   );
 
-const pastHscSwitch = () => screen.getByRole('button', { name: 'Past HSC' });
+const pastHscSwitch = () => screen.getByRole('button', { name: 'Past HSC papers only' });
 const expand = () => fireEvent.click(screen.getByRole('button', { name: /refine/i }));
 const clearButton = () => screen.queryByRole('button', { name: /^clear$/i });
 const lengthSlider = () =>

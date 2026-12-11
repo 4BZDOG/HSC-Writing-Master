@@ -49,26 +49,27 @@ interface HandwritingWellPromptProps {
 }
 
 /**
- * The offer laid on an EMPTY writing well: "Wrote it by hand?". It is where a
- * free student meets the feature (with the Plus chip), and how a student on
- * Plus first finds it. It goes as soon as they type, so it never sits over
- * their words; dropping or pasting a page still works at any time.
+ * The offer for a student who has not written anything yet: "Wrote it by hand?".
+ * It sits in the writing card's footer, beside the word count and Evaluate, and
+ * not over the ruled lines, so the empty page stays clear for typing. It is where
+ * a free student meets the feature (with the Plus chip), and how a student on
+ * Plus first finds it. It goes as soon as they type. Dropping or pasting a page
+ * still works at any time.
  */
 export const HandwritingWellPrompt: React.FC<HandwritingWellPromptProps> = ({ locked, onOpen }) => (
-  <div className="absolute inset-x-0 bottom-4 z-20 flex justify-center px-4 pointer-events-none">
-    <button
-      type="button"
-      onClick={onOpen}
-      className="pointer-events-auto inline-flex items-center gap-2 max-w-full h-11 sm:h-9 pl-3 pr-2 rounded-full border border-dashed border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface))]/90 text-[rgb(var(--color-text-secondary))] text-[13px] shadow-sm hover:text-[rgb(var(--color-text-primary))] hover:border-[rgb(var(--color-accent))] transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-    >
-      <Camera className="w-4 h-4 shrink-0" aria-hidden="true" />
-      <span className="min-w-0 truncate">
-        Wrote it by hand? <span className="max-sm:hidden">Upload a photo or PDF</span>
-        <span className="sm:hidden">Upload it</span>
-      </span>
-      {locked && <PlusLockChip feature="handwritingUpload" className="shrink-0" />}
-    </button>
-  </div>
+  <button
+    type="button"
+    onClick={onOpen}
+    // Icon only: the writing footer has room for one more control, not for a
+    // sentence, beside the word count, the markings chip and Evaluate. The full
+    // offer is the accessible name and the tooltip.
+    aria-label="Wrote it by hand? Upload a photo or PDF"
+    title="Wrote it by hand? Upload a photo or PDF"
+    className="inline-flex items-center gap-1.5 shrink-0 h-11 sm:h-9 min-w-11 sm:min-w-9 justify-center px-2.5 rounded-full border border-dashed border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:border-[rgb(var(--color-accent))] transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+  >
+    <Camera className="w-4 h-4 shrink-0" aria-hidden="true" />
+    {locked && <PlusLockChip feature="handwritingUpload" className="shrink-0" />}
+  </button>
 );
 
 interface HandwritingUploadDialogProps {

@@ -82,7 +82,6 @@ const panelProps = (over: Partial<Panel> = {}): Panel => ({
   handleRunQualityCheck: vi.fn(),
   onToggleFocusMode: vi.fn(),
   promptFontSize: 18,
-  onPromptFontSizeChange: vi.fn(),
   writingMode: 'coach' as WritingMode,
   onWritingModeChange: vi.fn(),
   ...over,

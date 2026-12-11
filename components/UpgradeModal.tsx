@@ -25,6 +25,7 @@ import {
   freeEvalLimit,
   type UpgradeReason,
 } from '../services/entitlements';
+import { isPlusOnSale } from '../utils/plusSale';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useLivePrices } from '../hooks/useLivePrices';
 import { useScrollLock } from '../hooks/useScrollLock';
@@ -75,18 +76,26 @@ export const PlusLockChip: React.FC<{
    * neighbouring buttons. The name is still in the accessible text.
    */
   compactOnPhone?: boolean;
-}> = ({ className = '', feature, compactOnPhone = false }) => (
-  <span
-    className={`t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`}
-  >
-    <Lock className="w-2.5 h-2.5" />{' '}
-    {compactOnPhone ? (
-      <span className="max-sm:sr-only">{lockLabelFor(feature)}</span>
-    ) : (
-      lockLabelFor(feature)
-    )}
-  </span>
-);
+}> = ({ className = '', feature, compactOnPhone = false }) =>
+  lockLabelFor(feature) === PLAN_SHORT_LABELS.plus && !isPlusOnSale() ? (
+    // Plus is not on sale, so a lock would promise a purchase. Coming soon says the truth.
+    <span
+      className={`t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`}
+    >
+      {compactOnPhone ? <span className="max-sm:sr-only">Coming soon</span> : 'Coming soon'}
+    </span>
+  ) : (
+    <span
+      className={`t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`}
+    >
+      <Lock className="w-2.5 h-2.5" />{' '}
+      {compactOnPhone ? (
+        <span className="max-sm:sr-only">{lockLabelFor(feature)}</span>
+      ) : (
+        lockLabelFor(feature)
+      )}
+    </span>
+  );
 
 /**
  * Blurred content overlay — shown over locked content (sample answers,
@@ -438,7 +447,7 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
                   paid plans are guaranteed PAID_DAILY_AI_CALLS calls a day. */}
               <li className="flex items-start gap-2.5 text-xs leading-relaxed text-[rgb(var(--color-text-muted))] font-medium">
                 <Check className="w-3.5 h-3.5 mt-0.5 shrink-0 text-amber-500 light:text-amber-700" />
-                A {PAID_DAILY_AI_CALLS}-call daily AI allowance —{' '}
+                A {PAID_DAILY_AI_CALLS}-call daily AI allowance,{' '}
                 {Math.round(PAID_DAILY_AI_CALLS / FREE_DAILY_AI_CALLS)} times the free tier
               </li>
             </ul>

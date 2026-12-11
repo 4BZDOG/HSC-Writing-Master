@@ -87,7 +87,7 @@ describe('redacted free-tier feedback is presented as locked', () => {
     // overlay, so only the buttons inside an overlay count here.
     const overlays = screen
       .getAllByRole('button', {
-        name: new RegExp(`upgrade to ${planLabelForFeature('fullFeedback')}`, 'i'),
+        name: new RegExp(`(upgrade to ${planLabelForFeature('fullFeedback')}|coming soon)`, 'i'),
       })
       .filter((button) => button.closest('.absolute.inset-0') !== null);
     expect(overlays).toHaveLength(2);
@@ -106,7 +106,7 @@ describe('redacted free-tier feedback is presented as locked', () => {
     // The placeholder is inside it…
     expect(growth?.textContent).toContain(LOCKED_FEEDBACK_PLACEHOLDER);
     // …and so is the reason it is there, with something to click.
-    expect(growth?.textContent).toMatch(/Plus/i);
+    expect(growth?.textContent).toMatch(/Plus|Coming soon/i);
     expect(growth?.querySelector('button')).not.toBeNull();
   });
 

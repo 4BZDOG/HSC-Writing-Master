@@ -72,7 +72,7 @@ describe('outcome briefing paywall', () => {
         new RegExp(`${planLabelForFeature('outcomeBriefing')} includes Outcome Briefings`, 'i')
       )
     ).toBeTruthy();
-    expect(screen.getByRole('button', { name: /Upgrade to Band 6 Plus/i })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /coming soon/i })).toBeTruthy();
   });
 
   it('still shows the outcome’s own syllabus wording when locked', () => {

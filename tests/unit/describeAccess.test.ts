@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import type { User } from '../../types';
+import { isPlusOnSale } from '../../utils/plusSale';
 
 /**
  * `describeAccess` is the one answer to "what do I tell this person about this
@@ -143,7 +144,9 @@ describe.each(DEPLOYMENTS)('describeAccess on a $name', ({ env }) => {
           false
         );
         expect(answer.cta).toBe('upgrade');
-        expect(answer.ctaLabel).toBe(`Upgrade to ${PLAN_LABELS.plus}`);
+        expect(answer.ctaLabel).toBe(
+          isPlusOnSale() ? `Upgrade to ${PLAN_LABELS.plus}` : 'Coming soon'
+        );
         continue;
       }
 

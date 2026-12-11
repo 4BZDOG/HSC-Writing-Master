@@ -239,15 +239,13 @@ describe('the two headers are built from one vocabulary', () => {
     expect(heading.parentElement?.querySelector('[aria-label="Reading size"]')).toBeNull();
   });
 
-  it('keeps the writing tools out of the title row', () => {
-    const { header, heading } = renderEditorHeader();
-    const tray = header.querySelector('div[class*="self-stretch"]');
+  it('has no writing-size zoom of its own: the reading size above the prompt sets both', () => {
+    const { header } = renderEditorHeader();
 
-    // The reading-size controls are in the tray, not beside the title.
-    expect(tray?.querySelector('button[aria-label="Decrease writing size"]')).toBeTruthy();
-    expect(
-      heading.parentElement?.querySelector('button[aria-label="Decrease writing size"]')
-    ).toBeNull();
+    // One text-size control for both cards. The response header keeps its
+    // formatting and Focus tools, but no zoom icons.
+    expect(header.querySelector('button[aria-label="Decrease writing size"]')).toBeNull();
+    expect(header.querySelector('button[aria-label="Increase writing size"]')).toBeNull();
   });
 });
 

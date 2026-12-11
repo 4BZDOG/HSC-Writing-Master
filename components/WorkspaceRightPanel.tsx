@@ -76,7 +76,6 @@ interface WorkspaceRightPanelProps {
   handleRunQualityCheck: (content: string, type: 'question' | 'code') => void;
   onToggleFocusMode: () => void;
   promptFontSize: number;
-  onPromptFontSizeChange: (size: number) => void;
   onHeaderResize?: (height: number) => void;
   minHeaderHeight?: number;
   minEditorHeight?: number;
@@ -97,6 +96,8 @@ interface WorkspaceRightPanelProps {
   onElapsedChange?: (seconds: number) => void;
   /** For the undo offered after a rewrite replaces the draft. */
   showToast?: ShowToast;
+  /** Opens the progress report, where the student's answers are listed. */
+  onOpenProgressReport?: () => void;
 }
 
 const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
@@ -123,7 +124,6 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   breadcrumbItems,
   onToggleFocusMode,
   promptFontSize,
-  onPromptFontSizeChange,
   onHeaderResize,
   minHeaderHeight,
   minEditorHeight,
@@ -138,6 +138,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   draftElapsedSeconds,
   onElapsedChange,
   showToast,
+  onOpenProgressReport,
 }) => {
   const isExamMode = writingMode === 'exam';
   // The rewrite, the diff review and the PDF's change list are one feature.
@@ -441,8 +442,14 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
 
   const evaluateButton = (
     <>
+      {/* Said on screen beside the button at a desktop width, so a student
+          sees why it is muted without hovering. On a phone it stays for the
+          screen reader only: the footer has no room for it there. */}
       {!isEvaluating && draftEmpty && (
-        <span id={emptyHintId} className="sr-only">
+        <span
+          id={emptyHintId}
+          className="sr-only sm:not-sr-only t-label self-center mr-3 whitespace-nowrap text-[rgb(var(--color-text-muted))]"
+        >
           Write a response first, then evaluate
         </span>
       )}
@@ -571,7 +578,6 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             progress={readiness.percent / 100}
             readiness={readiness}
             syncedFontSize={promptFontSize}
-            onFontSizeChange={onPromptFontSizeChange}
             maxBand={maxBand}
             onHeaderResize={onHeaderResize}
             minHeaderHeight={minHeaderHeight}
@@ -706,6 +712,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           onSaveToSamples={handleSaveUserResponse}
           onFeedbackSubmit={geminiHandlers.handleFeedbackSubmit}
           hierarchy={hierarchyContext}
+          onOpenProgressReport={onOpenProgressReport}
         />
       )}
 

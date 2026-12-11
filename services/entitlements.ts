@@ -13,6 +13,7 @@ import { canUseAiGeneration } from '../utils/permissions';
 import type { User } from '../types';
 import type { UserRole } from '../types';
 import { getSupabase } from './supabaseClient';
+import { isPlusOnSale } from '../utils/plusSale';
 
 const resolveUser = (user?: User | null): User | null =>
   user !== undefined ? user : authService.getCurrentUser();
@@ -131,7 +132,7 @@ export const PREMIUM_FEATURES: Record<PremiumFeatureKey, PremiumFeatureMeta> = {
   advancedQuestions: {
     title: 'Advanced Questions',
     blurb: 'Tackle higher-band questions (Analyse, Evaluate, Discuss) that push you beyond recall.',
-    perk: 'Full access to Band 4–6 questions (Analyse → Evaluate), including real past HSC questions',
+    perk: 'Full access to Band 4–6 questions (Analyse to Evaluate), including real past HSC questions',
   },
   fullFeedback: {
     title: 'Full Marking Feedback',
@@ -154,7 +155,7 @@ export const PREMIUM_FEATURES: Record<PremiumFeatureKey, PremiumFeatureMeta> = {
   },
   examMode: {
     title: 'Exam Simulation',
-    blurb: 'Practise under real HSC conditions — timed, unassisted, with post-exam feedback.',
+    blurb: 'Practise under real HSC conditions, timed and unassisted, with post-exam feedback.',
     perk: 'Timed HSC exam simulation mode with post-exam analysis',
   },
   cohortReports: {
@@ -424,7 +425,7 @@ export const describeAccess = (
     return {
       ...base,
       cta: 'upgrade',
-      ctaLabel: `Upgrade to ${planLabel}`,
+      ctaLabel: isPlusOnSale() ? `Upgrade to ${planLabel}` : 'Coming soon',
       explanation: `${planLabel} includes ${title}.`,
     };
   }

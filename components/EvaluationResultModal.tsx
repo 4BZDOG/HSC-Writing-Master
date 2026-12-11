@@ -41,6 +41,9 @@ interface EvaluationResultModalProps {
   onSaveToSamples: () => void;
   onFeedbackSubmit: (feedback: UserFeedback) => void;
   hierarchy?: HierarchyContext;
+  /** Opens the progress report, where the student's answers are listed. The
+   *  Auto-Saved note is a button only where this is passed. */
+  onOpenProgressReport?: () => void;
 }
 
 const MeshOverlay = ({ opacity = 'opacity-[0.05]' }: { opacity?: string }) => (
@@ -66,6 +69,7 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
   onSaveToSamples,
   onFeedbackSubmit,
   hierarchy,
+  onOpenProgressReport,
 }) => {
   const [mounted, setMounted] = useState(false);
   // The footer's note on what "Use this version" does, named by the button it
@@ -167,18 +171,33 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
           {/* The auto-save note collapses to its tick icon on phones so the
               close button always stays on screen. */}
           <div className="flex items-center gap-2 sm:gap-3 relative z-10 shrink-0">
-            <div
-              className="t-label flex items-center gap-2 p-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-black/25 text-white border border-white/60"
-              title="This marked response has been auto-saved to your library"
-            >
-              <Check className="w-4 h-4" />
-              <span className="hidden md:inline whitespace-nowrap">Auto-Saved to Library</span>
-              {/* A `title` on a div is not an accessible name — the element has
-                  no role to carry one — so below `md` this note collapsed to a
-                  tick that said nothing at all to a screen reader. The text
-                  stays readable there; only its pixels are given up. */}
-              <span className="md:hidden sr-only">Auto-saved to your library</span>
-            </div>
+            {onOpenProgressReport ? (
+              <button
+                type="button"
+                onClick={onOpenProgressReport}
+                className="t-label flex items-center gap-2 p-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-black/25 text-white border border-white/60 hover:bg-black/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+                title="This marked response has been auto-saved. Open your answers"
+              >
+                <Check className="w-4 h-4" />
+                <span className="hidden md:inline whitespace-nowrap">Auto-Saved to Library</span>
+                <span className="md:hidden sr-only">
+                  Auto-saved to your library. Open your answers
+                </span>
+              </button>
+            ) : (
+              <div
+                className="t-label flex items-center gap-2 p-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-black/25 text-white border border-white/60"
+                title="This marked response has been auto-saved to your library"
+              >
+                <Check className="w-4 h-4" />
+                <span className="hidden md:inline whitespace-nowrap">Auto-Saved to Library</span>
+                {/* A `title` on a div is not an accessible name — the element has
+                    no role to carry one — so below `md` this note collapsed to a
+                    tick that said nothing at all to a screen reader. The text
+                    stays readable there; only its pixels are given up. */}
+                <span className="md:hidden sr-only">Auto-saved to your library</span>
+              </div>
+            )}
 
             <div className="w-px h-8 bg-white/30 sm:mx-2"></div>
 
