@@ -2076,7 +2076,7 @@ a:focus-visible,
  * `-700` ink, shaded towards the right, so white ink clears 4.5:1 on all six hues.
  * With no verb chosen the root sets `--band-ink` to slate-600, which is the neutral band.
  *
- * Light: the tier's pale `-100` tint, with `-800` ink on it and the tier's `-700` as the
+ * Light: the tier's `-200` tint, with `-800` ink on it and the tier's `-700` as the
  * rule along its foot. The solid band is the dark theme's ground, and on a light page it
  * read as a second, unrelated header; the tint is the tier's own colour, the way the
  * stage below takes it. `tests/unit/verbRibbonChrome.test.tsx` measures the ink on it.

@@ -2474,7 +2474,7 @@ describe('the banner’s white ink clears 4.5:1 on its fill', () => {
     render(<CommandVerbHierarchy />);
     const neutral = getToggle().closest('[style*="--band-ink"]') as HTMLElement;
     expect(neutral.style.getPropertyValue('--band-ink')).toBe('71 85 105');
-    expect(neutral.style.getPropertyValue('--band-tint')).toBe('241 245 249');
+    expect(neutral.style.getPropertyValue('--band-tint')).toBe('226 232 240');
   });
 
   it.each([1, 2, 3, 4, 5, 6])(
@@ -2488,10 +2488,10 @@ describe('the banner’s white ink clears 4.5:1 on its fill', () => {
     }
   );
 
-  it('the neutral light banner is slate-100, and slate-600 ink clears 4.5:1 on it', () => {
-    const hex = colors.slate[100];
+  it('the neutral light banner is slate-200, and slate-600 ink clears 4.5:1 on it', () => {
+    const hex = colors.slate[200];
     const triplet = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(' ');
-    expect(triplet).toBe('241 245 249');
+    expect(triplet).toBe('226 232 240');
     expect(contrast('71 85 105', triplet)).toBeGreaterThanOrEqual(4.5);
   });
 });

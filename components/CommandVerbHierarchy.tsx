@@ -184,10 +184,10 @@ const NEUTRAL_RGB = '100 116 139';
  *  above is 4.5 on white and no more. */
 const NEUTRAL_INK_RGB = '71 85 105';
 
-/** The banner's light-theme tint when no verb is chosen: slate-100, so the neutral
- *  banner is as pale as the tier tints and slate-600 ink (`NEUTRAL_INK_RGB`) reads
- *  on it at 6:1 or better. */
-const NEUTRAL_TINT_RGB = '241 245 249';
+/** The banner's light-theme tint when no verb is chosen: slate-200, the same step as the
+ *  tier tints, so the neutral banner is as rich as they are and slate-600 ink
+ *  (`NEUTRAL_INK_RGB`) reads on it at 6:1 or better. */
+const NEUTRAL_TINT_RGB = '226 232 240';
 
 /**
  * The stage's light, as two pools: one top left behind the verb, one low on the
@@ -632,7 +632,7 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
   const bandInkRgb = activeTier ? getBandInkRgb(activeTier) : NEUTRAL_INK_RGB;
   // The deeper shade, for the current step's name, which sits on the stage tint.
   const bandDeepInkRgb = activeTier ? getBandDeepInkRgb(activeTier) : NEUTRAL_INK_RGB;
-  // The banner's pale tint in the light theme: the tier's `-100` step. The dark theme
+  // The banner's tint in the light theme: the tier's `-200` step. The dark theme
   // paints the banner from `--band-ink` instead (`.ribbon-bar` in index.css).
   const bandTintRgb = activeTier ? getBandTintRgb(activeTier) : NEUTRAL_TINT_RGB;
 
