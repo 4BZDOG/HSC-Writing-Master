@@ -112,11 +112,14 @@ describe('the idle verb ribbon has an edge the page can see', () => {
     expect(classes(RIBBON_ROOT)).not.toContain('border-slate-300');
   });
 
-  it('draws the bar as a filled band in both themes, not a white slab in the light one', () => {
-    // The fill is the inline band wash, so the bar names no background class; the
-    // rim is the root's, and the bar's own foot rule sits on the fill.
+  it('draws the bar in the tier’s tint in the light theme, not a white slab, and the band in the dark', () => {
+    // The fill is a CSS rule on `.ribbon-bar` (the tier's tint in the light theme, the
+    // solid band in the dark), so the bar names no background class; the rim is the
+    // root's, and the bar's own foot rule sits on the fill.
     expect(classes(RIBBON_HEADER_BAR)).not.toContain('bg-white');
     expect(classes(RIBBON_HEADER_BAR)).not.toContain('dark:bg-white/0');
-    expect(classes(RIBBON_HEADER_BAR)).toContain('text-white');
+    // Light ink on the tint, white on the dark band.
+    expect(classes(RIBBON_HEADER_BAR)).toContain('text-[rgb(var(--band-ink-deep))]');
+    expect(classes(RIBBON_HEADER_BAR)).toContain('dark:text-white');
   });
 });
