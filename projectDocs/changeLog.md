@@ -1,5 +1,11 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-13 (Content Audit Studio: column guides, and more contrast in both themes)
+
+- **Added.** A hairline at the start of the Coverage, Questions and Samples columns, in every row, so each figure can be followed back to its column. The Gaps tally sits just left of the Coverage guide.
+- **Changed.** Row rules were invisible in light mode (the same colour as the canvas) and are now visible in both themes. The coverage track was also invisible in light mode and now has an edge.
+- **Changed.** Text contrast rose in both themes: figures and the faculty course count go to `slate-300` dark and `slate-800` light (about 12.9:1 and 11.9:1 on their canvases, up from 7.5:1 and 6.2:1). Dark column labels went from `slate-500` (4.0:1, below AA for small text) to `slate-400` (7.5:1).
+
 ## [Unreleased] - 2026-12-13 (Content Audit Studio: a loading view on the first open)
 
 - **Added.** The studio's first open of a full library shows a loading view with a progress bar and a count of items checked, and a note that later opens in the session are quick. It used to show nothing for several seconds. The first open runs each question through the filter checks once, and those checks are cached, so the view only shows on that first open (`ContentAuditModal` in `components/admin/ContentAuditModal.tsx`).
