@@ -68,9 +68,11 @@ export const INDENT_STEP = 20;
  * padding: a course pins directly under the faculty band, so it has to know how
  * tall that band is. They are the heights those rows already had.
  */
+const TREE_HEADER_H = 'h-8'; // 32px: the column labels pinned above both bands
 const FACULTY_ROW_H = 'h-11'; // 44px
 const BRANCH_ROW_H = 'h-9'; // 36px
-const COURSE_STICKY_TOP = 'top-11'; // clears the faculty band exactly
+const FACULTY_STICKY_TOP = 'top-8'; // clears the column labels exactly
+const COURSE_STICKY_TOP = 'top-[4.75rem]'; // column labels (32px) plus the faculty band (44px)
 
 /**
  * A pinned row scrolls over the rows behind it, so it needs a ground of its
@@ -102,6 +104,19 @@ const ACTIVE_RING = 'ring-2 ring-inset ring-indigo-400/70 light:ring-indigo-500/
 const NAME_COLUMN_REM = 46;
 const nameColumnCap = (level: number) => `calc(${NAME_COLUMN_REM}rem - ${level * INDENT_STEP}px)`;
 
+/**
+ * The readout slots, named once. `TreeColumnHeader` pins labels over these same
+ * classes, so a label and the figures under it cannot drift apart when a width
+ * changes.
+ */
+// The floor keeps the tally clear of a long name: at 1280 the name is what gives way.
+const GAP_SLOT = 'flex-1 min-w-[6rem] hidden lg:flex items-center justify-end pr-5';
+const COVERAGE_SLOT = 'hidden sm:flex items-center gap-2.5 shrink-0';
+const COVERAGE_BAR = 'w-16 lg:w-28';
+const COVERAGE_PCT = 'w-9 text-right';
+const FIGURES_SLOT = 'flex items-center gap-4 ml-4';
+const FIGURE = 'w-16 text-right';
+
 const coverageTone = (pct: number) =>
   pct < 50
     ? 'text-red-400 light:text-red-700'
@@ -126,17 +141,19 @@ const CoverageMeter: React.FC<{ covered: number; total: number }> = ({ covered, 
   const pct = total > 0 ? Math.round((covered / total) * 100) : 0;
   return (
     <div
-      className="hidden sm:flex items-center gap-2.5 shrink-0"
+      className={COVERAGE_SLOT}
       title={`${covered} of ${total} dot points have at least one question`}
     >
-      <div className="w-16 lg:w-28 h-1.5 rounded-full bg-white/10 light:bg-slate-200 overflow-hidden">
+      <div
+        className={`${COVERAGE_BAR} h-1.5 rounded-full bg-white/10 light:bg-slate-200 overflow-hidden`}
+      >
         <div
           className={`h-full rounded-full ${coverageFill(pct)}`}
           style={{ width: `${pct}%` }}
           aria-hidden="true"
         />
       </div>
-      <span className={`font-mono text-[10px] tabular-nums w-9 text-right ${coverageTone(pct)}`}>
+      <span className={`font-mono text-[10px] tabular-nums ${COVERAGE_PCT} ${coverageTone(pct)}`}>
         {pct}%
       </span>
     </div>
@@ -207,16 +224,18 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
       <span className="t-label text-slate-400 light:text-slate-600 whitespace-nowrap">
         {courseCount} course{courseCount === 1 ? '' : 's'}
       </span>
-      <div className="flex-1 min-w-0 hidden lg:flex items-center justify-end pr-5">
+      <div className={GAP_SLOT}>
         <BranchGapSummary stats={node.stats} />
       </div>
       <CoverageMeter covered={node.stats.coveredDotPoints} total={node.stats.totalDotPoints} />
-      <div className="flex items-center gap-5 ml-4 text-[10px] font-bold text-slate-400 light:text-slate-600 font-mono">
-        <div className="w-12 text-right" title={`${node.stats.questions} questions`}>
-          {node.stats.questions} Q
+      <div
+        className={`${FIGURES_SLOT} text-[10px] font-bold text-slate-400 light:text-slate-600 font-mono`}
+      >
+        <div className={FIGURE} title={`${node.stats.questions} questions`}>
+          {node.stats.questions}
         </div>
-        <div className="w-12 text-right" title={`${node.stats.samples} sample answers`}>
-          {node.stats.samples} S
+        <div className={FIGURE} title={`${node.stats.samples} sample answers`}>
+          {node.stats.samples}
         </div>
       </div>
     </div>
@@ -285,7 +304,7 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
         <GapBadges node={node} />
       </div>
       {node.type !== 'prompt' && (
-        <div className="flex-1 min-w-0 hidden lg:flex items-center justify-end pr-5">
+        <div className={GAP_SLOT}>
           <BranchGapSummary stats={node.stats} />
         </div>
       )}
@@ -293,15 +312,54 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
         <CoverageMeter covered={node.stats.coveredDotPoints} total={node.stats.totalDotPoints} />
       )}
       {node.type !== 'prompt' && (
-        <div className="flex items-center gap-5 ml-4 text-[10px] font-bold text-slate-400 light:text-slate-600 font-mono">
-          <div className="w-12 text-right" title={`${node.stats.questions} questions`}>
-            {node.stats.questions} Q
+        <div
+          className={`${FIGURES_SLOT} text-[10px] font-bold text-slate-400 light:text-slate-600 font-mono`}
+        >
+          <div className={FIGURE} title={`${node.stats.questions} questions`}>
+            {node.stats.questions}
           </div>
-          <div className="w-12 text-right" title={`${node.stats.samples} sample answers`}>
-            {node.stats.samples} S
+          <div className={FIGURE} title={`${node.stats.samples} sample answers`}>
+            {node.stats.samples}
           </div>
         </div>
       )}
+    </div>
+  );
+};
+
+/**
+ * The column labels, pinned above the whole tree.
+ *
+ * The readouts were figures with no names: a red "304" beside ENGLISH, "32%" and
+ * "457" and "1444" on the faculty band, and nothing saying what any of them
+ * measured until the cursor found a tooltip. These labels sit over the same
+ * slots the rows draw into, so each one names its column in place.
+ *
+ * It lives inside the tree's scroll container and pins at the top, so it is
+ * always in view while the faculty and course bands pin under it.
+ */
+export const TreeColumnHeader: React.FC = () => {
+  const label = 't-label text-slate-500 light:text-slate-600 whitespace-nowrap';
+  return (
+    <div
+      aria-hidden="true"
+      className={`sticky top-0 z-30 flex items-center ${TREE_HEADER_H} pl-4 pr-6 border-b border-white/10 light:border-slate-300 ${STICKY_GROUND}`}
+    >
+      <span className={label}>Syllabus</span>
+      <span
+        className={`${GAP_SLOT} ${label}`}
+        title="Gaps: each coloured figure counts one kind of gap in that part of the syllabus"
+      >
+        Gaps
+      </span>
+      <div className={`${COVERAGE_SLOT} ${label}`}>
+        <span className={`${COVERAGE_BAR} text-left`}>Coverage</span>
+        <span className={COVERAGE_PCT} aria-hidden="true" />
+      </div>
+      <div className={`${FIGURES_SLOT} ${label}`}>
+        <span className={FIGURE}>Questions</span>
+        <span className={FIGURE}>Samples</span>
+      </div>
     </div>
   );
 };
@@ -316,7 +374,7 @@ const AuditTreeRowInner: React.FC<AuditTreeRowProps> = (props) => {
   const row = props.node.type === 'faculty' ? <FacultyRow {...props} /> : <BranchRow {...props} />;
 
   if (props.node.type === 'faculty')
-    return <div className={`sticky top-0 z-20 ${STICKY_GROUND}`}>{row}</div>;
+    return <div className={`sticky ${FACULTY_STICKY_TOP} z-20 ${STICKY_GROUND}`}>{row}</div>;
   if (props.node.type === 'course')
     return <div className={`sticky ${COURSE_STICKY_TOP} z-10 ${STICKY_GROUND}`}>{row}</div>;
   return row;

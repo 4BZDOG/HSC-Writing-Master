@@ -44,7 +44,7 @@ import {
   broadenTermList,
 } from './contentAudit/auditModel';
 import { InstrumentMetric, AuditActionButton, FilterRow } from './contentAudit/AuditPieces';
-import AuditTreeRow, { INDENT_STEP } from './contentAudit/AuditTreeRow';
+import AuditTreeRow, { INDENT_STEP, TreeColumnHeader } from './contentAudit/AuditTreeRow';
 import TopicImportModal from '../TopicImportModal';
 import ConfirmationModal from '../ConfirmationModal';
 import { BatchTask, BatchFatalError } from '../../utils/batchProcessor';
@@ -2047,7 +2047,11 @@ const ContentAuditModal: React.FC<ContentAuditModalProps> = ({
         <div className="flex-1 min-w-0 flex flex-col">
           {/* Tree */}
           <div className="flex-1 min-h-0 overflow-auto bg-[rgb(var(--color-bg-base))] custom-scrollbar">
-            <div className="min-w-[700px] max-w-[1528px] pb-16">
+            {/* The tree takes the pane's width up to the same 1800px the header
+                uses. It was capped at 1528px, which left a strip of bare
+                background down the right of every widescreen window. */}
+            <div className="min-w-[700px] max-w-[1800px] pb-16">
+              {filteredTreeData.length > 0 && <TreeColumnHeader />}
               {filteredTreeData.length > 0 ? (
                 <div
                   ref={treeRef}
