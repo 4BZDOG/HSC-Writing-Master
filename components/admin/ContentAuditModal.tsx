@@ -2535,7 +2535,7 @@ const AuditWarmView: React.FC<{ progress: WarmProgress | null; onCancel: () => v
       aria-labelledby="audit-warm-title"
       className="fixed inset-0 z-modal-elevated bg-[rgb(var(--color-bg-base))] flex items-center justify-center p-6 animate-fade-in"
     >
-      <div className="w-full max-w-lg rounded-panel border border-white/10 light:border-slate-200 bg-white/5 light:bg-surface p-8 shadow-2xl">
+      <div className="w-full max-w-lg rounded-panel border border-white/10 light:border-slate-200 bg-white/5 light:bg-surface p-8 shadow-lg">
         <p className="t-label text-slate-400 light:text-slate-600">Content Audit Studio</p>
         <h2 id="audit-warm-title" className="t-section mt-2 text-white light:text-slate-900">
           Opening the studio
