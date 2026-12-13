@@ -1,5 +1,17 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-13 (Content Audit Studio: labelled columns, and the tree uses the widescreen)
+
+- **Added.** Column labels pinned above the studio's tree: Syllabus, Gaps, Coverage, Questions and Samples. The
+  readouts were bare figures, so a reader had to find the tooltip to learn that "304" counted gaps or that "457" was
+  questions. The labels sit over the same slots the rows draw into (`TreeColumnHeader`, `components/admin/contentAudit/AuditTreeRow.tsx`), and
+  both use one set of slot classes so they cannot drift apart.
+- **Changed.** The row figures lose their " Q" and " S" suffixes, since the labels now name the columns. The
+  faculty and course bands pin beneath the labels (`top-8`, then `top-[4.75rem]`).
+- **Fixed.** The tree was capped at 1528px, which left a strip of bare background down the right of every widescreen
+  window and cut the tree off from the header's 1800px grid. It now uses the same 1800px cap.
+- **Fixed.** Long course names no longer run into their gap tally at 1280px: the gap column keeps a 6rem floor, so the name is truncated first.
+
 ## [Unreleased] - 2026-11-30 (Handwritten answers, round 2: a real wait card, paragraphs that wrap, a fair price)
 
 - **Changed.** The transcription wait is the app's shared AI wait card (`LoadingIndicator`, inline in the dialog):
