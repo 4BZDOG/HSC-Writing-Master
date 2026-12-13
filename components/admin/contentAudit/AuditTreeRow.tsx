@@ -111,11 +111,14 @@ const nameColumnCap = (level: number) => `calc(${NAME_COLUMN_REM}rem - ${level *
  */
 // The floor keeps the tally clear of a long name: at 1280 the name is what gives way.
 const GAP_SLOT = 'flex-1 min-w-[6rem] hidden lg:flex items-center justify-end pr-5';
-const COVERAGE_SLOT = 'hidden sm:flex items-center gap-2.5 shrink-0';
+// Sight lines: a hairline at the start of each readout column, in every row, so a figure
+// can be followed back to its column. Both sides of the column share these colours.
+const GUIDE = 'border-white/[0.16] light:border-slate-400';
+const COVERAGE_SLOT = `hidden sm:flex items-center gap-2.5 shrink-0 border-l ${GUIDE} pl-3`;
 const COVERAGE_BAR = 'w-16 lg:w-28';
 const COVERAGE_PCT = 'w-9 text-right';
 const FIGURES_SLOT = 'flex items-center gap-4 ml-4';
-const FIGURE = 'w-16 text-right';
+const FIGURE = `w-20 pl-3 text-right border-l ${GUIDE}`;
 
 const coverageTone = (pct: number) =>
   pct < 50
@@ -145,7 +148,7 @@ const CoverageMeter: React.FC<{ covered: number; total: number }> = ({ covered, 
       title={`${covered} of ${total} dot points have at least one question`}
     >
       <div
-        className={`${COVERAGE_BAR} h-1.5 rounded-full bg-white/10 light:bg-slate-200 overflow-hidden`}
+        className={`${COVERAGE_BAR} h-1.5 rounded-full bg-white/[0.14] light:bg-slate-300 ring-1 ring-inset ring-white/[0.08] light:ring-slate-400 overflow-hidden`}
       >
         <div
           className={`h-full rounded-full ${coverageFill(pct)}`}
@@ -183,7 +186,7 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
 
   return (
     <div
-      className={`relative flex items-center gap-3 ${FACULTY_ROW_H} pl-4 pr-6 border-b border-white/5 light:border-slate-200 transition-colors ${isActive ? ACTIVE_RING : ''} ${
+      className={`relative flex items-center gap-3 ${FACULTY_ROW_H} pl-4 pr-6 border-b border-white/10 light:border-slate-300 transition-colors ${isActive ? ACTIVE_RING : ''} ${
         isSelected
           ? 'bg-indigo-500/10 light:bg-indigo-50'
           : 'bg-white/[0.02] light:bg-slate-100/70 hover:bg-white/[0.05] light:hover:bg-slate-100'
@@ -203,7 +206,7 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
         {isSelected ? (
           <CheckSquare className="w-4 h-4 text-indigo-400 light:text-indigo-700" />
         ) : (
-          <Square className="w-4 h-4 text-slate-400 light:text-slate-600" />
+          <Square className="w-4 h-4 text-slate-400 light:text-slate-700" />
         )}
       </button>
       <button
@@ -221,7 +224,7 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
       >
         {node.label}
       </span>
-      <span className="t-label text-slate-400 light:text-slate-600 whitespace-nowrap">
+      <span className="t-label text-slate-300 light:text-slate-700 whitespace-nowrap">
         {courseCount} course{courseCount === 1 ? '' : 's'}
       </span>
       <div className={GAP_SLOT}>
@@ -229,7 +232,7 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
       </div>
       <CoverageMeter covered={node.stats.coveredDotPoints} total={node.stats.totalDotPoints} />
       <div
-        className={`${FIGURES_SLOT} text-[10px] font-bold text-slate-400 light:text-slate-600 font-mono`}
+        className={`${FIGURES_SLOT} text-[10px] font-bold text-slate-300 light:text-slate-800 font-mono`}
       >
         <div className={FIGURE} title={`${node.stats.questions} questions`}>
           {node.stats.questions}
@@ -256,7 +259,7 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
 
   return (
     <div
-      className={`flex items-center ${BRANCH_ROW_H} pr-6 hover:bg-white/[0.03] light:hover:bg-slate-50 transition-all group border-b border-white/5 light:border-slate-200 ${isActive ? ACTIVE_RING : ''} ${isSelected ? 'bg-indigo-500/5 light:bg-indigo-50' : ''}`}
+      className={`flex items-center ${BRANCH_ROW_H} pr-6 hover:bg-white/[0.03] light:hover:bg-slate-50 transition-all group border-b border-white/10 light:border-slate-300 ${isActive ? ACTIVE_RING : ''} ${isSelected ? 'bg-indigo-500/5 light:bg-indigo-50' : ''}`}
       style={{ paddingLeft: `${level * INDENT_STEP + 16}px` }}
     >
       <button
@@ -269,7 +272,7 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
         {isSelected ? (
           <CheckSquare className="w-4 h-4 text-indigo-400 light:text-indigo-700" />
         ) : (
-          <Square className="w-4 h-4 text-slate-400 light:text-slate-600" />
+          <Square className="w-4 h-4 text-slate-400 light:text-slate-700" />
         )}
       </button>
       <button
@@ -313,7 +316,7 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
       )}
       {node.type !== 'prompt' && (
         <div
-          className={`${FIGURES_SLOT} text-[10px] font-bold text-slate-400 light:text-slate-600 font-mono`}
+          className={`${FIGURES_SLOT} text-[10px] font-bold text-slate-300 light:text-slate-800 font-mono`}
         >
           <div className={FIGURE} title={`${node.stats.questions} questions`}>
             {node.stats.questions}
@@ -339,7 +342,7 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
  * always in view while the faculty and course bands pin under it.
  */
 export const TreeColumnHeader: React.FC = () => {
-  const label = 't-label text-slate-500 light:text-slate-600 whitespace-nowrap';
+  const label = 't-label text-slate-400 light:text-slate-700 whitespace-nowrap';
   return (
     <div
       aria-hidden="true"
