@@ -221,7 +221,7 @@ interface ContentAuditModalProps {
   onRunStateChange?: (running: boolean) => void;
 }
 
-const ContentAuditModal: React.FC<ContentAuditModalProps> = ({
+const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   isOpen,
   onClose,
   courses,
@@ -2488,6 +2488,144 @@ const ContentAuditModal: React.FC<ContentAuditModalProps> = ({
     </div>,
     document.body
   );
+};
+
+/**
+ * Tree nodes at which the first open is slow enough to show a loading view. The
+ * shipped library is about 13,000; the test fixtures are a few dozen, and those
+ * open at once, as they always did.
+ */
+const WARM_GATE_NODE_COUNT = 2000;
+/** Nodes checked between two yields to the browser: about 90ms of work at the shipped size. */
+const WARM_CHUNK = 150;
+
+/**
+ * Set once the per-question checks have run this session. They are cached
+ * against each prompt object, so every later open skips them, and the loading
+ * view only needs to show on the first.
+ */
+let auditChecksWarm = false;
+
+const flattenAuditTree = (nodes: TreeNode[], out: TreeNode[] = []): TreeNode[] => {
+  for (const node of nodes) {
+    out.push(node);
+    if (node.children) flattenAuditTree(node.children, out);
+  }
+  return out;
+};
+
+const yieldToBrowser = () => new Promise<void>((resolve) => setTimeout(resolve, 0));
+
+interface WarmProgress {
+  done: number;
+  total: number;
+}
+
+const AuditWarmView: React.FC<{ progress: WarmProgress | null; onCancel: () => void }> = ({
+  progress,
+  onCancel,
+}) => {
+  const pct =
+    progress && progress.total > 0 ? Math.round((progress.done / progress.total) * 100) : 0;
+  const count = (n: number) => n.toLocaleString('en-GB');
+  return createPortal(
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="audit-warm-title"
+      className="fixed inset-0 z-modal-elevated bg-[rgb(var(--color-bg-base))] flex items-center justify-center p-6 animate-fade-in"
+    >
+      <div className="w-full max-w-lg rounded-panel border border-white/10 light:border-slate-200 bg-white/5 light:bg-surface p-8 shadow-lg">
+        <p className="t-label text-slate-400 light:text-slate-600">Content Audit Studio</p>
+        <h2 id="audit-warm-title" className="t-section mt-2 text-white light:text-slate-900">
+          Opening the studio
+        </h2>
+        <p className="mt-3 text-sm text-slate-300 light:text-slate-700">
+          The first open checks every item in the library once, so a full library takes several
+          seconds. Later opens in this session are quick.
+        </p>
+        <div
+          role="progressbar"
+          aria-label="Opening the studio"
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={pct}
+          className="mt-6 h-2 rounded-full bg-white/10 light:bg-slate-200 overflow-hidden"
+        >
+          <div
+            className="h-full rounded-full bg-indigo-500 light:bg-indigo-600 transition-[width] duration-150"
+            style={{ width: `${pct}%` }}
+          />
+        </div>
+        <div className="mt-3 flex items-center justify-between gap-4 font-mono text-xs tabular-nums text-slate-400 light:text-slate-600">
+          <span>{progress ? 'Checking the library' : 'Reading the library'}</span>
+          <span>
+            {progress && progress.total > 0
+              ? `${count(progress.done)} of ${count(progress.total)} · ${pct}%`
+              : '…'}
+          </span>
+        </div>
+        <div className="mt-6 flex justify-end">
+          <button
+            type="button"
+            onClick={onCancel}
+            className="t-label px-4 h-10 rounded-xl bg-white/5 light:bg-slate-100 border border-white/10 light:border-slate-200 text-slate-300 light:text-slate-700 hover:bg-white/10 light:hover:bg-slate-200 transition-colors"
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>,
+    document.body
+  );
+};
+
+/**
+ * The studio, with a loading view on the first open of a full library.
+ *
+ * The first open runs every filter over every tree node. The per-question
+ * checks behind it take several seconds in one unbroken block, and the page
+ * showed nothing while they ran. This does the same work in batches, yielding
+ * between them, so the loading view paints with real progress and stays
+ * responsive. The studio mounts only once the checks are cached.
+ */
+const ContentAuditModal: React.FC<ContentAuditModalProps> = (props) => {
+  const { isOpen, onClose, courses } = props;
+  const [ready, setReady] = useState(auditChecksWarm);
+  const [progress, setProgress] = useState<WarmProgress | null>(null);
+
+  useEscapeKey(isOpen && !ready, onClose);
+  useScrollLock(isOpen && !ready);
+
+  useEffect(() => {
+    if (!isOpen || auditChecksWarm) return;
+    const nodes = flattenAuditTree(buildAuditTree(courses));
+    if (nodes.length < WARM_GATE_NODE_COUNT) {
+      auditChecksWarm = true;
+      setReady(true);
+      return;
+    }
+    let cancelled = false;
+    setProgress({ done: 0, total: nodes.length });
+    const warm = async () => {
+      for (let i = 0; i < nodes.length; i += WARM_CHUNK) {
+        await yieldToBrowser();
+        if (cancelled) return;
+        countFilterMatches(nodes.slice(i, i + WARM_CHUNK));
+        setProgress({ done: Math.min(i + WARM_CHUNK, nodes.length), total: nodes.length });
+      }
+      if (cancelled) return;
+      auditChecksWarm = true;
+      setReady(true);
+    };
+    void warm();
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, courses]);
+
+  if (isOpen && !ready) return <AuditWarmView progress={progress} onCancel={onClose} />;
+  return <ContentAuditStudio {...props} />;
 };
 
 export default ContentAuditModal;

@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-13 (Content Audit Studio: a loading view on the first open)
+
+- **Added.** The studio's first open of a full library shows a loading view with a progress bar and a count of items checked, and a note that later opens in the session are quick. It used to show nothing for several seconds. The first open runs each question through the filter checks once, and those checks are cached, so the view only shows on that first open (`ContentAuditModal` in `components/admin/ContentAuditModal.tsx`).
+- **Changed.** The studio itself is unchanged and mounts once the checks are cached. Libraries below 2,000 tree nodes open at once, as before.
+
 ## [Unreleased] - 2026-12-13 (Content Audit Studio: labelled columns, and the tree uses the widescreen)
 
 - **Added.** Column labels pinned above the studio's tree: Syllabus, Gaps, Coverage, Questions and Samples. The
