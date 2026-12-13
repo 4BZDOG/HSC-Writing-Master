@@ -9,13 +9,13 @@ import {
   getBandDeepInkRgb,
   getBandName,
   getBandRgb,
+  getBandTintRgb,
   getTierScaleConfig,
 } from '../utils/renderUtils';
 import StrategyBrief from './StrategyBrief';
 import { PROSE_BLOCK, PROSE_FLOW } from '../utils/prose';
 import MeshOverlay from './MeshOverlay';
 import { PANEL_ROW_MIN_H } from '../utils/panelStyles';
-import { cardHeaderWash } from '../utils/cardChrome';
 import {
   RIBBON_DRAWER,
   RIBBON_PAGER,
@@ -184,11 +184,10 @@ const NEUTRAL_RGB = '100 116 139';
  *  above is 4.5 on white and no more. */
 const NEUTRAL_INK_RGB = '71 85 105';
 
-/** The header's fill when no verb is chosen: `cardHeaderWash`'s shape (flat at the
- *  left, a shade towards the right) over the neutral slate-600, so white ink clears
- *  4.5:1 on it as it does on the six tier washes. Kept in step with `cardHeaderWash`
- *  by hand, because that helper takes a band. */
-const NEUTRAL_HEADER_WASH = `linear-gradient(90deg, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0.2) 100%), rgb(${NEUTRAL_INK_RGB})`;
+/** The banner's light-theme tint when no verb is chosen: slate-100, so the neutral
+ *  banner is as pale as the tier tints and slate-600 ink (`NEUTRAL_INK_RGB`) reads
+ *  on it at 6:1 or better. */
+const NEUTRAL_TINT_RGB = '241 245 249';
 
 /**
  * The stage's light, as two pools: one top left behind the verb, one low on the
@@ -633,6 +632,9 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
   const bandInkRgb = activeTier ? getBandInkRgb(activeTier) : NEUTRAL_INK_RGB;
   // The deeper shade, for the current step's name, which sits on the stage tint.
   const bandDeepInkRgb = activeTier ? getBandDeepInkRgb(activeTier) : NEUTRAL_INK_RGB;
+  // The banner's pale tint in the light theme: the tier's `-100` step. The dark theme
+  // paints the banner from `--band-ink` instead (`.ribbon-bar` in index.css).
+  const bandTintRgb = activeTier ? getBandTintRgb(activeTier) : NEUTRAL_TINT_RGB;
 
   // The light the stage has just left, kept mounted while it fades out under the
   // new one fading in. The aura is keyed on the tier so the new light is a fresh
@@ -703,6 +705,7 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
             '--band-rgb': bandRgb,
             '--band-ink': bandInkRgb,
             '--band-ink-deep': bandDeepInkRgb,
+            '--band-tint': bandTintRgb,
             // The tier's edge is a 1px border at full strength plus a 1px outline
             // drawn just inside it, so the frame reads as a 2px tier line. The
             // outline is what makes it 2px without moving the content: a wider
@@ -753,10 +756,6 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
           aria-controls={panelId}
           aria-label={`${isOpen ? 'Collapse' : 'Expand'} the HSC command verb hierarchy reference`}
           className={`${RIBBON_HEADER_BAR} ${PANEL_ROW_MIN_H}`}
-          // The same filled band as the workspace card headers, in both themes:
-          // the tier's wash when a verb is chosen, the neutral one when not. Inline
-          // because it is a gradient of a per-tier colour, which no class can hold.
-          style={{ background: activeTier ? cardHeaderWash(activeTier) : NEUTRAL_HEADER_WASH }}
         >
           {/* The card headers' mesh, as they wear it. `plain` rather than the default:
             the default blends, and this bar sits in a stage that fades and rises

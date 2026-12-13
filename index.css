@@ -2068,6 +2068,27 @@ a:focus-visible,
 }
 
 /*
+ * The verb ribbon's banner, the header row: one fill per theme, both drawn from the
+ * tier's properties the ribbon root sets inline (`--band-ink`, `--band-ink-deep` and
+ * `--band-tint`), so no inline style paints the bar and the tier is never a JS branch.
+ *
+ * Dark: the solid band the workspace card headers wear (`cardHeaderWash`): the tier's
+ * `-700` ink, shaded towards the right, so white ink clears 4.5:1 on all six hues.
+ * With no verb chosen the root sets `--band-ink` to slate-600, which is the neutral band.
+ *
+ * Light: the tier's pale `-100` tint, with `-800` ink on it and the tier's `-700` as the
+ * rule along its foot. The solid band is the dark theme's ground, and on a light page it
+ * read as a second, unrelated header; the tint is the tier's own colour, the way the
+ * stage below takes it. `tests/unit/verbRibbonChrome.test.tsx` measures the ink on it.
+ */
+.ribbon-bar {
+  background: linear-gradient(90deg, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0.2) 100%), rgb(var(--band-ink));
+}
+[data-theme='light'] .ribbon-bar {
+  background: rgb(var(--band-tint));
+}
+
+/*
  * The verb ribbon's tier cards, in the two fills the mark ladder uses. The selected
  * card's header is the band at full strength under slate-950; the other five headers
  * are a quiet wash of their own band, and the wash is what the eye reads as "this is

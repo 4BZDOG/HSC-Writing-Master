@@ -115,13 +115,14 @@ test.describe('the verb ribbon’s tier cards', () => {
     }
   });
 
-  // The banner is a filled band in BOTH themes: the tier's wash, the one the workspace
-  // card headers wear, with white ink on it. The stage under it keeps its own palette:
-  // a soft light sheet in the light theme (it was a near-black slab, which read as
-  // abrasive beside the white panels) and the near-black spotlight in the dark. Contrast
-  // alone cannot say whether a surface reads as the right kind of thing, so this reads
-  // the computed colours as well.
-  test('is a filled band in both themes, white ink on it, and the stage light in the light and dark in the dark', async ({
+  // The banner is the tier's own colour in each theme: in the dark, the solid band the
+  // workspace card headers wear, with white ink on it; in the light, the tier's pale
+  // tint, with its deep ink on it, so it echoes the tier and does not repeat the dark
+  // band on a light page. The stage under it keeps its own palette: a soft light sheet
+  // in the light theme (it was a near-black slab, which read as abrasive beside the white
+  // panels) and the near-black spotlight in the dark. Contrast alone cannot say whether a
+  // surface reads as the right kind of thing, so this reads the computed colours as well.
+  test('is the tier’s band in the dark and its tint in the light, with legible ink on each, and the stage light in the light and dark in the dark', async ({
     page,
   }) => {
     await openWorkspace(page);
@@ -207,25 +208,41 @@ test.describe('the verb ribbon’s tier cards', () => {
       return read();
     };
 
-    // The same fill in both themes: a gradient over the band's dark ink step, so the
-    // flat colour under it is what white must clear. White clears 4.5:1 on a ground at
-    // or below relative luminance 0.183, so that is the line the banner is held to.
-    for (const theme of ['light', 'dark'] as const) {
-      await setTheme(theme);
-      const reading = await readSettled();
-      expect(reading.bannerImage, `${theme}: the banner is not the band wash`).toContain(
-        'linear-gradient'
-      );
-      expect(reading.banner!.alpha, `${theme}: the banner is see-through`).toBe(1);
-      expect(
-        reading.banner!.l,
-        `${theme}: the banner's fill is too light for white ink (${reading.banner!.l.toFixed(3)})`
-      ).toBeLessThanOrEqual(0.183);
-      expect(reading.title!.l, `${theme}: the title is not white on the banner`).toBeGreaterThan(
-        0.9
-      );
-      expect(reading.sublabel!.l, `${theme}: the sub-label is not white`).toBeGreaterThan(0.9);
-    }
+    // The dark banner is the tier's solid band: a gradient over the band's dark ink
+    // step, so the flat colour under it is what white must clear. White clears 4.5:1 on
+    // a ground at or below relative luminance 0.183, so that is the line it is held to.
+    await setTheme('dark');
+    const darkBar = await readSettled();
+    expect(darkBar.bannerImage, 'dark: the banner is not the band wash').toContain(
+      'linear-gradient'
+    );
+    expect(darkBar.banner!.alpha, 'dark: the banner is see-through').toBe(1);
+    expect(
+      darkBar.banner!.l,
+      `dark: the banner's fill is too light for white ink (${darkBar.banner!.l.toFixed(3)})`
+    ).toBeLessThanOrEqual(0.183);
+    expect(darkBar.title!.l, 'dark: the title is not white on the banner').toBeGreaterThan(0.9);
+    expect(darkBar.sublabel!.l, 'dark: the sub-label is not white').toBeGreaterThan(0.9);
+
+    // The light banner is the tier's pale tint, a flat colour with the tier's deep ink on
+    // it. It must be pale enough to echo the tier, and the ink must clear 4.5:1 on it.
+    await setTheme('light');
+    const lightBar = await readSettled();
+    expect(lightBar.bannerImage, 'light: the banner is still the dark band wash').toBe('none');
+    expect(lightBar.banner!.alpha, 'light: the banner is see-through').toBe(1);
+    expect(
+      lightBar.banner!.l,
+      `light: the banner is not the pale tint (${lightBar.banner!.l.toFixed(3)})`
+    ).toBeGreaterThan(0.7);
+    const ratio = (a: number, b: number) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    expect(
+      ratio(lightBar.title!.l, lightBar.banner!.l),
+      'light: the title does not clear 4.5:1 on the tint'
+    ).toBeGreaterThanOrEqual(4.5);
+    expect(
+      ratio(lightBar.sublabel!.l, lightBar.banner!.l),
+      'light: the sub-label does not clear 4.5:1 on the tint'
+    ).toBeGreaterThanOrEqual(4.5);
 
     await setTheme('light');
     const light = await readSettled();
