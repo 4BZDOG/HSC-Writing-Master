@@ -224,16 +224,18 @@ test.describe('the verb ribbon’s tier cards', () => {
     expect(darkBar.title!.l, 'dark: the title is not white on the banner').toBeGreaterThan(0.9);
     expect(darkBar.sublabel!.l, 'dark: the sub-label is not white').toBeGreaterThan(0.9);
 
-    // The light banner is the tier's pale tint, a flat colour with the tier's deep ink on
-    // it. It must be pale enough to echo the tier, and the ink must clear 4.5:1 on it.
+    // The light banner is the tier's tint, a flat colour with the tier's deep ink on it.
+    // It must be light enough to be a tint and not the dark band, and the ink must clear
+    // 4.5:1 on it. The -200 steps run from relative luminance 0.68 (red) to 0.85 (yellow),
+    // so 0.5 is the floor that still sets a tint apart from the dark band (0.183 at most).
     await setTheme('light');
     const lightBar = await readSettled();
     expect(lightBar.bannerImage, 'light: the banner is still the dark band wash').toBe('none');
     expect(lightBar.banner!.alpha, 'light: the banner is see-through').toBe(1);
     expect(
       lightBar.banner!.l,
-      `light: the banner is not the pale tint (${lightBar.banner!.l.toFixed(3)})`
-    ).toBeGreaterThan(0.7);
+      `light: the banner is not the tint (${lightBar.banner!.l.toFixed(3)})`
+    ).toBeGreaterThan(0.5);
     const ratio = (a: number, b: number) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
     expect(
       ratio(lightBar.title!.l, lightBar.banner!.l),

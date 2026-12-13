@@ -159,8 +159,8 @@ export const RIBBON_FRAME = 'relative ribbon-stage';
 /** The banner: the header row, which is also the disclosure toggle. Its FILL is set in
  *  `index.css` (`.ribbon-bar`), one per theme, from the tier's properties on the root:
  *  in the dark theme the solid band the workspace card headers wear (`cardHeaderWash`
- *  in `utils/cardChrome.ts`), white ink on it; in the light theme the tier's pale
- *  `-100` tint with `-800` ink on it (`BAND_HEX_TINT`, `BAND_HEX_INK_DEEP`). The
+ *  in `utils/cardChrome.ts`), white ink on it; in the light theme the tier's `-200`
+ *  tint with `-800` ink on it (`BAND_HEX_TINT`, `BAND_HEX_INK_DEEP`). The
  *  classes here carry the ink and the rule for each theme, in pairs, and no
  *  background colour.
  *
@@ -177,7 +177,7 @@ export const RIBBON_FRAME = 'relative ribbon-stage';
  *  The text and glyphs are solid, never `white/60` or the like, for the reason
  *  `CARD_HEADER_META` is solid white: a translucent ink composites towards the band's
  *  ground and fails on the yellow. White on the dark band; `-800` on the light tint,
- *  which clears 6.4:1 on all six hues. The hierarchy comes from the type scale and
+ *  which clears 5.4:1 on all six hues. The hierarchy comes from the type scale and
  *  weight, not from opacity.
  *
  *  The hover and the press darken or lighten the whole fill, as a filter, so they
