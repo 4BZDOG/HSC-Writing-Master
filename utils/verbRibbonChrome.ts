@@ -10,7 +10,7 @@
  * - The STAGE — the verb at poster scale, the scoreboard and the ceiling
  *   staircase — has a PALETTE OF ITS OWN in each theme: a spotlit near-black in
  *   the dark theme, lit in the tier's own colour, and a soft light sheet with dark
- *   ink in the light theme, where a near-black slab between a white banner and a
+ *   ink in the light theme, where a near-black slab between the pale page and the
  *   white drawer read as abrasive. The palette is a table of custom properties in
  *   `index.css` (`.ribbon-stage`), and every constant painted on the stage is named
  *   `RIBBON_INK_*` and draws from it, naming no ground, ink or hairline of its own.
@@ -20,12 +20,12 @@
  *   are not the stage's ground in either theme), and the table is read back and
  *   every pair in it measured for contrast in both themes.
  * - The BANNER above it — the header row — takes its fill per theme in `index.css`
- *   (`.ribbon-bar`): the tier's solid band in the dark theme, the same wash the
- *   workspace card headers wear (`cardHeaderWash`), and the tier's pale tint in the
- *   light one, so it echoes the selected tier instead of repeating the dark band. Its
- *   ink is white in the dark and `-800` in the light. It is `RIBBON_HEADER_*`,
- *   `RIBBON_SELECTED_*` and `RIBBON_MINI_*`, and each carries a `light:` partner for
- *   the ink that changes with the fill.
+ *   (`.ribbon-bar`): the selected tier's own colour under the selected card's header
+ *   sheen, in both themes, so the bar matches the card it stands for. With no verb
+ *   chosen it is slate-200 in the light theme and the slate-600 band in the dark. Its
+ *   ink is slate-950 on a tier and white on the dark neutral band. It is
+ *   `RIBBON_HEADER_*`, `RIBBON_SELECTED_*` and `RIBBON_MINI_*`, and each carries a
+ *   `dark:` partner where the dark theme differs.
  * - The DRAWER beneath it — the six tier cards and their thirty-eight verb
  *   chips — is an ordinary themed surface, so every colour on it is a
  *   light/`dark:` pair and the tier colours come from the tier config.
@@ -157,16 +157,15 @@ export const RIBBON_INK_GLOW_LEAVING =
 export const RIBBON_FRAME = 'relative ribbon-stage';
 
 /** The banner: the header row, which is also the disclosure toggle. Its FILL is set in
- *  `index.css` (`.ribbon-bar`), one per theme, from the tier's properties on the root:
- *  in the dark theme the solid band the workspace card headers wear (`cardHeaderWash`
- *  in `utils/cardChrome.ts`), white ink on it; in the light theme the tier's `-200`
- *  tint with `-800` ink on it (`BAND_HEX_TINT`, `BAND_HEX_INK_DEEP`). The
- *  classes here carry the ink and the rule for each theme, in pairs, and no
+ *  `index.css` (`.ribbon-bar`), per theme, from the tier's properties on the root: the
+ *  selected tier's colour under the selected card's header sheen, in both themes. With
+ *  no verb chosen it is slate-200 in the light theme and the slate-600 band in the dark.
+ *  The classes here carry the ink and the rule for each theme, in pairs, and no
  *  background colour.
  *
- *  The light banner echoes the tier. The solid band on a light page read as a second,
- *  unrelated header, dark, beside a pale stage, so the light theme takes the tier's own
- *  pale tint, with its `-700` rule along the foot.
+ *  The bar matches the selected card beside it. The solid band on a light page once read
+ *  as a second, unrelated header, so the light theme takes the tier's own colour and
+ *  sheen, the same surface as that card's header, with its `-700` rule along the foot.
  *
  *  It used to be a washed, translucent bar: a white banner in the light theme with
  *  a faint tier tint, and transparent in the dark so the stage showed through. The
@@ -176,14 +175,14 @@ export const RIBBON_FRAME = 'relative ribbon-stage';
  *
  *  The text and glyphs are solid, never `white/60` or the like, for the reason
  *  `CARD_HEADER_META` is solid white: a translucent ink composites towards the band's
- *  ground and fails on the yellow. White on the dark band; `-800` on the light tint,
- *  which clears 5.4:1 on all six hues. The hierarchy comes from the type scale and
- *  weight, not from opacity.
+ *  ground and fails on the yellow. Slate-950 on a tier clears 4.5:1 on all six hues
+ *  (5.1:1 at the lowest, purple), and white sits on the dark neutral band. The hierarchy
+ *  comes from the type scale and weight, not from opacity.
  *
  *  The hover and the press darken or lighten the whole fill, as a filter, so they
  *  read on any tier and on either fill. The focus ring is inset, because the root's
- *  `overflow-hidden` would clip an outside one: white on the dark band, `-800` on the
- *  light tint.
+ *  `overflow-hidden` would clip an outside one: slate-950 on a tier, white on the dark
+ *  neutral band.
  *
  *  The bar carries `ribbon-bar` as the hook for its fill in `index.css`. It is
  *  `relative` so the mesh sits behind the content, and the content is `z-10` above it.
@@ -195,19 +194,19 @@ export const RIBBON_FRAME = 'relative ribbon-stage';
  *  title and take it to a second line; nothing in the ribbon's chrome should move
  *  when the question changes. */
 export const RIBBON_HEADER_BAR =
-  'ribbon-bar relative z-10 w-full py-3.5 px-4 sm:px-6 flex items-center justify-between gap-3 text-left group/header text-[rgb(var(--band-ink-deep))] dark:text-white ' +
+  'ribbon-bar relative z-10 w-full py-3.5 px-4 sm:px-6 flex items-center justify-between gap-3 text-left group/header text-slate-950 dark:text-white dark:data-[tier=on]:text-slate-950 ' +
   'shadow-[inset_0_-2px_0_rgb(var(--band-ink))] dark:shadow-[inset_0_-2px_0_rgb(0_0_0/0.2)] transition-[filter] duration-300 ' +
   'can-hover:hover:brightness-[0.96] active:brightness-[0.92] dark:can-hover:hover:brightness-110 dark:active:brightness-95 ' +
-  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[rgb(var(--band-ink-deep))] dark:focus-visible:ring-white/80';
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-slate-950 dark:focus-visible:ring-white/80 dark:data-[tier=on]:focus-visible:ring-slate-950';
 
 /** The 32px icon tile at the head of the bar: the glass tile the workspace card
  *  headers use (`CARD_HEADER_ICON`), without that tile's backdrop blur and larger
  *  shadow. Its tone is the same whatever the verb, because the tier colour is the
- *  bar's own fill now and the tile does not need to repeat it. On the light tint it
- *  is a white glass tile with the tier's ink, so it reads on the pale fill too.
+ *  bar's own fill now and the tile does not need to repeat it. On a tier it is a white
+ *  glass tile with a slate-950 glyph, in both themes.
  *  Painted on the bar. */
 export const RIBBON_HEADER_TILE =
-  'w-8 h-8 shrink-0 rounded-xl flex items-center justify-center border shadow-sm transition-colors duration-500 bg-white/80 border-[rgb(var(--band-ink)/0.35)] text-[rgb(var(--band-ink-deep))] dark:bg-white/20 dark:border-white/30 dark:text-white';
+  'w-8 h-8 shrink-0 rounded-xl flex items-center justify-center border shadow-sm transition-colors duration-500 bg-white/35 border-white/60 text-slate-950 dark:bg-white/20 dark:border-white/30 dark:text-white dark:group-data-[tier=on]/header:bg-white/35 dark:group-data-[tier=on]/header:border-white/60 dark:group-data-[tier=on]/header:text-slate-950';
 
 /** "HSC Command Verb Hierarchy" — the panel's NAME, in the section voice every
  *  title in the workspace takes. Truncates rather than wraps: an ellipsis on a
@@ -224,37 +223,35 @@ export const RIBBON_HEADER_TILE =
  *  218px title box needs; a 320px screen still ellipsises, and is the one width
  *  this does not try to save. */
 export const RIBBON_HEADER_TITLE =
-  't-section block truncate text-[rgb(var(--band-ink-deep))] dark:text-white max-sm:!tracking-[0.06em] max-[379px]:!tracking-[0.02em]';
+  't-section block truncate text-slate-950 dark:text-white dark:group-data-[tier=on]/header:text-slate-950 max-sm:!tracking-[0.06em] max-[379px]:!tracking-[0.02em]';
 
 /** "Reference · 6 cognitive tiers", under the title. Solid ink, as `CARD_HEADER_META`
- *  is: translucent ink fails on the yellow tier. White on the dark band, `-800` on the
- *  light tint. Painted on the bar. */
+ *  is: translucent ink fails on the yellow tier. Slate-950 on a tier, white on the dark
+ *  neutral band. Painted on the bar. */
 export const RIBBON_HEADER_SUBLABEL =
-  't-label block truncate text-[rgb(var(--band-ink-deep))] dark:text-white';
+  't-label block truncate text-slate-950 dark:text-white dark:group-data-[tier=on]/header:text-slate-950';
 
-/** The word "Selected:" before the chip. Solid ink, white on the dark band and `-800`
- *  on the light tint, and `whitespace-nowrap` is half of the height lock. Painted on
+/** The word "Selected:" before the chip. Solid ink, slate-950 on a tier and white on
+ *  the dark neutral band, and `whitespace-nowrap` is half of the height lock. Painted on
  *  the bar. */
 export const RIBBON_SELECTED_LABEL =
-  't-label whitespace-nowrap text-[rgb(var(--band-ink-deep))] dark:text-white';
+  't-label whitespace-nowrap text-slate-950 dark:text-white dark:group-data-[tier=on]/header:text-slate-950';
 
-/** The chip carrying the selected verb: on the dark band, a dark glass pill with a white
- *  edge. A DARK wash, not a white one: white over the tier's fill lifts the ground
- *  under the white ink (white/20 on the amber took it to 3.4:1), and black/20 keeps
- *  it at 6.9:1 or better on all six fills, the flat stop and the shaded one. On the
- *  light tint it is a white pill with the tier's ink edge and `-800` text, the same
- *  glass inverted, because a dark pill on the pale fill would be a slab.
+/** The chip carrying the selected verb: on a tier, a white glass pill with a slate-950
+ *  label in both themes, the same glass as the tile beside it. On the dark neutral band
+ *  it is a dark glass pill with white text: black/20 rather than white, because white
+ *  over that band lifts the ground under the white ink.
  *  `whitespace-nowrap` is the other half of the height lock — DIFFERENTIATE is
  *  thirteen characters. Painted on the bar. */
 export const RIBBON_SELECTED_CHIP =
-  't-label px-2.5 py-0.5 rounded-lg whitespace-nowrap border text-[rgb(var(--band-ink-deep))] bg-white/80 border-[rgb(var(--band-ink)/0.5)] dark:text-white dark:bg-black/20 dark:border-white/40';
+  't-label px-2.5 py-0.5 rounded-lg whitespace-nowrap border text-slate-950 bg-white/35 border-white/60 dark:text-white dark:bg-black/20 dark:border-white/40 dark:group-data-[tier=on]/header:text-slate-950 dark:group-data-[tier=on]/header:bg-white/35 dark:group-data-[tier=on]/header:border-white/60';
 
 /** The ceiling in miniature, in the header: six ascending bars, lit to the
  *  tier. It is what the staircase below says, small enough to say it while the
  *  ribbon is shut — which is when most students see this surface. The lit bars
  *  wear `RIBBON_MINI_BAR_LIT` and the unlit ones `RIBBON_MINI_BAR_UNLIT`. On the
- *  filled bar the tier colour would vanish into its own fill, so the lit bars are
- *  white and the tier is carried by the bar's ground instead. Decorative, so
+ *  filled bar the lit bars are slate-950 on a tier and white on the dark neutral band, so
+ *  they read on every fill. Decorative, so
  *  `aria-hidden` there; the chip beside it and the live region say the same thing
  *  in words. Painted on the bar.
  *
@@ -264,19 +261,23 @@ export const RIBBON_SELECTED_CHIP =
  *  a phone has room for. */
 export const RIBBON_MINI_STAIR = 'hidden sm:flex items-end gap-[3px] h-4 shrink-0';
 
-/** A mini-staircase bar the verb's tier reaches. White on the dark band, so it reads on
- *  every tier's fill; `-800` on the light tint. Painted on the bar. */
-export const RIBBON_MINI_BAR_LIT = 'bg-[rgb(var(--band-ink-deep))] dark:bg-white';
+/** A mini-staircase bar the verb's tier reaches. Slate-950 on a tier, white on the dark
+ *  neutral band; each reads on its own fill. Painted on the bar. */
+export const RIBBON_MINI_BAR_LIT =
+  'bg-slate-950 dark:bg-white dark:group-data-[tier=on]/header:bg-slate-950';
 
-/** A mini-staircase bar the verb's tier does not reach: white at a third on the dark
- *  band, which is visibly off without vanishing into the fill; the tier's ink at a
- *  third on the light tint. Painted on the bar. */
-export const RIBBON_MINI_BAR_UNLIT = 'bg-[rgb(var(--band-ink)/0.3)] dark:bg-white/30';
+/** A mini-staircase bar the verb's tier does not reach: slate-950 at a third on a tier, and
+ *  white at a third on the dark neutral band, which is visibly off without vanishing
+ *  into the fill. Painted on the bar. */
+export const RIBBON_MINI_BAR_UNLIT =
+  'bg-slate-950/30 dark:bg-white/30 dark:group-data-[tier=on]/header:bg-slate-950/30';
 
-/** The disclosure chevron, by state. Solid ink in both states, white on the dark band
- *  and `-800` on the light tint; the state is the rotation. Painted on the bar. */
-export const RIBBON_HEADER_CHEVRON_OPEN = 'text-[rgb(var(--band-ink-deep))] dark:text-white';
-export const RIBBON_HEADER_CHEVRON_SHUT = 'text-[rgb(var(--band-ink-deep))] dark:text-white';
+/** The disclosure chevron, by state. Solid ink in both states, slate-950 on a tier and
+ *  white on the dark neutral band; the state is the rotation. Painted on the bar. */
+export const RIBBON_HEADER_CHEVRON_OPEN =
+  'text-slate-950 dark:text-white dark:group-data-[tier=on]/header:text-slate-950';
+export const RIBBON_HEADER_CHEVRON_SHUT =
+  'text-slate-950 dark:text-white dark:group-data-[tier=on]/header:text-slate-950';
 
 /** The stage's body: the verb and its brief on the left, the staircase on the
  *  right, the scoreboard across the foot. Painted on the stage.

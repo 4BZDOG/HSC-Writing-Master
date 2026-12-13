@@ -12,11 +12,9 @@ import {
   BAND_HEX,
   BAND_HEX_INK,
   BAND_HEX_INK_DEEP,
-  BAND_HEX_TINT,
   getBandInkRgb,
   getBandDeepInkRgb,
   getBandRgb,
-  getBandTintRgb,
   getTierScaleConfig,
 } from '../../utils/renderUtils';
 import tailwindConfig from '../../tailwind.config.js';
@@ -467,10 +465,10 @@ describe('the header carries the tier while the ribbon is shut', () => {
     expect(tile.className).not.toContain('text-yellow-950');
     // The fill is painted in CSS from the tier's properties on the root, one per theme
     // (`.ribbon-bar` in index.css). The root carries the tier's ink for the dark band
-    // and its pale tint for the light one.
+    // and its full colour for the light one.
     const root = getToggle().closest('[style*="--band-ink"]') as HTMLElement;
     expect(root.style.getPropertyValue('--band-ink')).toBe(getBandInkRgb(3));
-    expect(root.style.getPropertyValue('--band-tint')).toBe(getBandTintRgb(3));
+    expect(root.style.getPropertyValue('--band-bar')).toBe(getBandRgb(3));
   });
 
   // Open, the verb is set at poster scale a few inches below, and a chip
@@ -1710,7 +1708,7 @@ describe('the ribbon asks nothing of a phone that it cannot afford', () => {
     // theme overrides it with the tier's pale tint.
     const css = readFileSync('index.css', 'utf8');
     expect(css).toMatch(/\.ribbon-bar\s*\{[^}]*rgb\(var\(--band-ink\)\)/);
-    expect(css).toMatch(/\[data-theme='light'\]\s*\.ribbon-bar\s*\{[^}]*rgb\(var\(--band-tint\)\)/);
+    expect(css).toMatch(/\[data-theme='light'\]\s*\.ribbon-bar\s*\{[^}]*rgb\(var\(--band-bar\)\)/);
   });
 
   it('transitions only the properties it names, on curves that do not overshoot', () => {
@@ -1853,15 +1851,15 @@ describe('the banner is a filled band: the tier’s solid band in the dark, its 
     // Filled in both themes: the bar never goes transparent, so the stage's light does
     // not fall through it. The fill itself is in `index.css`; the classes carry the ink
     // and the ring, each with its partner.
-    expect(RIBBON_HEADER_BAR).toMatch(/(^|\s)text-\[rgb\(var\(--band-ink-deep\)\)\](\s|$)/);
+    expect(RIBBON_HEADER_BAR).toMatch(/(^|\s)text-slate-950(\s|$)/);
+    expect(RIBBON_HEADER_BAR).toContain('dark:data-[tier=on]:text-slate-950');
     expect(RIBBON_HEADER_BAR).toMatch(/(^|\s)dark:text-white(\s|$)/);
     expect(RIBBON_HEADER_BAR).toContain('dark:focus-visible:ring-white/80');
-    expect(RIBBON_HEADER_BAR).toContain('focus-visible:ring-[rgb(var(--band-ink-deep))]');
+    expect(RIBBON_HEADER_BAR).toContain('focus-visible:ring-slate-950');
     // A hover and a press that read on either fill, on a device that can hover.
     expect(RIBBON_HEADER_BAR).toContain('dark:can-hover:hover:brightness-110');
     expect(RIBBON_HEADER_BAR).toContain('can-hover:hover:brightness-[0.96]');
     expect(RIBBON_HEADER_BAR).toContain('dark:active:brightness-95');
-    expect(RIBBON_HEADER_BAR).not.toContain('ring-slate');
     // The mesh the card headers wear sits behind the content, and the bar is the
     // containing block for it.
     expect(RIBBON_HEADER_BAR).toMatch(/(^|\s)relative(\s|$)/);
@@ -1916,10 +1914,10 @@ describe('the banner is a filled band: the tier’s solid band in the dark, its 
     // band's ink and fails on the yellow tier (see CARD_HEADER_META).
     // Light ink on the tint (`-800`) and white on the dark band, each in a pair.
     expect(RIBBON_HEADER_TITLE).toMatch(/(^|\s)dark:text-white(\s|$)/);
-    expect(RIBBON_HEADER_TITLE).toContain('text-[rgb(var(--band-ink-deep))]');
+    expect(RIBBON_HEADER_TITLE).toContain('text-slate-950');
     for (const value of [RIBBON_HEADER_SUBLABEL, RIBBON_SELECTED_LABEL]) {
       expect(value).toMatch(/(^|\s)dark:text-white(\s|$)/);
-      expect(value).toContain('text-[rgb(var(--band-ink-deep))]');
+      expect(value).toContain('text-slate-950');
       expect(value).not.toMatch(/text-white\//);
     }
     expect(RIBBON_SELECTED_CHIP).toMatch(/(^|\s)dark:text-white(\s|$)/);
@@ -1928,10 +1926,10 @@ describe('the banner is a filled band: the tier’s solid band in the dark, its 
     // light tint it is a white pill with the tier's ink edge, the same glass inverted.
     expect(RIBBON_SELECTED_CHIP).toContain('dark:bg-black/20');
     expect(RIBBON_SELECTED_CHIP).toContain('dark:border-white/40');
-    expect(RIBBON_SELECTED_CHIP).toContain('bg-white/80');
+    expect(RIBBON_SELECTED_CHIP).toContain('bg-white/35');
     for (const value of [RIBBON_HEADER_CHEVRON_OPEN, RIBBON_HEADER_CHEVRON_SHUT]) {
       expect(value).toMatch(/(^|\s)dark:text-white(\s|$)/);
-      expect(value).toContain('text-[rgb(var(--band-ink-deep))]');
+      expect(value).toContain('text-slate-950');
     }
 
     render(<CommandVerbHierarchy currentVerb={'EXPLAIN' as PromptVerb} />);
@@ -1946,9 +1944,7 @@ describe('the banner is a filled band: the tier’s solid band in the dark, its 
       expect(banner.contains(word)).toBe(true);
       // Each word has its ink in both themes: the tier's `-800` on the light tint,
       // solid white on the dark band.
-      expect(word.className, `"${word.textContent}" has no light ink`).toContain(
-        'text-[rgb(var(--band-ink-deep))]'
-      );
+      expect(word.className, `"${word.textContent}" has no light ink`).toContain('text-slate-950');
       expect(word.className, `"${word.textContent}" has no dark ink`).toMatch(
         /(^|\s)dark:text-white(\s|$)/
       );
@@ -1958,8 +1954,12 @@ describe('the banner is a filled band: the tier’s solid band in the dark, its 
   it('draws the mini staircase in white on the fill, and the tile as the glass one', () => {
     // White on the dark band: lit at full, unlit at a third. The tier's ink on the
     // light tint: lit at full, unlit at a third of it.
-    expect(RIBBON_MINI_BAR_LIT).toBe('bg-[rgb(var(--band-ink-deep))] dark:bg-white');
-    expect(RIBBON_MINI_BAR_UNLIT).toBe('bg-[rgb(var(--band-ink)/0.3)] dark:bg-white/30');
+    expect(RIBBON_MINI_BAR_LIT).toBe(
+      'bg-slate-950 dark:bg-white dark:group-data-[tier=on]/header:bg-slate-950'
+    );
+    expect(RIBBON_MINI_BAR_UNLIT).toBe(
+      'bg-slate-950/30 dark:bg-white/30 dark:group-data-[tier=on]/header:bg-slate-950/30'
+    );
     // The glass tile the card headers wear, in both states.
     for (const token of ['bg-white/20', 'border-white/30', 'text-white']) {
       expect(RIBBON_HEADER_TILE).toContain(token);
@@ -2468,30 +2468,28 @@ describe('the banner’s white ink clears 4.5:1 on its fill', () => {
     const { unmount } = render(<CommandVerbHierarchy currentVerb={'EXPLAIN' as PromptVerb} />);
     const lit = getToggle().closest('[style*="--band-ink"]') as HTMLElement;
     expect(lit.style.getPropertyValue('--band-ink')).toBe(getBandInkRgb(3));
-    expect(lit.style.getPropertyValue('--band-tint')).toBe(getBandTintRgb(3));
+    expect(lit.style.getPropertyValue('--band-bar')).toBe(getBandRgb(3));
     unmount();
 
     render(<CommandVerbHierarchy />);
     const neutral = getToggle().closest('[style*="--band-ink"]') as HTMLElement;
     expect(neutral.style.getPropertyValue('--band-ink')).toBe('71 85 105');
-    expect(neutral.style.getPropertyValue('--band-tint')).toBe('226 232 240');
+    expect(neutral.style.getPropertyValue('--band-bar')).toBe('226 232 240');
   });
 
   it.each([1, 2, 3, 4, 5, 6])(
-    'tier %i: the light tint takes the -800 ink at 4.5:1 or better, and the ink is a deeper step of the tint',
+    'tier %i: slate-950 ink, the selected card’s own ink, clears 4.5:1 on the tier’s full colour',
     (tier) => {
-      // The light banner is the tier's `-100` tint with the `-800` ink on it, so the
-      // text reads on the pale fill in the light theme (the -700 step alone does not
-      // clear 4.5:1 on the orange, yellow and green tints).
-      expect(BAND_HEX_TINT[tier]).toBeDefined();
-      expect(contrast(getBandDeepInkRgb(tier), getBandTintRgb(tier))).toBeGreaterThanOrEqual(4.5);
+      // The banner takes the selected card's colour and ink in both themes: its header is
+      // `--band-rgb` under slate-950 (`.ribbon-tier-solid`), and the flat colour is the worst case.
+      expect(contrast('2 6 23', getBandRgb(tier))).toBeGreaterThanOrEqual(4.5);
     }
   );
 
-  it('the neutral light banner is slate-200, and slate-600 ink clears 4.5:1 on it', () => {
+  it('the neutral light banner is slate-200, and slate-950 ink clears 4.5:1 on it', () => {
     const hex = colors.slate[200];
     const triplet = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(' ');
     expect(triplet).toBe('226 232 240');
-    expect(contrast('71 85 105', triplet)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast('2 6 23', triplet)).toBeGreaterThanOrEqual(4.5);
   });
 });

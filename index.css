@@ -2076,16 +2076,24 @@ a:focus-visible,
  * `-700` ink, shaded towards the right, so white ink clears 4.5:1 on all six hues.
  * With no verb chosen the root sets `--band-ink` to slate-600, which is the neutral band.
  *
- * Light: the tier's `-200` tint, with `-800` ink on it and the tier's `-700` as the
- * rule along its foot. The solid band is the dark theme's ground, and on a light page it
- * read as a second, unrelated header; the tint is the tier's own colour, the way the
- * stage below takes it. `tests/unit/verbRibbonChrome.test.tsx` measures the ink on it.
+ * Light: the tier's own full colour (`--band-bar`), with the same sheen as the selected
+ * card's header (`.ribbon-tier-solid`), so the bar and that card read as one. Its ink is
+ * slate-950, as the card's is, and the tier's `-700` is the rule along its foot. The
+ * neutral bar, with no verb chosen, is slate-200.
+ * `tests/unit/verbRibbonChrome.test.tsx` measures the ink on every tier.
  */
 .ribbon-bar {
   background: linear-gradient(90deg, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0.2) 100%), rgb(var(--band-ink));
 }
 [data-theme='light'] .ribbon-bar {
-  background: rgb(var(--band-tint));
+  background-color: rgb(var(--band-bar));
+  background-image: linear-gradient(160deg, rgb(255 255 255 / 0.4) 0%, rgb(255 255 255 / 0) 60%);
+}
+/* With a verb chosen, the dark banner is the selected card's header: the tier's own colour
+   and its sheen, which is `.ribbon-tier-solid`'s dark sheen. Neutral stays the slate band. */
+:root:not([data-theme='light']) .ribbon-bar[data-tier='on'] {
+  background-color: rgb(var(--band-rgb));
+  background-image: linear-gradient(160deg, rgb(255 255 255 / 0.26) 0%, rgb(255 255 255 / 0) 60%);
 }
 
 /*
