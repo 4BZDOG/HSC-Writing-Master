@@ -515,31 +515,6 @@ export const getBandDeepInkRgb = (band: number): string => {
   const n = parseInt(hex.slice(1), 16);
   return `${(n >> 16) & 255} ${(n >> 8) & 255} ${n & 255}`;
 };
-/**
- * The `-200` steps: the tint the verb ribbon's banner takes in the LIGHT theme, so the
- * banner echoes the selected tier. The `-100` steps were too pale to read as the tier
- * (David, 13 Dec 2026), and `-300` takes the `-800` ink under 4.5:1 on red, orange,
- * blue and purple, so `-200` is the richest step that holds. The dark theme keeps the
- * solid band (`cardHeaderWash`). Opaque, so the banner reads the same whatever sits
- * behind it. The ink on it is `BAND_HEX_INK_DEEP`: `-800` on `-200` measures 5.4:1 or
- * better on all six hues. Pinned by `tests/unit/verbRibbonChrome.test.tsx`.
- */
-export const BAND_HEX_TINT: Record<number, string> = {
-  1: '#fecaca', // red-200
-  2: '#fed7aa', // orange-200
-  3: '#fef08a', // yellow-200
-  4: '#bbf7d0', // green-200
-  5: '#bfdbfe', // blue-200
-  6: '#e9d5ff', // purple-200
-};
-
-/** `getBandRgb`, for `BAND_HEX_TINT`: the tier's header tint as an `r g b` triplet. */
-export const getBandTintRgb = (band: number): string => {
-  const hex = BAND_HEX_TINT[clampBand(band)];
-  const n = parseInt(hex.slice(1), 16);
-  return `${(n >> 16) & 255} ${(n >> 8) & 255} ${n & 255}`;
-};
-
 export const getBandName = (band: number): string => BAND_NAMES[clampBand(band)];
 
 /**

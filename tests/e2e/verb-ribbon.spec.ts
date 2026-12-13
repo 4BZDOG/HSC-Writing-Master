@@ -115,14 +115,13 @@ test.describe('the verb ribbon’s tier cards', () => {
     }
   });
 
-  // The banner is the tier's own colour in each theme: in the dark, the solid band the
-  // workspace card headers wear, with white ink on it; in the light, the tier's pale
-  // tint, with its deep ink on it, so it echoes the tier and does not repeat the dark
-  // band on a light page. The stage under it keeps its own palette: a soft light sheet
-  // in the light theme (it was a near-black slab, which read as abrasive beside the white
-  // panels) and the near-black spotlight in the dark. Contrast alone cannot say whether a
-  // surface reads as the right kind of thing, so this reads the computed colours as well.
-  test('is the tier’s band in the dark and its tint in the light, with legible ink on each, and the stage light in the light and dark in the dark', async ({
+  // The banner is the selected card's own colour in each theme: the card's header is the
+  // tier's full colour under a sheen, with slate-950 ink, and the banner is the same. The
+  // stage under it keeps its own palette: a soft light sheet in the light theme (it was a
+  // near-black slab, which read as abrasive beside the white panels) and the near-black
+  // spotlight in the dark. Contrast alone cannot say whether a surface reads as the right kind
+  // of thing, so this reads the computed colours as well.
+  test('matches the selected card’s header in both themes, with legible ink, and the stage light in the light and dark in the dark', async ({
     page,
   }) => {
     await openWorkspace(page);
@@ -183,7 +182,13 @@ test.describe('the verb ribbon’s tier cards', () => {
         const stat = Array.from(root.querySelectorAll('span')).find((el) =>
           el.className.includes('font-mono')
         ) as HTMLElement;
+        // The selected card's header: the banner must match it in both themes.
+        const selectedHeader = root.querySelector('.ribbon-tier-solid') as HTMLElement | null;
         return {
+          selected: selectedHeader
+            ? luminance(getComputedStyle(selectedHeader).backgroundColor)
+            : null,
+          selectedInk: selectedHeader ? luminance(getComputedStyle(selectedHeader).color) : null,
           banner: luminance(getComputedStyle(toggle).backgroundColor),
           bannerImage: getComputedStyle(toggle).backgroundImage,
           title: luminance(getComputedStyle(title).color),
@@ -208,43 +213,32 @@ test.describe('the verb ribbon’s tier cards', () => {
       return read();
     };
 
-    // The dark banner is the tier's solid band: a gradient over the band's dark ink
-    // step, so the flat colour under it is what white must clear. White clears 4.5:1 on
-    // a ground at or below relative luminance 0.183, so that is the line it is held to.
-    await setTheme('dark');
-    const darkBar = await readSettled();
-    expect(darkBar.bannerImage, 'dark: the banner is not the band wash').toContain(
-      'linear-gradient'
-    );
-    expect(darkBar.banner!.alpha, 'dark: the banner is see-through').toBe(1);
-    expect(
-      darkBar.banner!.l,
-      `dark: the banner's fill is too light for white ink (${darkBar.banner!.l.toFixed(3)})`
-    ).toBeLessThanOrEqual(0.183);
-    expect(darkBar.title!.l, 'dark: the title is not white on the banner').toBeGreaterThan(0.9);
-    expect(darkBar.sublabel!.l, 'dark: the sub-label is not white').toBeGreaterThan(0.9);
-
-    // The light banner is the tier's tint, a flat colour with the tier's deep ink on it.
-    // It must be light enough to be a tint and not the dark band, and the ink must clear
-    // 4.5:1 on it. The -200 steps run from relative luminance 0.68 (red) to 0.85 (yellow),
-    // so 0.5 is the floor that still sets a tint apart from the dark band (0.183 at most).
-    await setTheme('light');
-    const lightBar = await readSettled();
-    expect(lightBar.bannerImage, 'light: the banner is still the dark band wash').toBe('none');
-    expect(lightBar.banner!.alpha, 'light: the banner is see-through').toBe(1);
-    expect(
-      lightBar.banner!.l,
-      `light: the banner is not the tint (${lightBar.banner!.l.toFixed(3)})`
-    ).toBeGreaterThan(0.5);
-    const ratio = (a: number, b: number) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
-    expect(
-      ratio(lightBar.title!.l, lightBar.banner!.l),
-      'light: the title does not clear 4.5:1 on the tint'
-    ).toBeGreaterThanOrEqual(4.5);
-    expect(
-      ratio(lightBar.sublabel!.l, lightBar.banner!.l),
-      'light: the sub-label does not clear 4.5:1 on the tint'
-    ).toBeGreaterThanOrEqual(4.5);
+    // The banner is the selected card's header in both themes: the same colour under the
+    // same sheen, with the same slate-950 ink. Its title and sub-label clear 4.5:1 on it.
+    const ratio = (x: number, y: number) => (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+    for (const theme of ['dark', 'light'] as const) {
+      await setTheme(theme);
+      const bar = await readSettled();
+      expect(bar.selected, `${theme}: no selected card to match`).not.toBeNull();
+      expect(bar.banner!.alpha, `${theme}: the banner is see-through`).toBe(1);
+      expect(bar.bannerImage, `${theme}: the banner has no sheen`).toContain('linear-gradient');
+      expect(
+        bar.banner!.l,
+        `${theme}: the banner (${bar.banner!.l.toFixed(3)}) is not the selected card's colour (${bar.selected!.l.toFixed(3)})`
+      ).toBeCloseTo(bar.selected!.l, 2);
+      expect(bar.title!.l, `${theme}: the title is not the card's ink`).toBeCloseTo(
+        bar.selectedInk!.l,
+        2
+      );
+      expect(
+        ratio(bar.title!.l, bar.banner!.l),
+        `${theme}: the title is under 4.5:1`
+      ).toBeGreaterThanOrEqual(4.5);
+      expect(
+        ratio(bar.sublabel!.l, bar.banner!.l),
+        `${theme}: the sub-label is under 4.5:1`
+      ).toBeGreaterThanOrEqual(4.5);
+    }
 
     await setTheme('light');
     const light = await readSettled();
