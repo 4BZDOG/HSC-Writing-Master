@@ -444,14 +444,12 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
 
   const evaluateButton = (
     <>
-      {/* Said on screen beside the button at a desktop width, so a student
-          sees why it is muted without hovering. On a phone it stays for the
-          screen reader only: the footer has no room for it there. */}
+      {/* The reason the button is muted, for a screen reader and for the
+          button's aria-describedby. Not drawn: on a desktop it took ~200px of the
+          footer's one row and left the readiness bar 32px wide, while the meter
+          beside it already says "Start writing" for an empty draft. */}
       {!isEvaluating && draftEmpty && (
-        <span
-          id={emptyHintId}
-          className="sr-only sm:not-sr-only t-label self-center mr-3 whitespace-nowrap text-[rgb(var(--color-text-muted))]"
-        >
+        <span id={emptyHintId} className="sr-only">
           Write a response first, then evaluate
         </span>
       )}
