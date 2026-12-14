@@ -147,10 +147,13 @@ describe('the Evaluate button + readiness meter (step 4)', () => {
     expect(screen.getByRole('button', { name: /evaluate/i })).toBeTruthy();
   });
 
-  it('keeps a substantial but unfinished draft neutral: no band colour before it is ready', () => {
+  it('colours a substantial but unfinished draft by the level it has reached, short of "Ready to submit"', () => {
     renderPanel({ userAnswer: SUBSTANTIAL_DRAFT });
     const button = screen.getByRole('button', { name: /draft readiness/i });
-    expect(button.className).not.toContain('band-solid');
+    // Colour climbs with the draft: a draft that has reached a level shows that
+    // level's calibrated colour, so the button is no longer the neutral indigo.
+    expect(button.className).toContain('band-solid');
+    expect(button.getAttribute('aria-label')).not.toMatch(/Ready to submit/);
   });
 
   it('paints a ready draft in the band fill, labelled in its own ink', () => {

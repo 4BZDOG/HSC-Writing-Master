@@ -288,10 +288,6 @@ const OutcomeChip: React.FC<{
             className={`fixed z-tooltip w-72 -translate-x-1/2 ${anchor.below ? '' : '-translate-y-full'} p-4 text-xs text-left font-medium leading-relaxed text-white light:text-slate-800 bg-[rgb(var(--color-bg-surface-elevated))]/95 light:bg-white border border-[rgb(var(--color-border-secondary))] light:border-slate-200 rounded-2xl shadow-lg pointer-events-none backdrop-blur-xl animate-fade-in`}
             style={{ left: anchor.left, top: anchor.below ? anchor.top + 12 : anchor.top - 12 }}
           >
-            <div className={`flex items-center gap-2 mb-2 ${bandConfig.text}`}>
-              <Award className="w-3.5 h-3.5" />
-              <span className="t-label">Objective</span>
-            </div>
             {outcome.description}
             <div
               className={`t-label mt-2.5 pt-2.5 border-t border-white/10 light:border-slate-200 flex items-center gap-1.5 ${bandConfig.text}`}
