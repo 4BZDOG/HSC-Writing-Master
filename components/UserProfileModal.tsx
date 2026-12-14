@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { createPortal } from 'react-dom';
-import { User, UserPreferences } from '../types';
+import { Course, User, UserPreferences } from '../types';
 import { authService } from '../services/authService';
 import {
   X,
@@ -64,6 +64,8 @@ import {
 } from './ProfileCharts';
 import { HERO_HEAD_WASH } from '../utils/ladderChrome';
 import StudentGuardianSection, { showGuardianSection } from './guardian/StudentGuardianSection';
+import StudentDashboard, { useJournalAttempts } from './StudentDashboard';
+import { LOCAL_OWNER } from '../services/attemptJournal';
 
 interface UserProfileModalProps {
   isOpen: boolean;
@@ -82,6 +84,12 @@ interface UserProfileModalProps {
    * closes behind it. Offered only to a role with a report (never a guest).
    */
   onOpenProgressReport?: () => void;
+  /**
+   * The loaded courses, so the progress dashboard can place each attempt under
+   * its syllabus outcomes. Without them the dashboard still shows verbs, question
+   * values and attempts, and leaves the outcome table empty.
+   */
+  courses?: Course[];
 }
 
 /**
@@ -366,6 +374,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
   onComparePlans,
   onOpenLegal,
   onOpenProgressReport,
+  courses,
 }) => {
   useEscapeKey(isOpen, onClose);
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
@@ -387,6 +396,10 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
   const stats = useMemo(() => withStatDefaults(user.stats), [user.stats]);
   // The per-answer history behind the charts. Read while the profile is open.
   const history = useOwnAttemptHistory(isOpen);
+  // Every attempt marked on this device, with its full marking: the source of
+  // the progress dashboard. The same owner the marker writes under.
+  const journal = useJournalAttempts(user.accountId || LOCAL_OWNER, isOpen);
+  const hasJournal = !!journal && journal.length > 0;
 
   // Showing the version and date they accepted turns a dead legal link into a
   // record the user can actually check.
@@ -983,9 +996,12 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                   </button>
                 )}
 
+                {hasJournal && <StudentDashboard attempts={journal} courses={courses ?? []} />}
+
                 {/* With no history to read there is nothing for the three cards to show,
-                  so the profile says so once, and draws no cards. */}
-                {stats.questionsAnswered === 0 ? (
+                  so the profile says so once, and draws no cards. The dashboard above
+                  already covers a student whose attempts are only on this device. */}
+                {hasJournal && history.status !== 'ready' ? null : stats.questionsAnswered === 0 ? (
                   <ProfileEmptyNote />
                 ) : history.status === 'ready' ? (
                   <>
@@ -1003,27 +1019,35 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                       />
                     </section>
 
-                    <div className="grid gap-6 lg:grid-cols-2">
-                      <section aria-labelledby="profile-tier-heading" className={PROFILE_CARD}>
-                        <h3 id="profile-tier-heading" className={`${PROFILE_SECTION_TITLE} mb-5`}>
-                          Strength by tier
-                        </h3>
-                        <TierStrengthChart
-                          history={history}
-                          questionsAnswered={stats.questionsAnswered}
-                        />
-                      </section>
+                    {/* The dashboard already covers verbs and recent attempts in more
+                        detail, so with it on screen only the band chart, which spans
+                        every device, stays. */}
+                    {!hasJournal && (
+                      <div className="grid gap-6 lg:grid-cols-2">
+                        <section aria-labelledby="profile-tier-heading" className={PROFILE_CARD}>
+                          <h3 id="profile-tier-heading" className={`${PROFILE_SECTION_TITLE} mb-5`}>
+                            Strength by tier
+                          </h3>
+                          <TierStrengthChart
+                            history={history}
+                            questionsAnswered={stats.questionsAnswered}
+                          />
+                        </section>
 
-                      <section aria-labelledby="profile-recent-heading" className={PROFILE_CARD}>
-                        <h3 id="profile-recent-heading" className={`${PROFILE_SECTION_TITLE} mb-5`}>
-                          Recent attempts
-                        </h3>
-                        <RecentAttemptsList
-                          history={history}
-                          questionsAnswered={stats.questionsAnswered}
-                        />
-                      </section>
-                    </div>
+                        <section aria-labelledby="profile-recent-heading" className={PROFILE_CARD}>
+                          <h3
+                            id="profile-recent-heading"
+                            className={`${PROFILE_SECTION_TITLE} mb-5`}
+                          >
+                            Recent attempts
+                          </h3>
+                          <RecentAttemptsList
+                            history={history}
+                            questionsAnswered={stats.questionsAnswered}
+                          />
+                        </section>
+                      </div>
+                    )}
                   </>
                 ) : (
                   <ProfileHistoryNote history={history} />

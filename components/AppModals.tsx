@@ -650,6 +650,7 @@ const AppModals: React.FC<AppModalsProps> = ({
               isOpen={isModalOpen('userProfile')}
               onClose={() => closeModal('userProfile')}
               user={user}
+              courses={courses}
               onUpdateUser={onUpdateUser}
               onLogout={onLogout}
               /*
