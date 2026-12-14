@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import React from 'react';
-import { render, screen, cleanup, fireEvent } from '@testing-library/react';
+import { render, screen, cleanup, fireEvent, within } from '@testing-library/react';
 import type { EvaluationResult, Prompt, PromptVerb } from '../../types';
 
 /**
@@ -93,7 +93,11 @@ describe('the report below full marks', () => {
   it('offers the rewrite its controls, and says the mark once, in the placard', () => {
     renderReport(base());
 
-    expect(screen.getByText('Improved response')).toBeTruthy();
+    expect(
+      within(document.getElementById('report-improved') as HTMLElement).getByText(
+        'Improved response'
+      )
+    ).toBeTruthy();
     expect(screen.getByText('Regenerate')).toBeTruthy();
     expect(screen.getByText('See the edits')).toBeTruthy();
     // The Improved level is stated as the key states it ("3/4 · Band 2"), in the Improved
@@ -150,7 +154,11 @@ describe('the report at full marks', () => {
   it('names the rewrite the marker’s version, and offers the comparison only', () => {
     renderReport(full);
 
-    expect(screen.getByText("Marker's version")).toBeTruthy();
+    expect(
+      within(document.getElementById('report-improved') as HTMLElement).getByText(
+        "Marker's version"
+      )
+    ).toBeTruthy();
     expect(screen.getByText('See the edits')).toBeTruthy();
     // "Use this version" is the modal footer's action, and at full marks there is none.
     expect(screen.queryByText('Use this version')).toBeNull();

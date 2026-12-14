@@ -57,12 +57,12 @@ const rowsFor = (count: number) => {
   return Array.from(container.querySelectorAll('.CriteriaRow')) as HTMLElement[];
 };
 
-describe('CriteriaSection rows at xl', () => {
+describe('CriteriaSection rows at md', () => {
   it('spans the last card across both columns when the count is odd', () => {
     const rows = rowsFor(3);
 
     expect(rows).toHaveLength(3);
-    expect(rows[2].className).toContain('xl:col-span-2');
+    expect(rows[2].className).toContain('md:col-span-2');
     expect(rows[0].className).not.toContain('col-span');
     expect(rows[1].className).not.toContain('col-span');
   });
@@ -78,7 +78,7 @@ describe('CriteriaSection rows at xl', () => {
   it('keeps the ladder row look on the spanning card', () => {
     const rows = rowsFor(1);
 
-    expect(rows[0].className).toContain('xl:col-span-2');
+    expect(rows[0].className).toContain('md:col-span-2');
     // Still a ladder row: the criterion's title is set in the row's heading.
     expect(rows[0].querySelector('h4')?.textContent).toContain('Criterion 1');
   });

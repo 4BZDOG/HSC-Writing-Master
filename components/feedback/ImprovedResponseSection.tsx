@@ -81,7 +81,8 @@ const ImprovedResponseSection: React.FC<ImprovedResponseSectionProps> = ({
     // The whole section is the improvement, so the band its light-theme card edges and
     // wash read (`--band-rgb`, set to the You band on the window) is the Improved band here.
     <section
-      className={className}
+      id="report-improved"
+      className={`scroll-mt-20 ${className ?? ''}`}
       style={{ ...youVars(exemplarBand), ...nextVars(exemplarBand) } as React.CSSProperties}
     >
       <SectionHeading

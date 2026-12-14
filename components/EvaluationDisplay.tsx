@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { EvaluationResult, Prompt, UserFeedback, HierarchyContext } from '../types';
 import { getBandConfig, renderFormattedText, VERB_HIGHLIGHT_CLASS } from '../utils/renderUtils';
@@ -38,6 +38,11 @@ import CriteriaSection from './feedback/CriteriaSection';
 import StrengthsAndGrowth from './feedback/StrengthsAndGrowth';
 import ImprovedResponseSection from './feedback/ImprovedResponseSection';
 import NextStepNote from './feedback/NextStepNote';
+import NextMarkCard from './feedback/NextMarkCard';
+import MarkBreakdown from './feedback/MarkBreakdown';
+import AnnotatedResponse from './feedback/AnnotatedResponse';
+import ReportNav, { type ReportNavItem } from './feedback/ReportNav';
+import { mapEvidence } from '../utils/evidenceMatch';
 import ScorePlacard from './feedback/ScorePlacard';
 import {
   FEEDBACK_CARD,
@@ -135,6 +140,36 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
   } = useFeedbackExport({ prompt, result, userAnswer, hierarchy, view, showToast });
 
   const atCeiling = result.overallMark >= prompt.totalMarks;
+
+  // The marker's evidence, found in the response. A criterion and its passages
+  // are linked both ways: choosing one picks out the other.
+  const evidence = useMemo(
+    () => mapEvidence(userAnswer, result.criteria ?? []),
+    [userAnswer, result.criteria]
+  );
+  const [selectedCriterion, setSelectedCriterion] = useState<number | null>(null);
+  const [scrollRequest, setScrollRequest] = useState(0);
+  useEffect(() => setSelectedCriterion(null), [result]);
+  const showCriterion = (index: number) => {
+    setSelectedCriterion(index);
+    setScrollRequest((n) => n + 1);
+  };
+  const isCodeAnswer = expectsCodeAnswer(prompt) && !/^\s*```/m.test(userAnswer);
+  const annotate = !!userAnswer.trim() && !isCodeAnswer && !feedbackLocked && evidence.any;
+
+  // The report's sections, in reading order, for the links at its top. Only the
+  // ones this result has: a link to a section that is not there goes nowhere.
+  const navItems: ReportNavItem[] = [
+    ...(levels.next && (result.criteria ?? []).some((c) => c.mark < c.maxMark)
+      ? [{ id: 'report-next-mark', label: 'Next mark' }]
+      : []),
+    ...(revisedText || (!atCeiling && upgradesLocked)
+      ? [{ id: 'report-improved', label: atCeiling ? "Marker's version" : 'Improved response' }]
+      : []),
+    { id: 'report-commentary', label: 'Commentary' },
+    ...((result.criteria ?? []).length ? [{ id: 'report-criteria', label: 'Criteria' }] : []),
+    ...(userAnswer.trim() ? [{ id: 'report-response', label: 'Your response' }] : []),
+  ];
   const marksToFull = prompt.totalMarks - result.overallMark;
 
   // The question's tier caps how high an exemplar can realistically sit.
@@ -293,6 +328,8 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
         <HighlightKey hasVerb={!!prompt.verb} hasTerms={(prompt.keywords?.length ?? 0) > 0} />
       </header>
 
+      <ReportNav items={navItems} />
+
       {/* The top of the report is two columns from `xl`, and one column below it. The
           DOM order is the phone order, so a keyboard or a screen reader meets the mark
           before the words, the same as a student on a phone does.
@@ -332,6 +369,14 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
               prompt={prompt}
             />
           )}
+          <NextMarkCard
+            result={result}
+            prompt={prompt}
+            next={levels.next}
+            feedbackLocked={feedbackLocked}
+            evidence={evidence}
+            onShowCriterion={annotate ? showCriterion : undefined}
+          />
           <ImprovedResponseSection
             revisedText={revisedText}
             keyChanges={keyChanges}
@@ -366,7 +411,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           {/* Marker's commentary: the one passage written TO the student. It sits under
               the rewrite, so the left column carries the reading and the right carries the
               mark, and neither leaves the other short at the top of the report. */}
-          <section>
+          <section id="report-commentary" className="scroll-mt-20">
             <SectionHeading icon={Quote} label="Marker's commentary" />
             {/* The You band's rule is the card's own left edge (`card-rule-left`). */}
             <div
@@ -402,6 +447,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
               ) : undefined
             }
           />
+          <MarkBreakdown result={result} prompt={prompt} levels={levels} />
           <div className="grid grid-cols-2 gap-4">
             <MetricCard
               label="Volume"
@@ -434,42 +480,64 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           band={levels.you.band}
           prompt={prompt}
           feedbackLocked={feedbackLocked}
+          evidence={evidence}
+          onShowCriterion={annotate ? showCriterion : undefined}
         />
 
         {/* Student response — included so the report can be shared with a teacher as a
-            self-contained record of what was actually submitted. */}
-        {userAnswer.trim() && (
-          <section className={`${FEEDBACK_CARD} overflow-hidden xl:col-span-2`}>
-            <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-500 dark:border-white/40 band-header-strip bg-surface-elevated">
-              <div className="flex items-center gap-3 min-w-0">
-                <div
-                  className={`${FEEDBACK_TILE} bg-slate-200/70 dark:bg-white/10 text-slate-700 dark:text-slate-300`}
-                >
-                  <PenLine className="w-4 h-4" aria-hidden="true" />
+            self-contained record of what was actually submitted. Where the marker said
+            which passages each criterion rests on, they are marked in it. */}
+        {annotate ? (
+          <AnnotatedResponse
+            className="xl:col-span-2"
+            answer={userAnswer}
+            prompt={prompt}
+            criteria={result.criteria}
+            evidence={evidence}
+            selected={selectedCriterion}
+            onSelect={setSelectedCriterion}
+            scrollRequest={scrollRequest}
+            feedbackLocked={feedbackLocked}
+            wordCount={wordCount}
+            title={userName ? `${userName}'s response` : 'Your response'}
+          />
+        ) : (
+          userAnswer.trim() && (
+            <section
+              id="report-response"
+              className={`${FEEDBACK_CARD} overflow-hidden scroll-mt-20 xl:col-span-2`}
+            >
+              <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-500 dark:border-white/40 band-header-strip bg-surface-elevated">
+                <div className="flex items-center gap-3 min-w-0">
+                  <div
+                    className={`${FEEDBACK_TILE} bg-slate-200/70 dark:bg-white/10 text-slate-700 dark:text-slate-300`}
+                  >
+                    <PenLine className="w-4 h-4" aria-hidden="true" />
+                  </div>
+                  <h3 className={FEEDBACK_HEADING}>
+                    {userName ? `${userName}'s response` : 'Your response'}
+                  </h3>
                 </div>
-                <h3 className={FEEDBACK_HEADING}>
-                  {userName ? `${userName}'s response` : 'Your response'}
-                </h3>
+                <span className="t-label text-slate-600 dark:text-slate-400">
+                  {wordCount} words · as submitted
+                </span>
               </div>
-              <span className="t-label text-slate-600 dark:text-slate-400">
-                {wordCount} words · as submitted
-              </span>
-            </div>
-            <div className="p-6 sm:p-8">
-              {/* A question answered in code shows the answer exactly as typed:
+              <div className="p-6 sm:p-8">
+                {/* A question answered in code shows the answer exactly as typed:
                   pre-line would collapse Python's indentation, and the prose
                   pass would read `total_cost` as a subscript. */}
-              {expectsCodeAnswer(prompt) && !/^\s*```/m.test(userAnswer) ? (
-                <pre className="font-mono text-[0.9em] leading-relaxed whitespace-pre-wrap break-words text-slate-700 dark:text-slate-300">
-                  {userAnswer}
-                </pre>
-              ) : (
-                <div className="font-serif leading-relaxed text-slate-700 dark:text-slate-300 whitespace-pre-line">
-                  {renderFormattedText(userAnswer, prompt.keywords, prompt.verb)}
-                </div>
-              )}
-            </div>
-          </section>
+                {isCodeAnswer ? (
+                  <pre className="font-mono text-[0.9em] leading-relaxed whitespace-pre-wrap break-words text-slate-700 dark:text-slate-300">
+                    {userAnswer}
+                  </pre>
+                ) : (
+                  <div className="font-serif leading-relaxed text-slate-700 dark:text-slate-300 whitespace-pre-line">
+                    {renderFormattedText(userAnswer, prompt.keywords, prompt.verb)}
+                  </div>
+                )}
+              </div>
+            </section>
+          )
         )}
 
         <SupportUsageSummary promptId={prompt.id} className="xl:col-span-2" />

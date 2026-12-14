@@ -34,6 +34,11 @@ export const EvaluationResponseSchema = z
             mark: finiteNumber,
             maxMark: finiteNumber,
             feedback: z.string().default(''),
+            // Optional: results marked before these were asked for have none,
+            // and a provider that ignores the schema may leave them out.
+            evidence: z.array(z.string()).optional().catch(undefined),
+            missing: z.string().optional().catch(undefined),
+            nextStep: z.string().optional().catch(undefined),
           })
           .passthrough()
       )
