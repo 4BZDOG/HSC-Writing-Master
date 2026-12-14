@@ -61,6 +61,7 @@ const renderHeader = (user: User) =>
       onOpenReviewQueue={vi.fn()}
       onOpenClassInsights={vi.fn()}
       onOpenStudentProgress={vi.fn()}
+      onOpenTeacherHub={vi.fn()}
       onOpenUsageDashboard={vi.fn()}
       onOpenRuntimeKeys={vi.fn()}
     />

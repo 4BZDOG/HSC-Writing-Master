@@ -31,6 +31,7 @@ interface AppHeaderProps {
   onOpenReviewQueue: () => void;
   onOpenClassInsights: () => void;
   onOpenStudentProgress: () => void;
+  onOpenTeacherHub: () => void;
   onOpenUsageDashboard: () => void;
   onOpenRuntimeKeys: () => void;
 }
@@ -72,6 +73,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
   onOpenReviewQueue,
   onOpenClassInsights,
   onOpenStudentProgress,
+  onOpenTeacherHub,
   onOpenUsageDashboard,
   onOpenRuntimeKeys,
 }) => {
@@ -136,6 +138,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
             onOpenReviewQueue={onOpenReviewQueue}
             onOpenClassInsights={onOpenClassInsights}
             onOpenStudentProgress={onOpenStudentProgress}
+            onOpenTeacherHub={onOpenTeacherHub}
             onOpenUsageDashboard={onOpenUsageDashboard}
             onOpenRuntimeKeys={onOpenRuntimeKeys}
           />

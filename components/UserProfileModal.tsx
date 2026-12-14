@@ -996,7 +996,17 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                   </button>
                 )}
 
-                {hasJournal && <StudentDashboard attempts={journal} courses={courses ?? []} />}
+                {hasJournal && (
+                  <StudentDashboard
+                    attempts={journal}
+                    courses={courses ?? []}
+                    student={
+                      user.role === 'guest'
+                        ? undefined
+                        : { name: user.displayName, username: user.username }
+                    }
+                  />
+                )}
 
                 {/* With no history to read there is nothing for the three cards to show,
                   so the profile says so once, and draws no cards. The dashboard above

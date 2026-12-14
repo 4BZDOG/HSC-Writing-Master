@@ -152,51 +152,52 @@ export const valueGroupOf = (totalMarks: number) =>
  * effect" and "Relationship between factors" never share a key; the themes are
  * what lets the dashboard see that both are the same habit.
  */
-const THEMES: ReadonlyArray<{ key: string; label: string; advice: string; words: RegExp }> = [
-  {
-    key: 'examples',
-    label: 'Using examples and evidence',
-    advice: 'Back each point with a specific, named example and say how it supports the point.',
-    words: /\b(example|examples|evidence|illustrat|support|case stud|specific|data|quot)/,
-  },
-  {
-    key: 'relationships',
-    label: 'Explaining cause and effect',
-    advice:
-      'Show how one thing leads to another: use "because", "which leads to" and "as a result" to link ideas.',
-    words: /\b(cause|effect|relationship|link|connect|impact|consequence|why|how|leads?)\b/,
-  },
-  {
-    key: 'judgement',
-    label: 'Making and justifying a judgement',
-    advice:
-      'State a clear position early, weigh both sides, and finish with a reasoned conclusion.',
-    words: /\b(judg|evaluat|assess|justif|argument|position|conclusion|weigh|critic|extent)/,
-  },
-  {
-    key: 'terminology',
-    label: 'Using subject terminology',
-    advice: 'Use the syllabus terms accurately, and define a key term the first time you use it.',
-    words: /\b(terminolog|terms?|vocabular|language|concepts?|definition|defin)/,
-  },
-  {
-    key: 'structure',
-    label: 'Structure and communication',
-    advice:
-      'Plan before writing: one idea per paragraph, opened by a topic sentence that answers the question.',
-    words:
-      /\b(structur|organis|organiz|logical|coheren|communicat|clear|sequenc|paragraph|written)/,
-  },
-  {
-    key: 'knowledge',
-    label: 'Accurate knowledge and understanding',
-    advice: 'Check the facts and features the question names, and cover each part it asks about.',
-    words:
-      /\b(knowledge|understand|identif|features?|characteristics?|accura|describ|outline|aware)/,
-  },
-];
+export const THEMES: ReadonlyArray<{ key: string; label: string; advice: string; words: RegExp }> =
+  [
+    {
+      key: 'examples',
+      label: 'Using examples and evidence',
+      advice: 'Back each point with a specific, named example and say how it supports the point.',
+      words: /\b(example|examples|evidence|illustrat|support|case stud|specific|data|quot)/,
+    },
+    {
+      key: 'relationships',
+      label: 'Explaining cause and effect',
+      advice:
+        'Show how one thing leads to another: use "because", "which leads to" and "as a result" to link ideas.',
+      words: /\b(cause|effect|relationship|link|connect|impact|consequence|why|how|leads?)\b/,
+    },
+    {
+      key: 'judgement',
+      label: 'Making and justifying a judgement',
+      advice:
+        'State a clear position early, weigh both sides, and finish with a reasoned conclusion.',
+      words: /\b(judg|evaluat|assess|justif|argument|position|conclusion|weigh|critic|extent)/,
+    },
+    {
+      key: 'terminology',
+      label: 'Using subject terminology',
+      advice: 'Use the syllabus terms accurately, and define a key term the first time you use it.',
+      words: /\b(terminolog|terms?|vocabular|language|concepts?|definition|defin)/,
+    },
+    {
+      key: 'structure',
+      label: 'Structure and communication',
+      advice:
+        'Plan before writing: one idea per paragraph, opened by a topic sentence that answers the question.',
+      words:
+        /\b(structur|organis|organiz|logical|coheren|communicat|clear|sequenc|paragraph|written)/,
+    },
+    {
+      key: 'knowledge',
+      label: 'Accurate knowledge and understanding',
+      advice: 'Check the facts and features the question names, and cover each part it asks about.',
+      words:
+        /\b(knowledge|understand|identif|features?|characteristics?|accura|describ|outline|aware)/,
+    },
+  ];
 
-const themeOf = (criterion: string) => {
+export const themeOf = (criterion: string) => {
   const text = criterion.toLowerCase();
   return THEMES.find((t) => t.words.test(text)) ?? null;
 };

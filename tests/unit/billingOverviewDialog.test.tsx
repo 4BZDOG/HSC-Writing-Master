@@ -370,6 +370,7 @@ describe('the Billing overview is reachable from the admin tools', () => {
         onOpenReviewQueue={vi.fn()}
         onOpenClassInsights={vi.fn()}
         onOpenStudentProgress={vi.fn()}
+        onOpenTeacherHub={vi.fn()}
         onOpenUsageDashboard={vi.fn()}
         onOpenRuntimeKeys={vi.fn()}
       />
