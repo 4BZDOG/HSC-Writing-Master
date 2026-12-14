@@ -188,6 +188,13 @@ test.describe('Comparison before feedback', () => {
     // …and the summary is genuinely behind it, not merely scrolled away.
     await expect(page.getByText(MARKED_RESPONSE.overallFeedback)).toHaveCount(0);
 
+    // Trying a different version must leave the scored answer and the route to feedback intact.
+    await page.getByRole('button', { name: 'My version' }).click();
+    const preview = page.getByRole('region', { name: 'Draft preview' });
+    await expect(preview).toContainText('helicase');
+    await page.getByRole('button', { name: 'Clear all' }).click();
+    await expect(preview).toContainText('two identical molecules');
+    await expect(page.getByRole('button', { name: 'Use my version' })).toBeDisabled();
     await carryOn.click();
 
     // Continuing reveals the marking — it must not have cost a re-mark.

@@ -723,3 +723,25 @@ export const sentenceChanges = (original: string, revised: string): SentenceChan
     .map((g) => ({ before: join(beforeSpans, g.before), after: join(afterSpans, g.after) }))
     .filter((row) => row.before || row.after);
 };
+
+/** Rebuild from whole runs, retaining the whitespace lost by the rail's trimmed labels.
+ * A kept run immediately before an omitted edit owns its leading punctuation/spacing.
+ * For example "end." may become "end, " when an extra clause follows.
+ */
+export const revisionRuns = (
+  segments: DiffSegment[],
+  edits: DiffEdit[],
+  excluded: ReadonlySet<number>
+): string[] => {
+  const original = new Set<number>();
+  edits.forEach(({ start, end }, i) => {
+    if (!excluded.has(i)) return;
+    for (let j = start; j <= end; j++) original.add(j);
+    if (start > 0) original.add(start - 1);
+  });
+  return segments.map(({ op, value, original: before }, i) => {
+    if (original.has(i) || excluded.size === edits.length)
+      return op === 'insert' ? '' : (before ?? value);
+    return op === 'delete' ? '' : value;
+  });
+};

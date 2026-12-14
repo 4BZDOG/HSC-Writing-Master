@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   changeAnchors,
   diffWords,
+  revisionRuns,
   groupEdits,
   groupedChanges,
   substantiveChanges,
@@ -283,5 +284,20 @@ describe('groupEdits', () => {
     const segments = diffWords('a b c d e', 'a X c Y e');
     expect(groupEdits(segments, 0)).toHaveLength(2);
     expect(groupEdits(segments, 0)).toHaveLength(changeAnchors(segments).length);
+  });
+});
+
+describe('revisionRuns', () => {
+  it('keeps punctuation and paragraph boundaries when the final addition is declined', () => {
+    const before = 'One old idea can lead to another.\n\nIt takes time.';
+    const after = 'One new idea can lead to another.\n\nIt takes time, especially with practice.';
+    const segments = diffWords(before, after);
+    const edits = groupEdits(segments);
+    const chosen = (...excluded: number[]) =>
+      revisionRuns(segments, edits, new Set(excluded)).join('').trim();
+    expect(chosen()).toBe(after);
+    expect(chosen(0)).toBe(after.replace('new', 'old'));
+    expect(chosen(1)).toBe(before.replace('old', 'new'));
+    expect(chosen(0, 1)).toBe(before);
   });
 });
