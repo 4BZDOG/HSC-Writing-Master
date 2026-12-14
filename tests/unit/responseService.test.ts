@@ -3,8 +3,6 @@ import type { EvaluationResult } from '../../types';
 
 // --- Mocks: a chainable Supabase stub + toggleable "remote" mode ------------
 const getUserMock = vi.fn();
-const upsertMock = vi.fn();
-const insertMock = vi.fn();
 const updateEqEqMock = vi.fn();
 const resolvePromptRowIdMock = vi.fn();
 const resolvePromptRowIdsMock = vi.fn();
@@ -24,8 +22,6 @@ vi.mock('../../services/supabaseClient', () => ({
             selectEqInMock({ table, columns, col, value, inCol, values }),
         }),
       }),
-      upsert: (row: unknown, opts: unknown) => upsertMock(row, opts),
-      insert: (row: unknown) => insertMock(table, row),
       update: (payload: unknown) => ({
         eq: () => ({ eq: () => updateEqEqMock(payload) }),
       }),
@@ -41,11 +37,9 @@ vi.mock('../../services/contributionService', () => ({
 }));
 
 import {
-  buildResponseRow,
-  buildEventRow,
   persistResponse,
   fetchMyAttempts,
-  __clearAttemptCache,
+  clearAttemptCache,
   saveResponseFeedback,
   fetchClassAnalytics,
   fetchResponseStudents,
@@ -62,118 +56,75 @@ const result: EvaluationResult = {
   criteria: [],
 };
 
-describe('buildResponseRow', () => {
-  it('maps app data to the DB row shape', () => {
-    const row = buildResponseRow(
-      'prompt-uuid',
-      'user-uuid',
-      { draft: 'my answer', wordCount: 2, result },
-      new Date('2026-07-05T00:00:00Z')
-    );
-    expect(row).toEqual({
-      prompt_id: 'prompt-uuid',
-      user_id: 'user-uuid',
-      draft: 'my answer',
-      word_count: 2,
-      overall_mark: 7,
-      overall_band: 5,
-      evaluation: result,
-      updated_at: '2026-07-05T00:00:00.000Z',
-    });
-  });
-
-  it('coerces a bad word count to a non-negative integer', () => {
-    expect(buildResponseRow('p', 'u', { draft: '', wordCount: -3, result }).word_count).toBe(0);
-    expect(buildResponseRow('p', 'u', { draft: '', wordCount: 4.9, result }).word_count).toBe(4);
-    expect(buildResponseRow('p', 'u', { draft: '', wordCount: NaN, result }).word_count).toBe(0);
-  });
-});
-
-describe('buildEventRow', () => {
-  it('maps to the append-only event shape (no draft text)', () => {
-    expect(
-      buildEventRow('prompt-uuid', 'user-uuid', { draft: 'x', wordCount: 12, result })
-    ).toEqual({
-      prompt_id: 'prompt-uuid',
-      user_id: 'user-uuid',
-      mark: 7,
-      band: 5,
-      word_count: 12,
-    });
-  });
-});
+const attempt = {
+  owner: 'me',
+  id: 'attempt-id',
+  promptAppId: 'p1',
+  totalMarks: 8,
+  at: '2026-12-14T01:00:00Z',
+  draft: 'answer',
+  wordCount: 1,
+  result,
+};
 
 describe('persistResponse', () => {
   beforeEach(() => {
-    getUserMock.mockReset();
-    upsertMock.mockReset();
-    insertMock.mockReset();
-    resolvePromptRowIdMock.mockReset();
-    isRemoteMock.mockReset();
-    upsertMock.mockResolvedValue({ error: null });
-    insertMock.mockResolvedValue({ error: null });
+    vi.clearAllMocks();
+    getUserMock.mockResolvedValue({ data: { user: { id: 'me' } }, error: null });
+    resolvePromptRowIdMock.mockResolvedValue('prompt-uuid');
+    isRemoteMock.mockReturnValue(true);
+    rpcMock.mockResolvedValue({ error: null });
   });
 
-  it('no-ops in local mode (never touches the client)', async () => {
+  it.each([
+    [-3, 0],
+    [4.9, 4],
+    [NaN, 0],
+  ])('normalises a word count of %s to %s', async (wordCount, expected) => {
+    await persistResponse({ ...attempt, wordCount });
+    expect(rpcMock).toHaveBeenCalledWith(
+      'save_marked_attempt',
+      expect.objectContaining({ p_words: expected })
+    );
+  });
+
+  it('never touches the client on Pages', async () => {
     isRemoteMock.mockReturnValue(false);
-    await persistResponse('prompt-1', { draft: 'x', wordCount: 1, result });
+    expect(await persistResponse(attempt)).toBe(false);
     expect(getUserMock).not.toHaveBeenCalled();
-    expect(upsertMock).not.toHaveBeenCalled();
-    expect(insertMock).not.toHaveBeenCalled();
+    expect(rpcMock).not.toHaveBeenCalled();
   });
-
-  it('no-ops when there is no signed-in user', async () => {
-    isRemoteMock.mockReturnValue(true);
-    getUserMock.mockResolvedValue({ data: { user: null }, error: null });
-    await persistResponse('prompt-1', { draft: 'x', wordCount: 1, result });
-    expect(upsertMock).not.toHaveBeenCalled();
-  });
-
-  it('no-ops when the prompt has no shared-library row', async () => {
-    isRemoteMock.mockReturnValue(true);
-    getUserMock.mockResolvedValue({ data: { user: { id: 'user-1' } }, error: null });
+  it('keeps the attempt pending for a missing or changed account or unresolved prompt', async () => {
+    getUserMock
+      .mockResolvedValueOnce({ data: { user: null } })
+      .mockResolvedValueOnce({ data: { user: { id: 'other' } } });
     resolvePromptRowIdMock.mockResolvedValue(null);
-    await persistResponse('local-only', { draft: 'x', wordCount: 1, result });
-    expect(upsertMock).not.toHaveBeenCalled();
+    for (let i = 0; i < 3; i++) expect(await persistResponse(attempt)).toBe(false);
+    expect(resolvePromptRowIdMock).toHaveBeenCalledTimes(1);
+    expect(rpcMock).not.toHaveBeenCalled();
   });
-
-  it('upserts one row per (user, prompt) when everything resolves', async () => {
-    isRemoteMock.mockReturnValue(true);
-    getUserMock.mockResolvedValue({ data: { user: { id: 'user-1' } }, error: null });
-    resolvePromptRowIdMock.mockResolvedValue('prompt-uuid');
-    await persistResponse('prompt-app-id', { draft: 'answer', wordCount: 1, result });
-
-    expect(upsertMock).toHaveBeenCalledTimes(1);
-    const [row, opts] = upsertMock.mock.calls[0];
-    expect(row).toMatchObject({
-      prompt_id: 'prompt-uuid',
-      user_id: 'user-1',
-      overall_mark: 7,
-      overall_band: 5,
-    });
-    expect(opts).toEqual({ onConflict: 'user_id,prompt_id' });
-
-    // …and appends a history event to response_events.
-    expect(insertMock).toHaveBeenCalledTimes(1);
-    const [table, eventRow] = insertMock.mock.calls[0];
-    expect(table).toBe('response_events');
-    expect(eventRow).toEqual({
-      prompt_id: 'prompt-uuid',
-      user_id: 'user-1',
-      mark: 7,
-      band: 5,
-      word_count: 1,
-    });
-  });
-
-  it('never throws when the write fails', async () => {
-    isRemoteMock.mockReturnValue(true);
-    getUserMock.mockResolvedValue({ data: { user: { id: 'user-1' } }, error: null });
-    resolvePromptRowIdMock.mockResolvedValue('prompt-uuid');
-    upsertMock.mockResolvedValue({ error: { message: 'boom' } });
-    await expect(
-      persistResponse('p', { draft: 'x', wordCount: 1, result })
-    ).resolves.toBeUndefined();
+  it('submits both rows in one call and reuses the attempt id and original date on retry', async () => {
+    rpcMock
+      .mockRejectedValueOnce(new Error('lost reply'))
+      .mockResolvedValueOnce({ error: { message: 'failed' } });
+    expect(await persistResponse(attempt)).toBe(false);
+    expect(await persistResponse(attempt)).toBe(false);
+    expect(await persistResponse(attempt)).toBe(true);
+    expect(rpcMock).toHaveBeenCalledTimes(3);
+    for (const call of rpcMock.mock.calls)
+      expect(call).toEqual([
+        'save_marked_attempt',
+        {
+          p_owner: 'me',
+          p_prompt: 'prompt-uuid',
+          p_at: attempt.at,
+          p_total: 8,
+          p_attempt: attempt.id,
+          p_draft: 'answer',
+          p_words: 1,
+          p_result: result,
+        },
+      ]);
   });
 });
 
@@ -307,7 +258,7 @@ describe('class-scoped analytics arguments', () => {
 describe('fetchMyAttempts', () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    __clearAttemptCache();
+    clearAttemptCache();
     isRemoteMock.mockReturnValue(true);
     getUserMock.mockResolvedValue({ data: { user: { id: 'me' } }, error: null });
   });
@@ -364,7 +315,7 @@ describe('fetchMyAttempts', () => {
 describe('the attempt cache', () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    __clearAttemptCache();
+    clearAttemptCache();
     isRemoteMock.mockReturnValue(true);
     getUserMock.mockResolvedValue({ data: { user: { id: 'me' } }, error: null });
     resolvePromptRowIdsMock.mockResolvedValue(new Map([['p1', 'row-1']]));
@@ -380,6 +331,14 @@ describe('the attempt cache', () => {
 
     expect(selectEqInMock).toHaveBeenCalledTimes(1);
     expect(second.get('p1')).toEqual(first.get('p1'));
+  });
+
+  it('never returns another account’s marks for the same prompt set', async () => {
+    await fetchMyAttempts(['p1']);
+    getUserMock.mockResolvedValue({ data: { user: { id: 'other' } } });
+    selectEqInMock.mockResolvedValue({ data: [], error: null });
+    expect((await fetchMyAttempts(['p1'])).size).toBe(0);
+    expect(selectEqInMock).toHaveBeenCalledTimes(2);
   });
 
   it('does not care what order the ids arrive in', async () => {
@@ -399,9 +358,8 @@ describe('the attempt cache', () => {
     // A mark the picker is about to display: serving the pre-answer state here
     // would show a question as unattempted straight after answering it.
     resolvePromptRowIdMock.mockResolvedValue('row-1');
-    upsertMock.mockResolvedValue({ error: null });
-    insertMock.mockResolvedValue({ error: null });
-    await persistResponse('p1', { draft: 'x', wordCount: 1, result });
+    rpcMock.mockResolvedValue({ error: null });
+    await persistResponse(attempt);
 
     await fetchMyAttempts(['p1', 'p2']);
     expect(selectEqInMock).toHaveBeenCalledTimes(2);

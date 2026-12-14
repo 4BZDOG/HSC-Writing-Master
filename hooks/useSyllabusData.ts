@@ -958,8 +958,8 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
    * unmount) is not left waiting on a timer the page may never reach.
    */
   const persistNow = useCallback(
-    (recipe?: (draft: Course[]) => void): void => {
-      if (!readyRef.current) return;
+    async (recipe?: (draft: Course[]) => void): Promise<boolean> => {
+      if (!readyRef.current) return false;
       let next = latestCoursesRef.current;
       if (recipe) {
         const base = next;
@@ -980,8 +980,9 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
         }
       }
       clearTimeout(saveTimerRef.current);
-      if (next === lastPersistedRef.current) return;
-      void writeCourses(next);
+      if (next === lastPersistedRef.current) return !recipe;
+      const status = await writeCourses(next);
+      return status === 'IndexedDB' || status === 'LocalStorage';
     },
     [updateCourses, writeCourses]
   );

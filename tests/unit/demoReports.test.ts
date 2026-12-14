@@ -1,7 +1,7 @@
 /**
  * The demo progress-report samples are only worth looking at if their numbers
  * are right. These tests pin the get_progress_report() emulator against the
- * SQL's rules (scope, window, latest answer per question, weeks, rounding) and
+ * SQL's rules (scope, window, all attempts, weeks, rounding) and
  * check the sample set against an independent calculation from the raw cohort.
  * If a check here fails, the sample PDFs were rendered from a wrong payload.
  */
@@ -58,20 +58,6 @@ const baseInput = (over: Partial<EmulateProgressInput> = {}): EmulateProgressInp
   viewerUsername: 'demo.teacher',
   ...over,
 });
-
-/** Distinct (student, question) pairs whose latest attempt falls in the window. */
-const expectedLatestCount = (
-  attempts: DemoAttempt[],
-  windowDays: number,
-  keep: (a: DemoAttempt) => boolean = () => true
-): number => {
-  const latest = new Map<string, number>();
-  for (const a of attempts.filter(keep)) {
-    const key = `${a.username}|${a.promptId}`;
-    latest.set(key, Math.min(latest.get(key) ?? Infinity, a.daysAgo));
-  }
-  return [...latest.values()].filter((daysAgo) => daysAgo <= windowDays).length;
-};
 
 const usernamesOf = (payload: ReturnType<typeof emulateProgressReportPayload>): string[] =>
   payload.byStudent.map((s) => s.username).sort();
@@ -205,25 +191,21 @@ describe('emulateProgressReportPayload: the course filter', () => {
   });
 });
 
-describe('emulateProgressReportPayload: the latest answer per question', () => {
-  it('counts each (student, question) once, at its latest attempt, inside the window', () => {
+describe('emulateProgressReportPayload: all attempts', () => {
+  it('counts every attempt inside the window', () => {
     for (const windowDays of [30, 90]) {
       const payload = emulateProgressReportPayload(
         baseInput({ viewerUsername: 'demo.coteacher', windowDays })
       );
-      expect(payload.totals.attempts).toBe(expectedLatestCount(cohort.attempts, windowDays));
+      expect(payload.totals.attempts).toBe(
+        cohort.attempts.filter((a) => a.daysAgo <= windowDays).length
+      );
     }
   });
 
   it('matches an independent mean band and mark share for the whole cohort', () => {
     const payload = emulateProgressReportPayload(baseInput({ viewerUsername: 'demo.coteacher' }));
-    const latest = new Map<string, DemoAttempt>();
-    for (const a of cohort.attempts.filter((x) => x.daysAgo <= 90)) {
-      const key = `${a.username}|${a.promptId}`;
-      const held = latest.get(key);
-      if (!held || a.daysAgo < held.daysAgo) latest.set(key, a);
-    }
-    const rows = [...latest.values()];
+    const rows = cohort.attempts.filter((a) => a.daysAgo <= 90);
     const bandMean = rows.reduce((s, a) => s + a.band, 0) / rows.length;
     const shareMean = rows.reduce((s, a) => s + a.mark / a.totalMarks, 0) / rows.length;
     expect(payload.totals.avg_band).toBe(roundNumeric(bandMean, 2));
@@ -332,7 +314,7 @@ describe('emulateProgressReportPayload: rounding and labels', () => {
       baseInput({
         courseTree: [tree],
         asAdmin: true,
-        attempts: [attempt('test-q1', 2, 3), attempt('test-q2', 1, 1)],
+        attempts: [attempt('test-q1', 2, 3), { ...attempt('test-q2', 1, 1), totalMarks: 0 }],
       })
     );
     const byLabel = Object.fromEntries(payload.byVerb.map((v) => [v.label, v]));

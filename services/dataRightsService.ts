@@ -1,3 +1,4 @@
+import { discardAttempts } from './attemptQueue';
 import type { User } from '../types';
 import { authService } from './authService';
 import { isSupabaseConfigured } from './supabaseConfig';
@@ -231,8 +232,19 @@ export const deleteMyAccount = async (user: User): Promise<DeletionResult> => {
     }
   }
 
+  const cleared = user.accountId
+    ? await discardAttempts(user.accountId).then(
+        () => true,
+        () => false
+      )
+    : true;
   await deleteUserProfile(user.username);
   authService.logout();
+  if (!cleared)
+    return {
+      ok: true,
+      message: 'Account deleted. Clear site data on this device to remove any pending answers.',
+    };
   return { ok: true, message: 'Your account and data have been deleted.' };
 };
 

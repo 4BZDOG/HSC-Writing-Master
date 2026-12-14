@@ -62,6 +62,7 @@ interface WorkspaceRightPanelProps {
    *  readiness meter toward the terms the question itself names. */
   syllabus?: SyllabusPlacement;
   isEvaluating: boolean;
+  resultSave?: import('../hooks/useResultSave').ResultSave;
   evaluationResult: EvaluationResult | null;
   evaluationError: string | null;
   onEvaluate: () => void;
@@ -111,6 +112,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   currentPrompt,
   syllabus,
   isEvaluating,
+  resultSave,
   evaluationResult,
   evaluationError,
   onEvaluate,
@@ -697,6 +699,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
         <EvaluationResultModal
           isOpen={!!evaluationResult && !reviewOpen}
           onClose={geminiHandlers.resetEvaluation}
+          resultSave={resultSave}
           result={evaluationResult}
           prompt={currentPrompt}
           userAnswer={evaluatedAnswer}

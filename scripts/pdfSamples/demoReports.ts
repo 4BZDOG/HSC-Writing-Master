@@ -41,7 +41,6 @@ import {
   DEMO_SCHOOL_NAME,
   DEMO_STUDENTS,
   generateCohort,
-  latestPerPrompt,
   promptPoolFromCourse,
   type DemoAttempt,
   type DemoCohort,
@@ -254,7 +253,7 @@ export const toOwnAttempt = (
     at: new Date(now.getTime() - attempt.daysAgo * DAY_MS).toISOString(),
     band: attempt.band,
     mark: attempt.mark,
-    totalMarks: q.totalMarks > 0 ? q.totalMarks : null,
+    totalMarks: attempt.totalMarks > 0 ? attempt.totalMarks : null,
     verb: q.verb ? q.verb.toUpperCase() : null,
     wordCount: attempt.wordCount,
     course,
@@ -278,7 +277,7 @@ export const ownHistoryOf = (
 
 /** What the emulator needs. Each field names the database input it stands in for. */
 export interface EmulateProgressInput {
-  /** Every attempt, as the seed writes them. The emulator keeps the latest per (student, question), as `responses` does. */
+  /** Every attempt, as the seed writes them. */
   attempts: DemoAttempt[];
   /** Display name by username: the `profiles` join. */
   userDirectory: Record<string, { displayName: string }>;
@@ -374,8 +373,7 @@ const metricsOf = (rows: ScopedAnswer[]): Metrics => ({
  *   - the window: `p_days` clamped to 1–365; `weeks` = ceil(days / 7); `since` = now
  *     minus the window (analytics_window_start). An answer counts when created_at >=
  *     since (`r.created_at >= v_since`).
- *   - the answers: one per (student, question), the latest attempt (`responses` has
- *     a unique index on that pair), with a band (`overall_band is not null`).
+ *   - the answers: every marked event in the window, including repeats.
  *   - the scope: an admin with no class sees every answer (`v_all`); anyone else sees
  *     the students enrolled as 'student' in the classes they can view (owner or
  *     co-teacher), or in the named class (`visible_student_ids`, which raises for a
@@ -437,7 +435,7 @@ export const emulateProgressReportPayload = (
     classCourseId !== null && input.courseId !== null && input.courseId !== classCourseId;
 
   const scoped: ScopedAnswer[] = [];
-  for (const attempt of latestPerPrompt(input.attempts)) {
+  for (const attempt of input.attempts) {
     const q = curriculum.get(attempt.promptId);
     if (!q) continue; // every join in the SQL is inner
     const createdMs = nowMs - attempt.daysAgo * DAY_MS;
@@ -449,7 +447,7 @@ export const emulateProgressReportPayload = (
       username: attempt.username,
       createdMs,
       band: attempt.band,
-      markFrac: q.totalMarks > 0 ? attempt.mark / q.totalMarks : null,
+      markFrac: attempt.totalMarks > 0 ? attempt.mark / attempt.totalMarks : null,
       verb: q.verb ?? UNSPECIFIED,
       courseId: q.courseId,
       courseName: q.courseName,

@@ -69,6 +69,24 @@ beforeEach(() => {
 });
 
 describe('useSyllabusData — auto-save failure surfacing', () => {
+  it('confirms a marked library write only after storage succeeds and retries without replaying the edit', async () => {
+    const { result } = renderHook(() => useSyllabusData({ showToast: vi.fn() }));
+    await waitFor(() => expect(result.current.isReady).toBe(true));
+    saveCoursesToDB.mockResolvedValue('Error');
+    const edit = vi.fn((courses: Course[]) => {
+      courses[0].name = 'Marked';
+    });
+    await act(async () => {
+      expect(await result.current.persistNow(edit)).toBe(false);
+    });
+    saveCoursesToDB.mockResolvedValue('IndexedDB');
+    await act(async () => {
+      expect(await result.current.persistNow()).toBe(true);
+    });
+    expect(edit).toHaveBeenCalledTimes(1);
+    expect(result.current.courses[0].name).toBe('Marked');
+  });
+
   it('raises an error toast once when a save fails, then a recovery toast when it succeeds again', async () => {
     const showToast = vi.fn();
     saveCoursesToDB.mockResolvedValue('Error');
@@ -82,11 +100,7 @@ describe('useSyllabusData — auto-save failure surfacing', () => {
     });
 
     await waitFor(
-      () =>
-        expect(showToast).toHaveBeenCalledWith(
-          expect.stringContaining('not saving'),
-          'error'
-        ),
+      () => expect(showToast).toHaveBeenCalledWith(expect.stringContaining('not saving'), 'error'),
       { timeout: 4000 }
     );
     const errorCalls = showToast.mock.calls.filter(([, type]) => type === 'error').length;
@@ -105,11 +119,7 @@ describe('useSyllabusData — auto-save failure surfacing', () => {
     });
 
     await waitFor(
-      () =>
-        expect(showToast).toHaveBeenCalledWith(
-          expect.stringContaining('recovered'),
-          'success'
-        ),
+      () => expect(showToast).toHaveBeenCalledWith(expect.stringContaining('recovered'), 'success'),
       { timeout: 4000 }
     );
   });

@@ -8,10 +8,9 @@
  *   - Supabase mode only. In local mode there is no server identity to attribute
  *     a response to, so this is a no-op (mock-mode parity with quotas/contrib).
  *   - Writes go to the caller's OWN rows, gated by the `responses_write` RLS
- *     policy (user_id = auth.uid()); reviewers may read all for analytics.
- *   - Best-effort: every entry point swallows its own failures so persistence
- *     never blocks or disrupts the evaluation UX. A dropped write just means a
- *     missing analytics row, never a broken mark.
+ *     policy (user_id = auth.uid()); reviewer reads are class-scoped.
+ *   - One RPC records the event and latest response together. Failed attempts
+ *     stay in the browser queue until the owning account can retry.
  *   - One row per (user, prompt) via the uq_responses_user_prompt index: each
  *     evaluation upserts the latest attempt in place.
  */
@@ -55,6 +54,8 @@ export interface DimensionAnalytics {
 /** Cohort-wide totals shared by the class and per-student payloads. */
 export interface AnalyticsTotals {
   total_attempts: number;
+  unique_questions?: number;
+  repeat_attempts?: number;
   active_students: number;
   avg_band: number | null;
   /** Mean share of available marks earned (0–1); see DimensionAnalytics. */
@@ -274,7 +275,7 @@ export const fetchStudentProgress = async (
  * Reads `response_events` (append-only, no draft text) for the signed-in user.
  * The `response_events_read` policy admits the row owner as well as reviewers
  * (`can_view_student`), so a student can read their own history and nobody
- * else's. The question's verb and marks come off the embedded `prompts` row.
+ * else's. The embedded prompt supplies the verb and legacy mark maximum.
  *
  * Not the reviewer RPC `fetchStudentProgress`: that one is gated to reviewers,
  * and a student's own profile must not depend on it.
@@ -294,7 +295,7 @@ export const fetchMyAttemptHistory = async (limit = 200): Promise<OwnAttempt[] |
   if (!userId) return null;
   const { data, error } = await supabase
     .from('response_events')
-    .select('mark, band, word_count, created_at, prompts(verb, total_marks)')
+    .select('mark, band, total_marks, word_count, created_at, prompts(verb, total_marks)')
     .eq('user_id', userId)
     .order('created_at', { ascending: false })
     .limit(Math.max(1, Math.trunc(limit)));
@@ -325,7 +326,7 @@ export const fetchMyReportHistory = async (
   const { data, error } = await supabase
     .from('response_events')
     .select(
-      'mark, band, word_count, created_at, prompts(verb,total_marks,dot_points(sub_topics(topics(name,courses(id,legacy_id,name)))))'
+      'mark, band, total_marks, word_count, created_at, prompts(verb,total_marks,dot_points(sub_topics(topics(name,courses(id,legacy_id,name)))))'
     )
     .eq('user_id', userId)
     .order('created_at', { ascending: false })
@@ -524,57 +525,6 @@ export interface ResponsePersistInput {
   result: EvaluationResult;
 }
 
-/** DB row shape written to `public.responses` (snake_case). */
-export interface ResponseRow {
-  prompt_id: string;
-  user_id: string;
-  draft: string;
-  word_count: number;
-  overall_mark: number;
-  overall_band: number;
-  evaluation: EvaluationResult;
-  updated_at: string;
-}
-
-/** Pure app-shape → DB-row mapper, unit-tested without any IO. */
-export const buildResponseRow = (
-  promptId: string,
-  userId: string,
-  input: ResponsePersistInput,
-  now: Date = new Date()
-): ResponseRow => ({
-  prompt_id: promptId,
-  user_id: userId,
-  draft: input.draft,
-  word_count: Math.max(0, Math.trunc(input.wordCount) || 0),
-  overall_mark: input.result.overallMark,
-  overall_band: input.result.overallBand,
-  evaluation: input.result,
-  updated_at: now.toISOString(),
-});
-
-/** Append-only history row for `public.response_events` (no draft text). */
-export interface ResponseEventRow {
-  prompt_id: string;
-  user_id: string;
-  mark: number;
-  band: number;
-  word_count: number;
-}
-
-/** Pure app-shape → event-row mapper for the band-trend history. */
-export const buildEventRow = (
-  promptId: string,
-  userId: string,
-  input: ResponsePersistInput
-): ResponseEventRow => ({
-  prompt_id: promptId,
-  user_id: userId,
-  mark: input.result.overallMark,
-  band: input.result.overallBand,
-  word_count: Math.max(0, Math.trunc(input.wordCount) || 0),
-});
-
 /** The signed-in user's id, or null when there is no usable session. */
 const currentUserId = async (): Promise<string | null> => {
   const supabase = await getSupabase();
@@ -600,51 +550,45 @@ const ATTEMPT_CACHE_TTL_MS = 5 * 60 * 1000;
 const attemptCache = new Map<string, { at: number; value: Map<string, AttemptSummary> }>();
 
 /** Sorted, so the same set of questions in any order is the same key. */
-const attemptCacheKey = (promptAppIds: string[]): string =>
-  [...new Set(promptAppIds)].sort().join('|');
+const attemptCacheKey = (owner: string, promptAppIds: string[]): string =>
+  JSON.stringify([owner, ...[...new Set(promptAppIds)].sort()]);
 
-/** Called wherever this module writes — the picker must not show a stale mark. */
-const forgetAttempts = (): void => attemptCache.clear();
+let generation = 0;
+export const clearAttemptCache = () => {
+  generation++;
+  attemptCache.clear();
+};
 
-/** Exposed for tests; nothing in the app needs to reach past `forgetAttempts`. */
-export const __clearAttemptCache = forgetAttempts;
+export interface MarkedAttempt extends ResponsePersistInput {
+  id: string;
+  owner: string;
+  promptAppId: string;
+  totalMarks: number;
+  at: string;
+}
 
-/**
- * Save (upsert) the student's latest attempt + AI feedback for a prompt.
- * No-ops silently when persistence isn't possible (local mode, guest with no
- * session, or a prompt that has no row in the shared library — e.g. a purely
- * local draft). Never throws.
- */
-export const persistResponse = async (
-  promptAppId: string,
-  input: ResponsePersistInput
-): Promise<void> => {
-  if (!isCurriculumRemote()) return;
+export const persistResponse = async (attempt: MarkedAttempt): Promise<boolean> => {
+  if (!isCurriculumRemote()) return false;
   try {
     const supabase = await getSupabase();
-    if (!supabase) return;
-    const userId = await currentUserId();
-    if (!userId) return;
-    const promptId = await resolvePromptRowId(promptAppId);
-    if (!promptId) return;
-
-    const { error } = await supabase
-      .from('responses')
-      .upsert(buildResponseRow(promptId, userId, input) as never, {
-        onConflict: 'user_id,prompt_id',
-      });
-    if (error) console.warn('[responses] persist failed (ignored):', error.message);
-    // The picker's "You: 4/6" chip and its suggestion both read this.
-    forgetAttempts();
-
-    // Append to the per-attempt history for the band trend. Independent and
-    // best-effort — a lost event only shortens the trend, never the mark.
-    const { error: evError } = await supabase
-      .from('response_events')
-      .insert(buildEventRow(promptId, userId, input) as never);
-    if (evError) console.warn('[responses] history append failed (ignored):', evError.message);
-  } catch (e) {
-    console.warn('[responses] persist failed (ignored):', e);
+    if (!supabase || !attempt.owner || (await currentUserId()) !== attempt.owner) return false;
+    const promptId = await resolvePromptRowId(attempt.promptAppId);
+    if (!promptId) return false;
+    const { error } = await supabase.rpc('save_marked_attempt', {
+      p_attempt: attempt.id,
+      p_owner: attempt.owner,
+      p_prompt: promptId,
+      p_at: attempt.at,
+      p_total: attempt.totalMarks,
+      p_draft: attempt.draft,
+      p_words: Math.max(0, Math.trunc(attempt.wordCount) || 0),
+      p_result: attempt.result,
+    });
+    if (error) return false;
+    clearAttemptCache();
+    return true;
+  } catch {
+    return false;
   }
 };
 
@@ -675,16 +619,16 @@ export const fetchMyAttempts = async (
   const empty = new Map<string, AttemptSummary>();
   if (!isCurriculumRemote() || promptAppIds.length === 0) return empty;
 
-  const key = attemptCacheKey(promptAppIds);
-  const hit = attemptCache.get(key);
-  if (hit && Date.now() - hit.at < ATTEMPT_CACHE_TTL_MS) return hit.value;
-
+  const epoch = generation;
   try {
     const supabase = await getSupabase();
     if (!supabase) return empty;
     const userId = await currentUserId();
     if (!userId) return empty;
 
+    const key = attemptCacheKey(userId, promptAppIds);
+    const hit = attemptCache.get(key);
+    if (hit && Date.now() - hit.at < ATTEMPT_CACHE_TTL_MS) return hit.value;
     const rowIds = await resolvePromptRowIds(promptAppIds);
     if (rowIds.size === 0) return empty;
 
@@ -715,6 +659,7 @@ export const fetchMyAttempts = async (
         attemptedAt: row.updated_at ?? null,
       });
     });
+    if (epoch !== generation) return empty;
     attemptCache.set(key, { at: Date.now(), value: out });
     return out;
   } catch (e) {
@@ -750,7 +695,7 @@ export const saveResponseFeedback = async (
 
     const { error } = await supabase
       .from('responses')
-      .update({ user_feedback: feedback, updated_at: new Date().toISOString() } as never)
+      .update({ user_feedback: feedback } as never)
       .eq('user_id', userId)
       .eq('prompt_id', promptId);
     if (error) console.warn('[responses] feedback save failed (ignored):', error.message);
