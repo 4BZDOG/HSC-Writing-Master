@@ -3,7 +3,8 @@
  *
  * Eight feature bundles are deliberately kept out of a student's initial
  * download: the admin tooling, the PDF engine, html2canvas, the provider SDK,
- * the direct-provider fallback, the Supabase client and the modal dialogs. Their
+ * the direct-provider fallback, the Supabase client, the modal dialogs and the
+ * Teacher hub. Their
  * components are behind `React.lazy` and their libraries behind dynamic
  * `import()`, so the intent is in the source — but whether it HOLDS is decided
  * by Rollup, and Rollup will happily drag a whole chunk into the eager graph
@@ -63,6 +64,9 @@ const MUST_STAY_LAZY = [
   // from an eager component, or an AppModals chunk assignment that pulls the
   // shell in, would preload all of them on every first load.
   ['modals', 'the dialogs AppModals opens on demand — nothing on the first screen'],
+  // The Teacher hub and its class analytics, moderation and report builders.
+  // Only a teacher or admin opens it, through React.lazy in App.tsx.
+  ['teacher', 'the Teacher hub — a student cannot open it'],
 ];
 
 /**

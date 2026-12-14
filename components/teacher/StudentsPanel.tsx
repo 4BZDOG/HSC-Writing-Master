@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { ArrowLeft, UserPlus, UserMinus } from 'lucide-react';
 import {
   formatShare,
+  markOf,
   questionText,
   type ClassAttempt,
   type QuestionPlace,
@@ -106,13 +107,18 @@ const StudentDetail: React.FC<
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3">
                   <span className="text-sm text-primary min-w-0">{questionText(a, places)}</span>
                   <span className="font-mono text-sm font-bold tabular-nums text-primary whitespace-nowrap">
-                    {a.result.overallMark}/{a.totalMarks}
+                    {markOf(a)}/{a.totalMarks}
+                    {a.moderation && (
+                      <span className="ml-1.5 font-sans text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                        moderated
+                      </span>
+                    )}
                   </span>
                 </div>
                 <div className="t-label text-muted flex flex-wrap gap-x-3">
                   <span>{new Date(a.at).toLocaleDateString('en-AU')}</span>
                   <span>{formatVerbLabel(a.verb)}</span>
-                  <span>Band {a.result.overallBand}</span>
+                  {!a.moderation && <span>Band {a.result.overallBand}</span>}
                   {a.attemptNumber > 1 && <span>Attempt {a.attemptNumber}</span>}
                   {a.assisted && <span>Leaned on AI wording</span>}
                 </div>

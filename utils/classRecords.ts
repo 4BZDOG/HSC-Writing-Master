@@ -2,6 +2,7 @@ import type { Course, Prompt } from '../types';
 import type { JournalAttempt } from '../services/attemptJournal';
 import { themeOf } from './studentDashboard';
 import { formatVerbLabel } from './profileHistory';
+import { indexQuestions, type QuestionPlace } from './questionIndex';
 
 /**
  * A teacher's class records, and the class-wide figures built from them.
@@ -60,46 +61,35 @@ export interface ClassAttempt extends JournalAttempt {
   classId: string;
   studentId: string;
   snapshot?: QuestionSnapshot;
+  /** The teacher's own mark, when they have moderated the AI's. */
+  moderation?: Moderation;
 }
+
+/**
+ * A teacher's mark for an answer, kept beside the AI's rather than over it, so
+ * the class can see how far the two agree.
+ */
+export interface Moderation {
+  mark: number;
+  note?: string;
+  /** Who moderated, as the teacher's display name. */
+  by: string;
+  at: string;
+}
+
+/** The mark that counts: the teacher's when they have moderated, else the AI's. */
+export const markOf = (a: JournalAttempt & { moderation?: Moderation }): number =>
+  a.moderation ? a.moderation.mark : a.result.overallMark;
 
 // ----------------------------------------------------------------------------
 // Where each question sits
 // ----------------------------------------------------------------------------
 
-export interface QuestionPlace {
-  prompt: Prompt;
-  course: Course;
-  topicId: string;
-  topicName: string;
-  dotPointId: string;
-  dotPoint: string;
-}
-
-/** Every question in the given courses, by id. */
-export const indexQuestions = (courses: Course[]): Map<string, QuestionPlace> => {
-  const byId = new Map<string, QuestionPlace>();
-  for (const course of courses) {
-    for (const topic of course.topics ?? []) {
-      for (const sub of topic.subTopics ?? []) {
-        for (const dot of sub.dotPoints ?? []) {
-          for (const prompt of dot.prompts ?? []) {
-            if (!byId.has(prompt.id)) {
-              byId.set(prompt.id, {
-                prompt,
-                course,
-                topicId: topic.id,
-                topicName: topic.name,
-                dotPointId: dot.id,
-                dotPoint: dot.description,
-              });
-            }
-          }
-        }
-      }
-    }
-  }
-  return byId;
-};
+// The question index lives in its own small module, which a student's work pack
+// also needs, so this file and the rest of the teacher tooling stay out of the
+// first load (see the `teacher` chunk in vite.config.ts).
+export { indexQuestions };
+export type { QuestionPlace };
 
 /** The text of the question an attempt answered, from the library or the snapshot. */
 export const questionText = (attempt: ClassAttempt, places: Map<string, QuestionPlace>): string =>
@@ -131,9 +121,9 @@ export const classCourses = (
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
-/** Marks awarded as a share of the question's total, 0–1. */
-export const shareOfAttempt = (a: JournalAttempt): number =>
-  a.totalMarks > 0 ? Math.max(0, Math.min(1, a.result.overallMark / a.totalMarks)) : 0;
+/** Marks awarded as a share of the question's total, 0–1, the teacher's mark winning. */
+export const shareOfAttempt = (a: JournalAttempt & { moderation?: Moderation }): number =>
+  a.totalMarks > 0 ? Math.max(0, Math.min(1, markOf(a) / a.totalMarks)) : 0;
 
 const average = (values: number[]): number | null =>
   values.length ? values.reduce((sum, v) => sum + v, 0) / values.length : null;

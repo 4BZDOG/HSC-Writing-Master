@@ -67,4 +67,19 @@ describe('TeacherHubModal', () => {
     );
     expect(screen.getByRole('button', { name: 'Remove from class' })).toBeTruthy();
   });
+
+  it('moderates an answer from the Moderation tab', async () => {
+    const { showToast } = renderHub();
+    fireEvent.click(await screen.findByRole('button', { name: /demo class first/ }));
+    await screen.findByText(/This is a demo class/);
+    fireEvent.click(screen.getByRole('tab', { name: 'Moderation' }));
+    const queue = screen.getByRole('region', { name: 'Check these next' });
+    fireEvent.click(within(queue).getAllByRole('button', { name: 'Moderate this mark' })[0]);
+    const input = within(queue).getByLabelText(/Your mark \(out of \d+\)/);
+    fireEvent.change(input, { target: { value: '0' } });
+    fireEvent.click(within(queue).getByRole('button', { name: 'Save mark' }));
+    await waitFor(() => expect(showToast).toHaveBeenCalledWith('Your mark is saved.', 'success'));
+    const moderated = await screen.findByRole('region', { name: 'Moderated' });
+    expect(within(moderated).getByText(/Your mark: 0\//)).toBeTruthy();
+  });
 });
