@@ -14,6 +14,9 @@ import { formatAttemptWhen, formatVerbLabel } from '../utils/profileHistory';
 import { marksLabel } from '../utils/marksLabel';
 import { PROFILE_CARD, PROFILE_SECTION_TITLE } from './ProfileCharts';
 import AssistanceBadge from './feedback/AssistanceBadge';
+import { Send } from 'lucide-react';
+import { buildWorkPack, workPackFileName, type WorkPackStudent } from '../utils/workPack';
+import { saveTextFile } from '../utils/saveFile';
 
 /**
  * The student's own progress dashboard, built from every attempt marked on this
@@ -30,6 +33,8 @@ export interface StudentDashboardProps {
   /** Every attempt in the journal for this student, from `useJournalAttempts`. */
   attempts: JournalAttempt[];
   courses: Course[];
+  /** Who the work belongs to. When given, the dashboard offers to save a work pack. */
+  student?: WorkPackStudent;
 }
 
 export const useJournalAttempts = (owner: string, enabled = true): JournalAttempt[] | null => {
@@ -329,13 +334,59 @@ export const DashboardView: React.FC<{ dashboard: Dashboard }> = ({ dashboard: d
   </div>
 );
 
-const StudentDashboard: React.FC<StudentDashboardProps> = ({ attempts, courses }) => {
+/**
+ * Hands the student's marked work to their teacher as one file. Until online
+ * accounts are set up, this is how a teacher sees a class's work: the student
+ * sends the file and the teacher adds it to the Teacher hub.
+ */
+const HandInCard: React.FC<{
+  attempts: JournalAttempt[];
+  courses: Course[];
+  student: WorkPackStudent;
+}> = ({ attempts, courses, student }) => {
+  const [saved, setSaved] = useState(false);
+  const save = () => {
+    const pack = buildWorkPack(attempts, courses, student);
+    saveTextFile(workPackFileName(pack), JSON.stringify(pack), 'application/json');
+    setSaved(true);
+  };
+  return (
+    <Card title="Share your work with your teacher">
+      <p className="text-sm leading-relaxed text-secondary">
+        Save a work pack of your {attempts.length} marked{' '}
+        {attempts.length === 1 ? 'answer' : 'answers'}, with the feedback on each, and send the file
+        to your teacher (by email or Google Classroom, for example). They add it to their Teacher
+        hub to see how the class is going. Save a new one whenever you have more to share.
+      </p>
+      <button
+        type="button"
+        onClick={save}
+        className="mt-4 inline-flex items-center gap-2 min-h-11 px-4 rounded-lg text-sm font-bold bg-[rgb(var(--color-accent))] text-white dark:text-slate-950 can-hover:hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[rgb(var(--color-accent))]"
+      >
+        <Send className="w-4 h-4" aria-hidden="true" />
+        Save work pack
+      </button>
+      {saved && (
+        <p role="status" className="mt-2 text-xs text-secondary">
+          Saved to your downloads. Send that file to your teacher.
+        </p>
+      )}
+    </Card>
+  );
+};
+
+const StudentDashboard: React.FC<StudentDashboardProps> = ({ attempts, courses, student }) => {
   const dashboard = useMemo(
     () => (attempts.length ? buildDashboard(attempts, courses) : null),
     [attempts, courses]
   );
   if (!dashboard) return null;
-  return <DashboardView dashboard={dashboard} />;
+  return (
+    <>
+      <DashboardView dashboard={dashboard} />
+      {student && <HandInCard attempts={attempts} courses={courses} student={student} />}
+    </>
+  );
 };
 
 export default StudentDashboard;

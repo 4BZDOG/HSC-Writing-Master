@@ -6,6 +6,7 @@ import {
   CreditCard,
   Database,
   Gauge,
+  GraduationCap,
   HardDrive,
   KeyRound,
   LineChart,
@@ -61,6 +62,7 @@ interface AppHeaderToolsMenuProps {
   onOpenReviewQueue: () => void;
   onOpenClassInsights: () => void;
   onOpenStudentProgress: () => void;
+  onOpenTeacherHub: () => void;
   onOpenUsageDashboard: () => void;
   onOpenRuntimeKeys: () => void;
 }
@@ -148,6 +150,7 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
   onOpenReviewQueue,
   onOpenClassInsights,
   onOpenStudentProgress,
+  onOpenTeacherHub,
   onOpenUsageDashboard,
   onOpenRuntimeKeys,
 }) => {
@@ -343,6 +346,15 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
                   icon={HardDrive}
                   label="Internal Database Health"
                   onSelect={() => runTool(() => openModal('databaseDashboard'))}
+                />
+              </ToolGroup>
+            )}
+            {canModerate(user.role) && (
+              <ToolGroup label="Teaching">
+                <ToolItem
+                  icon={GraduationCap}
+                  label="Teacher hub (coverage, weaknesses, who needs help)"
+                  onSelect={() => runTool(onOpenTeacherHub)}
                 />
               </ToolGroup>
             )}

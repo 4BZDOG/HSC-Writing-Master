@@ -330,6 +330,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const [isRuntimeKeyOpen, setIsRuntimeKeyOpen] = useState(false);
   const [isClassInsightsOpen, setIsClassInsightsOpen] = useState(false);
   const [isStudentProgressOpen, setIsStudentProgressOpen] = useState(false);
+  const [isTeacherHubOpen, setIsTeacherHubOpen] = useState(false);
   const [isSubmittingPrompt, setIsSubmittingPrompt] = useState(false);
 
   // Shared-library contribution is only meaningful when Supabase is configured
@@ -969,6 +970,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           onOpenReviewQueue={() => setIsReviewQueueOpen(true)}
           onOpenClassInsights={() => setIsClassInsightsOpen(true)}
           onOpenStudentProgress={() => setIsStudentProgressOpen(true)}
+          onOpenTeacherHub={() => setIsTeacherHubOpen(true)}
           onOpenUsageDashboard={() => setIsUsageDashboardOpen(true)}
           onOpenRuntimeKeys={() => setIsRuntimeKeyOpen(true)}
         />
@@ -1403,6 +1405,15 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
               showToast={showToast}
             />
           )}
+          {canModerate(user.role) && isTeacherHubOpen && (
+            <TeacherHubModal
+              isOpen={isTeacherHubOpen}
+              onClose={() => setIsTeacherHubOpen(false)}
+              user={user}
+              courses={courses}
+              showToast={showToast}
+            />
+          )}
           {canModerate(user.role) && (
             <StudentProgressModal
               isOpen={isStudentProgressOpen}
@@ -1444,6 +1455,7 @@ const UsageDashboard = lazy(() => import('./components/admin/UsageDashboard'));
 const RuntimeKeyModal = lazy(() => import('./components/admin/RuntimeKeyModal'));
 const ClassInsightsModal = lazy(() => import('./components/admin/ClassInsightsModal'));
 const StudentProgressModal = lazy(() => import('./components/admin/StudentProgressModal'));
+const TeacherHubModal = lazy(() => import('./components/teacher/TeacherHubModal'));
 // A parent's home. Only a parent ever renders it, so it stays out of the first load.
 const GuardianDashboard = lazy(() => import('./components/guardian/GuardianDashboard'));
 
