@@ -6,6 +6,9 @@ import { insertIntoDraft } from '../utils/insertIntoDraft';
 import WritingMetricsDashboard from './WritingMetricsDashboard';
 import EvaluationResultModal from './EvaluationResultModal';
 import ImprovementReviewModal from './ImprovementReviewModal';
+import TryAgainBrief from './TryAgainBrief';
+import AttemptHistoryModal from './AttemptHistoryModal';
+import { markDraftAdoptedAi } from '../utils/attemptProgress';
 import EvaluationProgressBar from './EvaluationProgressBar';
 import { Loader2, AlertTriangle, Sparkles } from 'lucide-react';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
@@ -277,6 +280,9 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   const applyRevision = (text: string) => {
     const previous = userAnswer;
     setUserAnswer(text);
+    // The next mark on this draft is an AI-assisted one, however much the student
+    // edits it afterwards: the journal lowers its bar for calling it assisted.
+    markDraftAdoptedAi(currentPrompt.id);
     if (previous.trim() && previous !== text) {
       showToast?.(
         'Your draft now holds the improved version.',
@@ -285,6 +291,28 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
         MARKING_TOAST_SLOT
       );
     }
+  };
+
+  const [historyOpen, setHistoryOpen] = useState(false);
+  // Older callers (and test fixtures) pass handlers without the journal; read it
+  // defensively so the workspace still renders without one.
+  const questionAttempts = (geminiHandlers.attemptHistory ?? []).filter(
+    (a) => a.promptId === currentPrompt.id
+  );
+  // Asked only when there is feedback to show, as the rest of the panel does.
+  const feedbackLocked = questionAttempts.length > 0 && isFeedbackLocked();
+
+  /** Clear the draft for a rewrite from nothing, keeping the way back. */
+  const startBlank = () => {
+    const previous = userAnswer;
+    if (!previous.trim()) return;
+    setUserAnswer('');
+    showToast?.(
+      'Blank page. Your earlier answer is kept with its feedback.',
+      'info',
+      { label: 'Undo', onClick: () => setUserAnswer(previous) },
+      MARKING_TOAST_SLOT
+    );
   };
 
   const handleSaveUserResponse = () => {
@@ -560,6 +588,21 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           grid row-span with the reference rail, and stretching to match a rail
           that is now much taller opened a void between the writing card and
           everything below it. */}
+      {/* The guidance a retry is written against. Not in Exam Mode, where a
+          student writes under exam conditions with nothing beside the page. */}
+      {!isExamMode && questionAttempts.length > 0 && (
+        <TryAgainBrief
+          prompt={currentPrompt}
+          attempts={questionAttempts}
+          tryAgain={geminiHandlers.tryAgain}
+          feedbackLocked={feedbackLocked}
+          onStartTryAgain={() => geminiHandlers.startTryAgain()}
+          onEndTryAgain={geminiHandlers.endTryAgain}
+          onOpenHistory={() => setHistoryOpen(true)}
+          onStartBlank={userAnswer.trim() ? startBlank : undefined}
+        />
+      )}
+
       <div className="relative group flex flex-col">
         <div className="flex flex-col relative shadow-lg rounded-surface">
           <Editor
@@ -722,8 +765,37 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           onFeedbackSubmit={geminiHandlers.handleFeedbackSubmit}
           hierarchy={hierarchyContext}
           onOpenProgressReport={onOpenProgressReport}
+          attempts={geminiHandlers.resultAttempts}
+          attemptHistory={questionAttempts}
+          onTryAgain={
+            isExamMode
+              ? undefined
+              : () =>
+                  geminiHandlers.startTryAgain(
+                    geminiHandlers.resultAttempts?.promptId === currentPrompt.id
+                      ? geminiHandlers.resultAttempts.current.id
+                      : undefined
+                  )
+          }
+          onOpenAttemptHistory={() => setHistoryOpen(true)}
         />
       )}
+
+      <AttemptHistoryModal
+        isOpen={historyOpen}
+        onClose={() => setHistoryOpen(false)}
+        prompt={currentPrompt}
+        attempts={questionAttempts}
+        feedbackLocked={feedbackLocked}
+        onTryAgainFrom={
+          isExamMode
+            ? undefined
+            : (id) => {
+                geminiHandlers.startTryAgain(id);
+                if (evaluationResult) geminiHandlers.resetEvaluation();
+              }
+        }
+      />
 
       {/* The diff review. Either the first thing a student sees after marking,
           or a detour off the feedback summary when they regenerate the upgrade

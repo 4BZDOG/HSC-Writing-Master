@@ -100,6 +100,11 @@ export type AppGeminiHandlers = Pick<
   | 'resetEvaluation'
   | 'handleFeedbackSubmit'
   | 'setEnrichError'
+  | 'attemptHistory'
+  | 'resultAttempts'
+  | 'tryAgain'
+  | 'startTryAgain'
+  | 'endTryAgain'
 >;
 
 /** The currently-selected syllabus nodes, resolved from the state path. */
