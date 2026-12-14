@@ -403,7 +403,8 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
           key={activeOutcome.code}
           role={hasTabs ? 'tabpanel' : 'region'}
           id={`outcome-panel-${activeOutcome.code}`}
-          aria-labelledby={hasTabs ? `outcome-tab-${activeOutcome.code}` : 'outcome-brief-title'}
+          aria-labelledby={hasTabs ? `outcome-tab-${activeOutcome.code}` : undefined}
+          aria-label={hasTabs ? undefined : 'Syllabus guidance'}
           tabIndex={0}
           className="min-h-0 overflow-y-auto custom-scrollbar grid md:grid-cols-2 gap-5 sm:gap-6 px-4 sm:px-7 py-5 sm:py-6"
         >
