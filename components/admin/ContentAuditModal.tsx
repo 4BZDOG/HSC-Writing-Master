@@ -2496,15 +2496,14 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
  * open at once, as they always did.
  */
 const WARM_GATE_NODE_COUNT = 2000;
-/** Nodes checked between two yields to the browser: about 90ms of work at the shipped size. */
-const WARM_CHUNK = 150;
+// Some filters are much more expensive than others. Recheck elapsed time
+// every few nodes so slower machines also get regular chances to paint.
+const WARM_BATCH = 12;
+const WARM_BUDGET_MS = 32;
 
-/**
- * Set once the per-question checks have run this session. They are cached
- * against each prompt object, so every later open skips them, and the loading
- * view only needs to show on the first.
- */
-let auditChecksWarm = false;
+// A small initial library must not suppress progress after importing a large one.
+// Keep no strong reference to a replaced library.
+const warmedLibraries = new WeakSet<Course[]>();
 
 const flattenAuditTree = (nodes: TreeNode[], out: TreeNode[] = []): TreeNode[] => {
   for (const node of nodes) {
@@ -2521,10 +2520,12 @@ interface WarmProgress {
   total: number;
 }
 
-const AuditWarmView: React.FC<{ progress: WarmProgress | null; onCancel: () => void }> = ({
-  progress,
-  onCancel,
-}) => {
+const AuditWarmView: React.FC<{
+  progress: WarmProgress | null;
+  failed: boolean;
+  onCancel: () => void;
+}> = ({ failed, progress, onCancel }) => {
+  const dialogRef = useFocusTrap<HTMLDivElement>(true);
   const pct =
     progress && progress.total > 0 ? Math.round((progress.done / progress.total) * 100) : 0;
   const count = (n: number) => n.toLocaleString('en-GB');
@@ -2532,46 +2533,57 @@ const AuditWarmView: React.FC<{ progress: WarmProgress | null; onCancel: () => v
     <div
       role="dialog"
       aria-modal="true"
+      ref={dialogRef}
+      tabIndex={-1}
       aria-labelledby="audit-warm-title"
       className="fixed inset-0 z-modal-elevated bg-[rgb(var(--color-bg-base))] flex items-center justify-center p-6 animate-fade-in"
     >
       <div className="w-full max-w-lg rounded-panel border border-white/10 light:border-slate-200 bg-white/5 light:bg-surface p-8 shadow-lg">
         <p className="t-label text-slate-400 light:text-slate-600">Content Audit Studio</p>
         <h2 id="audit-warm-title" className="t-section mt-2 text-white light:text-slate-900">
-          Opening the studio
+          {failed ? 'Could not open the studio' : 'Opening the studio'}
         </h2>
-        <p className="mt-3 text-sm text-slate-300 light:text-slate-700">
-          The first open checks every item in the library once, so a full library takes several
-          seconds. Later opens in this session are quick.
-        </p>
-        <div
-          role="progressbar"
-          aria-label="Opening the studio"
-          aria-valuemin={0}
-          aria-valuemax={100}
-          aria-valuenow={pct}
-          className="mt-6 h-2 rounded-full bg-white/10 light:bg-slate-200 overflow-hidden"
-        >
-          <div
-            className="h-full rounded-full bg-indigo-500 light:bg-indigo-600 transition-[width] duration-150"
-            style={{ width: `${pct}%` }}
-          />
-        </div>
-        <div className="mt-3 flex items-center justify-between gap-4 font-mono text-xs tabular-nums text-slate-400 light:text-slate-600">
-          <span>{progress ? 'Checking the library' : 'Reading the library'}</span>
-          <span>
-            {progress && progress.total > 0
-              ? `${count(progress.done)} of ${count(progress.total)} · ${pct}%`
-              : '…'}
-          </span>
-        </div>
+        {failed ? (
+          <p role="alert" className="mt-3 text-sm text-red-300 light:text-red-800">
+            The library check failed. Close the studio and try opening it again.
+          </p>
+        ) : (
+          <>
+            {' '}
+            <p className="mt-3 text-sm text-slate-300 light:text-slate-700">
+              The first open checks every item in the library once, so a full library takes several
+              seconds. Later opens in this session are quick.
+            </p>
+            <div
+              role="progressbar"
+              aria-label="Opening the studio"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={pct}
+              className="mt-6 h-2 rounded-full bg-white/10 light:bg-slate-200 overflow-hidden"
+            >
+              <div
+                className="h-full rounded-full bg-indigo-500 light:bg-indigo-600 transition-[width] duration-150"
+                style={{ width: `${pct}%` }}
+              />
+            </div>
+            <div className="mt-3 flex items-center justify-between gap-4 font-mono text-xs tabular-nums text-slate-400 light:text-slate-600">
+              <span>{progress ? 'Checking the library' : 'Reading the library'}</span>
+              <span>
+                {progress && progress.total > 0
+                  ? `${count(progress.done)} of ${count(progress.total)} · ${pct}%`
+                  : '…'}
+              </span>
+            </div>
+          </>
+        )}
         <div className="mt-6 flex justify-end">
           <button
             type="button"
             onClick={onCancel}
             className="t-label px-4 h-10 rounded-xl bg-white/5 light:bg-slate-100 border border-white/10 light:border-slate-200 text-slate-300 light:text-slate-700 hover:bg-white/10 light:hover:bg-slate-200 transition-colors"
           >
-            Cancel
+            {failed ? 'Close' : 'Cancel'}
           </button>
         </div>
       </div>
@@ -2591,40 +2603,49 @@ const AuditWarmView: React.FC<{ progress: WarmProgress | null; onCancel: () => v
  */
 const ContentAuditModal: React.FC<ContentAuditModalProps> = (props) => {
   const { isOpen, onClose, courses } = props;
-  const [ready, setReady] = useState(auditChecksWarm);
+  const [ready, setReady] = useState(() => warmedLibraries.has(courses));
+  const [failed, setFailed] = useState(false);
   const [progress, setProgress] = useState<WarmProgress | null>(null);
 
   useEscapeKey(isOpen && !ready, onClose);
   useScrollLock(isOpen && !ready);
 
   useEffect(() => {
-    if (!isOpen || auditChecksWarm) return;
-    const nodes = flattenAuditTree(buildAuditTree(courses));
-    if (nodes.length < WARM_GATE_NODE_COUNT) {
-      auditChecksWarm = true;
-      setReady(true);
-      return;
-    }
+    if (!isOpen || ready) return;
     let cancelled = false;
-    setProgress({ done: 0, total: nodes.length });
+    setFailed(false);
     const warm = async () => {
-      for (let i = 0; i < nodes.length; i += WARM_CHUNK) {
-        await yieldToBrowser();
-        if (cancelled) return;
-        countFilterMatches(nodes.slice(i, i + WARM_CHUNK));
-        setProgress({ done: Math.min(i + WARM_CHUNK, nodes.length), total: nodes.length });
+      const nodes = flattenAuditTree(buildAuditTree(courses));
+      if (nodes.length >= WARM_GATE_NODE_COUNT) {
+        setProgress({ done: 0, total: nodes.length });
+        let done = 0;
+        while (done < nodes.length) {
+          await yieldToBrowser();
+          if (cancelled) return;
+          const deadline = performance.now() + WARM_BUDGET_MS;
+          do {
+            const end = Math.min(done + WARM_BATCH, nodes.length);
+            countFilterMatches(nodes.slice(done, end));
+            done = end;
+          } while (done < nodes.length && performance.now() < deadline);
+          setProgress({ done, total: nodes.length });
+        }
       }
-      if (cancelled) return;
-      auditChecksWarm = true;
+      warmedLibraries.add(courses);
       setReady(true);
     };
-    void warm();
+    void warm().catch(() => {
+      if (!cancelled) setFailed(true);
+    });
     return () => {
       cancelled = true;
     };
-  }, [isOpen, courses]);
+  }, [isOpen, courses, ready]);
 
-  if (isOpen && !ready) return <AuditWarmView progress={progress} onCancel={onClose} />;
+  // Cancelling must not mount the expensive studio behind a closed dialog.
+  // Once ready, keep it mounted for a running batch even while hidden.
+  if (!ready && !isOpen) return null;
+  if (!ready) return <AuditWarmView failed={failed} progress={progress} onCancel={onClose} />;
   return <ContentAuditStudio {...props} />;
 };
 

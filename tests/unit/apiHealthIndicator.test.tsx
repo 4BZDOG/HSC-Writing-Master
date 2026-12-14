@@ -10,6 +10,9 @@ import type { ApiStatus } from '../../services/aiCore';
  * HEALTHY and DEGRADED only, and exposes its state to assistive tech.
  */
 
+const mockProxy = vi.fn(() => true);
+vi.mock('../../services/aiCore', () => ({ isProxyConfigured: () => mockProxy() }));
+
 const mockStatus = vi.fn<() => ApiStatus>();
 
 vi.mock('../../hooks/useApiStatus', () => ({
@@ -34,6 +37,13 @@ beforeEach(() => mockStatus.mockReset());
 afterEach(cleanup);
 
 describe('ApiHealthIndicator', () => {
+  it('does not announce a healthy connection on a static deployment without a proxy', () => {
+    mockProxy.mockReturnValueOnce(false);
+    mockStatus.mockReturnValue(status({}));
+    render(<ApiHealthIndicator />);
+    expect(screen.queryByRole('status')).toBeNull();
+  });
+
   it('renders a healthy dot that announces its state', () => {
     mockStatus.mockReturnValue(status({ state: 'HEALTHY' }));
     render(<ApiHealthIndicator />);

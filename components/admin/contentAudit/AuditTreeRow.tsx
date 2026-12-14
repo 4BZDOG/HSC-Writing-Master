@@ -110,14 +110,17 @@ const nameColumnCap = (level: number) => `calc(${NAME_COLUMN_REM}rem - ${level *
  * changes.
  */
 // The floor keeps the tally clear of a long name: at 1280 the name is what gives way.
-const GAP_SLOT = 'flex-1 min-w-[6rem] hidden lg:flex items-center justify-end pr-5';
+// Keep the flexible spacer below lg, even when the tally itself is hidden.
+// Removing it makes each row's figures follow the length of its name.
+const GAP_SLOT =
+  'flex flex-1 min-w-0 invisible lg:visible lg:min-w-[6rem] items-center justify-end lg:pr-5';
 // Sight lines: a hairline at the start of each readout column, in every row, so a figure
 // can be followed back to its column. Both sides of the column share these colours.
 const GUIDE = 'border-white/[0.16] light:border-slate-400';
 const COVERAGE_SLOT = `hidden sm:flex items-center gap-2.5 shrink-0 border-l ${GUIDE} pl-3`;
 const COVERAGE_BAR = 'w-16 lg:w-28';
 const COVERAGE_PCT = 'w-9 text-right';
-const FIGURES_SLOT = 'flex items-center gap-4 ml-4';
+const FIGURES_SLOT = 'flex shrink-0 items-center gap-4 ml-4';
 const FIGURE = `w-20 pl-3 text-right border-l ${GUIDE}`;
 
 const coverageTone = (pct: number) =>
@@ -186,7 +189,7 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
 
   return (
     <div
-      className={`relative flex items-center gap-3 ${FACULTY_ROW_H} pl-4 pr-6 border-b border-white/10 light:border-slate-300 transition-colors ${isActive ? ACTIVE_RING : ''} ${
+      className={`relative flex items-center ${FACULTY_ROW_H} pl-4 pr-6 border-b border-white/10 light:border-slate-300 transition-colors ${isActive ? ACTIVE_RING : ''} ${
         isSelected
           ? 'bg-indigo-500/10 light:bg-indigo-50'
           : 'bg-white/[0.02] light:bg-slate-100/70 hover:bg-white/[0.05] light:hover:bg-slate-100'
@@ -196,37 +199,39 @@ const FacultyRow: React.FC<AuditTreeRowProps> = ({
         aria-hidden="true"
         className={`absolute left-0 top-0 bottom-0 w-[3px] ${SUBJECT_AREA_RULE[group.area]}`}
       />
-      <button
-        onClick={(e) => onToggleSelect(node.id, !isSelected, e.shiftKey)}
-        aria-label={`${isSelected ? 'Deselect' : 'Select'} the whole ${node.label} faculty`}
-        aria-pressed={isSelected}
-        tabIndex={-1}
-        className={`transition-all ${isSelected ? 'opacity-100 scale-110' : 'opacity-60 hover:opacity-100'}`}
-      >
-        {isSelected ? (
-          <CheckSquare className="w-4 h-4 text-indigo-400 light:text-indigo-700" />
-        ) : (
-          <Square className="w-4 h-4 text-slate-400 light:text-slate-700" />
-        )}
-      </button>
-      <button
-        onClick={() => onToggleExpand(node.id)}
-        aria-label={`${isExpanded ? 'Collapse' : 'Expand'} ${node.label}`}
-        tabIndex={-1}
-        className="p-1 text-slate-400 light:text-slate-600"
-      >
-        {isExpanded ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
-      </button>
-      <Icon className={`w-4 h-4 shrink-0 ${SUBJECT_AREA_ICON_TINT[group.area]}`} />
-      <span
-        className="t-section text-white light:text-slate-900 truncate"
-        title={SUBJECT_AREA_FULL_NAME[group.area]}
-      >
-        {node.label}
-      </span>
-      <span className="t-label text-slate-300 light:text-slate-700 whitespace-nowrap">
-        {courseCount} course{courseCount === 1 ? '' : 's'}
-      </span>
+      <div className="flex items-center gap-3 min-w-0 mr-4">
+        <button
+          onClick={(e) => onToggleSelect(node.id, !isSelected, e.shiftKey)}
+          aria-label={`${isSelected ? 'Deselect' : 'Select'} the whole ${node.label} faculty`}
+          aria-pressed={isSelected}
+          tabIndex={-1}
+          className={`transition-all ${isSelected ? 'opacity-100 scale-110' : 'opacity-60 hover:opacity-100'}`}
+        >
+          {isSelected ? (
+            <CheckSquare className="w-4 h-4 text-indigo-400 light:text-indigo-700" />
+          ) : (
+            <Square className="w-4 h-4 text-slate-400 light:text-slate-700" />
+          )}
+        </button>
+        <button
+          onClick={() => onToggleExpand(node.id)}
+          aria-label={`${isExpanded ? 'Collapse' : 'Expand'} ${node.label}`}
+          tabIndex={-1}
+          className="p-1 text-slate-400 light:text-slate-600"
+        >
+          {isExpanded ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+        </button>
+        <Icon className={`w-4 h-4 shrink-0 ${SUBJECT_AREA_ICON_TINT[group.area]}`} />
+        <span
+          className="t-section text-white light:text-slate-900 truncate"
+          title={SUBJECT_AREA_FULL_NAME[group.area]}
+        >
+          {node.label}
+        </span>
+        <span className="t-label text-slate-300 light:text-slate-700 whitespace-nowrap">
+          {courseCount} course{courseCount === 1 ? '' : 's'}
+        </span>
+      </div>
       <div className={GAP_SLOT}>
         <BranchGapSummary stats={node.stats} />
       </div>

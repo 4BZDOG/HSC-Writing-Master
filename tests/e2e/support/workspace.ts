@@ -198,7 +198,7 @@ const DOT_POINTS_TO_TRY = 8;
  * So this takes the first option that is enabled, and when a dot point has none,
  * closes the question list and takes the next dot point.
  */
-const pickOpenableQuestion = async (page: Page): Promise<void> => {
+const pickOpenableQuestion = async (page: Page, minimumQuestions: number): Promise<void> => {
   const questionTrigger = pickerNamed(page, 'Select question…');
 
   for (let index = 0; index < DOT_POINTS_TO_TRY; index++) {
@@ -212,16 +212,16 @@ const pickOpenableQuestion = async (page: Page): Promise<void> => {
 
     if (await openPicker(page, questionTrigger)) {
       const selectable = page.getByRole('option', { disabled: false });
-      if (await selectable.count()) {
+      if ((await selectable.count()) >= minimumQuestions) {
         await selectable.first().click({ timeout: 30_000 });
         return;
       }
     }
-    // Nothing here this account can open: close the list before the next dot point.
+    // Too few unlocked questions: close the list before the next dot point.
     await page.keyboard.press('Escape').catch(() => {});
   }
   throw new Error(
-    `none of the first ${DOT_POINTS_TO_TRY} dot points in the picker has a question this account can open`
+    `none of the first ${DOT_POINTS_TO_TRY} dot points in the picker has ${minimumQuestions} openable question(s)`
   );
 };
 
@@ -255,7 +255,7 @@ const dotPointPicker = async (page: Page): Promise<Locator> => {
  * first option at each level that is open to it. Deliberately data-agnostic: the
  * bundled curriculum can change without this needing to know any ids.
  */
-export const openFirstQuestion = async (page: Page): Promise<void> => {
+export const openFirstQuestion = async (page: Page, minimumQuestions = 1): Promise<void> => {
   for (const placeholder of ['Select course…', 'Select topic…', 'Select sub-topic…']) {
     const trigger = pickerNamed(page, placeholder);
     if (!(await trigger.count())) continue; // already chosen for us
@@ -265,7 +265,7 @@ export const openFirstQuestion = async (page: Page): Promise<void> => {
     }
     await page.getByRole('option').first().click({ timeout: 30_000 });
   }
-  await pickOpenableQuestion(page);
+  await pickOpenableQuestion(page, minimumQuestions);
   await expect(page.getByRole('heading', { name: /Writing Prompt/i })).toBeVisible({
     timeout: 20_000,
   });

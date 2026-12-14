@@ -27,6 +27,8 @@ const cards = (page: Page) =>
   });
 
 test.describe('Focus Mode arrangement', () => {
+  // Allow the same sign-in and import time as the other Focus Mode cases below.
+  test.describe.configure({ timeout: 120_000 });
   test.skip(({ isMobile }) => !!isMobile, 'a phone has one column and no layout choice');
 
   for (const size of [
