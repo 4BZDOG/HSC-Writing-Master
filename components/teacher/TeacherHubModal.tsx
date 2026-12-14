@@ -14,16 +14,20 @@ import {
   type ClassAttempt,
   type ClassRecord,
 } from '../../utils/classRecords';
+import { moderate } from '../../utils/moderation';
 import { mergeWorkPack, parseWorkPack } from '../../utils/workPack';
 import {
   deleteClass,
   listClassAttempts,
   listClasses,
+  putClassAttempts,
   saveClass,
   saveClassWithAttempts,
   subscribeClassRecords,
 } from '../../services/classRecordStore';
 import ConfirmationModal from '../ConfirmationModal';
+import ModerateAnswer from './ModerateAnswer';
+import ModerationPanel from './ModerationPanel';
 import OverviewPanel from './OverviewPanel';
 import StudentsPanel from './StudentsPanel';
 import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY } from './hubUi';
@@ -46,10 +50,11 @@ export interface TeacherHubModalProps {
   showToast: (message: string, type: ToastType) => void;
 }
 
-type Tab = 'overview' | 'students';
+type Tab = 'overview' | 'students' | 'moderation';
 const TABS: { id: Tab; label: string }[] = [
   { id: 'overview', label: 'Overview' },
   { id: 'students', label: 'Students' },
+  { id: 'moderation', label: 'Moderation' },
 ];
 
 /** The teacher's records are keyed to their account, or to their local name offline. */
@@ -251,6 +256,20 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
       });
     },
     [record, showToast]
+  );
+
+  const saveModeration = useCallback(
+    async (attempt: ClassAttempt, mark: number | null, note: string) => {
+      const next = moderate(attempt, mark, note, user.displayName || user.username);
+      setAttempts((rows) => rows.map((a) => (a.id === next.id ? next : a)));
+      try {
+        await putClassAttempts([next]);
+        showToast(mark === null ? 'Back to the AI’s mark.' : 'Your mark is saved.', 'success');
+      } catch {
+        showToast('Could not save your mark on this device.', 'error');
+      }
+    },
+    [user.displayName, user.username, showToast]
   );
 
   const confirmRemoveStudent = useCallback(async () => {
@@ -508,6 +527,22 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
                     onSelect={setStudentId}
                     onAddStudent={(name) => void addStudent(name)}
                     onRemoveStudent={setRemoveStudent}
+                    renderAttemptExtras={(a) => (
+                      <ModerateAnswer
+                        attempt={a}
+                        places={places}
+                        onSave={(mark, note) => void saveModeration(a, mark, note)}
+                      />
+                    )}
+                  />
+                )}
+                {tab === 'moderation' && (
+                  <ModerationPanel
+                    attempts={attempts}
+                    students={record.students}
+                    places={places}
+                    onModerate={(a, mark, note) => void saveModeration(a, mark, note)}
+                    onOpenStudent={openStudent}
                   />
                 )}
               </>

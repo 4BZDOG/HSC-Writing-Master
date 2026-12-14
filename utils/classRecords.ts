@@ -60,7 +60,25 @@ export interface ClassAttempt extends JournalAttempt {
   classId: string;
   studentId: string;
   snapshot?: QuestionSnapshot;
+  /** The teacher's own mark, when they have moderated the AI's. */
+  moderation?: Moderation;
 }
+
+/**
+ * A teacher's mark for an answer, kept beside the AI's rather than over it, so
+ * the class can see how far the two agree.
+ */
+export interface Moderation {
+  mark: number;
+  note?: string;
+  /** Who moderated, as the teacher's display name. */
+  by: string;
+  at: string;
+}
+
+/** The mark that counts: the teacher's when they have moderated, else the AI's. */
+export const markOf = (a: JournalAttempt & { moderation?: Moderation }): number =>
+  a.moderation ? a.moderation.mark : a.result.overallMark;
 
 // ----------------------------------------------------------------------------
 // Where each question sits
@@ -131,9 +149,9 @@ export const classCourses = (
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
-/** Marks awarded as a share of the question's total, 0–1. */
-export const shareOfAttempt = (a: JournalAttempt): number =>
-  a.totalMarks > 0 ? Math.max(0, Math.min(1, a.result.overallMark / a.totalMarks)) : 0;
+/** Marks awarded as a share of the question's total, 0–1, the teacher's mark winning. */
+export const shareOfAttempt = (a: JournalAttempt & { moderation?: Moderation }): number =>
+  a.totalMarks > 0 ? Math.max(0, Math.min(1, markOf(a) / a.totalMarks)) : 0;
 
 const average = (values: number[]): number | null =>
   values.length ? values.reduce((sum, v) => sum + v, 0) / values.length : null;
