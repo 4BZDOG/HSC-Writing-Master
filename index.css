@@ -2637,3 +2637,22 @@ a:focus-visible,
 :root[data-theme='light'] .edge-ink {
   border-color: rgb(var(--band-ink-deep-rgb, 71 85 105) / 0.85);
 }
+
+/* Keep the review reachable in landscape and with an on-screen keyboard.
+   The answer, toolbar and footer can scroll together at very short heights. */
+@media (max-height: 560px) {
+  .review-window {
+    overflow-y: auto;
+  }
+  .review-window > .flex-1 {
+    flex: 1 0 10rem;
+  }
+  .review-window .review-banner,
+  .review-window .review-tools,
+  .review-window .review-footer {
+    padding-block: 0.375rem;
+  }
+  .review-window .review-banner p {
+    display: none;
+  }
+}

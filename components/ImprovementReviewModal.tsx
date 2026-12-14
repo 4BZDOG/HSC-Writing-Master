@@ -19,6 +19,7 @@ import {
   cardHeaderWash,
 } from '../utils/cardChrome';
 import { levelFrameVars, reportLevels } from '../utils/reportLevels';
+import RevisionBuilder from './feedback/RevisionBuilder';
 import LevelKey from './feedback/LevelKey';
 import {
   Copy,
@@ -45,6 +46,7 @@ import {
   PRIMARY_ACTION,
 } from './feedback/feedbackChrome';
 import {
+  revisionRuns,
   diffWords,
   groupEdits,
   segmentsForSide,
@@ -98,12 +100,13 @@ interface ImprovementReviewModalProps {
   keyChanges?: string[];
 }
 
-type ViewMode = 'marked' | 'clean' | 'split';
+type ViewMode = 'marked' | 'clean' | 'split' | 'build';
 
 const VIEWS: { id: ViewMode; label: string }[] = [
   { id: 'marked', label: 'Edits marked' },
   { id: 'clean', label: 'Clean copy' },
   { id: 'split', label: 'Side by side' },
+  { id: 'build', label: 'My version' },
 ];
 
 /** How long each edit stays on the page during the replay, its animation included. */
@@ -144,11 +147,11 @@ const RING_CLASS =
  * size, so A−/A+ re-rules the sheet. The text inside must be 1.8 leading to meet them.
  */
 const RULED_SHEET =
-  'editor-ruling relative isolate overflow-hidden rounded-xl border border-slate-500 dark:border-white/40 bg-[rgb(var(--color-bg-surface-inset))] px-5 sm:px-7 pt-8 pb-8';
+  'editor-ruling relative isolate overflow-hidden rounded-xl border border-slate-300 dark:border-white/15 bg-[rgb(var(--color-bg-surface-inset))] px-5 sm:px-7 pt-8 pb-8';
 
 /** A syllabus term the revision has not reached yet, in the replay. */
 const UNLIT_TERM_CLASS =
-  'inline-block px-2 py-0.5 rounded-lg text-xs font-semibold border border-dashed border-slate-500 dark:border-white/40 text-slate-600 dark:text-slate-400 transition-colors duration-500 motion-reduce:transition-none';
+  'inline-block px-2 py-0.5 rounded-lg text-xs font-semibold border border-dashed border-slate-300 dark:border-white/15 text-slate-600 dark:text-slate-400 transition-colors duration-500 motion-reduce:transition-none';
 
 /**
  * Splits a run into its words and the whitespace that follows them, so the
@@ -427,6 +430,8 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
   keyChanges,
 }) => {
   const [isCopied, setIsCopied] = useState(false);
+  const [excluded, setExcluded] = useState<Set<number>>(new Set());
+  const [copyFailed, setCopyFailed] = useState(false);
   const [view, setView] = useState<ViewMode>('marked');
   const [fontSize, setFontSize] = useState(17);
   const [cursor, setCursor] = useState(0);
@@ -597,12 +602,15 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
   useEffect(() => {
     // A fresh comparison starts at the first edit, not wherever the last one
     // left the cursor, and not part-way through a replay of the last one.
+    setView('marked');
+    setExcluded(new Set());
+    setIsCopied(false);
+    setCopyFailed(false);
     setCursor(0);
     setPreview(null);
     setReplayStep(null);
     setIsPlaying(false);
-    markRefs.current.clear();
-  }, [originalText, revisedText, isOpen]);
+  }, [originalText, revisedText, isOpen, originalPrompt.id]);
 
   /**
    * Put the reader on an edit, in the page and in the margin. Moving the
@@ -610,6 +618,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
    * environment without `scrollIntoView` cannot turn a click into a thrown
    * error, and so the reduced-motion setting is honoured.
    */
+  const pendingJump = useRef<number | null>(null);
   const goTo = useCallback(
     (index: number) => {
       if (edits.length === 0) return;
@@ -623,12 +632,25 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
         mark.scrollIntoView({ block: 'center', behavior });
       }
       const item = railRefs.current.get(next);
-      if (typeof item?.scrollIntoView === 'function') {
+      // Below lg both rails share the answer's scroll container. Scrolling
+      // the rail there would immediately carry the highlighted words away.
+      if (
+        window.matchMedia?.('(min-width: 1024px)').matches &&
+        view !== 'split' &&
+        typeof item?.scrollIntoView === 'function'
+      ) {
         item.scrollIntoView({ block: 'nearest', behavior });
       }
     },
     [edits, view, revisedAnchors]
   );
+
+  useEffect(() => {
+    if (view === 'marked' && pendingJump.current !== null) {
+      goTo(pendingJump.current);
+      pendingJump.current = null;
+    }
+  }, [view, goTo]);
 
   const registerMark = useCallback((index: number, el: HTMLElement | null) => {
     if (el) markRefs.current.set(index, el);
@@ -686,6 +708,9 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
 
   const chooseView = (next: ViewMode) => {
     setView(next);
+    setPreview(null);
+    setCopyFailed(false);
+    setIsCopied(false);
     // Leaving the marked view ends the replay, so a timer does not step a page
     // nobody is looking at.
     setReplayStep(null);
@@ -714,14 +739,18 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
 
   if (!isOpen) return null;
 
+  const building = comparing && view === 'build';
+  const runsForDraft = building ? revisionRuns(segments, edits, excluded) : [];
+  const outputText = building ? runsForDraft.join('').trim() : revisedText;
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText(revisedText);
+      await navigator.clipboard.writeText(outputText);
     } catch {
-      // The browser refused the clipboard, so nothing was copied and nothing
-      // should say "Copied". The text is on the page to select by hand.
+      setIsCopied(false);
+      setCopyFailed(true);
       return;
     }
+    setCopyFailed(false);
     setIsCopied(true);
     window.clearTimeout(copiedTimer.current);
     copiedTimer.current = window.setTimeout(() => setIsCopied(false), 2000);
@@ -737,7 +766,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
   // to land after it. Written as a second frame rather than a timeout, so the
   // order does not depend on how long the restore takes.
   const handleApply = () => {
-    onApply(revisedText);
+    onApply(outputText);
     onClose();
     window.requestAnimationFrame(() => {
       window.requestAnimationFrame(() => {
@@ -811,13 +840,13 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
   // with its ink (`band-solid`), which holds AA on all six hues where white did
   // not.
   const secondaryButton =
-    't-label flex-1 sm:flex-none min-h-11 sm:min-h-0 py-2.5 px-5 rounded-xl text-slate-700 dark:text-slate-200 bg-white dark:bg-white/5 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 border border-slate-500 dark:border-white/40 transition-colors touch-manipulation flex items-center justify-center gap-2 whitespace-nowrap';
+    'disabled:opacity-50 disabled:cursor-not-allowed t-label flex-1 sm:flex-none min-h-11 sm:min-h-0 py-2.5 px-5 rounded-xl text-slate-700 dark:text-slate-200 bg-white dark:bg-white/5 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 border border-slate-300 dark:border-white/15 transition-colors touch-manipulation flex items-center justify-center gap-2 whitespace-nowrap';
   // The way forward: the Improved band's flat ground with its dark ink, the same primary as the
   // marking feedback's footer (`PRIMARY_ACTION` on `NEXT_GROUND`), so the two modals' primary
   // buttons match. The band is the frame's `--next-rgb`.
-  const primaryButton = `${PRIMARY_ACTION} ${NEXT_GROUND} flex-1 sm:flex-none`;
+  const primaryButton = `disabled:opacity-50 disabled:cursor-not-allowed ${PRIMARY_ACTION} ${NEXT_GROUND} flex-1 sm:flex-none`;
   const toolGroup =
-    'flex items-center gap-0.5 p-0.5 rounded-xl border border-slate-500 dark:border-white/40 bg-white dark:bg-black/20';
+    'flex items-center gap-0.5 p-0.5 rounded-xl border border-slate-300 dark:border-white/15 bg-white dark:bg-black/20';
   const toolButton =
     'inline-flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 p-1.5 rounded-lg text-slate-600 dark:text-slate-400 can-hover:hover:text-slate-800 dark:can-hover:hover:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation disabled:opacity-40';
   // The replay's start is a labelled control, not an icon: it is the one thing
@@ -825,7 +854,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
   // One 1px border, as a secondary button: the group's own border is not drawn round it, so
   // the control no longer shows a doubled outline. Its height is the view tabs' (`sm:h-9`).
   const replayStartButton =
-    't-label inline-flex items-center justify-center gap-2 flex-1 sm:flex-none min-h-11 sm:min-h-0 sm:h-9 px-3 py-1.5 rounded-lg border border-slate-500 dark:border-white/40 bg-white dark:bg-white/5 text-slate-800 dark:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation whitespace-normal text-left sm:whitespace-nowrap';
+    't-label inline-flex items-center justify-center gap-2 flex-1 sm:flex-none min-h-11 sm:min-h-0 sm:h-9 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-white/5 text-slate-800 dark:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation whitespace-normal text-left sm:whitespace-nowrap';
 
   // ---- Layout -------------------------------------------------------------
   // Wide screens: the page in its own column, the margins either side of it. The
@@ -854,7 +883,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
     ? ''
     : split
       ? 'md:grid md:grid-cols-2'
-      : 'lg:overflow-y-auto lg:min-h-0 custom-scrollbar lg:col-start-2 lg:row-start-1 lg:border-l border-slate-500 dark:border-white/40 xl:contents';
+      : 'lg:overflow-y-auto lg:min-h-0 custom-scrollbar lg:col-start-2 lg:row-start-1 lg:border-l border-slate-300 dark:border-white/15 xl:contents';
   const whyRailClass = split
     ? 'border-t md:border-t-0 md:border-r'
     : `border-t lg:border-t-0 xl:border-t-0 xl:border-r xl:row-start-1 xl:col-start-1 xl:overflow-y-auto xl:min-h-0 custom-scrollbar`;
@@ -864,25 +893,29 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
         hasWhy ? 'xl:col-start-3' : 'xl:col-start-2'
       } xl:overflow-y-auto xl:min-h-0 custom-scrollbar`;
   const railSurface =
-    'bg-surface-inset dark:bg-white/[0.02] border-slate-500 dark:border-white/40 px-5 sm:px-6 py-6 flex flex-col gap-7';
+    'bg-surface-inset dark:bg-white/[0.025] border-slate-300 dark:border-white/15 px-5 sm:px-6 py-6 flex flex-col gap-7';
 
   // The verdict in words, in two lengths. The full title is the heading's name; the short
   // one is what a phone shows, so the hero is one or two lines beside the scores. The gain
   // is usually one mark, but a student already in the top band is lifted to full marks.
-  const fullTitle = unchanged
-    ? 'Your answer, unchanged'
-    : gained === 1
-      ? 'Your answer, one mark higher'
-      : gained > 1
-        ? `Your answer, ${countWord(gained)} marks higher`
-        : 'Your answer, improved';
-  const shortTitle = unchanged
-    ? 'Unchanged'
-    : gained === 1
-      ? 'One mark higher'
-      : gained > 1
-        ? `${upperFirst(countWord(gained))} marks higher`
-        : 'Improved';
+  const fullTitle = building
+    ? 'Build your own version'
+    : unchanged
+      ? 'Your answer, unchanged'
+      : gained === 1
+        ? 'Your answer, one mark higher'
+        : gained > 1
+          ? `Your answer, ${countWord(gained)} marks higher`
+          : 'Your answer, improved';
+  const shortTitle = building
+    ? 'My version'
+    : unchanged
+      ? 'Unchanged'
+      : gained === 1
+        ? 'One mark higher'
+        : gained > 1
+          ? `${upperFirst(countWord(gained))} marks higher`
+          : 'Improved';
 
   return createPortal(
     <div
@@ -897,7 +930,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
         aria-labelledby={titleId}
         aria-describedby={descId}
         style={bandStyle}
-        className={`clip-stable bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame w-full max-w-6xl xl:max-w-[min(94vw,1500px)] border-2 ${bandConfig.border} animate-fade-in-up motion-reduce:animate-none overflow-hidden flex flex-col max-h-[96vh] sm:max-h-[92vh]`}
+        className={`clip-stable bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame w-full max-w-6xl xl:max-w-[min(94vw,1500px)] border-2 ${bandConfig.border} animate-fade-in-up motion-reduce:animate-none overflow-hidden flex flex-col review-window max-h-[96dvh] sm:max-h-[92dvh] ${comparing ? 'h-[96dvh] sm:h-[min(92dvh,860px)]' : ''}`}
         onClick={(e) => e.stopPropagation()}
       >
         {/* The card's header, in the student's You band: the band's ink as the ground,
@@ -905,10 +938,12 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
             key the feedback window carries. The replay's progress is a rule along its
             foot, in the Improved band, and does not sit above the rounded corners. */}
         <header
-          className={`${POST_MARKING_HEADER} max-sm:gap-y-2 shrink-0`}
-          style={{ background: cardHeaderWash(youBand) }}
+          className={`${POST_MARKING_HEADER} max-sm:gap-y-0 max-sm:!py-1 shrink-0 review-banner`}
+          style={{
+            background: `linear-gradient(105deg, rgba(15,23,42,.96) 35%, rgba(15,23,42,.58)), ${cardHeaderWash(youBand)}`,
+          }}
         >
-          <div className="flex items-start gap-3 sm:gap-4 min-w-0 relative z-10 flex-1 sm:flex-none">
+          <div className="flex items-start gap-3 sm:gap-4 min-w-0 relative z-10 flex-1 lg:flex-none">
             <div className={`${CARD_HEADER_ICON} max-sm:hidden`} aria-hidden="true">
               <Sparkles className="w-5 h-5" />
             </div>
@@ -935,7 +970,9 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                 {unchanged
                   ? 'The marker left it as you wrote it.'
                   : hasOriginal
-                    ? 'Where the marker changed your writing.'
+                    ? building
+                      ? 'Choose the changes you want to keep. Your version has no mark yet.'
+                      : 'Compare the suggested answer or choose edits in My version.'
                     : 'The marker’s version of this answer.'}
               </p>
             </div>
@@ -943,21 +980,28 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
 
           {/* Where the student is, where the rewrite gets them, and the top. An unchanged
               rewrite has no level to climb to, so the key is left off. */}
-          {!unchanged && levels && (
+          {!building && !unchanged && levels && (
             <LevelKey
               you={levels.you}
               next={levels.next}
               top={levels.top}
               total={originalPrompt.totalMarks}
               countingMark={shownMark}
-              className="relative z-10 sm:ml-auto sm:mr-3 max-sm:order-last"
+              className="relative z-10 sm:ml-auto sm:mr-3 max-lg:sr-only"
             />
           )}
 
+          {levels && !unchanged && (
+            <span aria-hidden="true" className="lg:hidden text-sm tabular-nums font-bold">
+              {building
+                ? 'Unmarked'
+                : `${levels.you.mark} → ${shownMark ?? targetMark ?? levels.next?.mark ?? levels.top.mark}/${originalPrompt.totalMarks}`}
+            </span>
+          )}
           <button
             onClick={onClose}
             aria-label="Close"
-            className="relative z-10 w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg text-white can-hover:hover:bg-white/15 transition-colors flex items-center justify-center touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 max-sm:ml-auto"
+            className="relative z-10 w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg text-white can-hover:hover:bg-white/15 transition-colors flex items-center justify-center touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ml-auto sm:!ml-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -972,113 +1016,12 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
           </div>
         </header>
 
-        {/* What the process did for this answer, in the student's own terms, and
-            the syllabus terms it brought in. It fades in once, on open. */}
-        {comparing && (
-          <section
-            aria-label="What changed"
-            className="px-5 sm:px-8 pt-4 pb-3 max-sm:pt-3 max-sm:pb-2.5 shrink-0 border-b border-slate-500 dark:border-white/40 bg-surface-elevated dark:bg-white/[0.02] animate-fade-in-up motion-reduce:animate-none"
-          >
-            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-              <div className="min-w-0 md:max-w-xl">
-                <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                  {reassurance}
-                </p>
-                <p className="t-label mt-1 text-slate-600 dark:text-slate-400 tabular-nums">
-                  {wordCountsLine(stats)}
-                </p>
-              </div>
-              <dl className="max-sm:flex max-sm:flex-wrap max-sm:items-baseline max-sm:gap-x-2 max-sm:gap-y-1 sm:grid sm:grid-cols-3 sm:gap-2 md:flex md:flex-wrap md:justify-end shrink-0">
-                {/* The figures are the page's ink, not the diff's colours: emerald and
-                    rose belong to the marks on the text, and each added or cut tile
-                    carries a key swatch in its mark's own colours to say so. Below `sm`
-                    the three tiles are one line of text instead (figure first, then its
-                    label), so the answer keeps the height a phone does not have to spare. */}
-                {[
-                  {
-                    key: 'kept',
-                    label: kept.label,
-                    value: kept.figure,
-                    swatch: '',
-                  },
-                  {
-                    key: 'added',
-                    label: 'words added',
-                    shortLabel: 'added',
-                    value: stats.added === 0 ? '0' : `+${stats.added}`,
-                    swatch:
-                      'bg-emerald-200/80 dark:bg-emerald-500/15 ring-1 ring-inset ring-emerald-600/60 dark:ring-emerald-400/60',
-                  },
-                  {
-                    key: 'cut',
-                    label: 'words cut',
-                    shortLabel: 'cut',
-                    value: stats.removed === 0 ? '0' : `−${stats.removed}`,
-                    swatch:
-                      'bg-rose-200/80 dark:bg-rose-500/10 ring-1 ring-inset ring-rose-600/70 dark:ring-rose-400/70',
-                  },
-                ].map((tile, i) => (
-                  <div
-                    key={tile.key}
-                    className="flex flex-col-reverse gap-0.5 max-sm:flex-row max-sm:items-center max-sm:gap-1.5 max-sm:[&:not(:last-child)]:after:content-['·'] max-sm:[&:not(:last-child)]:after:ml-1.5 max-sm:[&:not(:last-child)]:after:text-slate-500 max-sm:p-0 px-3 py-2 md:px-3.5 md:min-w-[7.5rem] report-tile sm:rounded-xl sm:border sm:border-slate-500 sm:dark:border-white/40 sm:bg-[rgb(var(--color-bg-surface))] sm:dark:bg-white/[0.04] animate-fade-in-up-sm motion-reduce:animate-none"
-                    style={{ animationDelay: `${120 + i * 90}ms`, animationFillMode: 'both' }}
-                  >
-                    {/* The label comes first in the source, as a `dl` requires; the
-                        column is reversed so the figure reads first on screen. */}
-                    <dt className="t-label flex items-center gap-1.5 text-slate-600 dark:text-slate-400 max-sm:whitespace-nowrap">
-                      {!!tile.swatch && (
-                        <span
-                          aria-hidden="true"
-                          className={`inline-block w-2.5 h-2.5 rounded-full shrink-0 ${tile.swatch}`}
-                        />
-                      )}
-                      {/* On a phone the short word stands for the label, and the full label is
-                          what a screen reader is given, so the line is read in full. */}
-                      {tile.shortLabel && (
-                        <span aria-hidden="true" className="sm:hidden">
-                          {tile.shortLabel}
-                        </span>
-                      )}
-                      <span className={tile.shortLabel ? 'max-sm:sr-only' : undefined}>
-                        {tile.label}
-                      </span>
-                    </dt>
-                    <dd className="text-lg md:text-xl max-sm:order-first max-sm:text-xs font-bold tabular-nums leading-tight m-0 text-slate-900 dark:text-white">
-                      {tile.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            {newKeywords.length > 0 && (
-              <section className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
-                <h3 className={FEEDBACK_SECTION_HEADING}>Syllabus terms the revision added</h3>
-                <ul className="flex flex-wrap gap-1.5">
-                  {newKeywords.map((kw) => {
-                    const at = termEdit.get(kw) ?? -1;
-                    const lit = !replaying || replayDone || (at >= 0 && at < (replayStep ?? 0));
-                    return (
-                      <li key={kw}>
-                        {/* Lit, it is the app's term chip exactly, so it reads as the
-                            same chip everywhere. Read here, not aliased at module
-                            init: see scripts/findModuleInitReads.mjs. */}
-                        <span className={lit ? KEYWORD_CHIP_CLASS : UNLIT_TERM_CLASS}>{kw}</span>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            )}
-          </section>
-        )}
-
         {/* The replay's live region is always here, so a change is announced. */}
         <p className="sr-only" aria-live="polite">
           {liveText}
         </p>
 
-        <div className="px-5 sm:px-8 max-sm:py-2 py-2.5 border-b border-slate-500 dark:border-white/40 bg-surface-elevated dark:bg-white/[0.02] flex flex-wrap items-center gap-x-2 sm:gap-x-4 gap-y-2 shrink-0">
+        <div className="review-tools px-5 sm:px-8 max-sm:py-2 max-sm:!px-2 py-2.5 border-b border-slate-300 dark:border-white/15 bg-surface-elevated dark:bg-white/[0.02] flex flex-wrap items-center gap-x-2 sm:gap-x-4 gap-y-2 shrink-0">
           {comparing && (
             <div
               className="flex w-full sm:w-auto sm:h-9 items-center gap-0.5 p-0.5 rounded-xl border border-slate-500 bg-slate-200 dark:border-white/40 dark:bg-black/25"
@@ -1090,14 +1033,21 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                   key={v.id}
                   onClick={() => chooseView(v.id)}
                   aria-pressed={view === v.id}
-                  className={`t-label relative inline-flex flex-1 sm:flex-none items-center justify-center min-h-11 sm:min-h-0 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap touch-manipulation ${
+                  className={`t-label relative inline-flex flex-1 sm:flex-none items-center justify-center min-h-11 sm:min-h-0 px-3 max-sm:px-1 max-sm:!text-[11px] py-1.5 rounded-lg transition-colors sm:whitespace-nowrap touch-manipulation ${
                     view === v.id
                       ? // A neutral raised segment; the band shows as a rule along its foot.
                         "bg-white text-slate-900 ring-1 ring-slate-500 shadow-sm dark:bg-white/[0.12] dark:text-white dark:ring-white/25 after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:rounded-full after:bg-[rgb(var(--next-rgb))] after:content-['']"
                       : 'text-slate-600 dark:text-slate-400 can-hover:hover:text-slate-800 dark:can-hover:hover:text-slate-200 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10'
                   }`}
                 >
-                  {v.label}
+                  <span className="max-sm:sr-only">{v.label}</span>
+                  <span className="sm:hidden" aria-hidden="true">
+                    {
+                      { marked: 'Edits', clean: 'Clean', split: 'Compare', build: 'My version' }[
+                        v.id
+                      ]
+                    }
+                  </span>
                 </button>
               ))}
             </div>
@@ -1209,11 +1159,11 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
             </div>
           )}
 
-          <div className="flex items-center gap-2 ml-auto">
+          <div className="flex items-center gap-2 ml-auto empty:hidden">
             {/* Stepping through the edits. On a 300-word revision the marks
                 are scattered through several screens, and "find the next one"
                 is not a job to leave to the reader. */}
-            {edits.length > 1 && view !== 'clean' && (
+            {edits.length > 1 && !building && !replaying && view !== 'clean' && (
               <div className={toolGroup}>
                 <button
                   onClick={() => goTo(cursor - 1)}
@@ -1266,280 +1216,412 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
             their own; from `xl` the margin splits into the why on the left of the
             page and the where on its right. Below `lg` the margin follows the page
             in one scroll. */}
-        <div className={bodyClass}>
-          <div className={pageColumnClass}>
-            {/* An identical rewrite is a real outcome, not an empty screen: the
+        {building ? (
+          <RevisionBuilder
+            edits={edits}
+            runs={runsForDraft}
+            excluded={excluded}
+            onChange={(next) => {
+              setExcluded(next);
+              setCopyFailed(false);
+              setIsCopied(false);
+            }}
+            fontSize={fontSize}
+          />
+        ) : (
+          <div className={bodyClass}>
+            <div className={pageColumnClass}>
+              {comparing && (
+                <details className="mx-4 sm:mx-8 mt-3 border-b border-slate-300 dark:border-white/15">
+                  <summary className="cursor-pointer text-sm font-semibold py-3 text-slate-700 dark:text-slate-200">
+                    Question &amp; revision details{' '}
+                    <span className="ml-2 font-normal text-slate-600 dark:text-slate-300">
+                      {kept.figure} kept
+                    </span>
+                  </summary>
+                  <p className="leading-relaxed text-slate-800 dark:text-slate-100">
+                    {cleanMarkdown(stripHtmlTags(originalPrompt.question))}
+                  </p>
+                  {comparing && (
+                    <section aria-label="What changed" className="py-3 space-y-3">
+                      <div className="flex flex-col gap-3">
+                        <div className="min-w-0 md:max-w-xl">
+                          <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                            {reassurance}
+                          </p>
+                          <p className="t-label mt-1 text-slate-600 dark:text-slate-400 tabular-nums">
+                            {wordCountsLine(stats)}
+                          </p>
+                        </div>
+                        <dl className="max-sm:flex max-sm:flex-wrap max-sm:items-baseline max-sm:gap-x-2 max-sm:gap-y-1 sm:grid sm:grid-cols-3 sm:gap-2  shrink-0">
+                          {/* The figures are the page's ink, not the diff's colours: emerald and
+                    rose belong to the marks on the text, and each added or cut tile
+                    carries a key swatch in its mark's own colours to say so. Below `sm`
+                    the three tiles are one line of text instead (figure first, then its
+                    label), so the answer keeps the height a phone does not have to spare. */}
+                          {[
+                            {
+                              key: 'kept',
+                              label: kept.label,
+                              value: kept.figure,
+                              swatch: '',
+                            },
+                            {
+                              key: 'added',
+                              label: 'words added',
+                              shortLabel: 'added',
+                              value: stats.added === 0 ? '0' : `+${stats.added}`,
+                              swatch:
+                                'bg-emerald-200/80 dark:bg-emerald-500/15 ring-1 ring-inset ring-emerald-600/60 dark:ring-emerald-400/60',
+                            },
+                            {
+                              key: 'cut',
+                              label: 'words cut',
+                              shortLabel: 'cut',
+                              value: stats.removed === 0 ? '0' : `−${stats.removed}`,
+                              swatch:
+                                'bg-rose-200/80 dark:bg-rose-500/10 ring-1 ring-inset ring-rose-600/70 dark:ring-rose-400/70',
+                            },
+                          ].map((tile, i) => (
+                            <div
+                              key={tile.key}
+                              className="flex flex-col-reverse gap-0.5 max-sm:flex-row max-sm:items-center max-sm:gap-1.5 max-sm:[&:not(:last-child)]:after:content-['·'] max-sm:[&:not(:last-child)]:after:ml-1.5 max-sm:[&:not(:last-child)]:after:text-slate-500 max-sm:p-0 px-3 py-2 md:px-3.5  report-tile sm:rounded-xl sm:border sm:border-slate-500 sm:dark:border-white/15 sm:bg-[rgb(var(--color-bg-surface))] sm:dark:bg-white/[0.04] animate-fade-in-up-sm motion-reduce:animate-none"
+                              style={{
+                                animationDelay: `${120 + i * 90}ms`,
+                                animationFillMode: 'both',
+                              }}
+                            >
+                              {/* The label comes first in the source, as a `dl` requires; the
+                        column is reversed so the figure reads first on screen. */}
+                              <dt className="t-label flex items-center gap-1.5 text-slate-600 dark:text-slate-400 max-sm:whitespace-nowrap">
+                                {!!tile.swatch && (
+                                  <span
+                                    aria-hidden="true"
+                                    className={`inline-block w-2.5 h-2.5 rounded-full shrink-0 ${tile.swatch}`}
+                                  />
+                                )}
+                                {/* On a phone the short word stands for the label, and the full label is
+                          what a screen reader is given, so the line is read in full. */}
+                                {tile.shortLabel && (
+                                  <span aria-hidden="true" className="sm:hidden">
+                                    {tile.shortLabel}
+                                  </span>
+                                )}
+                                <span className={tile.shortLabel ? 'max-sm:sr-only' : undefined}>
+                                  {tile.label}
+                                </span>
+                              </dt>
+                              <dd className="text-lg md:text-xl max-sm:order-first max-sm:text-xs font-bold tabular-nums leading-tight m-0 text-slate-900 dark:text-white">
+                                {tile.value}
+                              </dd>
+                            </div>
+                          ))}
+                        </dl>
+                      </div>
+
+                      {newKeywords.length > 0 && (
+                        <section className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+                          <h3 className={FEEDBACK_SECTION_HEADING}>
+                            Syllabus terms the revision added
+                          </h3>
+                          <ul className="flex flex-wrap gap-1.5">
+                            {newKeywords.map((kw) => {
+                              const at = termEdit.get(kw) ?? -1;
+                              const lit =
+                                !replaying || replayDone || (at >= 0 && at < (replayStep ?? 0));
+                              return (
+                                <li key={kw}>
+                                  {/* Lit, it is the app's term chip exactly, so it reads as the
+                            same chip everywhere. Read here, not aliased at module
+                            init: see scripts/findModuleInitReads.mjs. */}
+                                  <span className={lit ? KEYWORD_CHIP_CLASS : UNLIT_TERM_CLASS}>
+                                    {kw}
+                                  </span>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </section>
+                      )}
+                    </section>
+                  )}
+                </details>
+              )}
+              {/* An identical rewrite is a real outcome, not an empty screen: the
                 marker had nothing to add, and saying so plainly is worth more
                 than a page of unmarked text to compare by eye. */}
-            {unchanged && (
-              <div className="mx-5 sm:mx-8 mt-6 p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-200 dark:border-emerald-500/25 flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5 text-emerald-600 dark:text-emerald-400" />
-                <div>
-                  <p className="text-sm text-emerald-800 dark:text-emerald-300">
-                    No changes. This is already your answer
-                  </p>
-                  {/* The way to get a different rewrite is to write more: this
+              {unchanged && (
+                <div className="mx-5 sm:mx-8 mt-6 p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-200 dark:border-emerald-500/25 flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5 text-emerald-600 dark:text-emerald-400" />
+                  <div>
+                    <p className="text-sm text-emerald-800 dark:text-emerald-300">
+                      No changes. This is already your answer
+                    </p>
+                    {/* The way to get a different rewrite is to write more: this
                       modal has no control that asks for another one. */}
-                  <p className="text-xs text-emerald-800 dark:text-emerald-300 mt-0.5 leading-relaxed">
-                    The marker did not change anything, so there is nothing here to copy across. Add
-                    more of your own reasoning, then mark it again.
-                  </p>
+                    <p className="text-xs text-emerald-800 dark:text-emerald-300 mt-0.5 leading-relaxed">
+                      The marker did not change anything, so there is nothing here to copy across.
+                      Add more of your own reasoning, then mark it again.
+                    </p>
+                  </div>
                 </div>
-              </div>
-            )}
+              )}
 
-            {comparing && split ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-500 dark:divide-white/40">
-                {(
-                  [
-                    ['Your original', stats.originalWords, originalSide, false],
-                    ['Improved', stats.revisedWords, revisedSide, true],
-                  ] as const
-                ).map(([label, words, runs, isRevised]) => (
-                  <div key={label}>
-                    <div className="sticky top-0 px-5 sm:px-6 py-2.5 bg-surface-elevated/95 dark:bg-[rgb(var(--color-bg-surface))]/95 backdrop-blur-sm border-b border-slate-500 dark:border-white/40 flex items-center gap-2 z-10">
-                      {isRevised && (
-                        <span
-                          className="w-2 h-2 rounded-full bg-[rgb(var(--next-rgb))]"
-                          aria-hidden="true"
-                        />
-                      )}
-                      <h3 className={FEEDBACK_SECTION_HEADING}>{label}</h3>
-                      <span className="ml-auto t-label text-slate-600 dark:text-slate-400 tabular-nums">
-                        {words} words
-                      </span>
-                    </div>
-                    <div className="px-4 sm:px-5 py-5">
-                      <div className={RULED_SHEET} style={ruledSheetVars}>
-                        {/* The revised column owns the jump targets: it is the
+              {comparing && split ? (
+                <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-300 dark:divide-white/15">
+                  {(
+                    [
+                      ['Your original', stats.originalWords, originalSide, false],
+                      ['Improved', stats.revisedWords, revisedSide, true],
+                    ] as const
+                  ).map(([label, words, runs, isRevised]) => (
+                    <div key={label}>
+                      <div className="sticky top-0 px-5 sm:px-6 py-2.5 bg-surface-elevated/95 dark:bg-[rgb(var(--color-bg-surface))]/95 backdrop-blur-sm border-b border-slate-300 dark:border-white/15 flex items-center gap-2 z-10">
+                        {isRevised && (
+                          <span
+                            className="w-2 h-2 rounded-full bg-[rgb(var(--next-rgb))]"
+                            aria-hidden="true"
+                          />
+                        )}
+                        <h3 className={FEEDBACK_SECTION_HEADING}>{label}</h3>
+                        <span className="ml-auto t-label text-slate-600 dark:text-slate-400 tabular-nums">
+                          {words} words
+                        </span>
+                      </div>
+                      <div className="px-4 sm:px-5 py-5">
+                        <div className={RULED_SHEET} style={ruledSheetVars}>
+                          {/* The revised column owns the jump targets: it is the
                             side a student is being asked to write. */}
-                        <DiffText
-                          segments={runs}
-                          side={isRevised ? 'revised' : 'original'}
-                          fontSize={fontSize}
-                          activeRange={isRevised ? (revisedRanges[focusEdit] ?? null) : null}
-                          registerMark={isRevised ? registerMark : undefined}
-                          onPreview={isRevised ? setPreview : undefined}
-                          keywords={originalPrompt.keywords}
-                          verb={originalPrompt.verb}
-                        />
+                          <DiffText
+                            segments={runs}
+                            side={isRevised ? 'revised' : 'original'}
+                            fontSize={fontSize}
+                            activeRange={isRevised ? (revisedRanges[focusEdit] ?? null) : null}
+                            registerMark={isRevised ? registerMark : undefined}
+                            onPreview={isRevised ? setPreview : undefined}
+                            keywords={originalPrompt.keywords}
+                            verb={originalPrompt.verb}
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              /* One reading column, bounded to a line people read at (about 70
+                  ))}
+                </div>
+              ) : (
+                /* One reading column, bounded to a line people read at (about 70
                  characters at the default size) rather than to the modal. The
                  bound wraps the legend and the prose together, so the two
                  narrow as one. */
-              <div className="px-5 sm:px-10 py-7 max-sm:py-4 max-w-3xl mx-auto">
-                {comparing && view === 'marked' && (
-                  <p className="t-label mb-5 max-sm:mb-3 text-slate-600 dark:text-slate-400 flex flex-wrap items-center gap-x-3 gap-y-1">
-                    <span className={OP_CLASS.insert}>added</span>
-                    <span className={OP_CLASS.delete}>cut</span>
-                    <span>Unmarked text is your own writing</span>
-                  </p>
-                )}
-                {/* The response on a ruled sheet, the way the writing area holds it:
-                    the student's words sit on the same lines as the editor's. */}
-                <div className={RULED_SHEET} style={ruledSheetVars}>
-                  {comparing && view === 'marked' ? (
-                    <DiffText
-                      segments={segments}
-                      fontSize={fontSize}
-                      activeRange={activeRange}
-                      editNumbers={editNumbers}
-                      editOf={segmentEdit}
-                      replayStep={shownStep}
-                      registerMark={registerMark}
-                      onSelectEdit={goTo}
-                      onPreview={setPreview}
-                      keywords={originalPrompt.keywords}
-                      verb={originalPrompt.verb}
-                    />
-                  ) : (
-                    <p
-                      className="font-serif leading-[1.8] whitespace-pre-wrap text-slate-800 dark:text-slate-200"
-                      style={{ fontSize: `${fontSize}px` }}
-                    >
-                      {renderFormattedText(
-                        revisedText,
-                        originalPrompt.keywords,
-                        originalPrompt.verb
-                      )}
+                <div className="px-4 sm:px-8 py-5 max-sm:py-3 max-w-3xl mx-auto">
+                  {comparing && view === 'marked' && (
+                    <p className="t-label mb-5 max-sm:mb-3 text-slate-600 dark:text-slate-400 flex flex-wrap items-center gap-x-3 gap-y-1">
+                      <span className={OP_CLASS.insert}>added</span>
+                      <span className={OP_CLASS.delete}>cut</span>
+                      <span>Unmarked text is your own writing</span>
                     </p>
                   )}
+                  {/* The response on a ruled sheet, the way the writing area holds it:
+                    the student's words sit on the same lines as the editor's. */}
+                  <div className={RULED_SHEET} style={ruledSheetVars}>
+                    {comparing && view === 'marked' ? (
+                      <DiffText
+                        segments={segments}
+                        fontSize={fontSize}
+                        activeRange={activeRange}
+                        editNumbers={editNumbers}
+                        editOf={segmentEdit}
+                        replayStep={shownStep}
+                        registerMark={registerMark}
+                        onSelectEdit={goTo}
+                        onPreview={setPreview}
+                        keywords={originalPrompt.keywords}
+                        verb={originalPrompt.verb}
+                      />
+                    ) : (
+                      <p
+                        className="font-serif leading-[1.8] whitespace-pre-wrap text-slate-800 dark:text-slate-200"
+                        style={{ fontSize: `${fontSize}px` }}
+                      >
+                        {renderFormattedText(
+                          revisedText,
+                          originalPrompt.keywords,
+                          originalPrompt.verb
+                        )}
+                      </p>
+                    )}
+                  </div>
                 </div>
+              )}
+            </div>
+
+            {/* The margin: why first — the marker's own advice, and what the rewrite
+              says it changed — then where, edit by edit. Each is its own landmark. */}
+            {comparing && (
+              <div className={marginColumnClass}>
+                {hasWhy && (
+                  <aside
+                    aria-label="What changed and why"
+                    className={`${railSurface} ${whyRailClass}`}
+                  >
+                    {asked.length > 0 && (
+                      <section>
+                        <RailHeading>What the marker asked for</RailHeading>
+                        <ul className="space-y-2.5">
+                          {asked.map((item, i) => (
+                            <li
+                              key={i}
+                              className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300"
+                            >
+                              <ArrowUpRight
+                                className={`w-3.5 h-3.5 mt-[3px] shrink-0 ${nextConfig.text} next-ink`}
+                                aria-hidden="true"
+                              />
+                              <span>
+                                {renderFormattedText(
+                                  item,
+                                  originalPrompt.keywords,
+                                  originalPrompt.verb
+                                )}
+                              </span>
+                            </li>
+                          ))}
+                        </ul>
+                      </section>
+                    )}
+
+                    {/* What the marker says it changed, and why. Set beside the edits,
+                      not on them: a reason is not tied to one edit, and a link drawn
+                      from it to a single edit would be a guess. */}
+                    {changeReasons.length > 0 && (
+                      <section>
+                        <RailHeading>What changed and why</RailHeading>
+                        <ul className="space-y-2.5">
+                          {changeReasons.map((item, i) => (
+                            <li
+                              key={i}
+                              className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300"
+                            >
+                              <span
+                                className="mt-[7px] w-1.5 h-1.5 shrink-0 rounded-full bg-[rgb(var(--next-rgb))]"
+                                aria-hidden="true"
+                              />
+                              <span>
+                                {renderFormattedText(
+                                  item,
+                                  originalPrompt.keywords,
+                                  originalPrompt.verb
+                                )}
+                              </span>
+                            </li>
+                          ))}
+                        </ul>
+                      </section>
+                    )}
+                  </aside>
+                )}
+
+                <aside aria-label="The edits" className={`${railSurface} ${whereRailClass}`}>
+                  <section>
+                    <RailHeading
+                      aside={
+                        <span className="t-label text-slate-600 dark:text-slate-400 tabular-nums">
+                          {edits.length}
+                        </span>
+                      }
+                    >
+                      The edits
+                    </RailHeading>
+                    <ol className="flex flex-col gap-1">
+                      {edits.map((edit, i) => {
+                        const active = i === focusEdit && view !== 'clean';
+                        const reached = replaying && replayStep !== null && i < replayStep;
+                        return (
+                          <li
+                            key={edit.start}
+                            ref={(el) => {
+                              if (el) railRefs.current.set(i, el);
+                              else railRefs.current.delete(i);
+                            }}
+                          >
+                            <button
+                              type="button"
+                              onClick={() => {
+                                if (view === 'clean') {
+                                  pendingJump.current = i;
+                                  chooseView('marked');
+                                } else goTo(i);
+                              }}
+                              onMouseEnter={() => setPreview(i)}
+                              onMouseLeave={() => setPreview(null)}
+                              onFocus={() => setPreview(i)}
+                              onBlur={() => setPreview(null)}
+                              aria-current={i === cursor && view !== 'clean' ? 'true' : undefined}
+                              // The focused edit is the band's own edge at full strength
+                              // (`band-edge-strong`), so the rail says which edit the
+                              // page is on in the colour the page uses for it.
+                              className={`w-full text-left flex gap-3 p-2.5 rounded-xl border touch-manipulation transition-colors duration-200 ${
+                                active
+                                  ? 'bg-white dark:bg-white/[0.06] next-edge-strong next-edge-ink shadow-sm'
+                                  : 'border-transparent can-hover:hover:bg-white/70 dark:can-hover:hover:bg-white/[0.04]'
+                              }`}
+                            >
+                              <span
+                                className={`mt-0.5 shrink-0 inline-flex items-center justify-center min-w-[1.5rem] h-6 px-1 rounded-full text-[11px] font-bold tabular-nums transition-colors duration-200 ${
+                                  active
+                                    ? 'next-solid'
+                                    : reached
+                                      ? 'text-slate-800 dark:text-slate-100'
+                                      : 'bg-slate-200 text-slate-600 ring-1 ring-inset ring-slate-500 dark:bg-white/10 dark:text-slate-300 dark:ring-white/50'
+                                }`}
+                                // An edit the replay has passed takes a tint of the band,
+                                // set from the frame's own variable rather than a class.
+                                style={
+                                  reached && !active
+                                    ? { backgroundColor: 'rgb(var(--next-rgb) / 0.18)' }
+                                    : undefined
+                                }
+                              >
+                                {i + 1}
+                              </span>
+                              <span className="min-w-0 font-serif text-[14px] leading-relaxed text-slate-700 dark:text-slate-300 line-clamp-4">
+                                {edit.removed && (
+                                  <span className={OP_CLASS.delete}>
+                                    {renderHighlightedText(
+                                      edit.removed,
+                                      originalPrompt.keywords,
+                                      originalPrompt.verb,
+                                      true
+                                    )}
+                                  </span>
+                                )}
+                                {edit.removed && edit.added && (
+                                  // Decorative: the cut and the added words are both read out.
+                                  <span className="font-sans text-slate-400" aria-hidden="true">
+                                    {' → '}
+                                  </span>
+                                )}
+                                {edit.added && (
+                                  <span className={OP_CLASS.insert}>
+                                    {renderHighlightedText(
+                                      edit.added,
+                                      originalPrompt.keywords,
+                                      originalPrompt.verb,
+                                      true
+                                    )}
+                                  </span>
+                                )}
+                              </span>
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  </section>
+                </aside>
               </div>
             )}
           </div>
-
-          {/* The margin: why first — the marker's own advice, and what the rewrite
-              says it changed — then where, edit by edit. Each is its own landmark. */}
-          {comparing && (
-            <div className={marginColumnClass}>
-              {hasWhy && (
-                <aside
-                  aria-label="What changed and why"
-                  className={`${railSurface} ${whyRailClass}`}
-                >
-                  {asked.length > 0 && (
-                    <section>
-                      <RailHeading>What the marker asked for</RailHeading>
-                      <ul className="space-y-2.5">
-                        {asked.map((item, i) => (
-                          <li
-                            key={i}
-                            className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300"
-                          >
-                            <ArrowUpRight
-                              className={`w-3.5 h-3.5 mt-[3px] shrink-0 ${nextConfig.text} next-ink`}
-                              aria-hidden="true"
-                            />
-                            <span>
-                              {renderFormattedText(
-                                item,
-                                originalPrompt.keywords,
-                                originalPrompt.verb
-                              )}
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
-                    </section>
-                  )}
-
-                  {/* What the marker says it changed, and why. Set beside the edits,
-                      not on them: a reason is not tied to one edit, and a link drawn
-                      from it to a single edit would be a guess. */}
-                  {changeReasons.length > 0 && (
-                    <section>
-                      <RailHeading>What changed and why</RailHeading>
-                      <ul className="space-y-2.5">
-                        {changeReasons.map((item, i) => (
-                          <li
-                            key={i}
-                            className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300"
-                          >
-                            <span
-                              className="mt-[7px] w-1.5 h-1.5 shrink-0 rounded-full bg-[rgb(var(--next-rgb))]"
-                              aria-hidden="true"
-                            />
-                            <span>
-                              {renderFormattedText(
-                                item,
-                                originalPrompt.keywords,
-                                originalPrompt.verb
-                              )}
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
-                    </section>
-                  )}
-                </aside>
-              )}
-
-              <aside aria-label="The edits" className={`${railSurface} ${whereRailClass}`}>
-                <section>
-                  <RailHeading
-                    aside={
-                      <span className="t-label text-slate-600 dark:text-slate-400 tabular-nums">
-                        {edits.length}
-                      </span>
-                    }
-                  >
-                    The edits
-                  </RailHeading>
-                  <ol className="flex flex-col gap-1">
-                    {edits.map((edit, i) => {
-                      const active = i === focusEdit && view !== 'clean';
-                      const reached = replaying && replayStep !== null && i < replayStep;
-                      return (
-                        <li
-                          key={edit.start}
-                          ref={(el) => {
-                            if (el) railRefs.current.set(i, el);
-                            else railRefs.current.delete(i);
-                          }}
-                        >
-                          <button
-                            type="button"
-                            onClick={() => {
-                              if (view === 'clean') chooseView('marked');
-                              goTo(i);
-                            }}
-                            onMouseEnter={() => setPreview(i)}
-                            onMouseLeave={() => setPreview(null)}
-                            onFocus={() => setPreview(i)}
-                            onBlur={() => setPreview(null)}
-                            aria-current={i === cursor && view !== 'clean' ? 'true' : undefined}
-                            // The focused edit is the band's own edge at full strength
-                            // (`band-edge-strong`), so the rail says which edit the
-                            // page is on in the colour the page uses for it.
-                            className={`w-full text-left flex gap-3 p-2.5 rounded-xl border touch-manipulation transition-colors duration-200 ${
-                              active
-                                ? 'bg-white dark:bg-white/[0.06] next-edge-strong next-edge-ink shadow-sm'
-                                : 'border-transparent can-hover:hover:bg-white/70 dark:can-hover:hover:bg-white/[0.04]'
-                            }`}
-                          >
-                            <span
-                              className={`mt-0.5 shrink-0 inline-flex items-center justify-center min-w-[1.5rem] h-6 px-1 rounded-full text-[11px] font-bold tabular-nums transition-colors duration-200 ${
-                                active
-                                  ? 'next-solid'
-                                  : reached
-                                    ? 'text-slate-800 dark:text-slate-100'
-                                    : 'bg-slate-200 text-slate-600 ring-1 ring-inset ring-slate-500 dark:bg-white/10 dark:text-slate-300 dark:ring-white/50'
-                              }`}
-                              // An edit the replay has passed takes a tint of the band,
-                              // set from the frame's own variable rather than a class.
-                              style={
-                                reached && !active
-                                  ? { backgroundColor: 'rgb(var(--next-rgb) / 0.18)' }
-                                  : undefined
-                              }
-                            >
-                              {i + 1}
-                            </span>
-                            <span className="min-w-0 font-serif text-[14px] leading-relaxed text-slate-700 dark:text-slate-300 line-clamp-4">
-                              {edit.removed && (
-                                <span className={OP_CLASS.delete}>
-                                  {renderHighlightedText(
-                                    edit.removed,
-                                    originalPrompt.keywords,
-                                    originalPrompt.verb,
-                                    true
-                                  )}
-                                </span>
-                              )}
-                              {edit.removed && edit.added && (
-                                // Decorative: the cut and the added words are both read out.
-                                <span className="font-sans text-slate-400" aria-hidden="true">
-                                  {' → '}
-                                </span>
-                              )}
-                              {edit.added && (
-                                <span className={OP_CLASS.insert}>
-                                  {renderHighlightedText(
-                                    edit.added,
-                                    originalPrompt.keywords,
-                                    originalPrompt.verb,
-                                    true
-                                  )}
-                                </span>
-                              )}
-                            </span>
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ol>
-                </section>
-              </aside>
-            </div>
-          )}
-        </div>
+        )}
 
         {/* The footer's job is the way forward, so one action is primary. After
             marking it is "See my full feedback", which carries on; opened from the
@@ -1547,21 +1629,28 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
             "Back to feedback" when there is not. Everything else is secondary. On a
             phone the primary takes the first full-width row, and the rest share the
             row beneath. */}
-        <div className="px-5 sm:px-8 max-sm:py-3 py-4 border-t border-slate-500 dark:border-white/40 bg-surface-elevated dark:bg-white/[0.02] flex flex-col sm:flex-row justify-between items-center gap-3 shrink-0">
+        <div className="review-footer px-5 sm:px-8 max-sm:py-3 py-4 border-t border-slate-300 dark:border-white/15 bg-surface-elevated dark:bg-white/[0.02] flex flex-col sm:flex-row justify-between items-center gap-3 shrink-0">
           {/* A note on what comes next, which a phone cannot spare two lines for:
               the primary button already names it. */}
-          <p className="hidden sm:block text-xs text-slate-600 dark:text-slate-400 text-left">
-            {continueLabel
-              ? // Standing in front of the marking summary, the useful thing to
-                // say is what is behind it — not where the samples were filed.
-                'Your mark, the criteria breakdown and the marker’s commentary come next.'
-              : unchanged
-                ? 'Your answer is saved to this question’s sample answers.'
-                : 'Both versions are saved to this question’s sample answers.'}
+          {copyFailed && (
+            <p role="alert" className="text-sm text-rose-700 dark:text-rose-200">
+              Copy failed. Select the text and copy it manually.
+            </p>
+          )}
+          <p className="hidden lg:block text-xs text-slate-600 dark:text-slate-400 text-left">
+            {building
+              ? 'Check the wording before you use it. You can undo the change in your draft.'
+              : continueLabel
+                ? // Standing in front of the marking summary, the useful thing to
+                  // say is what is behind it — not where the samples were filed.
+                  'Your mark, the criteria breakdown and the marker’s commentary come next.'
+                : unchanged
+                  ? 'Your answer is saved to this question’s sample answers.'
+                  : 'Both versions are saved to this question’s sample answers.'}
           </p>
 
           <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center sm:justify-end gap-2.5 w-full sm:w-auto">
-            <button onClick={handleCopy} className={secondaryButton}>
+            <button disabled={!outputText} onClick={handleCopy} className={secondaryButton}>
               {isCopied ? (
                 <Check className="w-4 h-4 text-emerald-500" />
               ) : (
@@ -1576,11 +1665,12 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                     that silently does nothing is worse than no button. */}
                 {!unchanged && (
                   <button
+                    disabled={!outputText || (building && excluded.size === edits.length)}
                     onClick={handleApply}
                     title="Put this version in your draft"
                     className={secondaryButton}
                   >
-                    <span>Use this version</span>
+                    <span>{building ? 'Use my version' : 'Use this version'}</span>
                   </button>
                 )}
 
@@ -1612,11 +1702,12 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
 
                 {!unchanged && (
                   <button
+                    disabled={!outputText || (building && excluded.size === edits.length)}
                     onClick={handleApply}
                     title="Put this version in your draft"
                     className={`${primaryButton} col-span-2 order-first sm:order-none`}
                   >
-                    <span>Use this version</span>
+                    <span>{building ? 'Use my version' : 'Use this version'}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 )}

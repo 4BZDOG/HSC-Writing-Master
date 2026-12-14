@@ -612,3 +612,58 @@ describe('ImprovementReviewModal', () => {
     });
   });
 });
+
+describe('choosing individual changes', () => {
+  const pair = { originalAnswer: THREE_EDITS_ORIGINAL, improvedAnswer: THREE_EDITS_REVISED };
+  const click = (name: string) => fireEvent.click(screen.getByRole('button', { name }));
+
+  it('previews and applies only selected edits, retaining choices across views', () => {
+    const { onApply, onClose } = renderModal(pair);
+    click('My version');
+    expect(screen.getByRole('dialog', { name: 'Build your own version' })).toBeTruthy();
+    expect(screen.queryByText('Improved')).toBeNull();
+    fireEvent.click(screen.getAllByRole('checkbox')[1]);
+    const expected = THREE_EDITS_REVISED.replace('beta', 'seven');
+    expect(screen.getByRole('region', { name: 'Draft preview' }).textContent).toContain(expected);
+    click('Edits marked');
+    click('My version');
+    expect((screen.getAllByRole('checkbox')[1] as HTMLInputElement).checked).toBe(false);
+    click('Use my version');
+    expect(onApply).toHaveBeenCalledWith(expected);
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
+  it('restores the original without replacing the draft and allows selecting all again', () => {
+    const { onApply } = renderModal(pair);
+    click('My version');
+    click('Clear all');
+    expect(screen.getByRole('region', { name: 'Draft preview' }).textContent).toContain(
+      THREE_EDITS_ORIGINAL
+    );
+    click('Use my version');
+    expect(onApply).not.toHaveBeenCalled();
+    click('Select all');
+    click('Use my version');
+    expect(onApply).toHaveBeenCalledWith(THREE_EDITS_REVISED);
+  });
+
+  it('copies the preview and reports clipboard failures without applying it', async () => {
+    const writeText = vi.fn().mockRejectedValue(new Error('denied'));
+    const prior = Object.getOwnPropertyDescriptor(navigator, 'clipboard');
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+    try {
+      const { onApply, onClose } = renderModal({ ...pair, continueLabel: 'See my full feedback' });
+      click('My version');
+      fireEvent.click(screen.getAllByRole('checkbox')[0]);
+      click('Copy');
+      expect(await screen.findByRole('alert')).toBeTruthy();
+      expect(writeText).toHaveBeenCalledWith(THREE_EDITS_REVISED.replace('alpha', 'two'));
+      click('See my full feedback');
+      expect(onApply).not.toHaveBeenCalled();
+      expect(onClose).toHaveBeenCalledTimes(1);
+    } finally {
+      if (prior) Object.defineProperty(navigator, 'clipboard', prior);
+      else Reflect.deleteProperty(navigator, 'clipboard');
+    }
+  });
+});
