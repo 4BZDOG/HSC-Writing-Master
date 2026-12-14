@@ -243,8 +243,10 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
       text: 'text-white',
     };
 
-    // Neutral until the draft is ready to submit (readiness shows no band colour
-    // below that; see `chromaLevel`), and always neutral in Exam Mode.
+    // Neutral while the draft is empty (or barely started) and always in Exam
+    // Mode. Otherwise it takes the colour the draft has earned so far: the level's
+    // calibrated ceiling below "Ready to submit", the question's top colour at it
+    // (see `chromaLevel`).
     if (readiness.isNeutral || readiness.chromaLevel === 0 || isExamMode) return neutralConfig;
 
     // Substance to evaluate, coach mode: the band's own fill, drawn flat from

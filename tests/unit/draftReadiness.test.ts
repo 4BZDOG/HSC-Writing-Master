@@ -513,7 +513,7 @@ describe('computeDraftReadiness — colour caps at, and is calibrated within, th
     expect(half.chromaLevel).toBeLessThan(4);
   });
 
-  it('shows a weak, thin draft in the neutral colour, not a band', () => {
+  it('shows a weak, thin draft its calibrated colour, not "Ready to submit" colour', () => {
     const thin = computeDraftReadiness(
       makeInput({
         analysis: analysis({ wordCount: 40, sentenceCount: 2, paragraphCount: 1 }),
@@ -524,8 +524,10 @@ describe('computeDraftReadiness — colour caps at, and is calibrated within, th
         maxBand: 6,
       })
     );
-    expect(thin.chromaLevel).toBe(0); // neutral below "Ready to submit"
+    // Still on the way up, so not neutral and not the question's top colour. A
+    // thin Band-6 draft earns the lowest rung of the ceiling: red, as band 1.
     expect(thin.level).toBeGreaterThan(0); // still on the way up, not "Start writing"
+    expect(thin.chromaLevel).toBe(1);
   });
 
   it('is monotonic: more complete never means a lower colour', () => {
@@ -682,9 +684,9 @@ describe('word, number and colour agree', () => {
       if (r.label !== READINESS_LABELS[r.level]) violations.push(`label mismatch: ${tag}`);
       const neutral = r.level === 0;
       if (neutral !== (r.percent === 0)) violations.push(`level 0 ⇔ percent 0 broken: ${tag}`);
-      // Neutral colour below "Ready to submit"; the target band's colour at it.
-      if (r.level < 6 !== (r.chromaLevel === 0))
-        violations.push(`neutral colour ⇔ below level 6 broken: ${tag}`);
+      // Neutral only while empty; the target band's colour at "Ready to submit".
+      if ((r.level === 0) !== (r.chromaLevel === 0))
+        violations.push(`neutral colour ⇔ level 0 broken: ${tag}`);
       if (r.level === 6 && r.chromaLevel !== cap)
         violations.push(`level 6 not the target band's colour: ${tag}`);
       if (r.chromaLevel > cap) violations.push(`chroma above target band: ${tag}`);
