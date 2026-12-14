@@ -339,11 +339,11 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           placard's row grew and left a blank band under it before the goal card. A
           flexible second row takes all of that height instead, and the right column
           stacks without a gap. */}
-      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-6 xl:gap-x-8">
+      <div className="flex flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,1fr)_22rem] xl:grid-rows-[auto_1fr] xl:items-start xl:gap-x-8">
         {/* The mark. Stated here and only here: every other surface says what it means
             in words and points back to this. */}
         <div
-          className="flex flex-col gap-3 min-w-0 lg:col-start-2 lg:row-start-1"
+          className="flex flex-col gap-3 min-w-0 xl:col-start-2 xl:row-start-1"
           data-report="placard"
         >
           <ScorePlacard
@@ -358,7 +358,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
 
         {/* The one thing to do next, and the rewrite that acts on it. */}
         <div
-          className="flex flex-col gap-6 min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2"
+          className="flex flex-col gap-6 min-w-0 xl:col-start-1 xl:row-start-1 xl:row-span-2"
           data-report="reading"
         >
           {progressSlot}
@@ -429,7 +429,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
 
         {/* The goal and the figures beside the rewrite on a desktop, and after it on a phone. */}
         <div
-          className="flex flex-col gap-4 min-w-0 lg:col-start-2 lg:row-start-2"
+          className="flex flex-col gap-4 min-w-0 xl:col-start-2 xl:row-start-2"
           data-report="figures"
         >
           <BandGoalCard
@@ -467,7 +467,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
         </div>
 
         <StrengthsAndGrowth
-          className="lg:col-span-2"
+          className="xl:col-span-2"
           strengths={result.strengths}
           improvements={result.improvements}
           prompt={prompt}
@@ -475,7 +475,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
         />
 
         <CriteriaSection
-          className="lg:col-span-2"
+          className="xl:col-span-2"
           criteria={result.criteria}
           band={levels.you.band}
           prompt={prompt}
@@ -489,7 +489,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
             which passages each criterion rests on, they are marked in it. */}
         {annotate ? (
           <AnnotatedResponse
-            className="lg:col-span-2"
+            className="xl:col-span-2"
             answer={userAnswer}
             prompt={prompt}
             criteria={result.criteria}
@@ -505,7 +505,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           userAnswer.trim() && (
             <section
               id="report-response"
-              className={`${FEEDBACK_CARD} overflow-hidden scroll-mt-20 lg:col-span-2`}
+              className={`${FEEDBACK_CARD} overflow-hidden scroll-mt-20 xl:col-span-2`}
             >
               <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-500 dark:border-white/40 band-header-strip bg-surface-elevated">
                 <div className="flex items-center gap-3 min-w-0">
@@ -540,10 +540,10 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           )
         )}
 
-        <SupportUsageSummary promptId={prompt.id} className="lg:col-span-2" />
+        <SupportUsageSummary promptId={prompt.id} className="xl:col-span-2" />
 
         {/* Feedback on the marking itself. */}
-        <div className="no-print lg:col-span-2">
+        <div className="no-print xl:col-span-2">
           <ResponseFeedback
             onFeedbackSubmit={onFeedbackSubmit}
             existingFeedback={result.userFeedback}
