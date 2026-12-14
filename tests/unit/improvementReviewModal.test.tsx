@@ -261,6 +261,19 @@ describe('ImprovementReviewModal', () => {
     expect(screen.getByText(/No changes\. This is already your answer/)).toBeTruthy();
   });
 
+  it('steps by keyboard without hijacking browser shortcuts or the version builder', () => {
+    renderModal({ originalAnswer: THREE_EDITS_ORIGINAL, improvedAnswer: THREE_EDITS_REVISED });
+    const dialog = screen.getByRole('dialog');
+    fireEvent.keyDown(dialog, { key: 'ArrowRight' });
+    expect(screen.getByText('2/3')).toBeTruthy();
+    expect(fireEvent.keyDown(dialog, { key: 'ArrowLeft', altKey: true })).toBe(true);
+    expect(screen.getByText('2/3')).toBeTruthy();
+    fireEvent.keyDown(dialog, { key: 'ArrowLeft' });
+    expect(screen.getByText('1/3')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'My version' }));
+    expect(fireEvent.keyDown(dialog, { key: 'ArrowRight' })).toBe(true);
+  });
+
   it('steps through the changes in a long revision', () => {
     renderModal({
       originalAnswer: THREE_EDITS_ORIGINAL,

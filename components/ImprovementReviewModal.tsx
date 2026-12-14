@@ -632,10 +632,10 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
         mark.scrollIntoView({ block: 'center', behavior });
       }
       const item = railRefs.current.get(next);
-      // Below lg both rails share the answer's scroll container. Scrolling
+      // Below md both rails share the answer's scroll container. Scrolling
       // the rail there would immediately carry the highlighted words away.
       if (
-        window.matchMedia?.('(min-width: 1024px)').matches &&
+        window.matchMedia?.('(min-width: 768px)').matches &&
         view !== 'split' &&
         typeof item?.scrollIntoView === 'function'
       ) {
@@ -848,24 +848,22 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
   const toolGroup =
     'flex items-center gap-0.5 p-0.5 rounded-xl border border-slate-300 dark:border-white/15 bg-white dark:bg-black/20';
   const toolButton =
-    'inline-flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 p-1.5 rounded-lg text-slate-600 dark:text-slate-400 can-hover:hover:text-slate-800 dark:can-hover:hover:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation disabled:opacity-40';
+    'inline-flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 md:max-lg:min-w-9 md:max-lg:min-h-11 p-1.5 rounded-lg text-slate-600 dark:text-slate-400 can-hover:hover:text-slate-800 dark:can-hover:hover:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation disabled:opacity-40';
   // The replay's start is a labelled control, not an icon: it is the one thing
   // on the toolbar a student has to find on purpose.
   // One 1px border, as a secondary button: the group's own border is not drawn round it, so
   // the control no longer shows a doubled outline. Its height is the view tabs' (`sm:h-9`).
   const replayStartButton =
-    't-label inline-flex items-center justify-center gap-2 flex-1 sm:flex-none min-h-11 sm:min-h-0 sm:h-9 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-white/5 text-slate-800 dark:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation whitespace-normal text-left sm:whitespace-nowrap';
+    't-label inline-flex items-center justify-center gap-2 flex-1 sm:flex-none min-h-11 lg:min-h-0 lg:h-9 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-white/5 text-slate-800 dark:text-slate-100 can-hover:hover:bg-slate-100 dark:can-hover:hover:bg-white/10 transition-colors touch-manipulation whitespace-normal text-left sm:whitespace-nowrap';
 
   // ---- Layout -------------------------------------------------------------
-  // Wide screens: the page in its own column, the margins either side of it. The
-  // grid is only on from `lg`, and the three-zone one only from `xl`, so a phone
-  // and a tablet keep the one scrolling column they always had. Side by side
-  // takes the whole width for its two columns, and its margins sit beneath them.
+  // Tablets keep the answer beside one scrolling column of advice and edits.
+  // Wide displays separate those two rails. Side by side needs the full width.
   const bodyClass = !comparing
     ? 'flex-1 min-h-0 overflow-y-auto custom-scrollbar'
     : split
       ? 'flex-1 min-h-0 overflow-y-auto custom-scrollbar'
-      : `flex-1 min-h-0 overflow-y-auto custom-scrollbar lg:overflow-hidden lg:grid lg:grid-cols-[minmax(0,1fr)_21rem] lg:grid-rows-[minmax(0,1fr)] xl:overflow-hidden xl:grid-rows-[minmax(0,1fr)] ${
+      : `flex-1 min-h-0 overflow-y-auto custom-scrollbar md:overflow-hidden md:grid md:grid-cols-[minmax(0,1fr)_17rem] lg:grid-cols-[minmax(0,1fr)_21rem] md:grid-rows-[minmax(0,1fr)] xl:overflow-hidden xl:grid-rows-[minmax(0,1fr)] ${
           hasWhy
             ? 'xl:grid-cols-[15rem_minmax(0,1fr)_19rem] 2xl:grid-cols-[17rem_minmax(0,1fr)_21rem]'
             : 'xl:grid-cols-[minmax(0,1fr)_19rem] 2xl:grid-cols-[minmax(0,1fr)_21rem]'
@@ -874,7 +872,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
     ? ''
     : split
       ? ''
-      : `lg:overflow-y-auto lg:min-h-0 custom-scrollbar lg:col-start-1 lg:row-start-1 xl:overflow-y-auto xl:min-h-0 xl:row-start-1 ${
+      : `md:overflow-y-auto md:min-h-0 custom-scrollbar md:col-start-1 md:row-start-1 xl:overflow-y-auto xl:min-h-0 xl:row-start-1 ${
           hasWhy ? 'xl:col-start-2' : 'xl:col-start-1'
         }`;
   // The margin is one column below `xl`, holding both margins; from `xl` it is
@@ -883,17 +881,17 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
     ? ''
     : split
       ? 'md:grid md:grid-cols-2'
-      : 'lg:overflow-y-auto lg:min-h-0 custom-scrollbar lg:col-start-2 lg:row-start-1 lg:border-l border-slate-300 dark:border-white/15 xl:contents';
+      : 'md:overflow-y-auto md:min-h-0 custom-scrollbar md:col-start-2 md:row-start-1 md:border-l border-slate-300 dark:border-white/15 xl:contents';
   const whyRailClass = split
     ? 'border-t md:border-t-0 md:border-r'
-    : `border-t lg:border-t-0 xl:border-t-0 xl:border-r xl:row-start-1 xl:col-start-1 xl:overflow-y-auto xl:min-h-0 custom-scrollbar`;
+    : `border-t md:border-t-0 xl:border-t-0 xl:border-r xl:row-start-1 xl:col-start-1 xl:overflow-y-auto xl:min-h-0 custom-scrollbar`;
   const whereRailClass = split
     ? `border-t md:border-t-0 ${hasWhy ? '' : 'md:col-span-2'}`
-    : `border-t ${hasWhy ? '' : 'lg:border-t-0'} xl:border-t-0 xl:border-l xl:row-start-1 ${
+    : `border-t ${hasWhy ? '' : 'md:border-t-0'} xl:border-t-0 xl:border-l xl:row-start-1 ${
         hasWhy ? 'xl:col-start-3' : 'xl:col-start-2'
       } xl:overflow-y-auto xl:min-h-0 custom-scrollbar`;
   const railSurface =
-    'bg-surface-inset dark:bg-white/[0.025] border-slate-300 dark:border-white/15 px-5 sm:px-6 py-6 flex flex-col gap-7';
+    'bg-surface-inset dark:bg-white/[0.025] border-slate-300 dark:border-white/15 px-5 md:px-4 lg:px-6 py-5 lg:py-6 flex flex-col gap-7';
 
   // The verdict in words, in two lengths. The full title is the heading's name; the short
   // one is what a phone shows, so the hero is one or two lines beside the scores. The gain
@@ -931,6 +929,24 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
         aria-describedby={descId}
         style={bandStyle}
         className={`clip-stable bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame w-full max-w-6xl xl:max-w-[min(94vw,1500px)] border-2 ${bandConfig.border} animate-fade-in-up motion-reduce:animate-none overflow-hidden flex flex-col review-window max-h-[96dvh] sm:max-h-[92dvh] ${comparing ? 'h-[96dvh] sm:h-[min(92dvh,860px)]' : ''}`}
+        onKeyDown={(event) => {
+          if (
+            !comparing ||
+            edits.length < 2 ||
+            replaying ||
+            (view !== 'marked' && view !== 'split') ||
+            event.defaultPrevented ||
+            event.altKey ||
+            event.ctrlKey ||
+            event.metaKey ||
+            event.shiftKey
+          )
+            return;
+          if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+          event.preventDefault();
+          setPreview(null);
+          goTo(cursor + (event.key === 'ArrowRight' ? 1 : -1));
+        }}
         onClick={(e) => e.stopPropagation()}
       >
         {/* The card's header, in the student's You band: the band's ink as the ground,
@@ -1021,10 +1037,10 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
           {liveText}
         </p>
 
-        <div className="review-tools px-5 sm:px-8 max-sm:py-2 max-sm:!px-2 py-2.5 border-b border-slate-300 dark:border-white/15 bg-surface-elevated dark:bg-white/[0.02] flex flex-wrap items-center gap-x-2 sm:gap-x-4 gap-y-2 shrink-0">
+        <div className="review-tools px-5 md:px-4 lg:px-8 max-sm:py-2 max-sm:!px-2 py-2.5 border-b border-slate-300 dark:border-white/15 bg-surface-elevated dark:bg-white/[0.02] flex flex-wrap items-center gap-x-2 lg:gap-x-4 gap-y-2 shrink-0">
           {comparing && (
             <div
-              className="flex w-full sm:w-auto sm:h-9 items-center gap-0.5 p-0.5 rounded-xl border border-slate-500 bg-slate-200 dark:border-white/40 dark:bg-black/25"
+              className="flex w-full sm:w-auto lg:h-9 items-center gap-0.5 p-0.5 rounded-xl border border-slate-500 bg-slate-200 dark:border-white/40 dark:bg-black/25"
               role="group"
               aria-label="How to show the revision"
             >
@@ -1033,7 +1049,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                   key={v.id}
                   onClick={() => chooseView(v.id)}
                   aria-pressed={view === v.id}
-                  className={`t-label relative inline-flex flex-1 sm:flex-none items-center justify-center min-h-11 sm:min-h-0 px-3 max-sm:px-1 max-sm:!text-[11px] py-1.5 rounded-lg transition-colors sm:whitespace-nowrap touch-manipulation ${
+                  className={`t-label relative inline-flex flex-1 sm:flex-none items-center justify-center min-h-11 lg:min-h-0 px-3 md:max-lg:px-2 max-sm:px-1 max-sm:!text-[11px] py-1.5 rounded-lg transition-colors sm:whitespace-nowrap touch-manipulation ${
                     view === v.id
                       ? // A neutral raised segment; the band shows as a rule along its foot.
                         "bg-white text-slate-900 ring-1 ring-slate-500 shadow-sm dark:bg-white/[0.12] dark:text-white dark:ring-white/25 after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:rounded-full after:bg-[rgb(var(--next-rgb))] after:content-['']"
@@ -1102,7 +1118,10 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                       <span aria-hidden="true" className="sm:hidden">
                         Watch the edits
                       </span>
-                      <span className="max-sm:sr-only">Watch the marker’s edits</span>
+                      <span aria-hidden="true" className="hidden sm:max-lg:inline">
+                        Replay
+                      </span>
+                      <span className="max-lg:sr-only">Watch the marker’s edits</span>
                     </>
                   ) : playingNow ? (
                     <Pause className="w-3.5 h-3.5" aria-hidden="true" />
@@ -1168,12 +1187,18 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                 <button
                   onClick={() => goTo(cursor - 1)}
                   aria-label="Previous change"
+                  aria-keyshortcuts="ArrowLeft"
+                  title="Previous change (←)"
                   className={toolButton}
                 >
                   <ArrowLeft className="w-3.5 h-3.5" />
                 </button>
                 {/* Named, not a bare fraction: "Edit 1/2" says what the figure counts. */}
-                <span className="t-label px-1.5 font-semibold text-slate-600 dark:text-slate-300 whitespace-nowrap">
+                <span
+                  aria-live="polite"
+                  aria-atomic="true"
+                  className="t-label px-1.5 font-semibold text-slate-600 dark:text-slate-300 whitespace-nowrap"
+                >
                   Edit{' '}
                   <span className="tabular-nums">
                     {cursor + 1}/{edits.length}
@@ -1182,6 +1207,8 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                 <button
                   onClick={() => goTo(cursor + 1)}
                   aria-label="Next change"
+                  aria-keyshortcuts="ArrowRight"
+                  title="Next change (→)"
                   className={toolButton}
                 >
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -1232,14 +1259,18 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
           <div className={bodyClass}>
             <div className={pageColumnClass}>
               {comparing && (
-                <details className="mx-4 sm:mx-8 mt-3 border-b border-slate-300 dark:border-white/15">
+                <details className="group mx-4 lg:mx-8 mt-3 border-b border-slate-300 dark:border-white/15">
                   <summary className="cursor-pointer text-sm font-semibold py-3 text-slate-700 dark:text-slate-200">
-                    Question &amp; revision details{' '}
+                    <span className="md:hidden">Question &amp; revision details</span>
+                    <span className="hidden md:inline">Revision details</span>
                     <span className="ml-2 font-normal text-slate-600 dark:text-slate-300">
                       {kept.figure} kept
                     </span>
+                    <span className="hidden md:line-clamp-2 md:group-open:line-clamp-none mt-1 text-base leading-snug text-slate-900 dark:text-slate-100">
+                      {cleanMarkdown(stripHtmlTags(originalPrompt.question))}
+                    </span>
                   </summary>
-                  <p className="leading-relaxed text-slate-800 dark:text-slate-100">
+                  <p className="md:hidden leading-relaxed text-slate-800 dark:text-slate-100">
                     {cleanMarkdown(stripHtmlTags(originalPrompt.question))}
                   </p>
                   {comparing && (
@@ -1412,7 +1443,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                  characters at the default size) rather than to the modal. The
                  bound wraps the legend and the prose together, so the two
                  narrow as one. */
-                <div className="px-4 sm:px-8 py-5 max-sm:py-3 max-w-3xl mx-auto">
+                <div className="px-4 lg:px-8 py-5 max-sm:py-3 max-w-3xl mx-auto">
                   {comparing && view === 'marked' && (
                     <p className="t-label mb-5 max-sm:mb-3 text-slate-600 dark:text-slate-400 flex flex-wrap items-center gap-x-3 gap-y-1">
                       <span className={OP_CLASS.insert}>added</span>
@@ -1649,7 +1680,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                   : 'Both versions are saved to this question’s sample answers.'}
           </p>
 
-          <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center sm:justify-end gap-2.5 w-full sm:w-auto">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center sm:justify-end gap-2.5 w-full sm:w-auto sm:ml-auto">
             <button disabled={!outputText} onClick={handleCopy} className={secondaryButton}>
               {isCopied ? (
                 <Check className="w-4 h-4 text-emerald-500" />
