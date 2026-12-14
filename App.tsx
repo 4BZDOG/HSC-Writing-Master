@@ -23,6 +23,7 @@ import { useNavigatorFocusHandoff } from './hooks/useNavigatorFocusHandoff';
 import { resolveSyllabusYear, yearShortLabel } from './utils/syllabusYear';
 import { useSyllabusData } from './hooks/useSyllabusData';
 import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
+import { clearAttemptCache } from './services/responseService';
 import { useGemini } from './hooks/useGemini';
 import { useModalManager } from './hooks/useModalManager';
 import { useCourseUnlockSession } from './hooks/useCourseUnlocks';
@@ -470,6 +471,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   }, [user, openModal, onUpdateUser]);
 
   const {
+    resultSave,
     evaluationResult,
     evaluatedAnswer,
     setEvaluationResult,
@@ -504,6 +506,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     resetEvaluation,
     handleFeedbackSubmit,
   } = useGemini({
+    persistMarkedLibrary: persistNow,
     showToast,
     updateCourses,
     statePath,
@@ -1235,6 +1238,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             userAnswer={userAnswer}
             debouncedUserAnswer={debouncedUserAnswer}
             setUserAnswer={setUserAnswer}
+            resultSave={resultSave}
             evaluationResult={evaluationResult}
             isEvaluating={isEvaluating}
             evaluationError={evaluationError}
@@ -1462,6 +1466,9 @@ const App: React.FC = () => {
       setIsAcceptingAgreement(false);
     }
   }, [user]);
+
+  // Clear on sign-out, replacement of the account or application unmount.
+  useEffect(() => clearAttemptCache, [user?.accountId, user?.username]);
 
   const handleLogout = useCallback(() => {
     authService.logout();
@@ -1721,6 +1728,7 @@ const App: React.FC = () => {
         </>
       ) : (
         <AuthenticatedApp
+          key={user.accountId ?? user.username}
           user={user}
           onUpdateUser={setUser}
           handleLogout={handleLogout}

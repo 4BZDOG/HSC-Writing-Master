@@ -75,10 +75,11 @@ describe('fetchMyAttemptHistory', () => {
       data: [
         {
           mark: 5,
+          total_marks: 6,
           band: 4,
           word_count: 180,
           created_at: '2026-09-08T10:00:00Z',
-          prompts: { verb: 'analyse', total_marks: 6 },
+          prompts: { verb: 'analyse', total_marks: 10 },
         },
       ],
       error: null,

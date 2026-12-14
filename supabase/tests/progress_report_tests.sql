@@ -106,6 +106,7 @@ on conflict (id) do nothing;
 -- the oldest week, so B's answer must land there; A's two answers, 88 and 90 days
 -- old, both land in week 12 of a 90-day window. Each draft carries a marker the
 -- privacy block searches for.
+with seeded as (
 insert into public.responses
   (prompt_id, user_id, draft, word_count, overall_mark, overall_band, created_at, updated_at)
 values
@@ -115,7 +116,11 @@ values
    'RPR-DRAFT-MARKER a2', 20, 2, 1, now(), now()),
   ('00000000-0000-0000-0000-00000000b341', '00000000-0000-0000-0000-00000000b005',
    'RPR-DRAFT-MARKER b1', 60, 6, 5, now() - interval '85 days', now() - interval '85 days')
-on conflict (user_id, prompt_id) do nothing;
+on conflict (user_id, prompt_id) do nothing
+returning *
+)
+insert into public.response_events(prompt_id,user_id,mark,band,word_count,created_at)
+ select prompt_id,user_id,overall_mark,overall_band,word_count,created_at from seeded;
 
 -- ---- 1. A student cannot read the progress report ---------------------------
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-00000000b006","role":"authenticated"}';
@@ -450,6 +455,7 @@ on conflict (class_id, user_id) do nothing;
 
 -- Dual: course one (6/6) and course two (2/4), both yesterday. Course-two student:
 -- course two (3/4). Unbound student: course one (3/6) and course two (2/4).
+with seeded as (
 insert into public.responses
   (prompt_id, user_id, draft, word_count, overall_mark, overall_band, created_at, updated_at)
 values
@@ -463,7 +469,11 @@ values
    'RPR-DRAFT-MARKER d4', 30, 3, 3, now() - interval '1 day', now() - interval '1 day'),
   ('00000000-0000-0000-0000-00000000b342', '00000000-0000-0000-0000-00000000b00c',
    'RPR-DRAFT-MARKER d5', 30, 2, 1, now() - interval '1 day', now() - interval '1 day')
-on conflict (user_id, prompt_id) do nothing;
+on conflict (user_id, prompt_id) do nothing
+returning *
+)
+insert into public.response_events(prompt_id,user_id,mark,band,word_count,created_at)
+ select prompt_id,user_id,overall_mark,overall_band,word_count,created_at from seeded;
 
 -- ---- 13. A named course-bound class counts its own course only --------------
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-00000000b007","role":"authenticated"}';

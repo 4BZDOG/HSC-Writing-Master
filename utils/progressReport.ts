@@ -657,9 +657,7 @@ const roster = (
       'No marked answers in these classes for this period. Try a longer period, or clear the course filter.'
     );
   } else {
-    notes.push(
-      'Each question counts once, at the latest marked answer, as on the Class Insights screen.'
-    );
+    notes.push(COUNTS_EVERY_ATTEMPT_NOTE);
     notes.push(BAND_CAP_NOTE);
     if (sections.students)
       notes.push('Students are listed weakest first by share of marks earned.');
@@ -725,7 +723,7 @@ const roster = (
             },
           ]
         : []),
-      { label: 'Answers marked', value: formatCount(attempts), hint: 'latest answer per question' },
+      { label: 'Answers marked', value: formatCount(attempts), hint: 'includes repeat attempts' },
       {
         label: 'Avg mark share',
         value: formatPercent(totals.avg_mark_frac),

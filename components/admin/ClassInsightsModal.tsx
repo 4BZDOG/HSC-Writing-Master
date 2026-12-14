@@ -583,7 +583,11 @@ const ClassInsightsModal: React.FC<ClassInsightsModalProps> = ({ isOpen, onClose
                       icon={<Layers className="w-3.5 h-3.5" />}
                       label="Attempts"
                       value={String(totals?.total_attempts ?? 0)}
-                      sub={`marked responses · last ${days === 365 ? 'year' : `${days} days`}`}
+                      sub={
+                        totals?.unique_questions != null && totals.repeat_attempts != null
+                          ? `${totals.unique_questions} distinct questions · ${totals.repeat_attempts} repeat attempts`
+                          : `marked responses · last ${days === 365 ? 'year' : `${days} days`}`
+                      }
                     />
                     <StatTile
                       icon={<Users className="w-3.5 h-3.5" />}

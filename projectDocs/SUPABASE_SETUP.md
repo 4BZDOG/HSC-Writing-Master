@@ -9,6 +9,39 @@ demo accounts) — so this is only needed when you want real users.
 
 ---
 
+## Testing marked answers on GitHub Pages
+
+The Pages workflow builds the demo with browser storage. It needs no Supabase
+project. Use fictional answers on shared computers. Demo logins share a browser
+library. A “Saved on device” confirmation means the library write completed on
+that browser. Clearing site data removes the local copy. The AI proxy is a
+separate requirement for live marking.
+
+### Before enabling account sync
+
+1. Use a separate test deployment. Apply the full [schema](../supabase/schema.sql)
+   before deploying the account-enabled client. Seed the curriculum so that
+   questions resolve to shared prompt IDs. Never use the CI authentication shim
+   on Supabase.
+2. Configure the test frontend with `VITE_SUPABASE_URL` and
+   `VITE_SUPABASE_ANON_KEY`. Keep the service role key on the server. Leave
+   the Pages workflow unchanged.
+3. With two test students, sign out and switch accounts on the same browser.
+   Confirm that the second student's picker shows only their own marks.
+4. Simulate a lost reply from `save_marked_attempt` after marking. Reconnect
+   or reopen the app as the same student. The pending answer should sync once.
+   A repeat delivery reuses its UUID. Unsynced drafts and feedback remain in
+   the browser's IndexedDB queue until acknowledgement or account deletion on
+   that device. Clearing site data discards unsynced work.
+5. Mark the same question twice as one student. Check for two attempts, one
+   distinct question and one repeat in Class Insights. The picker shows the
+   latest mark. Reports use the maximum recorded at submission. Older events
+   without that value fall back to the current question maximum.
+
+Local demo answers do not automatically become account history. Online reports
+read marked events. A legacy latest-response row with no event has no historical
+entry.
+
 ## What Supabase does for this project
 
 | Feature            | Without Supabase                               | With Supabase                                                       |

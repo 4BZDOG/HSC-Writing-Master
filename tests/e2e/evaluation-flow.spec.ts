@@ -85,6 +85,7 @@ test.describe('Evaluation flow', () => {
     // The result reaches the student — not just the network.
     await expect(page.getByText(MARKED_RESPONSE.overallFeedback)).toBeVisible({ timeout: 30_000 });
     await expect(page.getByText(MARKED_RESPONSE.strengths[0])).toBeVisible();
+    await expect(page.getByRole('button', { name: /Saved on device/i })).toBeVisible();
     await expect(page.getByText(MARKED_RESPONSE.improvements[0])).toBeVisible();
   });
 

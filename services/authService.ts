@@ -490,6 +490,7 @@ const hydrateSessionUser = async (authUser: { id: string; email?: string }): Pro
   }
 
   let user = mapProfileToUser(authUser.email ?? '', profile);
+  user.accountId = authUser.id;
   user.stats = calculateStreak(user.stats);
   user = await applySchoolPlan(authUser.id, user);
   user = await applyOnboardingState(authUser.id, user, authService.getCurrentUser());
@@ -519,6 +520,7 @@ const supabaseLogin = async (email: string, password: string): Promise<User> => 
   }
 
   let user = mapProfileToUser(data.user.email ?? email, profile);
+  user.accountId = data.user.id;
   user.stats = calculateStreak(user.stats);
   user = await applySchoolPlan(data.user.id, user);
   user = await applyOnboardingState(data.user.id, user, authService.getCurrentUser());
@@ -659,6 +661,7 @@ const supabaseRefreshSession = async (cachedUser: User): Promise<User | null> =>
   }
 
   let user = mapProfileToUser(data.user.email ?? cachedUser.username, profile);
+  user.accountId = data.user.id;
   user.stats = calculateStreak(user.stats);
   user = await applySchoolPlan(data.user.id, user);
   user = await applyOnboardingState(data.user.id, user, cachedUser);

@@ -423,6 +423,8 @@ export interface UserAgreement {
 }
 
 export interface User {
+  /** Authenticated Supabase identity. Absent on Pages and for guests. */
+  accountId?: string;
   username: string;
   role: UserRole;
   displayName: string;
