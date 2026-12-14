@@ -35,7 +35,7 @@ import {
 import { PromptVerb, WritingMode } from '../types';
 import { getReadinessChroma, type ReadinessResult } from '../utils/draftReadiness';
 import { isFeatureLocked, requestUpgrade } from '../services/entitlements';
-import { FREE_CARD_FLOOR, cappedCardHeight, freeCardMaxHeight } from '../utils/layoutConstants';
+import { cappedCardHeight, freeCardMaxHeight, freeCardMinHeight } from '../utils/layoutConstants';
 import { useChromeHeightReporter } from '../hooks/useChromeHeightReporter';
 import { PlusLockChip } from './UpgradeModal';
 
@@ -911,9 +911,7 @@ const Editor = forwardRef<
           ...(focusMinHeight
             ? { minHeight: focusMinHeight, maxHeight: focusMinHeight }
             : {
-                minHeight: minTotalHeight
-                  ? cappedCardHeight(minTotalHeight)
-                  : `${FREE_CARD_FLOOR}px`,
+                minHeight: minTotalHeight ? cappedCardHeight(minTotalHeight) : freeCardMinHeight,
                 maxHeight: minTotalHeight ? cappedCardHeight(minTotalHeight) : freeCardMaxHeight,
               }),
           ...({ '--band-rgb': getBandRgb(verbTier) } as React.CSSProperties),

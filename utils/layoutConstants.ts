@@ -156,6 +156,15 @@ export const FREE_CARD_FLOOR = 300;
 export const freeCardMaxHeight = `min(${MAX_CARD_HEIGHT}px, max(${FREE_CARD_FLOOR}px, 100vh - ${FREE_CARD_RESERVE}px))`;
 
 /**
+ * The writing card's floor when the cards are not side by side. A flat 300px
+ * floor was mostly the card's own chrome (header, strategy row, footer), so an
+ * empty response on a portrait tablet showed about two ruled lines. It now
+ * reaches MIN_CARD_HEIGHT, which leaves MIN_WRITING_SURFACE to write in, when
+ * the window has room for it, and falls back to the old floor on a short one.
+ */
+export const freeCardMinHeight = `max(${FREE_CARD_FLOOR}px, min(${MIN_CARD_HEIGHT}px, 100vh - ${FREE_CARD_RESERVE}px))`;
+
+/**
  * Natural (content-driven) height of the prompt card — the single value the
  * writing area is sized from.
  *

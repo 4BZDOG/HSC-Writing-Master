@@ -72,7 +72,9 @@ const ReadinessMeter: React.FC<ReadinessMeterProps> = React.memo(
           aria-valuemin={0}
           aria-valuemax={100}
           aria-label={`Draft readiness: ${label}, ${percent}%`}
-          className={`relative h-1.5 rounded-full overflow-hidden bg-slate-200/80 dark:bg-white/10 ${
+          // slate-300 in the light theme: the footer it sits on is itself a pale
+          // slate, and slate-200 left an empty bar all but invisible there.
+          className={`relative h-1.5 rounded-full overflow-hidden bg-slate-300 dark:bg-white/10 ${
             barClassName ?? 'w-16 sm:w-20 shrink-0'
           }`}
         >

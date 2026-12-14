@@ -480,6 +480,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
           total={prompt.totalMarks}
           edge={isOpen ? 'open' : 'shut'}
           phoneGutter={isOpen ? 'strip' : 'narrow'}
+          alignTop={isOpen}
         />
 
         <div className="flex-1 min-w-0 flex flex-col">
