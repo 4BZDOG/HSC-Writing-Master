@@ -1472,6 +1472,19 @@ a:focus-visible,
 .outcome-footer {
   container-type: inline-size;
 }
+/* The prompt and response share a footer baseline. Leave room for the
+   code buttons and flag when the two cards share the screen. */
+@container (max-width: 29rem) {
+  .outcome-caption,
+  .brief-hint {
+    display: none;
+  }
+}
+@container (max-width: 37rem) {
+  .outcome-footer-chips[data-count='2'] .outcome-caption {
+    display: none;
+  }
+}
 .outcome-footer-chips {
   order: 99;
   flex-basis: 100%;

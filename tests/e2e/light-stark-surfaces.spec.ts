@@ -86,15 +86,7 @@ interface Allowance {
  * Intentional white, each with its reason. Kept short on purpose: a new entry is
  * an argument someone has to make in review, not a way to clear a red run.
  */
-const ALLOWED: Allowance[] = [
-  {
-    state: 'outcome brief',
-    cls: 'light:bg-white/80 backdrop-blur-sm rounded-xl',
-    reason:
-      'The Plus paywall veil (ContentLockOverlay) over the briefing a free account cannot ' +
-      'yet read. Its 80% white and blur are the lock itself, laid over the content on purpose.',
-  },
-];
+const ALLOWED: Allowance[] = [];
 
 interface RawSurface {
   tag: string;

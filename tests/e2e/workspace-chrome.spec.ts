@@ -247,7 +247,7 @@ test.describe('workspace card chrome', () => {
     // measures (settleTransitions), rather than for a fixed time. The chip's min-height
     // changes at the phone breakpoint and animates there, and a read taken mid-way
     // saw its 36px start value and failed the 44px requirement on a slow runner.
-    for (const width of [1600, 1440, 1280, 1024, 390]) {
+    for (const width of [1600, 1440, 1280, 1024, 820, 390]) {
       await page.setViewportSize({ width, height: 1000 });
       await settleTransitions(page);
 
@@ -338,6 +338,21 @@ test.describe('workspace card chrome', () => {
           expect(b.h, `${b.name} 44px ${at}`).toBeGreaterThanOrEqual(44);
       }
     }
+
+    // Move from the brief back to the same draft and open its checklist, even
+    // when tablet layout has put the editor below the question.
+    await page.setViewportSize({ width: 820, height: 1024 });
+    const draft = page.getByLabel('Your response', { exact: true });
+    const text = 'This response should survive a trip to the syllabus guidance.';
+    await draft.fill(text);
+    await page.getByRole('button', { name: /Read before you write/i }).click();
+    await page.getByRole('button', { name: 'Go to my response' }).click();
+    await expect(draft).toBeFocused({ timeout: 10000 });
+    await expect(draft).toHaveValue(text);
+    await page.getByRole('button', { name: 'Draft readiness, open writing checks' }).click();
+    const checks = page.getByRole('button', { name: /Draft check/i });
+    await expect(checks).toHaveAttribute('aria-expanded', 'true');
+    await expect(checks).toBeFocused();
   });
 
   /**

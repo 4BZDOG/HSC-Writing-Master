@@ -183,7 +183,7 @@ const OUTCOME_FILL =
  * assembled from leftovers.
  */
 const FOOTER_TOOL =
-  'shrink-0 flex items-center justify-center size-9 max-sm:size-11 rounded-lg border transition-all touch-manipulation active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'shrink-0 flex items-center justify-center size-11 max-sm:size-11 rounded-lg border transition-all touch-manipulation active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 /**
  * The marks and the band as chips on the header's meta line, on a phone only. The
@@ -263,13 +263,14 @@ const OutcomeChip: React.FC<{
       <button
         ref={buttonRef}
         onClick={onOpen}
+        aria-haspopup="dialog"
         aria-describedby={anchor ? tipId : undefined}
         onMouseEnter={show}
         onMouseLeave={hide}
         onFocus={show}
         onBlur={hide}
         className={`
-          t-label ${FOOTER_CHIP} justify-center gap-1.5 px-2.5
+          t-label ${FOOTER_CHIP} !min-h-11 justify-center gap-1.5 px-2.5
           ${OUTCOME_FILL} ${bandConfig.text} duration-300 cursor-pointer
           hover:brightness-110 hover:shadow-lg
         `}
@@ -465,6 +466,19 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   const scenarioTextareaRef = useRef<HTMLTextAreaElement>(null);
   const [isUploadingImage, setIsUploadingImage] = useState(false);
   const [selectedOutcome, setSelectedOutcome] = useState<CourseOutcome | null>(null);
+  const writeAfterClose = useRef(false);
+  useEffect(() => {
+    if (selectedOutcome || !writeAfterClose.current) return;
+    writeAfterClose.current = false;
+    // The trap queues its restore during unmount, before this effect runs.
+    const frame = requestAnimationFrame(() => {
+      const editor = document.querySelector<HTMLTextAreaElement>('textarea[data-writing-response]');
+      editor?.focus({ preventScroll: true });
+      editor?.scrollIntoView?.({ block: 'center' });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [selectedOutcome]);
+
   const [isFlagModalOpen, setIsFlagModalOpen] = useState(false);
   const [isEditingProvenance, setIsEditingProvenance] = useState(false);
 
@@ -1591,14 +1605,20 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
               {linkedOutcomes.length > 0 ? (
                 <button
                   type="button"
+                  aria-haspopup="dialog"
                   onClick={() => handleOutcomeClickInternal(linkedOutcomes[0])}
                   title="Open the outcome brief: what this question is assessing and what the marker is looking for"
-                  className={`${FOOTER_CHIP} flex-1 min-w-max justify-between gap-2 px-3 band-fill border-[rgb(var(--band-rgb)/0.85)] ${bandConfig.text} text-xs font-bold hover:brightness-110`}
+                  className={`${FOOTER_CHIP} flex-1 min-w-max justify-between gap-2 px-3 !min-h-12 band-fill border-[rgb(var(--band-rgb)/0.85)] ${bandConfig.text} text-xs font-bold hover:brightness-110`}
                 >
                   <span className="inline-flex items-center gap-2">
                     {/* A book, not a link: this opens a brief to read. */}
-                    <BookOpen className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    Read before you write
+                    <BookOpen className="w-5 h-5 shrink-0" aria-hidden="true" />
+                    <span className="flex flex-col items-start text-left">
+                      <span>Read before you write</span>
+                      <span className="brief-hint font-normal text-[rgb(var(--color-text-secondary))]">
+                        What earns marks
+                      </span>
+                    </span>
                   </span>
                   <ChevronRight className="w-3.5 h-3.5 shrink-0 opacity-70" aria-hidden="true" />
                 </button>
@@ -1628,8 +1648,8 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   {/* Said once for the group, not before each code: the codes say which
                       outcomes apply. On a phone it stays for screen readers only, because
                       the footer has no room for it. */}
-                  <span className="t-label self-center text-[rgb(var(--color-text-muted))] max-sm:sr-only">
-                    Syllabus outcome
+                  <span className="outcome-caption t-label self-center text-[rgb(var(--color-text-muted))] max-sm:sr-only">
+                    {linkedOutcomes.length === 1 ? 'Syllabus outcome' : 'Syllabus outcomes'}
                   </span>
                   {linkedOutcomes.map((outcome) => (
                     <OutcomeChip
@@ -1684,6 +1704,10 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
           <OutcomeDetailModal
             isOpen={!!selectedOutcome}
             onClose={() => setSelectedOutcome(null)}
+            onWrite={() => {
+              writeAfterClose.current = true;
+              setSelectedOutcome(null);
+            }}
             outcomes={linkedOutcomes}
             initialCode={selectedOutcome.code}
             question={prompt.question}

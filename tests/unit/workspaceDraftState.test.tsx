@@ -218,7 +218,10 @@ describe('readiness on a question switch', () => {
       />
     );
 
-    expect(screen.getByRole('button', { name: /draft readiness/i })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /evaluate — draft readiness/i })).toBeTruthy();
+    expect(
+      screen.getByRole('button', { name: /draft readiness, open writing checks/i })
+    ).toBeTruthy();
   });
 });
 

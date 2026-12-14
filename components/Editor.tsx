@@ -1342,6 +1342,7 @@ const Editor = forwardRef<
 
                 {/* Textarea for input */}
                 <textarea
+                  data-writing-response=""
                   ref={textareaRef}
                   value={value}
                   onChange={(e) => {
@@ -1424,12 +1425,12 @@ const Editor = forwardRef<
               Gaps: 12px inside a group (gap-3), 16px between groups (gap-x-4), 8px
               between rows where the footer wraps (gap-y-2).
 
-              Below `lg` the footer is two rows: status and the chip, then the meter
-              and Evaluate. From `lg` it is one row with the meter growing to fill.
+              Below `md` the footer is two rows: status and the chip, then the meter
+              and Evaluate. From `md` it is one row with the meter growing to fill.
               The chip's `order-1` and the second row's `order-2` give that order
               without moving anything in the DOM, so a screen reader hears words,
               saved, chip, readiness, Evaluate at every width. The second row is
-              `lg:contents`, which lets its two items join the single row. */}
+              `md:contents`, which lets its two items join the single row. */}
             <div
               ref={footerRef}
               className={`${CARD_FOOTER_BOX} ${isFocusMode ? FOCUS_SHORT_CLASSES.footer : ''} flex items-center transition-[box-shadow,border-color] duration-700 ease-in-out ${chroma.energy}`}
@@ -1440,13 +1441,13 @@ const Editor = forwardRef<
                 minFooterHeight and cannot be measured. */}
               <div
                 ref={footerContentRef}
-                className="w-full flex flex-wrap lg:flex-nowrap items-center gap-x-4 gap-y-2"
+                className="w-full flex flex-wrap md:flex-nowrap items-center gap-x-4 gap-y-2"
               >
                 {/* LEFT: the words, in lower case, as the panels below the card say
                   them ("174 words of about 40"). Words, and not also characters: a
                   character count is a text-editor habit, and nothing in this
                   application is measured in characters. */}
-                <div className="t-label flex items-center gap-x-3 text-[rgb(var(--color-text-dim))] select-none whitespace-nowrap">
+                <div className="flex flex-col justify-center items-start gap-x-3 gap-y-0.5 text-sm font-semibold tabular-nums text-[rgb(var(--color-text-primary))] select-none whitespace-nowrap">
                   <span>
                     {wordCount} {wordCount === 1 ? 'word' : 'words'}
                   </span>
@@ -1462,7 +1463,7 @@ const Editor = forwardRef<
                       role="status"
                       aria-label="Your draft is not saving on this device"
                       title="Your draft is not saving on this device"
-                      className="flex items-center gap-1.5 text-red-700 dark:text-red-300"
+                      className="t-label flex items-center gap-1.5 text-red-700 dark:text-red-300"
                     >
                       <AlertTriangle className="w-3.5 h-3.5" aria-hidden="true" />
                       Not saved
@@ -1471,9 +1472,10 @@ const Editor = forwardRef<
                     draftSaved !== undefined &&
                     value.trim() !== '' && (
                       <span
-                        className={`flex items-center gap-1.5 transition-colors ${
+                        role="status"
+                        className={`t-label flex items-center gap-1.5 transition-colors ${
                           draftSaved
-                            ? 'text-emerald-500/80 light:text-emerald-700'
+                            ? 'text-emerald-300 light:text-emerald-700'
                             : 'text-[rgb(var(--color-text-dim))]'
                         }`}
                         title={
@@ -1510,7 +1512,7 @@ const Editor = forwardRef<
                   ReadinessMeter, beside the bar and the figure it belongs to, and
                   nowhere else in the footer. The target band is stated once, in
                   the header chip above. */}
-                <div className="order-2 w-full flex items-center gap-3 lg:contents">
+                <div className="order-2 w-full flex items-center gap-3 md:contents">
                   {/* Only while the response is empty, as the offer always was. It is
                       in the footer so the ruled lines stay clear for the first words. */}
                   {!value && !disabled && (
@@ -1520,7 +1522,7 @@ const Editor = forwardRef<
                     />
                   )}
                   {footerProgress}
-                  <div className="flex lg:order-2 max-lg:ml-auto">{footerAction}</div>
+                  <div className="flex md:order-2 max-md:ml-auto">{footerAction}</div>
                 </div>
               </div>
             </div>

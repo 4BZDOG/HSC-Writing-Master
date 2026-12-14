@@ -177,7 +177,7 @@ describe('the footer order and gaps', () => {
     render(<Editor {...baseProps} value="A draft." />);
 
     // The footer's own row, found from the words in it (the header has a row too).
-    const footerRow = screen.getByText('2 words').closest('[class*="lg:flex-nowrap"]');
+    const footerRow = screen.getByText('2 words').closest('[class*="md:flex-nowrap"]');
     expect(footerRow?.className).toContain('gap-x-4');
     expect(footerRow?.className).toContain('gap-y-2');
     // The status group: the words and the saved state, 12px apart.

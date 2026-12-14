@@ -133,3 +133,39 @@ describe('the outcome briefing is cached', () => {
     await screen.findByText(/the briefing text/i);
   });
 });
+
+describe('outcome brief lifecycle', () => {
+  it('falls back to a fresh explanation if the local cache cannot be read', async () => {
+    vi.mocked(AICache.get).mockRejectedValueOnce(new Error('storage unavailable'));
+    renderModal();
+    expect(await screen.findByText(/the briefing text/i)).toBeTruthy();
+    expect(explainOutcomeInContext).toHaveBeenCalledTimes(1);
+  });
+
+  it('ignores a late briefing when the same outcome is opened on another question', async () => {
+    let finish!: (value: string) => void;
+    explainOutcomeInContext.mockImplementationOnce(
+      () =>
+        new Promise<string>((resolve) => {
+          finish = resolve;
+        })
+    );
+    const first = renderModal();
+    await waitFor(() => expect(explainOutcomeInContext).toHaveBeenCalledTimes(1));
+    first.rerender(
+      <OutcomeDetailModal
+        isOpen
+        onClose={() => {}}
+        outcomes={[outcome]}
+        initialCode={outcome.code}
+        question="Describe a data structure."
+        totalMarks={2}
+      />
+    );
+    await screen.findByText(/the briefing text/i);
+    finish('Earlier answer.');
+    await waitFor(() => expect(store.size).toBe(2));
+    expect(screen.queryByText('Earlier answer.')).toBeNull();
+    expect(screen.getByText(/the briefing text/i)).toBeTruthy();
+  });
+});

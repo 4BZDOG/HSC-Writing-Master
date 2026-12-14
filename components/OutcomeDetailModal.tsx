@@ -6,12 +6,12 @@ import { CourseOutcome } from '../types';
 import { explainOutcomeInContext } from '../services/geminiService';
 import { AICache } from '../services/aiCache';
 import { renderBriefingText, getBandConfig } from '../utils/renderUtils';
-import { AlertCircle, Target, X, Loader2, ChevronRight, RefreshCw } from 'lucide-react';
+import { AlertCircle, PenLine, Target, X, Loader2, ChevronRight, RefreshCw } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useScrollLock } from '../hooks/useScrollLock';
 import { getCommandTermInfo, getTargetBand } from '../data/commandTerms';
-import { isFeatureLocked, planLabelForFeature } from '../services/entitlements';
-import { ContentLockOverlay, PlusLockChip } from './UpgradeModal';
+import { isFeatureLocked, describeAccess, requestUpgrade } from '../services/entitlements';
+import { isProxyConfigured } from '../services/aiCore';
 import type { PromptVerb } from '../types';
 import { PROSE_BLOCK } from '../utils/prose';
 import { parseOutcomeBriefing } from '../utils/outcomeBriefing';
@@ -35,6 +35,7 @@ import {
 interface OutcomeDetailModalProps {
   isOpen: boolean;
   onClose: () => void;
+  onWrite?: () => void;
   /** Every outcome linked to this question — one tab each. */
   outcomes: CourseOutcome[];
   /** The outcome that was clicked; opens on its tab. */
@@ -60,8 +61,9 @@ type ExplanationState =
   | { status: 'ready'; text: string }
   | { status: 'error'; message: string };
 
-const headingClass = 'text-sm font-semibold text-[rgb(var(--color-text-primary))]';
-const sectionClass = 'mt-7 first:mt-0';
+const headingClass =
+  't-display italic uppercase text-base font-bold text-[rgb(var(--color-text-primary))]';
+const sectionClass = 'min-w-0';
 
 /**
  * The briefing, set as its own blocks: one per heading the model wrote, each with
@@ -71,9 +73,9 @@ const sectionClass = 'mt-7 first:mt-0';
 const BriefingText: React.FC<{ text: string }> = ({ text }) => {
   const { lead, sections } = useMemo(() => parseOutcomeBriefing(text), [text]);
   return (
-    <div className="flex flex-col gap-4 animate-fade-in">
+    <div className="grid md:grid-cols-2 gap-4 animate-fade-in">
       {lead && (
-        <div className="t-body text-[rgb(var(--color-text-secondary))]">
+        <div className="md:col-span-2 max-w-prose t-body text-[rgb(var(--color-text-secondary))]">
           {renderBriefingText(lead)}
         </div>
       )}
@@ -91,9 +93,20 @@ const BriefingText: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
-const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
+// Each question owns its own in-flight work. A late answer can populate its
+// cache, but cannot update another question with the same outcome code.
+const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = (props) =>
+  props.isOpen && props.outcomes.length ? (
+    <OutcomeBrief
+      key={JSON.stringify([props.question, props.initialCode, props.outcomes.map((o) => o.code)])}
+      {...props}
+    />
+  ) : null;
+
+const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
   isOpen,
   onClose,
+  onWrite,
   outcomes,
   initialCode,
   question,
@@ -140,11 +153,6 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
   );
   const bandConfig = useMemo(() => getBandConfig(targetBand), [targetBand]);
 
-  // Identity-independent key for the tab set. `outcomes` is rebuilt by its
-  // parent's useMemo, so depending on the array itself would reset the modal on
-  // any render that happened to produce a new reference.
-  const outcomeKey = outcomes.map((o) => o.code).join('|');
-
   // The briefing is the paid half of this modal. The outcome's own syllabus
   // wording above it stays free — a student has to be able to read what is
   // being assessed — so the lock covers the AI panel alone, and locked means
@@ -152,19 +160,15 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
   // a 402 is a worse way to learn the price than a chip that says it up front.
   const briefingLocked = isFeatureLocked('outcomeBriefing');
 
-  // Re-open on whichever outcome was clicked, and start from a clean slate:
-  // the explanations are question-specific, so they must not outlive the modal
-  // IN MEMORY. They do outlive it on disk — `fetchExplanation` reads the cache
-  // first, so a re-open of the same question refills instantly rather than
-  // spending a second call. The reset stays because the modal can re-open on a
-  // DIFFERENT question, and stale text under a new heading is worse than a
-  // spinner.
+  const access = briefingLocked ? describeAccess('outcomeBriefing') : null;
+  const available = isProxyConfigured();
+  const mounted = useRef(false);
   useEffect(() => {
-    if (!isOpen) return;
-    setActiveCode(initialCode ?? outcomeKey.split('|')[0]);
-    setExplanations({});
-    requested.current.clear();
-  }, [isOpen, initialCode, outcomeKey]);
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
 
   const fetchExplanation = useCallback(
     async (outcome: CourseOutcome, { force = false } = {}) => {
@@ -180,7 +184,8 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
       // but still writes, because the opinion they just paid for is the one they
       // should be shown next time.
       if (!force) {
-        const cached = await AICache.get<string>(key);
+        const cached = await AICache.get<string>(key).catch(() => undefined);
+        if (!mounted.current) return;
         if (typeof cached === 'string' && cached) {
           setExplanations((prev) => ({
             ...prev,
@@ -195,7 +200,7 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
         setExplanations((prev) => ({ ...prev, [outcome.code]: { status: 'ready', text } }));
         // Best-effort: a cache that cannot be written must never cost the
         // student the briefing they already have on screen.
-        void AICache.set(key, text);
+        void AICache.set(key, text).catch(() => {});
       } catch (err) {
         // The message is kept for the record, but it is not shown: a service
         // error reads as a fault in the student's device, and the panel says
@@ -210,9 +215,9 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
   // Only the visible tab is fetched — opening the modal must not fire an AI
   // call for every linked outcome at once.
   useEffect(() => {
-    if (!isOpen || !activeOutcome || briefingLocked) return;
+    if (!isOpen || !activeOutcome || briefingLocked || !available) return;
     void fetchExplanation(activeOutcome);
-  }, [isOpen, activeOutcome, fetchExplanation, briefingLocked]);
+  }, [isOpen, activeOutcome, fetchExplanation, briefingLocked, available]);
 
   const focusTab = (index: number) => {
     const next = outcomes[(index + outcomes.length) % outcomes.length];
@@ -259,7 +264,7 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
       window.removeEventListener('resize', measureTabStrip);
       observer?.disconnect();
     };
-  }, [isOpen, tabCount, outcomeKey, measureTabStrip]);
+  }, [isOpen, tabCount, measureTabStrip]);
 
   // The active tab is kept in view. A key press or a tab click can land on one the
   // row has scrolled past, and the browser's own scrolling does not leave the fade's
@@ -273,7 +278,7 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
       { scrollLeft: strip.scrollLeft, clientWidth: strip.clientWidth }
     );
     if (left !== strip.scrollLeft) strip.scrollLeft = left;
-  }, [isOpen, activeCode, outcomeKey]);
+  }, [isOpen, activeCode]);
 
   if (!isOpen || !activeOutcome) return null;
 
@@ -299,20 +304,15 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
         role="dialog"
         aria-modal="true"
         aria-labelledby="outcome-brief-title"
-        // `max-w-xl`, not `2xl`. The briefing ran 95-100 characters against
-        // DesignSpec §4's measure rule, and the whole dialog is a reading
-        // surface — question, outcome statement, briefing — so the container is
-        // the thing that was too wide. §4 also records that capping the text
-        // inside a wide card was tried elsewhere and reverted: it reads as a
-        // defect rather than a margin. At 576px the briefing measures ~77.
+        // Separate reading columns keep the question beside the marking guide.
         style={ladderBandVars(targetBand)}
-        className="clip-stable w-full max-w-xl max-h-[90vh] flex flex-col rounded-surface border-2 band-edge bg-surface shadow-lg animate-fade-in-up overflow-hidden"
+        className="clip-stable w-full max-w-5xl max-h-[92dvh] flex flex-col rounded-surface border-2 band-edge bg-surface shadow-lg animate-fade-in-up overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* The head stays put while the body scrolls. Its tabs sit on its bottom
             edge, so the selected one opens onto the body beneath it. */}
         <header
-          className={`${HERO_HEAD_WASH} flex-shrink-0 px-5 sm:px-6 pt-5 ${hasTabs ? 'pb-0' : 'pb-5'} border-b border-[rgb(var(--color-border-secondary))]`}
+          className={`${HERO_HEAD_WASH} flex-shrink-0 px-5 sm:px-7 pt-4 ${hasTabs ? 'pb-0' : 'pb-4'} border-b border-[rgb(var(--color-border-secondary))]`}
         >
           <div className="flex items-start gap-4">
             <div aria-hidden="true" className={`${HERO_TILE} ${LADDER_SOLID}`}>
@@ -371,7 +371,7 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
                     aria-controls={isActive ? `outcome-panel-${outcome.code}` : undefined}
                     tabIndex={isActive ? 0 : -1}
                     onClick={() => setActiveCode(outcome.code)}
-                    className={`min-h-11 sm:min-h-0 sm:h-9 px-4 rounded-t-xl text-sm font-bold whitespace-nowrap inline-flex items-center gap-1.5 border border-b-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent ${
+                    className={`min-h-11 px-4 rounded-t-xl text-sm font-bold whitespace-nowrap inline-flex items-center gap-1.5 border border-b-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent ${
                       isActive
                         ? 'bg-[rgb(var(--color-bg-surface))] border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-primary))]'
                         : 'border-transparent text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))]/60'
@@ -400,79 +400,87 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
         {/* Body: the question this outcome is read against, the outcome itself,
             then the briefing. */}
         <div
-          role="tabpanel"
+          key={activeOutcome.code}
+          role={hasTabs ? 'tabpanel' : 'region'}
           id={`outcome-panel-${activeOutcome.code}`}
-          aria-labelledby={`outcome-tab-${activeOutcome.code}`}
+          aria-labelledby={hasTabs ? `outcome-tab-${activeOutcome.code}` : undefined}
+          aria-label={hasTabs ? undefined : 'Syllabus guidance'}
           tabIndex={0}
-          className="flex-1 overflow-y-auto px-5 sm:px-6 py-5 pb-8"
+          className="min-h-0 overflow-y-auto custom-scrollbar grid md:grid-cols-2 gap-5 sm:gap-6 px-4 sm:px-7 py-5 sm:py-6"
         >
-          <div className="rounded-xl bg-[rgb(var(--color-bg-surface-inset))] px-4 py-3.5">
-            {breadcrumb && breadcrumb.length > 0 && (
-              <div className="flex items-center gap-1 mb-2 flex-wrap">
-                {breadcrumb.map((crumb, i) => (
-                  <React.Fragment key={i}>
-                    {i > 0 && (
-                      <ChevronRight
-                        className="w-3 h-3 text-[rgb(var(--color-text-dim))] flex-shrink-0"
-                        aria-hidden="true"
-                      />
-                    )}
-                    <span className="t-label text-[rgb(var(--color-text-dim))] truncate max-w-[140px]">
-                      {crumb}
-                    </span>
-                  </React.Fragment>
-                ))}
-              </div>
-            )}
-            <p
-              className={`text-sm sm:text-base font-semibold ${PROSE_BLOCK} leading-snug text-[rgb(var(--color-text-primary))]`}
-            >
-              {question}
-            </p>
-            {verb && totalMarks ? (
-              <div className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
-                <span className={`t-label px-2 py-0.5 rounded-lg ${LADDER_SOLID}`}>
-                  {verbInfo?.term || verb}
-                </span>
-                <span className="t-label text-[rgb(var(--color-text-muted))]">
-                  {totalMarks} {totalMarks === 1 ? 'mark' : 'marks'} · Band {targetBand}
-                </span>
-                {/* The verb's own sheet, for what the verb asks. A quiet text
+          <div className={`min-w-0 space-y-5 ${!verb || !totalMarks ? 'md:col-span-2' : ''}`}>
+            <div className="rounded-2xl border border-slate-300 dark:border-white/10 bg-[rgb(var(--color-bg-surface-inset))] p-4 sm:p-5">
+              <h3 className={`${headingClass} mb-2`}>Your question</h3>
+              {breadcrumb && breadcrumb.length > 0 && (
+                <div className="flex items-center gap-1 mb-2 flex-wrap">
+                  {breadcrumb.map((crumb, i) => (
+                    <React.Fragment key={i}>
+                      {i > 0 && (
+                        <ChevronRight
+                          className="w-3 h-3 text-[rgb(var(--color-text-dim))] flex-shrink-0"
+                          aria-hidden="true"
+                        />
+                      )}
+                      <span className="t-label text-[rgb(var(--color-text-dim))] break-words">
+                        {crumb}
+                      </span>
+                    </React.Fragment>
+                  ))}
+                </div>
+              )}
+              <p
+                className={`text-base sm:text-lg font-semibold ${PROSE_BLOCK} leading-snug text-[rgb(var(--color-text-primary))]`}
+              >
+                {question}
+              </p>
+              {verb && totalMarks ? (
+                <div className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+                  <span className={`t-label px-2 py-0.5 rounded-lg ${LADDER_SOLID}`}>
+                    {verbInfo?.term || verb}
+                  </span>
+                  <span className="t-label text-[rgb(var(--color-text-muted))]">
+                    {totalMarks} {totalMarks === 1 ? 'mark' : 'marks'} · Band {targetBand}
+                  </span>
+                  {/* The verb's own sheet, for what the verb asks. A quiet text
                     link, not a button: it is a way into more reading, and it
                     sits where a student who wonders what EXPLAIN wants will
                     look. */}
-                {onVerbSheet && (
-                  <button
-                    type="button"
-                    onClick={onVerbSheet}
-                    className="ml-auto min-h-11 sm:min-h-0 inline-flex items-center text-sm font-medium underline underline-offset-4 decoration-[rgb(var(--color-border-primary))] text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-lg"
-                  >
-                    What does {verbInfo?.term || verb} ask for?
-                  </button>
-                )}
-              </div>
-            ) : null}
-          </div>
+                  {onVerbSheet && (
+                    <button
+                      type="button"
+                      onClick={onVerbSheet}
+                      className="ml-auto min-h-11 sm:min-h-0 inline-flex items-center text-sm font-medium underline underline-offset-4 decoration-[rgb(var(--color-border-primary))] text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-lg"
+                    >
+                      What does {verbInfo?.term || verb} ask for?
+                    </button>
+                  )}
+                </div>
+              ) : null}
+            </div>
 
-          {/* The outcome statement, quoted from the syllabus and set in the face
+            {/* The outcome statement, quoted from the syllabus and set in the face
               the exam paper uses, so it reads as the source and not as advice.
               Its heading says whose job this is, which the wording beneath it
               cannot: NESA writes about students, and the reader IS the student. */}
-          <section className={sectionClass}>
-            <h3 className={headingClass}>What you have to show</h3>
-            <p
-              className={`mt-2 border-l-2 border-[rgb(var(--color-border-primary))] pl-4 font-serif italic ${PROSE_BLOCK} t-body text-[rgb(var(--color-text-primary))]`}
-            >
-              {activeOutcome.description}
-            </p>
-          </section>
+            <section className={sectionClass}>
+              <h3 className={headingClass}>What you have to show</h3>
+              <p
+                className={`mt-3 border-l-[3px] border-[rgb(var(--band-rgb))] pl-4 font-serif italic ${PROSE_BLOCK} t-body text-[rgb(var(--color-text-primary))]`}
+              >
+                {activeOutcome.description}
+              </p>
+            </section>
 
-          {/* What the marker is looking for, from the verb and the marks alone.
+            {/* What the marker is looking for, from the verb and the marks alone.
               It is written before the AI briefing on purpose: it is free, it
               needs no call, and it is still there when the briefing is locked
               or fails to load. */}
+          </div>
           {verb && totalMarks ? (
-            <section className={sectionClass} aria-labelledby="outcome-marker-heading">
+            <section
+              className={`${sectionClass} md:border-l md:border-slate-300 md:dark:border-white/15 md:pl-6`}
+              aria-labelledby="outcome-marker-heading"
+            >
               <h3 id="outcome-marker-heading" className={headingClass}>
                 What the marker is looking for
               </h3>
@@ -484,14 +492,14 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
 
           {/* The briefing. */}
           <section
-            className={`${sectionClass} relative`}
+            className={`${sectionClass} md:col-span-2 border-t border-slate-300 dark:border-white/15 pt-4`}
             aria-labelledby="outcome-briefing-heading"
           >
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <h3 id="outcome-briefing-heading" className={`${headingClass} min-w-0`}>
                 How this outcome shows up in your answer
               </h3>
-              {briefingLocked && <PlusLockChip feature="outcomeBriefing" className="ml-auto" />}
+
               {!briefingLocked && state.status === 'ready' && (
                 <button
                   type="button"
@@ -505,23 +513,27 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
               )}
             </div>
 
-            {briefingLocked && (
-              <ContentLockOverlay feature="outcomeBriefing" className="rounded-xl" />
-            )}
-
-            <div className={`mt-3 min-h-[100px] ${briefingLocked ? 'select-none' : ''}`}>
-              {briefingLocked ? (
-                // A shape to sell, not a blur of nothing: locked, the panel
-                // shows the three questions the briefing answers, so what Plus
-                // buys is legible before it is bought.
-                <ul
-                  aria-hidden="true"
-                  className="space-y-2.5 t-body font-semibold text-[rgb(var(--color-text-muted))] blur-[1.5px]"
-                >
-                  <li>What this outcome is asking of you</li>
-                  <li>What a marker is looking for here</li>
-                  <li>How to show it in your answer</li>
-                </ul>
+            <div className="mt-2">
+              {access ? (
+                <div className="flex items-center justify-between gap-4 flex-wrap">
+                  <p className="text-sm text-[rgb(var(--color-text-secondary))]">
+                    {access.explanation}
+                  </p>
+                  {access.cta !== 'none' && (
+                    <button
+                      type="button"
+                      className={LADDER_TOOL}
+                      onClick={() => requestUpgrade('outcomeBriefing')}
+                    >
+                      {access.ctaLabel}
+                    </button>
+                  )}
+                </div>
+              ) : !available ? (
+                <p className="text-sm text-[rgb(var(--color-text-secondary))]">
+                  AI briefings are unavailable on this site. Use the syllabus wording and marking
+                  guidance above to plan your response.
+                </p>
               ) : state.status === 'loading' || state.status === 'idle' ? (
                 <div className="flex flex-col items-center justify-center h-24 gap-2.5">
                   {/* A spinner is motion that shows work happening. The text
@@ -576,25 +588,37 @@ const OutcomeDetailModal: React.FC<OutcomeDetailModalProps> = ({
           </section>
         </div>
 
-        {/* Footer — only when there is somewhere to go. The arrows the old
-            buttons carried are gone: a button already says what pressing it
-            does. Escape and the backdrop close the sheet too. */}
-        {hasTabs && (
-          <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex items-center justify-end gap-2 rounded-b-surface-inner flex-shrink-0">
-            <button
-              type="button"
-              onClick={() => focusTab(activeIndex - 1)}
-              className="min-h-11 sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
-            >
-              Previous outcome
-            </button>
-            <button
-              type="button"
-              onClick={() => focusTab(activeIndex + 1)}
-              className="min-h-11 sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
-            >
-              Next outcome
-            </button>
+        {/* The explicit writing action moves focus to the draft. Dismissal returns to the opener. */}
+        {(hasTabs || onWrite) && (
+          <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex flex-wrap items-center justify-end gap-2 rounded-b-surface-inner flex-shrink-0">
+            {hasTabs && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => focusTab(activeIndex - 1)}
+                  className="min-h-11 sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
+                >
+                  Previous outcome
+                </button>
+                <button
+                  type="button"
+                  onClick={() => focusTab(activeIndex + 1)}
+                  className="min-h-11 sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
+                >
+                  Next outcome
+                </button>
+              </>
+            )}
+            {onWrite && (
+              <button
+                type="button"
+                onClick={onWrite}
+                className={`${LADDER_SOLID} ml-auto flex items-center gap-2 min-h-11 px-4 py-2 rounded-xl font-bold text-sm`}
+              >
+                <PenLine className="w-4 h-4" aria-hidden="true" />
+                Go to my response
+              </button>
+            )}
           </div>
         )}
       </div>
