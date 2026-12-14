@@ -386,6 +386,20 @@ export default defineConfig(({ mode }) => {
               return 'admin';
             }
 
+            // The Teacher hub and the analysis only it uses. Without this rule
+            // the utils below would ride in the eager `core` chunk: every
+            // student would download class analytics, moderation and report
+            // builders they can never open. Nothing eager may import these
+            // modules (a student's work pack shares only utils/questionIndex).
+            if (
+              id.includes('/components/teacher/') ||
+              /\/utils\/(?:classRecords|moderation|assignments|revisionPlan|classReport|demoClass)\.ts$/.test(
+                id
+              )
+            ) {
+              return 'teacher';
+            }
+
             // aiDirect is reached ONLY through a dynamic import in aiCore (the
             // direct-provider fallback) and it statically pulls in the provider
             // SDK. Folded into the eager `core` chunk below it would drag 272 kB

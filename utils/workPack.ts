@@ -1,13 +1,8 @@
 import { z } from 'zod';
 import type { Course, EvaluationResult } from '../types';
 import type { JournalAttempt } from '../services/attemptJournal';
-import {
-  indexQuestions,
-  type ClassAttempt,
-  type ClassRecord,
-  type ClassStudent,
-  type QuestionSnapshot,
-} from './classRecords';
+import { indexQuestions } from './questionIndex';
+import type { ClassAttempt, ClassRecord, ClassStudent, QuestionSnapshot } from './classRecords';
 
 /**
  * A work pack: a student's marked answers, saved as one file to hand in.
