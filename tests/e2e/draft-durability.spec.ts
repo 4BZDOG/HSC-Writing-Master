@@ -87,7 +87,7 @@ const draftPromptId = (page: Page, text: string): Promise<string | null> =>
 /** Opens the question at `index` in the current dot point's question list. */
 const openQuestionAt = async (page: Page, index: number): Promise<void> => {
   await page.getByRole('button', { name: 'Change question' }).click();
-  await page.locator('button[aria-haspopup="listbox"]').last().click();
+  await page.getByRole('button', { name: /^Question: / }).click();
   const option = page.getByRole('option', { disabled: false }).nth(index);
   // The list fills a moment after it opens, so the option is awaited rather than clicked on sight.
   await option.waitFor({ state: 'visible', timeout: 20_000 });
@@ -102,10 +102,12 @@ const switchToSecondQuestion = (page: Page): Promise<void> => openQuestionAt(pag
  * A further tab on the same browser. The session is shared, so it is usually already signed
  * in and has no login form; the first tab's sign-in is what it needs.
  */
-const openIn = async (context: BrowserContext): Promise<Page> => {
+const openIn = async (context: BrowserContext, minimumQuestions = 1): Promise<Page> => {
   const page = await context.newPage();
   await page.goto('/');
   const loginForm = page.locator('#username');
+  // A cold Vite start may take longer than five seconds to show either surface.
+  await loginForm.or(page.locator('main')).first().waitFor({ state: 'visible', timeout: 60_000 });
   const signedInHere = await loginForm.waitFor({ state: 'visible', timeout: 5_000 }).then(
     () => true,
     () => false
@@ -126,7 +128,7 @@ const openIn = async (context: BrowserContext): Promise<Page> => {
       () => false
     ))
   ) {
-    await openFirstQuestion(page);
+    await openFirstQuestion(page, minimumQuestions);
   }
   // The first-run import and the curriculum settle a moment after the surface appears; a
   // question typed into before they finish can be reset by the reload they cause.
@@ -146,8 +148,9 @@ test.describe('draft durability', () => {
     const context = await browser.newContext();
 
     // Both tabs load the same question while it is still empty.
-    const a = await openIn(context);
-    const b = await openIn(context);
+    // Some syllabus points have only one free question. Both tabs need the same pair.
+    const a = await openIn(context, 2);
+    const b = await openIn(context, 2);
 
     await RESPONSE(a).fill('alpha draft');
     await expect(a.getByText(SAVED)).toBeVisible({ timeout: SLOW });
@@ -163,7 +166,7 @@ test.describe('draft durability', () => {
     expect(await storeHolds(b, 'alpha draft')).toBe(true);
 
     // A new tab opens on the question this browser last showed (Q2), so both are checked by choice.
-    const c = await openIn(context);
+    const c = await openIn(context, 2);
     await openQuestionAt(c, 0);
     await expect(RESPONSE(c)).toHaveValue('alpha draft');
     await openQuestionAt(c, 1);

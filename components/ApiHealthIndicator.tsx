@@ -1,6 +1,7 @@
 import React from 'react';
 import { Wifi, AlertTriangle } from 'lucide-react';
 import { useApiStatus } from '../hooks/useApiStatus';
+import { isProxyConfigured } from '../services/aiCore';
 import { ERROR_THRESHOLD } from '../services/geminiService';
 
 const ApiHealthIndicator: React.FC = () => {
@@ -40,7 +41,7 @@ const ApiHealthIndicator: React.FC = () => {
     // banner owns BLOCKED; the dot covers HEALTHY and DEGRADED only.
   }[state];
 
-  if (!config) return null;
+  if (!config || !isProxyConfigured()) return null;
 
   return (
     <div
