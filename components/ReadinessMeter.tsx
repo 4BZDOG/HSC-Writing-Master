@@ -1,3 +1,4 @@
+import { ChevronDown } from 'lucide-react';
 import React from 'react';
 import { ReadinessResult, getReadinessChroma } from '../utils/draftReadiness';
 
@@ -5,6 +6,7 @@ interface ReadinessMeterProps {
   readiness: ReadinessResult;
   /** Drop the word label and show just the bar + percentage, for tight rows. */
   compact?: boolean;
+  onOpenChecks?: () => void;
   className?: string;
   /** Replaces the track's width classes, so the footer can let the bar take the
    *  spare width of its group. */
@@ -29,7 +31,7 @@ interface ReadinessMeterProps {
  * so body-text contrast is never affected.
  */
 const ReadinessMeter: React.FC<ReadinessMeterProps> = React.memo(
-  ({ readiness, compact = false, className = '', barClassName }) => {
+  ({ readiness, compact = false, onOpenChecks, className = '', barClassName }) => {
     // One number: the % (bar, figure and ARIA value) is `percent`, the calibrated
     // readiness. The word comes from `label`, the hue from `chromaLevel` (capped
     // at the question's target band). All three are derived from the same level.
@@ -38,13 +40,28 @@ const ReadinessMeter: React.FC<ReadinessMeterProps> = React.memo(
 
     return (
       <div
-        className={`flex items-center gap-3 print:hidden ${className}`}
+        className={`flex items-center gap-x-2 gap-y-1 print:hidden ${compact ? '' : 'flex-wrap'} ${className}`}
         // print:hidden — a live pre-submission signal has no place on paper.
       >
         {!compact && (
-          <span className="t-label text-[rgb(var(--color-text-muted))] light:text-slate-600 sm:whitespace-nowrap">
-            {label}
-          </span>
+          <div className="flex items-baseline justify-between gap-2 w-full max-w-[22rem] text-[rgb(var(--color-text-secondary))]">
+            {onOpenChecks ? (
+              <button
+                type="button"
+                onClick={onOpenChecks}
+                aria-label="Draft readiness, open writing checks"
+                title="Check length, syllabus terms and structure"
+                className="t-label -my-2 py-2 inline-flex items-center gap-1 hover:underline underline-offset-4"
+              >
+                Draft readiness <ChevronDown aria-hidden="true" className="h-3.5 w-3.5" />
+              </button>
+            ) : (
+              <span className="t-label">Draft readiness</span>
+            )}
+            <span className="t-label text-[rgb(var(--color-text-muted))] light:text-slate-600">
+              {label}
+            </span>
+          </div>
         )}
         <div
           role="progressbar"

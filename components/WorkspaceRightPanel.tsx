@@ -410,27 +410,32 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   //
   // The free tier's remaining markings, VISIBLE rather than in a tooltip — see
   // the note in FreeEvalCounter. Renders nothing for anyone who isn't metered.
-  // `order-1`: the footer places the chip after the meter from `lg`, and first on
+  // `order-1`: the footer places the chip after the meter from `md`, and first on
   // the phone's status row (see the footer in Editor).
-  // `max-lg:ml-auto`: on the wrapped layout it sits at the right of its row, above
+  // `max-md:ml-auto`: on the wrapped layout it sits at the right of its row, above
   // Evaluate, rather than trailing the status text.
-  const footerCounter = <FreeEvalCounter className="order-1 max-lg:ml-auto" />;
+  const checkTrigger = useRef<HTMLButtonElement>(null);
+  const footerCounter = <FreeEvalCounter className="order-1 max-md:ml-auto" />;
 
   // The draft-readiness meter, which the button's accent is read against. Hidden
   // in Exam Mode exactly as Live Insights is, so nothing hints at scoring there.
   //
-  // Its label is the completeness word, and it is dropped only where the space
-  // cannot hold it. Measured, not guessed:
-  // - From `xl` the writing card is a 7/12 column, about 700px at 1280 and 790px
-  //   at 1440. The single row needs about 750px of footer, so the word goes
-  //   there and comes back at `2xl`, where the card is wide enough.
-  // - Below 375px (a 360px Android phone) the bar would have about 45px left
-  //   beside the word, so the word goes there too. The bar keeps the number and
-  //   the aria-label keeps the word for a screen reader.
-  // Everywhere else it stays, and that includes every phone at 375px and up.
+  // Keep the readiness label above the track at all widths and offer the
+  // detailed checks only once there is a draft for them to assess.
   const footerProgress = isExamMode ? undefined : (
     <ReadinessMeter
       readiness={readiness}
+      onOpenChecks={
+        wordCount > 0
+          ? () => {
+              const button = checkTrigger.current;
+              if (!button || button.disabled) return;
+              if (button.getAttribute('aria-expanded') === 'false') button.click();
+              button.focus({ preventScroll: true });
+              button.scrollIntoView?.({ block: 'start' });
+            }
+          : undefined
+      }
       className="flex-1 min-w-0"
       barClassName="flex-1 min-w-[2rem] max-w-xs"
     />
@@ -656,6 +661,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
       <div className="flex flex-col gap-4">
         {!isExamMode && (
           <DraftCheck
+            triggerRef={checkTrigger}
             insights={insights}
             wordCount={wordCount}
             missingTerms={keywordStats.missedInPriority}

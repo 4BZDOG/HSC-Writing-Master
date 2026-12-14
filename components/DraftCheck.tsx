@@ -25,6 +25,7 @@ import WordChip from './WordChip';
 const NO_TERMS: string[] = [];
 
 interface DraftCheckProps {
+  triggerRef?: React.Ref<HTMLButtonElement>;
   insights: WritingInsight[];
   /** The draft's word count, which decides which checks apply yet. */
   wordCount: number;
@@ -170,7 +171,14 @@ const CheckRow: React.FC<{
  * is nothing behind it.
  */
 const DraftCheck: React.FC<DraftCheckProps> = React.memo(
-  ({ insights, wordCount, missingTerms = NO_TERMS, onInsertTerm, defaultCollapsed = true }) => {
+  ({
+    triggerRef,
+    insights,
+    wordCount,
+    missingTerms = NO_TERMS,
+    onInsertTerm,
+    defaultCollapsed = true,
+  }) => {
     const [isCollapsed, setIsCollapsed] = useState(defaultCollapsed);
     const panelId = useId();
     // No reset key: this panel is about the student's own draft, which follows
@@ -195,6 +203,7 @@ const DraftCheck: React.FC<DraftCheckProps> = React.memo(
     return (
       <div className={`${PANEL_SURFACE} edge-ink animate-fade-in`}>
         <button
+          ref={triggerRef}
           onClick={() => setIsCollapsed((c) => !c)}
           disabled={resting}
           aria-expanded={resting ? undefined : !isCollapsed}

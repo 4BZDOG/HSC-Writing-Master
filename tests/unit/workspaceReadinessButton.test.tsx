@@ -149,7 +149,7 @@ describe('the Evaluate button + readiness meter (step 4)', () => {
 
   it('colours a substantial but unfinished draft by the level it has reached, short of "Ready to submit"', () => {
     renderPanel({ userAnswer: SUBSTANTIAL_DRAFT });
-    const button = screen.getByRole('button', { name: /draft readiness/i });
+    const button = screen.getByRole('button', { name: /evaluate — draft readiness/i });
     // Colour climbs with the draft: a draft that has reached a level shows that
     // level's calibrated colour, so the button is no longer the neutral indigo.
     expect(button.className).toContain('band-solid');
@@ -158,7 +158,7 @@ describe('the Evaluate button + readiness meter (step 4)', () => {
 
   it('paints a ready draft in the band fill, labelled in its own ink', () => {
     renderPanel({ userAnswer: READY_DRAFT });
-    const button = screen.getByRole('button', { name: /draft readiness/i });
+    const button = screen.getByRole('button', { name: /evaluate — draft readiness/i });
     // `band-solid` carries the ink that clears AA on every band; white on the
     // band fill measured 3.1:1 in the dark theme, so the label must not set it.
     expect(button.className).toContain('band-solid');
