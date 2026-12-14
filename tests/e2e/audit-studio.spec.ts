@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { signIn, clearOnboarding } from './support/workspace';
+import { signIn, clearOnboarding, openHeaderTool } from './support/workspace';
 
 test('audit loading contains focus and the readouts stay under their headings', async ({
   page,
@@ -15,10 +15,7 @@ test('audit loading contains focus and the readouts stay under their headings', 
   await clearOnboarding(page);
   // The import toast has its own deliberate Tab stop above the modal.
   await expect(page.locator('[data-focus-trap-companion]')).toHaveCount(0, { timeout: 15000 });
-  const open = async () => {
-    await page.getByRole('button', { name: 'Admin tools' }).click();
-    await page.getByRole('button', { name: 'Content Audit Studio' }).click();
-  };
+  const open = () => openHeaderTool(page, /^Content Audit Studio$/);
   await open();
   const loading = page.getByRole('dialog', { name: 'Opening the studio' });
   const cancel = loading.getByRole('button', { name: 'Cancel' });

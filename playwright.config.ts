@@ -1,5 +1,16 @@
 import { defineConfig, devices, type PlaywrightTestConfig } from '@playwright/test';
 
+// The Playwright Actions container runs as root but GitHub sets HOME to a
+// directory owned by pwuser. Firefox refuses to start with that mismatch.
+// Set the runner's home only in that container, leaving local browsers alone.
+if (
+  process.env.GITHUB_ACTIONS === 'true' &&
+  process.getuid?.() === 0 &&
+  process.env.HOME === '/github/home'
+) {
+  process.env.HOME = '/root';
+}
+
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
