@@ -44,8 +44,16 @@ export const FOCUS_SPLIT_STEP = 24;
 export const maxFocusPromptHeight = (viewportHeight: number): number =>
   Math.max(FOCUS_PROMPT_MIN, viewportHeight - FOCUS_CHROME_RESERVE - FOCUS_WRITING_CARD_MIN);
 
-/** The same ceiling as a CSS length, so the cap follows a window resize in the same frame. */
-export const FOCUS_PROMPT_MAX_CSS = `calc(100dvh - ${FOCUS_CHROME_RESERVE + FOCUS_WRITING_CARD_MIN}px)`;
+/**
+ * The same ceiling as a CSS length, so the cap follows a window resize in the same frame.
+ *
+ * Floored at `FOCUS_PROMPT_MIN`, as `maxFocusPromptHeight` is. Without the floor the cap
+ * fell below the card's own chrome on every laptop and tablet under 830px tall: 170px at
+ * 1280x720 and 218px at 1024x768, where the header and the footer row took all of it and
+ * the question was squeezed to a sliver of blank body. On a window that short the page
+ * scrolls a little instead, and the question stays readable.
+ */
+export const FOCUS_PROMPT_MAX_CSS = `max(${FOCUS_PROMPT_MIN}px, calc(100dvh - ${FOCUS_CHROME_RESERVE + FOCUS_WRITING_CARD_MIN}px))`;
 
 /**
  * The writing card's floor in Focus Mode: whatever the window has left under the

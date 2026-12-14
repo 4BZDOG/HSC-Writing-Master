@@ -68,7 +68,9 @@ export const HandwritingWellPrompt: React.FC<HandwritingWellPromptProps> = ({ lo
     className="inline-flex items-center gap-1.5 shrink-0 h-11 sm:h-9 min-w-11 sm:min-w-9 justify-center px-2.5 rounded-full border border-dashed border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:border-[rgb(var(--color-accent))] transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
   >
     <Camera className="w-4 h-4 shrink-0" aria-hidden="true" />
-    {locked && <PlusLockChip feature="handwritingUpload" className="shrink-0" />}
+    {/* The lock alone below 1600px: spelt out, "Coming soon" took the room the
+        readiness meter needs in the 1280px two-column layout. */}
+    {locked && <PlusLockChip feature="handwritingUpload" compactBelowWide className="shrink-0" />}
   </button>
 );
 

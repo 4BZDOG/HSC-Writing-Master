@@ -170,6 +170,31 @@ test.describe('Focus Mode question stays in view', () => {
       .toBe(true);
   });
 
+  for (const size of [
+    { width: 1280, height: 720 },
+    { width: 1024, height: 768 },
+  ]) {
+    test(`stacked on a ${size.width}x${size.height} window, the question card keeps a readable body`, async ({
+      page,
+      isMobile,
+    }) => {
+      test.skip(!!isMobile, 'a phone has no splitter: below sm the cards keep their own height');
+      await page.setViewportSize(size);
+      await openWorkspace(page);
+      await page.getByRole('button', { name: 'Focus mode' }).first().click();
+
+      // The ceiling used to be the window less 550px, which on these windows was
+      // smaller than the card's header and footer together: the body was 40px and
+      // the question could not be seen at all.
+      await expect
+        .poll(async () => {
+          const g = await promptGeometry(page);
+          return !!g && g.body.height > 60;
+        })
+        .toBe(true);
+    });
+  }
+
   test('a question card dragged to its smallest height still shows the question', async ({
     page,
     isMobile,

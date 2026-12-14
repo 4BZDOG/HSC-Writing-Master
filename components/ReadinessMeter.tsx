@@ -44,7 +44,10 @@ const ReadinessMeter: React.FC<ReadinessMeterProps> = React.memo(
         // print:hidden — a live pre-submission signal has no place on paper.
       >
         {!compact && (
-          <div className="flex items-baseline justify-between gap-2 w-full max-w-[22rem] text-[rgb(var(--color-text-secondary))]">
+          // Each label is kept whole. In the 1280px two-column layout the meter is
+          // narrow, and "Draft readiness" and "Start writing" each broke onto two
+          // lines. Now the word drops under the name when there is no room beside it.
+          <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 w-full max-w-[22rem] whitespace-nowrap text-[rgb(var(--color-text-secondary))]">
             {onOpenChecks ? (
               <button
                 type="button"

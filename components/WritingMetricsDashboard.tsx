@@ -494,7 +494,9 @@ export const WritingMetricsDashboard: React.FC<WritingMetricsDashboardProps> = R
     // the band-tinted surface: the writing card it belongs to is neutral, and a
     // band-coloured border on the timer read as a different object beside it.
     return (
-      <div className={isExamMode ? EXAM_PANEL_SURFACE : `${PANEL_SURFACE} edge-ink`}>
+      <div
+        className={`metrics-strip ${isExamMode ? EXAM_PANEL_SURFACE : `${PANEL_SURFACE} edge-ink`}`}
+      >
         {/* The divider only earns its place when something sits below it —
             collapsed, it doubled up with the card's own bottom border. */}
         {/* The header row. Its tone follows the disclosure exactly as every other
@@ -516,8 +518,15 @@ export const WritingMetricsDashboard: React.FC<WritingMetricsDashboardProps> = R
               and syllabus coverage answer to it. */}
           <div className="flex flex-1 items-center gap-4 sm:gap-6 px-4 sm:px-5 py-2.5 min-w-0">
             {/* The same 40px tile the other panels' headers carry, so the timer's
-                row reads as a header and not as a bare strip. */}
-            <div className={`${REFERENCE_TILE} ${REFERENCE_TILE_NEUTRAL} max-sm:hidden`}>
+                row reads as a header and not as a bare strip. It gives way first
+                when the strip is narrow (`.metrics-tile` in index.css): in the
+                1280px two-column layout the row is about 690px wide, and with the
+                tile there the word and term counts were cut to "0 words of abo…"
+                and "0 of 8 syllabus t…". The figures are the point; the tile is
+                decoration. */}
+            <div
+              className={`metrics-tile ${REFERENCE_TILE} ${REFERENCE_TILE_NEUTRAL} max-sm:hidden`}
+            >
               <Timer className="w-4 h-4" aria-hidden="true" />
             </div>
             {/* The caption sits BESIDE the figure, not under it.
