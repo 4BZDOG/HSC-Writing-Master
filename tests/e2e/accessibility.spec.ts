@@ -241,7 +241,12 @@ test.describe('brand-coloured text meets its contrast floor', () => {
   test.skip(({ isMobile }) => !!isMobile, 'measured once, at desktop width');
 
   test('in both themes', async ({ page }) => {
-    await page.setViewportSize({ width: 1400, height: 900 });
+    // 1680px, not a narrower laptop width: below 1600px the writing card's mode
+    // labels and Coming soon chips are icons, their words kept for screen
+    // readers only. At 1400px that hid two brand-coloured readings and left the
+    // count at 5, so the guard below failed with the workspace open. Measured
+    // where the words show, the chips are checked as well as counted.
+    await page.setViewportSize({ width: 1680, height: 900 });
     await signIn(page);
     await clearOnboarding(page);
     await openFirstQuestion(page);
