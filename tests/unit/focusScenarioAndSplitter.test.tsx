@@ -5,6 +5,7 @@ import PromptDisplay from '../../components/PromptDisplay';
 import FocusSplitter from '../../components/FocusSplitter';
 import {
   FOCUS_PROMPT_HEIGHT_KEY,
+  FOCUS_PROMPT_MAX_CSS,
   FOCUS_PROMPT_MIN,
   maxFocusPromptHeight,
   readFocusPromptHeight,
@@ -273,5 +274,17 @@ describe('the stored question-card height', () => {
   it('clamps against the window height when no viewport is given, as the splitter does', () => {
     window.localStorage.setItem(FOCUS_PROMPT_HEIGHT_KEY, '5000');
     expect(readFocusPromptHeight()).toBe(maxFocusPromptHeight(window.innerHeight));
+  });
+});
+
+describe('the question card ceiling in CSS', () => {
+  // A short laptop or a tablet in landscape (1280x720, 1024x768) left the old
+  // `calc(100dvh - 550px)` at 170 to 218px, under the card's own header and footer,
+  // so the question was hidden. The CSS cap must agree with the splitter's maximum,
+  // which never falls below the card's minimum.
+  it('never falls below the splitter minimum', () => {
+    expect(FOCUS_PROMPT_MAX_CSS.startsWith(`max(${FOCUS_PROMPT_MIN}px, `)).toBe(true);
+    expect(maxFocusPromptHeight(720)).toBe(FOCUS_PROMPT_MIN);
+    expect(maxFocusPromptHeight(768)).toBe(FOCUS_PROMPT_MIN);
   });
 });

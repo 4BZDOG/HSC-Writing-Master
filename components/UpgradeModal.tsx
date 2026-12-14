@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { createPortal } from 'react-dom';
 import { useFocusTrap } from '../hooks/useFocusTrap';
-import { Crown, Lock, Check, Sparkles, X, Zap, TrendingUp } from 'lucide-react';
+import { Crown, Lock, Check, Sparkles, X, Zap, TrendingUp, Clock } from 'lucide-react';
 import { User } from '../types';
 import {
   PREMIUM_FEATURES,
@@ -76,26 +76,43 @@ export const PlusLockChip: React.FC<{
    * neighbouring buttons. The name is still in the accessible text.
    */
   compactOnPhone?: boolean;
-}> = ({ className = '', feature, compactOnPhone = false }) =>
-  lockLabelFor(feature) === PLAN_SHORT_LABELS.plus && !isPlusOnSale() ? (
+  /**
+   * The same, below 1600px: for a chip inside the writing card's own controls,
+   * whose labels are icons below that width too (DesignSpec, "The writing card's
+   * footer and header tools"). Spelt out, "Coming soon" was the widest thing in the
+   * header tray and in the footer, and in the 1280px two-column layout the footer's
+   * copy left the readiness meter so little room that its two labels broke onto
+   * four lines.
+   */
+  compactBelowWide?: boolean;
+}> = ({ className = '', feature, compactOnPhone = false, compactBelowWide = false }) => {
+  // The word is kept for assistive technology and the tooltip whenever it is hidden,
+  // and an icon stands in for it, so a compact chip is never an empty amber box.
+  const wordClass = compactBelowWide
+    ? 'max-[1599px]:sr-only'
+    : compactOnPhone
+      ? 'max-sm:sr-only'
+      : '';
+  const soonIconClass = compactBelowWide
+    ? 'w-2.5 h-2.5 min-[1600px]:hidden'
+    : compactOnPhone
+      ? 'w-2.5 h-2.5 sm:hidden'
+      : '';
+  const chip = `t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`;
+  const label = lockLabelFor(feature);
+  return label === PLAN_SHORT_LABELS.plus && !isPlusOnSale() ? (
     // Plus is not on sale, so a lock would promise a purchase. Coming soon says the truth.
-    <span
-      className={`t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`}
-    >
-      {compactOnPhone ? <span className="max-sm:sr-only">Coming soon</span> : 'Coming soon'}
+    <span className={chip} title={wordClass ? 'Coming soon' : undefined}>
+      {soonIconClass && <Clock aria-hidden="true" className={soonIconClass} />}
+      {wordClass ? <span className={wordClass}>Coming soon</span> : 'Coming soon'}
     </span>
   ) : (
-    <span
-      className={`t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`}
-    >
+    <span className={chip}>
       <Lock className="w-2.5 h-2.5" />{' '}
-      {compactOnPhone ? (
-        <span className="max-sm:sr-only">{lockLabelFor(feature)}</span>
-      ) : (
-        lockLabelFor(feature)
-      )}
+      {wordClass ? <span className={wordClass}>{label}</span> : label}
     </span>
   );
+};
 
 /**
  * Blurred content overlay — shown over locked content (sample answers,

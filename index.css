@@ -1502,6 +1502,22 @@ a:focus-visible,
 }
 
 /*
+ * The writing metrics strip (WritingMetricsDashboard): the clock, then the word and
+ * syllabus term counts, then the controls. Measured on the strip, not the viewport,
+ * because the strip is at its narrowest in the 1280px two-column layout (~690px) and
+ * widest on a tablet, where it spans the page. Below 46rem the timer's decorative
+ * tile is dropped, so the two counts beside the clock are never truncated.
+ */
+.metrics-strip {
+  container-type: inline-size;
+}
+@container (max-width: 46rem) {
+  .metrics-tile {
+    display: none;
+  }
+}
+
+/*
  * The AI wait card sizes itself to the box it covers.
  *
  * A wait is laid over whatever surface started the request (components/AiBusyOverlay,
@@ -2096,7 +2112,8 @@ a:focus-visible,
  * `tests/unit/verbRibbonChrome.test.tsx` measures the ink on every tier.
  */
 .ribbon-bar {
-  background: linear-gradient(90deg, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0.2) 100%), rgb(var(--band-ink));
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0.2) 100%), rgb(var(--band-ink));
 }
 [data-theme='light'] .ribbon-bar {
   background-color: rgb(var(--band-bar));

@@ -1072,14 +1072,16 @@ const Editor = forwardRef<
                         >
                           <GraduationCap className="w-3.5 h-3.5" />
                           <span className="hidden min-[1600px]:inline">Exam</span>
-                          {/* A lock alone on a phone. The "Plus" chip was the
-                              widest thing in this bar, and at 390px it pushed
-                              focus mode off the end of a strip that scrolls
-                              with nothing to say it does. */}
+                          {/* A lock alone below 1600px, as the mode labels are.
+                              The "Plus" chip was the widest thing in this bar,
+                              and at 390px it pushed focus mode off the end of a
+                              strip that scrolls with nothing to say it does. At
+                              1280 its "Coming soon" was the loudest thing in the
+                              writing card's header. */}
                           {isFeatureLocked('examMode') && (
                             <PlusLockChip
                               feature="examMode"
-                              compactOnPhone
+                              compactBelowWide
                               className="ml-0.5 max-sm:absolute max-sm:top-0 max-sm:right-0 max-sm:px-0"
                             />
                           )}
