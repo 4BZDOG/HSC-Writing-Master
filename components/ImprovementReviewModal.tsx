@@ -1049,7 +1049,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                   key={v.id}
                   onClick={() => chooseView(v.id)}
                   aria-pressed={view === v.id}
-                  className={`t-label relative inline-flex flex-1 sm:flex-none items-center justify-center min-h-11 lg:min-h-0 px-3 md:max-lg:px-2 max-sm:px-1 max-sm:!text-[11px] py-1.5 rounded-lg transition-colors sm:whitespace-nowrap touch-manipulation ${
+                  className={`t-label relative inline-flex flex-1 sm:flex-none items-center justify-center min-h-11 lg:min-h-0 px-3 md:max-lg:px-2 max-sm:px-1 py-1.5 rounded-lg transition-colors sm:whitespace-nowrap touch-manipulation ${
                     view === v.id
                       ? // A neutral raised segment; the band shows as a rule along its foot.
                         "bg-white text-slate-900 ring-1 ring-slate-500 shadow-sm dark:bg-white/[0.12] dark:text-white dark:ring-white/25 after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:rounded-full after:bg-[rgb(var(--next-rgb))] after:content-['']"

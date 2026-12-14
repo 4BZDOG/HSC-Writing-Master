@@ -44,7 +44,7 @@ export default function RevisionBuilder({ edits, excluded, onChange, runs, fontS
               {runs.slice(0, edit.start).join('')}
               <span
                 ref={highlight}
-                className="rounded bg-[rgb(var(--next-rgb)/0.18)] underline decoration-[rgb(var(--next-rgb))] underline-offset-4"
+                className="rounded-lg bg-[rgb(var(--next-rgb)/0.18)] underline decoration-[rgb(var(--next-rgb))] underline-offset-4"
               >
                 {runs.slice(edit.start, edit.end + 1).join('') || (
                   <span
