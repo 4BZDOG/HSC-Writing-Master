@@ -235,7 +235,7 @@ describe('fetchMyReportHistory', () => {
 
     expect(fromMock).toHaveBeenCalledWith('response_events');
     expect(selectMock.mock.calls[0][0]).toBe(
-      'mark, band, word_count, created_at, prompts(verb,total_marks,dot_points(sub_topics(topics(name,courses(id,legacy_id,name)))))'
+      'mark, band, total_marks, word_count, created_at, prompts(verb,total_marks,dot_points(sub_topics(topics(name,courses(id,legacy_id,name)))))'
     );
     expect(eqMock).toHaveBeenCalledWith('user_id', 'user-1');
     expect(orderMock).toHaveBeenCalledWith('created_at', { ascending: false });

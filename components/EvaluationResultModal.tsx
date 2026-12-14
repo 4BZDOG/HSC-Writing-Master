@@ -5,7 +5,7 @@ import EvaluationDisplay from './EvaluationDisplay';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
-import { X, FileCheck, ArrowUpCircle, Check } from 'lucide-react';
+import { X, FileCheck, ArrowUpCircle, Check, RotateCw, Loader2 } from 'lucide-react';
 import { isFeatureLocked } from '../services/entitlements';
 import { stripHtmlTags, getBandConfig } from '../utils/renderUtils';
 import { marksLabel } from '../utils/marksLabel';
@@ -29,6 +29,7 @@ import { levelFrameVars, resultLevels } from '../utils/reportLevels';
 interface EvaluationResultModalProps {
   isOpen: boolean;
   onClose: () => void;
+  resultSave?: import('../hooks/useResultSave').ResultSave;
   result: EvaluationResult;
   prompt: Prompt;
   userAnswer: string;
@@ -58,6 +59,7 @@ const MeshOverlay = ({ opacity = 'opacity-[0.05]' }: { opacity?: string }) => (
 const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
   isOpen,
   onClose,
+  resultSave,
   result,
   prompt,
   userAnswer,
@@ -71,6 +73,18 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
   hierarchy,
   onOpenProgressReport,
 }) => {
+  const state = resultSave?.state;
+  const retry = state === 'failed' || state === 'queued';
+  const statusText = state
+    ? {
+        saving: 'Saving…',
+        queued: 'Saved locally · Retry sync',
+        failed: 'Save failed · Retry',
+        synced: 'Saved to account',
+        local: 'Saved on device',
+      }[state]
+    : 'Open your answers';
+  const StatusIcon = retry ? RotateCw : state === 'saving' ? Loader2 : state ? Check : FileCheck;
   const [mounted, setMounted] = useState(false);
   // The footer's note on what "Use this version" does, named by the button it
   // describes. It must be called before the early return below.
@@ -168,35 +182,27 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
             className="relative z-10 sm:ml-auto sm:mr-4 max-sm:order-last"
           />
 
-          {/* The auto-save note collapses to its tick icon on phones so the
-              close button always stays on screen. */}
           <div className="flex items-center gap-2 sm:gap-3 relative z-10 shrink-0">
-            {onOpenProgressReport ? (
+            {(state || onOpenProgressReport) && (
               <button
                 type="button"
-                onClick={onOpenProgressReport}
-                className="t-label flex items-center gap-2 p-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-black/25 text-white border border-white/60 hover:bg-black/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
-                title="This marked response has been auto-saved. Open your answers"
+                disabled={!retry && !onOpenProgressReport}
+                onClick={retry ? resultSave?.retry : onOpenProgressReport}
+                title={statusText}
+                aria-label={
+                  statusText +
+                  (!retry && state && onOpenProgressReport ? '. Open your answers' : '')
+                }
+                className="t-label flex items-center gap-2 p-2.5 rounded-xl bg-black/25 text-white border border-white/60 focus-visible:ring-2 focus-visible:ring-white"
               >
-                <Check className="w-4 h-4" />
-                <span className="hidden md:inline whitespace-nowrap">Auto-Saved to Library</span>
-                <span className="md:hidden sr-only">
-                  Auto-saved to your library. Open your answers
+                <StatusIcon
+                  aria-hidden="true"
+                  className={'w-4 h-4 ' + (state === 'saving' ? 'animate-spin' : '')}
+                />
+                <span role="status" className="max-md:sr-only whitespace-nowrap">
+                  {statusText}
                 </span>
               </button>
-            ) : (
-              <div
-                className="t-label flex items-center gap-2 p-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-black/25 text-white border border-white/60"
-                title="This marked response has been auto-saved to your library"
-              >
-                <Check className="w-4 h-4" />
-                <span className="hidden md:inline whitespace-nowrap">Auto-Saved to Library</span>
-                {/* A `title` on a div is not an accessible name — the element has
-                    no role to carry one — so below `md` this note collapsed to a
-                    tick that said nothing at all to a screen reader. The text
-                    stays readable there; only its pixels are given up. */}
-                <span className="md:hidden sr-only">Auto-saved to your library</span>
-              </div>
             )}
 
             <div className="w-px h-8 bg-white/30 sm:mx-2"></div>

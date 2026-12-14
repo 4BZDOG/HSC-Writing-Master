@@ -157,6 +157,7 @@ interface WorkspaceProps {
   userAnswer: string;
   debouncedUserAnswer: string;
   setUserAnswer: (val: string) => void;
+  resultSave?: import('../hooks/useResultSave').ResultSave;
   evaluationResult: EvaluationResult | null;
   isEvaluating: boolean;
   evaluationError: string | null;
@@ -213,6 +214,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   userAnswer,
   debouncedUserAnswer,
   setUserAnswer,
+  resultSave,
   evaluationResult,
   isEvaluating,
   evaluationError,
@@ -1036,6 +1038,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           currentPrompt={currentPrompt}
           syllabus={syllabusPlacement}
           isEvaluating={isEvaluating}
+          resultSave={resultSave}
           evaluationResult={evaluationResult}
           evaluationError={evaluationError}
           onEvaluate={onInternalEvaluate}

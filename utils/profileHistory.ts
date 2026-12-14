@@ -60,6 +60,7 @@ export type ScoredAttempt = OwnAttempt & { band: number };
 
 /** One row of `response_events`, with the question embedded as `prompts`. */
 export interface OwnEventRow {
+  total_marks?: number | null;
   mark: number | null;
   band: number | null;
   word_count: number | null;
@@ -164,7 +165,7 @@ export const toOwnAttempts = (rows: OwnEventRow[], options: OwnAttemptOptions = 
     }
     const prompt = firstOf(row.prompts);
     const verb = prompt?.verb?.trim() ? prompt.verb.trim().toUpperCase() : null;
-    const totalMarks = finiteOrNull(prompt?.total_marks);
+    const totalMarks = finiteOrNull(row.total_marks ?? prompt?.total_marks);
     const attempt: OwnAttempt = {
       at: row.created_at,
       band: finiteOrNull(row.band),

@@ -62,6 +62,7 @@ interface WorkspaceRightPanelProps {
    *  readiness meter toward the terms the question itself names. */
   syllabus?: SyllabusPlacement;
   isEvaluating: boolean;
+  resultSave?: import('../hooks/useResultSave').ResultSave;
   evaluationResult: EvaluationResult | null;
   evaluationError: string | null;
   onEvaluate: () => void;
@@ -111,6 +112,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   currentPrompt,
   syllabus,
   isEvaluating,
+  resultSave,
   evaluationResult,
   evaluationError,
   onEvaluate,
@@ -243,8 +245,10 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
       text: 'text-white',
     };
 
-    // Neutral until the draft is ready to submit (readiness shows no band colour
-    // below that; see `chromaLevel`), and always neutral in Exam Mode.
+    // Neutral while the draft is empty (or barely started) and always in Exam
+    // Mode. Otherwise it takes the colour the draft has earned so far: the level's
+    // calibrated ceiling below "Ready to submit", the question's top colour at it
+    // (see `chromaLevel`).
     if (readiness.isNeutral || readiness.chromaLevel === 0 || isExamMode) return neutralConfig;
 
     // Substance to evaluate, coach mode: the band's own fill, drawn flat from
@@ -442,14 +446,12 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
 
   const evaluateButton = (
     <>
-      {/* Said on screen beside the button at a desktop width, so a student
-          sees why it is muted without hovering. On a phone it stays for the
-          screen reader only: the footer has no room for it there. */}
+      {/* The reason the button is muted, for a screen reader and for the
+          button's aria-describedby. Not drawn: on a desktop it took ~200px of the
+          footer's one row and left the readiness bar 32px wide, while the meter
+          beside it already says "Start writing" for an empty draft. */}
       {!isEvaluating && draftEmpty && (
-        <span
-          id={emptyHintId}
-          className="sr-only sm:not-sr-only t-label self-center mr-3 whitespace-nowrap text-[rgb(var(--color-text-muted))]"
-        >
+        <span id={emptyHintId} className="sr-only">
           Write a response first, then evaluate
         </span>
       )}
@@ -697,6 +699,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
         <EvaluationResultModal
           isOpen={!!evaluationResult && !reviewOpen}
           onClose={geminiHandlers.resetEvaluation}
+          resultSave={resultSave}
           result={evaluationResult}
           prompt={currentPrompt}
           userAnswer={evaluatedAnswer}

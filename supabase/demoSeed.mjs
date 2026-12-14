@@ -828,6 +828,7 @@ async function main() {
     prompt_id: promptIds.get(a.promptId),
     user_id: userIds.get(a.username),
     mark: a.mark,
+    total_marks: a.totalMarks,
     band: a.band,
     word_count: a.wordCount,
     created_at: isoDaysAgo(a.daysAgo),

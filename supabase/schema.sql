@@ -1124,9 +1124,7 @@ end; $$;
 -- current-standing views stay simple. This append-only log records every
 -- evaluation as it happens — the substrate for progress-over-time (a student's
 -- band trend). Deliberately separate, mirroring ai_model_usage beside ai_usage:
--- the client appends here best-effort alongside the responses upsert, so a lost
--- event only means a shorter trend, never a broken mark. Tiny rows (no draft
--- text), so no retention job is needed at this scale.
+-- One row per marked attempt. Older rows have no denominator snapshot.
 create table if not exists public.response_events (
   id         uuid primary key default gen_random_uuid(),
   prompt_id  uuid not null references public.prompts (id) on delete cascade,
@@ -1151,6 +1149,42 @@ create policy response_events_read on public.response_events for select
 drop policy if exists response_events_insert on public.response_events;
 create policy response_events_insert on public.response_events for insert
   with check (user_id = auth.uid());
+
+alter table public.response_events add column if not exists total_marks int;
+
+-- One transaction per evaluation. Its UUID and timestamp survive offline replay.
+-- A duplicate is a successful no-op. A delayed result belongs in history but
+-- cannot replace a newer mark in the picker. Both writes use the caller's RLS.
+create or replace function public.save_marked_attempt(
+  p_attempt uuid, p_owner uuid, p_prompt uuid, p_at timestamptz,
+  p_total int, p_draft text, p_words int, p_result jsonb
+) returns void language plpgsql security invoker set search_path = public as $$
+declare
+  v_mark int := (p_result->>'overallMark')::int;
+  v_band int := (p_result->>'overallBand')::int;
+begin
+  if auth.uid() is null or p_owner is distinct from auth.uid() then
+    raise exception 'Account changed';
+  end if;
+  if p_total is null or p_total <= 0 or v_mark is null or v_band is null then
+    raise exception 'Incomplete attempt';
+  end if;
+  insert into public.response_events(id,user_id,prompt_id,created_at,mark,band,total_marks,word_count)
+    values(p_attempt,p_owner,p_prompt,p_at,v_mark,v_band,p_total,p_words)
+    on conflict (id) do nothing;
+  if not found then return; end if;
+
+  insert into public.responses as current_row
+    (user_id,prompt_id,created_at,updated_at,draft,word_count,overall_mark,overall_band,evaluation)
+    values(p_owner,p_prompt,p_at,p_at,p_draft,p_words,v_mark,v_band,p_result)
+    on conflict (user_id,prompt_id) do update set
+      updated_at=excluded.updated_at, draft=excluded.draft, word_count=excluded.word_count,
+      overall_mark=excluded.overall_mark, overall_band=excluded.overall_band,
+      evaluation=excluded.evaluation, user_feedback=null
+    where current_row.updated_at <= excluded.updated_at;
+end; $$;
+revoke all on function public.save_marked_attempt(uuid,uuid,uuid,timestamptz,int,text,int,jsonb) from public;
+grant execute on function public.save_marked_attempt(uuid,uuid,uuid,timestamptz,int,text,int,jsonb) to authenticated;
 
 -- The start of an analytics window of p_days days, as an absolute instant.
 -- Hours, not calendar days: `now() - make_interval(days => n)` moves by an hour
@@ -3077,16 +3111,16 @@ begin
       'label', coalesce(nullif(btrim(p.verb), ''), 'Unspecified'),
       'attempts', count(*),
       'students', count(distinct r.user_id),
-      'avg_mark', round(avg(r.overall_mark)::numeric, 1),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
-      'low_band_rate', round(avg((r.overall_band <= 3)::int)::numeric, 3),
+      'avg_mark', round(avg(r.mark)::numeric, 1),
+      'avg_band', round(avg(r.band)::numeric, 2),
+      'low_band_rate', round(avg((r.band <= 3)::int)::numeric, 3),
       'avg_mark_frac',
-        round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+        round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.prompts p on p.id = r.prompt_id
     where r.created_at >= v_since
-      and r.overall_band is not null
+      and r.band is not null
       and (v_all or r.user_id = any(v_ids))
     group by coalesce(nullif(btrim(p.verb), ''), 'Unspecified')
   ) sub;
@@ -3098,33 +3132,35 @@ begin
       'label', coalesce(nullif(btrim(t.name), ''), 'Uncategorised'),
       'attempts', count(*),
       'students', count(distinct r.user_id),
-      'avg_mark', round(avg(r.overall_mark)::numeric, 1),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
-      'low_band_rate', round(avg((r.overall_band <= 3)::int)::numeric, 3),
+      'avg_mark', round(avg(r.mark)::numeric, 1),
+      'avg_band', round(avg(r.band)::numeric, 2),
+      'low_band_rate', round(avg((r.band <= 3)::int)::numeric, 3),
       'avg_mark_frac',
-        round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+        round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.prompts p    on p.id = r.prompt_id
     join public.dot_points d on d.id = p.dot_point_id
     join public.sub_topics s on s.id = d.sub_topic_id
     join public.topics t     on t.id = s.topic_id
     where r.created_at >= v_since
-      and r.overall_band is not null
+      and r.band is not null
       and (v_all or r.user_id = any(v_ids))
     group by coalesce(nullif(btrim(t.name), ''), 'Uncategorised')
   ) sub;
 
   select jsonb_build_object(
     'total_attempts', count(*),
+    'unique_questions', count(distinct r.prompt_id),
+    'repeat_attempts', count(*) - count(distinct (r.user_id, r.prompt_id)),
     'active_students', count(distinct r.user_id),
-    'avg_band', round(avg(r.overall_band)::numeric, 2),
-    'avg_mark_frac', round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+    'avg_band', round(avg(r.band)::numeric, 2),
+    'avg_mark_frac', round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
   ) into v_totals
-  from public.responses r
+  from public.response_events r
   join public.prompts p on p.id = r.prompt_id
   where r.created_at >= v_since
-    and r.overall_band is not null
+    and r.band is not null
     and (v_all or r.user_id = any(v_ids));
 
   return jsonb_build_object('byVerb', v_byverb, 'byTopic', v_bytopic, 'totals', v_totals);
@@ -3172,27 +3208,29 @@ begin
       'label', coalesce(nullif(btrim(p.verb), ''), 'Unspecified'),
       'attempts', count(*),
       'students', 1,
-      'avg_mark', round(avg(r.overall_mark)::numeric, 1),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
-      'low_band_rate', round(avg((r.overall_band <= 3)::int)::numeric, 3),
+      'avg_mark', round(avg(r.mark)::numeric, 1),
+      'avg_band', round(avg(r.band)::numeric, 2),
+      'low_band_rate', round(avg((r.band <= 3)::int)::numeric, 3),
       'avg_mark_frac',
-        round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+        round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.prompts p on p.id = r.prompt_id
-    where r.user_id = v_user and r.created_at >= v_since and r.overall_band is not null
+    where r.user_id = v_user and r.created_at >= v_since and r.band is not null
     group by coalesce(nullif(btrim(p.verb), ''), 'Unspecified')
   ) sub;
 
   select jsonb_build_object(
     'total_attempts', count(*),
+    'unique_questions', count(distinct r.prompt_id),
+    'repeat_attempts', count(*) - count(distinct (r.user_id, r.prompt_id)),
     'active_students', case when count(*) > 0 then 1 else 0 end,
-    'avg_band', round(avg(r.overall_band)::numeric, 2),
-    'avg_mark_frac', round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+    'avg_band', round(avg(r.band)::numeric, 2),
+    'avg_mark_frac', round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
   ) into v_totals
-  from public.responses r
+  from public.response_events r
   join public.prompts p on p.id = r.prompt_id
-  where r.user_id = v_user and r.created_at >= v_since and r.overall_band is not null;
+  where r.user_id = v_user and r.created_at >= v_since and r.band is not null;
 
   select coalesce(
            jsonb_agg(jsonb_build_object('at', e.created_at, 'band', e.band, 'mark', e.mark)
@@ -3242,13 +3280,13 @@ begin
     select jsonb_build_object(
       'username', pr.username,
       'attempts', count(*),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
+      'avg_band', round(avg(r.band)::numeric, 2),
       'last_active', max(r.created_at)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.profiles pr on pr.id = r.user_id
     where r.created_at >= v_since
-      and r.overall_band is not null
+      and r.band is not null
       and (v_all or r.user_id = any(v_ids))
     group by pr.username
   ) sub;
@@ -3322,15 +3360,15 @@ begin
       'username', pr.username,
       'verb', coalesce(nullif(btrim(p.verb), ''), 'Unspecified'),
       'attempts', count(*),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
+      'avg_band', round(avg(r.band)::numeric, 2),
       'avg_mark_frac',
-        round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+        round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.prompts p   on p.id = r.prompt_id
     join public.profiles pr on pr.id = r.user_id
     where r.created_at >= v_since
-      and r.overall_band is not null
+      and r.band is not null
       and (v_all or r.user_id = any(v_ids))
     group by pr.username, coalesce(nullif(btrim(p.verb), ''), 'Unspecified')
   ) sub;
@@ -3345,15 +3383,15 @@ begin
       'username', pr.username,
       'week', floor(extract(epoch from (r.created_at - v_since)) / 604800)::int,
       'attempts', count(*),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
+      'avg_band', round(avg(r.band)::numeric, 2),
       'avg_mark_frac',
-        round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+        round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.prompts p   on p.id = r.prompt_id
     join public.profiles pr on pr.id = r.user_id
     where r.created_at >= v_since
-      and r.overall_band is not null
+      and r.band is not null
       and (v_all or r.user_id = any(v_ids))
     group by pr.username,
              floor(extract(epoch from (r.created_at - v_since)) / 604800)::int
@@ -3927,7 +3965,7 @@ grant execute on function public.withheld_sample_answers() to anon, authenticate
 --     is refused, as visible_student_ids() refuses it.
 --
 --     Counts and averages only. No draft text and no evaluation JSON are read.
---     The rows are the latest marked answer per question, from `responses`, as
+--     The rows are all marked attempts from `response_events`, as
 --     on the Class Insights screen, so the report and the screen agree. The course
 --     filter runs through prompts -> dot_points -> sub_topics -> topics -> courses
 --     and is applied to EVERY collection, not only the totals.
@@ -4010,8 +4048,8 @@ begin
   with scoped as materialized (
     select r.user_id,
            r.created_at,
-           r.overall_band                                       as band,
-           r.overall_mark::numeric / nullif(p.total_marks, 0)   as mark_frac,
+           r.band                                       as band,
+           r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0)   as mark_frac,
            coalesce(nullif(btrim(p.verb), ''), 'Unspecified')   as verb,
            c.id                                                 as course_id,
            coalesce(nullif(btrim(c.name), ''), 'Uncategorised') as course_name,
@@ -4019,14 +4057,14 @@ begin
            coalesce(nullif(btrim(t.name), ''), 'Uncategorised') as topic_name,
            least(v_weeks - 1,
                  floor(extract(epoch from (r.created_at - v_since)) / 604800)::int) as week
-      from public.responses r
+      from public.response_events r
       join public.prompts p    on p.id = r.prompt_id
       join public.dot_points d on d.id = p.dot_point_id
       join public.sub_topics s on s.id = d.sub_topic_id
       join public.topics t     on t.id = s.topic_id
       join public.courses c    on c.id = t.course_id
      where r.created_at >= v_since
-       and r.overall_band is not null
+       and r.band is not null
        and not v_mismatch
        and (v_course is null or c.id = v_course)
        -- Per answer: a class the caller can see, in which this student is enrolled,
@@ -4991,27 +5029,29 @@ begin
       'label', coalesce(nullif(btrim(p.verb), ''), 'Unspecified'),
       'attempts', count(*),
       'students', 1,
-      'avg_mark', round(avg(r.overall_mark)::numeric, 1),
-      'avg_band', round(avg(r.overall_band)::numeric, 2),
-      'low_band_rate', round(avg((r.overall_band <= 3)::int)::numeric, 3),
+      'avg_mark', round(avg(r.mark)::numeric, 1),
+      'avg_band', round(avg(r.band)::numeric, 2),
+      'low_band_rate', round(avg((r.band <= 3)::int)::numeric, 3),
       'avg_mark_frac',
-        round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+        round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
     ) as row_obj
-    from public.responses r
+    from public.response_events r
     join public.prompts p on p.id = r.prompt_id
-    where r.user_id = v_user and r.created_at >= v_since and r.overall_band is not null
+    where r.user_id = v_user and r.created_at >= v_since and r.band is not null
     group by coalesce(nullif(btrim(p.verb), ''), 'Unspecified')
   ) sub;
 
   select jsonb_build_object(
     'total_attempts', count(*),
+    'unique_questions', count(distinct r.prompt_id),
+    'repeat_attempts', count(*) - count(distinct (r.user_id, r.prompt_id)),
     'active_students', case when count(*) > 0 then 1 else 0 end,
-    'avg_band', round(avg(r.overall_band)::numeric, 2),
-    'avg_mark_frac', round(avg(r.overall_mark::numeric / nullif(p.total_marks, 0))::numeric, 3)
+    'avg_band', round(avg(r.band)::numeric, 2),
+    'avg_mark_frac', round(avg(r.mark::numeric / nullif(coalesce(r.total_marks, p.total_marks), 0))::numeric, 3)
   ) into v_totals
-  from public.responses r
+  from public.response_events r
   join public.prompts p on p.id = r.prompt_id
-  where r.user_id = v_user and r.created_at >= v_since and r.overall_band is not null;
+  where r.user_id = v_user and r.created_at >= v_since and r.band is not null;
 
   select coalesce(
            jsonb_agg(jsonb_build_object('at', e.created_at, 'band', e.band, 'mark', e.mark)

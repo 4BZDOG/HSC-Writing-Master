@@ -27,7 +27,8 @@ import {
   syncFreeEvalCount,
   type PremiumFeatureKey,
 } from '../services/entitlements';
-import { persistResponse, saveResponseFeedback } from '../services/responseService';
+import { useResultSave } from './useResultSave';
+import { saveResponseFeedback } from '../services/responseService';
 import { authService } from '../services/authService';
 import { applyEvaluation } from '../utils/progression';
 import { findAndUpdateItem, findSelectionContext } from '../utils/stateUtils';
@@ -69,6 +70,7 @@ export interface AnswerImprovement {
 type PreviewNode = SyllabusPreviewNode;
 
 interface GeminiHookProps {
+  persistMarkedLibrary?: (recipe?: (draft: Course[]) => void) => Promise<boolean>;
   showToast: ShowToast;
   updateCourses: (updater: (draft: Draft<Course[]>) => void) => void;
   statePath: StatePath;
@@ -82,6 +84,7 @@ interface GeminiHookProps {
 }
 
 export const useGemini = ({
+  persistMarkedLibrary,
   showToast,
   updateCourses,
   statePath,
@@ -92,6 +95,7 @@ export const useGemini = ({
   onUpdateUser,
   onCourseLocked,
 }: GeminiHookProps) => {
+  const { save: resultSave, track } = useResultSave(user?.accountId);
   const [evaluationResult, setEvaluationResult] = useState<EvaluationResult | null>(null);
   /**
    * The answer `evaluationResult` is a mark FOR, captured when it was marked.
@@ -287,6 +291,7 @@ export const useGemini = ({
         // App, which fired again every time the object was replaced: rating
         // the feedback (handleFeedbackSubmit spreads a new result) charged the
         // student a second evaluation the server never metered.
+        if (!isMounted.current) return;
         recordEvaluation();
         const elapsed = Math.round((Date.now() - evalStart) / 1000);
         emitEvalProgress({
@@ -295,8 +300,10 @@ export const useGemini = ({
           elapsedMs: Date.now() - evalStart,
         });
 
-        updateCourses((draft) => {
+        let applied = false;
+        const addSamples = (draft: Course[]) => {
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
+            applied = true;
             if (!p.sampleAnswers) p.sampleAnswers = [];
 
             const userSample: SampleAnswer = {
@@ -356,9 +363,30 @@ export const useGemini = ({
               p.sampleAnswers = addAndPruneSampleAnswers(p.sampleAnswers, aiSample);
             }
           });
-        });
+        };
+        const visible = activePromptIdRef.current === prompt.id;
+        const attempt = {
+          id: user?.accountId ? crypto.randomUUID() : generateId('attempt'),
+          owner: user?.accountId ?? '',
+          at: new Date().toISOString(),
+          promptAppId: prompt.id,
+          totalMarks: prompt.totalMarks,
+          draft: answer,
+          wordCount: answer.trim().split(/\s+/).filter(Boolean).length,
+          result,
+        };
+        if (user?.accountId || !persistMarkedLibrary) updateCourses(addSamples);
+        track(
+          attempt,
+          async () => {
+            if (!persistMarkedLibrary) return false;
+            // Retry the write of the current library without adding a second sample.
+            return (await persistMarkedLibrary(applied ? undefined : addSamples)) && applied;
+          },
+          visible
+        );
 
-        // Surface the mark BEFORE any bookkeeping. Only if the user is still on
+        // Surface the mark without waiting for storage. Only if the user is still on
         // the question that was marked — a late response must not open the
         // feedback modal over a different question.
         if (activePromptIdRef.current === prompt.id) {
@@ -383,20 +411,8 @@ export const useGemini = ({
             setImprovementReviewLeadsToFeedback(true);
             setShowImprovementReview(true);
           }
-          // No "marking complete" toast here. The result modal opens on this
-          // same render and its header already says "Auto-Saved to Library"; a
-          // toast on top of it covered that header and the close button on a phone.
         }
 
-        // Bookkeeping, fire-and-forget: a student waiting 40s for a mark must
-        // not then wait on an IndexedDB write, and nothing here can be allowed
-        // to throw its way past the result above into the catch block.
-        const wordCount = answer.trim().split(/\s+/).filter(Boolean).length;
-        void persistResponse(prompt.id, { draft: answer, wordCount, result });
-
-        // The student's own running totals — what the profile's stats, level
-        // and achievements are all drawn from.
-        //
         // This hook has taken `user` and `onUpdateUser` since it was written
         // and never called either, so nothing in the running app ever moved a
         // single one of those numbers. Every real account showed a profile of
@@ -414,7 +430,7 @@ export const useGemini = ({
             ...user,
             stats: applyEvaluation(user.stats, {
               band: result.overallBand,
-              wordCount,
+              wordCount: attempt.wordCount,
               mark: result.overallMark,
               totalMarks: prompt.totalMarks,
             }),
@@ -438,7 +454,17 @@ export const useGemini = ({
         setIsEvaluating(false);
       }
     },
-    [handleApiError, updateCourses, statePath, showToast, buildSyllabusContext, user, onUpdateUser]
+    [
+      handleApiError,
+      updateCourses,
+      statePath,
+      showToast,
+      buildSyllabusContext,
+      user,
+      onUpdateUser,
+      track,
+      persistMarkedLibrary,
+    ]
   );
 
   const resetEvaluation = useCallback(() => {
@@ -1033,6 +1059,7 @@ export const useGemini = ({
   );
 
   return {
+    resultSave,
     evaluationResult,
     evaluatedAnswer,
     setEvaluationResult,

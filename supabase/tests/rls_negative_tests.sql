@@ -617,13 +617,18 @@ insert into public.class_members (class_id, user_id, role) values
 on conflict (class_id, user_id) do nothing;
 
 -- A scored response for each student, on the shared test prompt.
+with seeded as (
 insert into public.responses (prompt_id, user_id, draft, word_count, overall_mark, overall_band)
 values
   ('00000000-0000-0000-0000-0000000000c5', '00000000-0000-0000-0000-0000000000e3',
    'student a draft', 3, 4, 3),
   ('00000000-0000-0000-0000-0000000000c5', '00000000-0000-0000-0000-0000000000e4',
    'student b draft', 3, 1, 1)
-on conflict (user_id, prompt_id) do nothing;
+on conflict (user_id, prompt_id) do nothing
+returning *
+)
+insert into public.response_events(prompt_id,user_id,mark,band,word_count,created_at)
+ select prompt_id,user_id,overall_mark,overall_band,word_count,created_at from seeded;
 
 -- Teacher A: sees exactly their own student, never teacher B's.
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000e1","role":"authenticated"}';
@@ -742,10 +747,15 @@ insert into auth.users (id, email, raw_user_meta_data) values
 on conflict (id) do nothing;
 update public.profiles set role = 'teacher'
  where id = '00000000-0000-0000-0000-0000000000e5';
+with seeded as (
 insert into public.responses (prompt_id, user_id, draft, word_count, overall_mark, overall_band)
 values ('00000000-0000-0000-0000-0000000000c5', '00000000-0000-0000-0000-0000000000e6',
         'orphan draft', 2, 4, 3)
-on conflict (user_id, prompt_id) do nothing;
+on conflict (user_id, prompt_id) do nothing
+returning *
+)
+insert into public.response_events(prompt_id,user_id,mark,band,word_count,created_at)
+ select prompt_id,user_id,overall_mark,overall_band,word_count,created_at from seeded;
 
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000e5","role":"authenticated"}';
 set local role authenticated;
@@ -902,10 +912,15 @@ insert into auth.users (id, email, raw_user_meta_data) values
 on conflict (id) do nothing;
 update public.profiles set role = 'admin'
  where id = '00000000-0000-0000-0000-0000000000e9';
+with seeded as (
 insert into public.responses (prompt_id, user_id, draft, word_count, overall_mark, overall_band)
 values ('00000000-0000-0000-0000-0000000000c5', '00000000-0000-0000-0000-0000000000e6',
         'orphan draft', 2, 4, 3)
-on conflict (user_id, prompt_id) do nothing;
+on conflict (user_id, prompt_id) do nothing
+returning *
+)
+insert into public.response_events(prompt_id,user_id,mark,band,word_count,created_at)
+ select prompt_id,user_id,overall_mark,overall_band,word_count,created_at from seeded;
 
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000e9","role":"authenticated"}';
 set local role authenticated;
@@ -963,21 +978,28 @@ insert into public.prompts (id, dot_point_id, question, status, verb, total_mark
           'EXPLAIN', 4, '00000000-0000-0000-0000-0000000000e1')
   on conflict (id) do nothing;
 
-insert into public.responses (prompt_id, user_id, draft, word_count, overall_mark, overall_band)
-values
-  ('00000000-0000-0000-0000-0000000000c6', '00000000-0000-0000-0000-0000000000e3',
-   'a', 1, 2, 3),
-  ('00000000-0000-0000-0000-0000000000c5', '00000000-0000-0000-0000-0000000000e3',
-   'a unmarked', 2, 1, 1),
-  ('00000000-0000-0000-0000-0000000000c6', '00000000-0000-0000-0000-0000000000e4',
-   'b', 1, 4, 4)
-on conflict (user_id, prompt_id) do nothing;
+-- Replay the newer attempt, then deliver the older one out of order.
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000e3","role":"authenticated"}';
+set local role authenticated;
+do $$
+declare
+  q uuid := '00000000-0000-0000-0000-0000000000c6';
+  latest uuid := gen_random_uuid();
+begin
+  for i in 1..2 loop
+    perform public.save_marked_attempt(latest, auth.uid(), q, now() - interval '2 days',
+      4, 'new', 1, '{"overallMark":3,"overallBand":4}');
+  end loop;
+  perform public.save_marked_attempt(gen_random_uuid(), auth.uid(), q, now() - interval '20 days',
+    8, 'old', 1, '{"overallMark":2,"overallBand":2}');
+  if (select draft from public.responses where user_id=auth.uid() and prompt_id=q) is distinct from 'new'
+    then raise exception 'Late retry replaced current response'; end if;
+end $$;
+reset role;
 insert into public.response_events (prompt_id, user_id, mark, band, word_count, created_at)
 values
-  ('00000000-0000-0000-0000-0000000000c6', '00000000-0000-0000-0000-0000000000e3',
-   2, 3, 1, now() - interval '20 days'),
-  ('00000000-0000-0000-0000-0000000000c6', '00000000-0000-0000-0000-0000000000e3',
-   3, 3, 1, now() - interval '2 days'),
+  ('00000000-0000-0000-0000-0000000000c5', '00000000-0000-0000-0000-0000000000e3',
+   1, 1, 2, now() - interval '2 days'),
   ('00000000-0000-0000-0000-0000000000c6', '00000000-0000-0000-0000-0000000000e4',
    4, 4, 1, now() - interval '2 days');
 
@@ -998,19 +1020,23 @@ begin
   end if;
   raise notice 'PASS: get_class_cohort is scoped to the caller''s own class';
 
-  -- The daily series is built from response_events, so it must count BOTH of
+  -- The daily series is built from response_events, so it must count all three of
   -- student A's attempts and neither of student B's.
   if (select coalesce(sum((d->>'attempts')::int), 0)
-        from jsonb_array_elements(v->'daily') d) <> 2 then
-    raise exception 'TEST FAILED: daily attempts wrong, expected 2 — %', v->'daily';
+        from jsonb_array_elements(v->'daily') d) <> 3 then
+    raise exception 'TEST FAILED: daily attempts wrong, expected 3 — %', v->'daily';
   end if;
   raise notice 'PASS: the daily series counts every attempt of the caller''s cohort only';
 
-  -- 2 of 4 marks on the EXPLAIN question.
+  if not (public.get_class_analytics(30)->'totals' @>
+    '{"total_attempts":3,"unique_questions":2,"repeat_attempts":1}'::jsonb)
+    then raise exception 'Incorrect attempt totals'; end if;
+
+  -- Mean of 2/8 and 3/4 on the EXPLAIN question.
   select (s->>'avg_mark_frac')::numeric into v_marks
     from jsonb_array_elements(v->'byStudent') s
    where s->>'username' = 'cls_student_a' and s->>'verb' = 'EXPLAIN';
-  if v_marks is distinct from 0.5 then
+  if v_marks is distinct from 0.500 then
     raise exception 'TEST FAILED: avg_mark_frac wrong, expected 0.500 — got %', v_marks;
   end if;
   raise notice 'PASS: per-student mark share is the share of available marks';
@@ -1028,7 +1054,7 @@ begin
 
   -- Weeks are bucketed oldest-first from the window start, so a 20-day-old and a
   -- 2-day-old attempt must not share a bucket.
-  if (select count(distinct s->>'week') from jsonb_array_elements(v->'weekly') s) < 1 then
+  if (select count(distinct s->>'week') from jsonb_array_elements(v->'weekly') s) <> 2 then
     raise exception 'TEST FAILED: no weekly buckets — %', v->'weekly';
   end if;
   if (v->>'weeks')::int <> 5 then

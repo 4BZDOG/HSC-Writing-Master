@@ -94,12 +94,14 @@ export interface ReadinessResult {
    */
   level: ReadinessLevel;
   /**
-   * The level used for COLOUR. Neutral (0) for every level below "Ready to
-   * submit", and the question's target band (capped, so a Band-4 question never
-   * shows blue or purple) at level 6. So the button never shows a band colour a
-   * draft has not reached, and "Ready to submit" and the band hue always agree.
-   * Every colour surface (meter, button, caret, glow) resolves its hue from
-   * THIS via `getReadinessChroma`.
+   * The level used for COLOUR. Neutral (0) while the draft is empty, the
+   * question's target band (capped, so a Band-4 question never shows blue or
+   * purple) at level 6, and below that the level's calibrated ceiling
+   * (`CHROMA_CEILING`): the colour a draft this complete can show without
+   * going above the sample answer it matches. So the colour climbs with the
+   * draft, and "Ready to submit" and the band hue always agree. Every colour
+   * surface (meter, button, caret, glow) resolves its hue from THIS via
+   * `getReadinessChroma`.
    */
   chromaLevel: ReadinessLevel;
   /** True when `level === 0`. */
@@ -154,6 +156,30 @@ const CHROMA_SPAN = 60;
 
 /** Highest `percent` a draft can show while it is held short of level 6. */
 const NEARLY_READY_CEILING = 83;
+
+/**
+ * The colour each readiness level may show below "Ready to submit", by the
+ * question's target band (the cap). Row `cap` gives levels 1..5.
+ *
+ * CALIBRATED AGAINST THE SHIPPED SAMPLE ANSWERS: every sample was run through
+ * this model exactly as the writing space runs a draft, and each cell is the
+ * LOWEST band any sample at that level holds, made non-decreasing. So the
+ * button never shows a colour above the sample answer it matches: a draft as
+ * complete as a band-2 sample cannot glow band 3 or higher. Completeness cannot
+ * see quality, which is why the ceilings sit low: long, keyword-rich samples
+ * that were marked down reach "Nearly ready" too. `tests/unit/readinessCalibration.test.ts`
+ * re-derives the check from the shipped data, so a new course or question that
+ * breaks it fails CI. Re-run the calibration (that test prints the table) after
+ * a large data change.
+ */
+const CHROMA_CEILING: Record<number, readonly [number, number, number, number, number]> = {
+  1: [1, 1, 1, 1, 1],
+  2: [1, 1, 1, 1, 1],
+  3: [1, 1, 1, 1, 1],
+  4: [1, 1, 1, 2, 2],
+  5: [1, 1, 2, 2, 3],
+  6: [1, 1, 2, 2, 2],
+};
 
 const clamp01 = (n: number): number => Math.max(0, Math.min(1, n));
 
@@ -241,22 +267,19 @@ export const computeDraftReadiness = (input: ReadinessInput): ReadinessResult =>
     percent = Math.min(percent, NEARLY_READY_CEILING);
   }
 
-  // COLOUR is derived from the same `level`, with no second calibration, so the
-  // hue can never disagree with the word. It walks the question's OWN palette
-  // (red → its target band) and is capped at that band: no blue or purple on a
-  // green Band-4 question. The top colour is reserved for level 6, so it appears
-  // exactly when the word is "Ready to submit". Level 0 stays neutral slate and
-  // any real content is at least band 1 (red).
+  // COLOUR is derived from the same `level`, so the hue can never disagree with
+  // the word. It walks the question's OWN palette (red → its target band) and is
+  // capped at that band: no blue or purple on a green Band-4 question. The top
+  // colour is reserved for level 6, so it appears exactly when the word is
+  // "Ready to submit". Below the top, the colour is the level's calibrated
+  // ceiling (`CHROMA_CEILING`), so a draft shows the band colour it has earned
+  // so far and never one above its matching sample answer. Level 0 stays neutral
+  // slate, so an empty draft never reads as band 1.
   const cap = Math.max(1, Math.min(6, Math.trunc(maxBand) || 1));
   let chromaLevel: ReadinessLevel;
   if (level === 0) chromaLevel = 0;
   else if (level === 6) chromaLevel = cap as ReadinessLevel;
-  // Below the top, the calm neutral slate. Readiness measures completeness, not
-  // quality, so no band colour is shown until the draft is ready to submit: a
-  // band hue on the way up would either over-promise (a long, keyword-rich draft
-  // is not a good one) or, held below every sample at that level, read as
-  // failing. The word and the percentage carry the progress instead.
-  else chromaLevel = 0;
+  else chromaLevel = CHROMA_CEILING[cap][level - 1] as ReadinessLevel;
 
   return {
     score,
