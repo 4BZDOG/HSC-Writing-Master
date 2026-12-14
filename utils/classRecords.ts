@@ -41,7 +41,45 @@ export interface ClassRecord {
   createdAt: string;
   /** Set on the generated demo class, so the hub can label it plainly. */
   demo?: boolean;
+  /** Work the teacher has set the class, newest first. */
+  assignments?: Assignment[];
 }
+
+/** A set of questions the class is asked to answer, with an optional due date. */
+export interface Assignment {
+  id: string;
+  title: string;
+  promptIds: string[];
+  /** The last day to hand in, as YYYY-MM-DD, read as the end of that day. */
+  dueOn?: string;
+  createdAt: string;
+}
+
+/** The moment an assignment falls due: the end of its due day, local time. */
+export const dueTime = (dueOn: string): number => {
+  const [y, m, d] = dueOn.split('-').map(Number);
+  return new Date(y, (m || 1) - 1, d || 1, 23, 59, 59, 999).getTime();
+};
+
+/** Questions of an assignment a student has answered at least once. */
+export const answeredOf = (assignment: Assignment, mine: JournalAttempt[]): number => {
+  const done = new Set(mine.map((a) => a.promptId));
+  return assignment.promptIds.filter((id) => done.has(id)).length;
+};
+
+/** Assignments past their due date that this student has not finished. */
+export const overdueFor = (
+  assignments: Assignment[] | undefined,
+  mine: JournalAttempt[],
+  now: number
+): Assignment[] =>
+  (assignments ?? []).filter(
+    (a) =>
+      a.dueOn &&
+      a.promptIds.length > 0 &&
+      now > dueTime(a.dueOn) &&
+      answeredOf(a, mine) < a.promptIds.length
+  );
 
 /**
  * Where a question sat in the student's library when they handed the work in.
@@ -543,7 +581,19 @@ export const buildClassOverview = (
     byStudent.set(a.studentId, list);
   }
   const students = record.students
-    .map((s) => summariseStudent(s, byStudent.get(s.id) ?? [], now))
+    .map((s) => {
+      const mine = byStudent.get(s.id) ?? [];
+      const summary = summariseStudent(s, mine, now);
+      const late = overdueFor(record.assignments, mine, now);
+      if (late.length) {
+        summary.flags.push({
+          kind: 'overdue',
+          label: 'Overdue work',
+          detail: `Not finished by the due date: ${late.map((a) => a.title).join(', ')}.`,
+        });
+      }
+      return summary;
+    })
     .sort((a, b) => a.student.name.localeCompare(b.student.name));
 
   return {

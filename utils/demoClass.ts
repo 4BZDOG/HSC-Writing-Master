@@ -1,7 +1,7 @@
 import type { Course } from '../types';
 import { DEMO_STUDENTS, generateCohort, promptPoolFromCourse } from './demoCohort';
 import { getPromptTermInfo } from '../data/commandTerms';
-import type { ClassAttempt, ClassRecord } from './classRecords';
+import type { Assignment, ClassAttempt, ClassRecord } from './classRecords';
 
 /**
  * A demo class for the Teacher hub, built from the same deterministic cohort the
@@ -109,5 +109,37 @@ export const buildDemoClass = (
     };
   });
 
-  return { record, attempts };
+  // Two assignments from the questions the class answered most: one past its due
+  // date, so some students show as overdue, and one still open.
+  const answered = new Map<string, number>();
+  for (const a of attempts) answered.set(a.promptId, (answered.get(a.promptId) ?? 0) + 1);
+  const popular = [...answered.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([id]) => id);
+  const localDay = (ms: number) => {
+    const d = new Date(ms);
+    const pad = (n: number) => String(n).padStart(2, '0');
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  };
+  const assignments: Assignment[] = [];
+  if (popular.length >= 6) {
+    assignments.push(
+      {
+        id: makeId('assignment'),
+        title: 'Revision set 2',
+        promptIds: popular.slice(3, 6),
+        dueOn: localDay(now + 5 * DAY_MS),
+        createdAt: new Date(now - 2 * DAY_MS).toISOString(),
+      },
+      {
+        id: makeId('assignment'),
+        title: 'Revision set 1',
+        promptIds: popular.slice(0, 3),
+        dueOn: localDay(now - 7 * DAY_MS),
+        createdAt: new Date(now - 21 * DAY_MS).toISOString(),
+      }
+    );
+  }
+
+  return { record: assignments.length ? { ...record, assignments } : record, attempts };
 };
