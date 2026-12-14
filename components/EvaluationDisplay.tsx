@@ -61,6 +61,9 @@ interface EvaluationDisplayProps {
   hierarchy?: HierarchyContext;
   userName?: string;
   showToast?: (message: string, type?: ToastType) => void;
+  /** How this attempt moved on the last one, put first in the reading column:
+   *  the change in mark is the news when a student has tried again. */
+  progressSlot?: React.ReactNode;
 }
 
 /**
@@ -92,6 +95,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
   hierarchy,
   userName,
   showToast,
+  progressSlot,
 }) => {
   const reportRef = useRef<HTMLDivElement>(null);
 
@@ -320,6 +324,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           className="flex flex-col gap-6 min-w-0 xl:col-start-1 xl:row-start-1 xl:row-span-2"
           data-report="reading"
         >
+          {progressSlot}
           {result.quickTip && (
             <NextStepNote
               nextBand={(levels.next ?? levels.top).band}

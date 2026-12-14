@@ -36,12 +36,22 @@ import { getFocusAreas } from '../utils/dataManagerUtils';
 import { getCommandTermInfo, getPromptTermInfo } from '../data/commandTerms';
 import { rewriteSampleNote, rewriteTarget } from '../components/feedback/rewriteText';
 import { generateId } from '../utils/idUtils';
+import { readStoredWritingMode } from '../utils/writingModeStore';
 import {
   addAndPruneSampleAnswers,
   mergeCourseContents,
   mergeTopicContents,
   type SyllabusPreviewNode,
 } from '../utils/dataManagerUtils';
+import {
+  LOCAL_OWNER,
+  listAttempts,
+  notifyJournal,
+  recordAttempt,
+  subscribeJournal,
+  type JournalAttempt,
+} from '../services/attemptJournal';
+import { judgeAssistance, takeDraftAdoptedAi } from '../utils/attemptProgress';
 import {
   DEFAULT_SYLLABUS_YEAR,
   outcomesForYear,
@@ -68,6 +78,28 @@ export interface AnswerImprovement {
 }
 
 type PreviewNode = SyllabusPreviewNode;
+
+/**
+ * The attempt a result on screen belongs to, and the one before it, so the report
+ * can say what changed. `previous` is null on a first attempt.
+ */
+export interface ResultAttempts {
+  promptId: string;
+  current: JournalAttempt;
+  previous: JournalAttempt | null;
+}
+
+/** A Try again in progress: the student is rewriting this question from that attempt's feedback. */
+export interface TryAgainContext {
+  promptId: string;
+  fromAttemptId: string;
+}
+
+/** The rewrite text of a stored result, or '' when it carried none. */
+const rewriteTextOf = (result: EvaluationResult): string =>
+  typeof result.revisedAnswer === 'string'
+    ? result.revisedAnswer
+    : (result.revisedAnswer?.text ?? '');
 
 interface GeminiHookProps {
   persistMarkedLibrary?: (recipe?: (draft: Course[]) => void) => Promise<boolean>;
@@ -149,6 +181,54 @@ export const useGemini = ({
     setShowImprovementReviewState(show);
     if (!show) setImprovementReviewLeadsToFeedback(false);
   }, []);
+
+  /**
+   * The learning cycle (services/attemptJournal.ts). Every marked attempt is kept
+   * with its draft and feedback, so trying again never costs the student what
+   * they first wrote, and the report can say what the new attempt earned.
+   */
+  const journalOwner = user?.accountId || LOCAL_OWNER;
+  const [attemptHistory, setAttemptHistory] = useState<JournalAttempt[]>([]);
+  const [resultAttempts, setResultAttempts] = useState<ResultAttempts | null>(null);
+  const [tryAgain, setTryAgain] = useState<TryAgainContext | null>(null);
+
+  useEffect(() => {
+    const promptId = currentPrompt?.id;
+    if (!promptId) {
+      setAttemptHistory([]);
+      return;
+    }
+    let live = true;
+    const load = () =>
+      void listAttempts(journalOwner, promptId).then((rows) => {
+        if (live) setAttemptHistory(rows);
+      });
+    load();
+    const unsubscribe = subscribeJournal((owner, changed) => {
+      if (owner === journalOwner && changed === promptId) load();
+    });
+    return () => {
+      live = false;
+      unsubscribe();
+    };
+  }, [currentPrompt?.id, journalOwner]);
+
+  // A Try again belongs to one question: moving to another ends it.
+  useEffect(() => {
+    setTryAgain((prev) => (prev && prev.promptId !== currentPrompt?.id ? null : prev));
+  }, [currentPrompt?.id]);
+
+  /** Starts a Try again from an attempt's feedback (the latest one by default). */
+  const startTryAgain = useCallback(
+    (fromAttemptId?: string) => {
+      const promptId = currentPrompt?.id;
+      const from = fromAttemptId ?? attemptHistory[attemptHistory.length - 1]?.id;
+      if (!promptId || !from) return;
+      setTryAgain({ promptId, fromAttemptId: from });
+    },
+    [currentPrompt?.id, attemptHistory]
+  );
+  const endTryAgain = useCallback(() => setTryAgain(null), []);
 
   const [isGeneratingScenario, setIsGeneratingScenario] = useState(false);
   const [generateScenarioError, setGenerateScenarioError] = useState<string | null>(null);
@@ -269,6 +349,11 @@ export const useGemini = ({
       setImprovementReviewLeadsToFeedback(false);
       const evalStart = Date.now();
       emitEvalProgress({ phase: 'started', message: 'Preparing evaluation…' });
+      // Read the question's earlier attempts while the marker works, so the
+      // comparison is ready the moment the mark is.
+      const owner = journalOwner;
+      const priorAttempts = listAttempts(owner, prompt.id);
+      const retryOf = tryAgain?.promptId === prompt.id ? tryAgain.fromAttemptId : undefined;
       try {
         // The syllabus above the question, so the marker can tell the terms
         // the question is built on from the ones that merely support it — the
@@ -386,12 +471,53 @@ export const useGemini = ({
           visible
         );
 
+        // Keep this attempt with its feedback, and say whether it is the
+        // student's own work. AI wording counts only where it is not already
+        // theirs: an improved response is their answer lifted a mark, so their
+        // own sentences reappearing in a retry is not copying.
+        const prior = await priorAttempts;
+        const aiTexts = [
+          ...prior.map((a) => rewriteTextOf(a.result)),
+          ...(prompt.sampleAnswers ?? []).filter((s) => s.source === 'AI').map((s) => s.answer),
+        ].filter((t) => t.trim());
+        const ownTexts = [
+          ...prior.map((a) => a.draft),
+          ...(prompt.sampleAnswers ?? []).filter((s) => s.source === 'USER').map((s) => s.answer),
+        ];
+        const verdict = judgeAssistance(answer, aiTexts, ownTexts, takeDraftAdoptedAi(prompt.id));
+        const journalRow: JournalAttempt = {
+          id: attempt.id,
+          owner,
+          promptId: prompt.id,
+          at: attempt.at,
+          attemptNumber: (prior[prior.length - 1]?.attemptNumber ?? 0) + 1,
+          ...(retryOf ? { retryOf } : {}),
+          draft: answer,
+          wordCount: attempt.wordCount,
+          totalMarks: prompt.totalMarks,
+          verb: prompt.verb,
+          writingMode: readStoredWritingMode() === 'exam' ? 'exam' : 'coach',
+          result,
+          assisted: verdict.assisted,
+          aiShare: verdict.aiShare,
+        };
+        void recordAttempt(journalRow).then((stored) => {
+          if (stored) notifyJournal(owner, prompt.id);
+        });
+
         // Surface the mark without waiting for storage. Only if the user is still on
         // the question that was marked — a late response must not open the
         // feedback modal over a different question.
         if (activePromptIdRef.current === prompt.id) {
           setEvaluationResult(result);
           setEvaluatedAnswer(answer);
+          setResultAttempts({
+            promptId: prompt.id,
+            current: journalRow,
+            previous: prior[prior.length - 1] ?? null,
+          });
+          // The retry has been marked: the brief has done its job.
+          if (retryOf) setTryAgain(null);
           // Lead with the comparison when marking produced a rewrite: "here are
           // the words that would have earned the next mark" lands before a page
           // of criteria, not after it. Guarded on the TEXT for the same reason
@@ -464,11 +590,14 @@ export const useGemini = ({
       onUpdateUser,
       track,
       persistMarkedLibrary,
+      journalOwner,
+      tryAgain,
     ]
   );
 
   const resetEvaluation = useCallback(() => {
     setEvaluationResult(null);
+    setResultAttempts(null);
     setEvaluatedAnswer('');
     setEvaluationError(null);
     setImprovement(null);
@@ -1060,6 +1189,11 @@ export const useGemini = ({
 
   return {
     resultSave,
+    attemptHistory,
+    resultAttempts,
+    tryAgain,
+    startTryAgain,
+    endTryAgain,
     evaluationResult,
     evaluatedAnswer,
     setEvaluationResult,

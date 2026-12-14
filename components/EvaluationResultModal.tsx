@@ -5,8 +5,12 @@ import EvaluationDisplay from './EvaluationDisplay';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
-import { X, FileCheck, ArrowUpCircle, Check, RotateCw, Loader2 } from 'lucide-react';
-import { isFeatureLocked } from '../services/entitlements';
+import { X, FileCheck, ArrowUpCircle, Check, RotateCw, Loader2, RotateCcw } from 'lucide-react';
+import { isFeatureLocked, isFeedbackLocked } from '../services/entitlements';
+import type { ResultAttempts } from '../hooks/useGemini';
+import type { JournalAttempt } from '../services/attemptJournal';
+import AttemptProgressPanel from './feedback/AttemptProgressPanel';
+import AssistanceBadge from './feedback/AssistanceBadge';
 import { stripHtmlTags, getBandConfig } from '../utils/renderUtils';
 import { marksLabel } from '../utils/marksLabel';
 import {
@@ -45,6 +49,15 @@ interface EvaluationResultModalProps {
   /** Opens the progress report, where the student's answers are listed. The
    *  Auto-Saved note is a button only where this is passed. */
   onOpenProgressReport?: () => void;
+  /** This result's place among the student's attempts at the question. */
+  attempts?: ResultAttempts | null;
+  /** Every attempt at the question, oldest first, for the mark trail. */
+  attemptHistory?: JournalAttempt[];
+  /** Close the feedback and rewrite against it, with the guidance kept beside
+   *  the editor. Absent where a retry is not offered, as in Exam Mode. */
+  onTryAgain?: () => void;
+  /** Opens every attempt at this question. */
+  onOpenAttemptHistory?: () => void;
 }
 
 const MeshOverlay = ({ opacity = 'opacity-[0.05]' }: { opacity?: string }) => (
@@ -72,6 +85,10 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
   onFeedbackSubmit,
   hierarchy,
   onOpenProgressReport,
+  attempts,
+  attemptHistory = [],
+  onTryAgain,
+  onOpenAttemptHistory,
 }) => {
   const state = resultSave?.state;
   const retry = state === 'failed' || state === 'queued';
@@ -126,6 +143,38 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
   // so the button is offered exactly when the report shows a rewrite to use.
   const rewrite = presentableRewrite(result.revisedAnswer, upgradesLocked);
   const canUse = !!rewrite.text && result.overallMark < prompt.totalMarks;
+  // Trying again is the learning step, so when it is offered it leads, and the
+  // rewrite becomes the second choice: a student who rewrites in their own words
+  // keeps the next attempt independent.
+  const canTryAgain = !!onTryAgain && result.overallMark < prompt.totalMarks;
+  const backIsPrimary = !canUse && !canTryAgain;
+
+  const handleTryAgain = () => {
+    onTryAgain?.();
+    onClose();
+  };
+
+  // Only the result this modal is showing: an attempt journalled for another
+  // question, or a stale one, must not be read as this result's progress.
+  const current = attempts?.promptId === prompt.id ? attempts.current : null;
+  const previous = current ? attempts?.previous : null;
+  const progressSlot = current ? (
+    previous ? (
+      <AttemptProgressPanel
+        current={current}
+        previous={previous}
+        history={attemptHistory}
+        prompt={prompt}
+        feedbackLocked={isFeedbackLocked()}
+        onOpenHistory={onOpenAttemptHistory}
+      />
+    ) : current.assisted ? (
+      <div className="flex flex-wrap items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
+        <AssistanceBadge assisted aiShare={current.aiShare} />
+        Much of this answer repeats an AI version, so it is recorded as AI-assisted.
+      </div>
+    ) : null
+  ) : null;
 
   // Taking the rewrite is leaving the feedback, not a toast on top of it: the draft is
   // replaced and the report closes, so the student is back at their own response.
@@ -234,6 +283,7 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
             onSaveToSamples={undefined}
             onFeedbackSubmit={onFeedbackSubmit}
             hierarchy={hierarchy}
+            progressSlot={progressSlot}
           />
         </div>
 
@@ -256,16 +306,24 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
           <button
             onClick={onClose}
             disabled={isImproving}
-            className={`${canUse ? SECONDARY_ACTION : `${PRIMARY_ACTION} ${NEUTRAL_PRIMARY}`} min-w-0 flex-1 sm:flex-none`}
+            aria-label={canTryAgain && canUse ? 'Back to my response' : undefined}
+            className={`${backIsPrimary ? `${PRIMARY_ACTION} ${NEUTRAL_PRIMARY}` : SECONDARY_ACTION} min-w-0 flex-1 sm:flex-none`}
           >
-            Back to my response
+            {canTryAgain && canUse ? (
+              <>
+                <span className="sm:hidden">Back</span>
+                <span className="max-sm:hidden">Back to my response</span>
+              </>
+            ) : (
+              'Back to my response'
+            )}
           </button>
           {canUse && (
             <button
               onClick={handleUse}
               disabled={isImproving}
               aria-describedby={replacesNoteId}
-              className={`${PRIMARY_ACTION} ${NEXT_GROUND} min-w-0 flex-1 sm:flex-none`}
+              className={`${canTryAgain ? SECONDARY_ACTION : `${PRIMARY_ACTION} ${NEXT_GROUND}`} min-w-0 flex-1 sm:flex-none`}
             >
               <ArrowUpCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span className="flex flex-col items-start text-left leading-tight">
@@ -274,6 +332,16 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
                   Replaces your draft.
                 </span>
               </span>
+            </button>
+          )}
+          {canTryAgain && (
+            <button
+              onClick={handleTryAgain}
+              disabled={isImproving}
+              className={`${PRIMARY_ACTION} ${NEXT_GROUND} min-w-0 flex-1 sm:flex-none`}
+            >
+              <RotateCcw className="w-4 h-4 shrink-0" aria-hidden="true" />
+              Try again
             </button>
           )}
         </div>

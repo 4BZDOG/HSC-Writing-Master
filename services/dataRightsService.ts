@@ -1,4 +1,5 @@
 import { discardAttempts } from './attemptQueue';
+import { discardJournal } from './attemptJournal';
 import type { User } from '../types';
 import { authService } from './authService';
 import { isSupabaseConfigured } from './supabaseConfig';
@@ -233,7 +234,7 @@ export const deleteMyAccount = async (user: User): Promise<DeletionResult> => {
   }
 
   const cleared = user.accountId
-    ? await discardAttempts(user.accountId).then(
+    ? await Promise.all([discardAttempts(user.accountId), discardJournal(user.accountId)]).then(
         () => true,
         () => false
       )

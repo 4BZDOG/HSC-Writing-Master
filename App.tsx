@@ -505,6 +505,11 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     handleStartFullSyllabusImport,
     resetEvaluation,
     handleFeedbackSubmit,
+    attemptHistory,
+    resultAttempts,
+    tryAgain,
+    startTryAgain,
+    endTryAgain,
   } = useGemini({
     persistMarkedLibrary: persistNow,
     showToast,
@@ -878,6 +883,11 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       resetEvaluation,
       handleFeedbackSubmit,
       setEnrichError,
+      attemptHistory,
+      resultAttempts,
+      tryAgain,
+      startTryAgain,
+      endTryAgain,
     }),
     [
       evaluationResult,
@@ -903,6 +913,11 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       handleStartFullSyllabusImport,
       resetEvaluation,
       handleFeedbackSubmit,
+      attemptHistory,
+      resultAttempts,
+      tryAgain,
+      startTryAgain,
+      endTryAgain,
       setEnrichError,
     ]
   );
