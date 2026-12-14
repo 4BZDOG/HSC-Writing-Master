@@ -119,6 +119,12 @@ export const redactPaidFeedback = (
     redacted.criteria = payload.criteria.map((criterion) => ({
       ...criterion,
       feedback: LOCKED_FEEDBACK_PLACEHOLDER,
+      // The passages a criterion rests on, what it lacks and how to earn its next
+      // mark are the same paid detail as its feedback, so they go with it. Only
+      // fields that arrived are blanked, so the shape stays what was sent.
+      ...('evidence' in criterion ? { evidence: [] } : {}),
+      ...('missing' in criterion ? { missing: '' } : {}),
+      ...('nextStep' in criterion ? { nextStep: '' } : {}),
     }));
   }
   if (feedbackDetail && Array.isArray(payload.improvements)) {

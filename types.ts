@@ -316,6 +316,17 @@ export interface EvaluationCriterion {
   mark: number;
   maxMark: number;
   feedback: string;
+  /**
+   * Passages copied from the student's response that this criterion's mark
+   * rests on, so the report can highlight them. An empty list means the marker
+   * found nothing in the response for it. Absent on results marked before the
+   * marker was asked for it.
+   */
+  evidence?: string[];
+  /** Below full marks: the evidence or reasoning the response lacks. */
+  missing?: string;
+  /** Below full marks: the one thing that would earn this criterion's next mark. */
+  nextStep?: string;
 }
 
 export interface EvaluationResult {

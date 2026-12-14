@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import React from 'react';
-import { render, screen, fireEvent, cleanup, waitFor } from '@testing-library/react';
+import { render, screen, fireEvent, cleanup, waitFor, within } from '@testing-library/react';
 import type { EvaluationResult, Prompt, PromptVerb } from '../../types';
 
 /**
@@ -109,7 +109,11 @@ describe('the answer upgrade is paywalled end to end', () => {
     expect(screen.queryByText('See the edits')).toBeNull();
     expect(screen.queryByText('Use this version')).toBeNull();
     // …but the section itself stays, so the upgrade is reachable.
-    expect(screen.getByText('Improved response')).toBeTruthy();
+    expect(
+      within(document.getElementById('report-improved') as HTMLElement).getByText(
+        'Improved response'
+      )
+    ).toBeTruthy();
     expect(screen.getAllByText('Coming soon').length).toBeGreaterThan(0);
   });
 });

@@ -401,6 +401,10 @@ ${buildMarkerNotesBlock(prompt)}
                          - **Middle third**: Focus on depth, specific terminology, or linking concepts. (e.g. "Swap generic words for syllabus keywords.", "Link cause and effect clearly.")
                          - **Top third**: Focus on precision, judgement, or sophisticated structuring. (e.g. "Make your judgement explicit.", "Refine wording to match exam language.")
                        - **Focus**: Target the ONE thing that lifts them to the next mark/band.
+                    6. **Tie Each Criterion to the Response**: For every criterion row, also return:
+                       - \`evidence\`: up to 3 passages (3-25 words each) copied EXACTLY, word for word, from the student response that the criterion's mark rests on. Never paraphrase or correct them. Use an empty list when the response has nothing for that criterion.
+                       - \`missing\`: below full marks, the specific evidence or reasoning the response lacks for that criterion, in one sentence. Empty at full marks.
+                       - \`nextStep\`: below full marks, the one concrete thing that would earn that criterion's next mark (max 20 words). Empty at full marks.
 ${rewriteStep}
 
                     ### OUTPUT FORMAT (JSON)
@@ -439,6 +443,22 @@ ${rewriteStep}
                 mark: { type: Type.INTEGER },
                 maxMark: { type: Type.INTEGER },
                 feedback: { type: Type.STRING },
+                evidence: {
+                  type: Type.ARRAY,
+                  items: { type: Type.STRING },
+                  description:
+                    "Up to 3 passages copied word for word from the student response that this criterion's mark rests on. Empty when the response has nothing for it.",
+                },
+                missing: {
+                  type: Type.STRING,
+                  description:
+                    'Below full marks: the specific evidence or reasoning the response lacks for this criterion, in one sentence. Empty at full marks.',
+                },
+                nextStep: {
+                  type: Type.STRING,
+                  description:
+                    "Below full marks: the one concrete thing that would earn this criterion's next mark (max 20 words). Empty at full marks.",
+                },
               },
               required: ['criterion', 'mark', 'maxMark', 'feedback'],
             },
