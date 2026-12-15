@@ -142,7 +142,7 @@ const TryAgainBrief: React.FC<TryAgainBriefProps> = ({
         // writing body, which comes after it, would otherwise paint over the panel.
         <div
           id={panelId}
-          className="absolute inset-x-0 top-full z-20 flex flex-col gap-4 pl-5 pr-3 sm:pl-7 sm:pr-4 py-4 border-b border-slate-400 dark:border-white/20 bg-[rgb(var(--color-bg-surface-elevated))] shadow-xl"
+          className="absolute inset-x-0 top-full z-20 flex flex-col gap-4 pl-5 pr-3 sm:pl-7 sm:pr-4 py-4 border-b border-slate-400 dark:border-white/20 bg-[rgb(var(--color-bg-surface-elevated))] shadow-lg"
         >
           {/* The criteria and the marker's asks can run long on a six-criterion
               question, so they scroll inside the strip rather than pushing the
