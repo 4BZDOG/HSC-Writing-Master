@@ -483,6 +483,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   }, [selectedOutcome]);
 
   const [isFlagModalOpen, setIsFlagModalOpen] = useState(false);
+  const [isEditingProvenance, setIsEditingProvenance] = useState(false);
   const [isPrinting, setIsPrinting] = useState(false);
 
   /**
@@ -494,11 +495,17 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
     if (isPrinting) return;
     setIsPrinting(true);
     try {
+      // Load the exporter before the allowance is spent, so a module that will not
+      // load does not use up one of the month's PDFs for a file that is never built.
+      const exporter = await import('../pdf/exportWritingPrompt').catch(() => null);
+      if (!exporter) {
+        showToast?.('The PDF could not be prepared. Refresh the page and try again.', 'error');
+        return;
+      }
       // The printable prompt counts against the same monthly PDF allowance as a report.
       if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
-      const { exportWritingPromptPdf } = await import('../pdf/exportWritingPrompt');
       const prefs = readPdfPreferences();
-      await exportWritingPromptPdf({
+      await exporter.exportWritingPromptPdf({
         prompt,
         context: breadcrumb?.join(' › '),
         pageSize: prefs.pageSize,
@@ -506,12 +513,11 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
         onToast: showToast ? (message, type) => showToast(message, type ?? 'info') : undefined,
       });
     } catch {
-      // The exporter has already reported the failure as a toast.
+      // The exporter has already reported its own failures as a toast.
     } finally {
       setIsPrinting(false);
     }
   };
-  const [isEditingProvenance, setIsEditingProvenance] = useState(false);
 
   const hasOpenFlag = prompt.contentFlag?.status === 'open';
 

@@ -31,7 +31,7 @@ describe('upgrade prompt when a free account prints a PDF', () => {
     expect(screen.getByText('Printing is part of Band 6 Plus')).toBeTruthy();
     expect(
       screen.getByText(
-        /The free plan does not include PDF exports. Band 6 Plus includes 30 a month/
+        /The free plan does not include PDF exports. Band 6 Plus includes 30 a month, for the marking feedback report, progress reports and writing prompts./
       )
     ).toBeTruthy();
   });
