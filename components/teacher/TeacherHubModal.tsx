@@ -10,11 +10,21 @@ import { TOOL_CLOSE, TOOL_HEAD, toolIconTile } from '../../utils/adminChrome';
 import { generateId } from '../../utils/idUtils';
 import {
   buildClassOverview,
+  classCourses,
   indexQuestions,
+  questionText,
   type ClassAttempt,
   type ClassRecord,
 } from '../../utils/classRecords';
-import { moderate } from '../../utils/moderation';
+import { makeAssignment } from '../../utils/assignments';
+import {
+  answersCsv,
+  classReportHtml,
+  classResultsCsv,
+  reportFileName,
+} from '../../utils/classReport';
+import { agreementSummary, moderate } from '../../utils/moderation';
+import { saveTextFile } from '../../utils/saveFile';
 import { mergeWorkPack, parseWorkPack } from '../../utils/workPack';
 import {
   deleteClass,
@@ -26,9 +36,12 @@ import {
   subscribeClassRecords,
 } from '../../services/classRecordStore';
 import ConfirmationModal from '../ConfirmationModal';
+import AssignmentsPanel, { type AssignmentDraft } from './AssignmentsPanel';
 import ModerateAnswer from './ModerateAnswer';
 import ModerationPanel from './ModerationPanel';
 import OverviewPanel from './OverviewPanel';
+import ReportsPanel from './ReportsPanel';
+import RevisionCard from './RevisionCard';
 import StudentsPanel from './StudentsPanel';
 import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY } from './hubUi';
 
@@ -50,11 +63,13 @@ export interface TeacherHubModalProps {
   showToast: (message: string, type: ToastType) => void;
 }
 
-type Tab = 'overview' | 'students' | 'moderation';
+type Tab = 'overview' | 'students' | 'assignments' | 'moderation' | 'reports';
 const TABS: { id: Tab; label: string }[] = [
   { id: 'overview', label: 'Overview' },
   { id: 'students', label: 'Students' },
+  { id: 'assignments', label: 'Assignments' },
   { id: 'moderation', label: 'Moderation' },
+  { id: 'reports', label: 'Reports' },
 ];
 
 /** The teacher's records are keyed to their account, or to their local name offline. */
@@ -150,6 +165,90 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
     () => (record ? buildClassOverview(record, attempts, courses) : null),
     [record, attempts, courses]
   );
+
+  // The courses the class works in: its own, or those its work touches, or all.
+  const scopeCourses = useMemo(() => {
+    const own = record ? classCourses(record, attempts, courses) : [];
+    return own.length ? own : courses;
+  }, [record, attempts, courses]);
+  const now = Date.now();
+  const agreement = useMemo(
+    () => (record ? agreementSummary(attempts, record.students) : null),
+    [record, attempts]
+  );
+
+  const copyText = useCallback(
+    async (text: string) => {
+      try {
+        if (!navigator.clipboard?.writeText) throw new Error('No clipboard');
+        await navigator.clipboard.writeText(text);
+        showToast('Copied. Paste it into a message to your students.', 'success');
+      } catch {
+        showToast('Could not copy here. Try again from a desktop browser.', 'error');
+      }
+    },
+    [showToast]
+  );
+
+  const createAssignment = useCallback(
+    (draft: AssignmentDraft): string | null => {
+      if (!record) return 'Choose a class first.';
+      const made = makeAssignment(draft, generateId('assignment'));
+      if (!made.assignment) return made.error;
+      const assignment = made.assignment;
+      void saveClass({ ...record, assignments: [assignment, ...(record.assignments ?? [])] }).then(
+        () => showToast(`Set ${assignment.title}.`, 'success'),
+        () => showToast('Could not save the assignment on this device.', 'error')
+      );
+      return null;
+    },
+    [record, showToast]
+  );
+
+  const deleteAssignment = useCallback(
+    async (id: string) => {
+      if (!record) return;
+      await saveClass({
+        ...record,
+        assignments: (record.assignments ?? []).filter((a) => a.id !== id),
+      });
+    },
+    [record]
+  );
+
+  const downloadCsv = useCallback(
+    (kind: 'results' | 'answers') => {
+      if (!record || !overview) return;
+      const text =
+        kind === 'results'
+          ? classResultsCsv(record, overview, attempts, Date.now())
+          : answersCsv(record, attempts, places);
+      saveTextFile(reportFileName(record, kind, 'csv', new Date()), text, 'text/csv;charset=utf-8');
+    },
+    [record, overview, attempts, places]
+  );
+
+  const openReport = useCallback(() => {
+    if (!record || !overview) return;
+    const html = classReportHtml(
+      record,
+      overview,
+      attempts,
+      user.displayName || user.username,
+      Date.now()
+    );
+    const win = window.open('', '_blank');
+    if (!win) {
+      saveTextFile(reportFileName(record, 'report', 'html', new Date()), html, 'text/html');
+      showToast('Saved the report to your downloads. Open it to print.', 'info');
+      return;
+    }
+    win.document.open();
+    win.document.write(html);
+    win.document.close();
+    win.focus();
+    setTimeout(() => win.print(), 300);
+  }, [record, overview, attempts, user.displayName, user.username, showToast]);
 
   const createClass = useCallback(async () => {
     const name = newName.trim();
@@ -527,6 +626,14 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
                     onSelect={setStudentId}
                     onAddStudent={(name) => void addStudent(name)}
                     onRemoveStudent={setRemoveStudent}
+                    renderStudentExtras={(summary) => (
+                      <RevisionCard
+                        name={summary.student.name}
+                        attempts={attempts.filter((a) => a.studentId === summary.student.id)}
+                        courses={scopeCourses}
+                        onCopy={(text) => void copyText(text)}
+                      />
+                    )}
                     renderAttemptExtras={(a) => (
                       <ModerateAnswer
                         attempt={a}
@@ -534,6 +641,36 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
                         onSave={(mark, note) => void saveModeration(a, mark, note)}
                       />
                     )}
+                  />
+                )}
+                {tab === 'assignments' && (
+                  <AssignmentsPanel
+                    assignments={record.assignments ?? []}
+                    students={record.students}
+                    attempts={attempts}
+                    courses={scopeCourses}
+                    questionOf={(id) =>
+                      places.get(id)?.prompt.question ??
+                      questionText(
+                        attempts.find((a) => a.promptId === id) ??
+                          ({ promptId: id } as ClassAttempt),
+                        places
+                      )
+                    }
+                    now={now}
+                    onCreate={createAssignment}
+                    onDelete={(id) => void deleteAssignment(id)}
+                    onCopy={(text) => void copyText(text)}
+                    onOpenStudent={openStudent}
+                  />
+                )}
+                {tab === 'reports' && (
+                  <ReportsPanel
+                    moderated={agreement?.moderated ?? 0}
+                    answers={agreement?.answers ?? 0}
+                    onClassCsv={() => downloadCsv('results')}
+                    onAnswersCsv={() => downloadCsv('answers')}
+                    onPrint={openReport}
                   />
                 )}
                 {tab === 'moderation' && (

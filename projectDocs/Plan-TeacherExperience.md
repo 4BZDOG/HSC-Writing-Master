@@ -31,6 +31,23 @@ All the analysis is pure and lives in `utils/classRecords.ts`, which takes a
 `ClassRecord`, a list of `ClassAttempt`s and the courses. It does not care
 where the attempts came from.
 
+## What the hub does
+
+| Tab         | What it gives the teacher                                                                                                                                            | Code                                           |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| Overview    | Class average, syllabus coverage by topic, dot point and outcome, common weaknesses with what to teach next, results by command verb, and students who may need help | `utils/classRecords.ts`                        |
+| Students    | The roll with each student's average, trend and flags; one student's marked answers, a revision plan and moderation of each answer                                   | `utils/revisionPlan.ts`, `utils/moderation.ts` |
+| Assignments | Questions set with a due date, copied to students as text; who has finished, started or not begun, and who is overdue                                                | `utils/assignments.ts`                         |
+| Moderation  | Answers worth checking first (reused AI wording, extended responses), the teacher's mark and note beside the AI's, and how far they agree                            | `utils/moderation.ts`                          |
+| Reports     | A printable class report (print or save as PDF), a class results CSV and a CSV of every marked answer                                                                | `utils/classReport.ts`                         |
+
+A teacher's mark never overwrites the AI's: it is kept as `moderation` on the
+attempt, and `markOf` makes it the mark every figure, plan and report uses.
+Bands for a moderated mark come from `getBandForMark`. Students who need help
+are flagged for low marks (under 50% across three or more questions), marks
+falling by 15 points or more, three of the last five answers reusing AI
+wording, two weeks without an answer, or overdue assignment work.
+
 ## What is limited until Supabase is set up
 
 - Class records stay on one device and one browser. A teacher who uses two
@@ -40,9 +57,11 @@ where the attempts came from.
 - A student's work pack holds their own answers and marks only; there is no
   check that the file was not edited before it was sent. Treat the figures as
   formative, not as an assessment record.
-- Teacher moderation, assignments and reports (later steps) are stored with the
-  class on the teacher's device; students do not see a moderated mark in their
-  own app until it can be synced.
+- Moderated marks, notes and assignments are stored with the class on the
+  teacher's device. Students do not see a moderated mark, and assignments do
+  not appear in their app: the teacher copies the question list to them.
+- An assignment counts a question as done once any answer to it arrives in a
+  work pack, whenever it was written.
 
 ## Moving to Supabase
 

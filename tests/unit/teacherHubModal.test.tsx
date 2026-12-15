@@ -82,4 +82,36 @@ describe('TeacherHubModal', () => {
     const moderated = await screen.findByRole('region', { name: 'Moderated' });
     expect(within(moderated).getByText(/Your mark: 0\//)).toBeTruthy();
   });
+
+  it('shows the demo assignments, a revision plan and the reports', async () => {
+    renderHub();
+    fireEvent.click(await screen.findByRole('button', { name: /demo class first/ }));
+    await screen.findByText(/This is a demo class/);
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Assignments' }));
+    const overdue = screen.getByRole('region', { name: 'Revision set 1' });
+    expect(within(overdue).getByText(/^Was due /)).toBeTruthy();
+    fireEvent.click(within(overdue).getByRole('button', { name: 'Show students' }));
+    fireEvent.click(within(overdue).getAllByRole('button')[3]);
+    expect(await screen.findByRole('region', { name: 'Revision plan' })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Reports' }));
+    expect(screen.getByRole('button', { name: 'Open the class report' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Every marked answer' })).toBeTruthy();
+  });
+
+  it('sets a new assignment', async () => {
+    const { showToast } = renderHub();
+    fireEvent.change(await screen.findByLabelText('Class name'), { target: { value: '12 SE' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Create class' }));
+    fireEvent.click(await screen.findByRole('tab', { name: 'Assignments' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Set an assignment' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Set assignment' }));
+    expect(screen.getByRole('alert').textContent).toMatch(/Give the assignment a name/);
+    fireEvent.change(screen.getByLabelText('Assignment name'), { target: { value: 'Week 6' } });
+    fireEvent.click(screen.getAllByRole('checkbox')[0]);
+    fireEvent.click(screen.getByRole('button', { name: 'Set assignment' }));
+    expect(await screen.findByRole('region', { name: 'Week 6' })).toBeTruthy();
+    expect(showToast).toHaveBeenCalledWith('Set Week 6.', 'success');
+  });
 });
