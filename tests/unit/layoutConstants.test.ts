@@ -11,6 +11,7 @@ import {
   TWO_COLUMN_BREAKPOINT,
   FREE_CARD_FLOOR,
   freeCardMaxHeight,
+  freeCardMinHeight,
 } from '../../utils/layoutConstants';
 
 /**
@@ -241,5 +242,34 @@ describe('freeCardMaxHeight', () => {
 
   it('is one string for every window size, so a resize needs no render', () => {
     expect(freeCardMaxHeight).toContain('100vh');
+  });
+});
+
+/** Resolves `freeCardMinHeight`: `max(300px, min(442px, 100vh - 96px))`. */
+const resolveFreeFloorCss = (css: string, viewportHeight: number): number => {
+  const m = css.match(/^max\((\d+)px, min\((\d+)px, 100vh - (\d+)px\)\)$/);
+  if (!m) throw new Error(`unexpected free card floor CSS: ${css}`);
+  const [floor, target, reserve] = m.slice(1).map(Number);
+  return Math.max(floor, Math.min(target, viewportHeight - reserve));
+};
+
+describe('freeCardMinHeight', () => {
+  it('leaves a full writing surface on a portrait tablet', () => {
+    // 820x1180 and 768x1024 tablets: room for the full card.
+    expect(resolveFreeFloorCss(freeCardMinHeight, 1180)).toBe(MIN_CARD_HEIGHT);
+    expect(resolveFreeFloorCss(freeCardMinHeight, 1024)).toBe(MIN_CARD_HEIGHT);
+  });
+
+  it('shrinks with a short window but never below the old floor', () => {
+    expect(resolveFreeFloorCss(freeCardMinHeight, 500)).toBe(404);
+    expect(resolveFreeFloorCss(freeCardMinHeight, 300)).toBe(FREE_CARD_FLOOR);
+  });
+
+  it('never sits above the ceiling, so the card cannot be forced past the window', () => {
+    for (const h of [300, 400, 500, 600, 720, 800, 1024, 2000]) {
+      expect(resolveFreeFloorCss(freeCardMinHeight, h)).toBeLessThanOrEqual(
+        resolveFreeCss(freeCardMaxHeight, h)
+      );
+    }
   });
 });

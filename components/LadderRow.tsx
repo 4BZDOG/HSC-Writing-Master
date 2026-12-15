@@ -76,6 +76,10 @@ export interface LadderRowGutterProps {
    *  for an open exemplar that is full-bleed on a phone. The Sample Answers, Marking
    *  Guide and Syllabus Terms panels pass it, so the three ladders read alike. */
   phoneGutter?: 'full' | 'narrow' | 'strip';
+  /** Sets the figure at the top of the gutter rather than its middle. For a row that
+   *  opens tall (an open exemplar runs to several screens on a tablet), where a
+   *  centred figure sat half a page below the row's own header, out of view. */
+  alignTop?: boolean;
 }
 
 /**
@@ -91,6 +95,7 @@ export const LadderRowGutter: React.FC<LadderRowGutterProps> = ({
   edge = 'shut',
   quiet = false,
   phoneGutter = 'full',
+  alignTop = false,
 }) => {
   // The total is on its own line under the mark, so only the mark has to fit the
   // gutter's width: "5", "3–4" and "9–10" at the usual size, and a two-digit range,
@@ -112,12 +117,18 @@ export const LadderRowGutter: React.FC<LadderRowGutterProps> = ({
   const phoneTotalClass = phoneGutter === 'narrow' ? 'max-sm:text-xs' : '';
   const phoneHidden = phoneGutter === 'strip' ? 'max-sm:sr-only' : '';
   const phoneCaption = phoneGutter === 'narrow' ? 'max-sm:text-[10px] max-sm:leading-none' : '';
-  const gutterShape =
+  const baseShape =
     phoneGutter === 'narrow'
       ? LADDER_GUTTER_NARROW
       : phoneGutter === 'strip'
         ? LADDER_GUTTER_STRIP
         : LADDER_GUTTER;
+  // `justify-center` is swapped out, not overridden: Tailwind emits it after
+  // `justify-start`, so both on one element would still centre. `pt-4` follows
+  // `py-2` in the stylesheet, so it wins and lines the figure up with the header.
+  const gutterShape = alignTop
+    ? baseShape.replace('justify-center', 'justify-start pt-4')
+    : baseShape;
   // A quiet gutter has no ground of its own: the row's wash runs under it, and the
   // figure is the band's text step, which `getBandConfig` already holds to AA on
   // the wash. Its divider is the same band edge as a solid gutter's. A solid gutter

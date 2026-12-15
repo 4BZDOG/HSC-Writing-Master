@@ -99,6 +99,18 @@ describe('the Sample Answers gutter on a phone', () => {
     expect(tokensOf(gutterOfLevel(3))).toContain('max-sm:w-14');
   });
 
+  it('sets an open row’s mark at the top of its gutter, beside the row header', () => {
+    renderOpenPanel();
+    expect(tokensOf(gutterOfLevel(5))).toContain('justify-center');
+    fireEvent.click(document.querySelector<HTMLElement>('[data-exemplar-mark="5"]')!);
+    // An open exemplar runs to several screens on a tablet; a centred mark sat half
+    // a page below the row's header.
+    expect(tokensOf(gutterOfLevel(5))).toContain('justify-start');
+    expect(tokensOf(gutterOfLevel(5))).not.toContain('justify-center');
+    // A shut row keeps its centred figure.
+    expect(tokensOf(gutterOfLevel(3))).toContain('justify-center');
+  });
+
   it('gives the row back its narrow gutter once it is shut again', () => {
     renderOpenPanel();
     const disclosure = document.querySelector<HTMLElement>('[data-exemplar-mark="5"]')!;

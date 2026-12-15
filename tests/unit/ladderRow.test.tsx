@@ -303,6 +303,22 @@ describe('LadderRowGutter on its own', () => {
     expect(gutter.style.getPropertyValue('--band-rgb')).toBe(getBandRgb(3));
   });
 
+  it('sets the figure at the top when asked, and in the middle otherwise', () => {
+    const { container, rerender } = render(<LadderRowGutter band={3} markLabel="6" total={6} />);
+    const tokens = () => gutterOf(container).className.split(' ');
+    expect(tokens()).toContain('justify-center');
+    expect(tokens()).not.toContain('justify-start');
+
+    rerender(<LadderRowGutter band={3} markLabel="6" total={6} alignTop />);
+    // Swapped, not stacked: Tailwind emits justify-center after justify-start, so
+    // both on one element would still centre the figure.
+    expect(tokens()).toContain('justify-start');
+    expect(tokens()).not.toContain('justify-center');
+    expect(tokens()).toContain('pt-4');
+    // The rest of the shared gutter is untouched.
+    expect(tokens()).toContain('w-[4.5rem]');
+  });
+
   it('honours bandCaption false in the standalone gutter as well', () => {
     render(<LadderRowGutter band={3} markLabel="3" total={6} bandCaption={false} />);
     expect(screen.queryByText('Band 3')).toBeNull();
