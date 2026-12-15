@@ -105,15 +105,25 @@ export const isMeaningfulHeightChange = (previous: number, next: number): boolea
  * minimum, so measuring the box fed that inflated number straight back into
  * the sync and the chrome could only ever grow — a footer that wrapped to two
  * rows at a narrow width stayed tall after widening again.
+ *
+ * The content is not safe to read as it stands either. A header's row stretches
+ * to fill the box, so while the box is floored at the other card's height the
+ * row reads as that floor, and the sync ratchets. A visit to phone width, where
+ * the header is taller, left both desktop headers 34px too tall after returning.
+ * So the floor is lifted for the read and put back exactly as it was.
  */
 export const naturalChromeHeight = (
   box: HTMLElement | null,
   content: HTMLElement | null
 ): number => {
   if (!box || !content) return 0;
+  const floor = box.style.minHeight;
+  box.style.minHeight = '';
+  const contentHeight = content.offsetHeight;
+  box.style.minHeight = floor;
   const cs = getComputedStyle(box);
   return Math.round(
-    content.offsetHeight + (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0)
+    contentHeight + (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0)
   );
 };
 
