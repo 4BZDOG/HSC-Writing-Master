@@ -316,6 +316,10 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                 {HANDWRITING_MAX_FILES} files and {HANDWRITING_MAX_PAGES} pages; a PDF counts as its
                 pages, in the order you list them.
               </p>
+              <p className="text-xs text-[rgb(var(--color-text-muted))]">
+                Printed a writing prompt? Upload the sheet as it is. Only the handwriting on its
+                answer lines is read, not the question or scenario.
+              </p>
 
               {files.length > 0 && (
                 <ol className="space-y-2" aria-label="Pages to transcribe">
