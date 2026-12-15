@@ -76,6 +76,7 @@ import { TERM_CHIP_RESTING } from '../utils/termChrome';
 import { withIndefiniteArticle } from '../utils/grammar';
 import { canStepReadingSize, stepReadingSize } from '../utils/readingSize';
 import { readPdfPreferences } from '../utils/pdfExportPreferences';
+import { reservePdfExport } from '../services/pdfExportQuota';
 import { splitQuestionStem } from '../utils/questionStem';
 import { capOutcomeLinks } from '../utils/outcomeCodes';
 
@@ -493,6 +494,8 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
     if (isPrinting) return;
     setIsPrinting(true);
     try {
+      // The printable prompt counts against the same monthly PDF allowance as a report.
+      if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
       const { exportWritingPromptPdf } = await import('../pdf/exportWritingPrompt');
       const prefs = readPdfPreferences();
       await exportWritingPromptPdf({

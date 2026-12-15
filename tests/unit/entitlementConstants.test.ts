@@ -8,6 +8,7 @@ import {
   PAID_DAILY_AI_CALLS,
   SCHOOL_SEAT_LIMITS,
 } from '../../services/entitlements';
+import { PDF_EXPORT_MONTHLY_LIMITS } from '../../services/planLimits';
 import { SCHOOL_SEAT_LIMITS as SERVER_SEAT_LIMITS } from '../../api/_lib/entitlements';
 
 /**
@@ -160,6 +161,34 @@ describe('entitlement constants stay in sync', () => {
     expect(body.indexOf('v_limit <= 0')).toBeLessThan(
       body.indexOf('insert into public.evaluation_usage')
     );
+  });
+
+  it('the database gives each plan the monthly PDF allowance the client quotes', () => {
+    // The defaults live in pdf_export_limits() (schema §35), read by the allowance
+    // function and quoted by the upgrade prompt through the server's own answer.
+    const shipped = (key: string): number => {
+      const match = new RegExp(`key = '${key}'\\),\\s+(\\d+)\\)`).exec(schemaSql);
+      expect(match, `${key} default not found in schema.sql`).not.toBeNull();
+      return Number(match![1]);
+    };
+    expect(shipped('pdf_exports_free')).toBe(PDF_EXPORT_MONTHLY_LIMITS.free);
+    expect(shipped('pdf_exports_plus')).toBe(PDF_EXPORT_MONTHLY_LIMITS.plus);
+    expect(shipped('pdf_exports_school')).toBe(PDF_EXPORT_MONTHLY_LIMITS.school);
+  });
+
+  it('refuses the first PDF when a plan’s allowance is zero, and never meters staff', () => {
+    // The same guard as consume_evaluation (§14): a zero allowance must be refused
+    // BEFORE the insert that would otherwise write a row with 1 in it.
+    const match = /create or replace function public\.consume_pdf_export\(\)[\s\S]*?\$\$;/.exec(
+      schemaSql
+    );
+    expect(match, 'consume_pdf_export() not found in schema.sql').not.toBeNull();
+    const body = match![0];
+    expect(body).toMatch(/if v_limit <= 0 then/);
+    expect(body.indexOf('v_limit <= 0')).toBeLessThan(
+      body.indexOf('insert into public.pdf_export_usage')
+    );
+    expect(body).toMatch(/p\.role in \('admin', 'teacher'\)/);
   });
 
   it('reports a school licence back to the admin dashboard', () => {

@@ -402,6 +402,10 @@ plans on the AI, not on the text.
       allowance and plan settings) and §17 (`caller_plan()`) must all be
       applied. The proxy fails **open** on a missing function, so an
       unmigrated database silently serves paid features to free accounts.
+      §35 (the monthly PDF allowance) also needs applying for PDF quotas to
+      hold; until then every PDF is allowed. Its allowances are `pdf_exports_free`,
+      `pdf_exports_plus` and `pdf_exports_school` in `plan_settings`, set with
+      `set_plan_setting()` (defaults 0, 30 and 100).
 - [ ] `stripe trigger customer.subscription.updated` once against the deployed
       endpoint and confirm `profiles.stripe_plan` moves.
 
@@ -524,8 +528,8 @@ and CI proves it: the RLS job applies it twice and asserts the second pass
 mutates nothing. So after pulling a release that adds a section, paste the
 entire file into the SQL editor again — do not try to apply just the new part.
 Sections the app degrades gracefully without (quotas §11, billing §13,
-allowance §14, `caller_plan()` §17) **fail open**, so an unmigrated database
-serves paid features to free accounts rather than erroring. Apply the schema
+allowance §14, `caller_plan()` §17, the PDF allowance §35) **fail open**, so an
+unmigrated database serves paid features to free accounts rather than erroring. Apply the schema
 before you trust the paywall.
 
 **Local data format.** Adding or changing a stored field means bumping
