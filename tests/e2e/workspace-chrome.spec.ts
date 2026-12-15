@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { openWorkspace, openQuestionWithOutcomes } from './support/workspace';
+import { openWorkspace, openQuestionWithOutcomes, EVALUATE_BUTTON } from './support/workspace';
 
 /**
  * The two workspace cards read as a pair, and stay that way.
@@ -194,6 +194,86 @@ test.describe('workspace card chrome', () => {
       expect(response.headerHeight, `writing header not generous ${at}`).toBeLessThanOrEqual(
         HEADER_CEILING
       );
+    }
+  });
+
+  /**
+   * The attempts used to sit in a bar above the writing card, which pushed that
+   * card's header below the question card's and broke the pair. They now live in
+   * the writing header's own line, and the Try again guidance opens beneath it,
+   * so the pair has to stay level once a response is marked and once Try again
+   * is open. Both are checked here, at two widths, against a marked attempt.
+   */
+  test('a marked attempt and its Try again guidance leave the headers level', async ({ page }) => {
+    const MARKED = {
+      overallMark: 1,
+      overallBand: 2,
+      overallFeedback: 'A start that stops short of detail.',
+      quickTip: 'Say what each purpose does.',
+      strengths: ['A clear opening.'],
+      improvements: ['Name a purpose and say why it matters.'],
+      criteria: [{ criterion: 'Accuracy', mark: 1, maxMark: 2, feedback: 'Partly correct.' }],
+    };
+    await page.route('**/api/gemini', (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          text: JSON.stringify(MARKED),
+          candidates: [{ finishReason: 'STOP' }],
+          usageMetadata: { totalTokenCount: 120 },
+        }),
+      })
+    );
+    await page.setViewportSize({ width: 1600, height: 1000 });
+    await openWorkspace(page);
+    await page
+      .locator('textarea')
+      .first()
+      .fill(
+        'DNA replication begins when the double helix unwinds. Each strand then acts as a ' +
+          'template, and complementary bases are added along it to build two identical molecules.'
+      );
+    await page.getByRole('button', { name: EVALUATE_BUTTON }).click();
+    await expect(page.getByText(MARKED.overallFeedback)).toBeVisible({ timeout: 30_000 });
+    await page.keyboard.press('Escape');
+
+    // The attempt chip is on the writing header's line, and Try again beside it.
+    const tryAgain = page.getByRole('button', { name: 'Try again', exact: true });
+    await expect(tryAgain).toBeVisible();
+
+    const expectPairLevel = async (at: string) => {
+      const { prompt, response } = await settledChrome(page);
+      expect(prompt, `question card header missing ${at}`).not.toBeNull();
+      expect(response, `writing card header missing ${at}`).not.toBeNull();
+      if (!prompt || !response) return;
+      expect(
+        Math.abs(prompt.headingTop - response.headingTop),
+        `headings level ${at}`
+      ).toBeLessThanOrEqual(1);
+      expect(
+        Math.abs(prompt.headerHeight - response.headerHeight),
+        `headers same height ${at}`
+      ).toBeLessThanOrEqual(1);
+      expect(response.headerHeight, `writing header not generous ${at}`).toBeLessThanOrEqual(
+        HEADER_CEILING
+      );
+      expect(
+        Math.abs((prompt.barTop ?? 0) - (response.barTop ?? 0)),
+        `corner bars level ${at}`
+      ).toBeLessThanOrEqual(1);
+    };
+
+    for (const width of [1600, 1280]) {
+      await page.setViewportSize({ width, height: 1000 });
+      await expectPairLevel(`after an attempt at ${width}px`);
+    }
+
+    await tryAgain.click();
+    await expect(page.getByRole('heading', { name: /Attempt 2: aim for/ })).toBeVisible();
+    for (const width of [1600, 1280]) {
+      await page.setViewportSize({ width, height: 1000 });
+      await expectPairLevel(`with Try again open at ${width}px`);
     }
   });
 
