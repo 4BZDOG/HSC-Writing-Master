@@ -37,6 +37,7 @@ import {
   Flag,
   Landmark,
   ImagePlus,
+  Printer,
 } from 'lucide-react';
 import { getBandRgb, getTierScaleConfig, renderFormattedText } from '../utils/renderUtils';
 import { FOCUS_SHORT_CLASSES } from '../utils/cardChrome';
@@ -74,6 +75,7 @@ import FlagContentModal from './FlagContentModal';
 import { TERM_CHIP_RESTING } from '../utils/termChrome';
 import { withIndefiniteArticle } from '../utils/grammar';
 import { canStepReadingSize, stepReadingSize } from '../utils/readingSize';
+import { readPdfPreferences } from '../utils/pdfExportPreferences';
 import { splitQuestionStem } from '../utils/questionStem';
 import { capOutcomeLinks } from '../utils/outcomeCodes';
 
@@ -480,6 +482,32 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   }, [selectedOutcome]);
 
   const [isFlagModalOpen, setIsFlagModalOpen] = useState(false);
+  const [isPrinting, setIsPrinting] = useState(false);
+
+  /**
+   * Print this prompt as a PDF with ruled answer space, using the page size and
+   * Name / Class / Date preference the teacher already set for their reports. The
+   * exporter loads on first use, so the PDF engine stays out of the question card.
+   */
+  const handlePrintPrompt = async () => {
+    if (isPrinting) return;
+    setIsPrinting(true);
+    try {
+      const { exportWritingPromptPdf } = await import('../pdf/exportWritingPrompt');
+      const prefs = readPdfPreferences();
+      await exportWritingPromptPdf({
+        prompt,
+        context: breadcrumb?.join(' › '),
+        pageSize: prefs.pageSize,
+        showFields: prefs.showFields,
+        onToast: showToast ? (message, type) => showToast(message, type ?? 'info') : undefined,
+      });
+    } catch {
+      // The exporter has already reported the failure as a toast.
+    } finally {
+      setIsPrinting(false);
+    }
+  };
   const [isEditingProvenance, setIsEditingProvenance] = useState(false);
 
   const hasOpenFlag = prompt.contentFlag?.status === 'open';
@@ -1004,6 +1032,22 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                     title="Increase reading size"
                   >
                     <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
+                  </button>
+                </div>
+                <div className={CARD_HEADER_ZOOM}>
+                  <button
+                    type="button"
+                    onClick={handlePrintPrompt}
+                    disabled={isPrinting}
+                    aria-label="Print this writing prompt as a PDF"
+                    title="Print this writing prompt (PDF with answer lines)"
+                    className={CARD_HEADER_ZOOM_BUTTON}
+                  >
+                    {isPrinting ? (
+                      <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+                    ) : (
+                      <Printer className="w-3.5 h-3.5" aria-hidden="true" />
+                    )}
                   </button>
                 </div>
                 {flagInHeader && (
