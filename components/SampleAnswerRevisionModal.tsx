@@ -5,7 +5,6 @@ import { reviseSampleAnswer, type SyllabusKeywordContext } from '../services/gem
 import {
   getBandForMark,
   getCommandTermInfo,
-  getNextLevelTarget,
   getTargetBand,
   TIER_GROUPS,
   getPromptTermInfo,
@@ -14,7 +13,7 @@ import LoadingIndicator from './LoadingIndicator';
 import AiBusyOverlay from './AiBusyOverlay';
 import { X, RefreshCw, Info } from 'lucide-react';
 import { getBandConfig, getBandRgb } from '../utils/renderUtils';
-import { promptBandForMark } from '../utils/guideBands';
+import { nextLevelOnGuide, promptBandForMark } from '../utils/guideBands';
 import AiErrorNotice from './AiErrorNotice';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
@@ -69,10 +68,11 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
   // one click away. At the top of the ladder there is no band above, so it steps
   // down to the nearest unused mark below, which is 5/6 for a 6/6 sample.
   const defaultMark = useMemo(() => {
-    const { targetMark } = getNextLevelTarget(
+    const { targetMark } = nextLevelOnGuide(
       sampleToRevise.mark,
       prompt.totalMarks,
-      commandTermInfo.tier
+      commandTermInfo.tier,
+      prompt.markingCriteria
     );
     const up = availableMarks.find((m) => m > sampleToRevise.mark && m >= targetMark);
     if (up !== undefined) return up;

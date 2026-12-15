@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { rewriteSampleNote, rewriteTarget } from '../../components/feedback/rewriteText';
 import { getBandForMark, getNextLevelTarget, MAX_BAND_STEP_MARKS } from '../../data/commandTerms';
 import type { EvaluationResult } from '../../types';
+import { bandOnGuide, nextLevelOnGuide } from '../../utils/guideBands';
 
 /**
  * The rewrite's mark and band are read by the review header, the report and the
@@ -170,5 +171,54 @@ describe('getNextLevelTarget lifts by one band or one mark', () => {
 
   it('leaves full marks where it is', () => {
     expect(getNextLevelTarget(20, 20, 6).targetMark).toBe(20);
+  });
+});
+
+/**
+ * A marking guide written in ranges (NESA's own shape): rows labelled by their top
+ * mark's band, so a mark's band on the guide is not always the generic ladder's. The
+ * target has to be read off the guide, or the rewrite is briefed to a band the report
+ * does not show it reaching.
+ */
+describe('the next-level target follows the marking guide', () => {
+  const GUIDE = [
+    '5-6: Thorough analysis of the purpose.',
+    '3-4: Some analysis.',
+    '1-2: Limited statement.',
+  ].join('\n');
+
+  it('moves a student to the next band the guide shows, not one still in their own', () => {
+    // On this guide 3 is Band 3 and 5 is Band 4. The generic ladder put 4 in Band 3, so a
+    // 3/6 student was aimed at a rewrite that stayed in the band they already had.
+    expect(nextLevelOnGuide(3, 6, 4, GUIDE)).toEqual({ targetMark: 5, targetBand: 4 });
+    expect(nextLevelOnGuide(1, 6, 4, GUIDE)).toEqual({ targetMark: 3, targetBand: 3 });
+  });
+
+  it('takes the one-mark step where one mark crosses the guide band', () => {
+    // 4 is still Band 3 on the guide and 5 is Band 4: one mark, not two.
+    expect(nextLevelOnGuide(4, 6, 4, GUIDE)).toEqual({ targetMark: 5, targetBand: 4 });
+    expect(nextLevelOnGuide(2, 6, 4, GUIDE)).toEqual({ targetMark: 3, targetBand: 3 });
+  });
+
+  it('names the band the guide gives the target mark, and climbs until the ceiling', () => {
+    for (let mark = 0; mark < 6; mark++) {
+      const { targetMark, targetBand } = nextLevelOnGuide(mark, 6, 4, GUIDE);
+      expect(targetBand).toBe(bandOnGuide(targetMark, 6, 4, GUIDE));
+      // Below the ceiling band the target is a band up; in the ceiling band there is none.
+      if (bandOnGuide(mark, 6, 4, GUIDE) < bandOnGuide(6, 6, 4, GUIDE)) {
+        expect(bandOnGuide(targetMark, 6, 4, GUIDE)).toBeGreaterThan(
+          bandOnGuide(mark, 6, 4, GUIDE)
+        );
+      }
+    }
+  });
+
+  it('is the generic target for an app rubric, whose rows are one per band', () => {
+    // The app's own rubrics are built from `bandMarkRanges`, so the guide and the ladder agree.
+    const ladder = Array.from({ length: 7 }, (_, m) => getBandForMark(m, 6, 4));
+    for (let mark = 0; mark <= 6; mark++) {
+      expect(nextLevelOnGuide(mark, 6, 4, undefined)).toEqual(getNextLevelTarget(mark, 6, 4));
+      expect(ladder[mark]).toBe(bandOnGuide(mark, 6, 4, undefined));
+    }
   });
 });

@@ -14,7 +14,8 @@ import {
   getBandName,
   textContainsKeyword,
 } from '../utils/renderUtils';
-import { getCommandTermInfo, getNextLevelTarget } from '../data/commandTerms';
+import { getCommandTermInfo } from '../data/commandTerms';
+import { nextLevelOnGuide } from '../utils/guideBands';
 import { diffWords, sentenceChanges, summariseDiff } from '../utils/textDiff';
 import { wordCountsLine, wordsKeptLine } from '../utils/diffSummary';
 
@@ -145,6 +146,8 @@ export interface EvaluationExportData {
    */
   keyChanges?: string[];
   exemplarBand?: number;
+  /** The question's marking guide, so a fallback target is read off the band the guide gives. */
+  markingCriteria?: string;
   /** What the improved response is worth — one mark above the student's own. */
   exemplarMark?: number;
   wordCount?: number;
@@ -632,18 +635,19 @@ export const buildEvaluationBlocks = (
 
   // 9. Improved response (exemplar) -----------------------------------------
   if (data.revisedAnswer && data.revisedAnswer.trim()) {
-    // Normally supplied by the caller, which derives them from
-    // `getNextLevelTarget`. The fallback asks the same helper rather than
-    // keeping a second rule here: a `+1` of its own is how a report came to
-    // print a band the rewrite had never been aimed at.
-    const nextLevel = getNextLevelTarget(
+    // Normally supplied by the caller, which derives them from the feedback view.
+    // The fallback asks the same helper, on the same guide, rather than keeping a
+    // second rule here: a `+1` of its own is how a report came to print a band the
+    // rewrite had never been aimed at.
+    const nextLevel = nextLevelOnGuide(
       data.overallMark,
       data.totalMarks,
       // This layer keeps `verb` as a plain string — it is a report input, not a
       // domain object. `getCommandTermInfo` normalises case and falls back for
       // anything it does not recognise, so the cast cannot produce a wrong tier,
       // only the default one.
-      getCommandTermInfo(data.verb as Parameters<typeof getCommandTermInfo>[0]).tier
+      getCommandTermInfo(data.verb as Parameters<typeof getCommandTermInfo>[0]).tier,
+      data.markingCriteria
     );
     const exBand = data.exemplarBand ?? nextLevel.targetBand;
     const exMark = data.exemplarMark ?? nextLevel.targetMark;

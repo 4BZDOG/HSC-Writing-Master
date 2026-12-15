@@ -1,4 +1,4 @@
-import { getBandForMark, getPromptTermInfo } from '../data/commandTerms';
+import { getBandForMark, getNextLevelTarget, getPromptTermInfo } from '../data/commandTerms';
 import type { PromptVerb } from '../types';
 
 /**
@@ -125,3 +125,19 @@ export const bandOnGuide = (
   const onRows = rows ? bandOnRows(rows, Math.min(mark, totalMarks), totalMarks, tier) : null;
   return onRows ?? getBandForMark(mark, totalMarks, tier);
 };
+
+/**
+ * The next-level target for a mark on THIS question, read off the band the question's
+ * guide gives each mark (`bandOnGuide`), so the rewrite is briefed to the band the
+ * report shows it reaching. Every caller that holds the marking guide uses this, rather
+ * than `getNextLevelTarget` with the generic ladder.
+ */
+export const nextLevelOnGuide = (
+  mark: number,
+  totalMarks: number,
+  tier: number,
+  markingCriteria: string | undefined
+): { targetMark: number; targetBand: number } =>
+  getNextLevelTarget(mark, totalMarks, tier, (m) =>
+    bandOnGuide(m, totalMarks, tier, markingCriteria)
+  );

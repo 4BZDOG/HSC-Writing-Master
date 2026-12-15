@@ -168,11 +168,13 @@ describe('the feedback footer', () => {
       expect(back.parentElement).toBe(use.parentElement);
       expect(row.className).toContain('flex-nowrap');
       expect(row.className).not.toContain('flex-wrap');
-      // Both share the row's width, and can shrink to it.
-      for (const button of [back, use]) {
-        expect(button.className).toContain('flex-1');
-        expect(button.className).toContain('min-w-0');
-      }
+      // "Use this version" takes the room the short buttons leave it, and can shrink to it.
+      // "Back" keeps its own width on a phone, so a long action label cannot squeeze the
+      // primary action into a narrow column that wraps its name a word at a time.
+      expect(use.className).toContain('flex-1');
+      expect(use.className).toContain('min-w-0');
+      expect(back.className).toContain('max-sm:shrink-0');
+      expect(back.className).toContain('whitespace-nowrap');
     });
 
     it('names what "Use this version" does through the button, not a separate line', () => {

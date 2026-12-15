@@ -32,7 +32,6 @@ import {
   bandMarkRanges,
   courseBandCeiling,
   guideRanges,
-  getNextLevelTarget,
   getStructureGuide,
   getExpectedCharRange,
   getExpectedTerms,
@@ -47,7 +46,7 @@ import { getQuestionSeconds } from '../utils/pastHscUtils';
 import { splitSyllabusTerms } from '../utils/syllabusTermSource';
 import { isWeakLoneTerm, normalise } from '../utils/syllabusTermGaps';
 import { guideLadderProblem } from '../utils/markingGuideLadder';
-import { promptBandForMark } from '../utils/guideBands';
+import { nextLevelOnGuide, promptBandForMark } from '../utils/guideBands';
 import { capOutcomeLinks, OUTCOME_LINK_RULE } from '../utils/outcomeCodes';
 import {
   buildGuideCalibrationBrief,
@@ -295,7 +294,12 @@ export const evaluateAnswer = async (
   // it could award rather than a rule to work one out: a rule ("the first mark of
   // the band above") is what let long questions jump three or four marks.
   const rewriteTargets = Array.from({ length: prompt.totalMarks }, (_, mark) => {
-    const { targetMark } = getNextLevelTarget(mark, prompt.totalMarks, termInfo.tier);
+    const { targetMark } = nextLevelOnGuide(
+      mark,
+      prompt.totalMarks,
+      termInfo.tier,
+      prompt.markingCriteria
+    );
     return `${mark} → ${targetMark}`;
   }).join(', ');
 
@@ -594,10 +598,11 @@ export const improveAnswer = async (
   evaluation: EvaluationResult
 ): Promise<{ text: string; mark: number; band: number; keyChanges: string[] }> => {
   const termInfo = getPromptTermInfo(prompt);
-  const { targetMark, targetBand } = getNextLevelTarget(
+  const { targetMark, targetBand } = nextLevelOnGuide(
     evaluation.overallMark,
     prompt.totalMarks,
-    termInfo.tier
+    termInfo.tier,
+    prompt.markingCriteria
   );
   const charCeiling = getUpgradeCharCeiling(
     answer,

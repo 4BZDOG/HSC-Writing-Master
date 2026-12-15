@@ -271,20 +271,27 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
             (`bg-surface`) with an edge, so the ground under them is the page's own
             base token: in light it is the cool grey the paper lifts off, and in
             dark the `/50` lets the surface beneath warm it. */}
-        <div className="flex-1 min-h-0 overflow-y-auto p-6 sm:p-10 custom-scrollbar bg-[rgb(var(--color-bg-base))]/50 light:bg-[rgb(var(--color-bg-base))]">
-          <EvaluationDisplay
-            result={result}
-            prompt={prompt}
-            userAnswer={userAnswer}
-            onImproveAnswer={onImproveAnswer}
-            onCompareImprovement={onCompareImprovement}
-            isImproving={isImproving}
-            improveAnswerError={improveAnswerError}
-            onSaveToSamples={undefined}
-            onFeedbackSubmit={onFeedbackSubmit}
-            hierarchy={hierarchy}
-            progressSlot={progressSlot}
-          />
+        {/* The padding sits inside the scrolling desk, not on it. A sticky element holds
+            its place at the edge of the scroll container's padding box, not its content
+            box, so padding on the scroller left a gutter above the report's section links
+            where the report kept scrolling into view. With no padding here the links stick
+            flush with the top of the desk, and nothing shows above them. */}
+        <div className="flex-1 min-h-0 overflow-y-auto custom-scrollbar bg-[rgb(var(--color-bg-base))]/50 light:bg-[rgb(var(--color-bg-base))]">
+          <div className="p-6 sm:p-10">
+            <EvaluationDisplay
+              result={result}
+              prompt={prompt}
+              userAnswer={userAnswer}
+              onImproveAnswer={onImproveAnswer}
+              onCompareImprovement={onCompareImprovement}
+              isImproving={isImproving}
+              improveAnswerError={improveAnswerError}
+              onSaveToSamples={undefined}
+              onFeedbackSubmit={onFeedbackSubmit}
+              hierarchy={hierarchy}
+              progressSlot={progressSlot}
+            />
+          </div>
         </div>
 
         {/* The way out. It sits outside the scrolling desk, so it is there at every
@@ -307,7 +314,7 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
             onClick={onClose}
             disabled={isImproving}
             aria-label={canTryAgain && canUse ? 'Back to my response' : undefined}
-            className={`${backIsPrimary ? `${PRIMARY_ACTION} ${NEUTRAL_PRIMARY}` : SECONDARY_ACTION} min-w-0 flex-1 sm:flex-none`}
+            className={`${backIsPrimary ? `${PRIMARY_ACTION} ${NEUTRAL_PRIMARY}` : SECONDARY_ACTION} whitespace-nowrap max-sm:shrink-0 sm:flex-none`}
           >
             {canTryAgain && canUse ? (
               <>
@@ -338,7 +345,7 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
             <button
               onClick={handleTryAgain}
               disabled={isImproving}
-              className={`${PRIMARY_ACTION} ${NEXT_GROUND} min-w-0 flex-1 sm:flex-none`}
+              className={`${PRIMARY_ACTION} ${NEXT_GROUND} whitespace-nowrap max-sm:shrink-0 sm:flex-none`}
             >
               <RotateCcw className="w-4 h-4 shrink-0" aria-hidden="true" />
               Try again

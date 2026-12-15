@@ -85,6 +85,7 @@ export function useFeedbackExport({
           keyChanges: revisedText ? view.keyChanges : [],
           exemplarBand,
           exemplarMark,
+          markingCriteria: prompt.markingCriteria,
           wordCount,
           keywordsUsed: keywordsUsedCount,
           keywordsTotal: prompt.keywords?.length || 0,

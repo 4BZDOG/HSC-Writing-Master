@@ -1377,26 +1377,41 @@ export const MAX_BAND_STEP_MARKS = 2;
 export const getNextLevelTarget = (
   currentMark: number,
   totalMarks: number,
-  tier: number = 4
+  tier: number = 4,
+  /**
+   * The band a mark earns on THIS question, when the caller has its marking guide
+   * (`bandOnGuide`). The next band is then the one the student is shown, not one the
+   * generic ladder would draw: on a guide written in ranges the two can disagree by a
+   * mark, and a target worked out from the wrong ladder asks for a step that does not
+   * cross the band the report names. Without it the generic ladder is used.
+   */
+  bandOf?: (mark: number) => number
 ): { targetMark: number; targetBand: number } => {
   const safeTotal = Math.max(0, totalMarks);
   const safeCurrent = Math.max(0, Math.min(currentMark, safeTotal));
-  const currentBand = getBandForMark(safeCurrent, safeTotal, tier);
+  const bandAt = bandOf ?? ((mark: number) => getBandForMark(mark, safeTotal, tier));
+  const currentBand = bandAt(safeCurrent);
   // What a full-mark response to THIS question is worth — the Verb Gate's
   // ceiling, not Band 6.
-  const ceilingBand = getBandForMark(safeTotal, safeTotal, tier);
+  const ceilingBand = bandAt(safeTotal);
 
   const oneMark = Math.min(safeTotal, safeCurrent + 1);
-  const nextBandStart =
-    currentBand < ceilingBand
-      ? Math.max(markForBand(currentBand + 1, safeTotal, tier), oneMark)
-      : undefined;
+  // The lowest mark above the student's own that earns a higher band.
+  let nextBandStart: number | undefined;
+  if (currentBand < ceilingBand) {
+    for (let mark = safeCurrent + 1; mark <= safeTotal; mark++) {
+      if (bandAt(mark) > currentBand) {
+        nextBandStart = mark;
+        break;
+      }
+    }
+  }
   const targetMark =
     nextBandStart !== undefined && nextBandStart - safeCurrent <= MAX_BAND_STEP_MARKS
       ? nextBandStart
       : oneMark;
 
-  return { targetMark, targetBand: getBandForMark(targetMark, safeTotal, tier) };
+  return { targetMark, targetBand: bandAt(targetMark) };
 };
 
 /**
