@@ -180,24 +180,32 @@ describe('TryAgainBrief', () => {
     prompt,
     attempts: [journalled(1, 3)],
     feedbackLocked: false,
-    onStartTryAgain: vi.fn(),
     onEndTryAgain: vi.fn(),
     onOpenHistory: vi.fn(),
     onStartBlank: vi.fn(),
   });
 
-  it('folds to the last mark and a Try again button when no retry is under way', () => {
-    const p = props();
-    render(<TryAgainBrief {...p} tryAgain={null} />);
-    expect(screen.getByText(/Attempt 1 marked/)).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: /Try again/ }));
-    expect(p.onStartTryAgain).toHaveBeenCalled();
+  it('renders nothing until a retry is under way, so the header alone carries the attempt', () => {
+    const { container } = render(<TryAgainBrief {...props()} tryAgain={null} />);
+    expect(container.innerHTML).toBe('');
+  });
+
+  it('folds to the target mark and opens the criteria on request', () => {
+    render(<TryAgainBrief {...props()} tryAgain={{ promptId: 'p1', fromAttemptId: 'a1' }} />);
+    const toggle = screen.getByRole('button', { name: /What to work on/ });
+    expect(toggle.getAttribute('aria-expanded')).toBe('false');
+    expect(screen.queryByText('Explains purposes')).toBeNull();
+    expect(screen.getByRole('heading', { name: /Attempt 2: aim for 4\/6/ })).toBeTruthy();
+    fireEvent.click(toggle);
+    expect(toggle.getAttribute('aria-expanded')).toBe('true');
+    expect(screen.getByText('Explains purposes')).toBeTruthy();
   });
 
   it('during a retry shows the target mark and the marker’s guidance, never the rewrite', () => {
     const p = props();
     render(<TryAgainBrief {...p} tryAgain={{ promptId: 'p1', fromAttemptId: 'a1' }} />);
     expect(screen.getByRole('heading', { name: /Attempt 2: aim for 4\/6/ })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: /What to work on/ }));
     expect(screen.getByText('Explains purposes')).toBeTruthy();
     expect(screen.getByText('Say why it helps.')).toBeTruthy();
     expect(screen.getByText('Link each purpose to a user need')).toBeTruthy();
@@ -221,6 +229,7 @@ describe('TryAgainBrief', () => {
         tryAgain={{ promptId: 'p1', fromAttemptId: 'a1' }}
       />
     );
+    fireEvent.click(screen.getByRole('button', { name: /What to work on/ }));
     expect(screen.getByText('Explains purposes')).toBeTruthy();
     expect(screen.queryByText('Say why it helps.')).toBeNull();
     expect(screen.queryByText('Link each purpose to a user need')).toBeNull();

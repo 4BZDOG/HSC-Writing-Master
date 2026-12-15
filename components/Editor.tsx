@@ -58,6 +58,7 @@ import {
 } from '../utils/cardChrome';
 import HowToAnswer from './HowToAnswer';
 import ExamClockChip from './ExamClockChip';
+import AttemptChips, { type AttemptStatus } from './AttemptChips';
 import { CODE_INDENT, codeNewline } from '../utils/codeAnswer';
 import { READING_SIZE_DEFAULT } from '../utils/readingSize';
 import { EXAM_BOOKLET_BORDER } from '../utils/panelStyles';
@@ -138,6 +139,13 @@ interface EditorProps {
    *  AiBusyOverlay). It covers the definition row, the well and the footer,
    *  never the header — see where it is mounted below. */
   busyOverlay?: React.ReactNode;
+  /** The student's earlier attempts at this question, as the header shows them:
+   *  the latest mark, the feedback history and Try again. Absent in Exam Mode
+   *  and before the first marking. See AttemptChips. */
+  attemptStatus?: AttemptStatus;
+  /** The Try again guidance, laid beneath the header so the header stays level
+   *  with the question card's. Renders nothing unless a retry is under way. */
+  retryGuidance?: React.ReactNode;
   /** The question being answered, handed to the handwriting transcription as
    *  context so subject terms are read correctly. Never copied into the answer. */
   questionText?: string;
@@ -368,6 +376,8 @@ const Editor = forwardRef<
       draftSaved,
       draftSaveFailed,
       busyOverlay,
+      attemptStatus,
+      retryGuidance,
       questionText,
     },
     ref
@@ -973,9 +983,19 @@ const Editor = forwardRef<
                     </div>
                   ) : (
                     <div
-                      // In Focus Mode on a short window the band line is hidden, so the
-                      // header is one row (see FOCUS_SHORT_CLASSES).
-                      className={`${CARD_HEADER_META_ROW} max-sm:col-start-3 max-sm:row-start-1 ${isFocusMode ? FOCUS_SHORT_CLASSES.metaHidden : ''}`}
+                      // In Focus Mode on a short window the band chip is hidden, so the
+                      // header is one row (see FOCUS_SHORT_CLASSES). The attempt chips
+                      // stay: Try again must be reachable in that mode too, and the
+                      // line they sit on is the only one left.
+                      // With attempts to show, the line takes the full width under the
+                      // title on a phone. Two chips beside a 360px heading left the
+                      // heading a sliver of its column, so the band and the attempts
+                      // share a line of their own, and the tools move down a row.
+                      className={`${CARD_HEADER_META_ROW} ${
+                        attemptStatus
+                          ? 'max-sm:col-span-full max-sm:row-start-2 max-sm:justify-start'
+                          : 'max-sm:col-start-3 max-sm:row-start-1'
+                      } ${isFocusMode && !attemptStatus ? FOCUS_SHORT_CLASSES.metaHidden : ''}`}
                     >
                       {/* The question's fixed goal, and nothing about the
                           draft.
@@ -995,9 +1015,12 @@ const Editor = forwardRef<
                           it took back from the target-band pill: the meter's
                           copy is the one with something to explain, and it sits
                           where the decision is made, beside Evaluate. */}
-                      <span className="t-label leading-none whitespace-nowrap bg-black/20 px-2 py-1 rounded-lg border border-white/15 shadow-sm backdrop-blur-sm">
+                      <span
+                        className={`t-label leading-none whitespace-nowrap bg-black/20 px-2 py-1 rounded-lg border border-white/15 shadow-sm backdrop-blur-sm ${isFocusMode ? FOCUS_SHORT_CLASSES.metaHidden : ''}`}
+                      >
                         Band {chroma.targetBand}
                       </span>
+                      {attemptStatus && <AttemptChips status={attemptStatus} />}
                     </div>
                   )}
                 </div>
@@ -1019,7 +1042,7 @@ const Editor = forwardRef<
                 <div
                   data-card-bar
                   className={`${CARD_HEADER_BAR} gap-0 sm:gap-0.5 max-sm:col-span-full max-sm:justify-between max-sm:px-0 max-sm:bg-transparent max-sm:border-0 max-sm:shadow-none max-sm:backdrop-blur-none ${
-                    isExamMode ? 'max-sm:row-start-3' : 'max-sm:row-start-2'
+                    isExamMode || attemptStatus ? 'max-sm:row-start-3' : 'max-sm:row-start-2'
                   }`}
                 >
                   {onWritingModeChange && (
@@ -1188,6 +1211,11 @@ const Editor = forwardRef<
               </div>
             </div>
           </div>
+
+          {/* The Try again guidance, when one is under way. It is laid here, in
+              the card and under its header, and not above the card: a row above
+              the card pushed this header below the question card's. */}
+          {retryGuidance}
 
           {/* Everything under the header sits in this one box, so a wait laid
               over the writing area covers the definition row, the well and the

@@ -302,6 +302,27 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   // Asked only when there is feedback to show, as the rest of the panel does.
   const feedbackLocked = questionAttempts.length > 0 && isFeedbackLocked();
 
+  // The attempts, as the Written Response header shows them. Not in Exam Mode,
+  // where a student writes under exam conditions with nothing beside the page.
+  const latestAttempt = questionAttempts[questionAttempts.length - 1];
+  const retryUnderWay =
+    !!geminiHandlers.tryAgain && geminiHandlers.tryAgain.promptId === currentPrompt.id;
+  const attemptStatus =
+    !isExamMode && latestAttempt
+      ? {
+          attemptNumber: latestAttempt.attemptNumber,
+          mark: latestAttempt.result.overallMark,
+          totalMarks: currentPrompt.totalMarks,
+          attemptCount: questionAttempts.length,
+          canTryAgain: latestAttempt.result.overallMark < currentPrompt.totalMarks,
+          tryingAgain: retryUnderWay,
+          onOpenHistory: () => setHistoryOpen(true),
+          onToggleTryAgain: retryUnderWay
+            ? geminiHandlers.endTryAgain
+            : () => geminiHandlers.startTryAgain(),
+        }
+      : undefined;
+
   /** Clear the draft for a rewrite from nothing, keeping the way back. */
   const startBlank = () => {
     const previous = userAnswer;
@@ -588,21 +609,6 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           grid row-span with the reference rail, and stretching to match a rail
           that is now much taller opened a void between the writing card and
           everything below it. */}
-      {/* The guidance a retry is written against. Not in Exam Mode, where a
-          student writes under exam conditions with nothing beside the page. */}
-      {!isExamMode && questionAttempts.length > 0 && (
-        <TryAgainBrief
-          prompt={currentPrompt}
-          attempts={questionAttempts}
-          tryAgain={geminiHandlers.tryAgain}
-          feedbackLocked={feedbackLocked}
-          onStartTryAgain={() => geminiHandlers.startTryAgain()}
-          onEndTryAgain={geminiHandlers.endTryAgain}
-          onOpenHistory={() => setHistoryOpen(true)}
-          onStartBlank={userAnswer.trim() ? startBlank : undefined}
-        />
-      )}
-
       <div className="relative group flex flex-col">
         <div className="flex flex-col relative shadow-lg rounded-surface">
           <Editor
@@ -645,6 +651,20 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             footerCounter={footerCounter}
             footerProgress={footerProgress}
             footerAction={evaluateButton}
+            attemptStatus={attemptStatus}
+            retryGuidance={
+              attemptStatus && retryUnderWay ? (
+                <TryAgainBrief
+                  prompt={currentPrompt}
+                  attempts={questionAttempts}
+                  tryAgain={geminiHandlers.tryAgain}
+                  feedbackLocked={feedbackLocked}
+                  onEndTryAgain={geminiHandlers.endTryAgain}
+                  onOpenHistory={() => setHistoryOpen(true)}
+                  onStartBlank={userAnswer.trim() ? startBlank : undefined}
+                />
+              ) : undefined
+            }
             // The marking wait is laid inside the card, under its header,
             // rather than over the whole box. See Editor for why the header
             // stays uncovered and the border never sits under the veil.
