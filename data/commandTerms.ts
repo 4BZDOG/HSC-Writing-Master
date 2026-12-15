@@ -1336,43 +1336,23 @@ export const markForBand = (targetBand: number, totalMarks: number, tier: number
 };
 
 /**
- * The furthest a rewrite may lift a mark and still count as "one band up". A
- * wider step than this shows the student a different answer, not the next one.
- */
-export const MAX_BAND_STEP_MARKS = 2;
-
-/**
- * The next marking level up from a student's current mark: ONE band or ONE mark,
- * whichever is the more appropriate step, and the band that mark is worth.
+ * The next marking level up from a student's current mark: the lowest mark of the
+ * next band the question's guide gives, and the band that mark is worth.
  *
- *   - One band, when the next band starts within `MAX_BAND_STEP_MARKS` of the
- *     student's mark: the lowest mark of that band. On a question of 12 marks or
- *     fewer that is every step, because no band there is wider than two marks.
- *   - One mark otherwise: on a long question, where a band is three or four marks
- *     wide, and in the question's ceiling band, where there is no band above.
+ * The rewrite is aimed at a band, not at a mark: a student who is told to improve
+ * should move up a band, and on a long question a single extra mark often leaves them
+ * in the same band. So the target is the first mark of the next band, however far
+ * above the student's mark that is. In the question's ceiling band there is no band
+ * above, so the target is one mark up, and a student already on full marks gets
+ * `targetMark === totalMarks`, which every caller reads as "nothing to lift".
  *
- * It was "the first mark of the next band, and full marks once in the ceiling
- * band", which on long questions was a jump the student could not see in their
- * own answer: 7/20 was rewritten to 11/20, 0/25 to 5/25, and 17/20 straight to
- * 20/20. The point of the rewrite is the student's own answer, a step better,
- * so the step is kept small.
+ * Length is not governed by the target: `getUpgradeCharCeiling` takes the SMALLER of
+ * the target's scope ceiling and the student's own length plus a working margin, so
+ * the rewrite is anchored to what the student wrote.
  *
- * It was "one more mark" before that, and the band was the reason to move away:
- * 2/6 lifted to 3/6 and still labelled Band 2 had shown a bigger answer, not a
- * better grade. That is still honoured where it is cheap, which is the short
- * questions: there the next band is never more than two marks away.
- *
- * Length is not governed by the target: `getUpgradeCharCeiling` takes the
- * SMALLER of the target's scope ceiling and the student's own length plus a
- * working margin, so the rewrite is anchored to what the student wrote.
- *
- * The target is never below `currentMark`, and a student already on full marks
- * gets `targetMark === totalMarks`, which every caller reads as "nothing to
- * lift".
- *
- * Every surface that names the improvement target (the AI brief, the saved
- * exemplar's mark, the "Improved Response" header, the PDF) reads it from here
- * so they cannot disagree.
+ * Every surface that names the improvement target (the AI brief, the saved exemplar's
+ * mark, the "Improved response" header, the PDF) reads it from here, or from
+ * `nextLevelOnGuide`, so they cannot disagree.
  */
 export const getNextLevelTarget = (
   currentMark: number,
@@ -1395,7 +1375,6 @@ export const getNextLevelTarget = (
   // ceiling, not Band 6.
   const ceilingBand = bandAt(safeTotal);
 
-  const oneMark = Math.min(safeTotal, safeCurrent + 1);
   // The lowest mark above the student's own that earns a higher band.
   let nextBandStart: number | undefined;
   if (currentBand < ceilingBand) {
@@ -1406,10 +1385,7 @@ export const getNextLevelTarget = (
       }
     }
   }
-  const targetMark =
-    nextBandStart !== undefined && nextBandStart - safeCurrent <= MAX_BAND_STEP_MARKS
-      ? nextBandStart
-      : oneMark;
+  const targetMark = nextBandStart ?? Math.min(safeTotal, safeCurrent + 1);
 
   return { targetMark, targetBand: bandAt(targetMark) };
 };

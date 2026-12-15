@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { rewriteSampleNote, rewriteTarget } from '../../components/feedback/rewriteText';
-import { getBandForMark, getNextLevelTarget, MAX_BAND_STEP_MARKS } from '../../data/commandTerms';
+import { getBandForMark, getNextLevelTarget } from '../../data/commandTerms';
 import type { EvaluationResult } from '../../types';
 import { bandOnGuide, nextLevelOnGuide } from '../../utils/guideBands';
 
@@ -127,22 +127,27 @@ describe('rewriteSampleNote', () => {
 });
 
 /**
- * One step up: a band where the next band starts within two marks, otherwise a
- * mark. A long question used to jump to the first mark of the next band, which
- * was three or four marks (7/20 to 11/20), and to full marks from its ceiling band
- * (17/20 to 20/20).
+ * One band up: the first mark of the next band, however far above the student that
+ * is, and one mark in the ceiling band, where there is no band above. A long question
+ * used to be lifted one mark at a time when the next band was more than two marks
+ * away, so a student could gain marks and stay in the band they had; the rewrite now
+ * aims at the band.
  */
-describe('getNextLevelTarget lifts by one band or one mark', () => {
-  it('goes up one band on a short question, where a band is at most two marks', () => {
+describe('getNextLevelTarget lifts to the next band', () => {
+  it('goes to the first mark of the next band on a short question', () => {
     // 6 marks, Tier 4: 2/6 is Band 2, and Band 3 starts at 4/6.
     expect(getNextLevelTarget(2, 6, 4)).toEqual({ targetMark: 4, targetBand: 3 });
     // 12 marks, Tier 6: 7/12 is Band 3, and Band 4 starts at 8/12.
     expect(getNextLevelTarget(7, 12, 6)).toEqual({ targetMark: 8, targetBand: 4 });
   });
 
-  it('goes up one mark when the next band is more than two marks away', () => {
-    expect(getNextLevelTarget(7, 20, 6).targetMark).toBe(8);
-    expect(getNextLevelTarget(0, 25, 6).targetMark).toBe(1);
+  it('goes to the first mark of the next band on a long question, however far that is', () => {
+    // 20 marks, Tier 6: 7/20 is Band 3, and Band 4 starts at 11/20: four marks, one band.
+    expect(getNextLevelTarget(7, 20, 6)).toEqual({ targetMark: 11, targetBand: 4 });
+    // 9/20 at Tier 4: Band 3 starts at 11/20.
+    expect(getNextLevelTarget(9, 20, 4)).toEqual({ targetMark: 11, targetBand: 3 });
+    // 0/25 at Tier 6: Band 2 starts at 5/25.
+    expect(getNextLevelTarget(0, 25, 6)).toEqual({ targetMark: 5, targetBand: 2 });
   });
 
   it('goes up one mark in the ceiling band, not straight to full marks', () => {
@@ -150,7 +155,7 @@ describe('getNextLevelTarget lifts by one band or one mark', () => {
     expect(getNextLevelTarget(21, 25, 6).targetMark).toBe(22);
   });
 
-  it('never lifts by more than MAX_BAND_STEP_MARKS, at any mark on any question', () => {
+  it('lands on the lowest mark of the band above, at any mark on any question', () => {
     for (const [total, tier] of [
       [3, 2],
       [6, 4],
@@ -161,10 +166,18 @@ describe('getNextLevelTarget lifts by one band or one mark', () => {
       [20, 6],
       [25, 6],
     ]) {
+      const ceiling = getBandForMark(total, total, tier);
       for (let mark = 0; mark < total; mark += 1) {
-        const step = getNextLevelTarget(mark, total, tier).targetMark - mark;
-        expect(step).toBeGreaterThanOrEqual(1);
-        expect(step).toBeLessThanOrEqual(MAX_BAND_STEP_MARKS);
+        const { targetMark, targetBand } = getNextLevelTarget(mark, total, tier);
+        expect(targetMark).toBeGreaterThan(mark);
+        expect(targetBand).toBe(getBandForMark(targetMark, total, tier));
+        if (getBandForMark(mark, total, tier) < ceiling) {
+          // Above the student's band, and the mark just below the target is still theirs.
+          expect(targetBand).toBeGreaterThan(getBandForMark(mark, total, tier));
+          expect(getBandForMark(targetMark - 1, total, tier)).toBe(
+            getBandForMark(mark, total, tier)
+          );
+        }
       }
     }
   });

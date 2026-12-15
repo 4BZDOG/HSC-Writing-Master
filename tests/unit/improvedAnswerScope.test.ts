@@ -147,7 +147,8 @@ describe('the rewrite returned with a mark is scoped the same way', () => {
 
     const sent = JSON.stringify(bodyOf(fetchMock));
     expect(sent).toContain('Lift the STUDENT');
-    expect(sent).toContain('by ONE step');
+    expect(sent).toContain('by ONE band');
+    expect(sent).toContain('the first mark of the next band');
     expect(sent).toContain('Keep the student in it, however weak it is');
     expect(sent).toContain("Start from the student's own text");
     expect(sent).toContain('Hard length ceiling');
