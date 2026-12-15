@@ -26,6 +26,7 @@ import {
   type UpgradeReason,
 } from '../services/entitlements';
 import { isPlusOnSale } from '../utils/plusSale';
+import { pdfExportLimits } from '../services/pdfExportQuota';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useLivePrices } from '../hooks/useLivePrices';
 import { useScrollLock } from '../hooks/useScrollLock';
@@ -346,14 +347,21 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
    * else either way.
    */
   const atDailyLimit = reason === 'dailyLimit';
+  // The monthly PDF allowance is spent on a free account. The copy quotes both plans' numbers.
+  const atPdfQuota = reason === 'pdfQuota';
+  const pdfLimits = pdfExportLimits();
   // Asked about the plan, not about one control: the list below is the answer, and
   // no one feature in it is singled out.
   const atOverview = reason === 'overview';
   const headline = atDailyLimit
     ? "You've used today's free markings"
-    : atOverview
-      ? `What ${PLAN_LABELS[requiredPlan]} adds`
-      : meta.title;
+    : atPdfQuota
+      ? pdfLimits.free > 0
+        ? "You've used this month's free PDFs"
+        : `Printing is part of ${PLAN_LABELS.plus}`
+      : atOverview
+        ? `What ${PLAN_LABELS[requiredPlan]} adds`
+        : meta.title;
   const eyebrow = access.planLabel ?? PLAN_LABELS[requiredPlan];
   /**
    * What the buyer agrees to, in the order they will wonder about it: the
@@ -361,15 +369,21 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
    * answered none of those, and a payment prompt has to answer all three.
    */
   const chargeLine = `Charged ${plusPriceDisplay} ${effectivePeriod === 'yearly' ? 'a year' : 'a month'}${plusGst ? ` (${plusGst})` : ''} and renews automatically. Cancel from your profile at any time, and your access runs to the end of the period you have paid for.`;
-  const blurb = atDailyLimit
-    ? // The reset is stated in the reader's own clock. "Midnight" was read as
-      // THEIR midnight; the boundary is a UTC day, which is mid-morning here.
-      `The free plan includes ${freeEvalLimit()} marked answers a day, and your next one is at ${dailyResetPhrase()}. ` +
-      `${PLAN_LABELS.plus} removes the daily limit on marked answers.`
-    : atOverview
-      ? `Marking with no daily limit, the full feedback on every answer, and the rest of the list below. ` +
-        `The free plan stays free if you do not upgrade.`
-      : meta.blurb;
+  const blurb = atPdfQuota
+    ? pdfLimits.free > 0
+      ? `The free plan includes ${pdfLimits.free} PDF exports a month, and the count starts again next month. ` +
+        `${PLAN_LABELS.plus} includes ${pdfLimits.plus}, and the marking feedback report.`
+      : `The free plan does not include PDF exports. ${PLAN_LABELS.plus} includes ${pdfLimits.plus} a month, ` +
+        `and the marking feedback report.`
+    : atDailyLimit
+      ? // The reset is stated in the reader's own clock. "Midnight" was read as
+        // THEIR midnight; the boundary is a UTC day, which is mid-morning here.
+        `The free plan includes ${freeEvalLimit()} marked answers a day, and your next one is at ${dailyResetPhrase()}. ` +
+        `${PLAN_LABELS.plus} removes the daily limit on marked answers.`
+      : atOverview
+        ? `Marking with no daily limit, the full feedback on every answer, and the rest of the list below. ` +
+          `The free plan stays free if you do not upgrade.`
+        : meta.blurb;
 
   return createPortal(
     <div
@@ -419,7 +433,7 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
         <div className="p-6 overflow-y-auto custom-scrollbar">
           <p className="text-sm text-[rgb(var(--color-text-secondary))] light:text-slate-600 leading-relaxed mb-5">
             {blurb}{' '}
-            {atDailyLimit
+            {atDailyLimit || atPdfQuota
               ? // "Unlock this" is wrong here: nothing is locked, they have
                 // simply spent today's allowance and it returns tomorrow.
                 stripeReady

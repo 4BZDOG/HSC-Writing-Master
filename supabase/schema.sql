@@ -5606,6 +5606,182 @@ revoke all on function public.revoke_course_unlock(uuid, text) from public, anon
 grant execute on function public.revoke_course_unlock(uuid, text) to authenticated;
 
 -- =============================================================================
+-- §35 · Monthly PDF export allowance, by plan
+--
+--     Every PDF the app builds in the browser draws on one monthly pool per plan:
+--     the marking feedback report, a student's progress report and the printable
+--     writing prompt. The browser builds the file; this section decides whether it
+--     may. The count lives here, not in localStorage, for the reason §14 gives for
+--     marking: a count the browser keeps resets when the site data is cleared.
+--
+--     Allowances are PDFs per calendar month (UTC). An admin changes any of them
+--     with set_plan_setting() and no deploy. Staff (admins and teachers) are never
+--     metered, the rule has_unlimited_evaluations (§14) applies to marking, because
+--     printing worksheets is part of their job.
+--
+--     The client asks consume_pdf_export() before it builds a PDF, and does not
+--     build one when the answer is no. A browser can skip that call, as it can skip
+--     every client gate. What this section makes real is a count a user cannot
+--     clear, and the refusal a well-behaved client must act on.
+--
+--     Nothing here refunds a PDF. Refunding is server-only and no PDF is built on
+--     the server, so a failed export is charged, the same trade-off the free
+--     marking allowance makes on a failure after the count is spent.
+--
+--     The DEFAULTS in pdf_export_limits() must match PDF_EXPORT_MONTHLY_LIMITS in
+--     services/planLimits.ts; tests/unit/entitlementConstants.test.ts pins them.
+--     Idempotent: safe to re-run against an existing database.
+-- =============================================================================
+
+create table if not exists public.pdf_export_usage (
+  user_id  uuid    not null references public.profiles (id) on delete cascade,
+  month    date    not null,           -- first day of the UTC month being counted
+  exports  integer not null default 0 check (exports >= 0),
+  primary key (user_id, month)
+);
+
+alter table public.pdf_export_usage enable row level security;
+
+-- Your own count only. There is no write policy: consume_pdf_export() is the only
+-- writer, so a signed-in user cannot set their own count back down.
+drop policy if exists "Users read own PDF export usage" on public.pdf_export_usage;
+create policy "Users read own PDF export usage"
+  on public.pdf_export_usage for select
+  using (user_id = auth.uid());
+
+-- The monthly allowance for each plan, as one JSON object. A plan_settings row
+-- overrides a default for this deployment without a code change.
+create or replace function public.pdf_export_limits()
+returns jsonb language sql stable security definer set search_path = public as $$
+  select jsonb_build_object(
+    'free',   coalesce((select value from public.plan_settings where key = 'pdf_exports_free'),   0),
+    'plus',   coalesce((select value from public.plan_settings where key = 'pdf_exports_plus'),   30),
+    'school', coalesce((select value from public.plan_settings where key = 'pdf_exports_school'), 100)
+  );
+$$;
+
+revoke all on function public.pdf_export_limits() from public, anon;
+grant execute on function public.pdf_export_limits() to authenticated;
+
+-- Admin-only setter for the three allowances, in the same bounded form as
+-- set_plan_setting() in §14. Redefined here to accept the new keys.
+create or replace function public.set_plan_setting(p_key text, p_value integer)
+returns integer language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_admin() then
+    raise exception 'Only admins can change plan settings';
+  end if;
+  if p_key not in (
+    'free_evaluation_limit',
+    'pdf_exports_free', 'pdf_exports_plus', 'pdf_exports_school'
+  ) then
+    raise exception 'Unknown plan setting %', p_key;
+  end if;
+  if p_value is null or p_value < 0 or p_value > 1000 then
+    raise exception 'Plan setting % out of range (0-1000)', p_key;
+  end if;
+
+  insert into public.plan_settings (key, value, updated_by)
+  values (p_key, p_value, auth.uid())
+  on conflict (key) do update
+    set value = excluded.value, updated_at = now(), updated_by = excluded.updated_by;
+
+  return p_value;
+end; $$;
+
+revoke all on function public.set_plan_setting(text, integer) from public;
+grant execute on function public.set_plan_setting(text, integer) to authenticated;
+
+-- Spend one PDF from the caller's monthly allowance. Returns
+-- { allowed, used, limit, unlimited, plan, limits }. The conditional ON CONFLICT
+-- update makes check-and-increment one statement, so two tabs racing the last
+-- PDF cannot both win (the same pattern as consume_evaluation, §14).
+create or replace function public.consume_pdf_export()
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare
+  v_user   uuid := auth.uid();
+  v_month  date := (date_trunc('month', now() at time zone 'utc'))::date;
+  v_plan   text := public.caller_plan();
+  v_limits jsonb := public.pdf_export_limits();
+  v_limit  integer := coalesce((v_limits ->> v_plan)::integer, 0);
+  v_used   integer;
+begin
+  if v_user is null then
+    raise exception 'Not authenticated';
+  end if;
+
+  if exists (select 1 from public.profiles p where p.id = v_user and p.role in ('admin', 'teacher')) then
+    return jsonb_build_object('allowed', true, 'used', 0, 'limit', -1, 'unlimited', true,
+      'plan', v_plan, 'limits', v_limits);
+  end if;
+
+  -- A zero allowance refuses the FIRST PDF too (the same guard as consume_evaluation).
+  if v_limit <= 0 then
+    return jsonb_build_object('allowed', false, 'used', 0, 'limit', v_limit, 'unlimited', false,
+      'plan', v_plan, 'limits', v_limits);
+  end if;
+
+  insert into public.pdf_export_usage (user_id, month, exports)
+  values (v_user, v_month, 1)
+  on conflict (user_id, month) do update
+    set exports = pdf_export_usage.exports + 1
+    where pdf_export_usage.exports < v_limit
+  returning exports into v_used;
+
+  if v_used is null then
+    -- The conditional update matched nothing: this month's allowance is spent.
+    select exports into v_used
+      from public.pdf_export_usage
+     where user_id = v_user and month = v_month;
+    return jsonb_build_object('allowed', false, 'used', coalesce(v_used, v_limit), 'limit', v_limit,
+      'unlimited', false, 'plan', v_plan, 'limits', v_limits);
+  end if;
+
+  return jsonb_build_object('allowed', true, 'used', v_used, 'limit', v_limit, 'unlimited', false,
+    'plan', v_plan, 'limits', v_limits);
+end; $$;
+
+revoke all on function public.consume_pdf_export() from public, anon;
+grant execute on function public.consume_pdf_export() to authenticated;
+
+-- Read-only view of this month's count, so the UI can show what is left without
+-- spending anything. Same shape as consume_pdf_export().
+create or replace function public.get_pdf_export_status()
+returns jsonb language plpgsql stable security definer set search_path = public as $$
+declare
+  v_user   uuid := auth.uid();
+  v_month  date := (date_trunc('month', now() at time zone 'utc'))::date;
+  v_plan   text := public.caller_plan();
+  v_limits jsonb := public.pdf_export_limits();
+  v_limit  integer := coalesce((v_limits ->> v_plan)::integer, 0);
+  v_used   integer;
+begin
+  if v_user is null then
+    raise exception 'Not authenticated';
+  end if;
+
+  if exists (select 1 from public.profiles p where p.id = v_user and p.role in ('admin', 'teacher')) then
+    return jsonb_build_object('used', 0, 'limit', -1, 'unlimited', true,
+      'plan', v_plan, 'limits', v_limits);
+  end if;
+
+  select exports into v_used
+    from public.pdf_export_usage
+   where user_id = v_user and month = v_month;
+
+  return jsonb_build_object('used', coalesce(v_used, 0), 'limit', v_limit, 'unlimited', false,
+    'plan', v_plan, 'limits', v_limits);
+end; $$;
+
+revoke all on function public.get_pdf_export_status() from public, anon;
+grant execute on function public.get_pdf_export_status() to authenticated;
+
+-- Supabase's default privileges grant anon and authenticated full access to new
+-- tables, so revoke that and grant back the read the policy above allows.
+revoke all on public.pdf_export_usage from anon, authenticated;
+grant select on public.pdf_export_usage to authenticated;
+
+-- =============================================================================
 -- End of schema.
 -- Next: run supabase/seed.mjs to import courseData/*.json as approved content.
 -- =============================================================================

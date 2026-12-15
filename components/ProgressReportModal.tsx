@@ -30,6 +30,7 @@ import {
   type ReportPeriod,
 } from '../utils/progressReportOptions';
 import { isFeatureLocked, requestUpgrade, type PremiumFeatureKey } from '../services/entitlements';
+import { reservePdfExport } from '../services/pdfExportQuota';
 import { isCurriculumRemote } from '../services/curriculumService';
 import type { TeachingClass } from '../services/responseService';
 import type { ToastType } from '../hooks/useToast';
@@ -424,6 +425,8 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
     setExporting(true);
     setExportLabel('Starting…');
     try {
+      // The progress report draws on the monthly PDF allowance (schema §35) like the others.
+      if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
       await exportProgressReportPdf({
         report: view.report,
         filename: progressReportFilename(view.report),

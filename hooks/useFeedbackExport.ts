@@ -8,6 +8,7 @@ import {
   writePdfPreferences,
 } from '../utils/pdfExportPreferences';
 import type { FeedbackView } from './useFeedbackView';
+import { reservePdfExport } from '../services/pdfExportQuota';
 
 interface UseFeedbackExportArgs {
   prompt: Prompt;
@@ -53,6 +54,9 @@ export function useFeedbackExport({
     setIsExporting(true);
     setExportStatus('Starting…');
     try {
+      // The monthly PDF allowance (schema §35) is spent before the report is built. A
+      // refused report is not built, and a free account is offered the upgrade instead.
+      if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
       // Pass raw content through; the pdf module normalises HTML/markup safely
       // (a whitelist strip that preserves bare `<`/`>` in code and maths).
       await exportEvaluationPdf({

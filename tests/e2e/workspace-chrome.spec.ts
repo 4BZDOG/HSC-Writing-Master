@@ -278,6 +278,40 @@ test.describe('workspace card chrome', () => {
   });
 
   /**
+   * A visit to phone width used to leave both headers 34px too tall after
+   * returning to a desktop window. The header's row stretched to the synced
+   * minimum from the phone's taller header, and that stretch was measured back
+   * as the header's own height, so it could never come down. Each card's
+   * natural height is checked here after the round trip.
+   */
+  test('the headers come back to their desktop height after a visit to phone width', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1600, height: 1000 });
+    await openWorkspace(page);
+    const before = await settledChrome(page);
+    expect(before.response?.headerHeight, 'writing header before the visit').toBeLessThanOrEqual(
+      HEADER_CEILING
+    );
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await twoFrames(page);
+    await page.setViewportSize({ width: 1600, height: 1000 });
+
+    const after = await settledChrome(page);
+    expect(after.prompt?.headerHeight, 'question header after the visit').toBeLessThanOrEqual(
+      HEADER_CEILING
+    );
+    expect(after.response?.headerHeight, 'writing header after the visit').toBeLessThanOrEqual(
+      HEADER_CEILING
+    );
+    expect(
+      Math.abs((after.prompt?.headingTop ?? 0) - (after.response?.headingTop ?? 0)),
+      'headings level after the visit'
+    ).toBeLessThanOrEqual(1);
+  });
+
+  /**
    * Zooming shrinks the viewport in CSS pixels, which is the case that broke
    * every previous fix: the offset between the two headings moved with the
    * zoom level, because each was centred against a different content height.
