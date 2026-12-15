@@ -49,28 +49,41 @@ const renderAccordion = (sampleAnswers: SampleAnswer[]) =>
     />
   );
 
-describe('sample answer source badges', () => {
-  it('marks an AI lift of a student answer as "Student + AI"', () => {
+describe('sample answer authorship badges', () => {
+  it('marks an AI lift of a student answer as "AI + human"', () => {
     renderAccordion([sample({ derivedFromStudent: true })]);
 
-    expect(screen.getByText('Student + AI')).toBeTruthy();
-    expect(screen.queryByText('AI Model')).toBeNull();
+    expect(screen.getByText('AI + human')).toBeTruthy();
+    expect(screen.queryByText('AI only')).toBeNull();
   });
 
-  it('leaves a clean-room AI exemplar as "AI Model"', () => {
+  it('labels a clean-room AI exemplar "AI only"', () => {
     renderAccordion([sample()]);
 
-    expect(screen.getByText('AI Model')).toBeTruthy();
-    expect(screen.queryByText('Student + AI')).toBeNull();
+    expect(screen.getByText('AI only')).toBeTruthy();
+    expect(screen.queryByText('AI + human')).toBeNull();
   });
 
-  it('still distinguishes the student’s own submission and an official exemplar', () => {
+  it('labels a student’s unaided answer and an official exemplar', () => {
     cleanup();
     renderAccordion([sample({ source: 'USER' })]);
-    expect(screen.getByText('Student')).toBeTruthy();
+    expect(screen.getByText('Human written')).toBeTruthy();
 
     cleanup();
     renderAccordion([sample({ source: 'HSC_EXEMPLAR' })]);
-    expect(screen.getByText('Official')).toBeTruthy();
+    expect(screen.getByText('Official HSC')).toBeTruthy();
+  });
+
+  it('labels a student’s answer built from the AI’s version "AI + human"', () => {
+    renderAccordion([sample({ source: 'USER', authorship: 'ai-human' })]);
+
+    expect(screen.getByText('AI + human')).toBeTruthy();
+    expect(screen.queryByText('Human written')).toBeNull();
+  });
+
+  it('says "Yours" on a sample saved from the student’s own marking', () => {
+    renderAccordion([sample({ source: 'USER', authorship: 'human', savedAt: 1 })]);
+
+    expect(screen.getByText('Yours')).toBeTruthy();
   });
 });

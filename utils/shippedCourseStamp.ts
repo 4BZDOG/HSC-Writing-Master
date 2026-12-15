@@ -1,4 +1,4 @@
-import type { Course, Prompt } from '../types';
+import type { Course, Prompt, SampleAnswer } from '../types';
 
 /**
  * A course copied from the shipped files carries `shippedHash`: a fingerprint of
@@ -29,8 +29,20 @@ const hashText = (text: string): string => {
  */
 export const PERSONAL_PROMPT_FIELDS = ['userDraft', 'draftElapsedSeconds'] as const;
 
-const leavePersonalFields = (key: string, value: unknown): unknown =>
-  (PERSONAL_PROMPT_FIELDS as readonly string[]).includes(key) ? undefined : value;
+/**
+ * A sample answer saved from the student's own marking or improving (it carries
+ * `savedAt`, which no shipped course does). It is their work, like a draft: it is
+ * left out of the fingerprint and carried onto a newer copy of the course.
+ */
+const isPersonalSample = (sample: unknown): sample is SampleAnswer =>
+  !!sample && typeof (sample as SampleAnswer).savedAt === 'number';
+
+const leavePersonalFields = (key: string, value: unknown): unknown => {
+  if ((PERSONAL_PROMPT_FIELDS as readonly string[]).includes(key)) return undefined;
+  if (key === 'sampleAnswers' && Array.isArray(value) && value.some(isPersonalSample))
+    return value.filter((sample) => !isPersonalSample(sample));
+  return value;
+};
 
 /**
  * Fingerprint of a course's content, leaving out the stamp itself, the student's
@@ -53,25 +65,32 @@ export const hashCourse = (course: Course): string => {
 
 /**
  * Puts `from`'s personal working state onto the questions of `to`, matched by question
- * id. `orphaned` is true when some of it had no question to go to, because the newer
+ * id: the draft fields above and the sample answers saved from the student's own
+ * marking. `orphaned` is true when some of it had no question to go to, because the newer
  * course no longer has that question: the caller keeps the old copy as a backup then,
  * so that no words are lost. Neither course is changed.
  */
+type PersonalWork = Pick<Prompt, (typeof PERSONAL_PROMPT_FIELDS)[number]> & {
+  samples?: SampleAnswer[];
+};
+
 export const carryPersonalFields = (
   from: Course,
   to: Course
 ): { course: Course; orphaned: boolean } => {
-  const held = new Map<string, Pick<Prompt, (typeof PERSONAL_PROMPT_FIELDS)[number]>>();
+  const held = new Map<string, PersonalWork>();
   for (const topic of from.topics ?? [])
     for (const subTopic of topic.subTopics ?? [])
       for (const dotPoint of subTopic.dotPoints ?? [])
         for (const prompt of dotPoint.prompts ?? []) {
-          const mine: Pick<Prompt, (typeof PERSONAL_PROMPT_FIELDS)[number]> = {};
+          const mine: PersonalWork = {};
           // Driven by the list, so a field added to it is carried without a second edit.
           for (const field of PERSONAL_PROMPT_FIELDS) {
             if (prompt[field] !== undefined)
               (mine as Record<string, unknown>)[field] = prompt[field];
           }
+          const samples = (prompt.sampleAnswers ?? []).filter(isPersonalSample);
+          if (samples.length > 0) mine.samples = samples;
           if (Object.keys(mine).length > 0) held.set(prompt.id, mine);
         }
   if (held.size === 0) return { course: to, orphaned: false };
@@ -88,7 +107,18 @@ export const carryPersonalFields = (
             const mine = held.get(prompt.id);
             if (!mine) return prompt;
             held.delete(prompt.id);
-            return { ...prompt, ...mine };
+            const { samples, ...fields } = mine;
+            if (!samples) return { ...prompt, ...fields };
+            // The student's samples go back beside the newer course's own, once each.
+            const have = new Set((prompt.sampleAnswers ?? []).map((sample) => sample.id));
+            return {
+              ...prompt,
+              ...fields,
+              sampleAnswers: [
+                ...(prompt.sampleAnswers ?? []),
+                ...samples.filter((sample) => !have.has(sample.id)),
+              ],
+            };
           }),
         })),
       })),

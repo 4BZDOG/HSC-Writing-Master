@@ -36,12 +36,19 @@ export const rememberText = (text: string): void => {
 /**
  * The exemplars on `text`, or all of them when no text is chosen or none at this
  * level is on it, so a level is never emptied by the choice.
+ *
+ * A sample saved from the student's own marking names no text, because nothing
+ * records which text the student wrote on. It is theirs, on the text they chose,
+ * so it is shown with the exemplars on that text rather than hidden by them.
  */
-export const onText = <T extends Pick<SampleAnswer, 'prescribedText'>>(
+export const onText = <T extends Pick<SampleAnswer, 'prescribedText' | 'savedAt'>>(
   answers: T[],
   text: string | null
 ): T[] => {
   if (!text) return answers;
-  const mine = answers.filter((a) => a.prescribedText === text);
-  return mine.length > 0 ? mine : answers;
+  const onIt = answers.filter((a) => a.prescribedText === text);
+  if (onIt.length === 0) return answers;
+  return answers.filter(
+    (a) => a.prescribedText === text || (!a.prescribedText && typeof a.savedAt === 'number')
+  );
 };

@@ -5,6 +5,14 @@ import { renderFormattedText, getBandConfig, cleanMarkdown } from '../utils/rend
 import { getCommandTermInfo, getPromptTermInfo } from '../data/commandTerms';
 import { promptBandForMark } from '../utils/guideBands';
 import {
+  ORIGIN_LABEL,
+  ORIGIN_ORDER,
+  describeOrigin,
+  isOwnSample,
+  originOf,
+  type SampleOrigin,
+} from '../utils/sampleAuthorship';
+import {
   onText,
   prescribedTextsOf,
   rememberText,
@@ -147,20 +155,31 @@ interface GroupedSampleAnswers {
 /** Exemplar chips shown at a mark level before the rest fold behind "+N more". */
 const VISIBLE_VARIANTS = 4;
 
+/** The panel's filter: every answer, the student's own, or one kind of author. */
+type OriginFilter = 'all' | 'yours' | SampleOrigin;
+// Spelt out rather than built from sampleAuthorship's lists at module load, which
+// the eager-read check refuses (an import read at init can sit on a chunk cycle).
+const ORIGIN_FILTERS: OriginFilter[] = ['all', 'yours', 'official', 'human', 'ai-human', 'ai'];
+const filterLabel = (option: OriginFilter): string =>
+  option === 'all' ? 'All' : option === 'yours' ? 'Yours' : ORIGIN_LABEL[option];
+
+/** The filter's chips: a 44px target on a touch screen, the compact chip from `sm`. */
+const SAMPLE_FILTER_CHIP =
+  't-label inline-flex items-center gap-1.5 min-h-11 sm:min-h-8 px-3 rounded-full border transition-colors duration-200 touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--color-accent))]/50';
+const SAMPLE_FILTER_CHIP_ON =
+  'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900';
+const SAMPLE_FILTER_CHIP_OFF =
+  'border-slate-400 bg-white/70 text-slate-800 can-hover:hover:border-slate-600 dark:border-white/20 dark:bg-white/5 dark:text-slate-200 dark:can-hover:hover:border-white/40';
+
 /**
  * Provenance, in one word — the single thing that most distinguishes two
  * exemplars sitting at the same mark. Shared by the badge and the variant
  * picker so a sample cannot be called "Official" in one and "AI Model" in the
  * other.
  */
-const sourceLabel = (sample: Pick<SampleAnswer, 'source' | 'derivedFromStudent'>): string =>
-  sample.source === 'USER'
-    ? 'Student'
-    : sample.source === 'HSC_EXEMPLAR'
-      ? 'Official'
-      : sample.source === 'AI' && sample.derivedFromStudent
-        ? 'Student + AI'
-        : 'AI Model';
+const sourceLabel = (
+  sample: Pick<SampleAnswer, 'source' | 'derivedFromStudent' | 'authorship'>
+): string => ORIGIN_LABEL[originOf(sample)];
 
 /**
  * Reading order within one mark level: verified HSC exemplars first, then real
@@ -169,10 +188,8 @@ const sourceLabel = (sample: Pick<SampleAnswer, 'source' | 'derivedFromStudent'>
  * closest to a real marked HSC response — and it makes "1 of 5" mean something
  * predictable rather than reflecting the order they happened to be generated.
  */
-const SOURCE_RANK: Record<string, number> = { HSC_EXEMPLAR: 0, USER: 1, AI: 2 };
 const byTrustworthiness = (a: SampleAnswer, b: SampleAnswer): number => {
-  const rank = (s: SampleAnswer) =>
-    (SOURCE_RANK[s.source ?? 'AI'] ?? 3) + (s.source === 'AI' && s.derivedFromStudent ? -0.5 : 0);
+  const rank = (s: SampleAnswer) => ORIGIN_ORDER.indexOf(originOf(s));
   return rank(a) - rank(b) || (a.id > b.id ? 1 : a.id < b.id ? -1 : 0);
 };
 
@@ -185,12 +202,12 @@ const CHIP = 't-label inline-flex items-center gap-1 px-2 py-0.5 rounded-full bo
  * tuned for its own ground: the light ink is the deeper step, because the band wash
  * under the row is the lighter ground.
  */
-const SOURCE_TONE: Record<'student' | 'official' | 'upgrade' | 'ai', string> = {
-  student:
+const SOURCE_TONE: Record<SampleOrigin, string> = {
+  human:
     'border-blue-600/40 bg-blue-500/10 text-blue-800 dark:border-blue-400/40 dark:text-blue-300',
   official:
     'border-amber-600/50 bg-amber-500/10 text-amber-800 dark:border-amber-400/40 dark:text-amber-300',
-  upgrade:
+  'ai-human':
     'border-violet-600/40 bg-violet-500/10 text-violet-800 dark:border-violet-400/40 dark:text-violet-300',
   ai: 'border-slate-400 bg-white/70 text-slate-700 dark:border-white/15 dark:bg-white/5 dark:text-slate-300',
 };
@@ -216,52 +233,54 @@ const DANGER_HOVER = 'can-hover:hover:text-red-700 dark:can-hover:hover:text-red
 const FLAG_ACTIVE =
   'flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 p-2 sm:p-1.5 rounded-lg text-amber-800 bg-amber-500/10 dark:text-amber-300 dark:bg-amber-400/10 transition-colors duration-200 touch-manipulation active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-slate-900/40 dark:focus-visible:ring-white/60';
 
-/** Where an exemplar came from — and, for an AI one, whether it was written from
- *  scratch or lifted from a student's own response. A "Student + AI" sample
- *  carries the student's structure and voice, so it is read (and trusted)
- *  differently from a clean-room AI exemplar, and gets its own tone rather than
- *  being filed under the same grey "AI Model" chip. */
+/** Who wrote an exemplar: an official HSC answer, a student unaided ("Human
+ *  written"), a student and the AI together ("AI + human": the AI's rewrite of a
+ *  student's answer, or a student's answer built from that rewrite), or the AI
+ *  alone. Each has its own tone. A sample saved from this student's own marking
+ *  also says "Yours". */
 const SourceBadge: React.FC<
-  Pick<SampleAnswer, 'source' | 'derivedFromStudent'> & {
+  Pick<SampleAnswer, 'source' | 'derivedFromStudent' | 'authorship' | 'savedAt'> & {
     /** On the model answer's solid band head, where the tinted tones would sit on a
      *  colour of their own: a white pill with slate ink holds its contrast on all six. */
     onSolid?: boolean;
   }
-> = ({ source, derivedFromStudent, onSolid = false }) => {
-  const isUser = source === 'USER';
-  const isHsc = source === 'HSC_EXEMPLAR';
-  const isUpgrade = source === 'AI' && !!derivedFromStudent;
-
-  const tone = isUser
-    ? SOURCE_TONE.student
-    : isHsc
-      ? SOURCE_TONE.official
-      : isUpgrade
-        ? SOURCE_TONE.upgrade
-        : SOURCE_TONE.ai;
-
-  const Icon = isUser ? UserIcon : isHsc ? BookOpen : Sparkles;
-  const label = sourceLabel({ source, derivedFromStudent });
-  const title = isUpgrade
-    ? "A student's own response, rewritten by the AI to reach the next mark"
-    : isUser
-      ? 'A response written by a student and marked by the AI'
-      : isHsc
-        ? 'A verified HSC exemplar'
-        : 'Written by the AI from the question and rubric';
+> = ({ onSolid = false, ...sample }) => {
+  const origin = originOf(sample);
+  const tone = SOURCE_TONE[origin];
+  const label = ORIGIN_LABEL[origin];
+  const own = isOwnSample(sample);
 
   return (
-    <span title={title} className={`${CHIP} ${onSolid ? SAMPLE_PAGE_BAR_CHIP : tone}`}>
-      {isUpgrade ? (
-        <span className="inline-flex items-center gap-0.5">
+    <>
+      <span
+        title={describeOrigin(sample)}
+        className={`${CHIP} ${onSolid ? SAMPLE_PAGE_BAR_CHIP : tone}`}
+      >
+        {origin === 'ai-human' ? (
+          <span className="inline-flex items-center gap-0.5">
+            <UserIcon className="w-2.5 h-2.5" aria-hidden="true" />
+            <Sparkles className="w-2.5 h-2.5" aria-hidden="true" />
+          </span>
+        ) : origin === 'official' ? (
+          <BookOpen className="w-2.5 h-2.5" aria-hidden="true" />
+        ) : origin === 'human' ? (
           <UserIcon className="w-2.5 h-2.5" aria-hidden="true" />
+        ) : (
           <Sparkles className="w-2.5 h-2.5" aria-hidden="true" />
+        )}
+        {label}
+      </span>
+      {/* Saved from this student's own marking or improving, so they can find their
+          own work among the course's exemplars. */}
+      {own && (
+        <span
+          title="Saved from your own marking"
+          className={`${CHIP} ${onSolid ? SAMPLE_PAGE_BAR_CHIP : SOURCE_TONE.ai}`}
+        >
+          Yours
         </span>
-      ) : (
-        <Icon className="w-2.5 h-2.5" aria-hidden="true" />
       )}
-      {label}
-    </span>
+    </>
   );
 };
 
@@ -519,6 +538,8 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                       <SourceBadge
                         source={currentSample.source}
                         derivedFromStudent={currentSample.derivedFromStudent}
+                        authorship={currentSample.authorship}
+                        savedAt={currentSample.savedAt}
                       />
                       <TextBadge text={currentSample.prescribedText} />
                     </>
@@ -574,7 +595,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                 {/* "2 of 3", not a bare "2": the position is meaningless
                     without the total, and a batch of exemplars now arrives
                     several at a time. */}
-                <span className={SAMPLE_CAROUSEL_COUNT}>
+                <span className={SAMPLE_CAROUSEL_COUNT} aria-live="polite">
                   {currentIndex + 1}/{group.answers.length}
                 </span>
                 <button
@@ -634,7 +655,8 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                               >
                                 {sample.prescribedText ?? sourceLabel(sample)}{' '}
                                 <span className="font-normal tabular-nums">
-                                  · {countWords(sample.answer)}w
+                                  {isOwnSample(sample) ? '· yours ' : ''}·{' '}
+                                  {countWords(sample.answer)}w
                                 </span>
                               </button>
                             );
@@ -1013,6 +1035,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   );
 
   const totalSamples = groupedAnswers.reduce((sum, g) => sum + g.answers.length, 0);
+  const ownCount = (prompt.sampleAnswers ?? []).filter(isOwnSample).length;
 
   /**
    * The header's second line: the question's marks, then the exemplar TOTAL and the
@@ -1032,14 +1055,59 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   useEffect(() => {
     setChosenText(rememberedTextAmong(prescribedTexts));
   }, [prompt.id, prescribedTexts]);
-  const shownGroups = useMemo(
+  // Who wrote them, as a filter over every level: a student looking for their own
+  // answers, or for the ones written without AI, finds them without opening each
+  // level and stepping through its strip.
+  const [originFilter, setOriginFilter] = useState<OriginFilter>('all');
+  useEffect(() => setOriginFilter('all'), [prompt.id]);
+  const onChosenText = useMemo(
     () => groupedAnswers.map((g) => ({ ...g, answers: onText(g.answers, chosenText) })),
     [groupedAnswers, chosenText]
   );
+  const originCounts = useMemo(() => {
+    const counts: Record<OriginFilter, number> = {
+      all: 0,
+      yours: 0,
+      official: 0,
+      human: 0,
+      'ai-human': 0,
+      ai: 0,
+    };
+    for (const g of onChosenText)
+      for (const sa of g.answers) {
+        counts.all += 1;
+        counts[originOf(sa)] += 1;
+        if (isOwnSample(sa)) counts.yours += 1;
+      }
+    return counts;
+  }, [onChosenText]);
+  // A filter whose answers have all gone (deleted, or a text chosen) falls back to all.
+  const activeFilter = originCounts[originFilter] > 0 ? originFilter : 'all';
+  const shownGroups = useMemo(
+    () =>
+      activeFilter === 'all'
+        ? onChosenText
+        : onChosenText
+            .map((g) => ({
+              ...g,
+              answers: g.answers.filter((sa) =>
+                activeFilter === 'yours' ? isOwnSample(sa) : originOf(sa) === activeFilter
+              ),
+            }))
+            .filter((g) => g.answers.length > 0),
+    [onChosenText, activeFilter]
+  );
+  const filterOptions = ORIGIN_FILTERS.filter(
+    (option) => option === 'all' || originCounts[option] > 0
+  );
+  // Worth a row only when it can narrow something: two kinds of answer, or some of yours.
+  const kinds = ORIGIN_ORDER.filter((origin) => originCounts[origin] > 0).length;
+  const showOriginFilter =
+    kinds > 1 || (originCounts.yours > 0 && originCounts.yours < originCounts.all);
 
   const subtitle =
     groupedAnswers.length > 0
-      ? `${marksLabel(prompt.totalMarks)} · ${totalSamples} exemplar${totalSamples === 1 ? '' : 's'} · ${groupedAnswers.length} level${groupedAnswers.length === 1 ? '' : 's'}`
+      ? `${marksLabel(prompt.totalMarks)} · ${totalSamples} exemplar${totalSamples === 1 ? '' : 's'} · ${groupedAnswers.length} level${groupedAnswers.length === 1 ? '' : 's'}${ownCount > 0 ? ` · ${ownCount} yours` : ''}`
       : `${marksLabel(prompt.totalMarks)} · No exemplars yet`;
 
   /** Opens the panel, then the row at `mark`. The one way both an outside request
@@ -1198,13 +1266,37 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
           </select>
         </label>
       )}
+      {showOriginFilter && (
+        <div
+          role="group"
+          aria-label="Show sample answers written by"
+          className="flex flex-wrap items-center gap-1.5 mb-3"
+        >
+          <span className="t-label mr-1 text-slate-700 dark:text-slate-300">Show</span>
+          {filterOptions.map((option) => {
+            const pressed = activeFilter === option;
+            return (
+              <button
+                key={option}
+                type="button"
+                aria-pressed={pressed}
+                onClick={() => setOriginFilter(option)}
+                className={`${SAMPLE_FILTER_CHIP} ${pressed ? SAMPLE_FILTER_CHIP_ON : SAMPLE_FILTER_CHIP_OFF}`}
+              >
+                {filterLabel(option)}
+                <span className="font-normal tabular-nums">{originCounts[option]}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
       {groupedAnswers.length > 0 ? (
         <div className={LADDER_STACK}>
           {shownGroups.map((group) => (
             <ExemplarRow
-              // Keyed by the text too: a row's place in its strip of exemplars
-              // means nothing once the strip is a different text's.
-              key={`${group.mark}:${chosenText ?? ''}`}
+              // Keyed by the text and the filter too: a row's place in its strip of
+              // exemplars means nothing once the strip holds different ones.
+              key={`${group.mark}:${chosenText ?? ''}:${activeFilter}`}
               group={group}
               prompt={prompt}
               isOpen={openGroupMark === group.mark}

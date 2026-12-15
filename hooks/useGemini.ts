@@ -52,6 +52,7 @@ import {
   type JournalAttempt,
 } from '../services/attemptJournal';
 import { judgeAssistance, takeDraftAdoptedAi } from '../utils/attemptProgress';
+import { authorshipOfMarked, originOf } from '../utils/sampleAuthorship';
 import {
   DEFAULT_SYLLABUS_YEAR,
   outcomesForYear,
@@ -385,6 +386,26 @@ export const useGemini = ({
           elapsedMs: Date.now() - evalStart,
         });
 
+        // Say whether this is the student's own work, before anything is saved:
+        // the verdict goes on the attempt AND on the sample answer, which used to
+        // call an answer built from the AI's improved version "Student". AI
+        // wording counts only where it is not already theirs: an improved
+        // response is their answer lifted a mark, so their own sentences
+        // reappearing in a retry is not copying.
+        const prior = await priorAttempts;
+        const aiTexts = [
+          ...prior.map((a) => rewriteTextOf(a.result)),
+          ...(prompt.sampleAnswers ?? []).filter((s) => s.source === 'AI').map((s) => s.answer),
+        ].filter((t) => t.trim());
+        const ownTexts = [
+          ...prior.map((a) => a.draft),
+          ...(prompt.sampleAnswers ?? [])
+            .filter((s) => s.source === 'USER' && originOf(s) === 'human')
+            .map((s) => s.answer),
+        ];
+        const verdict = judgeAssistance(answer, aiTexts, ownTexts, takeDraftAdoptedAi(prompt.id));
+        const savedAt = Date.now();
+
         let applied = false;
         const addSamples = (draft: Course[]) => {
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
@@ -397,6 +418,8 @@ export const useGemini = ({
               mark: result.overallMark,
               band: result.overallBand,
               source: 'USER',
+              authorship: authorshipOfMarked(verdict),
+              savedAt,
               feedback: result.overallFeedback,
               quickTip: result.quickTip,
             };
@@ -436,6 +459,8 @@ export const useGemini = ({
                 // A lift of THIS student's response, not an exemplar written
                 // from scratch — the library badges the two differently.
                 derivedFromStudent: true,
+                authorship: 'ai-human',
+                savedAt,
                 feedback: rewriteSampleNote({
                   mark: target.mark,
                   band: target.band,
@@ -471,20 +496,8 @@ export const useGemini = ({
           visible
         );
 
-        // Keep this attempt with its feedback, and say whether it is the
-        // student's own work. AI wording counts only where it is not already
-        // theirs: an improved response is their answer lifted a mark, so their
-        // own sentences reappearing in a retry is not copying.
-        const prior = await priorAttempts;
-        const aiTexts = [
-          ...prior.map((a) => rewriteTextOf(a.result)),
-          ...(prompt.sampleAnswers ?? []).filter((s) => s.source === 'AI').map((s) => s.answer),
-        ].filter((t) => t.trim());
-        const ownTexts = [
-          ...prior.map((a) => a.draft),
-          ...(prompt.sampleAnswers ?? []).filter((s) => s.source === 'USER').map((s) => s.answer),
-        ];
-        const verdict = judgeAssistance(answer, aiTexts, ownTexts, takeDraftAdoptedAi(prompt.id));
+        // Keep this attempt with its feedback (the verdict above says whether it
+        // is the student's own work).
         const journalRow: JournalAttempt = {
           id: attempt.id,
           owner,
@@ -631,9 +644,13 @@ export const useGemini = ({
         const improved = await gemini.improveAnswer(originalAnswer, prompt, evaluation);
         const { text, mark: targetMark, band: targetBand, keyChanges } = improved;
 
-        // Auto-Save Logic for the specific improved answer
-        updateCourses((draft) => {
+        // The improved answer goes into the question's sample answers, labelled as
+        // an AI rewrite of the student's own response.
+        const savedAt = Date.now();
+        let applied = false;
+        const addImproved = (draft: Course[]) => {
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
+            applied = true;
             if (!p.sampleAnswers) p.sampleAnswers = [];
 
             const aiSample: SampleAnswer = {
@@ -643,6 +660,8 @@ export const useGemini = ({
               band: targetBand,
               source: 'AI',
               derivedFromStudent: true,
+              authorship: 'ai-human',
+              savedAt,
               feedback: rewriteSampleNote({
                 mark: targetMark,
                 band: targetBand,
@@ -654,7 +673,16 @@ export const useGemini = ({
 
             p.sampleAnswers = addAndPruneSampleAnswers(p.sampleAnswers, aiSample);
           });
-        });
+        };
+        // Written now on this device, as marking writes its samples, rather than a
+        // second later by the auto-save: a student who closes the tab straight
+        // after the review opens still has the improved answer next time.
+        // If the library could not take it yet, the ordinary update still does.
+        if (persistMarkedLibrary && !user?.accountId) {
+          void persistMarkedLibrary(addImproved).then(() => {
+            if (!applied) updateCourses(addImproved);
+          });
+        } else updateCourses(addImproved);
 
         // As with evaluate: the exemplar is saved to the library either way,
         // but a late result must not surface on a different question.
@@ -691,7 +719,7 @@ export const useGemini = ({
         setIsImproving(false);
       }
     },
-    [showToast, handleApiError, updateCourses, statePath]
+    [showToast, handleApiError, updateCourses, statePath, persistMarkedLibrary, user?.accountId]
   );
 
   /**

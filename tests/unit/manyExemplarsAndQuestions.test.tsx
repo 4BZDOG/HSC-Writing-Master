@@ -89,7 +89,7 @@ describe('many exemplars at one mark', () => {
     // response, so it is what a student should read first.
     const tabs = within(strip).getAllByRole('tab');
     expect(tabs[0].textContent).toMatch(/Official/);
-    expect(tabs[1].textContent).toMatch(/Student/);
+    expect(tabs[1].textContent).toMatch(/Human written/);
     expect(tabs[0].getAttribute('aria-selected')).toBe('true');
   });
 
