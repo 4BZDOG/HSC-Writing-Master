@@ -188,12 +188,20 @@ describe('naturalChromeHeight', () => {
     expect(naturalChromeHeight(box, content)).toBe(54);
   });
 
-  it('is unaffected by the synced minimum stretching the box', () => {
-    // The whole point: the rendered box carries the OTHER card's height, so
-    // measuring it would ratchet the pair upward and never let it back down.
-    const { box, content } = chrome(30, '12px');
+  it('is unaffected by the synced minimum stretching the content row', () => {
+    // The header's row stretches to fill a box the other card has floored, so
+    // its own height follows the floor. Read as it stands, that floor comes back
+    // as this card's height and the pair can only grow.
+    const box = document.createElement('div');
+    box.style.padding = '12px';
+    const content = document.createElement('div');
+    Object.defineProperty(content, 'offsetHeight', {
+      get: () => Math.max(30, box.style.minHeight ? parseFloat(box.style.minHeight) - 24 : 0),
+    });
+    box.appendChild(content);
     box.style.minHeight = '400px';
     expect(naturalChromeHeight(box, content)).toBe(54);
+    expect(box.style.minHeight).toBe('400px');
   });
 
   it('reports nothing before either element is mounted', () => {
