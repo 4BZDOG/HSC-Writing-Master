@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-15 (Handwritten answers: printed writing-prompt sheets)
+
+- **Changed.** A photo or PDF of a printed writing prompt (`pdf/exportWritingPrompt.ts`) now transcribes only the handwriting on its ANSWER lines and later ruled pages. The printed WRITING PROMPT heading, course line, verb and marks line, Name / Class / Date boxes, question, SCENARIO, "Full-mark answer" line, running heads and footer are left out. The transcription's notes say once that only the answer lines were read (`transcribeHandwriting` in `services/geminiService.ts`).
+- **Added.** The upload dialog's choose step says a printed prompt can be uploaded as it is (`components/HandwritingUploadModal.tsx`).
+
 ## [Unreleased] - 2026-12-13 (Content Audit Studio: column guides, and more contrast in both themes)
 
 - **Added.** A hairline at the start of the Coverage, Questions and Samples columns, in every row, so each figure can be followed back to its column. The Gaps tally sits just left of the Coverage guide.

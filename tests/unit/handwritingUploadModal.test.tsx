@@ -80,6 +80,15 @@ describe('HandwritingUploadModal', () => {
     expect(screen.getByText(/Photograph each page flat, in good light/)).toBeTruthy();
   });
 
+  it('tells a student with a printed prompt sheet to upload it as it is', () => {
+    renderModal();
+    expect(
+      screen.getByText(
+        /Printed a writing prompt\? Upload the sheet as it is\. Only the handwriting on its answer lines is read/
+      )
+    ).toBeTruthy();
+  });
+
   it('refuses an unsupported file inline and does not list it', () => {
     renderModal({ initialFiles: [] });
     const input = document.querySelector('input[type="file"]') as HTMLInputElement;

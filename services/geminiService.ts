@@ -2684,7 +2684,9 @@ ${layout.map((rule) => `- ${rule}`).join('\n')}
 - Leave out page furniture: page numbers, booklet headers, "Question 23 continued" lines, and the question itself if it has been copied out.
 - If the pages hold no handwritten response, return empty text and say so in notes.
 - Write any other remark about the pages (a page cut off, a page that is not an answer) in notes.
-- Use British/Australian English where you write notes.${context}
+- Use British/Australian English where you write notes.
+
+Printed writing-prompt sheets: a page may be a sheet printed by HSC Writing Coach, with the student's answer written on its ruled lines. Leave out everything printed on such a sheet, as it is not the student's answer: the "WRITING PROMPT" heading, the course line under it, the verb and marks line, the Name, Class and Date boxes, the question, any SCENARIO and its text, the "Full-mark answer" line, the ANSWER label, the running head on later pages, and the footer (the practice-prompt disclaimer, the page numbers, the code and the date). Transcribe only the handwriting on the ANSWER lines and on the ruled lines of any later page of the same sheet. Handwriting in the Name, Class and Date boxes is not part of the answer either. If a sheet's answer lines are blank, transcribe nothing from it. A page that is not such a sheet is transcribed in full, as above. Where the pages are a printed sheet, write "Read the answer lines of the printed sheet only." once in notes.${context}
 
 Return JSON: { "text": string, "illegibleCount": number, "notes": string[] }.`;
 

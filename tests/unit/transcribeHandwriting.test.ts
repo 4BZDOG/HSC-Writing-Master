@@ -64,6 +64,31 @@ describe('transcribeHandwriting', () => {
     expect(instruction).not.toMatch(/Keep paragraph breaks/);
   });
 
+  it('tells the model to read only the answer lines of a printed writing-prompt sheet', async () => {
+    generateContentWithRetry.mockResolvedValue(reply({ text: 'x', illegibleCount: 0, notes: [] }));
+
+    await transcribeHandwriting(parts, { questionText: 'Describe the water cycle.' });
+
+    const instruction = generateContentWithRetry.mock.calls[0][0].contents.parts[0].text;
+    // The printed labels the exporter draws (pdf/exportWritingPrompt.ts) are the ones to leave out.
+    for (const printed of [
+      'WRITING PROMPT',
+      'verb and marks line',
+      'Name, Class and Date',
+      'SCENARIO',
+      '"Full-mark answer" line',
+      'ANSWER',
+      'footer',
+    ]) {
+      expect(instruction, printed).toMatch(
+        new RegExp(printed.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+      );
+    }
+    expect(instruction).toMatch(/Transcribe only the handwriting on the ANSWER lines/);
+    expect(instruction).toMatch(/A page that is not such a sheet is transcribed in full/);
+    expect(instruction).toMatch(/Read the answer lines of the printed sheet only\./);
+  });
+
   it('gives the transcription a small thinking budget, as a copy job needs', async () => {
     generateContentWithRetry.mockResolvedValue(reply({ text: 'x', illegibleCount: 0, notes: [] }));
 
