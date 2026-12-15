@@ -1000,9 +1000,26 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
             <div className={`${CARD_HEADER_CORNER} ${condensed ? FOCUS_SHORT_CLASSES.corner : ''}`}>
               {/* The reading size, and in Focus Mode with nothing linked the flag beside
                   it: the footer that holds the flag is not drawn then, so this is the
-                  one place the card can be flagged. The wrapper takes the grid place the
-                  zoom group had on a phone. */}
+                  one place the card can be flagged. The print button sits to the left
+                  of the reading size, so the reading size stays flush with the stat bar
+                  beneath it. The wrapper takes the grid place the zoom group had on a phone. */}
               <div className="flex items-center gap-1.5 max-sm:col-start-3 max-sm:row-start-1 max-sm:self-center">
+                <div className={CARD_HEADER_ZOOM}>
+                  <button
+                    type="button"
+                    onClick={handlePrintPrompt}
+                    disabled={isPrinting}
+                    aria-label="Print this writing prompt as a PDF"
+                    title="Print this writing prompt (PDF with answer lines)"
+                    className={CARD_HEADER_ZOOM_BUTTON}
+                  >
+                    {isPrinting ? (
+                      <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+                    ) : (
+                      <Printer className="w-3.5 h-3.5" aria-hidden="true" />
+                    )}
+                  </button>
+                </div>
                 <div role="group" aria-label="Reading size" className={CARD_HEADER_ZOOM}>
                   <button
                     type="button"
@@ -1032,22 +1049,6 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                     title="Increase reading size"
                   >
                     <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
-                  </button>
-                </div>
-                <div className={CARD_HEADER_ZOOM}>
-                  <button
-                    type="button"
-                    onClick={handlePrintPrompt}
-                    disabled={isPrinting}
-                    aria-label="Print this writing prompt as a PDF"
-                    title="Print this writing prompt (PDF with answer lines)"
-                    className={CARD_HEADER_ZOOM_BUTTON}
-                  >
-                    {isPrinting ? (
-                      <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
-                    ) : (
-                      <Printer className="w-3.5 h-3.5" aria-hidden="true" />
-                    )}
                   </button>
                 </div>
                 {flagInHeader && (
