@@ -1202,12 +1202,16 @@ export const UPGRADE_REQUEST_EVENT = 'writing-studio:upgrade-request';
  * "you have used your five markings for today". Both are true of Plus; only one
  * of them is the answer to the question they are asking.
  *
+ * `pdfQuota` is a free account that has spent this month's PDF allowance (schema §35,
+ * `consume_pdf_export`). The prompt quotes what each plan holds, so the free plan is
+ * told its own allowance and the plan that includes more.
+ *
  * `overview` is someone asking about the plan itself rather than about one locked
  * control: the header's "Get Plus", the plan comparison's button and the profile's
  * plan card. Those borrowed `fullFeedback` too, so a student who asked "what is
  * Plus?" was answered with a headline about criterion breakdowns.
  */
-export type UpgradeReason = 'dailyLimit' | 'overview';
+export type UpgradeReason = 'dailyLimit' | 'overview' | 'pdfQuota';
 
 /** Open the friendly upgrade prompt for a feature (from any component). */
 export const requestUpgrade = (feature: PremiumFeatureKey, reason?: UpgradeReason): void => {

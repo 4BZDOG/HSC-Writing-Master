@@ -63,3 +63,17 @@ export const FREE_DAILY_AI_CALLS = 30;
  * Pinned to the schema's paid floor by tests/unit/entitlementConstants.test.ts.
  */
 export const PAID_DAILY_AI_CALLS = 150;
+
+/**
+ * Monthly allowance of PDFs per plan: the marking feedback report, a student's
+ * progress report and the printable writing prompt all draw on it. These are the
+ * shipped defaults for the display. The live numbers are whatever `pdf_export_limits()`
+ * returns (schema §35), which an admin can change with `set_plan_setting()` without a
+ * deploy, and the server's answer is what the upgrade prompt quotes. Staff are not
+ * metered at all. Pinned to the database by tests/unit/entitlementConstants.test.ts.
+ */
+export const PDF_EXPORT_MONTHLY_LIMITS = {
+  free: 3,
+  plus: 30,
+  school: 100,
+} as const;
