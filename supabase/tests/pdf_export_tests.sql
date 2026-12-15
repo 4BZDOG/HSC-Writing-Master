@@ -1,8 +1,9 @@
 -- =============================================================================
 -- PDF export allowance tests: the monthly pool that every browser-built PDF draws
 -- on (schema.sql §35). These prove, in the database, that:
---   1. a free account gets the free allowance, refused on the next PDF with no
---      partial spend, and a status read spends nothing;
+--   1. a free account gets no PDFs by default (refused, nothing written), and once
+--      an admin grants it an allowance it is refused past that with no partial
+--      spend; a status read spends nothing;
 --   2. each plan's allowance is the one the plan carries (Plus and School), and a
 --      school licence holder gets the School allowance however they hold it;
 --   3. staff (admin and teacher) are never metered;
@@ -57,11 +58,37 @@ do $$
 declare
   v jsonb := public.pdf_export_limits();
 begin
-  if (v->>'free')::integer <> 3 or (v->>'plus')::integer <> 30 or (v->>'school')::integer <> 100 then
-    raise exception 'TEST FAILED: default monthly PDF allowances are not free 3, plus 30, school 100: %', v;
+  if (v->>'free')::integer <> 0 or (v->>'plus')::integer <> 30 or (v->>'school')::integer <> 100 then
+    raise exception 'TEST FAILED: default monthly PDF allowances are not free 0, plus 30, school 100: %', v;
   end if;
-  raise notice 'PASS: the shipped monthly PDF allowances are free 3, plus 30, school 100';
+  raise notice 'PASS: the shipped monthly PDF allowances are free 0, plus 30, school 100';
 end $$;
+
+-- ---- 0. A free account has no PDFs by default ---------------------------------
+-- Free is 0, so the first PDF is refused and no usage row is written.
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000d0001","role":"authenticated"}';
+set local role authenticated;
+do $$
+declare
+  v jsonb;
+  v_rows integer;
+begin
+  v := public.consume_pdf_export();
+  if (v->>'allowed')::boolean or (v->>'limit')::integer <> 0 or v->>'plan' <> 'free' then
+    raise exception 'TEST FAILED: a free account with the default 0 allowance was allowed a PDF: %', v;
+  end if;
+  select count(*) into v_rows from public.pdf_export_usage
+   where user_id = '00000000-0000-0000-0000-0000000d0001';
+  if v_rows <> 0 then
+    raise exception 'TEST FAILED: a refused free PDF wrote a usage row';
+  end if;
+  raise notice 'PASS: a free account gets no PDFs by default, and nothing is written';
+end $$;
+reset role;
+
+-- An admin grants the free plan 3 a month, so the counting rules below can be checked.
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000d0005","role":"authenticated"}';
+do $$ begin perform public.set_plan_setting('pdf_exports_free', 3); end $$;
 
 -- ---- 1. A free account: spent up to the allowance, then refused --------------
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000d0001","role":"authenticated"}';

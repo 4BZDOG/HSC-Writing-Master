@@ -73,7 +73,8 @@ export const PAID_DAILY_AI_CALLS = 150;
  * metered at all. Pinned to the database by tests/unit/entitlementConstants.test.ts.
  */
 export const PDF_EXPORT_MONTHLY_LIMITS = {
-  free: 3,
+  // Free gets no PDFs. Printing and the reports are part of Band 6 Plus.
+  free: 0,
   plus: 30,
   school: 100,
 } as const;

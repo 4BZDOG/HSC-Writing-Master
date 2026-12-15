@@ -23,19 +23,16 @@ const openFor = (detail: Record<string, unknown>) => {
   fireEvent(window, new CustomEvent(UPGRADE_REQUEST_EVENT, { detail }));
 };
 
-describe('upgrade prompt when the monthly PDF allowance is spent', () => {
-  it('names the spent allowance and quotes what the free and Plus plans hold', () => {
+describe('upgrade prompt when a free account prints a PDF', () => {
+  it('says printing is part of Plus, since the free plan includes no PDFs', () => {
     vi.stubEnv('VITE_MONETISATION_ENABLED', 'true');
     openFor({ feature: 'pdfExport', reason: 'pdfQuota' });
 
-    expect(screen.getByText("You've used this month's free PDFs")).toBeTruthy();
+    expect(screen.getByText('Printing is part of Band 6 Plus')).toBeTruthy();
     expect(
       screen.getByText(
-        /The free plan includes 3 PDF exports a month, and the count starts again next month/
+        /The free plan does not include PDF exports. Band 6 Plus includes 30 a month/
       )
-    ).toBeTruthy();
-    expect(
-      screen.getByText(/Band 6 Plus includes 30, and the marking feedback report/)
     ).toBeTruthy();
   });
 

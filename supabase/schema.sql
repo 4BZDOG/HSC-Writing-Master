@@ -5654,7 +5654,7 @@ create policy "Users read own PDF export usage"
 create or replace function public.pdf_export_limits()
 returns jsonb language sql stable security definer set search_path = public as $$
   select jsonb_build_object(
-    'free',   coalesce((select value from public.plan_settings where key = 'pdf_exports_free'),   3),
+    'free',   coalesce((select value from public.plan_settings where key = 'pdf_exports_free'),   0),
     'plus',   coalesce((select value from public.plan_settings where key = 'pdf_exports_plus'),   30),
     'school', coalesce((select value from public.plan_settings where key = 'pdf_exports_school'), 100)
   );

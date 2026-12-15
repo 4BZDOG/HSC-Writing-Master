@@ -356,7 +356,9 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
   const headline = atDailyLimit
     ? "You've used today's free markings"
     : atPdfQuota
-      ? "You've used this month's free PDFs"
+      ? pdfLimits.free > 0
+        ? "You've used this month's free PDFs"
+        : `Printing is part of ${PLAN_LABELS.plus}`
       : atOverview
         ? `What ${PLAN_LABELS[requiredPlan]} adds`
         : meta.title;
@@ -368,8 +370,11 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
    */
   const chargeLine = `Charged ${plusPriceDisplay} ${effectivePeriod === 'yearly' ? 'a year' : 'a month'}${plusGst ? ` (${plusGst})` : ''} and renews automatically. Cancel from your profile at any time, and your access runs to the end of the period you have paid for.`;
   const blurb = atPdfQuota
-    ? `The free plan includes ${pdfLimits.free} PDF exports a month, and the count starts again next month. ` +
-      `${PLAN_LABELS.plus} includes ${pdfLimits.plus}, and the marking feedback report.`
+    ? pdfLimits.free > 0
+      ? `The free plan includes ${pdfLimits.free} PDF exports a month, and the count starts again next month. ` +
+        `${PLAN_LABELS.plus} includes ${pdfLimits.plus}, and the marking feedback report.`
+      : `The free plan does not include PDF exports. ${PLAN_LABELS.plus} includes ${pdfLimits.plus} a month, ` +
+        `and the marking feedback report.`
     : atDailyLimit
       ? // The reset is stated in the reader's own clock. "Midnight" was read as
         // THEIR midnight; the boundary is a UTC day, which is mid-morning here.

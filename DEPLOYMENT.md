@@ -405,7 +405,7 @@ plans on the AI, not on the text.
       §35 (the monthly PDF allowance) also needs applying for PDF quotas to
       hold; until then every PDF is allowed. Its allowances are `pdf_exports_free`,
       `pdf_exports_plus` and `pdf_exports_school` in `plan_settings`, set with
-      `set_plan_setting()` (defaults 3, 30 and 100).
+      `set_plan_setting()` (defaults 0, 30 and 100).
 - [ ] `stripe trigger customer.subscription.updated` once against the deployed
       endpoint and confirm `profiles.stripe_plan` moves.
 
