@@ -6,6 +6,7 @@ import type { EvidenceMap } from '../../utils/evidenceMatch';
 import { getBandConfig, renderFormattedText, renderHighlightedText } from '../../utils/renderUtils';
 import { marksLabel } from '../../utils/marksLabel';
 import { nextVars, ruleVars } from '../../utils/reportLevels';
+import { promptBandForMark } from '../../utils/guideBands';
 import { PlusLockChip } from '../UpgradeModal';
 import { FEEDBACK_CARD_NEUTRAL } from './feedbackChrome';
 
@@ -71,7 +72,9 @@ const NextMarkCard: React.FC<NextMarkCardProps> = ({
         <Crosshair className={`w-5 h-5 mt-0.5 shrink-0 ${ink} next-ink`} aria-hidden="true" />
         <div className="min-w-0 flex-1">
           <h3 id={headingId} className="font-bold text-base text-slate-900 dark:text-white">
-            What earns the next {gap > 1 ? marksLabel(gap) : 'mark'}
+            {next.band > promptBandForMark(prompt, result.overallMark)
+              ? `What earns Band ${next.band}`
+              : `What earns the next ${gap > 1 ? marksLabel(gap) : 'mark'}`}
           </h3>
           <p className="text-sm text-slate-700 dark:text-slate-300">
             From {result.overallMark}/{prompt.totalMarks} to{' '}

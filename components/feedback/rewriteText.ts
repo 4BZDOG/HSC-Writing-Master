@@ -1,6 +1,5 @@
 import type { EvaluationResult } from '../../types';
-import { getNextLevelTarget } from '../../data/commandTerms';
-import { bandOnGuide } from '../../utils/guideBands';
+import { bandOnGuide, nextLevelOnGuide } from '../../utils/guideBands';
 
 export interface PresentableRewrite {
   /** The rewritten answer, or '' when there is nothing this client may show. */
@@ -56,7 +55,7 @@ export function rewriteTarget(
   const mark =
     typeof reported === 'number' && Number.isFinite(reported)
       ? Math.min(totalMarks, Math.max(0, reported))
-      : getNextLevelTarget(overallMark, totalMarks, tier).targetMark;
+      : nextLevelOnGuide(overallMark, totalMarks, tier, markingCriteria).targetMark;
   return { mark, band: bandOnGuide(mark, totalMarks, tier, markingCriteria) };
 }
 

@@ -95,10 +95,11 @@ const renderReport = (r = result()) =>
     />
   );
 
-describe('What earns the next mark', () => {
+describe('What earns the next level', () => {
   it('lists the criteria with marks to earn, biggest gap first, with what is missing', () => {
     renderReport();
-    const card = screen.getByRole('region', { name: /What earns the next mark/ });
+    // The fixture's next level is a band up, so the card leads with the band it reaches.
+    const card = screen.getByRole('region', { name: /What earns Band \d/ });
     const items = within(card).getAllByRole('listitem');
     expect(items[0].textContent).toContain('Links to the audience');
     expect(items[1].textContent).toContain('Explains with an example');

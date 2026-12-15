@@ -32,7 +32,6 @@ import {
   bandMarkRanges,
   courseBandCeiling,
   guideRanges,
-  getNextLevelTarget,
   getStructureGuide,
   getExpectedCharRange,
   getExpectedTerms,
@@ -47,7 +46,7 @@ import { getQuestionSeconds } from '../utils/pastHscUtils';
 import { splitSyllabusTerms } from '../utils/syllabusTermSource';
 import { isWeakLoneTerm, normalise } from '../utils/syllabusTermGaps';
 import { guideLadderProblem } from '../utils/markingGuideLadder';
-import { promptBandForMark } from '../utils/guideBands';
+import { nextLevelOnGuide, promptBandForMark } from '../utils/guideBands';
 import { capOutcomeLinks, OUTCOME_LINK_RULE } from '../utils/outcomeCodes';
 import {
   buildGuideCalibrationBrief,
@@ -289,13 +288,18 @@ export const evaluateAnswer = async (
     getSampleScope(prompt, prompt.totalMarks, termInfo).maxChars
   );
 
-  // The rewrite is one step up (`getNextLevelTarget`: one band where the next
-  // band is within two marks, otherwise one mark). The model awards the mark and
+  // The rewrite is one band up (`nextLevelOnGuide`: the first mark of the next
+  // band the guide gives). The model awards the mark and
   // writes the rewrite in the same call, so it is handed the target for every mark
   // it could award rather than a rule to work one out: a rule ("the first mark of
   // the band above") is what let long questions jump three or four marks.
   const rewriteTargets = Array.from({ length: prompt.totalMarks }, (_, mark) => {
-    const { targetMark } = getNextLevelTarget(mark, prompt.totalMarks, termInfo.tier);
+    const { targetMark } = nextLevelOnGuide(
+      mark,
+      prompt.totalMarks,
+      termInfo.tier,
+      prompt.markingCriteria
+    );
     return `${mark} → ${targetMark}`;
   }).join(', ');
 
@@ -314,7 +318,7 @@ export const evaluateAnswer = async (
 
   // Step 6 of the brief, or a line saying there is none to write (see EvaluateOptions).
   const rewriteStep = withRewrite
-    ? `                    6. **Revised Answer**: Lift the STUDENT'S answer by ONE step — one band where the next band is close, otherwise one mark — and no further. Find the mark you awarded in this list (out of ${prompt.totalMarks}); the number after the arrow is the mark the rewrite must score, exactly:
+    ? `                    6. **Revised Answer**: Lift the STUDENT'S answer by ONE band — to the first mark of the next band — and no further. Find the mark you awarded in this list (out of ${prompt.totalMarks}); the number after the arrow is the mark the rewrite must score, exactly:
                        ${rewriteTargets}
                        A rewrite that would score more than its target has failed, however good it is: the student needs to see their own answer a step better, not a model answer. If the response already achieves full marks, return \`{"text": "", "keyChanges": []}\` for revisedAnswer.
 ${buildUpgradeStyleRules(answer, revisionCeiling)}
@@ -594,10 +598,11 @@ export const improveAnswer = async (
   evaluation: EvaluationResult
 ): Promise<{ text: string; mark: number; band: number; keyChanges: string[] }> => {
   const termInfo = getPromptTermInfo(prompt);
-  const { targetMark, targetBand } = getNextLevelTarget(
+  const { targetMark, targetBand } = nextLevelOnGuide(
     evaluation.overallMark,
     prompt.totalMarks,
-    termInfo.tier
+    termInfo.tier,
+    prompt.markingCriteria
   );
   const charCeiling = getUpgradeCharCeiling(
     answer,
@@ -619,7 +624,7 @@ export const improveAnswer = async (
     contents: {
       parts: [
         {
-          text: `You are a NESA HSC marker showing a student how to move their own answer up ONE step: one band where the next band is close, otherwise one mark.
+          text: `You are a NESA HSC marker showing a student how to move their own answer up ONE band: to the first mark of the next band.
 
                        Use British/Australian English spelling (e.g. 'analyse', 'colour', 'behaviour').
 
