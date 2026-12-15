@@ -1677,7 +1677,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
                   'Your mark, the criteria breakdown and the marker’s commentary come next.'
                 : unchanged
                   ? 'Your answer is saved to this question’s sample answers.'
-                  : 'Both versions are saved to this question’s sample answers.'}
+                  : 'Both versions are saved to this question’s sample answers: yours, and the improved one as AI + human.'}
           </p>
 
           <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center sm:justify-end gap-2.5 w-full sm:w-auto sm:ml-auto">

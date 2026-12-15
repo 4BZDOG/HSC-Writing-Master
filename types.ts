@@ -75,6 +75,9 @@ export interface ContentFlag {
   status: 'open' | 'resolved';
 }
 
+/** Who wrote a sample answer; see `SampleAnswer.authorship`. */
+export type SampleAuthorship = 'human' | 'ai-human' | 'ai';
+
 export interface SampleAnswer {
   id: string;
   band: number;
@@ -88,6 +91,20 @@ export interface SampleAnswer {
    * student's structure and voice), so the library labels it as its own thing.
    */
   derivedFromStudent?: boolean;
+  /**
+   * Who wrote it, as the student sees it: in their own words (`human`), their
+   * words with AI wording in them or an AI rewrite of them (`ai-human`), or the AI
+   * alone (`ai`). Set when a sample is saved from marking or improving; older
+   * samples carry none and are read from `source` (see utils/sampleAuthorship.ts).
+   */
+  authorship?: SampleAuthorship;
+  /**
+   * When this device saved it from a student's marking or improving (ms). Its
+   * presence is what marks a sample as the student's own work rather than course
+   * content: a shipped course never carries it, so a refresh of the course keeps
+   * these samples and a fingerprint of the course leaves them out.
+   */
+  savedAt?: number;
   /**
    * The prescribed text this answer writes on, for a question each student
    * answers on their own text ("Nineteen Eighty-Four"). It names the exemplar in

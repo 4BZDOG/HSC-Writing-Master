@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Prompt, SampleAnswer } from '../types';
+import { ORIGIN_LABEL, originOf } from '../utils/sampleAuthorship';
 import { promptBandForMark } from '../utils/guideBands';
 import { getBandConfig } from '../utils/renderUtils';
 import { Scale, X, AlertTriangle, Loader2, Check } from 'lucide-react';
@@ -235,13 +236,7 @@ const RecalibrateSamplesModal: React.FC<RecalibrateSamplesModalProps> = ({
                     </span>
                     <span className="t-label text-muted">
                       Band {derivedBand}
-                      {sample.source === 'AI' && sample.derivedFromStudent
-                        ? ' · Student + AI'
-                        : sample.source === 'USER'
-                          ? ' · Student'
-                          : sample.source === 'HSC_EXEMPLAR'
-                            ? ' · Official'
-                            : ' · AI'}
+                      {` · ${ORIGIN_LABEL[originOf(sample)]}`}
                     </span>
                     {mismatched && (
                       <span

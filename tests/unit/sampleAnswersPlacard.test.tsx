@@ -332,7 +332,7 @@ describe('the disclosure is the whole of a shut row', () => {
     });
     const disclosure = disclosureFor(4);
     // The student's own response leads, as it is the one the trust order puts first.
-    expect(within(disclosure).getByText('Student')).toBeTruthy();
+    expect(within(disclosure).getByText('Human written')).toBeTruthy();
     expect(within(disclosure).getByText('3 words')).toBeTruthy();
     expect(within(disclosure).getByText('2 exemplars')).toBeTruthy();
   });

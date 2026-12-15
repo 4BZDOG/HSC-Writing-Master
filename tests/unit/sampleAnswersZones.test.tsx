@@ -307,9 +307,9 @@ describe('the answer and the commentary are kept apart', () => {
     // The open row keeps the same meta line as the shut one, so the figures are
     // read there, once, and the paper's bar does not repeat them.
     expect(within(bar).queryByText('5 words')).toBeNull();
-    expect(within(bar).queryByText('Student')).toBeNull();
+    expect(within(bar).queryByText('Human written')).toBeNull();
     expect(within(row).getByText('5 words')).toBeTruthy();
-    expect(within(row).getAllByText('Student')).toHaveLength(1);
+    expect(within(row).getAllByText('Human written')).toHaveLength(1);
   });
 
   it('omits the commentary when neither note was written', () => {

@@ -673,10 +673,6 @@ const repairPromptFields = <T extends { verb?: PromptVerb; question: string; tot
 };
 
 /**
- * Deduplicates sample answers based on text content.
- * If multiple answers have the same text, the one with the lowest mark is kept.
- */
-/**
  * A verified past-HSC exemplar. `evaluateAnswer` anchors its marking on these
  * and falls back to AI-written samples only when there are none — precisely
  * because marking against AI-marked samples compounds the AI's own error. They
@@ -688,17 +684,40 @@ const isVerifiedExemplar = (answer: SampleAnswer) => answer.source === 'HSC_EXEM
 /** How many sample answers are kept per mark value before pruning starts. */
 const MAX_SAMPLES_PER_MARK = 5;
 
+/**
+ * Which of two samples with the same text is kept: a verified exemplar first, then
+ * a student's marked answer, then an AI sample. A student who marks the AI's
+ * improved version (or one barely changed from it) has an answer with the same
+ * text as the AI sample already saved, and keeping the AI copy because it came
+ * first threw away the attempt they had just had marked.
+ */
+const keepRank = (answer: SampleAnswer): number =>
+  isVerifiedExemplar(answer) ? 2 : answer.source === 'USER' ? 1 : 0;
+
+/** `kept` standing in for `dropped`: a student's answer with an AI sample's text is AI wording. */
+const inheritAuthorship = (kept: SampleAnswer, dropped: SampleAnswer): SampleAnswer => {
+  if (kept.source !== 'USER' || dropped.source !== 'AI') return kept;
+  const ai = dropped.authorship ?? (dropped.derivedFromStudent ? 'ai-human' : 'ai');
+  const mine = kept.authorship ?? 'human';
+  // Never towards "human": the text is the AI's, whatever the wording share said.
+  const authorship = mine === 'ai' || ai === 'ai' ? 'ai' : 'ai-human';
+  return mine === authorship ? kept : { ...kept, authorship };
+};
+
+/**
+ * Deduplicates sample answers by their text. Of the answers with the same text, one
+ * is kept: the highest ranked (keepRank), and of those the lowest mark.
+ */
 export const deduplicateSampleAnswers = (answers: SampleAnswer[]): SampleAnswer[] => {
   if (!answers || answers.length <= 1) return answers;
 
   const seen = new Map<string, SampleAnswer>();
 
-  // Using a map to track unique texts.
-  // If we encounter a duplicate text, we only update if the new mark is lower —
-  // EXCEPT that a verified exemplar always outranks one that is not. The same
-  // text saved as a marked HSC exemplar and as an AI sample used to resolve to
-  // whichever carried the lower mark, which silently discarded the exemplar
-  // and with it the marking anchor.
+  // Using a map to track unique texts. A duplicate replaces the one already seen
+  // when it ranks higher (keepRank), and between two of the same rank when its
+  // mark is lower. The same text saved as a marked HSC exemplar and as an AI
+  // sample used to resolve to whichever carried the lower mark, which silently
+  // discarded the exemplar and with it the marking anchor.
   answers.forEach((answer) => {
     const textKey = answer.answer.trim();
     const existing = seen.get(textKey);
@@ -707,11 +726,10 @@ export const deduplicateSampleAnswers = (answers: SampleAnswer[]): SampleAnswer[
       seen.set(textKey, answer);
       return;
     }
-    if (isVerifiedExemplar(existing) !== isVerifiedExemplar(answer)) {
-      if (isVerifiedExemplar(answer)) seen.set(textKey, answer);
-      return;
-    }
-    if (answer.mark < existing.mark) seen.set(textKey, answer);
+    const rankDiff = keepRank(answer) - keepRank(existing);
+    if (rankDiff > 0) seen.set(textKey, inheritAuthorship(answer, existing));
+    else if (rankDiff < 0) seen.set(textKey, inheritAuthorship(existing, answer));
+    else if (answer.mark < existing.mark) seen.set(textKey, answer);
   });
 
   return Array.from(seen.values());
@@ -806,6 +824,8 @@ const SampleAnswerSchema = z
     mark: z.union([z.string(), z.number()]).transform((val) => Number(val) || 0),
     source: z.enum(['AI', 'USER', 'HSC_EXEMPLAR']).catch('AI').default('AI'),
     derivedFromStudent: z.boolean().optional().catch(undefined),
+    authorship: z.enum(['human', 'ai-human', 'ai']).optional().catch(undefined),
+    savedAt: z.number().optional().catch(undefined),
     prescribedText: z.string().optional().catch(undefined),
     feedback: z.string().optional(),
     quickTip: z.string().optional(),
