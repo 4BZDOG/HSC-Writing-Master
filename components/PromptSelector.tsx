@@ -189,8 +189,11 @@ interface PromptSelectorProps {
 /**
  * The width every curation group takes from `lg`, where a row is horizontal.
  * Each level's pickers end where its group begins, so they share one right edge
- * instead of ending wherever the group's own width leaves them. Right-aligned
- * inside, so a sparser row leaves its gap on the left.
+ * instead of ending wherever the group's own width leaves them. The buttons sit
+ * flush-left against that edge, so each row's actions start on the same line
+ * beside its picker. A sparser row then leaves its spare width at the far right
+ * of the navigator, not as a gap between the picker and its buttons. Below `lg`
+ * the row sits under the picker and stays right-aligned.
  *
  * Sized per role, to the widest group THAT role sees. One width for everyone was
  * the admin's course row (seven buttons, four of them labelled), and it left a
@@ -202,6 +205,21 @@ const curationGroupWidth = (canCreateTree: boolean): string =>
   canCreateTree
     ? 'lg:w-[20rem] 2xl:w-[33rem] lg:shrink-0'
     : 'lg:w-[11rem] 2xl:w-[19rem] lg:shrink-0';
+
+/**
+ * How far in from the navigator's right edge the Past HSC panel stops, so its
+ * edge lands where every picker's edge lands. A picker ends 24px in (the step's
+ * own side inset) and, from `lg`, one gap (16px) short of its action rail. So
+ * the panel insets 40px more than the rail is wide. Below `lg` the rows stack,
+ * and only the 24px inset applies (the `mx-6` on the panel). Written out in
+ * full so Tailwind can see each class.
+ */
+const pastHscPanelRightInset = (canCurate: boolean, canCreateTree: boolean): string => {
+  if (!canCurate) return '';
+  return canCreateTree
+    ? 'lg:mr-[calc(20rem_+_2.5rem)] 2xl:mr-[calc(33rem_+_2.5rem)]'
+    : 'lg:mr-[calc(11rem_+_2.5rem)] 2xl:mr-[calc(19rem_+_2.5rem)]';
+};
 
 // Static lookup map for Tailwind classes to ensure they are not purged.
 // The five journey levels use clearly separated hues (blue → purple → teal →
@@ -1718,8 +1736,11 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
     // stacked, so the steps already answered were the loudest thing on screen
     // and the one still open had to shout over them. The open step keeps its
     // frame and its hue; the answered ones step back.
+    // It takes the same 24px side inset as the open step's box below, so its
+    // picker and the action rail beside it end on the same line as every other
+    // step's. Without it the answered rows sat 24px further out than the open one.
     if (isSelected) {
-      return `relative rounded-2xl transition-all duration-500 ease-out w-full py-1 z-10`;
+      return `relative rounded-2xl transition-all duration-500 ease-out w-full py-1 px-6 z-10`;
     }
     // No `scale`: a 1% scale resamples the text inside, and the open step
     // already has the frame, the shadow and the extra padding to mark it.
@@ -1822,7 +1843,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
             </div>
             {canCurate && (
               <div
-                className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end ${CURATION_GROUP_WIDTH}`}
+                className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end lg:justify-start ${CURATION_GROUP_WIDTH}`}
               >
                 {/* Creating a course, and the AI import that builds one, are
                     both admin-only (canCreateCurriculum). A teacher who needs a
@@ -1932,7 +1953,9 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
           the year has past papers to filter by, since a control that could
           match nothing is worse than no control. */}
       {isCourseSelected && pastHscAvailable && (
-        <div className="mb-4 rounded-xl border border-white/10 light:border-slate-400 bg-[rgb(var(--color-bg-surface-inset))]/40 light:bg-slate-50 px-3 py-2.5">
+        <div
+          className={`mt-3 mb-4 mx-6 rounded-xl border border-white/10 light:border-slate-400 bg-[rgb(var(--color-bg-surface-inset))]/40 light:bg-slate-50 px-3 py-2.5 ${pastHscPanelRightInset(canCurate, canCreateTree)}`}
+        >
           <PastHscNavigator
             on={pastHscNavOn}
             years={pastHscYearsInForce}
@@ -1992,7 +2015,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
               </div>
               {canCurate && (
                 <div
-                  className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end ${CURATION_GROUP_WIDTH}`}
+                  className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end lg:justify-start ${CURATION_GROUP_WIDTH}`}
                 >
                   {selectedTopic ? (
                     <>
@@ -2201,7 +2224,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
               </div>
               {canCurate && (
                 <div
-                  className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end ${CURATION_GROUP_WIDTH}`}
+                  className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end lg:justify-start ${CURATION_GROUP_WIDTH}`}
                 >
                   {selectedSubTopic ? (
                     <>
@@ -2326,7 +2349,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
               {/* Admin Actions */}
               {canCurate && (
                 <div
-                  className={`${curationRowVisibility} items-center gap-2 pt-2 lg:pt-0 flex-wrap justify-end lg:self-center ${CURATION_GROUP_WIDTH}`}
+                  className={`${curationRowVisibility} items-center gap-2 pt-2 lg:pt-0 flex-wrap justify-end lg:justify-start lg:self-center ${CURATION_GROUP_WIDTH}`}
                 >
                   {selectedDotPoint ? (
                     <>
@@ -2511,7 +2534,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
               </div>
               {canCurate && (
                 <div
-                  className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end ${CURATION_GROUP_WIDTH}`}
+                  className={`${curationRowVisibility} items-center gap-2 gap-y-2 flex-wrap justify-end lg:justify-start ${CURATION_GROUP_WIDTH}`}
                 >
                   {selectedPrompt ? (
                     <>
