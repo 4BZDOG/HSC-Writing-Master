@@ -372,9 +372,9 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
   const blurb = atPdfQuota
     ? pdfLimits.free > 0
       ? `The free plan includes ${pdfLimits.free} PDF exports a month, and the count starts again next month. ` +
-        `${PLAN_LABELS.plus} includes ${pdfLimits.plus}, and the marking feedback report.`
+        `${PLAN_LABELS.plus} includes ${pdfLimits.plus} a month, for the marking feedback report, progress reports and writing prompts.`
       : `The free plan does not include PDF exports. ${PLAN_LABELS.plus} includes ${pdfLimits.plus} a month, ` +
-        `and the marking feedback report.`
+        `for the marking feedback report, progress reports and writing prompts.`
     : atDailyLimit
       ? // The reset is stated in the reader's own clock. "Midnight" was read as
         // THEIR midnight; the boundary is a UTC day, which is mid-morning here.
