@@ -10,6 +10,7 @@ const engine = vi.hoisted(() => {
     lines: Array<{ page: number; y: number; colour: number[]; width: number }>;
     texts: Array<{ page: number; text: string }>;
     saved: string | null;
+    rects: Array<{ page: number; y: number }>;
   }> = [];
 
   class FakeJsPdf {
@@ -18,6 +19,7 @@ const engine = vi.hoisted(() => {
     lines: Array<{ page: number; y: number; colour: number[]; width: number }> = [];
     texts: Array<{ page: number; text: string }> = [];
     saved: string | null = null;
+    rects: Array<{ page: number; y: number }> = [];
     private colour: number[] = [0, 0, 0];
     private width = 0.2;
 
@@ -48,6 +50,9 @@ const engine = vi.hoisted(() => {
     }
     line(_x1: number, y1: number) {
       this.lines.push({ page: this.current, y: y1, colour: this.colour, width: this.width });
+    }
+    rect(_x: number, y: number) {
+      this.rects.push({ page: this.current, y });
     }
     text(t: string | string[]) {
       const value = Array.isArray(t) ? t.join(' ') : String(t);
@@ -85,6 +90,8 @@ vi.mock('../../pdf/fontLoader', async (importOriginal) => {
   };
 });
 
+import { getCommandTermInfo } from '../../data/commandTerms';
+import { parseMarkingCriteria } from '../../utils/markingGuideParse';
 import {
   answerLinesFor,
   exportWritingPromptPdf,
@@ -154,22 +161,26 @@ describe('exportWritingPromptPdf', () => {
     totalMarks: 2,
   };
 
-  it('prints a short prompt on one page with the rows its marks call for', async () => {
+  it('prints a short prompt as a front with the rows its marks call for, and a reverse', async () => {
     const result = await exportWritingPromptPdf({
       prompt: short,
       onToast: vi.fn(),
       showFields: false,
     });
 
-    expect(result.pages).toBe(1);
-    expect(lastDoc().pages).toBe(1);
-    expect(answerRules()).toHaveLength(answerLinesFor(2));
+    expect(result.pages).toBe(2);
+    expect(lastDoc().pages).toBe(2);
+    // The reverse's own head has one writing-grey hairline, as every page after the first does.
+    expect(answerRules()).toHaveLength(answerLinesFor(2) + (result.pages - 1));
+    expect(answerRules().filter((l) => l.page === 1)).toHaveLength(answerLinesFor(2));
     expect(lastDoc().saved).toBe('HSC-Writing-Prompt-EXPLAIN-2-marks.pdf');
   });
 
   it('spaces the answer rules on the 8 mm pitch', async () => {
     await exportWritingPromptPdf({ prompt: short, onToast: vi.fn(), showFields: false });
-    const ys = answerRules().map((l) => l.y);
+    const ys = answerRules()
+      .filter((l) => l.page === 1)
+      .map((l) => l.y);
     for (let i = 1; i < ys.length; i++) {
       expect(ys[i] - ys[i - 1]).toBeCloseTo(ANSWER_PITCH_MM, 5);
     }
@@ -233,7 +244,62 @@ describe('exportWritingPromptPdf', () => {
       onToast: vi.fn(),
       showFields: false,
     });
-    expect(result.pages).toBe(1);
-    expect(answerRules()).toHaveLength(answerLinesFor(2));
+    expect(result.pages).toBe(2);
+    expect(answerRules().filter((l) => l.page === 1)).toHaveLength(answerLinesFor(2));
+  });
+
+  it('puts the stored marking ladder and key terms on the reverse of page 1, each with a tick box', async () => {
+    const withLadder = {
+      question: 'Explain why the sky is blue.',
+      verb: 'EXPLAIN' as const,
+      totalMarks: 6,
+      markingCriteria:
+        '6 marks: Explains the mechanism fully, with evidence.\n4 marks: Explains the mechanism with one link.\n2 marks: Names scattering.',
+      keywords: ['Rayleigh scattering', 'wavelength'],
+    };
+    const result = await exportWritingPromptPdf({
+      prompt: withLadder,
+      onToast: vi.fn(),
+      showFields: false,
+    });
+    const doc = lastDoc();
+    const onReverse = (text: string) => doc.texts.some((t) => t.text === text && t.page === 2);
+
+    expect(result.pages).toBe(2);
+    // The built-in font fallback changes the middle dot, so match the words, not the dot.
+    expect(
+      doc.texts.some(
+        (t) =>
+          t.page === 2 &&
+          t.text.startsWith('Back of page 1') &&
+          t.text.includes('EXPLAIN') &&
+          t.text.includes('6 marks')
+      )
+    ).toBe(true);
+    expect(onReverse('MARKING LADDER')).toBe(true);
+    expect(onReverse('SYLLABUS KEY TERMS')).toBe(true);
+    expect(onReverse('Rayleigh scattering')).toBe(true);
+    expect(onReverse('wavelength')).toBe(true);
+    expect(doc.texts.some((t) => t.text.includes('Explains the mechanism fully'))).toBe(true);
+
+    // One tick box per stored ladder row and one per key term, all on the reverse.
+    const ladder = parseMarkingCriteria(
+      withLadder.markingCriteria,
+      withLadder.totalMarks,
+      getCommandTermInfo(withLadder.verb).tier
+    );
+    expect(ladder.length).toBeGreaterThan(0);
+    // The footer's brand mark also draws rectangles, below the body; only those above the footer count.
+    const bodyBoxes = (page: number) => doc.rects.filter((r) => r.page === page && r.y < 275);
+    expect(bodyBoxes(2)).toHaveLength(ladder.length + withLadder.keywords.length);
+    expect(bodyBoxes(1)).toHaveLength(0);
+  });
+
+  it('says so on the reverse when no ladder or key terms are stored', async () => {
+    await exportWritingPromptPdf({ prompt: short, onToast: vi.fn(), showFields: false });
+    const texts = lastDoc().texts.map((t) => t.text);
+
+    expect(texts).toContain('No marking ladder is stored for this question.');
+    expect(texts).toContain('No key terms are stored for this question.');
   });
 });

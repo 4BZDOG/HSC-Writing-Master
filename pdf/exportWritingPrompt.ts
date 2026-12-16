@@ -19,6 +19,7 @@
 import { getCommandTermInfo, getFullMarkWordRange, getRecommendedTime } from '../data/commandTerms';
 import type { Prompt } from '../types';
 import { normalizeContent, toText } from './text';
+import { parseMarkingCriteria } from '../utils/markingGuideParse';
 import { FONT_FAMILY, FontSource, loadInterFont, loadJsPdf } from './fontLoader';
 import {
   createMeasurer,
@@ -66,6 +67,10 @@ const HEAD_RULE_MM = 0.53;
 const HAIRLINE_MM = 0.2;
 /** Right-hand column for the Name / Class / Date fill-ins. */
 const FIELDS_WIDTH_MM = 62;
+/** Tick boxes on the reverse page: a 4 mm square, as a student can tick with a pen. */
+const TICK_MM = 4;
+/** Where a ladder row's description starts, clear of its tick box and mark label. */
+const LADDER_TEXT_LEFT_MM = 34;
 const EPS = 1e-6;
 
 type RGB = [number, number, number];
@@ -113,7 +118,10 @@ export const writingPromptFilename = (prompt: PromptForSheet): string =>
   ].join('-');
 
 /** The fields a printed prompt needs. A full `Prompt` satisfies this. */
-export type PromptForSheet = Pick<Prompt, 'question' | 'verb' | 'totalMarks' | 'scenario'>;
+export type PromptForSheet = Pick<
+  Prompt,
+  'question' | 'verb' | 'totalMarks' | 'scenario' | 'markingCriteria' | 'keywords'
+>;
 
 export interface ExportWritingPromptOptions {
   prompt: PromptForSheet;
@@ -188,18 +196,22 @@ export const exportWritingPromptPdf = async (
   const verbLabel = String(prompt.verb ?? 'Question').toUpperCase();
   const marksLabel = `${prompt.totalMarks} ${prompt.totalMarks === 1 ? 'mark' : 'marks'}`;
   const runningHead = `Writing prompt · ${verbLabel} · ${marksLabel}`;
+  const backHead = `Back of page 1 · ${verbLabel} · ${marksLabel}`;
   const { minWords, maxWords, minutes } = guidanceFor(prompt.totalMarks, prompt.verb);
   const answerRows = answerLinesFor(prompt.totalMarks);
 
   progress(0.35, 'Laying out the prompt…');
   try {
-    /** Start a page. Pages after the first repeat a quiet running head, so a loose sheet still says what it is. */
-    const newPage = () => {
+    /** The reverse of page 1 is drawn once, straight after it. */
+    let backDrawn = false;
+
+    /** Open a page with a quiet running head, so a loose sheet still says what it is. */
+    const openPage = (back: boolean) => {
       doc.addPage();
       pages += 1;
       y = top;
       const base = top + 3;
-      drawLines(doc, [runningHead], {
+      drawLines(doc, [back ? backHead : runningHead], {
         ...ctx,
         x: left,
         y: base,
@@ -212,6 +224,16 @@ export const exportWritingPromptPdf = async (
       doc.setLineWidth(HAIRLINE_MM);
       doc.line(left, base + 2, right, base + 2);
       y = base + 6;
+    };
+
+    /** Writing goes on to a new page. The first page after page 1 is the reverse side, so it prints on the back of it. */
+    const newPage = () => {
+      if (!backDrawn) {
+        backDrawn = true;
+        openPage(true);
+        drawBackContent();
+      }
+      openPage(false);
     };
 
     /**
@@ -261,6 +283,138 @@ export const exportWritingPromptPdf = async (
         lineHeightFactor: 1.2,
       });
       y += 4.5;
+    };
+
+    /** A small label on the reverse page. Its content is short, so it never starts a page itself. */
+    const backLabel = (text: string) => {
+      drawLines(doc, [text], {
+        ...ctx,
+        x: left,
+        y: y + 2.6,
+        fontPt: 8,
+        style: 'bold',
+        color: INK,
+        lineHeightFactor: 1.2,
+      });
+      y += 4.5;
+    };
+
+    /** A tick box a student can mark with a pen, centred on the text beside it at this baseline. */
+    const tickBox = (x: number, baseline: number) => {
+      doc.setDrawColor(...INK);
+      doc.setLineWidth(0.3);
+      doc.rect(x, baseline - TICK_MM * 0.72, TICK_MM, TICK_MM);
+      doc.setLineWidth(HAIRLINE_MM);
+    };
+
+    /**
+     * The reverse of page 1: the question's stored marking ladder and its syllabus
+     * key terms, each with a tick box. Both are stored on the question, so the
+     * sheet needs no AI call to print them. The feedback's own tick boxes are
+     * generated per response and cannot be printed in advance.
+     */
+    const drawBackContent = () => {
+      const ladder = parseMarkingCriteria(
+        prompt.markingCriteria ?? '',
+        prompt.totalMarks,
+        getCommandTermInfo(prompt.verb).tier
+      );
+      const ensureRoom = (h: number) => {
+        if (y + h > bottom) openPage(true);
+      };
+      const ladderLineMm = 9.5 * 1.3 * MM_PER_PT;
+
+      backLabel('MARKING LADDER');
+      if (ladder.length === 0) {
+        ensureRoom(7);
+        drawLines(doc, ['No marking ladder is stored for this question.'], {
+          ...ctx,
+          x: left,
+          y: y + 2.8,
+          fontPt: 9,
+          style: 'normal',
+          color: MUTED,
+          lineHeightFactor: 1.3,
+        });
+        y += 7;
+      }
+      for (const item of ladder) {
+        const lines = measurer.wrap(
+          toText(item.description),
+          width - LADDER_TEXT_LEFT_MM,
+          9.5,
+          'normal'
+        );
+        const rowH = Math.max(lines.length * ladderLineMm, TICK_MM + 2);
+        ensureRoom(rowH + 2.5);
+        const baseline = y + 9.5 * MM_PER_PT * 0.8;
+        tickBox(left, baseline);
+        const markText = /mark/i.test(item.markLabel) ? item.markLabel : `${item.markLabel} marks`;
+        drawLines(doc, [markText], {
+          ...ctx,
+          x: left + TICK_MM + 3,
+          y: baseline,
+          fontPt: 9.5,
+          style: 'bold',
+          color: INK,
+          lineHeightFactor: 1.3,
+        });
+        drawLines(doc, lines, {
+          ...ctx,
+          x: left + LADDER_TEXT_LEFT_MM,
+          y: baseline,
+          fontPt: 9.5,
+          style: 'normal',
+          color: INK,
+          lineHeightFactor: 1.3,
+        });
+        y += rowH + 2.5;
+      }
+
+      y += 3;
+      backLabel('SYLLABUS KEY TERMS');
+      const terms = [
+        ...new Set((prompt.keywords ?? []).map((k) => toText(k).trim()).filter(Boolean)),
+      ];
+      if (terms.length === 0) {
+        ensureRoom(7);
+        drawLines(doc, ['No key terms are stored for this question.'], {
+          ...ctx,
+          x: left,
+          y: y + 2.8,
+          fontPt: 9,
+          style: 'normal',
+          color: MUTED,
+          lineHeightFactor: 1.3,
+        });
+        y += 7;
+        return;
+      }
+      // Two columns, read across: the terms a student should use, each ticked off.
+      const colGap = 8;
+      const colW = (width - colGap) / 2;
+      const termLineMm = 9 * 1.3 * MM_PER_PT;
+      for (let i = 0; i < terms.length; i += 2) {
+        const pair = terms.slice(i, i + 2);
+        const cells = pair.map((term) => measurer.wrap(term, colW - TICK_MM - 3, 9, 'normal'));
+        const rowH = Math.max(TICK_MM + 2, ...cells.map((lines) => lines.length * termLineMm));
+        ensureRoom(rowH + 1.5);
+        cells.forEach((lines, c) => {
+          const x = left + c * (colW + colGap);
+          const baseline = y + 9 * MM_PER_PT * 0.8;
+          tickBox(x, baseline);
+          drawLines(doc, lines, {
+            ...ctx,
+            x: x + TICK_MM + 3,
+            y: baseline,
+            fontPt: 9,
+            style: 'normal',
+            color: INK,
+            lineHeightFactor: 1.3,
+          });
+        });
+        y += rowH + 1.5;
+      }
     };
 
     // ---- Head (page 1) ------------------------------------------------------
@@ -358,6 +512,11 @@ export const exportWritingPromptPdf = async (
       }
       y += take * ANSWER_PITCH_MM;
       remaining -= take;
+    }
+    if (!backDrawn) {
+      backDrawn = true;
+      openPage(true);
+      drawBackContent();
     }
   } catch (err) {
     toast(RENDER_TEXT, 'error');
