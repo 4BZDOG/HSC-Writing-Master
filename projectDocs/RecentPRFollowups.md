@@ -1,6 +1,11 @@
 # Follow-ups from PRs #561–#580
 
-The recent changes cover the writing and revision workflow, student progress, the Teacher hub, printable prompts, and past HSC English questions. The items below are ordered by impact on the next pilot.
+The recent changes cover the writing and revision workflow, student progress, the Teacher hub, printable prompts, and past HSC English questions. The bundled sample answers and consolidated English questions are seed data for demonstrating the app. Prioritise a usable classroom demonstration.
+
+## Classroom demonstration
+
+- [ ] **Let a teacher show a prompt, discuss examples, and start independent writing.** Choose a small set of examples spanning distinct levels of quality, with a short note on what each demonstrates. On a desktop or tablet, let the teacher move between examples while the question stays in view. Make it easy to hide the examples and focus the student's own response when discussion ends. Try this with a seed prompt that has a partial answer, a plausible middle answer and a strong answer. Check that the teacher can also reveal the mark and rationale after the class has discussed each answer.
+- [ ] **Smoke-test the bundled English questions.** Verify that consolidated questions and the old demo links still open, and that each example is labelled with the text or extract it answers. Revisit transfer of assignment records and attempts if a live pilot starts using those question IDs.
 
 ## Before a pilot with real student work
 
@@ -11,7 +16,6 @@ The recent changes cover the writing and revision workflow, student progress, th
 ## Next writing and reporting improvements
 
 - [ ] **Save the question context with each attempt.** Own-text and printed-extract practice can share a question ID, while the student's answer and mark belong to one specific question wording. Capture the wording, mode and rubric version when marking starts. Use that snapshot in feedback, rewrites, PDF reports and attempt comparison. Treat older attempts without a snapshot as having unknown context. Test switching modes between marking and reopening feedback, and avoid comparing two different modes as a direct mark gain. Start with `hooks/useGemini.ts`, `services/attemptJournal.ts` and `hooks/useFeedbackExport.ts`.
-- [ ] **Carry merged English question IDs through class and server records.** PR #579 remaps the local journal, bundled drafts and incoming work packs. Validate existing assignment question lists, teacher-held imports, recommendations and Supabase response/attempt rows against the same ID map. Verify that an assignment created before consolidation still lists the right question and counts the student's remapped submission exactly once. Preserve older marks and moderation when multiple IDs converge.
 - [ ] **Make assignment completion reflect actual hand-ins.** Assignment progress currently counts matching questions from a student's existing attempts. Agree on whether older work should count and model the submission explicitly if the deadline is meant to track new work. Test before-assignment attempts, resubmission, late imports and same-question reuse across assignments. Start with `utils/assignments.ts` and the Teacher hub.
 - [ ] **Handle PDF quota retries and failures consistently.** Prompt printing loads its exporter before debiting, but a later generation failure can still consume allowance. Decide how to account for a successful build and how to handle a lost RPC response or a repeat click. Test print, feedback and progress exports in staging across quota exhaustion and retry. Retain local Pages export behaviour.
 
