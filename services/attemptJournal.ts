@@ -25,6 +25,7 @@
  */
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { EvaluationResult, WritingMode } from '../types';
+import { canonicalPromptId } from '../utils/mergedPrompts';
 
 export const LOCAL_OWNER = 'local';
 
@@ -73,11 +74,18 @@ const open = (): Promise<IDBPDatabase<Journal> | null> => {
     dbPromise =
       typeof indexedDB === 'undefined'
         ? Promise.resolve(null)
-        : openDB<Journal>(DB_NAME, 1, {
-            upgrade(db) {
-              const store = db.createObjectStore('attempts', { keyPath: 'id' });
-              store.createIndex('owner', 'owner');
-              store.createIndex('ownerPrompt', ['owner', 'promptId']);
+        : openDB<Journal>(DB_NAME, 2, {
+            async upgrade(db, oldVersion, _newVersion, tx) {
+              if (oldVersion < 1) {
+                const store = db.createObjectStore('attempts', { keyPath: 'id' });
+                store.createIndex('owner', 'owner');
+                store.createIndex('ownerPrompt', ['owner', 'promptId']);
+                return;
+              }
+              // Version 2: attempts at a question that was merged into another move to it.
+              const store = tx.objectStore('attempts');
+              const moved = remapMergedAttempts(await store.getAll());
+              await Promise.all(moved.map((row) => store.put(row)));
             },
           }).catch(() => null);
   }
@@ -86,6 +94,36 @@ const open = (): Promise<IDBPDatabase<Journal> | null> => {
 
 const byTime = (a: JournalAttempt, b: JournalAttempt) =>
   a.at < b.at ? -1 : a.at > b.at ? 1 : a.attemptNumber - b.attemptNumber;
+
+/**
+ * Attempts saved against a question that has since been merged into another,
+ * moved onto the merged question. Each owner's attempts there are numbered again
+ * in the order they were marked, so "attempt 3" still reads true. Returns only
+ * the rows that changed.
+ */
+export const remapMergedAttempts = (rows: JournalAttempt[]): JournalAttempt[] => {
+  const touched = new Set<string>();
+  const placed = rows.map((row) => {
+    const promptId = canonicalPromptId(row.promptId);
+    if (promptId === row.promptId) return row;
+    touched.add(`${row.owner}\u0000${promptId}`);
+    return { ...row, promptId };
+  });
+  const changed = new Map<string, JournalAttempt>();
+  placed.forEach((row, i) => {
+    if (row !== rows[i]) changed.set(row.id, row);
+  });
+  const groups = new Map<string, JournalAttempt[]>();
+  for (const row of placed) {
+    const key = `${row.owner}\u0000${row.promptId}`;
+    if (touched.has(key)) groups.set(key, [...(groups.get(key) ?? []), row]);
+  }
+  for (const group of groups.values())
+    [...group].sort(byTime).forEach((row, i) => {
+      if (row.attemptNumber !== i + 1) changed.set(row.id, { ...row, attemptNumber: i + 1 });
+    });
+  return [...changed.values()];
+};
 
 /** The caller's attempts at one question, oldest first. Never throws. */
 export const listAttempts = async (owner: string, promptId: string): Promise<JournalAttempt[]> => {

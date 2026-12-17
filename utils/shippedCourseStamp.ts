@@ -1,4 +1,5 @@
 import type { Course, Prompt, SampleAnswer } from '../types';
+import { mergedInto } from './mergedPrompts';
 
 /**
  * A course copied from the shipped files carries `shippedHash`: a fingerprint of
@@ -95,6 +96,38 @@ export const carryPersonalFields = (
         }
   if (held.size === 0) return { course: to, orphaned: false };
 
+  // A question merged into another brings its work along when the newer course no
+  // longer holds it. Its draft lands only where the merged question has none of its
+  // own; one that cannot land stays held, so the backup copy keeps it.
+  const kept = new Set<string>();
+  for (const topic of to.topics ?? [])
+    for (const subTopic of topic.subTopics ?? [])
+      for (const dotPoint of subTopic.dotPoints ?? [])
+        for (const prompt of dotPoint.prompts ?? []) kept.add(prompt.id);
+  const claim = (id: string): PersonalWork | undefined => {
+    const sources = [id, ...mergedInto(id).filter((old) => !kept.has(old))].filter((key) =>
+      held.has(key)
+    );
+    if (sources.length === 0) return undefined;
+    const out: PersonalWork = {};
+    for (const key of sources) {
+      const { samples, ...fields } = held.get(key)!;
+      const clash = Object.keys(fields).some((field) => field in out);
+      if (clash) {
+        // Keep the samples, leave the clashing fields for the backup copy.
+        if (samples) {
+          out.samples = [...(out.samples ?? []), ...samples];
+          held.set(key, fields);
+        }
+        continue;
+      }
+      Object.assign(out, fields);
+      if (samples) out.samples = [...(out.samples ?? []), ...samples];
+      held.delete(key);
+    }
+    return out;
+  };
+
   const carried: Course = {
     ...to,
     topics: (to.topics ?? []).map((topic) => ({
@@ -104,9 +137,8 @@ export const carryPersonalFields = (
         dotPoints: (subTopic.dotPoints ?? []).map((dotPoint) => ({
           ...dotPoint,
           prompts: (dotPoint.prompts ?? []).map((prompt) => {
-            const mine = held.get(prompt.id);
+            const mine = claim(prompt.id);
             if (!mine) return prompt;
-            held.delete(prompt.id);
             const { samples, ...fields } = mine;
             if (!samples) return { ...prompt, ...fields };
             // The student's samples go back beside the newer course's own, once each.

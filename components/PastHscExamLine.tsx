@@ -65,8 +65,8 @@ const PastHscExamLine: React.FC<{
       )}
       {ownText && (
         <p className="pl-5">
-          On the paper this question is set for several prescribed texts, one part for each. Answer
-          it on the text you studied.
+          On the paper this question is set once for each prescribed text. Answer it on the text you
+          studied.
         </p>
       )}
     </div>

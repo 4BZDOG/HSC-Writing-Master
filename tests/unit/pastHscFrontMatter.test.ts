@@ -44,47 +44,92 @@ describe('English past questions in the seed', () => {
     });
   }
 
-  const standard = pastQuestions(course('HSCEnglishStandard.json'));
-  const combined = standard.filter(isAnsweredOnOwnText);
-
-  it('holds the parts set once per text with the same wording as one question each', () => {
-    expect(combined.map((p) => `${p.hscYear} ${p.hscQuestionNumber}`).sort()).toEqual([
+  // Every set the paper asks once for each prescribed text is one question here,
+  // whether the paper sets it as parts or as separate questions, and whether each
+  // text keeps the same wording or has its own concept, view or feature.
+  const COMBINED: Record<string, string[]> = {
+    'HSCEnglishStandard.json': [
+      '2019 1–6',
+      '2019 6(a)–(n)',
+      '2020 2–7',
       '2021 2(a)–(i)',
       '2022 6(a)–(n)',
-      '2024 1(a), (b), (d), (j)',
-      '2024 1(c), (h)',
-      '2024 1(e), (f), (g), (i), (k)',
-    ]);
-  });
+      '2024 1(a)–(k)',
+    ],
+    'HSCEnglishAdvanced.json': [
+      '2019 2–8',
+      '2019 6(a)–(n)',
+      '2022 2(a)–(l)',
+      '2022 6(a)–(n)',
+      '2025 1(a)–(g)',
+    ],
+  };
 
-  it('asks each combined question of any text, and names the text of every exemplar', () => {
-    for (const p of combined) {
-      expect(p.question, p.id).toMatch(/your prescribed text/);
-      expect(p.hscText, p.id).toBeUndefined();
-      const answers = p.sampleAnswers ?? [];
-      expect(answers.length, p.id).toBeGreaterThan(3);
-      for (const a of answers) expect(a.prescribedText, a.id).toBeTruthy();
-      // Each text keeps its full set, so a student finds a ladder on their own text.
-      const perText = new Map<string, number>();
-      for (const a of answers)
-        perText.set(a.prescribedText!, (perText.get(a.prescribedText!) ?? 0) + 1);
-      expect(new Set(perText.values()), p.id).toEqual(new Set([3]));
+  for (const file of ENGLISH) {
+    const questions = pastQuestions(course(file));
+    const combined = questions.filter(isAnsweredOnOwnText);
+
+    it(`${file}: holds each set asked once per text as one question`, () => {
+      expect(combined.map((p) => `${p.hscYear} ${p.hscQuestionNumber}`).sort()).toEqual(
+        COMBINED[file]
+      );
+    });
+
+    it(`${file}: asks each combined question of any text, and names the text of every exemplar`, () => {
+      for (const p of combined) {
+        expect(p.question, p.id).toMatch(/your (prescribed text|pair of prescribed texts)/);
+        expect(p.hscText, p.id).toBeUndefined();
+        const answers = p.sampleAnswers ?? [];
+        expect(answers.length, p.id).toBeGreaterThan(3);
+        for (const a of answers) expect(a.prescribedText, a.id).toBeTruthy();
+        // Each text keeps its full set, so a student finds a ladder on their own text.
+        const perText = new Map<string, number>();
+        for (const a of answers)
+          perText.set(a.prescribedText!, (perText.get(a.prescribedText!) ?? 0) + 1);
+        expect(new Set(perText.values()), p.id).toEqual(new Set([3]));
+      }
+    });
+
+    it(`${file}: leaves no part of a combined question behind as a question of its own`, () => {
+      const combinedNumbers = new Set(
+        combined.flatMap((p) => {
+          const number = p.hscQuestionNumber!;
+          const range = /^(\d+)\s*[–-]\s*(\d+)$/.exec(number);
+          if (range) {
+            const out: string[] = [];
+            for (let n = Number(range[1]); n <= Number(range[2]); n++)
+              out.push(`${p.hscYear} ${p.hscSection} ${n}`);
+            return out;
+          }
+          const [base] = number.split('(');
+          return [...number.matchAll(/\(([a-z])\)|([a-z])\)/g)].map(
+            (m) => `${p.hscYear} ${p.hscSection} ${base}(${m[1] ?? m[2]})`
+          );
+        })
+      );
+      const leftovers = questions.filter((p) =>
+        combinedNumbers.has(`${p.hscYear} ${p.hscSection} ${p.hscQuestionNumber}`)
+      );
+      expect(leftovers.map((p) => p.id)).toEqual([]);
+    });
+  }
+
+  it('lists what each text is asked about where the wording differs by text', () => {
+    // The question names "the concept set for it" and the like; the scenario says what that is.
+    const differing = ENGLISH.flatMap((file) =>
+      pastQuestions(course(file)).filter(
+        (p) =>
+          isAnsweredOnOwnText(p) &&
+          /set for (it|that form|your pair)|view set|ideas set/.test(p.question)
+      )
+    );
+    expect(differing.length).toBe(8);
+    for (const p of differing) {
+      const lines = (p.scenario ?? '').split('\n').filter((l) => l.startsWith('- '));
+      const texts = new Set((p.sampleAnswers ?? []).map((a) => a.prescribedText));
+      // One line for each text (or pair of texts) the paper set it on.
+      expect(lines.length, p.id).toBe(texts.size);
     }
-  });
-
-  it('leaves no part of a combined question behind as a question of its own', () => {
-    const combinedNumbers = new Set(
-      combined.flatMap((p) => {
-        const [base] = p.hscQuestionNumber!.split('(');
-        return [...p.hscQuestionNumber!.matchAll(/\(([a-z])\)|([a-z])\)/g)].map(
-          (m) => `${p.hscYear} ${base}(${m[1] ?? m[2]})`
-        );
-      })
-    );
-    const leftovers = standard.filter((p) =>
-      combinedNumbers.has(`${p.hscYear} ${p.hscQuestionNumber}`)
-    );
-    expect(leftovers.map((p) => p.id)).toEqual([]);
   });
 });
 
@@ -120,6 +165,12 @@ describe('isAnsweredOnOwnText', () => {
   it('is true for a range or list of parts with no text named', () => {
     expect(isAnsweredOnOwnText(past('6(a)–(n)'))).toBe(true);
     expect(isAnsweredOnOwnText(past('1(a), (b), (d), (j)'))).toBe(true);
+  });
+
+  it('is true for a run of whole questions set once per text', () => {
+    expect(isAnsweredOnOwnText(past('2–8'))).toBe(true);
+    expect(isAnsweredOnOwnText(past('1-6'))).toBe(true);
+    expect(isAnsweredOnOwnText(past('2–8', 'Prose fiction — Emma'))).toBe(false);
   });
 
   it('is false for a single part, a part set on a named text, or a practice question', () => {
