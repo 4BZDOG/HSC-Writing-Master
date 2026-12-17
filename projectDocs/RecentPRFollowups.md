@@ -4,7 +4,7 @@ The recent changes cover the writing and revision workflow, student progress, th
 
 ## Classroom demonstration
 
-- [ ] **Let a teacher show a prompt, discuss examples, and start independent writing.** Choose a small set of examples spanning distinct levels of quality, with a short note on what each demonstrates. On a desktop or tablet, let the teacher move between examples while the question stays in view. Make it easy to hide the examples and focus the student's own response when discussion ends. Try this with a seed prompt that has a partial answer, a plausible middle answer and a strong answer. Check that the teacher can also reveal the mark and rationale after the class has discussed each answer.
+- [ ] **Test the existing classroom handoff on desktop and tablet.** In Coach Mode, have the teacher show a seed prompt and cycle through a partial, middle and strong sample. Check that the question stays easy to reference and the marks and rationale can support discussion. Then copy its assignment link and open it in a separate student browser session with the same curriculum loaded. Check that it opens the exact question and the student can start writing promptly. With Exam Mode enabled for the student, check that sample answers are hidden, including in Focus Mode. The link selects the question. The writing mode is the student's setting. Record any friction found in that walkthrough before adding controls.
 - [ ] **Smoke-test the bundled English questions.** Verify that consolidated questions and the old demo links still open, and that each example is labelled with the text or extract it answers. Revisit transfer of assignment records and attempts if a live pilot starts using those question IDs.
 
 ## Before a pilot with real student work
