@@ -518,7 +518,13 @@ export const useGemini = ({
           aiShare: verdict.aiShare,
         };
         void recordAttempt(journalRow).then((stored) => {
-          if (stored) notifyJournal(owner, prompt.id);
+          if (!stored) return;
+          notifyJournal(owner, prompt.id);
+          if (isMounted.current && stored.attemptNumber !== journalRow.attemptNumber) {
+            setResultAttempts((visible) =>
+              visible?.current.id === stored.id ? { ...visible, current: stored } : visible
+            );
+          }
         });
 
         // Surface the mark without waiting for storage. Only if the user is still on
