@@ -146,13 +146,19 @@ nothing on a build with Supabase.
   - **Catalogue:** the "Needs an unlock" switch and the free courses list.
   - **Settings:** the master switch, the plans that include every course, how long an unlock lasts, the test price,
     and a reset.
-- **Defaults:** on, School plan included, a year's unlock, A$19. The demo `admin` (School) and `teacher` (staff)
+- **Defaults:** on, School plan included, an unlock that never expires, A$19. The demo `admin` (School) and `teacher` (staff)
   logins stay open; the `user` and `parent` logins and guests meet the lock. Switch it off in Settings to test
   anything else without the lock.
 
-## Not decided yet (tune later)
+## Decided (2026-12-17)
 
-- **Bundles,** such as "all Science courses". Add a `bundle` column to the catalogue, and accept a list of course
-  ids in checkout.
-- **Whether an unlock carries over to the next HSC year.** Use `COURSE_UNLOCK_DURATION_DAYS` for now.
-- **Whether a School licence includes only its school's selected courses.** Today the whole plan is included.
+David settled the three questions that were left open. None of them changes how the live code behaves.
+
+- **Bundles:** none for now. A student unlocks one course at a time. Look again if students often buy three or
+  more courses; a bundle would then need a `bundle` column in the catalogue and a checkout that takes a list of
+  course ids.
+- **Carrying over to the next HSC year:** an unlock never expires. Leave `COURSE_UNLOCK_DURATION_DAYS` empty. A
+  year (`365`) was ruled out because an unlock bought in Term 4 of Year 11 would run out before the HSC exams. The
+  test site's default is now never expires too.
+- **What a School licence includes:** every course, as today (`COURSE_UNLOCK_INCLUDED_PLANS=school`). Limit it to
+  a school's chosen courses only if a school asks; that would need a per-school course list and a screen for it.

@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-17 (Course unlocks: the plan's open questions decided)
+
+- **Decided.** No bundles for now, an unlock never expires, and a School licence includes every course (`projectDocs/course-unlocks.md`, "Decided"). The live code already behaved this way.
+- **Changed.** The test site's unlocks now never expire by default, in place of a year. A browser that already saved its test settings keeps them until Reset in the panel's Settings tab.
+
 ## [Unreleased] - 2026-12-17 (Course unlocks: design and usability review)
 
 - **Added.** A notice above the answer box in a locked course says marking needs a one-off unlock and that writing and saving still work, with an Unlock button (`components/CourseLockNotice.tsx`). A student used to find out only after writing a whole answer and pressing Evaluate.
