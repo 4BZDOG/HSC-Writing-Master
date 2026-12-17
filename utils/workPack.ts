@@ -2,6 +2,7 @@ import { z } from 'zod';
 import type { Course, EvaluationResult } from '../types';
 import type { JournalAttempt } from '../services/attemptJournal';
 import { indexQuestions } from './questionIndex';
+import { canonicalPromptId } from './mergedPrompts';
 import type { ClassAttempt, ClassRecord, ClassStudent, QuestionSnapshot } from './classRecords';
 
 /**
@@ -113,7 +114,11 @@ const snapshotSchema = z.object({
 
 const attemptSchema = z.object({
   id: z.string().min(1),
-  promptId: z.string().min(1),
+  // A pack saved before a question was merged still lands on the question that stands for it.
+  promptId: z
+    .string()
+    .min(1)
+    .transform((id) => canonicalPromptId(id)),
   at: z.string().refine((s) => !Number.isNaN(Date.parse(s)), 'not a date'),
   attemptNumber: z.number().int().min(1),
   retryOf: z.string().optional(),

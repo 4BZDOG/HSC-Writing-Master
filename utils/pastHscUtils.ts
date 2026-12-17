@@ -47,16 +47,20 @@ export const getPastHscLabel = (prompt: Prompt): PastHscLabel | null => {
 };
 
 /**
- * True for a question the paper sets once per prescribed text ("6(a)–(n)",
- * "1(a), (b), (d), (j)") and the library holds once, to be answered on whichever
- * text the student studied. A part set on one named text carries `hscText`.
+ * True for a question the paper sets once per prescribed text, as parts
+ * ("6(a)–(n)", "1(a), (b), (d), (j)") or as separate questions ("2–8"), and the
+ * library holds once, to be answered on whichever text the student studied. A
+ * part set on one named text carries `hscText`.
  */
 export const isAnsweredOnOwnText = (
   prompt: Pick<Prompt, 'isPastHSC' | 'hscQuestionNumber' | 'hscText'>
-): boolean =>
-  !!prompt.isPastHSC &&
-  !prompt.hscText &&
-  /\([a-z]\)\s*(?:[–-]|,)\s*\(?[a-z]\)/.test(prompt.hscQuestionNumber ?? '');
+): boolean => {
+  if (!prompt.isPastHSC || prompt.hscText) return false;
+  const number = prompt.hscQuestionNumber ?? '';
+  return (
+    /\([a-z]\)\s*(?:[–-]|,)\s*\(?[a-z]\)/.test(number) || /^\d+\s*[–-]\s*\d+$/.test(number.trim())
+  );
+};
 
 /*
  * The past-HSC navigator filter.
