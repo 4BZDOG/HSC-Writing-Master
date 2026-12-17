@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import {
+  ASSIGNMENT_MODE_PARAM,
   buildAssignmentLink,
+  parseAssignmentMode,
   parseAssignmentParam,
   resolveAssignmentPath,
   ASSIGNMENT_PARAM,
@@ -55,9 +57,7 @@ const courses: Course[] = [
 describe('buildAssignmentLink', () => {
   it('builds a link encoding the full path', () => {
     const link = buildAssignmentLink(fullPath, 'https://band6.au');
-    expect(link).toBe(
-      `https://band6.au/?${ASSIGNMENT_PARAM}=course-1,topic-1,sub-1,dp-1,prompt-1`
-    );
+    expect(link).toBe(`https://band6.au/?${ASSIGNMENT_PARAM}=course-1,topic-1,sub-1,dp-1,prompt-1`);
   });
 
   it('returns null when the path is incomplete', () => {
@@ -96,6 +96,23 @@ describe('buildAssignmentLink', () => {
     const link = buildAssignmentLink(uuidPath, 'https://band6.au')!;
     const raw = new URL(link).searchParams.get(ASSIGNMENT_PARAM);
     expect(parseAssignmentParam(raw)).toEqual(uuidPath);
+  });
+});
+
+describe('assignment writing mode', () => {
+  it.each(['coach', 'exam'] as const)(
+    'carries %s without changing the exact question path',
+    (mode) => {
+      const url = new URL(buildAssignmentLink(fullPath, 'https://band6.au', mode)!);
+      expect(parseAssignmentMode(url.searchParams.get(ASSIGNMENT_MODE_PARAM))).toBe(mode);
+      expect(parseAssignmentParam(url.searchParams.get(ASSIGNMENT_PARAM))).toEqual(fullPath);
+    }
+  );
+
+  it('leaves the current mode alone for older links and unknown mode values', () => {
+    const url = new URL(buildAssignmentLink(fullPath, 'https://band6.au')!);
+    expect(parseAssignmentMode(url.searchParams.get(ASSIGNMENT_MODE_PARAM))).toBeUndefined();
+    expect(parseAssignmentMode('other')).toBeUndefined();
   });
 });
 
