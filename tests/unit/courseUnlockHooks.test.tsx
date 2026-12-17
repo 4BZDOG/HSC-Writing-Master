@@ -132,7 +132,10 @@ describe('useCourseUnlockSession: the #/course-unlocked return', () => {
     renderHook(() => useCourseUnlockSession({ user: student(), courses, showToast }));
     await flush();
 
-    expect(showToast).toHaveBeenCalledWith('Chemistry is unlocked.', 'success');
+    expect(showToast).toHaveBeenCalledWith(
+      'Chemistry is unlocked, so your answers in it can be marked now.',
+      'success'
+    );
     expect(window.location.hash).toBe('');
     expect(window.location.pathname).toBe('/');
   });
@@ -152,7 +155,10 @@ describe('useCourseUnlockSession: the #/course-unlocked return', () => {
 
     rerender({ user: student() });
     await flush();
-    expect(showToast).toHaveBeenCalledWith('Chemistry is unlocked.', 'success');
+    expect(showToast).toHaveBeenCalledWith(
+      'Chemistry is unlocked, so your answers in it can be marked now.',
+      'success'
+    );
   });
 
   it('says the unlock is on its way when the webhook has not landed after the polls', async () => {
@@ -192,6 +198,9 @@ describe('useCourseUnlockSession: the #/course-unlocked return', () => {
     window.history.replaceState({}, '', '/#/course-unlocked?course=course-new');
     renderHook(() => useCourseUnlockSession({ user: student(), courses, showToast }));
     await flush();
-    expect(showToast).toHaveBeenCalledWith('The course is unlocked.', 'success');
+    expect(showToast).toHaveBeenCalledWith(
+      'The course is unlocked, so your answers in it can be marked now.',
+      'success'
+    );
   });
 });

@@ -26,7 +26,9 @@ import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
 import { clearAttemptCache } from './services/responseService';
 import { useGemini } from './hooks/useGemini';
 import { useModalManager } from './hooks/useModalManager';
-import { useCourseUnlockSession } from './hooks/useCourseUnlocks';
+import { useCourseUnlockGate, useCourseUnlockSession } from './hooks/useCourseUnlocks';
+import { useCourseUnlockPrice } from './hooks/useLivePrices';
+import CourseLockNotice from './components/CourseLockNotice';
 import { getOwnedCourseUnlocks, isCourseLocked } from './services/courseAccess';
 import { useToast } from './hooks/useToast';
 import { usePlanFreshness } from './hooks/usePlanFreshness';
@@ -600,6 +602,18 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   // Loads the viewer's course unlocks, and handles the #/course-unlocked return from
   // checkout. Does nothing while course unlocks are off (projectDocs/course-unlocks.md).
   useCourseUnlockSession({ user, courses, showToast });
+  // Whether marking the open course needs an unlock, so the workspace can say so
+  // before the answer is written rather than at Evaluate.
+  const courseUnlockGate = useCourseUnlockGate(user);
+  const courseUnlockPrice = useCourseUnlockPrice();
+  const courseLockNotice =
+    currentCourse && courseUnlockGate.isLocked(currentCourse.id) ? (
+      <CourseLockNotice
+        courseName={currentCourse.name}
+        priceText={courseUnlockPrice?.display}
+        onUnlock={() => requestCourseUnlock(currentCourse.id)}
+      />
+    ) : undefined;
 
   const handleEvaluate = useCallback(() => {
     if (!currentPrompt || !userAnswer.trim()) return;
@@ -1265,6 +1279,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             improveAnswerError={improveAnswerError}
             evaluatedAnswer={evaluatedAnswer || userAnswer}
             handleEvaluate={handleEvaluate}
+            courseLockNotice={courseLockNotice}
             geminiHandlers={geminiHandlers}
             modalHandlers={modalHandlers}
             syllabusHandlers={syllabusHandlers}

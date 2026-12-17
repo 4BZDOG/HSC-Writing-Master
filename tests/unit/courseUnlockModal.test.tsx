@@ -96,8 +96,21 @@ describe('CourseUnlockModal: what it says', () => {
 
   it('offers no purchase to a guest, who needs an account first', () => {
     renderModal({ user: { ...student, role: 'guest' } as User });
-    expect(screen.getByText(/Create a free account first/)).toBeTruthy();
+    expect(screen.getByText(/An unlock belongs to an account/)).toBeTruthy();
     expect(screen.queryByRole('button', { name: /Unlock for/ })).toBeNull();
+  });
+
+  it('lets a guest go to sign in from the dialog', () => {
+    const onSignIn = vi.fn();
+    renderModal({ user: { ...student, role: 'guest' } as User, onSignIn });
+    fireEvent.click(screen.getByRole('button', { name: 'Sign in or create an account' }));
+    expect(onClose).toHaveBeenCalled();
+    expect(onSignIn).toHaveBeenCalled();
+  });
+
+  it('says what stays free without an unlock', () => {
+    renderModal();
+    expect(screen.getByText(/You can already read every question/)).toBeTruthy();
   });
 
   it('renders nothing when closed', () => {

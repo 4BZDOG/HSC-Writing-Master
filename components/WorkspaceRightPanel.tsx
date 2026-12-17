@@ -102,9 +102,12 @@ interface WorkspaceRightPanelProps {
   showToast?: ShowToast;
   /** Opens the progress report, where the student's answers are listed. */
   onOpenProgressReport?: () => void;
+  /** Says above the writing card that marking this course needs an unlock. */
+  courseLockNotice?: React.ReactNode;
 }
 
 const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
+  courseLockNotice,
   isFocusMode,
   focusMinHeight,
   focusColumnClass = 'max-w-5xl mx-auto w-full',
@@ -609,6 +612,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           grid row-span with the reference rail, and stretching to match a rail
           that is now much taller opened a void between the writing card and
           everything below it. */}
+      {courseLockNotice}
       <div className="relative group flex flex-col">
         <div className="flex flex-col relative shadow-lg rounded-surface">
           <Editor

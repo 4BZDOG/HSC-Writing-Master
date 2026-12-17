@@ -182,6 +182,8 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
   const [grantAccount, setGrantAccount] = useState('user');
   const [grantCourse, setGrantCourse] = useState('');
   const [grantDays, setGrantDays] = useState<number | null>(null);
+  const [priceDraft, setPriceDraft] = useState<string | null>(null);
+  const [confirmRevoke, setConfirmRevoke] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -252,6 +254,78 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
     report(result, done);
     if (!demo) void load();
   };
+
+  const sourceText = (r: UnlockRowView): string =>
+    r.source === 'purchase' ? (demo ? 'Test purchase' : 'Bought') : 'Granted';
+
+  const statusChip = (r: UnlockRowView) => (
+    <span
+      className={`t-label inline-block shrink-0 px-1.5 py-0.5 rounded-lg border ${STATUS_TONE[r.status]}`}
+    >
+      {STATUS_TEXT[r.status]}
+    </span>
+  );
+
+  // Revoke takes a second press: on a real site it takes back something paid for.
+  const rowActions = (r: UnlockRowView) => (
+    <div className="flex flex-wrap sm:justify-end gap-2">
+      {confirmRevoke === r.id ? (
+        <>
+          <button
+            type="button"
+            disabled={busy}
+            className={`${SMALL_BUTTON} border-rose-500/60 text-rose-700 dark:text-rose-300`}
+            onClick={() => {
+              setConfirmRevoke(null);
+              void run(
+                () => revokeCourseUnlock(r.accountId, r.courseId),
+                `${courseName(r.courseId)} revoked for ${r.accountLabel}.`
+              );
+            }}
+          >
+            Yes, revoke
+          </button>
+          <button type="button" className={SMALL_BUTTON} onClick={() => setConfirmRevoke(null)}>
+            Keep it
+          </button>
+        </>
+      ) : (
+        <button
+          type="button"
+          disabled={busy}
+          className={SMALL_BUTTON}
+          onClick={() => setConfirmRevoke(r.id)}
+        >
+          Revoke
+        </button>
+      )}
+      {demo && r.source === 'purchase' && confirmRevoke !== r.id && (
+        <button
+          type="button"
+          disabled={busy}
+          className={SMALL_BUTTON}
+          onClick={() =>
+            void run(
+              () => testRefundPurchase(r.id),
+              'Refunded in full, so the unlock is taken back.'
+            )
+          }
+        >
+          Refund
+        </button>
+      )}
+      {demo && confirmRevoke !== r.id && (
+        <button
+          type="button"
+          disabled={busy}
+          className={SMALL_BUTTON}
+          onClick={() => void run(() => testExpireNow(r.id), 'The unlock has expired.')}
+        >
+          Expire now
+        </button>
+      )}
+    </div>
+  );
 
   const freeList = courseUnlockFreeCourses();
   const catalogueFree = new Set(snapshot?.catalogueFree ?? []);
@@ -346,13 +420,31 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
           aria-label="Course unlocks sections"
           className="flex gap-1 px-4 sm:px-6 pt-3 border-b border-slate-200 dark:border-white/10 overflow-x-auto"
         >
-          {tabs.map((t) => (
+          {tabs.map((t, i) => (
             <button
               key={t.id}
+              id={`course-unlocks-tab-${t.id}`}
               type="button"
               role="tab"
               aria-selected={tab === t.id}
+              aria-controls="course-unlocks-tabpanel"
+              tabIndex={tab === t.id ? 0 : -1}
               onClick={() => setTab(t.id)}
+              onKeyDown={(e) => {
+                const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+                const to =
+                  e.key === 'Home'
+                    ? 0
+                    : e.key === 'End'
+                      ? tabs.length - 1
+                      : step
+                        ? (i + step + tabs.length) % tabs.length
+                        : -1;
+                if (to < 0) return;
+                e.preventDefault();
+                setTab(tabs[to].id);
+                document.getElementById(`course-unlocks-tab-${tabs[to].id}`)?.focus();
+              }}
               className={`min-h-10 px-3 py-2 text-sm font-bold whitespace-nowrap border-b-2 -mb-px transition-colors ${
                 tab === t.id
                   ? 'border-amber-500 text-[rgb(var(--color-text-primary))]'
@@ -364,7 +456,12 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
           ))}
         </div>
 
-        <div className="p-4 sm:p-6 overflow-y-auto custom-scrollbar">
+        <div
+          id="course-unlocks-tabpanel"
+          role="tabpanel"
+          aria-labelledby={`course-unlocks-tab-${tab}`}
+          className="p-4 sm:p-6 overflow-y-auto custom-scrollbar"
+        >
           {demo && demoState && !demoState.settings.enabled && (
             <p className="mb-4 p-3 rounded-xl border border-amber-500/40 bg-amber-500/10 text-sm text-[rgb(var(--color-text-primary))]">
               Course unlocks are switched off in this browser, so every course is open. Turn them on
@@ -402,7 +499,7 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                       ))}
                     </select>
                   </label>
-                  {viewedUser.role !== 'guest' && (
+                  {(viewedUser.role === 'user' || viewedUser.role === 'parent') && (
                     <label className="flex flex-col gap-1">
                       <span className="t-label text-[rgb(var(--color-text-muted))]">
                         Plan for this check
@@ -437,7 +534,10 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                   ? 'Every course shown is open to this account.'
                   : `${lockedCount} of ${shownCourses.length} courses shown are locked for this account.`}
                 {demo && viewedUser.role === 'guest'
-                  ? ' A guest cannot buy an unlock: the dialog asks them to create an account.'
+                  ? ' A guest cannot buy an unlock: the dialog asks them to sign in first.'
+                  : ''}
+                {demo && !viewingSelf && lockedCount > 0
+                  ? ` To try buying one, sign in as ${viewedAccount?.username ?? 'that account'}.`
                   : ''}
               </p>
               {search}
@@ -594,97 +694,70 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                       : 'No unlocks yet.'}
                 </p>
               ) : (
-                <div className="overflow-x-auto">
-                  <table className="w-full border-collapse">
-                    <thead>
-                      <tr>
-                        <th className={HEAD_CELL}>Account</th>
-                        <th className={HEAD_CELL}>Course</th>
-                        <th className={HEAD_CELL}>How</th>
-                        <th className={HEAD_CELL}>From</th>
-                        <th className={HEAD_CELL}>Until</th>
-                        <th className={HEAD_CELL}>Status</th>
-                        <th className={HEAD_CELL}>
-                          <span className="sr-only">Actions</span>
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {snapshot.rows.map((r) => (
-                        <tr
-                          key={r.id}
-                          className="border-b border-slate-100 dark:border-white/5"
-                          data-testid="unlock-row"
-                        >
-                          <td className={CELL}>{r.accountLabel}</td>
-                          <td className={CELL}>{courseName(r.courseId)}</td>
-                          <td className={CELL}>
-                            {r.source === 'purchase'
-                              ? demo
-                                ? 'Test purchase'
-                                : 'Bought'
-                              : 'Granted'}
-                          </td>
-                          <td className={`${CELL} whitespace-nowrap`}>{dateText(r.grantedAt)}</td>
-                          <td className={`${CELL} whitespace-nowrap`}>{dateText(r.expiresAt)}</td>
-                          <td className={CELL}>
-                            <span
-                              className={`t-label inline-block px-1.5 py-0.5 rounded-lg border ${STATUS_TONE[r.status]}`}
-                            >
-                              {STATUS_TEXT[r.status]}
-                            </span>
-                          </td>
-                          <td className={`${CELL} text-right`}>
-                            {r.status === 'active' && (
-                              <div className="flex flex-wrap justify-end gap-2">
-                                <button
-                                  type="button"
-                                  disabled={busy}
-                                  className={SMALL_BUTTON}
-                                  onClick={() =>
-                                    void run(
-                                      () => revokeCourseUnlock(r.accountId, r.courseId),
-                                      `${courseName(r.courseId)} revoked for ${r.accountLabel}.`
-                                    )
-                                  }
-                                >
-                                  Revoke
-                                </button>
-                                {demo && r.source === 'purchase' && (
-                                  <button
-                                    type="button"
-                                    disabled={busy}
-                                    className={SMALL_BUTTON}
-                                    onClick={() =>
-                                      void run(
-                                        () => testRefundPurchase(r.id),
-                                        'Refunded in full, so the unlock is taken back.'
-                                      )
-                                    }
-                                  >
-                                    Refund
-                                  </button>
-                                )}
-                                {demo && (
-                                  <button
-                                    type="button"
-                                    disabled={busy}
-                                    className={SMALL_BUTTON}
-                                    onClick={() =>
-                                      void run(() => testExpireNow(r.id), 'The unlock has expired.')
-                                    }
-                                  >
-                                    Expire now
-                                  </button>
-                                )}
-                              </div>
-                            )}
-                          </td>
+                <>
+                  {/* A phone gets one card per unlock: seven columns do not fit 375px. */}
+                  <ul className="sm:hidden space-y-3">
+                    {snapshot.rows.map((r) => (
+                      <li
+                        key={r.id}
+                        className="rounded-xl border border-[rgb(var(--color-border-secondary))] p-3"
+                        data-testid="unlock-card"
+                      >
+                        <div className="flex items-start justify-between gap-3">
+                          <div className="min-w-0">
+                            <p className="text-sm font-semibold text-[rgb(var(--color-text-primary))]">
+                              {courseName(r.courseId)}
+                            </p>
+                            <p className="text-xs text-[rgb(var(--color-text-secondary))]">
+                              {r.accountLabel} · {sourceText(r)}
+                            </p>
+                          </div>
+                          {statusChip(r)}
+                        </div>
+                        <p className="text-xs text-[rgb(var(--color-text-muted))] mt-2">
+                          {dateText(r.grantedAt)} to {dateText(r.expiresAt)}
+                        </p>
+                        {r.status === 'active' && <div className="mt-3">{rowActions(r)}</div>}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="hidden sm:block overflow-x-auto">
+                    <table className="w-full border-collapse">
+                      <thead>
+                        <tr>
+                          <th className={HEAD_CELL}>Account</th>
+                          <th className={HEAD_CELL}>Course</th>
+                          <th className={HEAD_CELL}>How</th>
+                          <th className={HEAD_CELL}>From</th>
+                          <th className={HEAD_CELL}>Until</th>
+                          <th className={HEAD_CELL}>Status</th>
+                          <th className={HEAD_CELL}>
+                            <span className="sr-only">Actions</span>
+                          </th>
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
+                      </thead>
+                      <tbody>
+                        {snapshot.rows.map((r) => (
+                          <tr
+                            key={r.id}
+                            className="border-b border-slate-100 dark:border-white/5"
+                            data-testid="unlock-row"
+                          >
+                            <td className={CELL}>{r.accountLabel}</td>
+                            <td className={CELL}>{courseName(r.courseId)}</td>
+                            <td className={CELL}>{sourceText(r)}</td>
+                            <td className={`${CELL} whitespace-nowrap`}>{dateText(r.grantedAt)}</td>
+                            <td className={`${CELL} whitespace-nowrap`}>{dateText(r.expiresAt)}</td>
+                            <td className={CELL}>{statusChip(r)}</td>
+                            <td className={`${CELL} text-right`}>
+                              {r.status === 'active' && rowActions(r)}
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </>
               )}
               {!demo && (
                 <p className="text-xs text-[rgb(var(--color-text-muted))] mt-3">
@@ -835,8 +908,11 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
               <label className="flex flex-col gap-1">
                 <span className="text-sm text-[rgb(var(--color-text-primary))]">
                   Test price, in Australian dollars
-                  <span className="block text-xs text-[rgb(var(--color-text-muted))]">
-                    The Stripe price on a real site. Shown now as{' '}
+                  <span
+                    id="course-unlocks-price-hint"
+                    className="block text-xs text-[rgb(var(--color-text-muted))]"
+                  >
+                    From A$1 to A$999. The Stripe price on a real site. Shown now as{' '}
                     {formatAudAmount(demoState.settings.priceAmount)}.
                   </span>
                 </span>
@@ -844,12 +920,20 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                   type="number"
                   min={1}
                   max={999}
-                  step={1}
-                  value={demoState.settings.priceAmount}
+                  step={0.01}
+                  inputMode="decimal"
+                  // A draft while typing, so the box can be cleared and retyped; a valid
+                  // figure is saved as it is typed, and leaving the box shows the saved one.
+                  value={priceDraft ?? String(demoState.settings.priceAmount)}
                   onChange={(e) => {
+                    setPriceDraft(e.target.value);
                     const value = Number(e.target.value);
-                    if (value > 0 && value < 10000) updateDemoSettings({ priceAmount: value });
+                    if (e.target.value !== '' && value >= 1 && value <= 999) {
+                      updateDemoSettings({ priceAmount: Math.round(value * 100) / 100 });
+                    }
                   }}
+                  onBlur={() => setPriceDraft(null)}
+                  aria-describedby="course-unlocks-price-hint"
                   className={`${FIELD} w-32`}
                 />
               </label>

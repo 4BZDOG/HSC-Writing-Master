@@ -111,14 +111,21 @@ The server copy of each knob is the one that enforces. The `VITE_` copies only s
   selectable, so the course can still be browsed.
 - **Evaluate on a locked course:** opens `CourseUnlockModal`. It names the course, says what unlocking gives
   ("Marking and feedback for every question in <Course>"), shows the one-off price, and has an **Unlock** button
-  that starts checkout. The same modal opens on a server `402 course_locked`.
+  that starts checkout. The same modal opens on a server `402 course_locked`. It also says that reading, writing
+  and saving stay free. A guest is told an unlock belongs to an account, with a **Sign in or create an account**
+  button that goes to the sign-in screen.
+- **Workspace notice:** in a locked course, `CourseLockNotice` sits above the answer box. It says marking needs a
+  one-off unlock, that writing and saving still work, and has an **Unlock** button that opens the same modal. A
+  student learns about the lock before writing, not at Evaluate.
 - **After checkout:** the `#/course-unlocked` return refreshes the owned set and shows a toast. The server's mock
   return when Stripe is not set up, `#/course-unlock-test`, says it was a test checkout and that nothing was charged.
   It used to be read as a real payment, and ended in a "Payment received" toast for an unlock that never came.
 - **Admin panel:** Tools → Billing → Course unlocks (`components/CourseUnlocksPanel.tsx`). For each course, why it
   is open or locked; the newest 200 unlocks with Revoke; a Grant form (username, course, length) using
   `grant_course_unlock`; and the catalogue's "Needs an unlock" switch, which writes `course_catalogue` with no
-  redeploy. The env knobs are shown, not changed.
+  redeploy. The env knobs are shown, not changed. Revoke asks once more before it takes the unlock back. On a phone
+  each unlock shows as a card in place of the seven-column table. The tabs follow the ARIA tabs pattern, so the
+  arrow keys, Home and End move between them.
 
 ## Test site
 

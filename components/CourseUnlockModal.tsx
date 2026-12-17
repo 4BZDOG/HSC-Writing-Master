@@ -44,6 +44,8 @@ interface CourseUnlockModalProps {
   onIncluded?: () => void;
   /** Opens the course unlocks test panel. Offered on the test site only. */
   onOpenTestPanel?: () => void;
+  /** Takes a guest to sign in or create an account, since an unlock needs one. */
+  onSignIn?: () => void;
 }
 
 /**
@@ -63,6 +65,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
   showToast,
   onIncluded,
   onOpenTestPanel,
+  onSignIn,
 }) => {
   const [busy, setBusy] = useState(false);
   /** The test site's stand-in for Stripe Checkout (courseUnlockDemo.ts). */
@@ -204,7 +207,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
               <button
                 type="button"
                 onClick={cancelTestPurchase}
-                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-white/5 transition-colors"
+                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
               >
                 Cancel checkout
               </button>
@@ -220,12 +223,15 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
           </div>
         ) : (
           <div className="p-6 overflow-y-auto custom-scrollbar">
-            <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed">
+            <p className="text-sm text-[rgb(var(--color-text-primary))] leading-relaxed">
               Marking and feedback for every question in {courseName}.
+            </p>
+            <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed mt-2">
+              You can already read every question and write and save answers without it.
             </p>
             {isGuest ? (
               <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed mt-3">
-                Create a free account first. An unlock is attached to an account.
+                An unlock belongs to an account. Sign in, or create a free account, to buy one.
               </p>
             ) : (
               <>
@@ -245,16 +251,28 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
               <button
                 type="button"
                 onClick={close}
-                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-white/5 transition-colors"
+                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
               >
                 Not now
               </button>
+              {isGuest && onSignIn && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    close();
+                    onSignIn();
+                  }}
+                  className="t-label min-h-11 flex-1 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 transition-colors shadow-lg"
+                >
+                  Sign in or create an account
+                </button>
+              )}
               {!isGuest && (
                 <button
                   type="button"
                   onClick={handleUnlock}
                   disabled={busy}
-                  className="t-label min-h-11 flex-1 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 hover:scale-105 active:scale-[0.98] transition-transform shadow-lg disabled:opacity-60 disabled:hover:scale-100"
+                  className="t-label min-h-11 flex-1 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 active:scale-[0.98] transition shadow-lg disabled:opacity-60"
                 >
                   {busy ? 'Opening checkout…' : `Unlock for ${priceText}`}
                 </button>
