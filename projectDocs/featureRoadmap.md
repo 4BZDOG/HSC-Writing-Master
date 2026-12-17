@@ -48,6 +48,8 @@ _Last updated: 2026-07-05 · reflects v2.3.12._
 
 ## 2. Roadmap Forward
 
+See [follow-ups from PRs #561–#580](RecentPRFollowups.md) for the current pilot and writing workflow backlog.
+
 > Rationale: finish the loops we most recently opened (moderation + quotas) and
 > close the one genuine security gap before taking on the privacy work that
 > gates real student use.

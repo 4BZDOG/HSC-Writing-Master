@@ -151,6 +151,23 @@ describe('matchStudent and mergeWorkPack', () => {
     });
   });
 
+  it('keeps two accounts with the same name on separate roll entries', () => {
+    const packFor = (username: string, attemptId: string) =>
+      buildWorkPack([journal(attemptId, 'p1')], [course], { name: 'Ava Lee', username }, NOW);
+    const first = mergeWorkPack(record, new Set(), packFor('ava1', 'a1'), () => 'new');
+    expect(first.student).toMatchObject({ id: 's1', username: 'ava1' });
+
+    const second = mergeWorkPack(first.record, new Set(), packFor('ava2', 'a2'), () => 's3');
+    expect(second.attempts[0].studentId).toBe('s3');
+    expect(second.record.students).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ id: 's1', username: 'ava1' }),
+        expect.objectContaining({ id: 's3', username: 'ava2' }),
+      ])
+    );
+    expect(matchStudent(second.record.students, { name: 'Ava Lee' })).toBeNull();
+  });
+
   it('puts an unknown student on the roll', () => {
     const pack = buildWorkPack(
       [journal('a3', 'p1')],

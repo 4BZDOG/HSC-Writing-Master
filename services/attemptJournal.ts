@@ -160,16 +160,27 @@ export const recordAttempt = async (
   attempt: Omit<JournalAttempt, 'attemptNumber'>
 ): Promise<JournalAttempt | null> => {
   try {
-    const existing = await listAttempts(attempt.owner, attempt.promptId);
-    const last = existing[existing.length - 1];
-    const row: JournalAttempt = { ...attempt, attemptNumber: (last?.attemptNumber ?? 0) + 1 };
-    const all = [...existing, row];
-    // Keep the first attempt and the most recent ones.
-    const drop = all.length > MAX_PER_PROMPT ? all.slice(1, 1 + all.length - MAX_PER_PROMPT) : [];
-
     const db = await open();
-    if (db) {
-      const tx = db.transaction('attempts', 'readwrite');
+    // Keep numbering and pruning in the same transaction as the insert. A second
+    // tab writing the same question reads the first tab's committed history.
+    const tx = db?.transaction('attempts', 'readwrite');
+    const existing = tx
+      ? await tx.store.index('ownerPrompt').getAll([attempt.owner, attempt.promptId])
+      : [...memory.values()].filter(
+          (row) => row.owner === attempt.owner && row.promptId === attempt.promptId
+        );
+    const duplicate = existing.find((row) => row.id === attempt.id);
+    if (duplicate) {
+      await tx?.done;
+      return duplicate;
+    }
+    const attemptNumber = existing.reduce((max, row) => Math.max(max, row.attemptNumber), 0) + 1;
+    const row: JournalAttempt = { ...attempt, attemptNumber };
+    const all = [...existing, row].sort(byTime);
+    // Keep the first attempt and the most recent ones.
+    const drop = all.slice(1, 1 + Math.max(0, all.length - MAX_PER_PROMPT));
+
+    if (tx) {
       await Promise.all([
         tx.store.put(JSON.parse(JSON.stringify(row)) as JournalAttempt),
         ...drop.map((d) => tx.store.delete(d.id)),
@@ -192,9 +203,9 @@ export const discardJournal = async (owner: string): Promise<void> => {
   });
   const db = await open();
   if (!db) return;
-  const rows = await db.getAllFromIndex('attempts', 'owner', owner);
   const tx = db.transaction('attempts', 'readwrite');
-  await Promise.all([...rows.map((r) => tx.store.delete(r.id)), tx.done]);
+  const ids = await tx.store.index('owner').getAllKeys(owner);
+  await Promise.all([...ids.map((id) => tx.store.delete(id)), tx.done]);
 };
 
 /** Change notifications, so every surface reading a question's history refreshes together. */
