@@ -8,18 +8,22 @@ const engine = vi.hoisted(() => {
     pages: number;
     current: number;
     lines: Array<{ page: number; y: number; colour: number[]; width: number }>;
-    texts: Array<{ page: number; text: string }>;
+    texts: Array<{ page: number; y: number; text: string }>;
     saved: string | null;
-    rects: Array<{ page: number; y: number }>;
+    rects: Array<{ page: number; y: number; style?: string }>;
   }> = [];
 
   class FakeJsPdf {
     pages = 1;
     current = 1;
+    // The display-heading helper reads the page height from the engine's internals.
+    internal = { pageSize: { getWidth: () => 210, getHeight: () => 297 } };
+    // The display heading is sheared with a transform matrix, which the engine builds with `new`.
+    Matrix = class {};
     lines: Array<{ page: number; y: number; colour: number[]; width: number }> = [];
-    texts: Array<{ page: number; text: string }> = [];
+    texts: Array<{ page: number; y: number; text: string }> = [];
     saved: string | null = null;
-    rects: Array<{ page: number; y: number }> = [];
+    rects: Array<{ page: number; y: number; style?: string }> = [];
     private colour: number[] = [0, 0, 0];
     private width = 0.2;
 
@@ -51,12 +55,12 @@ const engine = vi.hoisted(() => {
     line(_x1: number, y1: number) {
       this.lines.push({ page: this.current, y: y1, colour: this.colour, width: this.width });
     }
-    rect(_x: number, y: number) {
-      this.rects.push({ page: this.current, y });
+    rect(_x: number, y: number, _w: number, _h: number, style?: string) {
+      this.rects.push({ page: this.current, y, style });
     }
-    text(t: string | string[]) {
+    text(t: string | string[], _x: number, y: number) {
       const value = Array.isArray(t) ? t.join(' ') : String(t);
-      this.texts.push({ page: this.current, text: value });
+      this.texts.push({ page: this.current, y, text: value });
     }
     splitTextToSize(text: string, width: number) {
       const per = Math.max(10, Math.floor(width / 2));
@@ -91,6 +95,7 @@ vi.mock('../../pdf/fontLoader', async (importOriginal) => {
 });
 
 import { getCommandTermInfo } from '../../data/commandTerms';
+import { bandRgb } from '../../pdf/brand';
 import { parseMarkingCriteria } from '../../utils/markingGuideParse';
 import {
   answerLinesFor,
@@ -108,9 +113,25 @@ const LONG_SCENARIO = Array.from(
 ).join(' ');
 
 const lastDoc = () => engine.created[engine.created.length - 1];
-/** The answer rules: writing-rule grey, thin, and not the head's heavy rule. */
+/** The baseline of a label, on a page: the response and feedback rules sit below their labels. */
+const labelY = (page: number, text: string) =>
+  lastDoc().texts.find((t) => t.page === page && t.text === text)?.y ?? Infinity;
+
+/**
+ * The writing rules: the response's on page 1, the feedback's on page 2, and the
+ * answer sheets after the back. Stat-strip and ladder hairlines sit above those
+ * labels, and each continuation page's head hairline sits at the top of the page.
+ */
 const answerRules = () =>
-  lastDoc().lines.filter((l) => l.colour.join() === WRITE_RULE.join() && l.width === 0.2);
+  lastDoc().lines.filter((l) => {
+    if (l.colour.join() !== WRITE_RULE.join() || l.width !== 0.2) return false;
+    if (l.page === 1) return l.y > labelY(1, 'YOUR RESPONSE');
+    if (l.page === 2) return l.y > labelY(2, 'FEEDBACK');
+    return l.y > 15;
+  });
+/** A body tick box: a stroked square above the footer, not a section bar or the brand mark. */
+const tickBoxes = (page: number) =>
+  lastDoc().rects.filter((r) => r.page === page && r.y < 275 && r.style === undefined);
 
 beforeEach(() => {
   engine.created.length = 0;
@@ -170,9 +191,9 @@ describe('exportWritingPromptPdf', () => {
 
     expect(result.pages).toBe(2);
     expect(lastDoc().pages).toBe(2);
-    // The reverse's own head has one writing-grey hairline, as every page after the first does.
-    expect(answerRules()).toHaveLength(answerLinesFor(2) + (result.pages - 1));
     expect(answerRules().filter((l) => l.page === 1)).toHaveLength(answerLinesFor(2));
+    // The back's feedback fills what is left of it, on the same pitch.
+    expect(answerRules().filter((l) => l.page === 2).length).toBeGreaterThan(3);
     expect(lastDoc().saved).toBe('HSC-Writing-Prompt-EXPLAIN-2-marks.pdf');
   });
 
@@ -203,8 +224,8 @@ describe('exportWritingPromptPdf', () => {
     for (let p = 1; p <= result.pages; p++) {
       expect(texts).toContain(`Page ${p} of ${result.pages}`);
     }
-    // Every ruled row is drawn, plus one running-head rule on each continuation page.
-    expect(answerRules()).toHaveLength(answerLinesFor(20) + (result.pages - 1));
+    // Every response row is drawn across page 1 and the answer sheets; the back holds the feedback.
+    expect(answerRules().filter((l) => l.page !== 2)).toHaveLength(answerLinesFor(20));
   });
 
   it('prints the stimulus before the answer space', async () => {
@@ -223,7 +244,7 @@ describe('exportWritingPromptPdf', () => {
 
     expect(texts.some((t) => t.includes('Paragraph 1 of the stimulus.'))).toBe(true);
     expect(texts.indexOf('SCENARIO')).toBeGreaterThanOrEqual(0);
-    expect(texts.indexOf('SCENARIO')).toBeLessThan(texts.indexOf('ANSWER'));
+    expect(texts.indexOf('SCENARIO')).toBeLessThan(texts.indexOf('YOUR RESPONSE'));
     expect(result.pages).toBeGreaterThan(1);
   });
 
@@ -290,9 +311,8 @@ describe('exportWritingPromptPdf', () => {
     );
     expect(ladder.length).toBeGreaterThan(0);
     // The footer's brand mark also draws rectangles, below the body; only those above the footer count.
-    const bodyBoxes = (page: number) => doc.rects.filter((r) => r.page === page && r.y < 275);
-    expect(bodyBoxes(2)).toHaveLength(ladder.length + withLadder.keywords.length);
-    expect(bodyBoxes(1)).toHaveLength(0);
+    expect(tickBoxes(2)).toHaveLength(ladder.length + withLadder.keywords.length);
+    expect(tickBoxes(1)).toHaveLength(0);
   });
 
   it('says so on the reverse when no ladder or key terms are stored', async () => {
@@ -301,5 +321,57 @@ describe('exportWritingPromptPdf', () => {
 
     expect(texts).toContain('No marking ladder is stored for this question.');
     expect(texts).toContain('No key terms are stored for this question.');
+  });
+
+  it('sets the course, its year and the syllabus path on the first page', async () => {
+    await exportWritingPromptPdf({
+      prompt: short,
+      course: 'Software Engineering',
+      courseYear: 'Year 11',
+      path: ['Software development', 'Programming', 'Iterative development'],
+      onToast: vi.fn(),
+      showFields: false,
+    });
+    const page1 = lastDoc()
+      .texts.filter((t) => t.page === 1)
+      .map((t) => t.text);
+    expect(page1).toContain('Software Engineering');
+    expect(page1.some((t) => t.includes('Year 11'))).toBe(true);
+    expect(page1.some((t) => t.includes('Iterative development'))).toBe(true);
+    // The course also heads the reverse, so the back reads on its own.
+    expect(lastDoc().texts.some((t) => t.page === 2 && t.text === 'Software Engineering')).toBe(
+      true
+    );
+  });
+
+  it('names the course in a running head, when there is one', async () => {
+    await exportWritingPromptPdf({
+      prompt: short,
+      course: 'Software Engineering',
+      onToast: vi.fn(),
+      showFields: false,
+    });
+    const texts = lastDoc().texts.map((t) => t.text);
+    expect(texts.filter((t) => t === 'Software Engineering')).toHaveLength(2);
+  });
+
+  it("draws the masthead rule and the tier label bars in the verb's tier colour", async () => {
+    await exportWritingPromptPdf({ prompt: short, onToast: vi.fn(), showFields: false });
+    const tierColour = bandRgb(getCommandTermInfo(short.verb).tier).join();
+    const onPageOne = lastDoc().lines.filter(
+      (l) => l.page === 1 && l.colour.join() === tierColour && l.width === 0.6
+    );
+    expect(onPageOne).toHaveLength(1);
+  });
+
+  it('shows the full-mark length and suggested time as stat values on the first page', async () => {
+    await exportWritingPromptPdf({ prompt: short, onToast: vi.fn(), showFields: false });
+    const page1 = lastDoc()
+      .texts.filter((t) => t.page === 1)
+      .map((t) => t.text);
+    expect(page1).toContain('Marks');
+    expect(page1).toContain('2');
+    expect(page1.some((t) => t.includes('words') && t.includes('15'))).toBe(true);
+    expect(page1.some((t) => t.startsWith('about ') && t.endsWith('min'))).toBe(true);
   });
 });

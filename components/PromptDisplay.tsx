@@ -117,6 +117,8 @@ interface PromptDisplayProps {
    *  scenario stays open and its Show/Hide toggle is not offered. */
   scenarioAlwaysOpen?: boolean;
   breadcrumb?: string[];
+  /** The course's syllabus year when it is not the Year 12 default, for the printed sheet. */
+  courseYear?: string;
   /** The syllabus above this question. The filler list of terms marks the ones
    *  the question names itself, so it says the same thing as the Syllabus Terms
    *  panel rather than showing the same terms as if they were interchangeable. */
@@ -454,6 +456,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   focusFrame,
   scenarioAlwaysOpen = false,
   breadcrumb,
+  courseYear,
   syllabus,
   examMode = false,
   showToast,
@@ -509,7 +512,10 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
       const prefs = readPdfPreferences();
       await exporter.exportWritingPromptPdf({
         prompt,
-        context: breadcrumb?.join(' › '),
+        // The first crumb is the course; the rest are the syllabus path beneath it.
+        course: breadcrumb?.[0],
+        courseYear,
+        path: breadcrumb?.slice(1),
         pageSize: prefs.pageSize,
         showFields: prefs.showFields,
         onToast: showToast ? (message, type) => showToast(message, type ?? 'info') : undefined,

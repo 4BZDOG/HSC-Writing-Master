@@ -425,7 +425,7 @@ export interface RunningHeadOptions extends TextStyleCtx {
  * beneath. It stands in the header band, from the top margin down, and is kept
  * small on purpose: it is the product, not the report's title.
  */
-const drawLetterhead = (doc: JsPdfLike, opts: RunningHeadOptions): void => {
+export const drawLetterhead = (doc: JsPdfLike, opts: RunningHeadOptions): void => {
   const { pScale, margin } = opts;
   const tile = LETTERHEAD.tileBaseMm * pScale;
   drawBrandMark(doc, margin, margin, tile, { onTile: true });

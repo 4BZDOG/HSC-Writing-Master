@@ -929,6 +929,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               minFooterHeight={syncedFooter}
               minTotalHeight={syncedTotal}
               breadcrumb={crumbs.map((c) => c.label)}
+              courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
               showToast={showToast}
             />
@@ -988,6 +989,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
                     : undefined
               }
               breadcrumb={crumbs.map((c) => c.label)}
+              courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
               showToast={showToast}
             />
