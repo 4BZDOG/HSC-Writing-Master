@@ -66,6 +66,8 @@ import {
 } from '../utils/cardChrome';
 import { getPastHscLabel, getQuestionSeconds } from '../utils/pastHscUtils';
 import PastHscExamLine from './PastHscExamLine';
+import { ownTextQuestion } from '../utils/ownTextAnswer';
+import { useOwnTextAnswer } from '../hooks/useOwnTextAnswer';
 import PastHscScenario from './PastHscScenario';
 import { splitPastHscScenario } from '../utils/pastHscScenario';
 import OutcomeDetailModal from './OutcomeDetailModal';
@@ -582,8 +584,22 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
     ? prompt.scenario.replace(/\s+/g, ' ').trim()
     : 'Includes an image';
   const pastHsc = useMemo(() => getPastHscLabel(prompt), [prompt]);
+  // A past English extract question can be answered on a text the student
+  // studied: the stem is then worded for any text and the paper's extract folds
+  // away (see utils/ownTextAnswer).
+  const ownTextWording = useMemo(
+    () =>
+      ownTextQuestion({
+        isPastHSC: prompt.isPastHSC,
+        hscText: prompt.hscText,
+        question: prompt.question,
+      }),
+    [prompt.isPastHSC, prompt.hscText, prompt.question]
+  );
+  const [onOwnText, setOnOwnText] = useOwnTextAnswer(prompt.id);
+  const shownQuestion = ownTextWording && onOwnText ? ownTextWording : prompt.question;
   // The stem's ask (the heading) and its body, for a stem of several lines.
-  const questionStem = useMemo(() => splitQuestionStem(prompt.question), [prompt.question]);
+  const questionStem = useMemo(() => splitQuestionStem(shownQuestion), [shownQuestion]);
   // A past paper's scenario is drawn in the parts the paper prints it in.
   const pastHscScenario = useMemo(
     () =>
@@ -1208,7 +1224,10 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                 </div>
               ) : (
                 <div className="relative pl-2">
-                  <PastHscExamLine prompt={prompt} />
+                  <PastHscExamLine
+                    prompt={prompt}
+                    ownText={ownTextWording ? { on: onOwnText, onChange: setOnOwnText } : undefined}
+                  />
                   {/* The question fills its card at every width. It was once capped at
                     70 characters a line, but the product owner ruled that a card
                     left empty down its right side reads as unfinished, so the
@@ -1449,6 +1468,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                           // own layout, where the stimulus sits, not on a second slide.
                           <PastHscScenario
                             parts={pastHscScenario}
+                            extractFolded={!!ownTextWording && onOwnText}
                             image={prompt.scenarioImage}
                             keywords={highlightKeywords}
                             verb={highlightVerb}

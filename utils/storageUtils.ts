@@ -227,6 +227,9 @@ export const STORAGE_KEYS = {
   // The prescribed texts this reader has picked in the sample answers, most
   // recent first, so a question set on several texts opens on theirs.
   MY_PRESCRIBED_TEXTS: 'hsc-ai-evaluator-my-prescribed-texts',
+  // The extract questions this reader answers on a text they studied rather than
+  // the one the paper printed (see utils/ownTextAnswer.ts).
+  OWN_TEXT_QUESTIONS: 'hsc-ai-evaluator-own-text-questions',
 } as const;
 
 export type StorageStatus = 'IndexedDB' | 'LocalStorage' | 'Supabase' | 'Error' | 'Loading';

@@ -9,7 +9,7 @@ import { promptToRow, sampleAnswerToRow } from '../../services/contributionServi
  * A past HSC question keeps the paper's front matter (paper, section, marks, time,
  * the prescribed text a part is set on) beside the question, and its scenario holds
  * only what the student reads to answer. Parts the paper sets once per text with the
- * same wording are one question on "your prescribed text".
+ * same wording are one question on "a text you have studied".
  */
 
 const course = (file: string): Course =>
@@ -77,7 +77,10 @@ describe('English past questions in the seed', () => {
 
     it(`${file}: asks each combined question of any text, and names the text of every exemplar`, () => {
       for (const p of combined) {
-        expect(p.question, p.id).toMatch(/your (prescribed text|pair of prescribed texts)/);
+        // Worded for any text the student has studied, not only the paper's list:
+        // their school may set another text, or the list may have changed since.
+        expect(p.question, p.id).toMatch(/texts? you have studied/);
+        expect(p.question, p.id).not.toMatch(/prescribed/);
         expect(p.hscText, p.id).toBeUndefined();
         const answers = p.sampleAnswers ?? [];
         expect(answers.length, p.id).toBeGreaterThan(3);
@@ -115,16 +118,18 @@ describe('English past questions in the seed', () => {
   }
 
   it('lists what each text is asked about where the wording differs by text', () => {
-    // The question names "the concept set for it" and the like; the scenario says what that is.
+    // The question names "the concept you have chosen for it" and the like; the
+    // scenario says what the paper set for each text, and what to do for a text it
+    // does not list.
     const differing = ENGLISH.flatMap((file) =>
       pastQuestions(course(file)).filter(
-        (p) =>
-          isAnsweredOnOwnText(p) &&
-          /set for (it|that form|your pair)|view set|ideas set/.test(p.question)
+        (p) => isAnsweredOnOwnText(p) && /you have chosen|set for that form/.test(p.question)
       )
     );
     expect(differing.length).toBe(8);
     for (const p of differing) {
+      const [lead] = (p.scenario ?? '').split('\n');
+      expect(lead, p.id).toMatch(/for any other (text|pair)|the form of the text you studied/);
       const lines = (p.scenario ?? '').split('\n').filter((l) => l.startsWith('- '));
       const texts = new Set((p.sampleAnswers ?? []).map((a) => a.prescribedText));
       // One line for each text (or pair of texts) the paper set it on.

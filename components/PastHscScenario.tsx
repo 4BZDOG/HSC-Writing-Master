@@ -22,7 +22,14 @@ const PastHscScenario: React.FC<{
   keywords?: string[];
   verb?: PromptVerb;
   fontSize: number;
-}> = ({ parts, image, keywords, verb, fontSize }) => {
+  /**
+   * The student is answering on a text they studied (utils/ownTextAnswer): the
+   * paper's extract, screenshots and their context fold away under one summary,
+   * still there for a student who studied the printed text. Instructions and
+   * NESA's criteria stay in view.
+   */
+  extractFolded?: boolean;
+}> = ({ parts, image, keywords, verb, fontSize, extractFolded = false }) => {
   const { url, loading } = useScenarioImage(image);
   const stimulusText = parts.stimulus ? (
     <blockquote
@@ -41,29 +48,14 @@ const PastHscScenario: React.FC<{
     </div>
   ) : null;
 
-  return (
-    <div data-testid="past-hsc-scenario" className="space-y-5">
-      {parts.instructions.length > 0 && (
-        <div className="space-y-1.5">
-          {parts.instructions.map((line) => (
-            <p
-              key={line}
-              className="flex items-start gap-2 text-sm font-medium text-slate-200 light:text-slate-800"
-            >
-              <Info
-                className="w-4 h-4 mt-0.5 shrink-0 text-slate-400 light:text-slate-500"
-                aria-hidden="true"
-              />
-              <span>{line}</span>
-            </p>
-          ))}
-        </div>
-      )}
-
+  // What the paper printed for the student to read: its context, the extract or
+  // stimulus, and any screenshot.
+  const paperMaterial = (
+    <>
       {/* The paper's own words, set upright as the paper prints them. The italic
-          quote is the app's mark for a scenario it wrote; on a past paper it made
-          the stimulus read as commentary. A div, not a p: a bulleted list in the
-          scenario renders as block lines. */}
+            quote is the app's mark for a scenario it wrote; on a past paper it made
+            the stimulus read as commentary. A div, not a p: a bulleted list in the
+            scenario renders as block lines. */}
       {parts.context && (
         <div
           className="text-[rgb(var(--color-text-primary))] light:text-slate-800 leading-relaxed font-serif break-words"
@@ -121,6 +113,38 @@ const PastHscScenario: React.FC<{
             {stimulusText}
           </figure>
         )
+      )}
+    </>
+  );
+
+  return (
+    <div data-testid="past-hsc-scenario" className="space-y-5">
+      {parts.instructions.length > 0 && (
+        <div className="space-y-1.5">
+          {parts.instructions.map((line) => (
+            <p
+              key={line}
+              className="flex items-start gap-2 text-sm font-medium text-slate-200 light:text-slate-800"
+            >
+              <Info
+                className="w-4 h-4 mt-0.5 shrink-0 text-slate-400 light:text-slate-500"
+                aria-hidden="true"
+              />
+              <span>{line}</span>
+            </p>
+          ))}
+        </div>
+      )}
+
+      {extractFolded ? (
+        <details data-testid="past-hsc-folded-extract" className="text-sm">
+          <summary className="cursor-pointer t-label text-slate-400 light:text-slate-600">
+            Show the paper’s extract
+          </summary>
+          <div className="mt-3 space-y-5">{paperMaterial}</div>
+        </details>
+      ) : (
+        paperMaterial
       )}
 
       {parts.sampleNote && (

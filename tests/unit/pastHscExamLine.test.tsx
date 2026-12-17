@@ -1,5 +1,5 @@
-import { describe, it, expect } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { describe, it, expect, vi } from 'vitest';
+import { render, screen, fireEvent } from '@testing-library/react';
 import PastHscExamLine from '../../components/PastHscExamLine';
 
 describe('PastHscExamLine', () => {
@@ -86,7 +86,30 @@ describe('PastHscExamLine', () => {
         }}
       />
     );
-    expect(screen.getByText(/Answer it on the text you studied/)).toBeTruthy();
+    expect(screen.getByText(/Answer it on any text you have studied/)).toBeTruthy();
+  });
+
+  it('offers an extract question on the student’s own text, and says when it is on', () => {
+    const prompt = {
+      isPastHSC: true,
+      hscQuestionNumber: '2(a)',
+      totalMarks: 20,
+      hscText: 'Prose fiction — Jane Austen, Emma',
+    };
+    const onChange = vi.fn();
+    const { rerender } = render(
+      <PastHscExamLine prompt={prompt} ownText={{ on: false, onChange }} />
+    );
+    expect(screen.getByText(/Prescribed text:/)).toBeTruthy();
+    const toggle = screen.getByTestId('own-text-toggle');
+    expect(toggle.getAttribute('aria-pressed')).toBe('false');
+    fireEvent.click(toggle);
+    expect(onChange).toHaveBeenCalledWith(true);
+
+    rerender(<PastHscExamLine prompt={prompt} ownText={{ on: true, onChange }} />);
+    expect(screen.getByText(/On the paper, set on:/)).toBeTruthy();
+    expect(screen.getByText(/answering on a text you studied/)).toBeTruthy();
+    expect(screen.getByTestId('own-text-toggle').textContent).toBe('Use the paper’s extract');
   });
 
   it('draws nothing for a practice question or a past question with no front matter', () => {

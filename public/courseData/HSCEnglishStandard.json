@@ -3926,7 +3926,7 @@
                   },
                   {
                     "id": "prompt-en-204",
-                    "question": "How does the composer of your prescribed text represent the emotions arising from human experiences through the features of its form? In your response, make reference to your prescribed text.",
+                    "question": "How does the composer of a text you have studied represent the emotions arising from human experiences through the features of its form? In your response, make reference to the text.",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
@@ -4872,14 +4872,14 @@
                   },
                   {
                     "id": "prompt-en-158",
-                    "question": "To what extent does the exploration of human experience in your prescribed text invite you to reconsider your understanding of the concept set for it?",
+                    "question": "To what extent does the exploration of human experience in a text you have studied invite you to reconsider your understanding of the concept you have chosen for it?",
                     "totalMarks": 20,
                     "verb": "ASSESS",
                     "linkedOutcomes": [
                       "EST-12-01"
                     ],
                     "markerNotes": [
-                      "Each part set one concept for one text, so the response must work with the concept set for the text the student studied. An answer that drifts to another concept, or treats the concept as a general theme, has not answered its part.",
+                      "Each part set one concept for one text. A student on a listed text works with the concept set for it; a student on any other text chooses one of the listed concepts and should make clear which. Either way the response stays with that one concept: an answer that drifts to another concept, or treats the concept as a general theme, has not answered the question.",
                       "The question asks to what extent the text invites a reconsideration. The strongest answers show a common or earlier understanding of the concept, then how the text complicates, extends or qualifies it, and say where the reconsideration stops.",
                       "The reconsideration comes from the exploration of human experience. Strong responses ground the concept in particular characters, voices or moments, and show how the composer’s choices of form and language shape the reader’s or audience’s response.",
                       "A sustained judgement on the extent, tested against more than one part of the text, separates the top range from responses that agree with the question and then illustrate it."
@@ -4887,7 +4887,7 @@
                     "commonStudentErrors": [
                       "Defining the concept in general terms and then retelling the text, without showing how the text changes that understanding.",
                       "Agreeing that the text invites a reconsideration without judging how far, so the “to what extent” is never answered.",
-                      "Writing about the concept set for another text, or about human experience in general, instead of the concept set for the student’s own text.",
+                      "Moving between concepts, or writing about human experience in general, instead of staying with the one concept the response is built on.",
                       "Relying on one scene or character, so the response cannot show how the whole text shapes the reconsideration."
                     ],
                     "keywords": [
@@ -5278,7 +5278,7 @@
                         "prescribedText": "Waste Land"
                       }
                     ],
-                    "scenario": "The paper set this question once for each prescribed text, each with its own concept. The concept for each text:\n- All the Light We Cannot See: courage\n- Vertigo: resilience\n- Nineteen Eighty-Four: loneliness\n- Past the Shallows: loss\n- Rosemary Dobson: ageing\n- Kenneth Slessor: struggle\n- Rainbow’s End: acceptance\n- The Crucible: love\n- The Merchant of Venice: deception\n- The Boy Behind the Curtain: independence\n- I am Malala: strength\n- Billy Elliot: commitment\n- Go Back to Where You Came From: fear\n- Waste Land: power\n\nYour answer will be assessed on how well you: demonstrate understanding of human experiences in texts; analyse, explain and assess the ways human experiences are represented in texts; organise, develop and express ideas using language appropriate to audience, purpose and context.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own concept, listed below. If you studied a listed text, use its concept; for any other text, choose the concept that fits it best.\n- All the Light We Cannot See: courage\n- Vertigo: resilience\n- Nineteen Eighty-Four: loneliness\n- Past the Shallows: loss\n- Rosemary Dobson: ageing\n- Kenneth Slessor: struggle\n- Rainbow’s End: acceptance\n- The Crucible: love\n- The Merchant of Venice: deception\n- The Boy Behind the Curtain: independence\n- I am Malala: strength\n- Billy Elliot: commitment\n- Go Back to Where You Came From: fear\n- Waste Land: power\n\nYour answer will be assessed on how well you: demonstrate understanding of human experiences in texts; analyse, explain and assess the ways human experiences are represented in texts; organise, develop and express ideas using language appropriate to audience, purpose and context.",
                     "isPastHSC": true,
                     "hscYear": 2019,
                     "hscQuestionNumber": "6(a)–(n)",
@@ -6021,7 +6021,7 @@
                   },
                   {
                     "id": "prompt-en-172",
-                    "question": "To what extent do you agree that the form of your prescribed text relies primarily on the feature set for that form to create cultural tension? In your response, make detailed reference to your prescribed text.",
+                    "question": "To what extent do you agree that the form of a text you have studied relies primarily on the feature set for that form to create cultural tension? In your response, make detailed reference to the text.",
                     "totalMarks": 20,
                     "verb": "ASSESS",
                     "linkedOutcomes": [
@@ -6213,7 +6213,7 @@
                         "prescribedText": "Reindeer in my Saami Heart"
                       }
                     ],
-                    "scenario": "The paper set one question for each form of text, such as ‘Prose fiction relies primarily on setting to create cultural tension.’ The feature for each form:\n- Prose fiction: setting\n- Poetry: symbolism\n- Drama: characterisation\n- Nonfiction: storytelling\n- Film: dialogue\n- Media: images\n\nYour answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set one question for each form of text, such as ‘Prose fiction relies primarily on setting to create cultural tension.’ Use the feature set for the form of the text you studied. The feature for each form:\n- Prose fiction: setting\n- Poetry: symbolism\n- Drama: characterisation\n- Nonfiction: storytelling\n- Film: dialogue\n- Media: images\n\nYour answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2019,
                     "hscQuestionNumber": "1–6",
@@ -7410,7 +7410,7 @@
                   },
                   {
                     "id": "prompt-en-140",
-                    "question": "How does your study of your prescribed text inform your understanding of the concept set for it and its connection to culture? In your response, make close reference to your prescribed text.",
+                    "question": "How does your study of a text inform your understanding of the concept you have chosen for it and its connection to culture? In your response, make close reference to the text you have studied.",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
@@ -7418,13 +7418,13 @@
                       "EST-12-03"
                     ],
                     "markerNotes": [
-                      "The question asks how the student’s study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about the concept set for their text (place, family or change) and its connection to culture.",
+                      "The question asks how the student’s study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about their concept (place, family or change: the one set for their text, or for a text not listed, the one they chose) and its connection to culture.",
                       "The concept must stay at the centre of the response. Answers that drift into a general discussion of identity or culture, without returning to the concept, sit in the middle rows.",
                       "Module A asks how language shapes meaning about individuals and cultural groups. The best responses show, through close reference to particular moments, how the text’s language and form represent the concept and its connection to culture.",
                       "A personal understanding is asked for, so a thesis the student owns, developed across the response, reaches the upper rows more surely than a list of techniques."
                     ],
                     "commonStudentErrors": [
-                      "Writing about identity or culture in general without returning to the concept set for the text.",
+                      "Writing about identity or culture in general without returning to the concept.",
                       "Retelling the text without saying how it informs an understanding of the concept.",
                       "Listing techniques without saying how each shapes meaning about the concept and culture.",
                       "Treating the connection to culture as a closing sentence rather than the line of the argument."
@@ -7737,7 +7737,7 @@
                         "prescribedText": "Reindeer in my Saami Heart"
                       }
                     ],
-                    "scenario": "The paper set this question once for each prescribed text, each with its own concept. The concept for each text:\n- Henry Lawson: place\n- Small Island: place\n- Contemporary Asian Australian Poets: family\n- Inside my Mother: place\n- Summer of the Seventeenth Doll: change\n- Pygmalion: change\n- Shafana and Aunt Sarrinah: change\n- Unpolished Gem: family\n- One Night the Moon: change\n- The Castle: place\n- Reindeer in my Saami Heart: change\n\nYour answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own concept, listed below. If you studied a listed text, use its concept; for any other text, choose the concept that fits it best.\n- Henry Lawson: place\n- Small Island: place\n- Contemporary Asian Australian Poets: family\n- Inside my Mother: place\n- Summer of the Seventeenth Doll: change\n- Pygmalion: change\n- Shafana and Aunt Sarrinah: change\n- Unpolished Gem: family\n- One Night the Moon: change\n- The Castle: place\n- Reindeer in my Saami Heart: change\n\nYour answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2024,
                     "hscQuestionNumber": "1(a)–(k)",
@@ -9381,7 +9381,7 @@
                   },
                   {
                     "id": "prompt-en-195",
-                    "question": "How does the composer of your prescribed text shape character and setting, or portray people and places, to create a personal and intellectual connection with the reader or audience? In your response, make detailed reference to your prescribed text.",
+                    "question": "How does the composer of a text you have studied shape character and setting, or portray people and places, to create a personal and intellectual connection with the reader or audience? In your response, make detailed reference to the text.",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
@@ -9963,7 +9963,7 @@
                   },
                   {
                     "id": "prompt-en-183",
-                    "question": "In what ways does your prescribed text invite questions about the pair of ideas set for it?",
+                    "question": "In what ways does a text you have studied invite questions about the pair of ideas you have chosen for it?",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
@@ -9971,7 +9971,7 @@
                       "EST-12-02"
                     ],
                     "markerNotes": [
-                      "Each part set one pair of ideas for one text. The response must deal with both ideas in the pair set for the student’s text and show the questions the text raises about them.",
+                      "Each part set one pair of ideas for one text. The response must deal with both ideas in one pair (the pair set for the student’s text, or for a text not listed, the pair they chose) and show the questions the text raises about them.",
                       "“Invite questions” asks how the text opens the ideas up, so the strongest answers show what the text leaves unresolved, not only what it shows.",
                       "The pair is often a tension. Strong responses explore how the two ideas bear on each other, rather than treating each in its own half of the response.",
                       "Module B asks how a text’s distinctive qualities shape meaning. Top answers show, through well-chosen references, how the composer’s choices of form and language raise the questions."
@@ -10236,7 +10236,7 @@
                         "prescribedText": "Frank Hurley: The Man Who Made History"
                       }
                     ],
-                    "scenario": "The paper set this question once for each prescribed text, each with its own pair of ideas. The ideas for each text:\n- Feed: resistance and conformity\n- The Curious Incident of the Dog in the Night-time: acceptance and prejudice\n- Robert Gray: appreciation and indifference\n- Oodgeroo Noonuccal: loss and discovery\n- Namatjira: creativity and conformity\n- A Midsummer Night’s Dream: conflict and reconciliation\n- Stasiland: resentment and forgiveness\n- The Truman Show: resistance and acceptance\n- Frank Hurley: The Man Who Made History: perception and truth\n\nYour answer will be assessed on how well you: demonstrate understanding of a text’s distinctive qualities and how these shape meaning; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own pair of ideas, listed below. If you studied a listed text, use its pair; for any other text, choose the pair that fits it best.\n- Feed: resistance and conformity\n- The Curious Incident of the Dog in the Night-time: acceptance and prejudice\n- Robert Gray: appreciation and indifference\n- Oodgeroo Noonuccal: loss and discovery\n- Namatjira: creativity and conformity\n- A Midsummer Night’s Dream: conflict and reconciliation\n- Stasiland: resentment and forgiveness\n- The Truman Show: resistance and acceptance\n- Frank Hurley: The Man Who Made History: perception and truth\n\nYour answer will be assessed on how well you: demonstrate understanding of a text’s distinctive qualities and how these shape meaning; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2020,
                     "hscQuestionNumber": "2–7",

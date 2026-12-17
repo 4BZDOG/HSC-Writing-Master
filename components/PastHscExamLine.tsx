@@ -22,7 +22,12 @@ const minutesPhrase = (minutes: number): string =>
  */
 const PastHscExamLine: React.FC<{
   prompt: Pick<Prompt, 'isPastHSC' | 'hscSection' | 'hscText' | 'hscQuestionNumber' | 'totalMarks'>;
-}> = ({ prompt }) => {
+  /**
+   * For an extract question a student can answer on a text they studied (see
+   * utils/ownTextAnswer): whether they have chosen to, and the switch.
+   */
+  ownText?: { on: boolean; onChange: (on: boolean) => void };
+}> = ({ prompt, ownText: ownTextChoice }) => {
   if (!prompt.isPastHSC) return null;
   const ownText = isAnsweredOnOwnText(prompt);
   const { heading, minutes, fromPaper } = pastHscTiming(prompt);
@@ -60,13 +65,34 @@ const PastHscExamLine: React.FC<{
       )}
       {prompt.hscText && (
         <p className="pl-5">
-          <span className="font-semibold">Prescribed text:</span> {prompt.hscText}
+          <span className="font-semibold">
+            {ownTextChoice?.on ? 'On the paper, set on:' : 'Prescribed text:'}
+          </span>{' '}
+          {prompt.hscText}
         </p>
+      )}
+      {ownTextChoice && (
+        <div className="pl-5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+          <span>
+            {ownTextChoice.on
+              ? 'You are answering on a text you studied. Choose your own passage and quote it; the paper’s extract is folded away below.'
+              : 'Studied a different text? You can answer this question on it, using a passage you choose.'}
+          </span>
+          <button
+            type="button"
+            data-testid="own-text-toggle"
+            aria-pressed={ownTextChoice.on}
+            onClick={() => ownTextChoice.onChange(!ownTextChoice.on)}
+            className="inline-flex items-center px-2.5 py-1 rounded-lg font-semibold text-[rgb(var(--color-text-secondary))] border border-[rgb(var(--color-border-secondary))]/50 light:border-slate-500 hover:bg-white/10 light:hover:bg-slate-100 transition-colors"
+          >
+            {ownTextChoice.on ? 'Use the paper’s extract' : 'Use my own text'}
+          </button>
+        </div>
       )}
       {ownText && (
         <p className="pl-5">
-          On the paper this question is set once for each prescribed text. Answer it on the text you
-          studied.
+          On the paper this question is set once for each prescribed text. Answer it on any text you
+          have studied.
         </p>
       )}
     </div>
