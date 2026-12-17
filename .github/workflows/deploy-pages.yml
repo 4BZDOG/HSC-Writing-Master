@@ -60,6 +60,11 @@ jobs:
           # With a proxy origin configured this build is NOT static, so the
           # client should call it.
           VITE_STATIC_HOSTING: ${{ vars.API_BASE_URL == '' && 'true' || 'false' }}
+          # Course unlocks on, as a test site: unlocks are bought with a test checkout
+          # and kept in the browser, never charged (services/courseUnlockDemo.ts).
+          # Both are ignored once a Supabase project is configured.
+          VITE_COURSE_UNLOCKS_ENABLED: 'true'
+          VITE_COURSE_UNLOCKS_DEMO: 'true'
         run: npm run build
 
       # The bug this catches only ever appeared on the Pages build, so check the

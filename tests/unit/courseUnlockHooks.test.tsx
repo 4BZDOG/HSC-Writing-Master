@@ -172,6 +172,20 @@ describe('useCourseUnlockSession: the #/course-unlocked return', () => {
     expect(showToast).not.toHaveBeenCalledWith(expect.stringContaining('is unlocked'), 'success');
   });
 
+  it('treats the server mock return as a test, not a payment, and does not poll', async () => {
+    enable();
+    window.history.replaceState({}, '', '/#/course-unlock-test?course=course-chem');
+    renderHook(() => useCourseUnlockSession({ user: student(), courses, showToast }));
+    await flush();
+
+    expect(showToast).toHaveBeenCalledTimes(1);
+    expect(showToast).toHaveBeenCalledWith(expect.stringContaining('Test checkout only'), 'info');
+    expect(showToast).not.toHaveBeenCalledWith(expect.stringContaining('Payment received'), 'info');
+    // One load for the sign-in, and no polls after the return.
+    expect(rpcMock).toHaveBeenCalledTimes(1);
+    expect(window.location.hash).toBe('');
+  });
+
   it('falls back to a plain name when the course is not in the list yet', async () => {
     enable();
     rpcMock.mockResolvedValue({ data: ['course-new'], error: null });

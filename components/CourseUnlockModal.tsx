@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
-import { Lock, X } from 'lucide-react';
+import { CreditCard, FlaskConical, Lock, X } from 'lucide-react';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useScrollLock } from '../hooks/useScrollLock';
@@ -13,6 +13,19 @@ import {
   startCourseUnlockCheckout,
 } from '../services/courseAccess';
 import { gstNoteFor } from '../services/livePrices';
+import {
+  courseUnlocksDemoMode,
+  getDemoState,
+  recordDemoPurchase,
+} from '../services/courseUnlockDemo';
+
+/** How long an unlock lasts, as the test site's settings say. */
+export const demoUnlockLengthText = (days: number | null): string =>
+  days === null
+    ? 'It never expires.'
+    : days === 365
+      ? 'It lasts a year.'
+      : `It lasts ${days} day${days === 1 ? '' : 's'}.`;
 
 /** Said in place of a price when the server has not sent one. */
 export const COURSE_UNLOCK_PRICE_FALLBACK = 'a small one-off fee';
@@ -29,6 +42,8 @@ interface CourseUnlockModalProps {
    * dialog closes and the marking that asked for it carries on.
    */
   onIncluded?: () => void;
+  /** Opens the course unlocks test panel. Offered on the test site only. */
+  onOpenTestPanel?: () => void;
 }
 
 /**
@@ -47,11 +62,19 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
   user,
   showToast,
   onIncluded,
+  onOpenTestPanel,
 }) => {
   const [busy, setBusy] = useState(false);
+  /** The test site's stand-in for Stripe Checkout (courseUnlockDemo.ts). */
+  const [testCheckout, setTestCheckout] = useState(false);
+  const demo = courseUnlocksDemoMode();
   const price = useCourseUnlockPrice();
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
-  useEscapeKey(isOpen, onClose);
+  const close = () => {
+    setTestCheckout(false);
+    onClose();
+  };
+  useEscapeKey(isOpen, close);
   useScrollLock(isOpen);
 
   if (!isOpen || !courseId) return null;
@@ -63,7 +86,12 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
   const handleUnlock = async () => {
     if (busy) return;
     setBusy(true);
-    const result = await startCourseUnlockCheckout(courseId);
+    const result = await startCourseUnlockCheckout(courseId, user);
+    if (result.code === COURSE_UNLOCK_CODE.testCheckout) {
+      setBusy(false);
+      setTestCheckout(true);
+      return;
+    }
     if (result.url) {
       // Leaving for Stripe: the button stays busy until the page goes.
       window.location.href = result.url;
@@ -73,23 +101,39 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
     switch (result.code) {
       case COURSE_UNLOCK_CODE.courseIncluded:
         // Already open on the viewer's plan: nothing to buy, so carry on.
-        onClose();
+        close();
         onIncluded?.();
         return;
       case COURSE_UNLOCK_CODE.alreadyUnlocked:
         // Held already, so the picker is stale. Refresh it and say so.
         void loadOwnedCourseUnlocks();
         showToast(`You already have ${courseName} unlocked.`, 'info');
-        onClose();
+        close();
         return;
       case COURSE_UNLOCK_CODE.unlocksDisabled:
         showToast('Course unlocks are not available right now.', 'info');
-        onClose();
+        close();
         return;
       default:
         showToast(result.error ?? 'Could not start checkout. Please try again.', 'error');
     }
   };
+
+  // What Stripe would do on a paid checkout: the webhook records the unlock, and the
+  // browser comes back to #/course-unlocked, which re-reads the unlocks and says so.
+  const completeTestPurchase = () => {
+    if (!user?.username) return;
+    recordDemoPurchase(user.username, courseId);
+    close();
+    window.location.hash = `#/course-unlocked?course=${encodeURIComponent(courseId)}`;
+  };
+
+  const cancelTestPurchase = () => {
+    close();
+    showToast('Checkout cancelled. Nothing was charged.', 'info');
+  };
+
+  const lengthText = demo ? demoUnlockLengthText(getDemoState().settings.durationDays) : null;
 
   return createPortal(
     <div
@@ -97,7 +141,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
       tabIndex={-1}
       className="fixed inset-0 z-upgrade bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 animate-fade-in"
       onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
+        if (e.target === e.currentTarget) close();
       }}
       role="dialog"
       aria-modal="true"
@@ -107,7 +151,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
         <div className="relative px-6 py-6 bg-amber-400 text-slate-900 overflow-hidden shrink-0">
           <button
             type="button"
-            onClick={onClose}
+            onClick={close}
             aria-label="Close"
             className="absolute top-3 right-3 w-11 h-11 flex items-center justify-center rounded-xl bg-black/10 hover:bg-black/20 text-slate-900 transition-colors z-20"
           >
@@ -118,7 +162,9 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
               <Lock className="w-7 h-7" aria-hidden="true" />
             </div>
             <div className="min-w-0 pr-10">
-              <span className="t-label text-slate-900/80 block">One-off unlock</span>
+              <span className="t-label text-slate-900/80 block">
+                {testCheckout ? 'Test checkout' : 'One-off unlock'}
+              </span>
               <h2
                 id="course-unlock-title"
                 className="text-xl font-black tracking-tight leading-tight"
@@ -129,47 +175,106 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
           </div>
         </div>
 
-        <div className="p-6 overflow-y-auto custom-scrollbar">
-          <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed">
-            Marking and feedback for every question in {courseName}.
-          </p>
-          {isGuest ? (
-            <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed mt-3">
-              Create a free account first. An unlock is attached to an account.
+        {testCheckout ? (
+          <div
+            className="p-6 overflow-y-auto custom-scrollbar"
+            data-testid="course-unlock-test-checkout"
+          >
+            <p className="flex items-start gap-2 text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed">
+              <FlaskConical className="w-4 h-4 mt-0.5 shrink-0 text-amber-500" aria-hidden="true" />
+              <span>
+                This is the test site, so no card is asked for and nothing is charged. The unlock is
+                saved in this browser only.
+              </span>
             </p>
-          ) : (
-            <>
-              <p className="text-sm text-[rgb(var(--color-text-primary))] leading-relaxed mt-3">
-                {price
-                  ? `One-off payment of ${price.display}${gst ? ` ${gst}` : ''}.`
-                  : 'A small one-off fee, paid once.'}
+            <div className="mt-4 rounded-xl border border-[rgb(var(--color-border-secondary))] p-4">
+              <div className="flex items-center justify-between gap-3 text-sm">
+                <span className="text-[rgb(var(--color-text-primary))]">
+                  Course unlock: {courseName}
+                </span>
+                <span className="font-bold text-[rgb(var(--color-text-primary))] whitespace-nowrap">
+                  {priceText}
+                </span>
+              </div>
+              <p className="text-xs text-[rgb(var(--color-text-muted))] mt-2">
+                One-off payment{gst ? `, ${gst}` : ''}. {lengthText}
               </p>
-              <p className="text-xs text-[rgb(var(--color-text-muted))] leading-relaxed mt-3">
-                Your plan still sets your daily limits on marking.
-              </p>
-            </>
-          )}
-
-          <div className="flex flex-col-reverse sm:flex-row gap-3 mt-6">
-            <button
-              type="button"
-              onClick={onClose}
-              className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-white/5 transition-colors"
-            >
-              Not now
-            </button>
-            {!isGuest && (
+            </div>
+            <div className="flex flex-col-reverse sm:flex-row gap-3 mt-6">
               <button
                 type="button"
-                onClick={handleUnlock}
-                disabled={busy}
-                className="t-label min-h-11 flex-1 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 hover:scale-105 active:scale-[0.98] transition-transform shadow-lg disabled:opacity-60 disabled:hover:scale-100"
+                onClick={cancelTestPurchase}
+                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-white/5 transition-colors"
               >
-                {busy ? 'Opening checkout…' : `Unlock for ${priceText}`}
+                Cancel checkout
+              </button>
+              <button
+                type="button"
+                onClick={completeTestPurchase}
+                className="t-label min-h-11 flex-1 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 transition-colors shadow-lg"
+              >
+                <CreditCard className="w-4 h-4" aria-hidden="true" />
+                Complete test purchase
+              </button>
+            </div>
+          </div>
+        ) : (
+          <div className="p-6 overflow-y-auto custom-scrollbar">
+            <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed">
+              Marking and feedback for every question in {courseName}.
+            </p>
+            {isGuest ? (
+              <p className="text-sm text-[rgb(var(--color-text-secondary))] leading-relaxed mt-3">
+                Create a free account first. An unlock is attached to an account.
+              </p>
+            ) : (
+              <>
+                <p className="text-sm text-[rgb(var(--color-text-primary))] leading-relaxed mt-3">
+                  {price
+                    ? `One-off payment of ${price.display}${gst ? ` ${gst}` : ''}.`
+                    : 'A small one-off fee, paid once.'}
+                </p>
+                <p className="text-xs text-[rgb(var(--color-text-muted))] leading-relaxed mt-3">
+                  Your plan still sets your daily limits on marking.
+                  {lengthText ? ` ${lengthText}` : ''}
+                </p>
+              </>
+            )}
+
+            <div className="flex flex-col-reverse sm:flex-row gap-3 mt-6">
+              <button
+                type="button"
+                onClick={close}
+                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-white/5 transition-colors"
+              >
+                Not now
+              </button>
+              {!isGuest && (
+                <button
+                  type="button"
+                  onClick={handleUnlock}
+                  disabled={busy}
+                  className="t-label min-h-11 flex-1 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 hover:scale-105 active:scale-[0.98] transition-transform shadow-lg disabled:opacity-60 disabled:hover:scale-100"
+                >
+                  {busy ? 'Opening checkout…' : `Unlock for ${priceText}`}
+                </button>
+              )}
+            </div>
+            {demo && onOpenTestPanel && (
+              <button
+                type="button"
+                onClick={() => {
+                  close();
+                  onOpenTestPanel();
+                }}
+                className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[rgb(var(--color-text-secondary))] underline underline-offset-2 hover:text-[rgb(var(--color-text-primary))]"
+              >
+                <FlaskConical className="w-3.5 h-3.5" aria-hidden="true" />
+                Test site: open the course unlocks panel
               </button>
             )}
           </div>
-        </div>
+        )}
       </div>
     </div>,
     document.body

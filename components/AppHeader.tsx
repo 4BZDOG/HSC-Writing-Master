@@ -1,5 +1,5 @@
 import React from 'react';
-import { AlertTriangle, LifeBuoy, Sun, Moon } from 'lucide-react';
+import { AlertTriangle, FlaskConical, LifeBuoy, Sun, Moon } from 'lucide-react';
 import BandLadderMark from './BandLadderMark';
 import { authService } from '../services/authService';
 import MeshOverlay from './MeshOverlay';
@@ -19,6 +19,7 @@ import {
 import { StorageStatus } from '../utils/storageUtils';
 import { ModalName } from '../hooks/useModalManager';
 import { User } from '../types';
+import { courseUnlocksTestSite } from '../services/courseAccess';
 
 interface AppHeaderProps {
   user: User;
@@ -142,6 +143,19 @@ const AppHeader: React.FC<AppHeaderProps> = ({
             onOpenUsageDashboard={onOpenUsageDashboard}
             onOpenRuntimeKeys={onOpenRuntimeKeys}
           />
+          {/* The test site's course unlocks panel, for every account, so the whole flow
+              can be tried from a student's seat as well as an admin's. */}
+          {courseUnlocksTestSite() && (
+            <button
+              onClick={() => openModal('courseUnlocksPanel')}
+              title="Test site: course unlocks"
+              aria-label="Test site: course unlocks"
+              className={HEADER_ACTION}
+              data-testid="course-unlocks-test-button"
+            >
+              <FlaskConical className="w-5 h-5" />
+            </button>
+          )}
           <button
             onClick={() => openModal('quickStart')}
             title="Quick start guide, plans and the fine print"

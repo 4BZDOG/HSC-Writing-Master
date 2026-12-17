@@ -18,6 +18,12 @@ import type { User } from '../types';
 import { getUserPlan, postBillingJson, checkoutReturnUrl, type Plan } from './entitlements';
 import { PLAN_ORDER } from './planPolicy';
 import { getSupabase } from './supabaseClient';
+import {
+  activeDemoUnlocks,
+  courseUnlocksDemoMode,
+  getDemoState,
+  subscribeDemoState,
+} from './courseUnlockDemo';
 
 /** Plans that include every course when the deployment does not say otherwise. */
 export const DEFAULT_COURSE_UNLOCK_INCLUDED_PLANS: readonly Plan[] = ['school'];
@@ -27,6 +33,8 @@ export const COURSE_UNLOCK_CODE = {
   unlocksDisabled: 'course_unlocks_disabled',
   courseIncluded: 'course_included',
   alreadyUnlocked: 'course_already_unlocked',
+  /** Not the server's: the test site's checkout, which charges nothing (courseUnlockDemo.ts). */
+  testCheckout: 'test_checkout',
 } as const;
 
 /** The evaluation refusal the server sends for a locked course (402). */
@@ -42,6 +50,7 @@ export type CourseAccessReason =
   | 'staff'
   | 'included-plan'
   | 'free-course'
+  | 'catalogue-free'
   | 'owned'
   | 'locked';
 
@@ -69,7 +78,17 @@ export const parseCsvList = (raw: string | undefined): string[] =>
  * variable leaves the app as it was.
  */
 export const courseUnlocksEnabled = (): boolean =>
-  rawEnv().VITE_COURSE_UNLOCKS_ENABLED?.trim().toLowerCase() === 'true';
+  rawEnv().VITE_COURSE_UNLOCKS_ENABLED?.trim().toLowerCase() === 'true' &&
+  // On the test site the switch can be turned off per device, to test other things.
+  (!courseUnlocksDemoMode() || getDemoState().settings.enabled);
+
+/**
+ * The test site: unlocks switched on by the build, with this browser's store
+ * standing in for the server (courseUnlockDemo.ts). True even while the panel's
+ * own switch has them off, so the switch can be turned back on.
+ */
+export const courseUnlocksTestSite = (): boolean =>
+  rawEnv().VITE_COURSE_UNLOCKS_ENABLED?.trim().toLowerCase() === 'true' && courseUnlocksDemoMode();
 
 /**
  * The plans that include every course. Unset takes the default (`school`); an
@@ -77,6 +96,7 @@ export const courseUnlocksEnabled = (): boolean =>
  * dropped with a warning, the same way planPolicy.ts treats a typo.
  */
 export const courseUnlockIncludedPlans = (): Plan[] => {
+  if (courseUnlocksDemoMode()) return [...getDemoState().settings.includedPlans];
   const raw = rawEnv().VITE_COURSE_UNLOCK_INCLUDED_PLANS;
   if (raw === undefined) return [...DEFAULT_COURSE_UNLOCK_INCLUDED_PLANS];
   const plans: Plan[] = [];
@@ -89,14 +109,30 @@ export const courseUnlockIncludedPlans = (): Plan[] => {
 
 /** Courses that never need an unlock, by id. */
 export const courseUnlockFreeCourses = (): string[] =>
-  parseCsvList(rawEnv().VITE_COURSE_UNLOCK_FREE_COURSES);
+  courseUnlocksDemoMode()
+    ? [...getDemoState().settings.freeCourses]
+    : parseCsvList(rawEnv().VITE_COURSE_UNLOCK_FREE_COURSES);
 
 /**
- * Which rule decides this course for this viewer. Pure: the owned set is passed
- * in, so the caller decides where it came from.
+ * The plan the course check uses. On the test site a demo account can be given another
+ * plan for this check alone (courseUnlockDemo.ts), so every rule can be tried.
+ */
+const coursePlanOf = (user: User | null | undefined): Plan => {
+  if (courseUnlocksDemoMode() && user) {
+    const override = getDemoState().settings.planOverrides[user.username];
+    if (override) return override;
+  }
+  return getUserPlan(user ?? null);
+};
+
+/**
+ * Which rule decides this course for this viewer. The owned set is passed in, so
+ * the caller decides where it came from; the catalogue's free courses are the
+ * loaded cache (loadCourseCatalogue).
  *
  * Order matters and is the spec's order: switched off, staff, an included plan,
- * a free course, a held unlock, otherwise locked.
+ * a free course (the deployment list, then the catalogue), a held unlock,
+ * otherwise locked. The server's copy is api/_lib/courseAccess.ts.
  */
 export const courseAccessReason = (
   courseId: string,
@@ -105,8 +141,9 @@ export const courseAccessReason = (
 ): CourseAccessReason => {
   if (!courseUnlocksEnabled()) return 'disabled';
   if (user && canCurateContent(user.role)) return 'staff';
-  if (courseUnlockIncludedPlans().includes(getUserPlan(user ?? null))) return 'included-plan';
+  if (courseUnlockIncludedPlans().includes(coursePlanOf(user))) return 'included-plan';
   if (courseUnlockFreeCourses().includes(courseId)) return 'free-course';
+  if (getCatalogueFreeCourses().has(courseId)) return 'catalogue-free';
   if (owned.has(courseId)) return 'owned';
   return 'locked';
 };
@@ -125,7 +162,12 @@ export const isCourseLocked = (
  */
 export const isCourseIncluded = (courseId: string, user: User | null | undefined): boolean => {
   const reason = courseAccessReason(courseId, user, new Set());
-  return reason === 'staff' || reason === 'included-plan' || reason === 'free-course';
+  return (
+    reason === 'staff' ||
+    reason === 'included-plan' ||
+    reason === 'free-course' ||
+    reason === 'catalogue-free'
+  );
 };
 
 // ---------------------------------------------------------------------------
@@ -134,7 +176,14 @@ export const isCourseIncluded = (courseId: string, user: User | null | undefined
 
 const NONE: ReadonlySet<string> = new Set();
 let owned: ReadonlySet<string> = NONE;
+/** course_catalogue rows with unlock_required = false: free for everyone. */
+let catalogueFree: ReadonlySet<string> = NONE;
+/** Bumped on every change to either set, so a screen can re-render on either. */
+let version = 0;
 const listeners = new Set<() => void>();
+/** The demo account whose unlocks are shown, on the test site. */
+let demoViewer: string | null = null;
+let demoSubscribed = false;
 let inFlight: Promise<ReadonlySet<string>> | null = null;
 /**
  * Bumped by every clear. A request that started before a clear (a sign-out, or
@@ -142,9 +191,35 @@ let inFlight: Promise<ReadonlySet<string>> | null = null;
  */
 let generation = 0;
 
+const notify = (): void => {
+  version += 1;
+  listeners.forEach((listener) => listener());
+};
+
 const publish = (next: ReadonlySet<string>): void => {
   owned = next;
-  listeners.forEach((listener) => listener());
+  notify();
+};
+
+/** The courses the catalogue makes free for everyone. Empty until loaded. */
+export const getCatalogueFreeCourses = (): ReadonlySet<string> => catalogueFree;
+
+/** Changes whenever the owned set or the catalogue changes. For useSyncExternalStore. */
+export const getCourseUnlockVersion = (): number => version;
+
+/** Reads the test site's store again: the viewer's unlocks and the catalogue. */
+const refreshFromDemo = (): void => {
+  const nextOwned = activeDemoUnlocks(demoViewer);
+  const nextFree = new Set(getDemoState().catalogueFree);
+  owned = nextOwned;
+  catalogueFree = nextFree;
+  notify();
+};
+
+const watchDemo = (): void => {
+  if (demoSubscribed) return;
+  demoSubscribed = true;
+  subscribeDemoState(refreshFromDemo);
 };
 
 /** The course ids the signed-in viewer holds an unlock for. Empty when none is loaded. */
@@ -167,8 +242,15 @@ export const subscribeOwnedCourseUnlocks = (listener: () => void): (() => void) 
  * already cached, so a network blip does not turn paid courses back to locked.
  * It never rejects.
  */
-export const loadOwnedCourseUnlocks = (): Promise<ReadonlySet<string>> => {
+export const loadOwnedCourseUnlocks = (username?: string | null): Promise<ReadonlySet<string>> => {
   if (!courseUnlocksEnabled()) return Promise.resolve(NONE);
+  if (courseUnlocksDemoMode()) {
+    // The test site: this browser's store stands in for my_course_unlocks().
+    if (username !== undefined) demoViewer = username;
+    watchDemo();
+    refreshFromDemo();
+    return Promise.resolve(owned);
+  }
   if (inFlight) return inFlight;
 
   const startedAt = generation;
@@ -193,10 +275,46 @@ export const loadOwnedCourseUnlocks = (): Promise<ReadonlySet<string>> => {
   return request;
 };
 
+/**
+ * Reads which courses the catalogue makes free (unlock_required = false), so the
+ * picker does not show a lock on a course the server would mark. Without Supabase,
+ * or with unlocks off, there is nothing to read. A failed read keeps what is cached:
+ * the server still decides, and a course shown locked by mistake opens on Unlock
+ * (409 course_included). Never rejects.
+ */
+export const loadCourseCatalogue = async (): Promise<ReadonlySet<string>> => {
+  if (!courseUnlocksEnabled()) return NONE;
+  if (courseUnlocksDemoMode()) {
+    watchDemo();
+    refreshFromDemo();
+    return catalogueFree;
+  }
+  try {
+    const client = await getSupabase();
+    if (!client) return catalogueFree;
+    const { data, error } = await client
+      .from('course_catalogue')
+      .select('course_id')
+      .eq('unlock_required', false);
+    if (error || !Array.isArray(data)) return catalogueFree;
+    const ids = new Set(
+      (data as { course_id?: unknown }[])
+        .map((row) => row.course_id)
+        .filter((id): id is string => typeof id === 'string')
+    );
+    catalogueFree = ids;
+    notify();
+    return ids;
+  } catch {
+    return catalogueFree;
+  }
+};
+
 /** Forgets the cached unlocks. Called on sign-out and when the account changes. */
 export const clearOwnedCourseUnlocks = (): void => {
   generation += 1;
   inFlight = null;
+  demoViewer = null;
   if (owned.size > 0) publish(NONE);
 };
 
@@ -220,8 +338,40 @@ export interface CourseUnlockCheckoutResult {
  * the `#/course-unlocked` route (see parseCourseUnlockReturn).
  */
 export const startCourseUnlockCheckout = async (
-  courseId: string
+  courseId: string,
+  user?: User | null
 ): Promise<CourseUnlockCheckoutResult> => {
+  if (courseUnlocksDemoMode()) {
+    // The test site has no server: answer as /api/course-unlock-checkout would, and
+    // hand over to the test checkout in the dialog instead of a Stripe URL. Reads the
+    // store itself, as the server reads the table, not this page's cache.
+    const reason = courseAccessReason(courseId, user, activeDemoUnlocks(user?.username));
+    if (reason === 'disabled') {
+      return {
+        url: null,
+        error: 'Course unlocks are not available on this site.',
+        code: COURSE_UNLOCK_CODE.unlocksDisabled,
+        status: 404,
+      };
+    }
+    if (reason === 'owned') {
+      return {
+        url: null,
+        error: 'You have already unlocked this course.',
+        code: COURSE_UNLOCK_CODE.alreadyUnlocked,
+        status: 409,
+      };
+    }
+    if (reason !== 'locked') {
+      return {
+        url: null,
+        error: 'This course is already included in your plan, so there is nothing to unlock.',
+        code: COURSE_UNLOCK_CODE.courseIncluded,
+        status: 409,
+      };
+    }
+    return { url: null, error: null, code: COURSE_UNLOCK_CODE.testCheckout, status: 200 };
+  }
   const { data, error, status, code } = await postBillingJson<{ url?: string }>(
     '/api/course-unlock-checkout',
     { courseId, returnUrl: checkoutReturnUrl() },
@@ -246,6 +396,11 @@ export const startCourseUnlockCheckout = async (
 export interface CourseUnlockReturn {
   /** The course the viewer bought, or null when the link did not name one. */
   courseId: string | null;
+  /**
+   * The server's mock return, sent when Stripe is not set up: no payment was taken
+   * and no unlock was recorded, so there is nothing to wait for.
+   */
+  test: boolean;
 }
 
 const COURSE_ID_PATTERN = /^[A-Za-z0-9_.-]{1,200}$/;
@@ -256,10 +411,13 @@ const COURSE_ID_PATTERN = /^[A-Za-z0-9_.-]{1,200}$/;
  * rather than echoed into a toast.
  */
 export const parseCourseUnlockReturn = (hash: string): CourseUnlockReturn | null => {
-  // `course-unlock-test` is the return when Stripe is not configured (the mock URL);
-  // it is handled exactly like the success route.
-  const match = /^#\/course-unlock(?:ed|-test)(?:\?(.*))?$/.exec(hash);
+  // `course-unlock-test` is the return when Stripe is not configured (the mock URL).
+  // Nothing was charged or recorded on it, so it is flagged and not waited on.
+  const match = /^#\/course-unlock(ed|-test)(?:\?(.*))?$/.exec(hash);
   if (!match) return null;
-  const raw = new URLSearchParams(match[1] ?? '').get('course');
-  return { courseId: raw && COURSE_ID_PATTERN.test(raw) ? raw : null };
+  const raw = new URLSearchParams(match[2] ?? '').get('course');
+  return {
+    courseId: raw && COURSE_ID_PATTERN.test(raw) ? raw : null,
+    test: match[1] === '-test',
+  };
 };

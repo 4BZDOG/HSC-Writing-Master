@@ -22,6 +22,7 @@ import {
   yearShortLabel,
 } from '../utils/syllabusYear';
 import { generateId } from '../utils/idUtils';
+import { courseUnlocksTestSite } from '../services/courseAccess';
 import type { TopicSyllabusImportPayload } from './TopicSyllabusImportModal';
 import type {
   AppModalProps,
@@ -75,6 +76,8 @@ const ProgressReportModal = lazy(() => import('./ProgressReportModal'));
 // The one-off unlock for a locked course (projectDocs/course-unlocks.md). Lazy: it is
 // opened only when a student marks a locked course, never on the first screen.
 const CourseUnlockModal = lazy(() => import('./CourseUnlockModal'));
+// Course unlocks for admins, and on the test site for anyone trying the flow.
+const CourseUnlocksPanel = lazy(() => import('./CourseUnlocksPanel'));
 
 interface AppModalsProps {
   activeModals: Set<string>;
@@ -710,6 +713,25 @@ const AppModals: React.FC<AppModalsProps> = ({
               user={user}
               showToast={showToast}
               onIncluded={onCourseIncluded}
+              onOpenTestPanel={() => {
+                closeModal('courseUnlock');
+                modalHandlers.openModal('courseUnlocksPanel');
+              }}
+            />
+          )}
+        </Suspense>
+      )}
+
+      {user && (isSystemAdmin(user.role) || courseUnlocksTestSite()) && (
+        <Suspense fallback={null}>
+          {mounted('courseUnlocksPanel') && (
+            <CourseUnlocksPanel
+              isOpen={isModalOpen('courseUnlocksPanel')}
+              onClose={() => closeModal('courseUnlocksPanel')}
+              user={user}
+              courses={courses}
+              showToast={showToast}
+              onRequestUnlock={modalHandlers.requestCourseUnlock}
             />
           )}
         </Suspense>

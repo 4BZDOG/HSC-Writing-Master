@@ -140,8 +140,11 @@ Checkout return now confirms the first purchase itself: `/api/sync-checkout` ask
      Without these you learn of a dispute only from Stripe's email. See
      "Disputes and refunds" below.)
 
-   These nine are exactly the events the handler acts on. Any other event type
-   is acknowledged and ignored, so there is no need to subscribe to more.
+   These nine are the events the handler needs today. It also handles
+   `checkout.session.async_payment_succeeded`, for a course unlock paid by a
+   delayed method; checkout is card-only, so add it only if that changes. Any
+   other event type is acknowledged and ignored, so there is no need to
+   subscribe to more.
    Which of them the plan itself depends on:
    - **Required for the plan to be right:** `checkout.session.completed` (links
      the customer to the profile) and `customer.subscription.created`,

@@ -126,7 +126,10 @@ describe('CourseUnlockModal: starting checkout', () => {
     });
     renderModal();
     fireEvent.click(screen.getByRole('button', { name: 'Unlock for A$20' }));
-    expect(startCheckoutMock).toHaveBeenCalledWith('course-chem');
+    expect(startCheckoutMock).toHaveBeenCalledWith(
+      'course-chem',
+      expect.objectContaining({ username: 'student-1' })
+    );
     await waitFor(() =>
       expect(screen.getByRole('button', { name: 'Opening checkout…' })).toBeTruthy()
     );

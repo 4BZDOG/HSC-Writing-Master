@@ -5,8 +5,10 @@ import {
   clearOwnedCourseUnlocks,
   courseAccessReason,
   courseUnlocksEnabled,
+  getCourseUnlockVersion,
   getOwnedCourseUnlocks,
   isCourseLocked,
+  loadCourseCatalogue,
   loadOwnedCourseUnlocks,
   parseCourseUnlockReturn,
   subscribeOwnedCourseUnlocks,
@@ -23,6 +25,10 @@ import type { Course } from '../types';
 export const useOwnedCourseUnlocks = (): ReadonlySet<string> =>
   useSyncExternalStore(subscribeOwnedCourseUnlocks, getOwnedCourseUnlocks, getOwnedCourseUnlocks);
 
+/** Changes when the owned set or the catalogue's free courses change. */
+export const useCourseUnlockVersion = (): number =>
+  useSyncExternalStore(subscribeOwnedCourseUnlocks, getCourseUnlockVersion, getCourseUnlockVersion);
+
 /**
  * What a picker needs: whether unlocks are on, and whether a given course is
  * locked for this viewer. With unlocks off `isLocked` is always false, and the
@@ -30,6 +36,9 @@ export const useOwnedCourseUnlocks = (): ReadonlySet<string> =>
  */
 export const useCourseUnlockGate = (user: User | null | undefined) => {
   const owned = useOwnedCourseUnlocks();
+  // The catalogue's free courses are read inside the policy, so a change to them
+  // must re-render the picker even when the owned set is the same.
+  const version = useCourseUnlockVersion();
   const enabled = courseUnlocksEnabled();
   return useMemo(
     () => ({
@@ -42,7 +51,7 @@ export const useCourseUnlockGate = (user: User | null | undefined) => {
       availabilityOf: (course: Pick<Course, 'id' | 'topics'>): CourseAvailability =>
         courseAvailability(countQuestions(course), courseAccessReason(course.id, user, owned)),
     }),
-    [enabled, user, owned]
+    [enabled, user, owned, version]
   );
 };
 
@@ -60,7 +69,8 @@ interface CourseUnlockSessionOptions {
  * Mount once, in App. Two jobs:
  *
  *  - Loads the viewer's unlocks once per sign-in, and clears them on sign-out.
- *    Nothing is requested for a guest, or while unlocks are off.
+ *    A guest's unlocks are never requested, and nothing at all while unlocks are
+ *    off. The catalogue's free courses are read for everyone.
  *  - Handles the `#/course-unlocked?course=<id>` return from Stripe. The route is
  *    read on load and on hashchange, and held until a signed-in user is present,
  *    because the lookup needs the session. Then it re-reads the unlocks (the
@@ -92,6 +102,15 @@ export const useCourseUnlockSession = ({
     if (!pending || !signedInRef.current) return;
     pendingRef.current = null;
     const courseId = pending.courseId;
+    if (pending.test) {
+      // The server's stand-in return when Stripe is not set up: nothing was charged and
+      // nothing was recorded, so waiting for the unlock would only end in a wrong message.
+      toastRef.current(
+        'Test checkout only: card payments are not set up on this server, so nothing was charged and the course stays locked.',
+        'info'
+      );
+      return;
+    }
     for (let attempt = 0; attempt < COURSE_UNLOCK_POLL_ATTEMPTS; attempt++) {
       const held = await loadOwnedCourseUnlocks();
       if (courseId && held.has(courseId)) {
@@ -114,11 +133,17 @@ export const useCourseUnlockSession = ({
 
   // Loads once per sign-in; clears on sign-out or an account change.
   useEffect(() => {
-    if (!signedIn || !enabled) {
+    if (!enabled) {
       clearOwnedCourseUnlocks();
       return;
     }
-    void loadOwnedCourseUnlocks();
+    // The catalogue is the same for everyone, so a guest reads it too (where it can).
+    void loadCourseCatalogue();
+    if (!signedIn) {
+      clearOwnedCourseUnlocks();
+      return;
+    }
+    void loadOwnedCourseUnlocks(uid);
   }, [signedIn, enabled, uid, role]);
 
   // Reads the return route on load and on every hash change. With unlocks off the
