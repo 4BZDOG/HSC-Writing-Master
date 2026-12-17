@@ -11,6 +11,7 @@ const engine = vi.hoisted(() => {
     texts: Array<{ page: number; y: number; text: string }>;
     saved: string | null;
     rects: Array<{ page: number; y: number; style?: string }>;
+    links: Array<{ page: number; url: string }>;
   }> = [];
 
   class FakeJsPdf {
@@ -24,6 +25,7 @@ const engine = vi.hoisted(() => {
     texts: Array<{ page: number; y: number; text: string }> = [];
     saved: string | null = null;
     rects: Array<{ page: number; y: number; style?: string }> = [];
+    links: Array<{ page: number; url: string }> = [];
     private colour: number[] = [0, 0, 0];
     private width = 0.2;
 
@@ -57,6 +59,9 @@ const engine = vi.hoisted(() => {
     }
     rect(_x: number, y: number, _w: number, _h: number, style?: string) {
       this.rects.push({ page: this.current, y, style });
+    }
+    link(_x: number, _y: number, _w: number, _h: number, options: { url: string }) {
+      this.links.push({ page: this.current, url: options.url });
     }
     text(t: string | string[], _x: number, y: number) {
       const value = Array.isArray(t) ? t.join(' ') : String(t);
@@ -99,8 +104,12 @@ import { bandRgb } from '../../pdf/brand';
 import { parseMarkingCriteria } from '../../utils/markingGuideParse';
 import {
   answerLinesFor,
+  displayUrl,
   exportWritingPromptPdf,
+  fieldValuesFor,
+  fitCrumbs,
   guidanceFor,
+  howToAnswerFor,
   writingPromptFilename,
   ANSWER_PITCH_MM,
   WORDS_PER_LINE,
@@ -186,6 +195,71 @@ describe('writingPromptFilename', () => {
     expect(
       writingPromptFilename({ question: 'q', verb: 'CRITICALLY ANALYSE', totalMarks: 20 })
     ).toBe('HSC-Writing-Prompt-CRITICALLY-ANALYSE-20-marks');
+  });
+});
+
+describe('fitCrumbs', () => {
+  const measure = (text: string) => text.length;
+  const SEP = 5; // '  \u203a  '
+
+  it('keeps every part whole when the line has room', () => {
+    expect(fitCrumbs(['Course', 'Topic', 'Dot point'], 100, measure)).toEqual([
+      'Course',
+      'Topic',
+      'Dot point',
+    ]);
+  });
+
+  it('shortens the longest part word by word, never the course, to one line', () => {
+    const parts = [
+      'Software Engineering',
+      'Secure software architecture',
+      'Apply methods to improve code efficiency, readability and maintainability',
+    ];
+    const max = 80;
+    const fitted = fitCrumbs(parts, max, measure);
+    expect(fitted).toHaveLength(3);
+    expect(fitted[0]).toBe('Software Engineering');
+    expect(fitted.join('').length + SEP * 2).toBeLessThanOrEqual(max);
+    // The dot point keeps its opening words and says it was cut.
+    expect(fitted[2].startsWith('Apply methods')).toBe(true);
+    expect(fitted[2].endsWith('\u2026')).toBe(true);
+    // No trailing comma before the ellipsis.
+    expect(fitted.some((part) => /,\u2026$/.test(part))).toBe(false);
+  });
+
+  it('clips by characters only when no part has a word left to give', () => {
+    const fitted = fitCrumbs(['Course', 'Supercalifragilisticexpialidocious'], 20, measure);
+    expect(fitted.join('').length + SEP).toBeLessThanOrEqual(20);
+  });
+});
+
+describe('howToAnswerFor', () => {
+  it("gives EXPLAIN's NESA meaning, its method and the words that carry it", () => {
+    const guide = howToAnswerFor({ verb: 'EXPLAIN', totalMarks: 6 });
+    expect(guide.term).toBe('EXPLAIN');
+    expect(guide.definition).toMatch(/cause and effect/);
+    expect(guide.steps.length).toBeGreaterThan(0);
+    expect(guide.words).toContain('because');
+    expect(guide.fullMark.length).toBeGreaterThan(0);
+    expect(guide.band).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('fieldValuesFor', () => {
+  it("fills a student's name and the date, and leaves a teacher's sheet blank", () => {
+    expect(fieldValuesFor({ name: 'Sam Lee', role: 'student' }, '17 Dec 2026')).toEqual({
+      Name: 'Sam Lee',
+      Date: '17 Dec 2026',
+    });
+    expect(fieldValuesFor({ name: 'Mr Forbes', role: 'teacher' }, '17 Dec 2026')).toEqual({});
+    expect(fieldValuesFor(undefined, '17 Dec 2026')).toEqual({});
+  });
+});
+
+describe('displayUrl', () => {
+  it('drops the scheme and the query', () => {
+    expect(displayUrl('https://example.org/app/?assign=a,b')).toBe('example.org/app');
   });
 });
 
@@ -314,7 +388,9 @@ describe('exportWritingPromptPdf', () => {
     const onMarking = (text: string) =>
       doc.texts.some((t) => t.text === text && t.page === markingPage());
 
-    expect(result.pages).toBe(2);
+    // The how-to-answer panel and twenty ruled lines run the response on to page 2.
+    expect(result.pages).toBe(3);
+    expect(markingPage()).toBe(result.pages);
     // The built-in font fallback changes the middle dot, so match the words, not the dot.
     expect(
       doc.texts.some(
@@ -401,5 +477,72 @@ describe('exportWritingPromptPdf', () => {
     expect(page1).toContain('2');
     expect(page1.some((t) => t.includes('words') && t.includes('15'))).toBe(true);
     expect(page1.some((t) => t.startsWith('about ') && t.endsWith('min'))).toBe(true);
+  });
+  it("prints a signed-in student's name and the date on their sheet", async () => {
+    await exportWritingPromptPdf({
+      prompt: short,
+      onToast: vi.fn(),
+      printedBy: { name: 'Sam Lee', role: 'student' },
+    });
+    const page1 = lastDoc().texts.filter((t) => t.page === 1);
+    expect(page1.some((t) => t.text === 'Sam Lee')).toBe(true);
+  });
+
+  it('names a signed-in teacher as the person who set the sheet', async () => {
+    await exportWritingPromptPdf({
+      prompt: short,
+      onToast: vi.fn(),
+      printedBy: { name: 'Mr Forbes', role: 'teacher' },
+    });
+    const page1 = lastDoc().texts.filter((t) => t.page === 1);
+    expect(page1.some((t) => t.text.startsWith('Set by Mr Forbes'))).toBe(true);
+    expect(page1.some((t) => t.text === 'Mr Forbes')).toBe(false);
+  });
+
+  it('heroes the question with the verb and its syllabus terms in bold', async () => {
+    await exportWritingPromptPdf({
+      prompt: {
+        question: 'Explain how caching improves response time.',
+        verb: 'EXPLAIN',
+        totalMarks: 4,
+        keywords: ['caching'],
+      },
+      onToast: vi.fn(),
+      showFields: false,
+    });
+    const page1 = lastDoc()
+      .texts.filter((t) => t.page === 1)
+      .map((t) => t.text);
+    // Rich lines draw each run on its own, so the bold terms arrive as their own strings.
+    expect(page1).toContain('caching');
+    expect(page1.some((t) => t.startsWith('HOW TO ANSWER'))).toBe(true);
+  });
+
+  it('links the marking page to the question for live marking', async () => {
+    const url = 'https://example.org/app/?assign=c,t,s,d,p';
+    await exportWritingPromptPdf({ prompt: short, onToast: vi.fn(), liveUrl: url });
+    const doc = lastDoc();
+    expect(doc.links).toEqual([{ page: markingPage(), url }]);
+    expect(doc.texts.some((t) => t.page === markingPage() && t.text === 'example.org/app')).toBe(
+      true
+    );
+  });
+
+  it('lists what markers look for and the common mistakes on the marking page', async () => {
+    await exportWritingPromptPdf({
+      prompt: {
+        ...short,
+        markerNotes: ['Links cause to effect.'],
+        commonStudentErrors: ['Lists facts.'],
+      },
+      onToast: vi.fn(),
+    });
+    const onMarking = lastDoc()
+      .texts.filter((t) => t.page === markingPage())
+      .map((t) => t.text);
+    expect(onMarking).toContain('WHAT MARKERS LOOK FOR');
+    expect(onMarking).toContain('COMMON MISTAKES');
+    expect(onMarking).toContain('Links cause to effect.');
+    expect(onMarking).toContain('Lists facts.');
   });
 });
