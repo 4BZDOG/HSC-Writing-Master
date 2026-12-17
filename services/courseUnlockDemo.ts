@@ -75,7 +75,8 @@ const defaultState = (): DemoState => ({
     enabled: true,
     includedPlans: ['school'],
     freeCourses: [],
-    durationDays: 365,
+    // Never expires, as decided on 2026-12-17 (projectDocs/course-unlocks.md, "Decided").
+    durationDays: null,
     priceAmount: DEFAULT_DEMO_PRICE,
     planOverrides: {},
   },
