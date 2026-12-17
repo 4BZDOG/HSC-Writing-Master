@@ -225,6 +225,33 @@ const GROUPS = [
     ],
     keywords: ['cultural tension', 'form', 'identity', 'culture', 'language', 'representation'],
   },
+  {
+    file: 'HSCEnglishStandard.json',
+    name: '2024 Module A, Standard',
+    // Already held as one question per concept, each answered on several texts; their
+    // exemplars already name their text. The paper's parts run (a)–(k) in the order
+    // the texts are listed, so each text takes its letter from its question's list.
+    ids: ['prompt-en-140', 'prompt-en-142', 'prompt-en-144'],
+    fromSamples: true,
+    hscQuestionNumber: '1(a)–(k)',
+    question:
+      'How does your study of your prescribed text inform your understanding of the concept set for it and its connection to culture? In your response, make close reference to your prescribed text.',
+    lead: 'The paper set this question once for each prescribed text, each with its own concept. The concept for each text:',
+    item: (q) => /understanding of (.+?) and its connection to culture/.exec(q)[1],
+    markerNotes: [
+      'The question asks how the student’s study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about the concept set for their text (place, family or change) and its connection to culture.',
+      'The concept must stay at the centre of the response. Answers that drift into a general discussion of identity or culture, without returning to the concept, sit in the middle rows.',
+      'Module A asks how language shapes meaning about individuals and cultural groups. The best responses show, through close reference to particular moments, how the text’s language and form represent the concept and its connection to culture.',
+      'A personal understanding is asked for, so a thesis the student owns, developed across the response, reaches the upper rows more surely than a list of techniques.',
+    ],
+    commonStudentErrors: [
+      'Writing about identity or culture in general without returning to the concept set for the text.',
+      'Retelling the text without saying how it informs an understanding of the concept.',
+      'Listing techniques without saying how each shapes meaning about the concept and culture.',
+      'Treating the connection to culture as a closing sentence rather than the line of the argument.',
+    ],
+    keywords: ['culture', 'connection to culture', 'identity', 'belonging', 'language', 'representation'],
+  },
 ];
 
 /** Fields every part of a set must share, or one question cannot stand for them. */
@@ -273,13 +300,28 @@ for (const group of GROUPS) {
   }
 
   const labelOf = (part) => group.label?.[part.id] ?? labelFromHscText(part.hscText);
-  const lines = parts.map((part) => {
-    const item = group.item(part.question);
-    return `- ${group.line ? group.line(labelOf(part), item) : `${labelOf(part)}: ${item}`}`;
-  });
+  const lines = group.fromSamples
+    ? parts
+        .flatMap((part) => {
+          // Each text in the part's exemplars, in order, against the part's letters in order.
+          const letters = [...part.hscQuestionNumber.matchAll(/\(([a-z])\)/g)].map((m) => m[1]);
+          const texts = [...new Set((part.sampleAnswers ?? []).map((sample) => sample.prescribedText))];
+          if (texts.length !== letters.length)
+            throw new Error(`${group.name}: ${part.id} has ${texts.length} texts for ${letters.length} parts`);
+          const item = group.item(part.question);
+          return texts.map((text, i) => ({ letter: letters[i], line: `- ${text}: ${item}` }));
+        })
+        .sort((a, b) => a.letter.localeCompare(b.letter))
+        .map(({ line }) => line)
+    : parts.map((part) => {
+        const item = group.item(part.question);
+        return `- ${group.line ? group.line(labelOf(part), item) : `${labelOf(part)}: ${item}`}`;
+      });
   const outcomes = [...new Set(parts.flatMap((p) => p.linkedOutcomes ?? []))];
   const sampleAnswers = parts.flatMap((part) =>
-    (part.sampleAnswers ?? []).map((sample) => ({ ...sample, prescribedText: labelOf(part) }))
+    (part.sampleAnswers ?? []).map((sample) =>
+      group.fromSamples ? sample : { ...sample, prescribedText: labelOf(part) }
+    )
   );
 
   const merged = {

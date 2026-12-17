@@ -7410,7 +7410,7 @@
                   },
                   {
                     "id": "prompt-en-140",
-                    "question": "How does your study of your prescribed text inform your understanding of place and its connection to culture? In your response, make close reference to your prescribed text.",
+                    "question": "How does your study of your prescribed text inform your understanding of the concept set for it and its connection to culture? In your response, make close reference to your prescribed text.",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
@@ -7418,25 +7418,22 @@
                       "EST-12-03"
                     ],
                     "markerNotes": [
-                      "The question asks how your study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about place and its connection to culture.",
-                      "Place is more than setting. The best answers treat a place as something people shape and are shaped by, through its language, customs and memories, and through who belongs to it and who is kept out.",
-                      "Module A asks how language represents identity and culture. Top responses analyse the composer’s language and form choices, not only the events of the text, and show how those choices give place its cultural meaning.",
-                      "Close reference is required. Well-chosen quotations, images or scenes, analysed for their effect, carry a sustained argument across the whole text."
+                      "The question asks how the student’s study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about the concept set for their text (place, family or change) and its connection to culture.",
+                      "The concept must stay at the centre of the response. Answers that drift into a general discussion of identity or culture, without returning to the concept, sit in the middle rows.",
+                      "Module A asks how language shapes meaning about individuals and cultural groups. The best responses show, through close reference to particular moments, how the text’s language and form represent the concept and its connection to culture.",
+                      "A personal understanding is asked for, so a thesis the student owns, developed across the response, reaches the upper rows more surely than a list of techniques."
                     ],
                     "commonStudentErrors": [
-                      "Describing where the text is set without explaining the place’s connection to culture.",
-                      "Using “culture” vaguely, without naming the values, practices or language that give the place its cultural meaning.",
-                      "Retelling the plot instead of explaining how the study of the text informs understanding.",
-                      "Making general comments about the text without close reference to particular moments."
+                      "Writing about identity or culture in general without returning to the concept set for the text.",
+                      "Retelling the text without saying how it informs an understanding of the concept.",
+                      "Listing techniques without saying how each shapes meaning about the concept and culture.",
+                      "Treating the connection to culture as a closing sentence rather than the line of the argument."
                     ],
                     "keywords": [
-                      "place",
                       "culture",
                       "connection to culture",
                       "identity",
                       "belonging",
-                      "home",
-                      "community",
                       "language",
                       "representation"
                     ],
@@ -7549,48 +7546,7 @@
                         "feedback": "This answer meets the row for describing aspects of the text with limited reference to the question. It retells the plot and mentions the house as a place, but the link to culture is only implied and there is no reference to a technique or a specific scene. To lift it, the answer should name one moment, such as the opening narration, and explain what it shows about the family’s idea of home.",
                         "band": 2,
                         "prescribedText": "The Castle"
-                      }
-                    ],
-                    "scenario": "Your answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
-                    "isPastHSC": true,
-                    "hscYear": 2024,
-                    "hscQuestionNumber": "1(a), (b), (d), (j)",
-                    "hscSection": "Paper 2, Section I — Module A: Language, Identity and Culture (20 marks). Allow about 40 minutes."
-                  },
-                  {
-                    "id": "prompt-en-142",
-                    "question": "How does your study of your prescribed text inform your understanding of family and its connection to culture? In your response, make close reference to your prescribed text.",
-                    "totalMarks": 20,
-                    "verb": "DISCUSS",
-                    "linkedOutcomes": [
-                      "EST-12-01",
-                      "EST-12-03"
-                    ],
-                    "markerNotes": [
-                      "The question asks how your study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about family and its connection to culture.",
-                      "The best answers treat family as the place where culture is passed on, resisted or changed: through language, stories, expectations and memory between generations.",
-                      "Module A asks how language represents identity and culture. Top responses analyse the composer’s language and form choices, not only the events of the text, and show how those choices give family its cultural meaning.",
-                      "Close reference is required. Well-chosen quotations, images or scenes, analysed for their effect, carry a sustained argument across the whole text."
-                    ],
-                    "commonStudentErrors": [
-                      "Describing family relationships without connecting them to culture.",
-                      "Treating the family as a backdrop rather than as the place where culture is handed down or contested.",
-                      "Retelling the plot instead of explaining how the study of the text informs understanding.",
-                      "Making general comments about the text without close reference to particular moments."
-                    ],
-                    "keywords": [
-                      "family",
-                      "culture",
-                      "connection to culture",
-                      "identity",
-                      "inheritance",
-                      "heritage",
-                      "memory",
-                      "belonging",
-                      "language"
-                    ],
-                    "markingCriteria": "17-20 marks: Explains in a highly effective manner how the prescribed text informed an understanding of the provided term and its connection to culture; Presents a highly effective response using relevant, detailed references to the prescribed text; Organises, develops and expresses ideas effectively using language appropriate to audience, purpose and form\n13-16 marks: Explains effectively how the prescribed text informed an understanding of the provided term and its connection to culture; Presents an effective response using relevant references to the prescribed text; Organises, develops and expresses ideas competently using language appropriate to audience, purpose and form\n9-12 marks: Explains competently how the prescribed text informed an understanding of the provided term and its connection to culture; Presents a competent response using adequate references to the prescribed text; Organises, develops and expresses ideas adequately using language appropriate to audience, purpose and form\n5-8 marks: Describes aspects of the text with some reference to the question; Presents a response using limited reference to the prescribed text; Attempts to organise a response in a limited way\n1-4 marks: Attempts to describe aspects of the text; Attempts to organise a response in an elementary way",
-                    "sampleAnswers": [
+                      },
                       {
                         "id": "sa-en-142-1",
                         "source": "AI",
@@ -7644,48 +7600,7 @@
                         "feedback": "This answer lists family members and events from the memoir and mentions culture only in its final sentence, so it sits at the describing level rather than explaining how family shapes understanding of culture. It would move up by choosing one incident, such as the grandmother's stories, and explaining what it shows about inherited culture.",
                         "band": 2,
                         "prescribedText": "Unpolished Gem"
-                      }
-                    ],
-                    "scenario": "Your answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
-                    "isPastHSC": true,
-                    "hscYear": 2024,
-                    "hscQuestionNumber": "1(c), (h)",
-                    "hscSection": "Paper 2, Section I — Module A: Language, Identity and Culture (20 marks). Allow about 40 minutes."
-                  },
-                  {
-                    "id": "prompt-en-144",
-                    "question": "How does your study of your prescribed text inform your understanding of change and its connection to culture? In your response, make close reference to your prescribed text.",
-                    "totalMarks": 20,
-                    "verb": "DISCUSS",
-                    "linkedOutcomes": [
-                      "EST-12-01",
-                      "EST-12-03"
-                    ],
-                    "markerNotes": [
-                      "The question asks how your study of the text informs an understanding, so strong responses move from what the text shows to what the student now understands about change and its connection to culture.",
-                      "The best answers treat change as something that happens to a culture and to the people within it: they show what is gained, lost or contested, and whose values are at stake.",
-                      "Module A asks how language represents identity and culture. Top responses analyse the composer’s language and form choices, not only the events of the text, and show how those choices give change its cultural meaning.",
-                      "Close reference is required. Well-chosen quotations, images or scenes, analysed for their effect, carry a sustained argument across the whole text."
-                    ],
-                    "commonStudentErrors": [
-                      "Describing events that change characters’ lives without connecting the change to culture.",
-                      "Treating change as simply good or bad, without exploring the tension between old and new values.",
-                      "Retelling the plot instead of explaining how the study of the text informs understanding.",
-                      "Making general comments about the text without close reference to particular moments."
-                    ],
-                    "keywords": [
-                      "change",
-                      "culture",
-                      "connection to culture",
-                      "cultural change",
-                      "identity",
-                      "values",
-                      "tradition",
-                      "belonging",
-                      "language"
-                    ],
-                    "markingCriteria": "17-20 marks: Explains in a highly effective manner how the prescribed text informed an understanding of the provided term and its connection to culture; Presents a highly effective response using relevant, detailed references to the prescribed text; Organises, develops and expresses ideas effectively using language appropriate to audience, purpose and form\n13-16 marks: Explains effectively how the prescribed text informed an understanding of the provided term and its connection to culture; Presents an effective response using relevant references to the prescribed text; Organises, develops and expresses ideas competently using language appropriate to audience, purpose and form\n9-12 marks: Explains competently how the prescribed text informed an understanding of the provided term and its connection to culture; Presents a competent response using adequate references to the prescribed text; Organises, develops and expresses ideas adequately using language appropriate to audience, purpose and form\n5-8 marks: Describes aspects of the text with some reference to the question; Presents a response using limited reference to the prescribed text; Attempts to organise a response in a limited way\n1-4 marks: Attempts to describe aspects of the text; Attempts to organise a response in an elementary way",
-                    "sampleAnswers": [
+                      },
                       {
                         "id": "sa-en-144-1",
                         "source": "AI",
@@ -7822,10 +7737,10 @@
                         "prescribedText": "Reindeer in my Saami Heart"
                       }
                     ],
-                    "scenario": "Your answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own concept. The concept for each text:\n- Henry Lawson: place\n- Small Island: place\n- Contemporary Asian Australian Poets: family\n- Inside my Mother: place\n- Summer of the Seventeenth Doll: change\n- Pygmalion: change\n- Shafana and Aunt Sarrinah: change\n- Unpolished Gem: family\n- One Night the Moon: change\n- The Castle: place\n- Reindeer in my Saami Heart: change\n\nYour answer will be assessed on how well you: demonstrate understanding of how ideas about language, identity and culture are expressed through texts; demonstrate understanding of how language is used to shape meaning about individuals and/or cultural groups; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2024,
-                    "hscQuestionNumber": "1(e), (f), (g), (i), (k)",
+                    "hscQuestionNumber": "1(a)–(k)",
                     "hscSection": "Paper 2, Section I — Module A: Language, Identity and Culture (20 marks). Allow about 40 minutes."
                   },
                   {

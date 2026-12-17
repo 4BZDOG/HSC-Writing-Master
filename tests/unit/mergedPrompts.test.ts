@@ -28,7 +28,7 @@ describe('the merged question list', () => {
   const shipped = new Set([...ids('HSCEnglishStandard.json'), ...ids('HSCEnglishAdvanced.json')]);
 
   it('points every removed question at one the library still holds', () => {
-    expect(Object.keys(MERGED_PROMPT_IDS).length).toBe(67);
+    expect(Object.keys(MERGED_PROMPT_IDS).length).toBe(69);
     for (const [old, now] of Object.entries(MERGED_PROMPT_IDS)) {
       expect(shipped.has(old), old).toBe(false);
       expect(shipped.has(now), now).toBe(true);

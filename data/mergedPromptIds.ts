@@ -72,4 +72,6 @@ export const MERGED_PROMPT_IDS: Readonly<Record<string, string>> = {
   'prompt-en-175': 'prompt-en-172',
   'prompt-en-176': 'prompt-en-172',
   'prompt-en-177': 'prompt-en-172',
+  'prompt-en-142': 'prompt-en-140',
+  'prompt-en-144': 'prompt-en-140',
 };

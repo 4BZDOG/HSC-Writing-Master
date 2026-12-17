@@ -54,9 +54,7 @@ describe('English past questions in the seed', () => {
       '2020 2–7',
       '2021 2(a)–(i)',
       '2022 6(a)–(n)',
-      '2024 1(a), (b), (d), (j)',
-      '2024 1(c), (h)',
-      '2024 1(e), (f), (g), (i), (k)',
+      '2024 1(a)–(k)',
     ],
     'HSCEnglishAdvanced.json': [
       '2019 2–8',
@@ -125,7 +123,7 @@ describe('English past questions in the seed', () => {
           /set for (it|that form|your pair)|view set|ideas set/.test(p.question)
       )
     );
-    expect(differing.length).toBe(7);
+    expect(differing.length).toBe(8);
     for (const p of differing) {
       const lines = (p.scenario ?? '').split('\n').filter((l) => l.startsWith('- '));
       const texts = new Set((p.sampleAnswers ?? []).map((a) => a.prescribedText));
