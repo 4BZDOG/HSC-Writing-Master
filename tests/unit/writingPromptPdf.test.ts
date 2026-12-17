@@ -117,18 +117,32 @@ const lastDoc = () => engine.created[engine.created.length - 1];
 const labelY = (page: number, text: string) =>
   lastDoc().texts.find((t) => t.page === page && t.text === text)?.y ?? Infinity;
 
+/** The page the marking starts on. It is always the last page, under its own head. */
+const markingPage = () =>
+  lastDoc().texts.find((t) => t.text === 'MARKING LADDER')?.page ?? Infinity;
+
 /**
- * The writing rules: the response's on page 1, the feedback's on page 2, and the
- * answer sheets after the back. Stat-strip and ladder hairlines sit above those
- * labels, and each continuation page's head hairline sits at the top of the page.
+ * The writing rules of the response: page 1 below its label, then every page of
+ * ruled lines before the marking. A page's head hairline sits at the top of it.
  */
 const answerRules = () =>
   lastDoc().lines.filter((l) => {
     if (l.colour.join() !== WRITE_RULE.join() || l.width !== 0.2) return false;
     if (l.page === 1) return l.y > labelY(1, 'YOUR RESPONSE');
-    if (l.page === 2) return l.y > labelY(2, 'FEEDBACK');
-    return l.y > 15;
+    if (l.page < markingPage()) return l.y > 15;
+    return false;
   });
+/** The feedback's ruled lines, below the feedback label on the marking page. */
+const feedbackRules = () =>
+  lastDoc().lines.filter(
+    (l) =>
+      l.page === markingPage() &&
+      l.colour.join() === WRITE_RULE.join() &&
+      l.width === 0.2 &&
+      l.y > labelY(markingPage(), 'FEEDBACK')
+  );
+/** Full ruled rows on a page of lines, below its running head. */
+const FULL_PAGE_ROWS = Math.floor((297 - 10 - 14 - 19) / ANSWER_PITCH_MM);
 /** A body tick box: a stroked square above the footer, not a section bar or the brand mark. */
 const tickBoxes = (page: number) =>
   lastDoc().rects.filter((r) => r.page === page && r.y < 275 && r.style === undefined);
@@ -182,7 +196,7 @@ describe('exportWritingPromptPdf', () => {
     totalMarks: 2,
   };
 
-  it('prints a short prompt as a front with the rows its marks call for, and a reverse', async () => {
+  it('prints a short answer as the response on page 1, then the marking on its own page', async () => {
     const result = await exportWritingPromptPdf({
       prompt: short,
       onToast: vi.fn(),
@@ -192,8 +206,10 @@ describe('exportWritingPromptPdf', () => {
     expect(result.pages).toBe(2);
     expect(lastDoc().pages).toBe(2);
     expect(answerRules().filter((l) => l.page === 1)).toHaveLength(answerLinesFor(2));
-    // The back's feedback fills what is left of it, on the same pitch.
-    expect(answerRules().filter((l) => l.page === 2).length).toBeGreaterThan(3);
+    // A short answer needs no lines page: the marking follows the response directly.
+    expect(markingPage()).toBe(2);
+    expect(answerRules().filter((l) => l.page === 2)).toHaveLength(0);
+    expect(feedbackRules().length).toBeGreaterThan(3);
     expect(lastDoc().saved).toBe('HSC-Writing-Prompt-EXPLAIN-2-marks.pdf');
   });
 
@@ -207,7 +223,7 @@ describe('exportWritingPromptPdf', () => {
     }
   });
 
-  it('carries a long answer onto further pages, each with its own footer', async () => {
+  it('runs a longer answer over full pages of lines, with the marking last', async () => {
     const big = {
       question: 'Discuss the role of the state.',
       verb: 'DISCUSS' as const,
@@ -224,8 +240,19 @@ describe('exportWritingPromptPdf', () => {
     for (let p = 1; p <= result.pages; p++) {
       expect(texts).toContain(`Page ${p} of ${result.pages}`);
     }
-    // Every response row is drawn across page 1 and the answer sheets; the back holds the feedback.
-    expect(answerRules().filter((l) => l.page !== 2)).toHaveLength(answerLinesFor(20));
+    // Page 1 takes the rows its marks call for, as far as it reaches; the lines after
+    // it fill whole pages, so together they cover every row the marks need.
+    const onPageOne = answerRules().filter((l) => l.page === 1).length;
+    const afterwards = answerRules().filter((l) => l.page > 1).length;
+    expect(onPageOne).toBeGreaterThan(0);
+    expect(onPageOne).toBeLessThanOrEqual(answerLinesFor(20));
+    expect(onPageOne + afterwards).toBeGreaterThanOrEqual(answerLinesFor(20));
+    expect(onPageOne + afterwards - answerLinesFor(20)).toBeLessThan(FULL_PAGE_ROWS);
+    for (let p = 2; p < markingPage(); p++) {
+      expect(answerRules().filter((l) => l.page === p)).toHaveLength(FULL_PAGE_ROWS);
+    }
+    // The marking comes last, on its own page.
+    expect(markingPage()).toBe(result.pages);
   });
 
   it('prints the stimulus before the answer space', async () => {
@@ -269,7 +296,7 @@ describe('exportWritingPromptPdf', () => {
     expect(answerRules().filter((l) => l.page === 1)).toHaveLength(answerLinesFor(2));
   });
 
-  it('puts the stored marking ladder and key terms on the reverse of page 1, each with a tick box', async () => {
+  it('puts the stored marking ladder and key terms on their own page, last, each with a tick box', async () => {
     const withLadder = {
       question: 'Explain why the sky is blue.',
       verb: 'EXPLAIN' as const,
@@ -284,26 +311,27 @@ describe('exportWritingPromptPdf', () => {
       showFields: false,
     });
     const doc = lastDoc();
-    const onReverse = (text: string) => doc.texts.some((t) => t.text === text && t.page === 2);
+    const onMarking = (text: string) =>
+      doc.texts.some((t) => t.text === text && t.page === markingPage());
 
     expect(result.pages).toBe(2);
     // The built-in font fallback changes the middle dot, so match the words, not the dot.
     expect(
       doc.texts.some(
         (t) =>
-          t.page === 2 &&
-          t.text.startsWith('Back of page 1') &&
+          t.page === markingPage() &&
+          t.text.startsWith('Marking') &&
           t.text.includes('EXPLAIN') &&
           t.text.includes('6 marks')
       )
     ).toBe(true);
-    expect(onReverse('MARKING LADDER')).toBe(true);
-    expect(onReverse('SYLLABUS KEY TERMS')).toBe(true);
-    expect(onReverse('Rayleigh scattering')).toBe(true);
-    expect(onReverse('wavelength')).toBe(true);
+    expect(onMarking('MARKING LADDER')).toBe(true);
+    expect(onMarking('SYLLABUS KEY TERMS')).toBe(true);
+    expect(onMarking('Rayleigh scattering')).toBe(true);
+    expect(onMarking('wavelength')).toBe(true);
     expect(doc.texts.some((t) => t.text.includes('Explains the mechanism fully'))).toBe(true);
 
-    // One tick box per stored ladder row and one per key term, all on the reverse.
+    // One tick box per stored ladder row and one per key term, all on the marking page.
     const ladder = parseMarkingCriteria(
       withLadder.markingCriteria,
       withLadder.totalMarks,
@@ -311,11 +339,11 @@ describe('exportWritingPromptPdf', () => {
     );
     expect(ladder.length).toBeGreaterThan(0);
     // The footer's brand mark also draws rectangles, below the body; only those above the footer count.
-    expect(tickBoxes(2)).toHaveLength(ladder.length + withLadder.keywords.length);
+    expect(tickBoxes(markingPage())).toHaveLength(ladder.length + withLadder.keywords.length);
     expect(tickBoxes(1)).toHaveLength(0);
   });
 
-  it('says so on the reverse when no ladder or key terms are stored', async () => {
+  it('says so on the marking page when no ladder or key terms are stored', async () => {
     await exportWritingPromptPdf({ prompt: short, onToast: vi.fn(), showFields: false });
     const texts = lastDoc().texts.map((t) => t.text);
 
@@ -338,7 +366,7 @@ describe('exportWritingPromptPdf', () => {
     expect(page1).toContain('Software Engineering');
     expect(page1.some((t) => t.includes('Year 11'))).toBe(true);
     expect(page1.some((t) => t.includes('Iterative development'))).toBe(true);
-    // The course also heads the reverse, so the back reads on its own.
+    // The course also heads the marking page, so it reads on its own.
     expect(lastDoc().texts.some((t) => t.page === 2 && t.text === 'Software Engineering')).toBe(
       true
     );

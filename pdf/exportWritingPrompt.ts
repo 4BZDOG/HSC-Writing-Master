@@ -1,11 +1,12 @@
 // pdf/exportWritingPrompt.ts
 //
-// A printable writing prompt, as two sheets by default. Page 1 carries the
-// question, its scenario and the student's ruled response space. The back of
-// page 1 carries the question's stored marking ladder, its syllabus key terms,
-// and a ruled space for feedback. Both sides are drawn in the product's letterhead
-// (the brand mark, the band strip) and in the verb's tier colour, so a printed
-// sheet reads as the same product as the screen.
+// A printable writing prompt. Page 1 carries the question, its scenario and the
+// student's ruled response space, sized to the marks. A longer answer carries on
+// over full pages of ruled lines. The marking always comes last, on its own page:
+// the question's stored marking ladder, its syllabus key terms, and a ruled space
+// for feedback. Every page is drawn in the product's letterhead (the brand mark,
+// the band strip) and the verb's tier colour, so a printed sheet reads as the same
+// product as the screen.
 //
 // The print rules are the ones the Maths, Puzzle and Sudoku sheets follow:
 //   - rules are grey enough to survive a greyscale laser, and the text is ink
@@ -18,8 +19,7 @@
 //
 // The response space comes from the marks. A full-mark answer's upper word count
 // (`getFullMarkWordRange`) is divided by the words a line of handwriting holds,
-// so a 2-mark answer gets a few lines. A long answer that does not fit page 1 runs
-// on to answer sheets after the back, so the back stays the second sheet.
+// so a 2-mark answer gets a few lines.
 
 import { getCommandTermInfo, getFullMarkWordRange, getRecommendedTime } from '../data/commandTerms';
 import type { Prompt } from '../types';
@@ -221,7 +221,7 @@ export const exportWritingPromptPdf = async (
     .filter(Boolean)
     .join(' › ');
   const runningHead = `Writing prompt · ${verbLabel} · ${marksLabel}`;
-  const backHead = `Back of page 1 · ${verbLabel} · ${marksLabel}`;
+  const markingHead = `Marking · ${verbLabel} · ${marksLabel}`;
   const { minWords, maxWords, minutes } = guidanceFor(prompt.totalMarks, prompt.verb);
   const answerRows = answerLinesFor(prompt.totalMarks);
   // The verb's cognitive tier, in the product's colour for it. Fills only: text stays ink.
@@ -229,9 +229,6 @@ export const exportWritingPromptPdf = async (
 
   progress(0.35, 'Laying out the prompt…');
   try {
-    /** The reverse of page 1 is drawn once, straight after it. */
-    let backDrawn = false;
-
     /** One rule-and-pitch run of writing lines, from the cursor down. */
     const drawRuledRows = (rows: number) => {
       doc.setDrawColor(...WRITE_RULE);
@@ -244,12 +241,12 @@ export const exportWritingPromptPdf = async (
     };
 
     /** Open a page with a quiet running head, so a loose sheet still says what it is. */
-    const openPage = (back: boolean) => {
+    const openPage = (head: string) => {
       doc.addPage();
       pages += 1;
       y = top;
       const base = top + 3;
-      drawLines(doc, [back ? backHead : runningHead], {
+      drawLines(doc, [head], {
         ...ctx,
         x: left,
         y: base,
@@ -276,15 +273,8 @@ export const exportWritingPromptPdf = async (
       y = base + 6;
     };
 
-    /** Writing goes on to a new page. The first page after page 1 is the reverse side, so it prints on the back of it. */
-    const newPage = () => {
-      if (!backDrawn) {
-        backDrawn = true;
-        openPage(true);
-        drawBackContent();
-      }
-      openPage(false);
-    };
+    /** Writing carries on to a new page, under the running head. */
+    const newPage = () => openPage(runningHead);
 
     /**
      * Draw wrapped text from the cursor, moving to a new page when the lines run
@@ -365,18 +355,19 @@ export const exportWritingPromptPdf = async (
     };
 
     /**
-     * The back of page 1: the question's stored marking ladder, its syllabus key
-     * terms, each with a tick box, and a ruled space for feedback. Both lists are
-     * stored on the question, so the sheet needs no AI call to print them.
+     * The marking page, always last: the question's stored marking ladder, its
+     * syllabus key terms, each with a tick box, and a ruled space for feedback. Both
+     * lists are stored on the question, so the sheet needs no AI call to print them.
      */
-    const drawBackContent = () => {
+    const drawMarkingPage = () => {
+      openPage(markingHead);
       const ladder = parseMarkingCriteria(
         prompt.markingCriteria ?? '',
         prompt.totalMarks,
         getCommandTermInfo(prompt.verb).tier
       );
       const ensureRoom = (h: number) => {
-        if (y + h > bottom) openPage(true);
+        if (y + h > bottom) openPage(markingHead);
       };
       const ladderLineMm = 9.5 * 1.3 * MM_PER_PT;
 
@@ -463,7 +454,7 @@ export const exportWritingPromptPdf = async (
       // Feedback fills what is left of the back, on the response's pitch. It needs
       // a label and at least three lines, or it starts a sheet of its own.
       y += 4;
-      if (bottom - y < 3 * ANSWER_PITCH_MM + 8) openPage(true);
+      if (bottom - y < 3 * ANSWER_PITCH_MM + 8) openPage(markingHead);
       drawSectionLabel('FEEDBACK');
       drawRuledRows(Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS));
     };
@@ -601,22 +592,20 @@ export const exportWritingPromptPdf = async (
     // The label and two rules stay together: a lone label at a page foot reads as a mistake.
     if (bottom - y < 2 * ANSWER_PITCH_MM + 8) newPage();
     label('YOUR RESPONSE');
+    // Page 1 takes the rows its marks call for, as far as it reaches.
     let remaining = answerRows;
+    const onPageOne = Math.min(Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS), remaining);
+    drawRuledRows(onPageOne);
+    remaining -= onPageOne;
+    // Only a longer answer needs more lines: they run on over full pages of ruled lines.
     while (remaining > 0) {
-      const room = Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS);
-      if (room < 1) {
-        newPage();
-        continue;
-      }
-      const take = Math.min(room, remaining);
-      drawRuledRows(take);
-      remaining -= take;
+      newPage();
+      const rows = Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS);
+      drawRuledRows(rows);
+      remaining -= rows;
     }
-    if (!backDrawn) {
-      backDrawn = true;
-      openPage(true);
-      drawBackContent();
-    }
+    // The marking always has a page of its own, after the writing.
+    drawMarkingPage();
   } catch (err) {
     toast(RENDER_TEXT, 'error');
     throw new PdfExportError('render', RENDER_TEXT, err);
