@@ -717,6 +717,7 @@ const AppModals: React.FC<AppModalsProps> = ({
                 closeModal('courseUnlock');
                 modalHandlers.openModal('courseUnlocksPanel');
               }}
+              onSignIn={user.role === 'guest' ? onLogout : undefined}
             />
           )}
         </Suspense>

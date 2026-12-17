@@ -115,7 +115,10 @@ export const useCourseUnlockSession = ({
       const held = await loadOwnedCourseUnlocks();
       if (courseId && held.has(courseId)) {
         const name = coursesRef.current.find((c) => c.id === courseId)?.name ?? 'The course';
-        toastRef.current(`${name} is unlocked.`, 'success');
+        toastRef.current(
+          `${name} is unlocked, so your answers in it can be marked now.`,
+          'success'
+        );
         return;
       }
       if (attempt < COURSE_UNLOCK_POLL_ATTEMPTS - 1) {

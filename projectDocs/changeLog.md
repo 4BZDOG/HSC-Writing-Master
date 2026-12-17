@@ -1,5 +1,12 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-17 (Course unlocks: design and usability review)
+
+- **Added.** A notice above the answer box in a locked course says marking needs a one-off unlock and that writing and saving still work, with an Unlock button (`components/CourseLockNotice.tsx`). A student used to find out only after writing a whole answer and pressing Evaluate.
+- **Fixed.** A guest who opened the unlock dialog had no way forward. It now has a Sign in or create an account button.
+- **Changed.** The unlock dialog says what stays free without an unlock. The success toast says answers in the course can be marked now. The secondary button's hover is visible in light mode, and the pay button no longer grows on hover.
+- **Changed.** The Course unlocks panel: the Unlocks list shows as cards on a phone; Revoke asks once more first; the tabs link to their panel and move with the arrow keys, Home and End; the test price can be cleared and retyped (A$1 to A$999); the plan override shows only for student and parent views, where it changes the result.
+
 ## [Unreleased] - 2026-12-17 (Course unlocks: review fixes and a test site)
 
 - **Fixed.** Returning from the server's mock course-unlock checkout (Stripe not set up) showed "Payment received" and waited for an unlock that could never come. It now says it was a test checkout and that nothing was charged (`hooks/useCourseUnlocks.ts`, `parseCourseUnlockReturn`).

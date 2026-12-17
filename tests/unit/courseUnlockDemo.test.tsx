@@ -291,8 +291,55 @@ describe('the test panel', () => {
       .getAllByTestId('unlock-row')
       .find((row) => within(row).queryByText('Test purchase'));
     fireEvent.click(within(bought as HTMLElement).getByRole('button', { name: 'Refund' }));
-    await waitFor(() => expect(screen.getByText('Refunded')).toBeTruthy());
+    await waitFor(() =>
+      expect(
+        screen.getAllByTestId('unlock-row').some((row) => within(row).queryByText('Refunded'))
+      ).toBe(true)
+    );
     expect(activeDemoUnlocks('user').has('c1')).toBe(false);
+  });
+
+  it('asks before revoking an unlock, and keeps it on "Keep it"', async () => {
+    recordDemoPurchase('user', 'c1');
+    renderPanel(admin);
+    fireEvent.click(screen.getByRole('tab', { name: 'Unlocks' }));
+    await waitFor(() => expect(screen.getAllByTestId('unlock-row')).toHaveLength(1));
+    const row = () => screen.getAllByTestId('unlock-row')[0];
+
+    fireEvent.click(within(row()).getByRole('button', { name: 'Revoke' }));
+    fireEvent.click(within(row()).getByRole('button', { name: 'Keep it' }));
+    expect(activeDemoUnlocks('user').has('c1')).toBe(true);
+
+    fireEvent.click(within(row()).getByRole('button', { name: 'Revoke' }));
+    fireEvent.click(within(row()).getByRole('button', { name: 'Yes, revoke' }));
+    await waitFor(() => expect(activeDemoUnlocks('user').has('c1')).toBe(false));
+  });
+
+  it('shows each unlock as a card for phones as well as a table row', async () => {
+    recordDemoPurchase('user', 'c1');
+    renderPanel(admin);
+    fireEvent.click(screen.getByRole('tab', { name: 'Unlocks' }));
+    await waitFor(() => expect(screen.getAllByTestId('unlock-card')).toHaveLength(1));
+    expect(
+      within(screen.getByTestId('unlock-card')).getByText('Test purchase', { exact: false })
+    ).toBeTruthy();
+  });
+
+  it('moves between tabs with the arrow keys', () => {
+    renderPanel(admin);
+    const access = screen.getByRole('tab', { name: 'Who can mark what' });
+    access.focus();
+    fireEvent.keyDown(access, { key: 'ArrowRight' });
+    expect(screen.getByRole('tab', { name: 'Unlocks' }).getAttribute('aria-selected')).toBe('true');
+    fireEvent.keyDown(screen.getByRole('tab', { name: 'Unlocks' }), { key: 'End' });
+    expect(screen.getByRole('tab', { name: 'Settings' }).getAttribute('aria-selected')).toBe(
+      'true'
+    );
+    fireEvent.keyDown(screen.getByRole('tab', { name: 'Settings' }), { key: 'Home' });
+    expect(
+      screen.getByRole('tab', { name: 'Who can mark what' }).getAttribute('aria-selected')
+    ).toBe('true');
+    expect(screen.getByRole('tabpanel')).toBeTruthy();
   });
 
   it('marks a course free in the catalogue', async () => {

@@ -168,6 +168,8 @@ interface WorkspaceProps {
   improveAnswerError: string | null;
   evaluatedAnswer: string;
   handleEvaluate: () => void;
+  /** Says above the writing card that marking this course needs an unlock. */
+  courseLockNotice?: React.ReactNode;
   geminiHandlers: AppGeminiHandlers;
   modalHandlers: AppModalHandlers;
   syllabusHandlers: WorkspaceSyllabusHandlers;
@@ -225,6 +227,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   improveAnswerError,
   evaluatedAnswer,
   handleEvaluate,
+  courseLockNotice,
   geminiHandlers,
   modalHandlers,
   syllabusHandlers,
@@ -1027,6 +1030,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         )}
 
         <WorkspaceRightPanel
+          courseLockNotice={courseLockNotice}
           onOpenProgressReport={() => modalHandlers.openModal('progressReport')}
           isFocusMode={isFocusMode}
           focusMinHeight={
