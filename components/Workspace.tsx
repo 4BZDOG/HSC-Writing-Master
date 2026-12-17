@@ -44,6 +44,7 @@ import type { WorkspaceSyllabusHandlers } from '../hooks/useSyllabusData';
 import type { AppGeminiHandlers, AppModalHandlers } from '../hooks/appHandlerTypes';
 import { READING_SIZE_DEFAULT } from '../utils/readingSize';
 import FocusSplitter from './FocusSplitter';
+import { buildAssignmentLink } from '../utils/assignmentLink';
 import { useFocusArrangement } from '../hooks/useFocusArrangement';
 import {
   FOCUS_FILL_MIN_WIDTH,
@@ -239,6 +240,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
 }) => {
   const { currentCourse, currentTopic, currentSubTopic, currentDotPoint, currentPrompt } =
     currentSelection;
+  // The question's own link, printed on its sheet as a QR code for live marking.
+  const liveLink = buildAssignmentLink(statePath) ?? undefined;
 
   // The syllabus this question sits under, in the shape the term classifier
   // reads. Memoised because it is a dependency of the live metrics: rebuilt
@@ -901,6 +904,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           <div className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-1">
             <PromptDisplay
               prompt={currentPrompt}
+              liveLink={liveLink}
               syllabus={syllabusPlacement}
               isEnriching={isEnriching}
               enrichError={enrichError}
@@ -929,6 +933,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               minFooterHeight={syncedFooter}
               minTotalHeight={syncedTotal}
               breadcrumb={crumbs.map((c) => c.label)}
+              courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
               showToast={showToast}
             />
@@ -949,6 +954,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           >
             <PromptDisplay
               prompt={currentPrompt}
+              liveLink={liveLink}
               syllabus={syllabusPlacement}
               isEnriching={isEnriching}
               enrichError={enrichError}
@@ -988,6 +994,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
                     : undefined
               }
               breadcrumb={crumbs.map((c) => c.label)}
+              courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
               showToast={showToast}
             />

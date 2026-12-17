@@ -10,6 +10,7 @@
 // each length, and a review that only looks at the middle case misses both the
 // under-full page and the overflowing one.
 
+import type { ExportWritingPromptOptions, PromptForSheet } from '../../pdf/exportWritingPrompt';
 import type { EvaluationExportData } from '../../pdf/buildBlocks';
 import { getBandForMark, getCommandTermInfo, getNextLevelTarget } from '../../data/commandTerms';
 import type { PromptVerb } from '../../types';
@@ -923,4 +924,98 @@ export const REPORT_SAMPLES: {
   { name: 'R8-student-course-filter', report: courseFilteredReport },
   { name: 'R9-class-120', report: classReport120 },
   { name: 'R10-stress-long-names', report: stressReport },
+];
+
+/**
+ * Printable writing prompts: a student's sheet with a long syllabus path (the
+ * breadcrumb must still fit one line) and a teacher's, with the live-marking code.
+ * Questions as shipped in the Software Engineering course.
+ */
+export const WRITING_PROMPT_SAMPLES: Array<{
+  name: string;
+  options: Omit<ExportWritingPromptOptions, 'onToast' | 'onProgress'>;
+}> = [
+  {
+    name: 'writing-prompt-student-explain',
+    options: {
+      prompt: {
+        question:
+          'Explain how code optimisation can improve the performance of the timetable program, and why readability must still be considered during the change.',
+        verb: 'EXPLAIN',
+        totalMarks: 6,
+        scenario:
+          'Hypothetical: A software engineering team has a working program that builds a school timetable. A senior developer proposes rewriting the sorting and search code to run faster, but a junior developer warns that the new code will be harder for new team members to read.',
+        markingCriteria:
+          "6 marks: Explains how specific optimisations improve the timetable program's performance and why readability must be weighed against them, with a reasoned conclusion\n5 marks: Explains how specific optimisations improve performance with relevant examples, and identifies a readability trade-off\n4 marks: Explains some optimisations and their effect on performance\n3 marks: Describes an optimisation with a general link to the timetable program\n2 marks: Identifies a simple optimisation or its effect on performance, with brief detail\n1 mark: Provides some relevant information about making code faster",
+        keywords: [
+          'code optimisation',
+          'software engineering',
+          'efficiency',
+          'resources',
+          'readability',
+          'maintainability',
+        ],
+        markerNotes: [
+          'Strong answers explain the performance effect of each optimisation, not just what the change is.',
+          'Reward a balanced view that weighs faster performance against readability and maintainability.',
+          'Credit links to the timetable program, such as the sorting and search code.',
+        ],
+        commonStudentErrors: [
+          'Explaining optimisation as making code shorter, which does not always make it faster.',
+          'Ignoring readability and claiming the fastest code is always the best.',
+          'Describing optimisation in general without linking it to the timetable program.',
+        ],
+      } as PromptForSheet,
+      course: 'Software Engineering',
+      courseYear: 'Year 11',
+      path: [
+        'The object-oriented paradigm',
+        'Understanding OOP',
+        'Apply methods to improve code efficiency, readability and maintainability, including code optimisation and refactoring techniques',
+      ],
+      printedBy: { name: 'Sam Lee', role: 'student' },
+      printedOn: new Date('2026-12-17T09:00:00+11:00'),
+      liveUrl:
+        'https://4bzdog.github.io/HSC-Writing-Master/?assign=course-0b1c2d3e-4f50-6172-8394-a5b6c7d8e9f0,topic-1b1c2d3e-4f50-6172-8394-a5b6c7d8e9f0,sub-2b1c2d3e-4f50-6172-8394-a5b6c7d8e9f0,dot-3b1c2d3e-4f50-6172-8394-a5b6c7d8e9f0,prompt-4b1c2d3e-4f50-6172-8394-a5b6c7d8e9f0',
+    },
+  },
+  {
+    name: 'writing-prompt-teacher-evaluate',
+    options: {
+      prompt: {
+        question:
+          "Evaluate how well the restructured program's mainline, subroutines and stubs support ease of maintenance when the club modifies it next term.",
+        verb: 'EVALUATE',
+        totalMarks: 6,
+        scenario:
+          'Hypothetical: A school club has a restructured OOP program for running raffles. Two members plan to modify the program next term, but one has little experience with the code, and the club keeps no record of earlier versions.',
+        markingCriteria:
+          "6 marks: Evaluates how well the design supports maintenance, weighing its structure against version control and regular backup, with a reasoned judgement\n5 marks: Evaluates the design's support for maintenance with relevant evidence from the scenario\n4 marks: Discusses some strengths and weaknesses of the design for maintenance, with some reasons\n3 marks: Describes features of the mainline or subroutines with a general comment on maintenance\n2 marks: Identifies ONE strength or weakness of the program's design with brief detail\n1 mark: Provides some relevant information about the program",
+        keywords: [
+          'OOP programming code',
+          'mainline',
+          'subroutine',
+          'stubs',
+          'version control',
+          'regular backup',
+          'maintenance',
+        ],
+        markerNotes: [
+          'Strong answers weigh the structural strengths of the design against the process risks, such as no version control or regular backup.',
+          'Reward evidence from the scenario, such as the member who has little experience with the code.',
+          'Look for a reasoned judgement and specific practices, not a general statement that the program is good.',
+        ],
+        commonStudentErrors: [
+          'Judging maintenance only by how the program looks rather than by how easily it can be changed.',
+          'Describing version control as a backup of the program rather than a record of changes.',
+          'Stating that a stub is a finished part of the program that needs no testing.',
+        ],
+      } as PromptForSheet,
+      course: 'Software Engineering',
+      path: ['The object-oriented paradigm', 'Programming in OOP', 'Modify a program'],
+      printedBy: { name: 'Mr Forbes', role: 'teacher' },
+      printedOn: new Date('2026-12-17T09:00:00+11:00'),
+      liveUrl: 'https://4bzdog.github.io/HSC-Writing-Master/?assign=c,t,s,d,p',
+    },
+  },
 ];

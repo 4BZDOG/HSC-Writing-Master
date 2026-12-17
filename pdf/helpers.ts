@@ -425,7 +425,7 @@ export interface RunningHeadOptions extends TextStyleCtx {
  * beneath. It stands in the header band, from the top margin down, and is kept
  * small on purpose: it is the product, not the report's title.
  */
-const drawLetterhead = (doc: JsPdfLike, opts: RunningHeadOptions): void => {
+export const drawLetterhead = (doc: JsPdfLike, opts: RunningHeadOptions): void => {
   const { pScale, margin } = opts;
   const tile = LETTERHEAD.tileBaseMm * pScale;
   drawBrandMark(doc, margin, margin, tile, { onTile: true });
@@ -496,7 +496,14 @@ export const drawRunningHead = (doc: JsPdfLike, opts: RunningHeadOptions): void 
   }
 };
 
-/** Dashed Name / Class / Date rules, drawn by the masthead block. */
+/** What a fill-in already holds: the signed-in student's name and the date, on a printed prompt. */
+export type FieldValues = Partial<Record<'Name' | 'Class' | 'Date', string>>;
+
+/**
+ * Dashed Name / Class / Date rules, drawn by the masthead block. A field given a
+ * value is filled in, in ink on its rule, so a sheet printed by a signed-in student
+ * already says whose it is; the others stay blank for a pen.
+ */
 export const drawFields = (
   doc: JsPdfLike,
   ctx: TextStyleCtx,
@@ -504,7 +511,8 @@ export const drawFields = (
   y: number,
   width: number,
   pScale: number,
-  muted: [number, number, number]
+  muted: [number, number, number],
+  values: FieldValues = {}
 ): number => {
   const fieldPt = 7.5 * pScale;
   const lineW = width;
@@ -520,6 +528,28 @@ export const drawFields = (
     doc.setLineDashPattern([0.6 * pScale, 0.6 * pScale], 0);
     doc.line(x + labelW + 1.5 * pScale, fy + 0.5 * pScale, x + lineW, fy + 0.5 * pScale);
     doc.setLineDashPattern([], 0);
+    const value = values[label as keyof FieldValues]?.trim();
+    if (value) {
+      const valueX = x + labelW + 2.5 * pScale;
+      const room = x + lineW - valueX;
+      // One line, clipped with an ellipsis: a long email must not run off the rule.
+      let shown = toText(value);
+      setStyle(doc, ctx, fieldPt + 1, 'normal', [17, 17, 17]);
+      if (doc.getTextWidth(shown) > room) {
+        while (shown.length > 1 && doc.getTextWidth(shown + '\u2026') > room) {
+          shown = shown.slice(0, -1);
+        }
+        shown = shown.trimEnd() + '\u2026';
+      }
+      drawText(doc, shown, {
+        ...ctx,
+        x: valueX,
+        y: fy - 0.2 * pScale,
+        fontPt: fieldPt + 1,
+        style: 'normal',
+        color: [17, 17, 17],
+      });
+    }
     fy += fieldPt * 1.9 * MM_PER_PT;
   }
   return fy - y;

@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useMemo, useRef, useCallback, useId } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { createPortal } from 'react-dom';
-import { Prompt, UserRole, CourseOutcome } from '../types';
+import { Prompt, UserRole, CourseOutcome, User } from '../types';
+import { authService } from '../services/authService';
 import { canCurateContent, canUseAiGeneration } from '../utils/permissions';
 import {
   describeAccess,
@@ -117,6 +118,10 @@ interface PromptDisplayProps {
    *  scenario stays open and its Show/Hide toggle is not offered. */
   scenarioAlwaysOpen?: boolean;
   breadcrumb?: string[];
+  /** The course's syllabus year when it is not the Year 12 default, for the printed sheet. */
+  courseYear?: string;
+  /** The link that opens this question in the app, printed as a QR code for live marking. */
+  liveLink?: string;
   /** The syllabus above this question. The filler list of terms marks the ones
    *  the question names itself, so it says the same thing as the Syllabus Terms
    *  panel rather than showing the same terms as if they were interchangeable. */
@@ -426,6 +431,24 @@ const ProvenanceEditor: React.FC<{
   );
 };
 
+/**
+ * Who is printing the sheet, as the exporter names them. A student's sheet arrives
+ * with their name and the date filled in; a teacher's carries "Set by" in the
+ * letterhead and leaves the Name line blank for the class. A guest or a parent
+ * prints a blank sheet. The role is the account's own, not the panel's: in Focus
+ * Mode a teacher sees the student view, but still prints as the teacher.
+ */
+export const sheetPrinter = (
+  user: User | null
+): { name: string; role: 'student' | 'teacher' } | undefined => {
+  if (!user) return undefined;
+  const name = (user.displayName || user.username || '').trim();
+  if (!name) return undefined;
+  if (user.role === 'user') return { name, role: 'student' };
+  if (user.role === 'teacher' || user.role === 'admin') return { name, role: 'teacher' };
+  return undefined;
+};
+
 const PromptDisplay: React.FC<PromptDisplayProps> = ({
   prompt,
   isEnriching,
@@ -454,6 +477,8 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   focusFrame,
   scenarioAlwaysOpen = false,
   breadcrumb,
+  courseYear,
+  liveLink,
   syllabus,
   examMode = false,
   showToast,
@@ -509,9 +534,14 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
       const prefs = readPdfPreferences();
       await exporter.exportWritingPromptPdf({
         prompt,
-        context: breadcrumb?.join(' › '),
+        // The first crumb is the course; the rest are the syllabus path beneath it.
+        course: breadcrumb?.[0],
+        courseYear,
+        path: breadcrumb?.slice(1),
         pageSize: prefs.pageSize,
         showFields: prefs.showFields,
+        printedBy: sheetPrinter(authService.getCurrentUser()),
+        liveUrl: liveLink,
         onToast: showToast ? (message, type) => showToast(message, type ?? 'info') : undefined,
       });
     } catch {

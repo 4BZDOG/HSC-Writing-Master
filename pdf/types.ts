@@ -707,6 +707,11 @@ export interface JsPdfLike {
   restoreGraphicsState?(): JsPdfLike;
   setCurrentTransformationMatrix?(matrix: unknown): JsPdfLike;
   Matrix?: new (a: number, b: number, c: number, d: number, e: number, f: number) => unknown;
+  /**
+   * A clickable area over what is already drawn, so a printed sheet read on a
+   * screen opens its link. Optional: an engine without it prints the same page.
+   */
+  link?(x: number, y: number, w: number, h: number, options: { url: string }): JsPdfLike;
   /** Document bookmarks, so a multi-page report has an outline to jump by. */
   outline?: { add(parent: unknown, title: string, options: { pageNumber: number }): unknown };
   setProperties(props: {
