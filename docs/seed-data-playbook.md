@@ -127,17 +127,21 @@ syllabus's first HSC year on NESA's syllabus page rather than trusting this tabl
   "Section II (40 marks). Allow about 1 hour and 15 minutes for this section.", with the
   attempt line only where it is a choice ("Attempt either Question 26 or Question 27.").
 - **One question for a question set once per text.** Where the paper sets the same
-  question once per prescribed text, the seed holds one question on "your prescribed
-  text": `hscQuestionNumber` lists the parts or questions (`"6(a)–(n)"`,
+  question once per prescribed text, the seed holds one question on "a text you have
+  studied", since a student's school may set another text or the list may have changed
+  since the paper: `hscQuestionNumber` lists the parts or questions (`"6(a)–(n)"`,
   `"1(a), (b), (d), (j)"`, `"2–8"`), there is no `hscText`, marker notes, errors and terms
   are written for any text, and every part's exemplars are kept with `prescribedText`
   naming their text. Where only the concept, view, quotation or feature changes by text,
-  the question names "the concept set for it" and the scenario lists each text with its
-  own (a `- Text: concept` line each), so a student finds theirs. Parts that print an
-  extract or image from each text stay separate, one per text, because a question holds
-  one stimulus. `scripts/consolidatePerTextQuestions.mjs` makes the merges (December 2026)
-  and writes `data/mergedPromptIds.ts`, which moves a student's attempts, drafts and work
-  packs on a removed question to the merged one.
+  the question names "the concept you have chosen for it" and the scenario lists each
+  text with its own (a `- Text: concept` line each), so a student finds theirs, and its
+  opening line says to choose the one that fits best for a text not listed. Parts that
+  print an extract or image from each text stay separate, one per text, because a
+  question holds one stimulus; the app lets a student answer one on their own text
+  instead (`utils/ownTextAnswer.ts` words the stem for any text and folds the extract
+  away). `scripts/consolidatePerTextQuestions.mjs` makes the merges and keeps their
+  wording up to date (December 2026), and writes `data/mergedPromptIds.ts`, which moves
+  a student's attempts, drafts and work packs on a removed question to the merged one.
 - **Marking guide:** NESA's rows as "N marks: …" lines, top row first, bullets joined
   with semicolons. A past paper's guide is held only to being a sound ladder
   (`guideStructureProblem`); generated questions are held to the app's rows.

@@ -3960,7 +3960,7 @@
                   },
                   {
                     "id": "prompt-ea-95",
-                    "question": "To what extent does the exploration of human experience in your prescribed text invite you to reconsider your understanding of the concept set for it?",
+                    "question": "To what extent does the exploration of human experience in a text you have studied invite you to reconsider your understanding of the concept you have chosen for it?",
                     "totalMarks": 20,
                     "verb": "ASSESS",
                     "linkedOutcomes": [
@@ -3968,7 +3968,7 @@
                       "EAV-12-06"
                     ],
                     "markerNotes": [
-                      "Each part set one concept for one text, so the response must work with the concept set for the text the student studied. An answer that drifts to another concept, or treats the concept as a general theme, has not answered its part.",
+                      "Each part set one concept for one text. A student on a listed text works with the concept set for it; a student on any other text chooses one of the listed concepts and should make clear which. Either way the response stays with that one concept: an answer that drifts to another concept, or treats the concept as a general theme, has not answered the question.",
                       "The question asks to what extent the text invites a reconsideration. The strongest answers show a common or earlier understanding of the concept, then how the text complicates, extends or qualifies it, and say where the reconsideration stops.",
                       "The reconsideration comes from the exploration of human experience. Strong responses ground the concept in particular characters, voices or moments, and show how the composer’s choices of form and language shape the reader’s or audience’s response.",
                       "A sustained judgement on the extent, tested against more than one part of the text, separates the top range from responses that agree with the question and then illustrate it."
@@ -3976,7 +3976,7 @@
                     "commonStudentErrors": [
                       "Defining the concept in general terms and then retelling the text, without showing how the text changes that understanding.",
                       "Agreeing that the text invites a reconsideration without judging how far, so the “to what extent” is never answered.",
-                      "Writing about the concept set for another text, or about human experience in general, instead of the concept set for the student’s own text.",
+                      "Moving between concepts, or writing about human experience in general, instead of staying with the one concept the response is built on.",
                       "Relying on one scene or character, so the response cannot show how the whole text shapes the reconsideration."
                     ],
                     "keywords": [
@@ -4367,7 +4367,7 @@
                         "prescribedText": "Waste Land"
                       }
                     ],
-                    "scenario": "The paper set this question once for each prescribed text, each with its own concept. The concept for each text:\n- All the Light We Cannot See: courage\n- Vertigo: resilience\n- Nineteen Eighty-Four: loneliness\n- Past the Shallows: loss\n- Rosemary Dobson: ageing\n- Kenneth Slessor: struggle\n- Rainbow’s End: acceptance\n- The Crucible: love\n- The Merchant of Venice: deception\n- The Boy Behind the Curtain: independence\n- I am Malala: strength\n- Billy Elliot: commitment\n- Go Back to Where You Came From: fear\n- Waste Land: power\n\nYour answer will be assessed on how well you: demonstrate understanding of human experiences in texts; analyse, explain and assess the ways human experiences are represented in texts; organise, develop and express ideas using language appropriate to audience, purpose and context.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own concept, listed below. If you studied a listed text, use its concept; for any other text, choose the concept that fits it best.\n- All the Light We Cannot See: courage\n- Vertigo: resilience\n- Nineteen Eighty-Four: loneliness\n- Past the Shallows: loss\n- Rosemary Dobson: ageing\n- Kenneth Slessor: struggle\n- Rainbow’s End: acceptance\n- The Crucible: love\n- The Merchant of Venice: deception\n- The Boy Behind the Curtain: independence\n- I am Malala: strength\n- Billy Elliot: commitment\n- Go Back to Where You Came From: fear\n- Waste Land: power\n\nYour answer will be assessed on how well you: demonstrate understanding of human experiences in texts; analyse, explain and assess the ways human experiences are represented in texts; organise, develop and express ideas using language appropriate to audience, purpose and context.",
                     "isPastHSC": true,
                     "hscYear": 2019,
                     "hscQuestionNumber": "6(a)–(n)",
@@ -4512,7 +4512,7 @@
                   },
                   {
                     "id": "prompt-ea-111",
-                    "question": "How does the composer of your prescribed text represent the emotions arising from human experiences through the features of its form? In your response, make reference to your prescribed text.",
+                    "question": "How does the composer of a text you have studied represent the emotions arising from human experiences through the features of its form? In your response, make reference to the text.",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
@@ -6670,7 +6670,7 @@
                   },
                   {
                     "id": "prompt-ea-122",
-                    "question": "Evaluate the role of the concept set for your pair of prescribed texts in enhancing your appreciation of the textual connections between these texts. In your response, make close reference to both of your prescribed texts.",
+                    "question": "Evaluate the role of the concept you have chosen in enhancing your appreciation of the textual connections between a pair of texts you have studied. In your response, make close reference to both texts.",
                     "totalMarks": 20,
                     "verb": "EVALUATE",
                     "linkedOutcomes": [
@@ -6678,7 +6678,7 @@
                       "EAV-12-03"
                     ],
                     "markerNotes": [
-                      "Each part set one concept for one pair of texts. The response must evaluate the role of that concept, judging how far it enhances appreciation of the textual connections, rather than tracing the concept through each text separately.",
+                      "Each part set one concept for one pair of texts. The response must evaluate the role of one concept (the concept set for the student’s pair, or for a pair not listed, the concept they chose), judging how far it enhances appreciation of the textual connections, rather than tracing the concept through each text separately.",
                       "Strong responses show the concept working at more than one level: as an idea in each text, and as part of how the later composer responds to the earlier text.",
                       "Close reference to both texts is required throughout. The best answers set a moment in one text against a moment in the other and say what the connection reveals.",
                       "Module A asks how composers are influenced by another text’s concepts and values. Top responses connect the concept to the contexts of both texts and to the later composer’s choices."
@@ -6888,7 +6888,7 @@
                         "band": 3
                       }
                     ],
-                    "scenario": "The paper set this question once for each pair of prescribed texts, each with its own concept. The concept for each pair:\n- King Richard III and Looking for Richard: strategy\n- Mrs Dalloway and The Hours: conformity\n- The Stranger and The Meursault Investigation: alienation\n- John Donne and W;t: humility\n- John Keats and Bright Star: creativity\n- Ariel and Birthday Letters: reinvention\n- The Tempest and Hag-Seed: artistry\n\nYour answer will be assessed on how well you: demonstrate understanding of how composers are influenced by another text’s concepts and values; evaluate the relationships between texts and contexts; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set this question once for each pair of prescribed texts, each with its own concept, listed below. If you studied a listed pair, use its concept; for any other pair, choose the concept that fits it best.\n- King Richard III and Looking for Richard: strategy\n- Mrs Dalloway and The Hours: conformity\n- The Stranger and The Meursault Investigation: alienation\n- John Donne and W;t: humility\n- John Keats and Bright Star: creativity\n- Ariel and Birthday Letters: reinvention\n- The Tempest and Hag-Seed: artistry\n\nYour answer will be assessed on how well you: demonstrate understanding of how composers are influenced by another text’s concepts and values; evaluate the relationships between texts and contexts; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "1(a)–(g)",
@@ -8094,17 +8094,17 @@
                   },
                   {
                     "id": "prompt-ea-135",
-                    "question": "How has your study of your prescribed text altered and expanded your understanding of the concept set for it? In your response, make detailed reference to your prescribed text. If you studied poetry, make detailed reference to at least TWO of the prescribed poems.",
+                    "question": "How has your study of a text altered and expanded your understanding of the concept you have chosen for it? In your response, make detailed reference to the text you have studied. If you studied poetry, make detailed reference to at least TWO poems.",
                     "totalMarks": 20,
                     "verb": "DISCUSS",
                     "linkedOutcomes": [
                       "EAV-12-01"
                     ],
                     "markerNotes": [
-                      "Each part set one concept for one text. The response must show how the study of that text has altered and expanded the student’s understanding of the concept set for it, not of the text’s themes in general.",
+                      "Each part set one concept for one text. The response must show how the study of the text has altered and expanded the student’s understanding of one concept (the concept set for their text, or for a text not listed, the concept they chose), not of the text’s themes in general.",
                       "“Altered and expanded” asks for a change. Strong responses show a common or earlier understanding of the concept, then what the text adds to it, complicates or overturns.",
                       "Module B values the text’s distinctive language and stylistic qualities. The best answers show, through detailed reference, how the composer’s choices of form, structure and language shape the new understanding.",
-                      "The poetry parts asked for detailed reference to at least two prescribed poems. A response on poetry that works from one poem has not met the question."
+                      "The poetry parts asked for detailed reference to at least two poems. A response on poetry that works from one poem has not met the question."
                     ],
                     "commonStudentErrors": [
                       "Defining the concept and listing where it appears in the text, without showing how the understanding has changed.",
@@ -8446,7 +8446,7 @@
                         "band": 3
                       }
                     ],
-                    "scenario": "The paper set this question once for each prescribed text, each with its own concept. The concept for each text:\n- Emma: dependency\n- Great Expectations: duty\n- An Artist of the Floating World: tradition\n- T S Eliot: entrapment\n- David Malouf: connection\n- A Doll’s House: survival\n- Under Milk Wood: disconnection\n- The Hare with Amber Eyes: legacy\n- Speak, Memory: dislocation\n- Good Night, and Good Luck: integrity\n- Unfolding Florence: deception\n- King Henry IV, Part 1: dishonour\n\nYour answer will be assessed on how well you: demonstrate an informed understanding of the ideas expressed in the text; evaluate the text’s distinctive language and stylistic qualities; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own concept, listed below. If you studied a listed text, use its concept; for any other text, choose the concept that fits it best.\n- Emma: dependency\n- Great Expectations: duty\n- An Artist of the Floating World: tradition\n- T S Eliot: entrapment\n- David Malouf: connection\n- A Doll’s House: survival\n- Under Milk Wood: disconnection\n- The Hare with Amber Eyes: legacy\n- Speak, Memory: dislocation\n- Good Night, and Good Luck: integrity\n- Unfolding Florence: deception\n- King Henry IV, Part 1: dishonour\n\nYour answer will be assessed on how well you: demonstrate an informed understanding of the ideas expressed in the text; evaluate the text’s distinctive language and stylistic qualities; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2022,
                     "hscQuestionNumber": "2(a)–(l)",
@@ -11199,14 +11199,14 @@
                   },
                   {
                     "id": "prompt-ea-127",
-                    "question": "To what extent does the view set for your prescribed text align with your understanding of the text? In your response, make close reference to your prescribed text.",
+                    "question": "To what extent does the view you have chosen align with your understanding of a text you have studied? In your response, make close reference to the text.",
                     "totalMarks": 20,
                     "verb": "ASSESS",
                     "linkedOutcomes": [
                       "EAV-12-01"
                     ],
                     "markerNotes": [
-                      "Each part quoted a different view of one prescribed text. The response must test the view set for the text the student studied and reach a verdict on how far it aligns with their understanding.",
+                      "Each part quoted a different view of one prescribed text. The response must test one view (the view set for the student’s text, or for a text not listed, the view they chose) and reach a verdict on how far it aligns with their understanding.",
                       "Most views make more than one claim, such as three nouns or two contrasting ideas. Strong responses separate the claims, test each against particular moments in the text and say where the view holds and where it does not.",
                       "Module B asks for an informed understanding of the text’s ideas and an evaluation of its distinctive language and stylistic qualities. The strongest answers show how the composer’s style supports or resists the view, rather than arguing from plot alone.",
                       "The understanding is the student’s own, but it has to be argued from close reference. Answers that agree with the view in the opening and then illustrate it rarely reach the top rows."
@@ -11551,7 +11551,7 @@
                         "band": 3
                       }
                     ],
-                    "scenario": "The paper set this question once for each prescribed text, each with its own view of the text. The view for each text:\n- Emma: ‘A world of triviality, awkwardness and miseducation.’\n- Great Expectations: ‘Almost anybody can be reformed, but not everybody can be redeemed.’\n- An Artist of the Floating World: ‘An exploration of unreliability, ambiguity and contradiction.’\n- T S Eliot: ‘People are half-alive, hungry for any form of spiritual experience.’\n- David Malouf: ‘An innovative alignment of landscape, mind and memory.’\n- A Doll’s House: ‘Adults in children’s clothing, self-indulgent monsters.’\n- Under Milk Wood: ‘Infantile, idiotically comic yet strangely moving.’\n- The Hare with Amber Eyes: ‘History provides the momentum, memoir the emotion.’\n- Speak, Memory: ‘Moments of idealised remembrance create a different notion of time.’\n- Good Night, and Good Luck: ‘No one changes; no one grows. A disturbing paralysis prevails.’\n- Unfolding Florence: ‘A portrait of a conservative and futile rebellion.’\n- King Henry IV, Part 1: ‘Comedy steps into the path of history and is crushed.’\n\nYour answer will be assessed on how well you: demonstrate an informed understanding of the ideas expressed in the text; evaluate the text’s distinctive language and stylistic qualities; organise, develop and express ideas using language appropriate to audience, purpose and form.",
+                    "scenario": "The paper set this question once for each prescribed text, each with its own view of the text, listed below. If you studied a listed text, use its view; for any other text, choose the view that fits it best.\n- Emma: ‘A world of triviality, awkwardness and miseducation.’\n- Great Expectations: ‘Almost anybody can be reformed, but not everybody can be redeemed.’\n- An Artist of the Floating World: ‘An exploration of unreliability, ambiguity and contradiction.’\n- T S Eliot: ‘People are half-alive, hungry for any form of spiritual experience.’\n- David Malouf: ‘An innovative alignment of landscape, mind and memory.’\n- A Doll’s House: ‘Adults in children’s clothing, self-indulgent monsters.’\n- Under Milk Wood: ‘Infantile, idiotically comic yet strangely moving.’\n- The Hare with Amber Eyes: ‘History provides the momentum, memoir the emotion.’\n- Speak, Memory: ‘Moments of idealised remembrance create a different notion of time.’\n- Good Night, and Good Luck: ‘No one changes; no one grows. A disturbing paralysis prevails.’\n- Unfolding Florence: ‘A portrait of a conservative and futile rebellion.’\n- King Henry IV, Part 1: ‘Comedy steps into the path of history and is crushed.’\n\nYour answer will be assessed on how well you: demonstrate an informed understanding of the ideas expressed in the text; evaluate the text’s distinctive language and stylistic qualities; organise, develop and express ideas using language appropriate to audience, purpose and form.",
                     "isPastHSC": true,
                     "hscYear": 2019,
                     "hscQuestionNumber": "2–8",

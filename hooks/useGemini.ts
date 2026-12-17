@@ -37,6 +37,7 @@ import { getCommandTermInfo, getPromptTermInfo } from '../data/commandTerms';
 import { rewriteSampleNote, rewriteTarget } from '../components/feedback/rewriteText';
 import { generateId } from '../utils/idUtils';
 import { readStoredWritingMode } from '../utils/writingModeStore';
+import { promptAsAnswered } from '../utils/ownTextAnswer';
 import {
   addAndPruneSampleAnswers,
   mergeCourseContents,
@@ -359,9 +360,11 @@ export const useGemini = ({
         // The syllabus above the question, so the marker can tell the terms
         // the question is built on from the ones that merely support it — the
         // same context keyword generation already gets.
+        // Sent as the student answered it: an extract question they chose to
+        // answer on their own text goes with that wording, not the extract.
         const result = await gemini.evaluateAnswer(
           answer,
-          prompt,
+          promptAsAnswered(prompt),
           undefined,
           buildSyllabusContext(),
           // Not asked for when the plan withholds it: the server would strip it,
@@ -641,7 +644,11 @@ export const useGemini = ({
         // write. The helper is also where the two edges live — a question whose
         // ceiling band the student already occupies, and a target that must
         // never land at or below the mark they already earned.
-        const improved = await gemini.improveAnswer(originalAnswer, prompt, evaluation);
+        const improved = await gemini.improveAnswer(
+          originalAnswer,
+          promptAsAnswered(prompt),
+          evaluation
+        );
         const { text, mark: targetMark, band: targetBand, keyChanges } = improved;
 
         // The improved answer goes into the question's sample answers, labelled as
