@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import {
   loadLivePrices,
   mergePlanPrices,
@@ -8,6 +8,12 @@ import {
   type PlanPriceText,
 } from '../services/livePrices';
 import { courseUnlocksEnabled } from '../services/courseAccess';
+import {
+  courseUnlocksDemoMode,
+  getDemoState,
+  subscribeDemoState,
+} from '../services/courseUnlockDemo';
+import { formatAudAmount } from '../services/livePrices';
 
 /**
  * The price text for the screens: the live Stripe price where one has arrived,
@@ -41,12 +47,20 @@ export const useLivePrices = (): PlanPriceText => {
  * The one-off course unlock price, or null when there is none to show. With unlocks
  * off this asks for nothing: the price request is only made where a price is shown.
  */
+const demoPriceAmount = (): number | null =>
+  courseUnlocksDemoMode() ? getDemoState().settings.priceAmount : null;
+
 export const useCourseUnlockPrice = (): OneOffPrice | null => {
   const enabled = courseUnlocksEnabled();
-  const [live, setLive] = useState<LivePrices | null>(() => (enabled ? peekLivePrices() : null));
+  const demo = courseUnlocksDemoMode();
+  // The test site has no /api/prices: its price is the one set in the test panel.
+  const demoAmount = useSyncExternalStore(subscribeDemoState, demoPriceAmount, demoPriceAmount);
+  const [live, setLive] = useState<LivePrices | null>(() =>
+    enabled && !demo ? peekLivePrices() : null
+  );
 
   useEffect(() => {
-    if (!enabled) return;
+    if (!enabled || demo) return;
     let active = true;
     void loadLivePrices().then((prices) => {
       if (active) setLive(prices);
@@ -54,7 +68,16 @@ export const useCourseUnlockPrice = (): OneOffPrice | null => {
     return () => {
       active = false;
     };
-  }, [enabled]);
+  }, [enabled, demo]);
 
-  return enabled ? (live?.courseUnlock ?? null) : null;
+  if (!enabled) return null;
+  if (demo && demoAmount !== null) {
+    return {
+      amount: demoAmount,
+      currency: 'aud',
+      display: formatAudAmount(demoAmount),
+      taxBehavior: 'inclusive',
+    };
+  }
+  return live?.courseUnlock ?? null;
 };

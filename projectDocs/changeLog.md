@@ -1,5 +1,13 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-17 (Course unlocks: review fixes and a test site)
+
+- **Fixed.** Returning from the server's mock course-unlock checkout (Stripe not set up) showed "Payment received" and waited for an unlock that could never come. It now says it was a test checkout and that nothing was charged (`hooks/useCourseUnlocks.ts`, `parseCourseUnlockReturn`).
+- **Fixed.** A course the catalogue marks as needing no unlock was shown with a lock and opened the unlock dialog, though the server lets it be marked. The client now reads the catalogue too (`loadCourseCatalogue` in `services/courseAccess.ts`).
+- **Added.** The webhook records a course unlock paid by a delayed method on `checkout.session.async_payment_succeeded`. The checkout is card-only, so this is a guard for later.
+- **Added.** Tools → Billing → Course unlocks, for admins: why each course is open or locked, the newest unlocks with Revoke, a Grant form, and the catalogue switch (`components/CourseUnlocksPanel.tsx`, `services/courseUnlockAdminService.ts`).
+- **Added.** The GitHub Pages test site runs course unlocks with a test checkout that charges nothing, and a header button that opens the panel for every demo account. Every setting, grant, revoke, refund and expiry can be tried there, and it all stays in the browser (`services/courseUnlockDemo.ts`, `VITE_COURSE_UNLOCKS_DEMO`).
+
 ## [Unreleased] - 2026-12-15 (Handwritten answers: printed writing-prompt sheets)
 
 - **Changed.** A photo or PDF of a printed writing prompt (`pdf/exportWritingPrompt.ts`) now transcribes only the handwriting on its ANSWER lines and later ruled pages. The printed WRITING PROMPT heading, course line, verb and marks line, Name / Class / Date boxes, question, SCENARIO, "Full-mark answer" line, running heads and footer are left out. The transcription's notes say once that only the answer lines were read (`transcribeHandwriting` in `services/geminiService.ts`).

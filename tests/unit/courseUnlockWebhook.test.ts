@@ -236,6 +236,35 @@ describe('stripe-webhook: a course-unlock checkout', () => {
     expect(linkStripeCustomerMock).not.toHaveBeenCalled();
   });
 
+  it('records the unlock when a delayed payment succeeds later, once', async () => {
+    await deliver(
+      event('checkout.session.completed', courseSession({ payment_status: 'unpaid' }), 'evt_a')
+    );
+    expect(unlocks).toHaveLength(0);
+
+    const res = await deliver(
+      event('checkout.session.async_payment_succeeded', courseSession(), 'evt_b')
+    );
+    expect(res.statusCode).toBe(200);
+    expect(unlocks).toHaveLength(1);
+    expect(unlocks[0]).toMatchObject({ user_id: 'user-1', course_id: 'course-hsc-chemistry' });
+
+    await deliver(event('checkout.session.async_payment_succeeded', courseSession(), 'evt_c'));
+    expect(unlocks).toHaveLength(1);
+  });
+
+  it('ignores an async payment success for a subscription session', async () => {
+    const res = await deliver(
+      event(
+        'checkout.session.async_payment_succeeded',
+        courseSession({ metadata: {}, mode: 'subscription', customer: 'cus_1' })
+      )
+    );
+    expect(res.statusCode).toBe(200);
+    expect(writes).toHaveLength(0);
+    expect(linkStripeCustomerMock).not.toHaveBeenCalled();
+  });
+
   it('answers 500 and releases the claim when the write fails, so Stripe retries', async () => {
     unlockWriteError = { message: 'connection reset' };
     const res = await deliver(event('checkout.session.completed', courseSession()));

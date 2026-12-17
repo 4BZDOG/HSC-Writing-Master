@@ -27,7 +27,8 @@ export type ModalName =
   | 'courseRequest'
   | 'legalDocuments'
   | 'progressReport'
-  | 'courseUnlock';
+  | 'courseUnlock'
+  | 'courseUnlocksPanel';
 
 export type RenameTarget = {
   type: 'course' | 'topic' | 'subTopic' | 'dotPoint' | 'prompt';

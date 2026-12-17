@@ -10,6 +10,7 @@ import {
   HardDrive,
   KeyRound,
   LineChart,
+  LockKeyhole,
   ShieldCheck,
   SlidersHorizontal,
 } from 'lucide-react';
@@ -397,6 +398,11 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
                   icon={CreditCard}
                   label="Billing Overview (subscriptions, renewals, webhook)"
                   onSelect={() => runTool(() => openModal('billingOverview'))}
+                />
+                <ToolItem
+                  icon={LockKeyhole}
+                  label="Course unlocks (catalogue, grants, refunds)"
+                  onSelect={() => runTool(() => openModal('courseUnlocksPanel'))}
                 />
               </ToolGroup>
             )}

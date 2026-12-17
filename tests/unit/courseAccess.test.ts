@@ -290,19 +290,22 @@ describe('parseCourseUnlockReturn', () => {
   it('reads the course from the #/course-unlocked return route', () => {
     expect(parseCourseUnlockReturn('#/course-unlocked?course=course-chem')).toEqual({
       courseId: 'course-chem',
+      test: false,
     });
   });
 
   it('accepts the route without a course, and drops a course id that is not shaped like one', () => {
-    expect(parseCourseUnlockReturn('#/course-unlocked')).toEqual({ courseId: null });
+    expect(parseCourseUnlockReturn('#/course-unlocked')).toEqual({ courseId: null, test: false });
     expect(parseCourseUnlockReturn('#/course-unlocked?course=%3Cscript%3E')).toEqual({
       courseId: null,
+      test: false,
     });
   });
 
-  it('treats the mock return route the same as the success route', () => {
+  it('marks the mock return route as a test, so it is never taken for a payment', () => {
     expect(parseCourseUnlockReturn('#/course-unlock-test?course=course-chem')).toEqual({
       courseId: 'course-chem',
+      test: true,
     });
   });
 
