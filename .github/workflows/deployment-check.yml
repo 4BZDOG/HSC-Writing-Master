@@ -1,0 +1,69 @@
+name: Check live deployment
+
+# Probes a deployed site with scripts/checkDeployment.mjs: does the page load,
+# do its assets resolve, is the course library served, and is the AI proxy
+# closed to anonymous callers. Reads the deployment itself, not settings.
+#
+# Runs by itself after each successful Vercel PRODUCTION deployment (Vercel's
+# Git integration reports deployments to GitHub), and by hand from the Actions
+# tab with any URL. Preview deployments are skipped: Vercel protects them with
+# a sign-in by default, so a probe would only ever see that.
+#
+# Advisory: a red run means the live site has a problem worth looking at, not
+# that anything was rolled back.
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Site to probe, e.g. https://your-app.vercel.app'
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    name: Probe the live site
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Probe
+        env:
+          PROBE_URL: ${{ inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
+        run: |
+          case "$PROBE_URL" in
+            https://*) ;;
+            *) echo "::error::Not an https URL: $PROBE_URL"; exit 1 ;;
+          esac
+          # Only the probe findings: this runner has none of the deployment's
+          # variables, so the configuration half of the audit has nothing to say.
+          node scripts/checkDeployment.mjs --no-env-file --json --url "$PROBE_URL" > report.json || true
+          jq -r '.findings[] | select(.check | startswith("probe")) | "\(.level)\t\(.check)\t\(.message)"' report.json > probes.tsv
+          {
+            echo "### Live check: $PROBE_URL"
+            echo
+            echo "| Result | Check | Finding |"
+            echo "| --- | --- | --- |"
+            awk -F'\t' '{ r = ($1 == "error") ? "❌" : ($1 == "warn") ? "⚠️" : "✅"; printf "| %s | %s | %s |\n", r, $2, $3 }' probes.tsv
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat probes.tsv
+          if [ ! -s probes.tsv ]; then
+            echo "::error::The probe produced no findings."
+            exit 1
+          fi
+          if grep -q '^error' probes.tsv; then
+            grep '^error' probes.tsv | while IFS="$(printf '\t')" read -r _ check msg; do echo "::error::$check: $msg"; done
+            exit 1
+          fi

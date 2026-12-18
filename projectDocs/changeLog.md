@@ -1,5 +1,12 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-18 (Going live on Vercel, Supabase and Stripe)
+
+- **Added.** `projectDocs/GO-LIVE.md`: the steps to put the app on Vercel with a Supabase database, in order, with every variable, where its value comes from, and what stays off (real charges, course unlocks, SSO, demo logins). It opens with what each service does and the terms it uses (env var, anon and service_role keys, RLS, webhook, test mode), and has a Stripe test-mode step: products and prices, the secret key, the webhook and its nine events, and the eight Stripe variables. It no longer suggests `MONETISATION_ENABLED=false`, which would hide checkout. The GitHub Pages test site is unchanged.
+- **Added.** The **Supabase setup** workflow (`.github/workflows/supabase-setup.yml`), run by hand: applies `supabase/schema.sql`, makes an account an admin, seeds the course library and sets the allowed sign-up domains, then lists what the database holds. It reads `SUPABASE_DB_URL` (the Session pooler string), `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` from repository secrets.
+- **Added.** The **Check live deployment** workflow (`.github/workflows/deployment-check.yml`): probes each successful Vercel production deployment with `scripts/checkDeployment.mjs --url`, and any URL by hand. Advisory; the findings go in the run summary.
+- **Changed.** `vercel-deploy.yml` says plainly that it is the alternative to Vercel's Git integration, and its "nothing was deployed" warning says that is expected when the Git integration deploys.
+
 ## [Unreleased] - 2026-12-17 (Course unlocks: the plan's open questions decided)
 
 - **Decided.** No bundles for now, an unlock never expires, and a School licence includes every course (`projectDocs/course-unlocks.md`, "Decided"). The live code already behaved this way.
