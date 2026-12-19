@@ -2,6 +2,7 @@ import path from 'path';
 import { readFileSync } from 'fs';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
+import { isIndexable, resolveSiteUrl, robotsTxt, seoHeadTags, sitemapXml } from './utils/seo';
 
 const pkg = JSON.parse(readFileSync(path.resolve(__dirname, 'package.json'), 'utf-8')) as {
   version: string;
@@ -29,6 +30,38 @@ function buildVersionFile(): Plugin {
         fileName: 'version.json',
         source: JSON.stringify({ build: BUILD_ID }),
       });
+    },
+  };
+}
+
+/**
+ * Search and link-preview tags that need the site's public address, plus
+ * robots.txt and sitemap.xml. The address comes from `SITE_URL`, or on Vercel
+ * from the project's production domain; see utils/seo.ts. Preview builds and
+ * the GitHub Pages copy (`SEARCH_INDEXING=off`) get a noindex tag instead.
+ */
+function seoPlugin(env: Record<string, string>): Plugin {
+  const siteUrl = resolveSiteUrl(env);
+  const indexable = isIndexable(env);
+  return {
+    name: 'seo-meta',
+    apply: 'build',
+    transformIndexHtml() {
+      return seoHeadTags(siteUrl, indexable).map((t) => ({
+        tag: t.tag,
+        attrs: t.attrs,
+        children: t.children,
+        injectTo: 'head' as const,
+      }));
+    },
+    generateBundle() {
+      this.emitFile({
+        type: 'asset',
+        fileName: 'robots.txt',
+        source: robotsTxt(siteUrl, indexable),
+      });
+      const sitemap = sitemapXml(siteUrl, indexable);
+      if (sitemap) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemap });
     },
   };
 }
@@ -289,7 +322,14 @@ export default defineConfig(({ mode }) => {
       port: 3000,
       host: '0.0.0.0',
     },
-    plugins: [react(), buildVersionFile(), fetchUrlDevProxy(), geminiDevProxy(env), apiDevProxy()],
+    plugins: [
+      react(),
+      buildVersionFile(),
+      seoPlugin(env),
+      fetchUrlDevProxy(),
+      geminiDevProxy(env),
+      apiDevProxy(),
+    ],
     define: {
       // Only expose VITE_* variables (Vite's secure env approach).
       // API keys must never be in the bundle — they go through /api/gemini.
