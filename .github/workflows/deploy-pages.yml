@@ -65,6 +65,11 @@ jobs:
           # Both are ignored once a Supabase project is configured.
           VITE_COURSE_UNLOCKS_ENABLED: 'true'
           VITE_COURSE_UNLOCKS_DEMO: 'true'
+          # The Pages copy is a test site with demo sign-ins, so it asks search
+          # engines not to list it. Its canonical link points at the public site
+          # when the SITE_URL repository variable is set (utils/seo.ts).
+          SEARCH_INDEXING: 'off'
+          SITE_URL: ${{ vars.SITE_URL }}
         run: npm run build
 
       # The bug this catches only ever appeared on the Pages build, so check the

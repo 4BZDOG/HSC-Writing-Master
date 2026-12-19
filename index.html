@@ -1,17 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- The browser chrome's colour on mobile. The ink of the mark's tile, the one
          solid ground the brand is drawn on in both themes (public/favicon.svg). -->
     <meta name="theme-color" content="#0f172a" />
+    <!--
+      SEARCH AND LINK PREVIEWS. The app renders in the browser, so this head is
+      what a search engine or a link preview reads first. Keep the description
+      true to what the app does. Tags that need the site's own address (the
+      canonical link, og:image, structured data) and robots.txt / sitemap.xml
+      are added at build time from SITE_URL: see utils/seo.ts. If you change the
+      description here, change SITE_DESCRIPTION there to match.
+    -->
     <meta
       name="description"
-      content="Band 6 — the AI writing coach and marker for the NSW HSC. Syllabus-aligned marking, sample answers, and exam-style practice questions."
+      content="Practise HSC extended responses on real past-paper questions and get AI marking against the NESA band descriptors, with feedback on how to lift your band."
     />
     <title>Band 6 — AI Writing Coach &amp; Marker for the NSW HSC</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Band 6" />
+    <meta property="og:locale" content="en_AU" />
+    <meta property="og:title" content="Band 6 — AI Writing Coach &amp; Marker for the NSW HSC" />
+    <meta
+      property="og:description"
+      content="Write an HSC answer. See the band it earns, and how to lift it."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Band 6 — AI Writing Coach &amp; Marker for the NSW HSC" />
+    <meta
+      name="twitter:description"
+      content="Write an HSC answer. See the band it earns, and how to lift it."
+    />
     <!--
       THEME PRELOAD. The signed-out screens have no user whose preference to
       read, so without this they always opened dark — including for someone who
@@ -39,6 +62,26 @@
   </head>
   <body>
     <div id="root"></div>
+    <!--
+      What a visitor, or a crawler, sees with JavaScript off. The app itself
+      needs JavaScript; this says what it is and how to get in.
+    -->
+    <noscript>
+      <main style="max-width:640px;margin:48px auto;padding:0 24px;font-family:system-ui,sans-serif;line-height:1.6">
+        <h1>Band 6: AI writing coach and marker for the NSW HSC</h1>
+        <p>
+          Write an HSC answer. See the band it earns, and how to lift it. Practise on real HSC
+          papers and questions calibrated against them, and see each response marked against the
+          NESA band descriptors.
+        </p>
+        <p>
+          It has questions for HSC courses including English, the sciences, humanities and
+          technology subjects, for students and their teachers.
+        </p>
+        <p>Band 6 runs in your web browser and needs JavaScript. Turn it on and reload this page.</p>
+        <p>Band 6 is independent and is not affiliated with or endorsed by NESA.</p>
+      </main>
+    </noscript>
 
     <!--
       BOOT WATCHDOG — plain JS, deliberately BEFORE the bundle and with no

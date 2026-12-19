@@ -222,6 +222,10 @@ updates; it does not delete questions removed from the JSON.
   tenant; see `SUPABASE_SETUP.md`, "Add OAuth providers".
 - **Your name on the Terms and Privacy Notice:** `VITE_LEGAL_ENTITY_NAME` and
   `VITE_LEGAL_CONTACT_EMAIL` on Vercel.
+- **Search engines:** once the public address is settled, set `SITE_URL` on Vercel (and as a
+  repository variable, so the Pages test copy points its canonical link at it), redeploy, then
+  add the site in Google Search Console and submit `<address>/sitemap.xml`. Until `SITE_URL`
+  is set, Vercel's production domain is used. See `utils/seo.ts`.
 - **Backups:** the Free plan has none you can restore yourself. See
   `Plan-DeploymentReadiness.md`, item 9.
 

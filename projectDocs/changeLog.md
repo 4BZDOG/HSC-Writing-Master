@@ -1,5 +1,13 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-19 (Search engines and link previews)
+
+- **Added.** Link previews: Open Graph and Twitter card tags in `index.html`, with a 1200 by 630 preview image (`public/og-image.png`) and an Apple touch icon.
+- **Added.** Build-time search tags from one setting, `SITE_URL` (`utils/seo.ts`, `seoPlugin` in `vite.config.ts`): the canonical link, absolute preview image URLs, `WebSite` and `WebApplication` structured data, `robots.txt` and `sitemap.xml`. On Vercel, unset `SITE_URL` falls back to the project's production domain. The structured data claims no rating, price or endorsement.
+- **Added.** Vercel preview builds and the GitHub Pages test site (`SEARCH_INDEXING=off`) carry a noindex tag, so only the production site is listed.
+- **Added.** A `<noscript>` summary of what the app is, for visitors and crawlers without JavaScript, which says Band 6 is not affiliated with or endorsed by NESA.
+- **Changed.** The meta description now says what the app does, and the page declares `lang="en-AU"`.
+
 ## [Unreleased] - 2026-12-18 (Going live on Vercel, Supabase and Stripe)
 
 - **Added.** `projectDocs/GO-LIVE.md`: the steps to put the app on Vercel with a Supabase database, in order, with every variable, where its value comes from, and what stays off (real charges, course unlocks, SSO, demo logins). It opens with what each service does and the terms it uses (env var, anon and service_role keys, RLS, webhook, test mode), and has a Stripe test-mode step: products and prices, the secret key, the webhook and its nine events, and the eight Stripe variables. It no longer suggests `MONETISATION_ENABLED=false`, which would hide checkout. The GitHub Pages test site is unchanged.
