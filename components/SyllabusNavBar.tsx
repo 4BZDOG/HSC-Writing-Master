@@ -107,9 +107,10 @@ const SyllabusNavBar: React.FC<SyllabusNavBarProps> = ({
           {onShareAssignment && (
             <button
               onClick={onShareAssignment}
+              aria-haspopup="dialog"
               className={`flex items-center justify-center w-11 h-11 sm:w-9 sm:h-9 rounded-xl ${band.text} ${band.border} border ${band.bg} hover:brightness-110 active:scale-[0.98] transition-all`}
-              title="Copy assignment link — students who open it land on this question"
-              aria-label="Copy assignment link"
+              title="Share assignment link"
+              aria-label="Share assignment link"
             >
               <Link2 className="w-3.5 h-3.5" />
             </button>

@@ -2557,7 +2557,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                         <ActionButton
                           onClick={onShareAssignment}
                           icon={Link2}
-                          title="Copy assignment link — students who open it land on this question"
+                          title="Share assignment link"
                         />
                       )}
                       <ActionButton

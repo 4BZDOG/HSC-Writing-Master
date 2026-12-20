@@ -79,11 +79,14 @@ import BillingAlertBanner from './components/BillingAlertBanner';
 import SeatOverageNotice from './components/SeatOverageNotice';
 import UpdateAvailableBanner from './components/UpdateAvailableBanner';
 import SyllabusNavBar from './components/SyllabusNavBar';
+import AssignmentLinkModal from './components/AssignmentLinkModal';
 import ParentWorkspaceBar from './components/guardian/ParentWorkspaceBar';
 import { loadUserProfile, STORAGE_KEYS } from './utils/storageUtils';
 import {
+  ASSIGNMENT_MODE_PARAM,
   ASSIGNMENT_PARAM,
   buildAssignmentLink,
+  parseAssignmentMode,
   parseAssignmentParam,
   resolveAssignmentPath,
 } from './utils/assignmentLink';
@@ -734,35 +737,53 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   // Teachers copy a link to the selected question; students opening it land
   // directly on that question (see utils/assignmentLink.ts).
 
-  const handleShareAssignment = useCallback(async () => {
-    const link = buildAssignmentLink(statePath);
-    if (!link) {
-      showToast('Select a question first, then copy its assignment link.', 'info');
-      return;
-    }
+  const [shareAssignmentPath, setShareAssignmentPath] = useState<StatePath | null>(null);
+  const handleShareAssignment = useCallback(() => {
+    if (!currentPrompt) return;
+    setShareAssignmentPath(statePath);
+  }, [currentPrompt, statePath]);
+
+  const copyAssignmentLink = async (mode: WritingMode) => {
+    if (!shareAssignmentPath) return;
+    const link = buildAssignmentLink(shareAssignmentPath, undefined, mode);
+    if (!link) return;
+    setShareAssignmentPath(null);
+    const modeName = mode === 'exam' ? 'Exam Mode' : 'Coach Mode';
     try {
       await navigator.clipboard.writeText(link);
-      showToast('Assignment link copied — share it with your class.', 'success');
+      showToast(`${modeName} assignment link copied.`, 'success');
     } catch {
-      // Clipboard API can be unavailable (http, permissions) — show the link
-      // via prompt() as a copyable fallback rather than failing silently.
-      window.prompt('Copy this assignment link:', link);
+      window.prompt(`Copy this ${modeName} assignment link:`, link);
     }
-  }, [statePath, showToast]);
+  };
 
   // Open an incoming assignment link once the course library is ready.
   const assignmentHandledRef = useRef(false);
   useEffect(() => {
-    if (!isReady || assignmentHandledRef.current) return;
+    // First-time readers may still be importing the bundled course library.
+    if (!isReady || courses.length === 0 || assignmentHandledRef.current) return;
     const params = new URLSearchParams(window.location.search);
     const raw = params.get(ASSIGNMENT_PARAM);
     if (!raw) return;
     assignmentHandledRef.current = true;
-    window.history.replaceState({}, '', window.location.pathname);
+    const requestedMode = parseAssignmentMode(params.get(ASSIGNMENT_MODE_PARAM));
+    const url = new URL(window.location.href);
+    url.searchParams.delete(ASSIGNMENT_PARAM);
+    url.searchParams.delete(ASSIGNMENT_MODE_PARAM);
+    window.history.replaceState(window.history.state, '', url);
 
     const resolved = resolveAssignmentPath(courses, parseAssignmentParam(raw));
     if (resolved) {
       setStatePath(resolved.path);
+      if (requestedMode === 'exam' && isFeatureLocked('examMode')) {
+        setWritingMode('coach');
+        showToast(
+          'Exam Mode is unavailable on your plan. Assignment opened in Coach Mode.',
+          'info'
+        );
+        return;
+      }
+      if (requestedMode) setWritingMode(requestedMode);
       const preview =
         resolved.question.length > 80 ? `${resolved.question.slice(0, 80)}…` : resolved.question;
       showToast(`Assignment loaded: "${preview}"`, 'success');
@@ -1360,6 +1381,12 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           </div>
         )}
 
+        {shareAssignmentPath && (
+          <AssignmentLinkModal
+            onClose={() => setShareAssignmentPath(null)}
+            onCopy={copyAssignmentLink}
+          />
+        )}
         <AppModals
           activeModals={activeModals}
           modalProps={modalProps}
