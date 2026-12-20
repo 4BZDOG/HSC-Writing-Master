@@ -1,5 +1,5 @@
 import React from 'react';
-import { AlertTriangle, FlaskConical, LifeBuoy, Sun, Moon } from 'lucide-react';
+import { AlertTriangle, BookOpen, FlaskConical, LifeBuoy, Sun, Moon } from 'lucide-react';
 import BandLadderMark from './BandLadderMark';
 import { authService } from '../services/authService';
 import MeshOverlay from './MeshOverlay';
@@ -28,6 +28,7 @@ interface AppHeaderProps {
   /** A content-audit batch is running behind a closed studio. */
   auditRunning?: boolean;
   openModal: (name: ModalName) => void;
+  onOpenMySubjects?: () => void;
   onOpenAudit: () => void;
   onOpenReviewQueue: () => void;
   onOpenClassInsights: () => void;
@@ -70,6 +71,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
   storageStatus,
   auditRunning,
   openModal,
+  onOpenMySubjects,
   onOpenAudit,
   onOpenReviewQueue,
   onOpenClassInsights,
@@ -130,6 +132,19 @@ const AppHeader: React.FC<AppHeaderProps> = ({
               that is about the plan rather than the app. Renders nothing for
               anyone the upgrade prompt does not sell to. */}
           <HeaderPlanControl user={user} />
+          {onOpenMySubjects && (
+            <button
+              type="button"
+              onClick={onOpenMySubjects}
+              className={HEADER_ACTION}
+              aria-label="My subjects"
+              aria-haspopup="dialog"
+              title="My subjects"
+            >
+              <BookOpen className="size-4" aria-hidden="true" />
+              <span className="hidden lg:inline">My subjects</span>
+            </button>
+          )}
           <AppHeaderToolsMenu
             user={user}
             storageStatus={storageStatus}

@@ -264,6 +264,13 @@ const installSupabaseStub = async (page: Page, persona: Persona) => {
         );
       }
 
+      if (table === 'student_subject_preferences') {
+        // The established student has already chosen their subjects.
+        return route.fulfill(
+          json([{ course_ids: ['course-e2e-1'], primary_course_id: 'course-e2e-1' }])
+        );
+      }
+
       if (method === 'POST') {
         // Contribution insert: echo a fresh uuid (insert().select('id').single()).
         return route.fulfill(json({ id: INSERTED_PROMPT_UUID }, 201));

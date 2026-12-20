@@ -174,7 +174,7 @@ describe('useCourseUnlockSession: the #/course-unlocked return', () => {
 
     expect(rpcMock).toHaveBeenCalledTimes(COURSE_UNLOCK_POLL_ATTEMPTS);
     expect(showToast).toHaveBeenCalledTimes(1);
-    expect(showToast).toHaveBeenCalledWith(expect.stringContaining('Payment received'), 'info');
+    expect(showToast).toHaveBeenCalledWith(expect.stringContaining('still unconfirmed'), 'info');
     expect(showToast).not.toHaveBeenCalledWith(expect.stringContaining('is unlocked'), 'success');
   });
 
@@ -186,7 +186,7 @@ describe('useCourseUnlockSession: the #/course-unlocked return', () => {
 
     expect(showToast).toHaveBeenCalledTimes(1);
     expect(showToast).toHaveBeenCalledWith(expect.stringContaining('Test checkout only'), 'info');
-    expect(showToast).not.toHaveBeenCalledWith(expect.stringContaining('Payment received'), 'info');
+    expect(showToast).not.toHaveBeenCalledWith(expect.stringContaining('still unconfirmed'), 'info');
     // One load for the sign-in, and no polls after the return.
     expect(rpcMock).toHaveBeenCalledTimes(1);
     expect(window.location.hash).toBe('');
