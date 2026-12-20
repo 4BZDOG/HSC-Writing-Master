@@ -1,5 +1,11 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-20 (Studies of Religion I: 2026 HSC paper)
+
+- **Added.** Studies of Religion I's first past HSC questions: 20 from the 2026 paper (`prompt-sr1-hsc-2026-…`, DATA_VERSION 2.93.0). Section I Question 11, every Section II part for the five traditions and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. Questions 11, 12(a)–(b) and 13(a)–(b) use NESA's sample answers as the full-mark exemplars; the rest have written answers built from NESA's "answers could include".
+- **Left out.** The Section I multiple choice, and 15(c), whose printed statement NESA withheld for copyright. Question 21 is kept with NESA's withheld-material line, because its stem names the phrase it asks about and NESA's guidelines tie it to the Shema (Deuteronomy 6:5); a marker note says so.
+- **Source.** The NESA PDFs could not be downloaded in this session, so the paper and guidelines were transcribed from the pages as displayed and checked word for word against an OCR read of the same pages. The extract is `data/referencePapers/studies-of-religion-1-2026-paper-and-guidelines.json`. Marker notes flag two claims in NESA's Asoka sample (the Abhidhamma and the number of stupas).
+
 ## [Unreleased] - 2026-12-19 (Search engines and link previews)
 
 - **Added.** Link previews: Open Graph and Twitter card tags in `index.html`, with a 1200 by 630 preview image (`public/og-image.png`) and an Apple touch icon.
