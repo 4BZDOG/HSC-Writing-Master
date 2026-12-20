@@ -1,6 +1,6 @@
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
-import { nesaPageToText, nesaStartPage, parseNesaPage } from './_lib/nesaCurriculum';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
+import { nesaPageToText, nesaStartPage, parseNesaPage } from './_lib/nesaCurriculum.js';
 
 /**
  * Vercel serverless function: POST /api/fetch-url

@@ -1,5 +1,5 @@
-import { runAiProxy } from './_lib/providers';
-import { verifyRequestAuth, extractBearerToken } from './_lib/auth';
+import { runAiProxy } from './_lib/providers.js';
+import { verifyRequestAuth, extractBearerToken } from './_lib/auth.js';
 import {
   consumeAiQuota,
   consumeEvaluation,
@@ -10,16 +10,16 @@ import {
   resolveCallerPlan,
   resolveCallerUnlimited,
   type QuotaVerdict,
-} from './_lib/quota';
-import { corsHeadersFor } from './_lib/cors';
+} from './_lib/quota.js';
+import { corsHeadersFor } from './_lib/cors.js';
 import {
   courseIdFromRequest,
   courseUnlocksEnabled,
   resolveCourseAccess,
-} from './_lib/courseAccess';
-import { handwritingPagesOf, freeTierMarkingModel, guardAiRequest } from './_lib/requestGuard';
-import { HANDWRITING_FEATURE, handwritingUnits } from './_lib/handwriting';
-import { isEvaluationRequest, redactEvaluationResponse } from './_lib/entitlements';
+} from './_lib/courseAccess.js';
+import { handwritingPagesOf, freeTierMarkingModel, guardAiRequest } from './_lib/requestGuard.js';
+import { HANDWRITING_FEATURE, handwritingUnits } from './_lib/handwriting.js';
+import { isEvaluationRequest, redactEvaluationResponse } from './_lib/entitlements.js';
 import {
   featureFromRequest,
   featureMinPlan,
@@ -27,7 +27,7 @@ import {
   planUnlocks,
   shouldRedactFreeTierFeedback,
   type Plan,
-} from './_lib/planPolicy';
+} from './_lib/planPolicy.js';
 
 /**
  * Vercel serverless function: POST /api/gemini

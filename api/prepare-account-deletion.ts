@@ -46,11 +46,11 @@ import {
   isStripeMisconfigured,
   priceToPlan,
   STRIPE_MISCONFIGURED_ERROR,
-} from './_lib/stripe';
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
-import { isMissingColumnError } from './_lib/stripeLedger';
-import { applySubscriptionUpsert } from './_lib/subscriptionSync';
+} from './_lib/stripe.js';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
+import { isMissingColumnError } from './_lib/stripeLedger.js';
+import { applySubscriptionUpsert } from './_lib/subscriptionSync.js';
 
 interface RequestLike {
   method?: string;

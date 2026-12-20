@@ -1,8 +1,8 @@
-import { verifyRequestAuth, extractBearerToken } from './_lib/auth';
-import { getSupabaseAdmin } from './_lib/supabaseAdmin';
-import { consumeAiQuota, recordAiModelUsage } from './_lib/quota';
-import { corsHeadersFor } from './_lib/cors';
-import { screenContribution, type ScreenableKind } from './_lib/qualityScreen';
+import { verifyRequestAuth, extractBearerToken } from './_lib/auth.js';
+import { getSupabaseAdmin } from './_lib/supabaseAdmin.js';
+import { consumeAiQuota, recordAiModelUsage } from './_lib/quota.js';
+import { corsHeadersFor } from './_lib/cors.js';
+import { screenContribution, type ScreenableKind } from './_lib/qualityScreen.js';
 
 /**
  * Vercel serverless function: POST /api/screen-contribution

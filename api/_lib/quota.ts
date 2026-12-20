@@ -14,7 +14,7 @@
  * window. Like the auth gate, quotas are disabled entirely when the server
  * has no Supabase configured (mock-mode parity).
  */
-import { getSupabaseAdmin } from './supabaseAdmin';
+import { getSupabaseAdmin } from './supabaseAdmin.js';
 import { createClient } from '@supabase/supabase-js';
 
 /**

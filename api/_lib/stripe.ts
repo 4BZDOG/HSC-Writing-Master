@@ -69,7 +69,7 @@ export const STRIPE_MISCONFIGURED_ERROR =
 // Re-exported so the billing endpoints keep importing it from here; it now
 // lives in its own module (api/_lib/supabaseAdmin.ts) so endpoints that need
 // the service-role client but not Stripe don't load the Stripe SDK.
-export { getSupabaseAdmin } from './supabaseAdmin';
+export { getSupabaseAdmin } from './supabaseAdmin.js';
 
 /** The origin a request demonstrably came from, or undefined if unknowable. */
 const requestOrigin = (

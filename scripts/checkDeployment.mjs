@@ -728,6 +728,12 @@ const probe = async (origin) => {
       );
     } else if (status === 405) {
       warn('probe-proxy', `${proxyUrl} answered 405 to a POST, which is unexpected.`);
+    } else if (status >= 500) {
+      error(
+        'probe-proxy',
+        `${proxyUrl} answered ${status} before the auth check could be confirmed.`,
+        'Check the deployed function runtime logs and configuration. A failing response cannot verify access.'
+      );
     } else {
       error(
         'probe-proxy',
@@ -735,6 +741,33 @@ const probe = async (origin) => {
         'Anyone who finds this URL can spend your AI budget, and no quota or ' +
           'free-tier meter is enforced. Configure Supabase on both sides ' +
           '(projectDocs/SUPABASE_SETUP.md) and redeploy.'
+      );
+    }
+  }
+
+  // The public price feed should work even when Stripe has no configured prices.
+  const pricesUrl = base + '/api/prices';
+  const prices = await fetchSafe(pricesUrl);
+  if (prices.networkError || (prices.res && prices.res.status >= 500)) {
+    error(
+      'probe-prices',
+      `${pricesUrl} could not serve prices (${prices.networkError ?? prices.res.status}).`,
+      'Check the function runtime logs before trying a Stripe checkout.'
+    );
+  } else if (
+    prices.res.ok &&
+    prices.res.headers.get('content-type')?.includes('application/json')
+  ) {
+    const data = await prices.res.json().catch(() => null);
+    if (!data || typeof data !== 'object' || Array.isArray(data)) {
+      error('probe-prices', 'The pricing endpoint did not return a JSON object.');
+    } else {
+      const offers = Object.keys(data).length;
+      info(
+        'probe-prices',
+        offers
+          ? `The price feed lists ${offers} configured offers.`
+          : 'The price feed works and lists no configured offers.'
       );
     }
   }

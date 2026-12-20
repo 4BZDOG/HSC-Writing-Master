@@ -28,12 +28,12 @@ import {
   isStripeMisconfigured,
   resolveReturnBase,
   STRIPE_MISCONFIGURED_ERROR,
-} from './_lib/stripe';
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
-import { readSchoolLicence } from './_lib/schoolLicence';
-import { isLiveStatus } from './_lib/openCheckout';
-import { isMissingColumnError } from './_lib/stripeLedger';
+} from './_lib/stripe.js';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
+import { readSchoolLicence } from './_lib/schoolLicence.js';
+import { isLiveStatus } from './_lib/openCheckout.js';
+import { isMissingColumnError } from './_lib/stripeLedger.js';
 
 interface RequestLike {
   method?: string;

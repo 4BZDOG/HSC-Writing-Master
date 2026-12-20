@@ -38,16 +38,20 @@ import {
   isDeployedRuntime,
   isStripeConfigured,
   priceToPlan,
-} from './_lib/stripe';
-import { claimEvent, markEventProcessed, releaseEvent } from './_lib/stripeLedger';
-import { unlockDurationDays } from './_lib/courseAccess';
-import { handleChargeRefunded, handleDisputeClosed, handleDisputeCreated } from './_lib/disputes';
+} from './_lib/stripe.js';
+import { claimEvent, markEventProcessed, releaseEvent } from './_lib/stripeLedger.js';
+import { unlockDurationDays } from './_lib/courseAccess.js';
+import {
+  handleChargeRefunded,
+  handleDisputeClosed,
+  handleDisputeCreated,
+} from './_lib/disputes.js';
 import {
   applySubscriptionUpsert,
   eventStamp,
   isStaleEvent,
   linkStripeCustomer,
-} from './_lib/subscriptionSync';
+} from './_lib/subscriptionSync.js';
 
 interface RequestLike {
   method?: string;

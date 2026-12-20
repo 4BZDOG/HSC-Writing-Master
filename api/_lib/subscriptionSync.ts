@@ -16,14 +16,14 @@
  * describe the subscription row, and operators already search for that prefix.
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { priceToPlan } from './stripe';
-import { isMissingColumnError } from './stripeLedger';
-import { isHeldStatus } from './openCheckout';
+import { priceToPlan } from './stripe.js';
+import { isMissingColumnError } from './stripeLedger.js';
+import { isHeldStatus } from './openCheckout.js';
 import {
   checkDuplicateSubscriptions,
   checkSchoolLicenceReplaced,
   recordIncident,
-} from './billingIncidents';
+} from './billingIncidents.js';
 
 type SB = SupabaseClient;
 

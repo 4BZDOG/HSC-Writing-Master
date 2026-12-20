@@ -7,7 +7,7 @@
  * one definition on the server.
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { SCHOOL_SEAT_LIMITS } from './entitlements';
+import { SCHOOL_SEAT_LIMITS } from './entitlements.js';
 
 /**
  * Stripe statuses that mean a licence is in force. `past_due` counts: Stripe is

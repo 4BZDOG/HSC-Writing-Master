@@ -24,7 +24,7 @@
  */
 import type Stripe from 'stripe';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { isMissingTableError } from './stripeLedger';
+import { isMissingTableError } from './stripeLedger.js';
 
 type SB = SupabaseClient;
 
