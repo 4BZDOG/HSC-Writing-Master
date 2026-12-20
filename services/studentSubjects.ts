@@ -65,7 +65,7 @@ export const loadStudentSubjects = async (
 
 /** Returns whether the choice reached the account, or local storage in demo mode. */
 export const saveStudentSubjects = async (
-  user: User,
+  user: Pick<User, 'accountId' | 'username'>,
   selection: StudentSubjects
 ): Promise<boolean> => {
   const localSaved = safeSetItem(storageKey(user), selection);
