@@ -1,5 +1,11 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-20 (Studies of Religion I: 2025 HSC paper)
+
+- **Added.** 21 past questions from the 2025 Studies of Religion I paper (`prompt-sr1-hsc-2025-…`, DATA_VERSION 2.94.0): Section I Question 11, all three Section II parts for each of the five traditions, and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. Question 11 and every part (a) and (b) use NESA's sample answers as the full-mark exemplars; the parts (c) and the essays have written answers built from NESA's "answers could include".
+- **Left out.** The Section I multiple choice.
+- **Source.** As for 2026, the paper and guidelines were transcribed from NESA's PDFs as displayed and checked against an OCR read. The extract is `data/referencePapers/studies-of-religion-1-2025-paper-and-guidelines.json`.
+
 ## [Unreleased] - 2026-12-20 (Studies of Religion I: 2026 HSC paper)
 
 - **Added.** Studies of Religion I's first past HSC questions: 20 from the 2026 paper (`prompt-sr1-hsc-2026-…`, DATA_VERSION 2.93.0). Section I Question 11, every Section II part for the five traditions and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. Questions 11, 12(a)–(b) and 13(a)–(b) use NESA's sample answers as the full-mark exemplars; the rest have written answers built from NESA's "answers could include".

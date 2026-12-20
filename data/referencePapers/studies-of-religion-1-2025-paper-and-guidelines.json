@@ -1,0 +1,840 @@
+{
+  "year": 2025,
+  "course": "Studies of Religion I",
+  "papers": ["2025-hsc-studies-of-religion-1.pdf", "2025-hsc-studies-of-religion-mg.pdf"],
+  "source": "Transcribed from NESA's PDFs as displayed in a browser (the session could not download them); checked word for word against an OCR read of the same pages.",
+  "skipped": [
+    {
+      "number": "1–10",
+      "reason": "Section I multiple-choice"
+    }
+  ],
+  "edits": [],
+  "questions": [
+    {
+      "number": "11",
+      "section": "I",
+      "sectionHeading": "Section I — Religion and Belief Systems in Australia post-1945",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Why is religious dialogue important in Australia post 1945?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough understanding of the importance of religious dialogue in Australia post 1945 ; Integrates relevant evidence to support response"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound understanding of the importance of religious dialogue in Australia post 1945 ; Uses evidence to support response"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates an understanding of the importance of religious dialogue in Australia post 1945 ; May use evidence to support response"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about religious dialogue in Australia post 1945 ; May use evidence"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about religious dialogue in Australia"
+        }
+      ],
+      "sampleAnswer": "Religious dialogue is very important in Australia post 1945 due to changes in Australia’s religious landscape, meaning there is a growing need to build respect and peace amongst religious traditions. Christianity now accounts for approximately 44% of the population while other religions represent around 10%, demonstrating that ecumenical and interfaith dialogue is needed for improving religious dialogue. For example, ISRA’s interfaith Iftar dinner draws Muslims and non-Muslims together during Ramadan to build greater understanding of this important Muslim event and increase and promote religious harmony, thus breaking down barriers and encouraging greater religious respect in Australian society. Events such as this are important for building religious dialogue and enhancing peaceful relationships between the diverse range of religions in Australia.",
+      "answersCouldInclude": [
+        "It is essential for promoting peaceful coexistence, resolving misunderstandings and addressing conflicts that may arise from religious differences.",
+        "As Australia’s population becomes more religiously diverse, interfaith dialogue plays a crucial role in ensuring all groups in society feel included and valued.",
+        "Open respectful conversations between people of different faiths, interfaith dialogue helps to dismantle stereotypes, promote acceptance and strengthen social cohesion.",
+        "Australia’s population increasingly identifies with no religion at all, nearly 39% reported as having no religious affiliation, interfaith initiatives become essential in bridging cultural divides and combating stereotypes.",
+        "Australia’s religious diversity as reflected in the 2021 Census, highlights the need for interfaith dialogue. Engaging in open and respectful conversations between these varied religious groups fosters mutual understanding and helps reduce prejudice.",
+        "Meaningful dialogue among religious traditions supports the reconciliation process and enhances understanding of Aboriginal spiritual traditions.",
+        "In a diverse nation like Australia, such dialogue is vital to ensure that all communities feel heard and valued."
+      ]
+    },
+    {
+      "number": "12(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how ONE significant practice expresses ONE belief of Buddhism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how ONE significant practice expresses ONE belief of Buddhism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant practice expresses ONE belief of Buddhism ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "Pilgrimage expresses key beliefs through visits to sacred sites associated with the life of Buddha. Pilgrims travel to Bodh Gaya, where the Buddha attained enlightenment or Lumbini, his birthplace, reflecting the belief in the Four Noble Truths and the pursuit of enlightenment.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of TWO ethical teachings relevant to the chosen ethical area ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a description of at least ONE ethical teaching relevant to the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "Two key ethical teachings relevant to bioethics are ahimsa (non-violence) and compassion (karuna). Ahimsa emphasises avoiding harm to all living beings, which influences Buddhist views on issues like euthanasia and abortion. Buddhists are generally opposed to actions that cause unnecessary suffering, advocating for life preservation and mindful decision-making. Furthermore, compassion (karuna) encourages caring for others’ well-being. It also calls for empathy, where the focus is on alleviating suffering rather than prolonging life at all costs.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough evaluation of how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides a sound evaluation of how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant person or school of thought, other than the Buddha, provides direction for Buddhist adherents ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Asoka, the third emperor of the Maurya dynasty, is one of the most significant figures in the history of Buddhism, providing crucial direction for adherents, much like a map guides travellers on a journey toward a meaningful life.",
+        "His personal conversion to Buddhism following the brutal Kalinga War marked a pivotal shift in his reign, and he became a model of Buddhist ethical leadership.",
+        "Asoka’s Edicts, inscribed on pillars and rock faces across India, explicitly promoted key Buddhist values, such as ahimsa (non-violence), compassion (karuna), and respect for all living beings. These principles encouraged Buddhist followers to live harmoniously with others, fostering moral conduct in both personal and societal contexts.",
+        "In addition to promoting ethical teachings, Asoka’s commitment to the Dhamma (the Buddhist path) helped integrate these values into governance.",
+        "He established hospitals for both humans and animals, promoted religious tolerance, and supported Buddhist monasteries and education.",
+        "His efforts in spreading the Buddha’s teachings across India and beyond (to Sri Lanka, Southeast Asia, and Central Asia) helped establish a global community of Buddhists, further guiding adherents on the path to enlightenment.",
+        "Asoka’s reign demonstrated how Buddhist principles could be applied in leadership and governance, thus offering adherents practical guidance for living a meaningful, ethical life in line with Buddhist ideals."
+      ]
+    },
+    {
+      "number": "13(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how ONE significant practice expresses ONE belief of Christianity.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how ONE significant practice expresses ONE belief of Christianity ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant practice expresses ONE belief of Christianity ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "Baptism is an important rite in most denominations of Christianity as it expresses the belief in salvation. The aspersion, affusion or immersion of water signifies the washing away of sin, reflecting the belief that salvation is achieved through faith in Jesus Christ, whose death and resurrection offer eternal life.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of TWO ethical teachings relevant to the chosen ethical area ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a description of at least ONE ethical teaching relevant to the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "Two key ethical teachings in bioethics are the sanctity of life and the duty to love your neighbour. The sanctity of life teaches that all human life is sacred, created in God’s image (Genesis 1:27), and therefore should be protected. This belief influences Christian views on issues like abortion and euthanasia, where life is valued from conception to natural death. The second teaching is the duty to love one’s neighbour (Matthew 22:39), which emphasises compassion and care for others. This ethical teaching guides Christian responses to medical care, advocating for the alleviation of suffering and the provision of compassionate, ethical treatment in healthcare.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough evaluation of how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides a sound evaluation of how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant person or school of thought, other than Jesus, provides direction for Christian adherents ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Paul of Tarsus, a pivotal figure in early Christianity, has provided profound direction for Christian adherents, guiding them on a spiritual journey toward a meaningful life. His letters, known as the Epistles, form a significant portion of the New Testament and have shaped Christian theology and practice.",
+        "Paul’s teachings on ‘sola fide’ (Romans 5:1) underscore the belief that salvation is a gift from God, not earned by works, but through faith in Jesus Christ. This key doctrine has been central to Christian identity, providing adherents with clarity on how to attain salvation and live a life pleasing to God.",
+        "Moreover, Paul’s teachings on love (1 Corinthians 13) and his emphasis on the fruits of the Spirit (Galatians 5:22–23) offer Christians practical guidance for moral living, stressing virtues like patience, kindness, and self-control.",
+        "He consistently encouraged the development of a community where believers support one another in love, humility, and mutual respect, exemplified in his teachings on the Body of Christ (1 Corinthians 12), which emphasises unity and cooperation within the Christian community.",
+        "Paul’s missionary work, spreading Christianity across the Roman Empire, further cemented his role in providing direction, offering a clear example of commitment to spreading the Gospel.",
+        "In these ways, Paul’s life and teachings act as a map for Christians navigating their spiritual and moral journeys."
+      ]
+    },
+    {
+      "number": "14(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how ONE significant practice expresses ONE belief of Hinduism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how ONE significant practice expresses ONE belief of Hinduism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant practice expresses ONE belief of Hinduism ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "Temple worship expresses the key belief in Gods and Goddesses. The practice involves offerings, prayers, and rituals dedicated to various deities like Vishnu, Shiva, and Rama, reflecting the belief in the divine presence in idols.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of TWO ethical teachings relevant to the chosen ethical area ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a description of at least ONE ethical teaching relevant to the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "Two key ethical teachings related to environmental ethics are Ahimsa (non-violence) and Ekam Sat (the unity of all existence). Ahimsa encourages respect for all living beings, promoting a lifestyle that minimises harm to animals, plants, and ecosystems. This principle is evident in the Hindu reverence for nature, where many deities are personifications of natural forces, like rivers eg Ganga and trees eg Banyan. Ekam Sat which comes from the Rig Veda, meaning ‘the truth is one’, the wise call it by many names. It teaches that the ultimate reality is understood and worshipped in different forms, reflecting Hinduism’s belief in divine unity and that all life forms are interconnected, fostering a sense of responsibility to protect the environment.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough evaluation of how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides a sound evaluation of how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant person or school of thought, other than The Vedas, provides direction for Hindu adherents ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Mahatma Gandhi, a key figure in modern Hinduism, has provided profound direction for Hindu adherents, guiding them on a spiritual and ethical journey.",
+        "His life and teachings embodied core Hindu principles, acting as a map for those seeking a meaningful life.",
+        "Gandhi’s commitment to Ahimsa (non-violence) was central to his philosophy, not just in the political realm but as a spiritual discipline.",
+        "He believed that non-violence was essential for personal and societal harmony, reflecting the Hindu belief that all living beings are interconnected.",
+        "Through his leadership in the Indian independence movement, Gandhi showed how Ahimsa could be a powerful force for social and political change.",
+        "Gandhi also emphasised the importance of Satya (truth) as the foundation of a righteous life. He viewed truth as not just a moral principle but a spiritual practice, guiding individuals to live authentically and in alignment with their higher self.",
+        "Gandhi’s focus on Swaraj (self-rule) extended beyond political independence, advocating for self-discipline and self-reliance, which are rooted in Hindu values of personal responsibility and spiritual growth.",
+        "Through his adherence to these principles, Gandhi inspired millions to adopt a life of simplicity, selfless service, and non-violence, providing clear direction for Hindus seeking to live in harmony with both their inner and outer worlds.",
+        "His life remains a guiding example of how Hindu ethics can shape personal and societal transformation."
+      ]
+    },
+    {
+      "number": "15(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how ONE significant practice expresses ONE belief of Islam.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how ONE significant practice expresses ONE belief of Islam ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant practice expresses ONE belief of Islam ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Islam"
+        }
+      ],
+      "sampleAnswer": "The practice of Hajj expresses the beliefs in Tawhid, the oneness of God. The ritual of Tawaf, where pilgrims circumambulate the Kaaba symbolises the unity of the Muslim community and emphasises that Allah should be at the focal point of their existence, reinforcing the centrality of Him in their lives.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of TWO ethical teachings relevant to the chosen ethical area ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a description of at least ONE ethical teaching relevant to the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Islam"
+        }
+      ],
+      "sampleAnswer": "Ethical teachings stem from the Qurán and Hadith. Mizan (balance) and Khalifa (stewardship) are two ethical teachings related to Environmental ethics. The teaching of Mizan relates to Sura 55:8 “You must not transgress within the balance” which instructs Muslims to maintain that balance in their interaction with creation. This relates to issues such as overfishing or deforestation due to the imbalance they cause. All Muslims are called to be Khalifs, good stewards of the earth, guiding and leading others to preserve and protect the universe Allah created. These teachings of Mizan and Khalifa encouraged organisations such as IFEES, which aims to protect the planet for future generations though programs such as Sumatran Forest Management.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life for Islamic adherents.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough evaluation of how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life for Islamic adherents ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides a sound evaluation of how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life for Islamic adherents ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life Islamic adherents ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for Islamic adherents ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Islam"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Al-Ghazali provided profound direction for Muslims significantly shaping their spiritual, ethical and intellectual lives.",
+        "Al-Ghazali stressed that knowledge should be pursued as true knowledge which leads to spiritual and moral growth. It brings believers closer to God. His guidance led Muslims away from superficial religious practises toward a more authentic and transformative faith, where intellect and spirituality work in harmony.",
+        "Al-Ghazali led a life of moral integrity embodying virtues like patience, humility and honesty. He discouraged hypocrisy and showed true moral behaviour comes from sincerity.",
+        "Al-Ghazali helped Sufism gain greater acceptance in Islam, therefore making it more accessible for adherents to express their faith. Fostering a deeper connection to Allah through spiritual exercises, self-purification and following guidance from a Sufi master.",
+        "Al-Ghazali emphasised that worship should be done with the utmost mindfulness and devotion. He exemplified this in his own prayer, fasting and acts of charity, striving for excellence (Ihsan) in every act – making it meaningful.",
+        "Al-Ghazali’s concept of Sufism guides adherents to a path of spiritual enlightenment founded on Islamic tradition."
+      ]
+    },
+    {
+      "number": "16(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe how ONE significant practice expresses ONE belief of Judaism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes how ONE significant practice expresses ONE belief of Judaism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant practice expresses ONE belief of Judaism ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "Jewish marriage reflects the belief in the Covenant. Through the wedding vows and the Ketubah, the couple form a divine partnership, symbolising the Covenantal relationship between Yahweh and His people.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation of TWO ethical teachings relevant to the chosen ethical area ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Provides a description of at least ONE ethical teaching relevant to the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "Two key ethical teachings that guide the approach to bioethical issues are Pikauch Nefesh and Lo Tirtzach. Pikauch Nefesh (Lev.19:6), reflects the understanding that the preservation of life takes precedence over many other religious laws. Lo Tirtzach (Deut. 5:17) prohibits the taking of innocent life and reaffirms the moral law prescribed by God. These teachings are integral in Judaism’s approach to issues in bioethics such as abortion and euthanasia.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 7,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Evaluate how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "7",
+          "text": "Provides a thorough evaluation of how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "5–6",
+          "text": "Provides a sound evaluation of how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3–4",
+          "text": "Provides an explanation of how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines how ONE significant person or school of thought, other than Abraham and Moses, provides direction for Jewish adherents ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Heschel highlighted the importance of engaging with Jewish tradition as a source of wisdom and guidance, as the traditional/sacred texts provide insights that can be applied to contemporary challenges helping adherents navigate their spiritual journeys.",
+        "His ideas focus on spirituality, ethics and the deep connection between humans and the divine.",
+        "Heschel emphasises the importance of cultivating the sense of awe and wonder in the divine, encouraging Jews to recognise the sacredness of life and the world around them.",
+        "He calls for active awareness of God’s presence in the world, urging followers to live with a sense of divine partnerships in all aspects of life – giving it purpose.",
+        "Heschel stresses the significance of direct religious experience, advocating for a relationship with God that is deeply personal, emotional and experiential rather than purely intellectual – making it meaningful.",
+        "He highlights the profound ethical duties Jews have towards others particularly through justice and compassion.",
+        "Heschel emphasised ‘Tikkun Olam’ as a way to contribute to society and lead a meaningful life.",
+        "He stressed the importance of community in fostering spiritual growth, believing that the collective experiences within the Jewish community provide support and strength, guiding individuals towards a more meaningful experience."
+      ]
+    },
+    {
+      "number": "17",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the stimulus, analyse how the ethical teachings of Buddhism guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive analysis of how the ethical teachings of Buddhism guide adherents to navigate the world today ; Integrates the stimulus effectively throughout the response ; Supports a cohesive and well-structured response with detailed relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough analysis of how the ethical teachings of Buddhism guide adherents to navigate the world today ; Integrates the stimulus within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides an analysis of how the ethical teachings of Buddhism guide adherents to navigate the world today ; Refers to the stimulus within the response ; Supports the response with relevant information ; Use accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of the ethical teachings of Buddhism ; May refer to the stimulus within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Buddhism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Buddhism provides a comprehensive ethical framework that guides adherents in their daily lives in navigating the complexities of the world today.",
+        "The relationship between Buddhists and the natural world can be explored through three concepts; nature as teacher, nature as spiritual force, sustainable living necessary for the future.",
+        "A Buddhist approach to environmental issues is based on a concern for balance, harmony in the world, where all species depend on each other as a matter of concern for this balance.",
+        "Buddhists believe that the environment can assist an adherent in finding enlightenment. ‘The merit of those people who plant groves, parks, build bridges, make ponds, dwelling places, grows day and night and such religious persons go to heaven’. (SN 1.47 Vanaropa Sutta – Discourse on the Merit Gained in Planting Groves).",
+        "Key Buddhist environmental, ethical teachings could include; conditioned arising, the Eightfold Path, Ahimsa, Asteya, Karma, Samsara, Sufficiency, Anicca, The Four Noble truths amongst others.",
+        "Buddhist ethical response to environmental issues; Prajna (development in understanding) Samadhi (practice of meditation), then shapes the Sila (a person’s ethical behaviour).",
+        "The teachings of Continued Arising derived from Buddha, ‘Nothing exists entirely alone, everything is in relation to everything else.’ Buddha guides adherents to treat the environment with compassion and careful consideration of implications, exploitation could lead to a lack of balance in the world with serious consequences.",
+        "Buddhist organisations exist to create balance in the world, and have been instrumental in environmental initiatives responding to human-induced climate change.",
+        "During the week surrounding Earth Day in 2024 (April 19–28), Interfaith ‘Power and Light’ invites faith communities including Buddhists and affiliated organisations to join their annual week of spiritually informed Earth practice. The ‘Faith Climate Action Week’ theme for 2024 was ‘Common Ground, Cultivating Connections Between Our Faith, Food and Climate’, where Buddhists are called to examine their responsibility to use agricultural practices that safeguard ‘Sacred Earth’ and how Buddhists navigate environmental issues with just solutions."
+      ]
+    },
+    {
+      "number": "18",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the stimulus, analyse how the ethical teachings of Christianity guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive analysis of how the ethical teachings of Christianity guide adherents to navigate the world today ; Integrates the stimulus effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough analysis of how the ethical teachings of Christianity guide adherents to navigate the world today ; Integrates the stimulus within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides an analysis of how the ethical teachings of Christianity guide adherents to navigate the world today ; Refers to the stimulus within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of the ethical teachings of Christianity ; May refer to the stimulus within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Christianity ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Christianity provides a comprehensive ethical framework that guides adherents in their daily lives and in navigating the complexities of the world today.",
+        "Ethical teachings guide decision making when dealing with issues around the sanctity of life, moral responsibility and human dignity.",
+        "The teaching of ‘Sanctity of Life’ upholds that life is a gift from God.",
+        "‘So God created mankind in his own image’ (Gen 1:27) implies human life is sacred and should be treated with respect.",
+        "When applied to the issue of euthanasia, Christianity opposes the practice, as the deliberate ending of life contradicts the teaching and belief that God has authority over life and death.",
+        "The principle of ‘Love and Compassion’ emphasises Jesus’ teachings of love, compassion and mercy towards others.",
+        "Bioethics",
+        "‘Love thy neighbour as thyself’ (Matt 22:39) reflects this teaching when applied to end-of-life care, where Christians are encouraged to show compassion towards the dying, advocating for palliative care over euthanasia.",
+        "Many Christian denominations have interpreted biblical text and formed specific guidelines on bioethical issues eg the Catholic stance on bioethics opposes cloning, abortion and reproductive technologies that destroy embryos.",
+        "Some Pentecostal Christians may emphasise the moral implications of genetic research advocating for care and caution in biotechnology.",
+        "The teaching of ‘Free Will’ shows Christians that they must make decisions with responsibilities.",
+        "‘You, my brothers and sisters, were called to be free’ (Gal 5:13).",
+        "Christians are encouraged to consider personal responsibilities with acts of compassion and love for others, many Christian denominations encourage or promote organ and tissue donation.",
+        "Environmental ethics",
+        "The ethical teaching of stewardship applies to issues related to the environment, based on Gen. 2:15, ‘God took man and put him in the Garden of Eden to work it and take care of it’.",
+        "Eco justice, based on the teaching of love thy neighbour, may be applied to how Christians respond to issues related to climate change.",
+        "The social justice teaching of solidarity and subsidiarity apply to this area, as God created all things and responsible action to environmental issues at local levels fulfils this duty for Christians."
+      ]
+    },
+    {
+      "number": "19",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the stimulus, analyse how the ethical teachings of Hinduism guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive analysis of how the ethical teachings of Hinduism guide adherents to navigate the world today ; Integrates the stimulus effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough analysis of how the ethical teachings of Hinduism guide adherents to navigate the world today ; Integrates the stimulus within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides an analysis of how the ethical teachings of Hinduism guide adherents to navigate the world today ; Refers to the stimulus within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of the ethical teachings of Hinduism ; May refer to the stimulus within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Hinduism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Hinduism provides a comprehensive ethical framework that guides adherents in their daily lives and in navigating the complexities of the world today.",
+        "Ethical teachings of Hinduism stem from the Vedas, Upanishads, Bhagavad Cita and Dharma Shastras. These texts offer moral principles that help individuals make ethical decisions.",
+        "Ahisma is the teaching of non-violence. Its emphasis is on kindness and non-harm. Ahisma guides bioethical decisions such as euthanasia, abortion and IVF. ‘The one who injures another is an enemy of themselves’ (Yajurveda 16:6).",
+        "Dharma is an adherent’s duty and their responsibility which is outlined in The Manu Smirity. It influences decisions on organ donation, medical treatment and end of life care. Adherents are to act with care and compassion for others. ‘Dharma is the foundation of the universe and foundation of all moral actions’ (Manu Smirity 1:5).",
+        "Karma teaches that every action has consequences. It encourages Hindu adherents to make choices that results in positive outcomes for themselves and society. Bhagavad Gita (chapter 4, verse 16): ‘Even the wise are sometimes bewildered when it comes to action. Therefore, without attachment, perform your duties, as the wise do.’",
+        "In relation to bioethics, acts such as organ donation or medical research could be viewed as good Karma as it is seen as contributing to other’s wellbeing.",
+        "The teachings, which are found in the sacred scripture, are relevant and appropriate to world today as they address dilemmas such as genetic manipulation and animal testing. They encourage Hindus to make choices that reflect respect for life and a sense of responsibility toward the world."
+      ]
+    },
+    {
+      "number": "20",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the stimulus, analyse how the ethical teachings of Islam guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive analysis of how the ethical teachings of Islam guide adherents to navigate the world today ; Integrates the stimulus effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough analysis of how the ethical teachings of Islam guide adherents to navigate the world today ; Integrates the stimulus within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides an analysis of how the ethical teachings of Islam guide adherents to navigate the world today ; Refers to the stimulus within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of the ethical teachings of Islam ; May refer to the stimulus within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Islam ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Islam provides a comprehensive ethical framework that guides adherents in their daily lives and in navigating the complexities of the world today.",
+        "The ethical teachings of Islam derived from the Quran, Hadith, Ijma and Qiyas provide a framework for adherents navigating bioethical issues in the modern world.",
+        "Key ethical teachings are connected to principal beliefs guide decision making and responses to ethical issues.",
+        "Adherents face the challenge of applying traditional teachings with modern medical practices and technological advancements.",
+        "Islam permits assisted reproductive technology such as invitro fertilisation within strict ethical parameters, meaning sperm or egg donation is not permitted as it can introduce issues of unknown parentage and lineage which is not permissible.",
+        "Muslims believe in the sanctity of human life and that life begins at conception, as the Hadith states ‘The creation of each of you is brought together in the womb of his mother … his provision, his age and whether he will be wretched or blessed’ therefore abortion is generally regarded as morally impermissible particularly after the first trimester once ensoulment has occurred – as Muslims are instructed to not take life, which Allah has made sacred (Quran 6:15).",
+        "Diverse views exist on abortion, Sunni and Shiite consider abortion to be permissible both for the mother and public interest of the community if the foetus is diagnosed with foetal abnormalities which will compromise the quality of life or welfare of the family.",
+        "If the pregnancy endangers the mother’s life, their necessity overrides prohibition and abortion is considered morally permissible.",
+        "Sacred texts ultimately inform Islamic teachings that guide adherents to embrace their personal struggles and complexities faced in the world today."
+      ]
+    },
+    {
+      "number": "21",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the stimulus, analyse how the ethical teachings of Judaism guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive analysis of how the ethical teachings of Judaism guide adherents to navigate the world today ; Integrates the stimulus effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough analysis of how the ethical teachings of Judaism guide adherents to navigate the world today ; Integrates the stimulus within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides an analysis of how the ethical teachings of Judaism guide adherents to navigate the world today ; Refers to the stimulus within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of the ethical teachings of Judaism ; May refer to the stimulus within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Judaism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Judaism provides a comprehensive ethical framework that guides adherents in their daily lives and in navigating the complexities of the world today.",
+        "Jewish ethics encompass three expectations: – The practice of goodness is based upon the holiness of God – The ethic is for the whole community not just the individual – The ethical traditions direct the practical activities of daily life.",
+        "Sources of ethical teaching: – The Ten Commandments which are the Code of Behaviour given to Moses by God – The Prophetic Vision/teachings – The Book of Proverbs.",
+        "There is a continual interaction between Halacha (Jewish law) and ethical issues confronting society.",
+        "Judaism sees sexuality and sexual expression as a positive action. It regards sex when it occurs within a sanctified marriage as a legitimate good, a mitzvah which is an act compatible with holiness.",
+        "In Judaism, teachings about procreation play an important role in Jewish sexual ethics.",
+        "Jewish law traditionally opposes birth control or abortion, but it allows exceptions, especially when the mother’s physical or psychological health is at risk.",
+        "In Judaism, particularly among the more traditional variants, sexual intimacy is reserved for marriage. Jewish teachings on modesty and ‘neggiah’ are designed to support couples to avoid this type of intimacy before a sanctified marriage. The Ten Commandments also prohibit adultery which is a category distinct from sexual relations before marriage.",
+        "Jewish ethical teachings provide a moral compass for adherents offering guidance in navigating the modern world’s complex sexual ethics issues. The diversity of Jewish thought ensures that there is always room for personal interpretation."
+      ]
+    }
+  ]
+}
