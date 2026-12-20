@@ -1159,7 +1159,68 @@
               {
                 "id": "dp-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-16",
                 "description": "NSW Ecumenical Council (evaluate the importance of interfaith dialogue in multifaith Australia; examine the relationship between Aboriginal spiritualities and religious traditions in the process of Reconciliation)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2025-11",
+                    "question": "Why is religious dialogue important in Australia post 1945?",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H2",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "“Why” asks for reasons. The top band links change in Australia’s religious landscape after 1945, such as immigration and the rise of no religion, to why dialogue matters, and supports this with a named initiative.",
+                      "Accept ecumenical dialogue (between Christian denominations) and interfaith dialogue (between traditions); the best answers show they are different.",
+                      "Census figures must be accurate if used: in 2021 about 44% of Australians identified as Christian and about 39% as having no religion."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing an interfaith event without saying why it matters.",
+                      "Confusing ecumenism with interfaith dialogue.",
+                      "Writing about Australia before 1945 or about dialogue overseas."
+                    ],
+                    "keywords": [
+                      "religious dialogue",
+                      "religious landscape",
+                      "interfaith",
+                      "ecumenical",
+                      "Iftar",
+                      "religious harmony"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough understanding of the importance of religious dialogue in Australia post 1945; Integrates relevant evidence to support response\n4 marks: Provides a sound understanding of the importance of religious dialogue in Australia post 1945; Uses evidence to support response\n3 marks: Demonstrates an understanding of the importance of religious dialogue in Australia post 1945; May use evidence to support response\n2 marks: Makes general statements about religious dialogue in Australia post 1945; May use evidence\n1 mark: Makes statements about religious dialogue in Australia",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-11-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Religious dialogue is very important in Australia post 1945 due to changes in Australia’s religious landscape, meaning there is a growing need to build respect and peace amongst religious traditions. Christianity now accounts for approximately 44% of the population while other religions represent around 10%, demonstrating that ecumenical and interfaith dialogue is needed for improving religious dialogue. For example, ISRA’s interfaith Iftar dinner draws Muslims and non-Muslims together during Ramadan to build greater understanding of this important Muslim event and increase and promote religious harmony, thus breaking down barriers and encouraging greater religious respect in Australian society. Events such as this are important for building religious dialogue and enhancing peaceful relationships between the diverse range of religions in Australia.",
+                        "feedback": "Meets the 5-mark row: it gives a thorough understanding of why dialogue matters, linking the changed religious landscape to the need for respect, and integrates evidence such as census figures and ISRA’s interfaith Iftar.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-11-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Religious dialogue is important in Australia because there are now many religions. After World War II, immigration brought Muslims, Hindus and Buddhists to Australia. Interfaith dialogue helps people from different religions understand each other and live in peace.",
+                        "feedback": "Meets the 3-mark row: it shows an understanding of why dialogue matters, linked to immigration. To move up, it needs evidence such as a named initiative or census data.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-11-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Religious dialogue is when people from different religions talk to each other.",
+                        "feedback": "Meets the 1-mark row: a statement about religious dialogue, with no reason why it is important.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "11",
+                    "hscSection": "Section I — Religion and Belief Systems in Australia post-1945"
+                  }
+                ]
               }
             ]
           }
@@ -1329,6 +1390,66 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "12(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-12c",
+                    "question": "Evaluate how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents.",
+                    "totalMarks": 7,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Evaluate asks for a judgement of how well the person or school provides direction, with strengths and limits. A response that only explains their teaching sits in the 3–4 row.",
+                      "NESA’s answers use Asoka; any person or school from the syllabus list is acceptable, such as the XIVth Dalai Lama, Pure Land or Soto Zen.",
+                      "A sound judgement notes where the person’s direction is strongest and where it reaches fewer Buddhists."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a biography with no judgement.",
+                      "Choosing the Buddha, which the question rules out.",
+                      "Making a judgement in the last sentence only, with no evidence weighed."
+                    ],
+                    "keywords": [
+                      "XIVth Dalai Lama",
+                      "compassion",
+                      "universal responsibility",
+                      "non-violence",
+                      "meaningful life",
+                      "Tibetan Buddhism"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough evaluation of how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n5-6 marks: Provides a sound evaluation of how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents; Uses relevant evidence to support the response; Integrates relevant terminology\n3-4 marks: Provides an explanation of how ONE significant person or school of thought, other than the Buddha, provides direction for a meaningful life for Buddhist adherents; Uses relevant evidence in the response; Uses some terminology\n2 marks: Outlines how ONE significant person or school of thought, other than the Buddha, provides direction for Buddhist adherents; May use evidence and/or terminology\n1 mark: Makes general statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-12c-1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "The XIVth Dalai Lama provides strong direction for a meaningful life for many Buddhist adherents, especially in Tibetan Buddhism, although his authority is less direct for Theravada Buddhists. He presents compassion (karuna) as the heart of the Buddhist path and teaches that happiness comes from caring for others rather than from wealth or status. His idea of universal responsibility asks Buddhists to see that every person and living being is interdependent, so a meaningful life is one lived for the benefit of all. His own life gives this teaching weight: after leaving Tibet in 1959 he continued to advocate non-violence, for which he received the Nobel Peace Prize in 1989. His teachings on mind training and meditation, published in many books and talks, give lay people practical steps to follow. Because he is a monk and teacher of the Gelug school, his guidance is followed most closely by Tibetan Buddhists, while many Theravada Buddhists look instead to their own Sangha. Overall, his example and teachings give clear, practical direction, and his reach beyond Tibetan Buddhism makes his influence significant even where his authority is limited.",
+                        "feedback": "Meets the 7-mark row: a thorough evaluation that weighs the strength of his direction (compassion, universal responsibility, his example) against its limits (less authority in Theravada), with clear evidence and accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-12c-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The XIVth Dalai Lama gives direction to Buddhists by teaching compassion and non-violence. He says that people should care for others to be happy, which helps Buddhists live a meaningful life. He won the Nobel Peace Prize and has written many books, so many people follow his teachings.",
+                        "feedback": "Meets the 3–4 row: an explanation of how he provides direction with relevant evidence. It needs a judgement that weighs how well and for whom he provides direction.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-12c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Dalai Lama is the leader of Tibetan Buddhists and teaches people to be kind.",
+                        "feedback": "Meets the 2-mark row: an outline of his direction with no explanation or judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "12(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -1400,6 +1521,129 @@
                     "hscQuestionNumber": "17",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-12b",
+                    "question": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Two teachings are required, each explained (how and why it applies), within ONE area. A response that explains one teaching well and only names a second stays at 3 marks.",
+                      "Credit precise links to an issue, such as the first precept and euthanasia, or intention (cetana) and karma."
+                    ],
+                    "commonStudentErrors": [
+                      "Explaining teachings from more than one area.",
+                      "Listing the Five Precepts without applying them.",
+                      "Giving a personal opinion on the issue instead of the Buddhist teaching."
+                    ],
+                    "keywords": [
+                      "bioethics",
+                      "ahimsa",
+                      "compassion",
+                      "karuna",
+                      "euthanasia",
+                      "suffering"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant terminology\n3 marks: Provides an explanation of TWO ethical teachings relevant to the chosen ethical area; Uses relevant terminology\n2 marks: Provides a description of at least ONE ethical teaching relevant to the chosen ethical area; Uses some terminology\n1 mark: Makes statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-12b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Two key ethical teachings relevant to bioethics are ahimsa (non-violence) and compassion (karuna). Ahimsa emphasises avoiding harm to all living beings, which influences Buddhist views on issues like euthanasia and abortion. Buddhists are generally opposed to actions that cause unnecessary suffering, advocating for life preservation and mindful decision-making. Furthermore, compassion (karuna) encourages caring for others’ well-being. It also calls for empathy, where the focus is on alleviating suffering rather than prolonging life at all costs.",
+                        "feedback": "Meets the 5-mark row: it explains two teachings, ahimsa and karuna, and how each applies to bioethical issues such as euthanasia, with accurate terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-12b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "In bioethics, Buddhists follow ahimsa, which means non-violence. This means they are against euthanasia because it harms life. Buddhists also believe in compassion, which means caring for others who are suffering.",
+                        "feedback": "Meets the 3-mark row: two teachings with some explanation. The second teaching needs to be applied to a bioethical issue as clearly as the first.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-12b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Buddhists believe it is wrong to kill.",
+                        "feedback": "Meets the 1-mark row: a statement about Buddhism with no named teaching or area.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "12(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-17",
+                    "question": "With reference to the stimulus, analyse how the ethical teachings of Buddhism guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the ethical framework and show how they relate to each other and to a contemporary issue. A list of teachings with no link to “navigating the world today” sits in the 5–8 row.",
+                      "The stimulus names two sources, sacred texts and lived experience. Top responses integrate both throughout, for example a scriptural teaching and the way a community or leader applies it today.",
+                      "Credit precise Buddhist concepts applied to an environmental issue, such as interdependence and climate change or the first precept and animal welfare."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about all three ethical areas instead of one.",
+                      "Describing Buddhist beliefs without showing how they guide decisions today.",
+                      "Using the stimulus only in the introduction."
+                    ],
+                    "keywords": [
+                      "environmental ethics",
+                      "dependent origination",
+                      "ahimsa",
+                      "Five Precepts",
+                      "karma",
+                      "compassion",
+                      "XIVth Dalai Lama",
+                      "sacred texts"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive analysis of how the ethical teachings of Buddhism guide adherents to navigate the world today; Integrates the stimulus effectively throughout the response; Supports a cohesive and well-structured response with detailed relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough analysis of how the ethical teachings of Buddhism guide adherents to navigate the world today; Integrates the stimulus within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides an analysis of how the ethical teachings of Buddhism guide adherents to navigate the world today; Refers to the stimulus within the response; Supports the response with relevant information; Use accurate terminology\n5-8 marks: Provides a description of the ethical teachings of Buddhism; May refer to the stimulus within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Buddhism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-17-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Buddhist ethical teachings guide adherents to navigate today’s environmental challenges by shaping both what they uphold and how they act. As the stimulus suggests, what Buddhists choose to uphold is formed by sacred texts and by lived experience: the Buddha’s teachings on interdependence, non-harm and intention give principles, while teachers, monastic communities and lay organisations show how those principles apply to problems such as deforestation and climate change.\n\nThe foundation is dependent origination (paticcasamuppada), the teaching that all things arise in dependence on conditions. If nothing exists independently, then human wellbeing cannot be separated from the health of forests, rivers and other species. This changes how a Buddhist analyses an environmental decision: harm to the environment is harm to the web of life of which one is a part. The teaching of anicca, impermanence, adds that clinging to possessions and consumption causes suffering, which supports a simpler, more sustainable way of living.\n\nThese ideas become guidance through the Five Precepts. The first precept, to refrain from harming living beings, expresses ahimsa and extends concern to animals and ecosystems. Many Buddhists choose vegetarian diets or avoid products linked to habitat destruction for this reason. The precept against taking what is not given can be applied to overuse of shared resources such as water and clean air, which future generations also need.\n\nThe teaching of karma links ethics to intention (cetana). Actions driven by greed, hatred or delusion produce suffering, so Buddhists are encouraged to examine the motives behind consumption and waste. Compassion (karuna) and loving-kindness (metta) widen this concern to all beings, giving a positive reason to protect the environment rather than only avoiding harm.\n\nSacred texts support this framework. The Vanaropa Sutta praises those who plant groves and parks and provide water, presenting care for the land as merit-making. Monastic rules in the Vinaya also restrict monks from damaging plants and polluting water.\n\nLived experience shows these teachings being applied. The XIVth Dalai Lama has spoken often about universal responsibility for the planet and, in his Five Point Peace Plan of 1987, proposed that Tibet become a zone of ahimsa with protection of its environment. In Thailand, some monks have ordained trees by wrapping them in saffron robes, so that cutting them would be seen as harming a monk, a practice that draws on traditional respect for the Sangha to protect forests. These examples show adherents how ancient teachings can address modern problems.\n\nThere are tensions in applying these teachings. Buddhist ethics gives principles rather than fixed rules, so adherents must weigh competing needs, such as livelihoods that depend on logging or fishing. Buddhist communities in different countries also respond with varying urgency. The emphasis on intention, however, means that each adherent is guided to act mindfully within their own circumstances.\n\nOverall, Buddhist environmental ethics guide adherents by uniting a view of reality, interdependence, with practical precepts and the example of teachers and communities. Sacred texts supply the principles and lived experience shows their application, so that Buddhists are equipped to respond to environmental issues with wisdom and compassion.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis that links dependent origination, the precepts, karma and compassion to environmental issues, integrates both sources from the stimulus (the Vanaropa Sutta, the Dalai Lama, tree ordinations) and weighs tensions.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-17-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Buddhist ethical teachings guide adherents in environmental ethics. The stimulus says that sacred texts and lived experience shape what is upheld in ethical decisions.\n\nThe Five Precepts guide Buddhists. The first precept is to avoid harming living things, which is ahimsa. This means Buddhists should protect animals and the environment.\n\nThe teaching of dependent origination says that all things are connected, so harming nature harms people too. Karma teaches that bad actions bring suffering, so Buddhists should not waste or pollute.\n\nCompassion for all beings also helps Buddhists care for the environment.\n\nThe XIVth Dalai Lama has spoken about protecting the planet, and some monks in Thailand have ordained trees to stop logging.\n\nTherefore Buddhist ethical teachings help adherents navigate environmental issues today.",
+                        "feedback": "Meets the 9–12 row: an analysis supported by relevant information, with the stimulus referred to. To move up it needs each teaching linked more fully to a specific issue and the stimulus’s two sources integrated throughout.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-17-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Buddhists follow the Five Precepts and the Eightfold Path. They believe in karma and rebirth. Buddhists try not to harm animals, and many are vegetarian. They believe it is important to look after nature.",
+                        "feedback": "Meets the 5–8 row: a description of Buddhist ethical teachings, with no analysis of how they guide adherents today and no use of the stimulus.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "17",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -1411,7 +1655,64 @@
               {
                 "id": "dp-sr1-12-buddhism-1-11",
                 "description": "Demonstrate how the chosen practice expresses the beliefs of Buddhism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2025-12a",
+                    "question": "Describe how ONE significant practice expresses ONE belief of Buddhism.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top row needs one practice and one belief, with the link between them made clear. NESA’s sample names two sites but ties both to the pursuit of enlightenment.",
+                      "The practice must be from the syllabus list: Pilgrimage, Temple Puja or Wesak."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming several beliefs without linking any to the practice.",
+                      "Describing the practice without naming the belief it expresses."
+                    ],
+                    "keywords": [
+                      "Pilgrimage",
+                      "Bodh Gaya",
+                      "Lumbini",
+                      "enlightenment",
+                      "Four Noble Truths"
+                    ],
+                    "markingCriteria": "3 marks: Describes how ONE significant practice expresses ONE belief of Buddhism; Integrates relevant terminology\n2 marks: Outlines how ONE significant practice expresses ONE belief of Buddhism; Integrates some terminology\n1 mark: Makes statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-12a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Pilgrimage expresses key beliefs through visits to sacred sites associated with the life of Buddha. Pilgrims travel to Bodh Gaya, where the Buddha attained enlightenment or Lumbini, his birthplace, reflecting the belief in the Four Noble Truths and the pursuit of enlightenment.",
+                        "feedback": "Meets the 3-mark row: it describes how pilgrimage to Bodh Gaya and Lumbini expresses belief in the Four Noble Truths and the pursuit of enlightenment, with relevant terminology.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-12a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Pilgrimage to Bodh Gaya shows the belief in enlightenment because it is where the Buddha became enlightened.",
+                        "feedback": "Meets the 2-mark row: an outline of the link. A description would say what pilgrims do there and why it matters to them.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-12a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Buddhists go on pilgrimage to holy places.",
+                        "feedback": "Meets the 1-mark row: a statement about Buddhism with no belief linked.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "12(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-buddhism-1-12",
@@ -1648,6 +1949,66 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-13c",
+                    "question": "Evaluate how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents.",
+                    "totalMarks": 7,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Evaluate asks for a judgement of how well the person or school provides direction, with strengths and limits. A response that only explains their teaching sits in the 3–4 row.",
+                      "NESA’s answers use Paul of Tarsus; any person or school from the syllabus list is acceptable.",
+                      "Credit balanced judgements that recognise Luther’s direction is strongest for Protestant Christians and that his break with Rome also brought division."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the events of the Reformation without linking them to a meaningful life.",
+                      "Writing only about the Ninety-five Theses.",
+                      "Giving no judgement."
+                    ],
+                    "keywords": [
+                      "Martin Luther",
+                      "sola fide",
+                      "sola scriptura",
+                      "priesthood of all believers",
+                      "vocation",
+                      "meaningful life"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough evaluation of how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n5-6 marks: Provides a sound evaluation of how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents; Uses relevant evidence to support the response; Integrates relevant terminology\n3-4 marks: Provides an explanation of how ONE significant person or school of thought, other than Jesus, provides direction for a meaningful life for Christian adherents; Uses relevant evidence in the response; Uses some terminology\n2 marks: Outlines how ONE significant person or school of thought, other than Jesus, provides direction for Christian adherents; May use evidence and/or terminology\n1 mark: Makes general statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-13c-1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Martin Luther provides substantial direction for a meaningful life for many Christian adherents, particularly Protestants, though his influence is more limited for Catholic and Orthodox Christians. His teaching of sola fide, that salvation is received through faith in God’s grace rather than earned by works, freed believers from anxiety about earning God’s favour and gave them confidence in God’s love. His principle of sola scriptura directed Christians to the Bible as their guide, and his German translation of the Bible allowed ordinary people to read scripture for themselves. Through the priesthood of all believers, Luther taught that every Christian has direct access to God, and his idea of vocation meant that ordinary work, family life and service to neighbours could be holy callings. These ideas still shape how Lutheran and other Protestant Christians understand daily life as service to God. However, his teachings contributed to a lasting split in Western Christianity, and Catholics follow the authority of the Church rather than scripture alone. Overall, Luther gives clear and lasting direction for a meaningful life, especially by showing that faith and everyday work matter to God.",
+                        "feedback": "Meets the 7-mark row: a thorough evaluation using clear evidence (sola fide, sola scriptura, vocation) and weighing its limits (division, Catholic authority), with accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-13c-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Martin Luther provides direction for Christians because he taught that people are saved by faith, not good works. He also translated the Bible into German so ordinary people could read it. This helps Christians today because they can read the Bible and have a personal relationship with God.",
+                        "feedback": "Meets the 3–4 row: an explanation with relevant evidence. It needs a judgement of how well his direction works and its limits.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-13c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Martin Luther started the Protestant Reformation and changed the Church.",
+                        "feedback": "Meets the 2-mark row: an outline that names his importance without explaining his direction for adherents.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "13(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -1719,6 +2080,128 @@
                     "hscQuestionNumber": "18",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-13b",
+                    "question": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Two teachings within ONE area, each explained and applied. NESA’s sample pairs the sanctity of life with love of neighbour.",
+                      "Credit accurate references to scripture or Church teaching; a reference alone without explanation does not lift the mark."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about environmental and bioethical teachings in the same answer.",
+                      "Stating what Christians oppose without explaining the teaching behind it.",
+                      "Assuming every denomination holds the same position."
+                    ],
+                    "keywords": [
+                      "bioethics",
+                      "sanctity of life",
+                      "love your neighbour",
+                      "euthanasia",
+                      "Genesis 1:27"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant terminology\n3 marks: Provides an explanation of TWO ethical teachings relevant to the chosen ethical area; Uses relevant terminology\n2 marks: Provides a description of at least ONE ethical teaching relevant to the chosen ethical area; Uses some terminology\n1 mark: Makes statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-13b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Two key ethical teachings in bioethics are the sanctity of life and the duty to love your neighbour. The sanctity of life teaches that all human life is sacred, created in God’s image (Genesis 1:27), and therefore should be protected. This belief influences Christian views on issues like abortion and euthanasia, where life is valued from conception to natural death. The second teaching is the duty to love one’s neighbour (Matthew 22:39), which emphasises compassion and care for others. This ethical teaching guides Christian responses to medical care, advocating for the alleviation of suffering and the provision of compassionate, ethical treatment in healthcare.",
+                        "feedback": "Meets the 5-mark row: it explains two teachings, the sanctity of life and love of neighbour, and applies each to bioethical issues, with scripture references and accurate terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-13b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The sanctity of life means life is sacred because God created humans in his image, so many Christians oppose euthanasia. Christians also follow Jesus’ teaching to love your neighbour, which means caring for the sick.",
+                        "feedback": "Meets the 3-mark row: two teachings with some explanation. The second needs to be applied to a bioethical issue in more detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-13b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Christians think life is a gift from God.",
+                        "feedback": "Meets the 1-mark row: a statement about Christianity with no area or explained teaching.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "13(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-18",
+                    "question": "With reference to the stimulus, analyse how the ethical teachings of Christianity guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the ethical framework and show how they relate to each other and to a contemporary issue. A list of teachings with no link to “navigating the world today” sits in the 5–8 row.",
+                      "The stimulus names two sources, sacred texts and lived experience. Top responses integrate both throughout, for example a scriptural teaching and the way a community or leader applies it today.",
+                      "Credit accurate reference to denominational positions and to issues in Australia today, such as voluntary assisted dying laws, organ donation or IVF."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating all Christians as holding one view on every issue.",
+                      "Describing an issue such as euthanasia without explaining the teachings behind Christian responses.",
+                      "Using the stimulus only in the opening."
+                    ],
+                    "keywords": [
+                      "bioethical",
+                      "sanctity of life",
+                      "euthanasia",
+                      "palliative care",
+                      "conscience",
+                      "love of neighbour",
+                      "Catholic Church",
+                      "sacred texts"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive analysis of how the ethical teachings of Christianity guide adherents to navigate the world today; Integrates the stimulus effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough analysis of how the ethical teachings of Christianity guide adherents to navigate the world today; Integrates the stimulus within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides an analysis of how the ethical teachings of Christianity guide adherents to navigate the world today; Refers to the stimulus within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of the ethical teachings of Christianity; May refer to the stimulus within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Christianity; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-18-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Christian ethical teachings guide adherents through modern bioethical questions by giving them principles drawn from sacred texts and shaped by the lived experience of Christian communities. As the stimulus suggests, what Christians uphold in decisions about life and death is formed both by scripture and by how churches, doctors and families apply it today.\n\nThe central principle is the sanctity of life. Genesis 1:27 teaches that humans are made in the image of God, so every life has a God-given dignity that does not depend on health, age or ability. The commandment not to kill reinforces this. From these texts, many Christians conclude that life should be protected from conception to natural death.\n\nThis principle guides responses to euthanasia, which is a pressing issue in Australia now that every state has legalised voluntary assisted dying, including New South Wales in 2022. The Catholic Church teaches that deliberately ending a life is morally wrong, and Catholic and Anglican leaders in Sydney publicly opposed the NSW law. At the same time, Christian teaching does not demand that life be prolonged at all costs. Catholic teaching accepts refusing burdensome or disproportionate treatment, and churches strongly support palliative care, which relieves pain while allowing a natural death.\n\nThe second key teaching is love of neighbour, which Jesus called the second great commandment (Matthew 22:39). This teaching guides Christians to care for the sick, which is why churches run many hospitals and hospices. It also shapes positive responses to some bioethical choices: many denominations encourage organ and tissue donation as an act of self-giving love that saves the lives of others.\n\nLived experience and interpretation mean that Christians do not always reach the same conclusions. On IVF, the Catholic Church teaches that procedures separating conception from the marital act are not morally acceptable, while many Protestant churches accept IVF for married couples, with concern about what happens to unused embryos. Some Christians who support voluntary assisted dying appeal to compassion and to individual conscience, arguing that love of neighbour can mean respecting a dying person’s choice. Christians are taught that conscience, formed by scripture, prayer and Church teaching, must guide personal decisions.\n\nThese differences show how the sources named in the stimulus interact. Sacred texts provide the shared foundation of the sanctity of life and love of neighbour. The lived experience of medical advances, of caring for dying relatives and of different church traditions shapes how those principles are applied, so that Christians must weigh dignity, compassion and responsibility.\n\nOverall, Christian bioethical teaching equips adherents to navigate the world today by offering clear principles, the sanctity of life and love of neighbour, and a tradition of reflection through which those principles are applied to new questions. Although denominations and individuals sometimes differ, the framework consistently directs Christians to protect life and to care for those who suffer.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis linking the sanctity of life and love of neighbour to euthanasia, palliative care, organ donation and IVF, with both sources from the stimulus integrated and denominational differences weighed.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-18-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Christian ethical teachings guide adherents in bioethics. The stimulus says that sacred texts and lived experience shape ethical decisions.\n\nThe sanctity of life teaches that life is sacred because humans are made in God’s image (Genesis 1:27). Because of this, many Christians oppose euthanasia and abortion.\n\nJesus taught people to love your neighbour, which means caring for the sick and dying. This is why churches support palliative care and hospitals.\n\nThe Catholic Church teaches that euthanasia is wrong. However, some Christians support it because of compassion.\n\nMany Christians also support organ donation because it helps others.\n\nOverall, Christian ethical teachings help adherents make decisions about bioethical issues in the world today.",
+                        "feedback": "Meets the 9–12 row: an analysis with relevant information and reference to the stimulus. It needs fuller explanation of how each teaching applies and of why Christians differ.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-18-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Christians believe that God created life. The Bible says that you should not kill. Many Christians are against abortion and euthanasia. They go to church and pray.",
+                        "feedback": "Meets the 5–8 row: a description of Christian teaching with no analysis and no use of the stimulus.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "18",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -1730,7 +2213,64 @@
               {
                 "id": "dp-sr1-12-christianity-1-11",
                 "description": "Demonstrate how the chosen practice expresses the beliefs of Christianity",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2025-13a",
+                    "question": "Describe how ONE significant practice expresses ONE belief of Christianity.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "One practice and one belief, linked. NESA’s sample ties the water of Baptism to the belief in salvation.",
+                      "Accept Baptism, the marriage ceremony or Saturday/Sunday worship."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the ritual with no belief named.",
+                      "Naming several beliefs with no link to the practice."
+                    ],
+                    "keywords": [
+                      "Baptism",
+                      "salvation",
+                      "washing away of sin",
+                      "death and resurrection",
+                      "faith"
+                    ],
+                    "markingCriteria": "3 marks: Describes how ONE significant practice expresses ONE belief of Christianity; Integrates relevant terminology\n2 marks: Outlines how ONE significant practice expresses ONE belief of Christianity; Integrates some terminology\n1 mark: Makes statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-13a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Baptism is an important rite in most denominations of Christianity as it expresses the belief in salvation. The aspersion, affusion or immersion of water signifies the washing away of sin, reflecting the belief that salvation is achieved through faith in Jesus Christ, whose death and resurrection offer eternal life.",
+                        "feedback": "Meets the 3-mark row: it describes how the water of Baptism expresses belief in salvation through Christ’s death and resurrection, with relevant terms.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-13a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Baptism expresses the belief in salvation because the water washes away sin.",
+                        "feedback": "Meets the 2-mark row: an outline of the link. A description would add how the rite is performed or why salvation comes through Christ.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-13a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Baptism is when a baby is welcomed into the church.",
+                        "feedback": "Meets the 1-mark row: a statement about Christianity with no belief linked.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "13(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-christianity-1-12",
@@ -1967,6 +2507,66 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-14c",
+                    "question": "Evaluate how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents.",
+                    "totalMarks": 7,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Evaluate asks for a judgement of how well the person or school provides direction, with strengths and limits. A response that only explains their teaching sits in the 3–4 row.",
+                      "NESA’s answers use Mohandas Gandhi; any person or school from the syllabus list is acceptable, such as Mirabai or Shankara.",
+                      "Credit awareness that many poems attributed to Mirabai were composed by later poets in her name; strong answers keep claims about her life general."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling legends about Mirabai’s life with no link to direction for adherents.",
+                      "Confusing Bhakti Yoga with Jñana Yoga.",
+                      "Giving no judgement."
+                    ],
+                    "keywords": [
+                      "Mirabai",
+                      "Bhakti",
+                      "Krishna",
+                      "devotion",
+                      "bhajans",
+                      "meaningful life"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough evaluation of how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n5-6 marks: Provides a sound evaluation of how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents; Uses relevant evidence to support the response; Integrates relevant terminology\n3-4 marks: Provides an explanation of how ONE significant person or school of thought, other than The Vedas, provides direction for a meaningful life for Hindu adherents; Uses relevant evidence in the response; Uses some terminology\n2 marks: Outlines how ONE significant person or school of thought, other than The Vedas, provides direction for Hindu adherents; May use evidence and/or terminology\n1 mark: Makes general statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-14c-1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Mirabai provides powerful direction for a meaningful life for many Hindu adherents through the path of devotion, although her guidance is more inspirational than practical. A sixteenth-century Rajput princess and devotee of Krishna, she is remembered for choosing love of God over the expectations of her royal family and of her caste and gender. Her example shows Hindus that Bhakti, loving devotion to a personal God, is open to everyone, not only to Brahmin priests or scholars of the Vedas. Her bhajans, songs of longing and surrender to Krishna, are still sung in homes and temples, so many Hindus express their own devotion in her words. This gives adherents a clear model of a life centred on God, in which joy and meaning come from surrender rather than wealth or status. However, many of the poems attributed to her were written by later poets in her name, and she offers little direction on duties such as dharma in family life. Overall, Mirabai gives strong direction for the devotional heart of a meaningful Hindu life, while other teachers provide guidance on its practical duties.",
+                        "feedback": "Meets the 7-mark row: a thorough evaluation that weighs the strength of her direction (Bhakti open to all, bhajans still sung) against its limits (uncertain authorship, little guidance on dharma), with accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-14c-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Mirabai gives direction to Hindus because she showed that anyone can worship Krishna through Bhakti, or devotion. She sang bhajans to Krishna and did not care what her family thought. Hindus today still sing her songs, which helps them live a meaningful life of devotion.",
+                        "feedback": "Meets the 3–4 row: an explanation with relevant evidence. It needs a judgement that weighs how far her example guides adherents.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-14c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Mirabai was a Hindu woman who loved Krishna and wrote songs.",
+                        "feedback": "Meets the 2-mark row: an outline with no explanation of direction or judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "14(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -2038,6 +2638,128 @@
                     "hscQuestionNumber": "19",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-14b",
+                    "question": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Two teachings within ONE area, each explained and applied. NESA’s sample uses Ahimsa and Ekam Sat for environmental ethics.",
+                      "NESA’s sample glosses Ekam Sat as “the unity of all existence”; the phrase means “Truth is one”, and its link to the environment is through the idea that the divine is present in all forms. Accept either reading if it is explained."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing teachings without applying them to an environmental issue.",
+                      "Mixing bioethics and environmental ethics.",
+                      "Treating reverence for nature as the same thing as an ethical teaching."
+                    ],
+                    "keywords": [
+                      "environmental ethics",
+                      "Ahimsa",
+                      "Ekam Sat",
+                      "Rig Veda",
+                      "interconnected"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant terminology\n3 marks: Provides an explanation of TWO ethical teachings relevant to the chosen ethical area; Uses relevant terminology\n2 marks: Provides a description of at least ONE ethical teaching relevant to the chosen ethical area; Uses some terminology\n1 mark: Makes statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-14b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Two key ethical teachings related to environmental ethics are Ahimsa (non-violence) and Ekam Sat (the unity of all existence). Ahimsa encourages respect for all living beings, promoting a lifestyle that minimises harm to animals, plants, and ecosystems. This principle is evident in the Hindu reverence for nature, where many deities are personifications of natural forces, like rivers eg Ganga and trees eg Banyan. Ekam Sat which comes from the Rig Veda, meaning ‘the truth is one’, the wise call it by many names. It teaches that the ultimate reality is understood and worshipped in different forms, reflecting Hinduism’s belief in divine unity and that all life forms are interconnected, fostering a sense of responsibility to protect the environment.",
+                        "feedback": "Meets the 5-mark row: it explains two teachings, Ahimsa and Ekam Sat, and how each shapes care for the environment, with accurate terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-14b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Ahimsa means non-violence, so Hindus try not to harm animals or plants. Many rivers, like the Ganga, are seen as sacred. Hindus also believe the divine is in all things, which means they should respect nature.",
+                        "feedback": "Meets the 3-mark row: two teachings with some explanation. Each needs a clearer link to an environmental issue.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-14b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hindus respect nature.",
+                        "feedback": "Meets the 1-mark row: a statement about Hinduism with no teaching named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "14(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-19",
+                    "question": "With reference to the stimulus, analyse how the ethical teachings of Hinduism guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the ethical framework and show how they relate to each other and to a contemporary issue. A list of teachings with no link to “navigating the world today” sits in the 5–8 row.",
+                      "The stimulus names two sources, sacred texts and lived experience. Top responses integrate both throughout, for example a scriptural teaching and the way a community or leader applies it today.",
+                      "Credit accurate links between principal beliefs (atman, karma, samsara) and ethical responses, and awareness that Hindu views vary by community and that the tradition has no single authority."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing beliefs without applying them to a bioethical issue.",
+                      "Claiming that all Hindus hold the same view on issues such as euthanasia or IVF.",
+                      "Using the stimulus only in the opening."
+                    ],
+                    "keywords": [
+                      "bioethics",
+                      "Ahimsa",
+                      "karma",
+                      "dharma",
+                      "atman",
+                      "euthanasia",
+                      "organ donation",
+                      "sacred texts"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive analysis of how the ethical teachings of Hinduism guide adherents to navigate the world today; Integrates the stimulus effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough analysis of how the ethical teachings of Hinduism guide adherents to navigate the world today; Integrates the stimulus within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides an analysis of how the ethical teachings of Hinduism guide adherents to navigate the world today; Refers to the stimulus within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of the ethical teachings of Hinduism; May refer to the stimulus within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Hinduism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-19-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Hindu ethical teachings guide adherents through modern bioethical questions by applying principal beliefs about the self, action and duty to decisions about life, death and medicine. As the stimulus suggests, what Hindus uphold is shaped by sacred texts such as the Vedas, the Bhagavad Gita and the Dharma Shastras, and by the lived experience of families, communities and teachers who interpret them in very different circumstances.\n\nThe starting point is the belief in atman, the eternal self present in every living being. Because atman passes through samsara according to karma, each life is part of a longer spiritual journey towards moksha. This gives human life great value and shapes how Hindus assess any action that ends or creates life.\n\nAhimsa, non-violence, is the most important ethical teaching in this area. Ahimsa calls for avoiding harm to any living being in thought, word and action. Applied to euthanasia, it leads many Hindus to oppose deliberately ending a life, because doing so harms the person and may interrupt the working out of karma. Applied to abortion, it means that many Hindus regard the deliberate ending of a pregnancy as a serious wrong, since the atman is believed to be present in the developing child.\n\nKarma adds a second consideration. Every action has consequences for this life and the next, so a doctor, patient or family member must think carefully about the intention behind a decision. Actions done out of compassion and duty create good karma, while actions motivated by selfishness or impatience create bad karma. This makes the motive, not only the outcome, central to Hindu bioethics.\n\nDharma, one’s duty according to one’s stage of life and responsibilities, guides how adherents weigh these principles. For a doctor, dharma includes healing and relieving suffering. For family members, it includes caring for elderly and sick relatives. These duties encourage strong support for palliative care and for the care of the dying at home, where prayers and the chanting of sacred names are offered.\n\nThese teachings also support some modern practices. Organ donation is widely seen as an act of dana, selfless giving, which accords with the Bhagavad Gita’s teaching on action without attachment. IVF using a married couple’s own embryos is generally accepted, because it enables a couple to fulfil the duty of the householder stage, although donor gametes raise questions about lineage for some families.\n\nLived experience makes Hindu responses diverse. Hinduism has no single authority, so views differ between communities, regions and teachers. Some Hindus point to prayopavesa, the tradition of fasting to death, as accepted for the very old or gravely ill in some circumstances, while maintaining that it differs from medical euthanasia because it is a voluntary spiritual practice. Hindus in Australia also make decisions within the law and health system of their country.\n\nOverall, Hindu ethical teachings guide adherents by linking bioethical decisions to atman, karma and dharma, with ahimsa as the central principle. Sacred texts provide the principles and lived experience shows how they are applied, so that adherents can approach new medical questions with care for all life and attention to their duty.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis linking atman, ahimsa, karma and dharma to euthanasia, abortion, palliative care, organ donation and IVF, integrating both sources from the stimulus and the diversity of Hindu views.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-19-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Hindu ethical teachings guide adherents in bioethics. The stimulus says that sacred texts and lived experience shape ethical decisions.\n\nAhimsa means non-violence. Because of Ahimsa, many Hindus are against euthanasia and abortion because they harm life.\n\nKarma teaches that every action has consequences. If someone ends a life, it may create bad karma for the next life.\n\nDharma is a person’s duty. Doctors have a duty to heal, and families have a duty to care for sick relatives.\n\nMany Hindus support organ donation because it is a kind act. Hindus believe the atman is in all living things, so life is sacred.\n\nOverall, Hindu teachings help adherents to make bioethical decisions today.",
+                        "feedback": "Meets the 9–12 row: an analysis with relevant information and reference to the stimulus. It needs each teaching explained in more depth, the stimulus’s sources integrated and some recognition of different Hindu views.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-19-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hindus believe in karma and dharma. They follow Ahimsa, which is non-violence. Many Hindus are vegetarian. Hindus believe in reincarnation.",
+                        "feedback": "Meets the 5–8 row: a description of Hindu teachings with no analysis and no use of the stimulus.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "19",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -2049,7 +2771,64 @@
               {
                 "id": "dp-sr1-12-hinduism-1-11",
                 "description": "Demonstrate how the chosen practice expresses the beliefs of Hinduism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2025-14a",
+                    "question": "Describe how ONE significant practice expresses ONE belief of Hinduism.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "One practice and one belief, linked. NESA’s sample ties temple offerings to belief in the divine presence of the deities.",
+                      "Accept the marriage ceremony, pilgrimage or Temple Worship; a precise term such as murti or darshan strengthens the answer."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the temple building rather than the practice.",
+                      "Naming a belief without linking it to what devotees do."
+                    ],
+                    "keywords": [
+                      "Temple worship",
+                      "Gods and Goddesses",
+                      "offerings",
+                      "deities",
+                      "divine presence"
+                    ],
+                    "markingCriteria": "3 marks: Describes how ONE significant practice expresses ONE belief of Hinduism; Integrates relevant terminology\n2 marks: Outlines how ONE significant practice expresses ONE belief of Hinduism; Integrates some terminology\n1 mark: Makes statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-14a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Temple worship expresses the key belief in Gods and Goddesses. The practice involves offerings, prayers, and rituals dedicated to various deities like Vishnu, Shiva, and Rama, reflecting the belief in the divine presence in idols.",
+                        "feedback": "Meets the 3-mark row: it describes how temple offerings and rituals express belief in the Gods and Goddesses and their presence, with relevant terms.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-14a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Temple worship shows the belief in the Gods because Hindus pray to the deities at the temple.",
+                        "feedback": "Meets the 2-mark row: an outline of the link. A description would name the offerings or rituals and say why they matter.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-14a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hindus go to the temple.",
+                        "feedback": "Meets the 1-mark row: a statement about Hinduism with no belief linked.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "14(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-hinduism-1-12",
@@ -2287,6 +3066,66 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "15(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-15c",
+                    "question": "Evaluate how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life for Islamic adherents.",
+                    "totalMarks": 7,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Evaluate asks for a judgement of how well the person or school provides direction, with strengths and limits. A response that only explains their teaching sits in the 3–4 row.",
+                      "NESA’s answers use Al-Ghazali; any person from the syllabus list is acceptable, such as Rabi’a al-Adawiyya or Imam Malik.",
+                      "The well-known story of Rabi’a carrying fire and water, to burn paradise and quench hell, is a later tradition; accept it as an illustration of her teaching rather than as documented fact."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a biography with no judgement.",
+                      "Presenting Sufism as separate from Islam rather than a dimension within it.",
+                      "Ignoring the limits of a mystical teacher’s guidance on law and daily practice."
+                    ],
+                    "keywords": [
+                      "Rabi’a al-Adawiyya",
+                      "Sufism",
+                      "divine love",
+                      "sincerity",
+                      "meaningful life",
+                      "Shariah"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough evaluation of how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life for Islamic adherents; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n5-6 marks: Provides a sound evaluation of how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life for Islamic adherents; Uses relevant evidence to support the response; Integrates relevant terminology\n3-4 marks: Provides an explanation of how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for a meaningful life Islamic adherents; Uses relevant evidence in the response; Uses some terminology\n2 marks: Outlines how ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, provides direction for Islamic adherents; May use evidence and/or terminology\n1 mark: Makes general statements about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-15c-1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Rabi’a al-Adawiyya provides profound direction for a meaningful life for many Muslims, especially those drawn to Sufism, though her guidance centres on the inner life rather than on law. An eighth-century mystic from Basra, she taught that Allah should be loved for His own sake, not out of fear of hell or desire for paradise. A well-known tradition tells of her carrying fire and water to burn paradise and quench hell, so that people would worship Allah only out of love. This emphasis on sincerity of intention directs adherents to make prayer and worship expressions of devotion rather than habit, giving religious practice deep meaning. Her life of poverty, prayer and trust in Allah offered a model of complete reliance on God that later Sufis followed, and she is often credited with bringing the theme of divine love to the centre of Sufism. However, her teaching gives little direction on Shariah or on the practical duties of family and community life, which Muslims learn from jurists. Overall, Rabi’a gives strong direction for the spiritual heart of a meaningful Muslim life, while other scholars guide its outward practice.",
+                        "feedback": "Meets the 7-mark row: a thorough evaluation that weighs the strength of her direction (love of Allah, sincerity, model for Sufis) against its limits (little on Shariah), with accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-15c-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Rabi’a al-Adawiyya gives direction to Muslims because she taught that they should love Allah for His own sake, not because they fear hell. This helps Muslims worship with sincerity. She lived a simple life of prayer, which is an example for Sufis.",
+                        "feedback": "Meets the 3–4 row: an explanation with relevant evidence. It needs a judgement that weighs how well her teaching guides Muslims.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-15c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Rabi’a was a famous Sufi woman who loved Allah.",
+                        "feedback": "Meets the 2-mark row: an outline with no explanation or judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "15(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -2358,6 +3197,127 @@
                     "hscQuestionNumber": "20",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-15b",
+                    "question": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Two teachings within ONE area, each explained and applied. NESA’s sample uses Mizan and Khalifa for environmental ethics.",
+                      "NESA’s sample names IFEES (the Islamic Foundation for Ecology and Environmental Sciences) as an example; accept any accurate example."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming the teachings without explaining what they require of Muslims.",
+                      "Mixing environmental and bioethical teachings."
+                    ],
+                    "keywords": [
+                      "environmental ethics",
+                      "Mizan",
+                      "Khalifa",
+                      "stewardship",
+                      "balance"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant terminology\n3 marks: Provides an explanation of TWO ethical teachings relevant to the chosen ethical area; Uses relevant terminology\n2 marks: Provides a description of at least ONE ethical teaching relevant to the chosen ethical area; Uses some terminology\n1 mark: Makes statements about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-15b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Ethical teachings stem from the Qurán and Hadith. Mizan (balance) and Khalifa (stewardship) are two ethical teachings related to Environmental ethics. The teaching of Mizan relates to Sura 55:8 “You must not transgress within the balance” which instructs Muslims to maintain that balance in their interaction with creation. This relates to issues such as overfishing or deforestation due to the imbalance they cause. All Muslims are called to be Khalifs, good stewards of the earth, guiding and leading others to preserve and protect the universe Allah created. These teachings of Mizan and Khalifa encouraged organisations such as IFEES, which aims to protect the planet for future generations though programs such as Sumatran Forest Management.",
+                        "feedback": "Meets the 5-mark row: it explains two teachings, Mizan and Khalifa, and applies them to issues such as overfishing and deforestation, with a Qur’anic reference and an example.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-15b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Muslims believe in Khalifa, which means humans are stewards of the earth and must look after it. They also believe in Mizan, which means keeping balance in creation, so they should not waste resources.",
+                        "feedback": "Meets the 3-mark row: two teachings with some explanation. They need applying to a specific environmental issue.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-15b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Muslims believe Allah created the world.",
+                        "feedback": "Meets the 1-mark row: a statement about Islam with no teaching named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "15(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-20",
+                    "question": "With reference to the stimulus, analyse how the ethical teachings of Islam guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the ethical framework and show how they relate to each other and to a contemporary issue. A list of teachings with no link to “navigating the world today” sits in the 5–8 row.",
+                      "The stimulus names two sources, sacred texts and lived experience. Top responses integrate both throughout, for example a scriptural teaching and the way a community or leader applies it today.",
+                      "Strong answers show how scholars apply the sources of Shariah (Qur’an, Sunnah, ijma and qiyas) to new medical questions through fatwas, which is a clear way of using the stimulus’s idea of sacred texts and lived experience."
+                    ],
+                    "commonStudentErrors": [
+                      "Presenting one scholar’s ruling as the view of all Muslims.",
+                      "Listing the sources of Shariah without applying them to an issue.",
+                      "Using the stimulus only in the opening."
+                    ],
+                    "keywords": [
+                      "bioethical",
+                      "sanctity of life",
+                      "Qur’an",
+                      "Sunnah",
+                      "ijma",
+                      "qiyas",
+                      "euthanasia",
+                      "IVF"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive analysis of how the ethical teachings of Islam guide adherents to navigate the world today; Integrates the stimulus effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough analysis of how the ethical teachings of Islam guide adherents to navigate the world today; Integrates the stimulus within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides an analysis of how the ethical teachings of Islam guide adherents to navigate the world today; Refers to the stimulus within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of the ethical teachings of Islam; May refer to the stimulus within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Islam; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-20-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Islamic ethical teachings guide adherents through modern bioethical questions by applying the principles of Shariah to new situations. As the stimulus suggests, what Muslims uphold in these decisions is shaped by sacred texts, the Qur’an and Sunnah, and by the lived experience of scholars and communities who must apply them to medical technologies unknown in the Prophet’s time.\n\nThe central principle is the sanctity of life. The Qur’an teaches that life belongs to Allah and forbids taking a life except by right (17:33), and states that saving one life is like saving all humanity (5:32). Muslims therefore see themselves as trustees of their own bodies and of human life generally, not as owners with the right to end it.\n\nThis principle guides responses to euthanasia. Because only Allah decides the time of death, deliberately ending a life, even to relieve suffering, is regarded by Islamic scholars as forbidden. Suicide is likewise prohibited. However, Islamic teaching does not require every possible treatment: many scholars hold that futile treatment may be withdrawn and that palliative care to relieve pain is permitted, so that death is allowed to come naturally.\n\nThe sources of Shariah allow scholars to respond to new questions. Where the Qur’an and Sunnah do not address an issue directly, jurists use ijma, the consensus of scholars, and qiyas, reasoning by analogy, to reach rulings, often issued as fatwas. The principle of necessity, that necessity can make the forbidden permissible, is used in cases where life is at stake.\n\nIVF shows this process in action. Most Sunni scholars permit IVF where it uses the sperm and egg of a married couple, because having children within marriage is encouraged. Donor sperm or eggs and surrogacy are generally prohibited because they confuse lineage (nasab), which Islamic law protects. In this way, a modern technology is accepted within limits drawn from traditional teaching.\n\nOrgan donation shows how lived experience shapes rulings. Many scholarly bodies and councils have permitted organ donation on the grounds of saving life, drawing on 5:32, while some scholars remain cautious because of the respect owed to the body after death. Muslims in Australia therefore often consult imams or follow the guidance of scholars they trust.\n\nOn abortion, a hadith describing the stages of creation in the womb has led many scholars to hold that ensoulment occurs at about 120 days. Abortion is generally prohibited, more strictly after this point, but permitted where the mother’s life is in danger. Scholars differ on earlier stages, showing the role of interpretation.\n\nOverall, Islamic bioethical teaching guides adherents by uniting the sanctity of life with a method, through the sources of Shariah, for answering new questions. Sacred texts provide the principles and the lived experience of scholars and communities shows how they apply, so that Muslims can navigate modern medicine while remaining faithful to Allah.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis linking the sanctity of life and the sources of Shariah to euthanasia, IVF, organ donation and abortion, integrating both sources from the stimulus and the role of differing scholarly views.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-20-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Islamic ethical teachings guide adherents in bioethics. The stimulus says that sacred texts and lived experience shape ethical decisions.\n\nThe Qur’an teaches the sanctity of life, because life belongs to Allah. This is why Muslims believe euthanasia is wrong.\n\nWhen the Qur’an does not answer a new question, scholars use the Sunnah, ijma and qiyas to make rulings called fatwas.\n\nFor example, IVF is allowed if it uses the husband’s and wife’s own sperm and egg, but donor eggs are not allowed.\n\nMany scholars also allow organ donation because saving a life is very important in Islam.\n\nOverall, Islamic teachings help Muslims make decisions in the world today.",
+                        "feedback": "Meets the 9–12 row: an analysis with relevant information and reference to the stimulus. It needs fuller explanation of why each ruling follows from the teachings and the stimulus integrated throughout.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-20-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Muslims follow the Qur’an and Shariah law. They believe life is sacred. Muslims pray five times a day and fast in Ramadan.",
+                        "feedback": "Meets the 5–8 row: a description of Islamic belief and practice, with little on ethics, no analysis and no use of the stimulus.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "20",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -2369,7 +3329,64 @@
               {
                 "id": "dp-sr1-12-islam-1-11",
                 "description": "Demonstrate how this practice expresses the beliefs of Islam",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2025-15a",
+                    "question": "Describe how ONE significant practice expresses ONE belief of Islam.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "One practice and one belief, linked. NESA’s sample links the Tawaf to Tawhid.",
+                      "Accept Friday prayer at the mosque, the funeral ceremony or Hajj."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing every ritual of Hajj with no belief named.",
+                      "Confusing Tawhid with the shahadah."
+                    ],
+                    "keywords": [
+                      "Hajj",
+                      "Tawhid",
+                      "Tawaf",
+                      "Kaaba",
+                      "Muslim community"
+                    ],
+                    "markingCriteria": "3 marks: Describes how ONE significant practice expresses ONE belief of Islam; Integrates relevant terminology\n2 marks: Outlines how ONE significant practice expresses ONE belief of Islam; Integrates some terminology\n1 mark: Makes statements about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-15a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "The practice of Hajj expresses the beliefs in Tawhid, the oneness of God. The ritual of Tawaf, where pilgrims circumambulate the Kaaba symbolises the unity of the Muslim community and emphasises that Allah should be at the focal point of their existence, reinforcing the centrality of Him in their lives.",
+                        "feedback": "Meets the 3-mark row: it describes how the Tawaf around the Kaaba expresses Tawhid, the oneness of God, with relevant terms.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-15a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hajj shows the belief in Tawhid because pilgrims circle the Kaaba to worship one God.",
+                        "feedback": "Meets the 2-mark row: an outline of the link. A description would explain how the ritual expresses the belief.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-15a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Muslims go to Mecca on Hajj.",
+                        "feedback": "Meets the 1-mark row: a statement about Islam with no belief linked.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "15(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-islam-1-12",
@@ -2563,6 +3580,66 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "16(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-16c",
+                    "question": "Evaluate how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents.",
+                    "totalMarks": 7,
+                    "verb": "EVALUATE",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Evaluate asks for a judgement of how well the person or school provides direction, with strengths and limits. A response that only explains their teaching sits in the 3–4 row.",
+                      "NESA’s answers use Abraham Joshua Heschel, who is not on the Studies of Religion I list; any person or school from the syllabus list, such as Hillel, Rashi or Maimonides, is acceptable.",
+                      "Credit accurate use of Hillel’s sayings and the fact that halakhah generally follows the House of Hillel over the House of Shammai."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing Hillel’s sayings without explaining how they guide life.",
+                      "Confusing Hillel with Moses or Abraham, which the question rules out.",
+                      "Giving no judgement."
+                    ],
+                    "keywords": [
+                      "Hillel",
+                      "Torah",
+                      "halakhah",
+                      "prozbul",
+                      "Shammai",
+                      "meaningful life"
+                    ],
+                    "markingCriteria": "7 marks: Provides a thorough evaluation of how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n5-6 marks: Provides a sound evaluation of how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents; Uses relevant evidence to support the response; Integrates relevant terminology\n3-4 marks: Provides an explanation of how ONE significant person or school of thought, other than Abraham and Moses, provides direction for a meaningful life for Jewish adherents; Uses relevant evidence in the response; Uses some terminology\n2 marks: Outlines how ONE significant person or school of thought, other than Abraham and Moses, provides direction for Jewish adherents; May use evidence and/or terminology\n1 mark: Makes general statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-16c-1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Hillel provides strong and lasting direction for a meaningful life for Jewish adherents, because his teachings combine ethical wisdom with practical guidance in halakhah. A sage of the first century BCE, he is famous for summing up the Torah to an enquirer with the principle that what is hateful to you, you should not do to your neighbour, and telling him that the rest is commentary to go and study. This directs Jews to see kindness to others as the core of a meaningful life. His saying that begins “If I am not for myself” balances care for oneself with responsibility to others. In practical law, his prozbul allowed loans to be collected after the sabbatical year, so that the poor could still borrow, showing how Torah could be applied compassionately to new circumstances. In most disputes between the House of Hillel and the House of Shammai, Jewish law follows Hillel, so his approach still shapes Jewish practice. However, his direction comes to most Jews through later rabbinic texts such as the Mishnah and Talmud rather than his own writings. Overall, Hillel gives clear direction by uniting ethics and law.",
+                        "feedback": "Meets the 7-mark row: a thorough evaluation with clear evidence (his summary of the Torah, the prozbul, halakhah following his house) and a limit weighed, with accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-16c-2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Hillel provides direction for Jews because he taught that the most important part of the Torah is not to do to others what is hateful to you. This helps Jews live a meaningful life by treating others kindly. Jewish law usually follows the House of Hillel rather than Shammai.",
+                        "feedback": "Meets the 3–4 row: an explanation with relevant evidence. It needs a judgement that weighs how well and how widely he guides adherents.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-16c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hillel was a famous rabbi who taught people to be kind.",
+                        "feedback": "Meets the 2-mark row: an outline with no explanation or judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "16(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -2634,6 +3711,129 @@
                     "hscQuestionNumber": "21",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-16b",
+                    "question": "Explain TWO ethical teachings relevant to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Two teachings within ONE area, each explained and applied. NESA’s sample uses pikuach nefesh and the commandment not to murder.",
+                      "NESA’s sample cites Lev. 19:6 for pikuach nefesh; the usual sources are Leviticus 18:5 (“live by them”) and 19:16. Do not penalise a student for the reference, but expect accurate ones in a top answer.",
+                      "The sample spells pikuach nefesh as “Pikauch Nefesh”; accept either spelling from students."
+                    ],
+                    "commonStudentErrors": [
+                      "Applying the teachings to an issue outside the chosen area.",
+                      "Stating that Judaism forbids all abortion, when it is permitted where the mother’s life is at risk."
+                    ],
+                    "keywords": [
+                      "bioethics",
+                      "Lo Tirtzach",
+                      "preservation of life",
+                      "moral law",
+                      "euthanasia",
+                      "abortion"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides a sound explanation of TWO ethical teachings relevant to the chosen ethical area; Integrates relevant terminology\n3 marks: Provides an explanation of TWO ethical teachings relevant to the chosen ethical area; Uses relevant terminology\n2 marks: Provides a description of at least ONE ethical teaching relevant to the chosen ethical area; Uses some terminology\n1 mark: Makes statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-16b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Two key ethical teachings that guide the approach to bioethical issues are Pikauch Nefesh and Lo Tirtzach. Pikauch Nefesh (Lev.19:6), reflects the understanding that the preservation of life takes precedence over many other religious laws. Lo Tirtzach (Deut. 5:17) prohibits the taking of innocent life and reaffirms the moral law prescribed by God. These teachings are integral in Judaism’s approach to issues in bioethics such as abortion and euthanasia.",
+                        "feedback": "Meets the 5-mark row: it explains two teachings, pikuach nefesh and lo tirtzach, and applies them to abortion and euthanasia, with scripture references.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-16b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Pikuach nefesh means the preservation of life comes before most other laws, so Jews can break Shabbat to save a life. Lo Tirtzach means do not murder, so Judaism is against euthanasia.",
+                        "feedback": "Meets the 3-mark row: two teachings with some explanation. Each needs a fuller link to the bioethical issue.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-16b-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Judaism teaches that life is important.",
+                        "feedback": "Meets the 1-mark row: a statement about Judaism with no teaching named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "16(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2025-21",
+                    "question": "With reference to the stimulus, analyse how the ethical teachings of Judaism guide adherents to navigate the world today.\n\nIn your response, refer to ONE of the following areas:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the ethical framework and show how they relate to each other and to a contemporary issue. A list of teachings with no link to “navigating the world today” sits in the 5–8 row.",
+                      "The stimulus names two sources, sacred texts and lived experience. Top responses integrate both throughout, for example a scriptural teaching and the way a community or leader applies it today.",
+                      "Credit accurate use of halakhic reasoning and of differences between Orthodox, Conservative and Reform approaches, which show the role of lived experience."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about all three ethical areas.",
+                      "Claiming that Judaism forbids all abortion, when it is required where the mother’s life is at risk.",
+                      "Using the stimulus only in the opening."
+                    ],
+                    "keywords": [
+                      "bioethical",
+                      "pikuach nefesh",
+                      "b’tselem Elohim",
+                      "halakhah",
+                      "euthanasia",
+                      "organ donation",
+                      "responsa",
+                      "sacred texts"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive analysis of how the ethical teachings of Judaism guide adherents to navigate the world today; Integrates the stimulus effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough analysis of how the ethical teachings of Judaism guide adherents to navigate the world today; Integrates the stimulus within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides an analysis of how the ethical teachings of Judaism guide adherents to navigate the world today; Refers to the stimulus within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of the ethical teachings of Judaism; May refer to the stimulus within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Judaism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-21-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Jewish ethical teachings guide adherents through modern bioethical questions by applying the Torah and the developing tradition of halakhah to new situations. As the stimulus suggests, what Jews uphold is shaped by sacred texts, the Torah, Talmud and later codes, and by the lived experience of rabbis and communities who apply them to medical advances through responsa.\n\nThe foundation is the belief that humans are created b’tselem Elohim, in the image of God (Genesis 1:27). Each life therefore has infinite value, and the body is entrusted to a person by God rather than owned outright. From this follows the principle of pikuach nefesh, saving a life, which overrides almost every other commandment. The Torah instructs Jews to live by the commandments (Leviticus 18:5), and the rabbis taught that this means the commandments must not become a cause of death.\n\nPikuach nefesh guides many modern decisions. It requires Jews to seek medical treatment and permits breaking Shabbat to save a life. It also underlies strong support for organ donation: many Orthodox and non-Orthodox authorities regard donating organs to save a life as a great mitzvah, although Orthodox rabbis debate how death is determined, so families often seek rabbinic guidance.\n\nThe commandment not to murder, lo tirtzach, shapes responses to euthanasia. Halakhah forbids actively hastening death, even for a person in great pain. Yet traditional sources also distinguish between ending a life and removing something that artificially prevents death. Later codes discuss removing an external obstacle that delays the death of a dying person, and many rabbis apply this to withdrawing futile treatment while maintaining care and pain relief. This careful reasoning shows how sacred texts guide decisions without ignoring suffering.\n\nAbortion shows the balance between principles. The Mishnah teaches that where a mother’s life is endangered during childbirth, her life takes precedence, so abortion is permitted and even required in such cases. Otherwise abortion is generally discouraged, though rabbis differ on cases involving serious harm to the mother’s health.\n\nLived experience shapes how these teachings are applied. Rabbis answer new questions through responsa, written rulings that apply halakhah to cases such as IVF and genetic testing. IVF is widely accepted because it helps couples fulfil the mitzvah to be fruitful and multiply. Movements differ: Orthodox Jews follow halakhic rulings closely, Conservative Judaism also works within halakhah but reaches some different conclusions, and Reform Judaism gives greater weight to individual conscience and autonomy. In Australia, Jewish hospitals, burial societies and rabbis help families make decisions that are faithful to tradition.\n\nOverall, Jewish bioethical teaching guides adherents by uniting the infinite value of life, expressed in pikuach nefesh and b’tselem Elohim, with a living legal tradition. Sacred texts provide the principles, and the lived experience of rabbis and communities applies them to each new question, so that Jews can navigate modern medicine while honouring the sanctity of life.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis linking b’tselem Elohim, pikuach nefesh and lo tirtzach to organ donation, euthanasia, abortion and IVF, integrating both sources from the stimulus through halakhah, responsa and the movements.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-21-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Jewish ethical teachings guide adherents in bioethics. The stimulus says that sacred texts and lived experience shape ethical decisions.\n\nPikuach nefesh means saving a life is more important than almost any other law. This is why Jews can break Shabbat to save a life and why many support organ donation.\n\nThe Torah says humans are made in God’s image, so life is sacred.\n\nLo tirtzach means do not murder, so Judaism forbids euthanasia. However, Judaism allows abortion if the mother’s life is in danger.\n\nRabbis write responsa to answer new questions, and Reform Jews may decide differently from Orthodox Jews.\n\nOverall, Jewish teachings help Jews make decisions about bioethics today.",
+                        "feedback": "Meets the 9–12 row: an analysis with relevant information and reference to the stimulus. It needs each ruling explained through halakhic reasoning and the stimulus integrated throughout.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-21-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Jews follow the Torah and the Ten Commandments. One of the commandments is do not murder. Jews believe life is precious and they keep Shabbat.",
+                        "feedback": "Meets the 5–8 row: a description of Jewish teachings with no analysis and no use of the stimulus.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "What is chosen to be upheld in ethical decisions is shaped by sources such as sacred texts or lived experience and how they help adherents navigate the world today.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -2645,7 +3845,64 @@
               {
                 "id": "dp-sr1-12-judaism-1-15",
                 "description": "Demonstrate how this practice expresses the beliefs of Judaism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2025-16a",
+                    "question": "Describe how ONE significant practice expresses ONE belief of Judaism.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "One practice and one belief, linked. NESA’s sample ties marriage and the Ketubah to the Covenant.",
+                      "Accept death and mourning, marriage or Synagogue services."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the wedding without naming the belief it expresses.",
+                      "Confusing the Ketubah with a civil marriage certificate."
+                    ],
+                    "keywords": [
+                      "marriage",
+                      "Covenant",
+                      "Ketubah",
+                      "divine partnership",
+                      "Covenantal relationship"
+                    ],
+                    "markingCriteria": "3 marks: Describes how ONE significant practice expresses ONE belief of Judaism; Integrates relevant terminology\n2 marks: Outlines how ONE significant practice expresses ONE belief of Judaism; Integrates some terminology\n1 mark: Makes statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2025-16a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Jewish marriage reflects the belief in the Covenant. Through the wedding vows and the Ketubah, the couple form a divine partnership, symbolising the Covenantal relationship between Yahweh and His people.",
+                        "feedback": "Meets the 3-mark row: it describes how marriage and the Ketubah express belief in the Covenant, with relevant terms. Naming a ritual such as the chuppah would add further detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-16a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Jewish marriage shows the belief in the Covenant because the couple make promises to each other before God.",
+                        "feedback": "Meets the 2-mark row: an outline of the link. A description would name a feature such as the Ketubah or the chuppah.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2025-16a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Jewish people get married under a canopy.",
+                        "feedback": "Meets the 1-mark row: a statement about Judaism with no belief linked.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2025,
+                    "hscQuestionNumber": "16(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-judaism-1-16",
