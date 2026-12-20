@@ -1,0 +1,743 @@
+{
+  "year": 2026,
+  "course": "Studies of Religion I",
+  "papers": ["2026-hsc-studies-of-religion-1.pdf", "2026-hsc-studies-of-religion-mg.pdf"],
+  "source": "Transcribed from NESA's PDFs as displayed in a browser (the session could not download them); checked word for word against an OCR read of the same pages.",
+  "skipped": [
+    {
+      "number": "1–10",
+      "reason": "Section I multiple-choice"
+    },
+    {
+      "number": "15(c)",
+      "reason": "NESA withheld the printed statement for copyright, and the part asks how that statement demonstrates a practice"
+    }
+  ],
+  "edits": [
+    "21: NESA withheld the printed statement for copyright; the question is kept because its stem names the phrase (‘love the Lord’), and the stimulus carries NESA's withheld-material line"
+  ],
+  "questions": [
+    {
+      "number": "11",
+      "section": "I",
+      "sectionHeading": "Section I — Religion and Belief Systems in Australia post-1945",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Explain how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a thorough explanation on how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides a sound explanation on how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides an explanation on how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the effect of dispossession on Aboriginal spiritualities and/or the Stolen Generations"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statement(s) about dispossession and/or Aboriginal spiritualities"
+        }
+      ],
+      "sampleAnswer": "Dispossession impacts Aboriginal spiritualities, particularly in relation to the Stolen Generations. Dreaming stories, kinship systems and relationships with ancestral beings are embedded within Country. The forcible removal of Aboriginal children from their family and Country has disrupted the passing on of spiritual knowledge, ceremonial practices and kinship responsibilities, as well as limiting access to and protection of sacred sites. Language and revitalisation of cultural practices and the Land Rights movement show that the dispossession of Country and culture experienced by the Stolen Generations continues to impact Aboriginal spiritualities.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe ONE contribution of ONE significant person or school of thought, other than the Buddha, on Buddhism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes ONE contribution of ONE significant person or school of thought, other than Buddha, on Buddhism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE contribution of ONE significant person or school of thought, other than Buddha, on Buddhism ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "One significant contribution of Emperor Asoka was his promotion of Buddhist teachings through missionary activity. After converting to Buddhism, Asoka sent Buddhist monks and missionaries to regions such as Sri Lanka, Central Asia, and Southeast Asia to teach the Dhamma and establish Buddhist communities. This contribution helped spread Buddhism beyond India.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "What impact has ONE significant person or school of thought, other than the Buddha, had on the development and expression of Buddhism?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than the Buddha, on the development and expression of Buddhism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than the Buddha, on the development and expression of Buddhism ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the impact of ONE significant person or school of thought, other than the Buddha ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "Emperor Asoka had a significant impact on the development and expression of Buddhism. He made the teachings of the Buddha more accessible by supporting the compilation of the Abhidhamma Pitaka, a commentary on the sutras, which helped people understand and practise the Dhamma. Asoka also promoted the construction of monasteries, pilgrimage sites, and reportedly over 88,000 stupas, to provide spaces for worship, learning, and reflection. As a result, Buddhism became widely practised, ethically influential, and enduring, with the Tripitaka preserved and Buddhist teachings continuing to shape communities and moral practice worldwide today.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how this statement demonstrates the significance of ONE practice for the Buddhist community.",
+      "stimulus": "To avoid all evil, to cultivate good, and to cleanse one’s mind – this is the teaching of the Buddhas.\nDhammapada 14:183",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Buddhist community ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Buddhist community ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation of how the statement demonstrates the significance of ONE practice for the Buddhist community ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a description of ONE practice and/or the significance of the practice for the Buddhist community ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The statement highlights the moral and spiritual focus of Wesak, a festival that commemorates the birth, enlightenment, and death of the Buddha.",
+        "Wesak provides the Buddhist community with an opportunity to reflect on his teachings and apply them in daily life, reinforcing both individual practice and collective expression of the Dhamma.",
+        "During Wesak, Buddhists engage in rituals that embody the Buddha’s teaching. The bathing of the Buddha symbolises the washing away of desire, reflecting the purification of the mind, while candles and incense represent the impermanence of life, encouraging mindfulness and ethical living.",
+        "Processions, such as the Parade of Light, signify the attainment of enlightenment through following the Middle Way and the Noble Eightfold Path. Meditation, chanting, and acts of generosity and service further strengthen communal bonds and shared practice.",
+        "Through these practices, Wesak encourages avoidance of evil, cultivation of good, and mental purification. The festival is significant for the Buddhist community as it nurtures spiritual growth, ethical behaviour, and unity, ensuring that the teachings of the Buddha continue to guide both personal life and collective religious expression."
+      ]
+    },
+    {
+      "number": "13(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe ONE contribution of ONE significant person or school of thought, other than Jesus, on Christianity.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes ONE contribution of ONE significant person or school of thought, other than Jesus, on Christianity ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE contribution of ONE significant person or school of thought, other than Jesus, on Christianity ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "Paul of Tarsus contributed to the growth and development of Christianity through his three missionary journeys. Paul established Christian communities beyond the holy lands throughout Rome and the Mediterranean. This allowed Christianity to be more accessible among the masses, welcoming Gentiles and Jews into the Church, thus making Christianity universal.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "What impact has ONE significant person or school of thought, other than Jesus, had on the development and expression of Christianity?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than Jesus, on the development and expression of Christianity ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than Jesus, on the development and expression of Christianity ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the impact of ONE significant person or school of thought, other than Jesus ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "Paul of Tarsus had a significant impact on the development and expression of Christianity. He shaped both the early Church and contemporary Christian practices; his teachings on Baptism are observed by most Christian variants. In his letter to the Ephesians, Paul emphasises salvation by grace through faith, writing, ‘For it is by grace you have been saved, through faith’ (Ephesians 2:8). This teaching continues to influence contemporary Christians, highlighting the importance of faith in receiving forgiveness and participating in the salvation offered by Christ’s sacrifice. Therefore, Paul’s contributions were pivotal in both the development and expression of Christianity.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how this statement demonstrates the significance of ONE practice for the Christian community.",
+      "stimulus": "For where two or three are gathered in my name, there am I with them.\nMatthew 18:20 NIV\nMatthew 18:20, Holy Bible, New International Version® (NIV®). Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc. Used by permission. All rights reserved worldwide.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Christian community ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Christian community ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation of how the statement demonstrates the significance of ONE practice for the Christian community ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a description of ONE practice and/or the significance of the practice for the Christian community ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "The statement highlights the presence of Christ within the Christian community and demonstrates the communal and spiritual significance of Baptism.",
+        "By participating in Baptism, Christians are spiritually united with Christ and incorporated into the Body of Christ, forming a shared faith community. This emphasises that Christ is present wherever the community gathers, reinforcing that Baptism is not merely an individual act but a communal one.",
+        "Through Baptism, adherents become part of a larger Christian fellowship, sharing in the faith, worship, and mission of the Church. It signifies inclusion and belonging, as the baptised are recognised as full members of the Christian community. This is reinforced in 1 Corinthians 12:13 which outlines that through Baptism, ‘we were all baptised by one Spirit so as to form one body’ and thus highlighting unity among believers.",
+        "The presence of Christ ‘there am I with them’ in Matthew 18:20 affirms that the community supports and nurtures the spiritual growth of its members. This communal dimension ensures that Christians are not isolated in their faith but are connected to one another through shared beliefs and practices, participating together in prayer, worship, and service.",
+        "Baptism is significant because it unites the Christian community, enabling them to experience God’s presence collectively and contribute to the life and mission of the Church. The symbolic use of water demonstrates the dual importance of Baptism in fostering both a personal relationship with Christ and a sense of belonging within the wider Christian community."
+      ]
+    },
+    {
+      "number": "14(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe ONE contribution of ONE significant person or school of thought, other than the Vedas, on Hinduism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes ONE contribution of ONE significant person or school of thought, other than the Vedas, on Hinduism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE contribution of ONE significant person or school of thought, other than the Vedas, on Hinduism ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "What impact has ONE significant person or school of thought, other than the Vedas, had on the development and expression of Hinduism?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than the Vedas, on the development and expression of Hinduism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than the Vedas, on the development and expression of Hinduism ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the impact of ONE significant person or school of thought, other than the Vedas ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how this statement demonstrates the significance of ONE practice for the Hindu community.",
+      "stimulus": "Common… be your intention; common be the wishes of your hearts; common be your thoughts, so that there may be thorough union among you.\nRig Veda 10.191.4\nExtract from Rig Veda, 10.191.4, translated by H. H. Wilson (1866). Public Domain.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Hindu community ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Hindu community ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation of how the statement demonstrates the significance of ONE practice for the Hindu community ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a description of ONE practice and/or the significance of the practice for the Hindu community ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe ONE contribution of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on Islam.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes ONE contribution of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on Islam ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE contribution of ONE significant person or school of thought, other Muhammad the Four Rightly Guided Caliphs, on Islam ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Islam"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "What impact has ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, had on the development and expression of Islam?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on the development and expression of Islam ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on the development and expression of Islam ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the impact of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Islam"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(a)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 3,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Describe ONE contribution of ONE significant person or school of thought, other than Abraham or Moses, on Judaism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "3",
+          "text": "Describes ONE contribution of ONE significant person or school of thought, other than Abraham or Moses, on Judaism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Outlines ONE contribution of ONE significant person or school of thought, other than Abraham or Moses, on Judaism ; Integrates some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 4,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "What impact has ONE significant person or school of thought, other than Abraham or Moses, had on the development and expression of Judaism?",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "4",
+          "text": "Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than Abraham or Moses, on the development and expression of Judaism ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than Abraham or Moses, on the development and expression of Judaism ; Uses relevant terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the impact of ONE significant person or school of thought, other than Abraham or Moses ; Uses some terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(c)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how this statement demonstrates the significance of ONE practice for the Jewish community.",
+      "stimulus": "Behold how good and how pleasant it is for brothers also to dwell together!\nPsalm 133:1\nJudaica Press English translation.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Jewish community ; Uses clear and relevant evidence to support the response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Jewish community ; Uses relevant evidence to support the response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides an explanation of how the statement demonstrates the significance of ONE practice for the Jewish community ; Uses relevant evidence in the response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Provides a description of ONE practice and/or the significance of the practice for the Jewish community ; May use evidence and/or terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "To what extent does Buddhism encourage adherents to ‘strive for wisdom’?",
+      "stimulus": "From striving comes wisdom; from not, wisdom’s end. Knowing these two courses… conduct yourself so that wisdom will grow.\nDhammapada 20:282\nAbridged extract from The Dhammapada, Chapter 20, verse 282, translated by Ṭhānissaro Bhikkhu. Source: dhammatalks.org. Licensed under CC BY-NC 4.0.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive judgement of the extent to which Buddhism encourages adherents to ‘strive for wisdom’ ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough judgement of the extent to which Buddhism encourages adherents to ‘strive for wisdom’ ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides a judgement of the extent to which Buddhism encourages adherents to ‘strive for wisdom’ ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of how Buddhism encourages adherents to ‘strive for wisdom’ ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Buddhism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "18",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "To what extent does Christianity encourage adherents to do the ‘will of God’?",
+      "stimulus": "Whoever does the will of God lives forever.\nI John 2:17 NIV\n1 John 2:17, Holy Bible, New International Version®, NIV® Copyright ©1973, 1978, 1984, 2011 by Biblica, Inc.® Used by permission. All rights reserved worldwide.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive judgement of the extent to which Christianity encourages adherents to do the ‘will of God’ ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough judgement of the extent to which Christianity encourages adherents to do the ‘will of God’ ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides a judgement of the extent to which Christianity encourages adherents to do the ‘will of God’ ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of how Christianity encourages adherents to do the ‘will of God’ ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Christianity ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "19",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "To what extent does Hinduism encourage adherents to live in the ‘mode of goodness’?",
+      "stimulus": "Charity given out of duty, without expectation of return, at the proper time and place, and to a worthy person is considered to be in the mode of goodness.\nBhagavad Gita 17:20\nCourtesy of The Bhaktivedanta Book Trust International, Inc. Used with permission.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive judgement of the extent to which Hinduism encourages adherents to live in the ‘mode of goodness’ ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough judgement of the extent to which Hinduism encourages adherents to live in the ‘mode of goodness’ ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides a judgement of the extent to which Hinduism encourages adherents to live in the ‘mode of goodness’ ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of how Hinduism encourages adherents to live in the ‘mode of goodness’ ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Hinduism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Hindu practices, ethical teachings, and the guidance and example set by significant followers of Hinduism can all contribute to supporting adherents to a large extent to live in the ‘mode of goodness’. The leadership and lifestyle of Mohandas Gandhi, although controversial in some aspects, was influential in guiding many Hindu adherents to live in Sattva Guna (the mode of goodness).",
+        "Mohandas Gandhi encouraged followers to live in the ‘mode of goodness’ by following a lifestyle that was founded on Tapas (self-discipline), Satya (truthfulness) and Ahimsa (non-violence).",
+        "Several aspects of his lifestyle characterise how he encouraged adherents to live in the ‘mode of goodness’.",
+        "Core Values",
+        "Gandhi encouraged Hindus to live a good and pure life by linking everyday behaviours to core Hindu values that would lead towards living in the ‘mode of goodness’. Central to Gandhi’s ‘Eleven Vows’ was Ahimsa: non-violence. This encouraged a lifestyle based on self-control (Brahmachara). Gandhi saw these values as fundamental if a life was to be lived in the ‘mode of goodness’.",
+        "Simplicity – adopting Sattvic lifestyle practices",
+        "Gandhi campaigned strongly against the mistreatment of the ‘untouchables’ and the stigma of caste discrimination, referring to the oppressed and marginalised as ‘Harijans’, or children of God. His nationwide tour in 1933–34 was an effective step in his campaign against untouchability.",
+        "Gandhi encouraged a simplicity of lifestyle – a life based on service and recognition of equality, and a simplicity of dress which he modelled through the making of his own clothes. This demonstrated that a life free from the excesses of consumerism was pivotal in living in the ‘mode of goodness’.",
+        "Political Activism",
+        "Gandhi’s promotion of non-violence (Ahimsa) as a pro-active force for change went beyond a passive rejection of violence as an instrument for opposing political repression. His commitment to Ahimsa was demonstrated in the 1922 Chauri Chaura Precedent and in mass civil disobedience campaigns including the 1930 Salt March which effectively challenged the might of British law.",
+        "Controversies",
+        "Gandhi’s use of the term ‘Harijan’ was viewed by some as patronising and preferred the term ‘Dalit’. Gandhi was accused of wanting to preserve some sort of oppressive hierarchy. Some of Gandhi’s references to Black Africans were viewed to be demonstrating some prejudice which impacted upon his legacy. Hence, Gandhi can be viewed more as a middle-class reformer, advocating for limited reforms rather than a stronger social revolution. Some see Gandhi as a revolutionary while others view him as being too conservative. Regardless, the measures and lifestyle changes that he advocated made a significant contribution to guiding many Hindu adherents to live their lives more in the ‘mode of goodness’."
+      ]
+    },
+    {
+      "number": "20",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "To what extent does Islam encourage adherents to ‘follow the Right Way’?",
+      "stimulus": "He who follows the Right Way shall do so to his own advantage; and he who strays shall incur his own loss.\nQur’an 17:15\nExtract from Towards Understanding the Qur’an by Sayyid Abul A‘lā Mawdūdī, translated by Zafar Ishaq Ansari, Surah Al-Isra (17:15). Reproduced with permission of Kube Publishing Ltd.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive judgement of the extent to which Islam encourages adherents to ‘follow the Right Way’ ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough judgement of the extent to which Islam encourages adherents to ‘follow the Right Way’ ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides a judgement of the extent to which Islam encourages adherents to ‘follow the Right Way’ ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of how Islam encourages adherents to ‘follow the Right Way’ ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Islam ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "At the core of Islam is complete submission to the will of Allah and to ‘follow the Right Way’. Adherents must strive to purify their thoughts, intentions and actions, which is an ongoing commitment to faith, reflection and action.",
+        "The contributions and impacts of significant people and ideas, the application of ethical teachings to issues faced in life and the lived expression through significant practices provide a substantial framework for adherents to be in the right relationship with ones-self, the world, and submission to Allah and therefore ‘follow the Right Way’.",
+        "Significant People and Ideas: Aisha",
+        "Aisha bint Abu Bakr (c 614 – 678CE), one of the wives to the Prophet Muhammad was one of the most significant, influential and scholarly figures in the founding period of Islam.",
+        "Aisha made profound contributions to Islam through her transmissions of 2100 Hadith and is presented as an important figure who preserved essential sayings, actions and teachings of the Prophet Muhammad that continue to guide Muslims in their prayers, purification and ethical conduct, particularly observance of the Five Pillars including; dry ablutions, modesty and prayer.",
+        "Aisha was a hafiza (one who has fully memorised the Qur’an), therefore she had an extensive knowledge of the Qur’an and was an important point of reference for scholars in the community after Muhammed died.",
+        "Aisha was foundational to the development Shariah Law (fiqh). She was able to explain what the Qur’an meant with commentary as she had heard it from the Prophet Muhammad (exegesis, tasfir).",
+        "Aisha clarified how Muslims should implement Quranic teachings in everyday situations. This ensured that guidance was not abstract but practical and applicable, enabling adherents to ‘follow the Right Way’ in both their personal lives and communally as part of the Ummah.",
+        "Ethical teachings",
+        "In response to ethical issues, Islam places importance on fulfilling duties to Allah and balancing this with compassion and maintaining accountability, but being adaptable which is emphasised in variation to interpretations.",
+        "Many contemporary Islamic scholars permit organ donation as a means of improving or saving life. This demonstrates how adherents can ‘follow the Right Way’ in Islam being guided by ethical teachings which includes compassion and selfless actions within the boundaries and conditions set out in Sharia Law.",
+        "Significant Practice",
+        "Hajj provides adherents with an opportunity for spiritual and moral development and growth through each of the rituals of the pilgrimage.",
+        "Through circumambulating the Ka’ba (Tawaf), adherents are reminded of the centrality of Allah in their lives.",
+        "Through Wuquf at Arafat, Muslims are called to stand in prayer, reflect and repent, seeking Allah’s mercy and forgiveness.",
+        "Hajj cultivates humility, repentance and God-consciousness (taqwa), demonstrating that following ‘the Right Way’ involves both obedience and spiritual renewal."
+      ]
+    },
+    {
+      "number": "21",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "To what extent does Judaism encourage adherents to ‘love the Lord’?",
+      "stimulus": "[Due to copyright restrictions, this material cannot be displayed.]",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Provides a comprehensive judgement of the extent to which Judaism encourages adherents to ‘love the Lord’ ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Provides a thorough judgement of the extent to which Judaism encourages adherents to ‘love the Lord’ ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Provides a judgement of the extent to which Judaism encourages adherents to ‘love the Lord’ ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Provides a description of how Judaism encourages adherents to ‘love the Lord’ ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Judaism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Within Judaism, love of God is inseparable from the Covenant established between God and Israel. To ‘love the Lord’ means faithful obedience to mitzvot, loyalty to the Covenant, and wholehearted devotion expressed in action.",
+        "Judaism encourages adherents to love God not only through belief but through action. This command is expressed both individually and communally through: – the teachings of influential scholars such as Moses Maimonides – significant life practices such as marriage – living an ethical life.",
+        "Significant Person: Moses Maimonides",
+        "Through his major works, Maimonides’ contributions enabled adherents to ‘love the Lord’ by ensuring that love of God is expressed intellectually, spiritually and practically through faithful observance of the Covenant.",
+        "In his Commentary on the Mishnah (1168), Maimonides codified the Oral Law by explaining the Mishnah in a clear, systematic and accessible manner, moving directly to the final halakhic decision. By clarifying how the mitzvot were to be practised, Maimonides enhanced the capacity of Jews to ‘love the Lord’ through informed and faithful obedience.",
+        "His Thirteen Principles of Faith (Ch. 10, Commentary on the Mishnah) clarified core Jewish beliefs, became a cornerstone of Jewish creed, and was embedded in prayer books like the Siddur, encouraging adherents to love God ‘with all their heart and soul’ through clear understanding and regular affirmation of faith.",
+        "The Mishneh Torah (1170–1180) was the first comprehensive codification of the Talmud, providing an accessible guide to Jewish law for everyday life. It included practical guidance by facilitating Torah and Talmudic study. By making Jewish law clear and practical, it enabled adherents to express love of God through daily observance of the Covenant.",
+        "Maimonides’ influence continues to shape Jewish belief and halakhic practice today.",
+        "Significant Practice: marriage",
+        "Marriage fulfils the mitzvah to ‘be fruitful and multiply’ (Genesis 1:28), allowing couples to demonstrate love of God with all their heart, soul, and strength through obedience to the Covenant.",
+        "The Chuppah, Sheva Brachot, and wedding ceremony centre God in the couple’s union, reinforcing that their commitment is an expression of love for God, in line with Deuteronomy 6:5.",
+        "The Ketubah affirms spiritual and practical responsibilities, connecting the couple to Jewish tradition and God’s Covenant, allowing them to love God through obedience, ethical living, and recognition of divine authority.",
+        "The ceremony involves family and community, highlighting that love of God is expressed communally as well as individually, fulfilling the ‘heart, soul, and strength’.",
+        "Through marriage, Judaism encourages adherents to love God with heart, soul, and strength by combining spiritual devotion, ethical behaviour, and practical observance in daily and communal life."
+      ]
+    }
+  ]
+}

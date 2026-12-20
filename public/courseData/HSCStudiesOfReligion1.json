@@ -1061,7 +1061,70 @@
               {
                 "id": "dp-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-9",
                 "description": "Discuss the continuing effect of dispossession on Aboriginal spiritualities in relation to: (separation from the land; separation from kinship groups; the Stolen Generations)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-11",
+                    "question": "Explain how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H2",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top band needs the cause-and-effect chain: removal from family and Country, then the loss of ways spiritual knowledge, ceremony and kinship obligations were passed on, then why that still matters today.",
+                      "The stem says “continues to affect”, so a response must reach the present. NESA’s sample does this through language revival and the Land Rights movement.",
+                      "Generic statements about dispossession that never mention the Stolen Generations cap at 2 marks."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the history of the Stolen Generations without saying how it affected spirituality.",
+                      "Writing as if Aboriginal spiritualities were lost entirely, rather than disrupted and continuing.",
+                      "Treating “the Dreaming” as only stories of the past instead of a living connection to Country, kin and law."
+                    ],
+                    "keywords": [
+                      "dispossession",
+                      "Stolen Generations",
+                      "Aboriginal spiritualities",
+                      "Country",
+                      "kinship systems",
+                      "sacred sites",
+                      "spiritual knowledge",
+                      "Land Rights movement"
+                    ],
+                    "markingCriteria": "5 marks: Provides a thorough explanation on how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities; Integrates relevant and accurate terminology\n4 marks: Provides a sound explanation on how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities; Integrates relevant terminology\n3 marks: Provides an explanation on how dispossession in relation to the Stolen Generations continues to affect Aboriginal spiritualities; Uses relevant terminology\n2 marks: Makes general statements about the effect of dispossession on Aboriginal spiritualities and/or the Stolen Generations\n1 mark: Makes general statement(s) about dispossession and/or Aboriginal spiritualities",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-11-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Dispossession impacts Aboriginal spiritualities, particularly in relation to the Stolen Generations. Dreaming stories, kinship systems and relationships with ancestral beings are embedded within Country. The forcible removal of Aboriginal children from their family and Country has disrupted the passing on of spiritual knowledge, ceremonial practices and kinship responsibilities, as well as limiting access to and protection of sacred sites. Language and revitalisation of cultural practices and the Land Rights movement show that the dispossession of Country and culture experienced by the Stolen Generations continues to impact Aboriginal spiritualities.",
+                        "feedback": "Meets the 5-mark row: it explains how removal from family and Country disrupted the passing on of spiritual knowledge, ceremony and kinship, and shows the effect continues today, with accurate terms such as Country, kinship and sacred sites.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-11-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Stolen Generations were Aboriginal children taken from their families by governments. This dispossession separated them from their kinship systems and Country, so many did not learn the Dreaming stories or ceremonies of their people. This affected their Aboriginal spiritualities because the Dreaming is connected to land and family.",
+                        "feedback": "Meets the 3-mark row: it gives an explanation of the link between removal and lost spiritual knowledge and uses relevant terms. To move up it needs to show how the effect continues today, for example through language and cultural revival or the Land Rights movement.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-11-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Aboriginal people were dispossessed of their land and this was bad for their spirituality.",
+                        "feedback": "Meets the 1-mark row: a general statement about dispossession and spirituality. It never mentions the Stolen Generations or explains any effect.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "11",
+                    "hscSection": "Section I — Religion and Belief Systems in Australia post-1945"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-10",
@@ -1138,7 +1201,65 @@
               {
                 "id": "dp-sr1-12-buddhism-1-6",
                 "description": "Explain the contribution to the development and expression of Buddhism of ONE significant person or school of thought, other than the Buddha, drawn from: (Asoka; Nargajuna; Vasubandhu; Guru Rinpoche (Padmasambhava); Sister Dhammadinna; Tenzin Palmo; XIVth Dalai Lama; Pure Land; Soto Zen; Won Buddhism)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-12a",
+                    "question": "Describe ONE contribution of ONE significant person or school of thought, other than the Buddha, on Buddhism.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Describe asks for the features of ONE contribution. A list of several contributions with no detail on any of them sits in the 2-mark row.",
+                      "The person must be a significant person or school of thought other than the Buddha; Asoka, Nagarjuna, the XIVth Dalai Lama and Pure Land are all from the syllabus list."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about the Buddha himself, which the question rules out.",
+                      "Naming a contribution (“he spread Buddhism”) without saying what was done or where.",
+                      "Drifting into the impact of the contribution, which is part (b)."
+                    ],
+                    "keywords": [
+                      "Asoka",
+                      "Dhamma",
+                      "missionary activity",
+                      "Buddhist monks",
+                      "Sri Lanka"
+                    ],
+                    "markingCriteria": "3 marks: Describes ONE contribution of ONE significant person or school of thought, other than Buddha, on Buddhism; Integrates relevant terminology\n2 marks: Outlines ONE contribution of ONE significant person or school of thought, other than Buddha, on Buddhism; Integrates some terminology\n1 mark: Makes statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-12a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "One significant contribution of Emperor Asoka was his promotion of Buddhist teachings through missionary activity. After converting to Buddhism, Asoka sent Buddhist monks and missionaries to regions such as Sri Lanka, Central Asia, and Southeast Asia to teach the Dhamma and establish Buddhist communities. This contribution helped spread Buddhism beyond India.",
+                        "feedback": "Meets the 3-mark row: it describes one contribution, Asoka’s missionary activity, with detail on who was sent and where, and integrates terms such as Dhamma.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-12a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Asoka helped Buddhism by sending missionaries to other countries such as Sri Lanka to teach about Buddhism.",
+                        "feedback": "Meets the 2-mark row: it outlines one contribution with some terminology. A description would add detail, such as the monks he sent and the communities they founded.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-12a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Asoka was an important emperor in Buddhism.",
+                        "feedback": "Meets the 1-mark row: a statement about Buddhism with no contribution named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "12(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-buddhism-1-7",
@@ -1148,12 +1269,139 @@
               {
                 "id": "dp-sr1-12-buddhism-1-8",
                 "description": "Analyse the impact of this person OR school of thought on Buddhism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-12b",
+                    "question": "What impact has ONE significant person or school of thought, other than the Buddha, had on the development and expression of Buddhism?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The question asks about impact on both development and expression. The strongest answers show how the faith grew and changed (development) and how adherents practise it (expression).",
+                      "NESA’s sample says Asoka supported the compilation of the Abhidhamma Pitaka. The tradition credits the Third Council held in Asoka’s reign with adding the Kathavatthu to the Abhidhamma, so accept the general point but expect students to describe the Abhidhamma as philosophical analysis rather than only “a commentary on the sutras”.",
+                      "The figure of 84,000 stupas is the traditional number; NESA’s “over 88,000” should be treated as an approximate claim, not a fact to reward."
+                    ],
+                    "commonStudentErrors": [
+                      "Repeating part (a) as a description without any judgement of impact.",
+                      "Covering development only, with nothing on how Buddhists express their faith.",
+                      "Making unsupported claims about numbers of followers or buildings."
+                    ],
+                    "keywords": [
+                      "Asoka",
+                      "development and expression",
+                      "stupas",
+                      "monasteries",
+                      "Dhamma",
+                      "Tripitaka"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than the Buddha, on the development and expression of Buddhism; Integrates relevant terminology\n3 marks: Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than the Buddha, on the development and expression of Buddhism; Uses relevant terminology\n2 marks: Makes general statements about the impact of ONE significant person or school of thought, other than the Buddha; Uses some terminology\n1 mark: Makes statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-12b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Emperor Asoka had a significant impact on the development and expression of Buddhism. He made the teachings of the Buddha more accessible by supporting the compilation of the Abhidhamma Pitaka, a commentary on the sutras, which helped people understand and practise the Dhamma. Asoka also promoted the construction of monasteries, pilgrimage sites, and reportedly over 88,000 stupas, to provide spaces for worship, learning, and reflection. As a result, Buddhism became widely practised, ethically influential, and enduring, with the Tripitaka preserved and Buddhist teachings continuing to shape communities and moral practice worldwide today.",
+                        "feedback": "Meets the 4-mark row: it shows a thorough understanding of Asoka’s impact on both the development of Buddhism (preserving and spreading teachings) and its expression (stupas, pilgrimage and moral practice), using relevant terminology.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-12b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Asoka had a big impact on the development of Buddhism because he spread the Dhamma beyond India, so Buddhism became a world religion. He also built stupas and monasteries, which gave Buddhists places to worship and meditate. This shaped how Buddhism is expressed today.",
+                        "feedback": "Meets the 3-mark row: a sound understanding of impact on development and expression with relevant terms. It needs a more precise link between his actions and lasting practice, such as how stupas became centres of pilgrimage.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-12b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Asoka had a large impact on Buddhism because he made it popular and built many stupas.",
+                        "feedback": "Meets the 2-mark row: general statements about impact. It does not explain how development or expression changed.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "12(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-buddhism-1-9",
                 "description": "Describe and explain Buddhist ethical teachings on bioethics OR environmental ethics OR sexual ethics",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-17",
+                    "question": "To what extent does Buddhism encourage adherents to ‘strive for wisdom’?",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "The question asks “to what extent”, so the top band needs a clear, sustained judgement. A response that agrees completely without weighing any limits, or that only describes, cannot reach 17–20.",
+                      "Strong answers define wisdom (panna or prajna) as insight into the nature of reality, such as anicca, dukkha and anatta, not general cleverness, and show how a significant person, ethical teaching and practice each encourage it.",
+                      "The statement must be used throughout, for example its idea that striving makes wisdom grow and neglect brings it to an end.",
+                      "A judgement that notes balance, such as wisdom needing compassion in Mahayana, or lay Buddhists often focusing on merit and ethics rather than insight, earns credit for weighing the extent."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a general account of Buddhist beliefs without linking each point to striving for wisdom.",
+                      "Treating wisdom as book learning rather than insight into the marks of existence.",
+                      "Mentioning the statement only in the opening sentence."
+                    ],
+                    "keywords": [
+                      "wisdom",
+                      "Noble Eightfold Path",
+                      "threefold training",
+                      "XIVth Dalai Lama",
+                      "compassion",
+                      "meditation",
+                      "Wesak",
+                      "bioethics"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive judgement of the extent to which Buddhism encourages adherents to ‘strive for wisdom’; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough judgement of the extent to which Buddhism encourages adherents to ‘strive for wisdom’; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides a judgement of the extent to which Buddhism encourages adherents to ‘strive for wisdom’; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of how Buddhism encourages adherents to ‘strive for wisdom’; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Buddhism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-17-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Buddhism encourages adherents to a very large extent to “strive for wisdom”, because wisdom is the insight that ends suffering and leads to Nirvana. The statement from the Dhammapada teaches that wisdom grows through effort and fades through neglect. Buddhism makes that effort central through its path, its teachers, its ethics and its practices, although the way wisdom is pursued, and how much lay adherents focus on it, varies.\n\nThe foundation is the Noble Eightfold Path, which the Buddha presented as the way out of dukkha. Its factors are grouped in the threefold training of ethics (sila), concentration (samadhi) and wisdom (panna). Right view and right intention, the wisdom factors, mean seeing reality as it is: that all conditioned things are impermanent (anicca), unsatisfactory (dukkha) and without a fixed self (anatta). Right effort, one of the concentration factors, is the striving the statement speaks of. Buddhism therefore does not treat wisdom as a gift; it is cultivated step by step, exactly as the Dhammapada says.\n\nSignificant people model this striving. The XIVth Dalai Lama, trained in the Tibetan monastic system, completed the Geshe Lharampa degree after years of study and formal debate, a tradition designed to test understanding rather than memory. In his teaching he pairs wisdom with compassion, a pairing Buddhists often describe as the two wings of a bird. This reflects the Mahayana ideal of the bodhisattva, who seeks wisdom not only for personal liberation but to benefit all beings. His example encourages adherents to study, reflect and meditate, and shows that wisdom is meant to change how one treats others.\n\nEthical teaching also directs adherents towards wisdom. In bioethics, Buddhism gives few fixed rules and instead asks the adherent to reflect carefully on intention (cetana), karma and the precept against harming living beings. A Buddhist facing a question such as end-of-life care must weigh compassion, the avoidance of harm and the effect of the decision on the mind. Ethics in this sense cannot be followed mechanically; it demands the discernment that the statement calls wisdom.\n\nPractice gives this striving a regular form. Meditation is the most direct expression: vipassana, or insight meditation, trains the adherent to observe sensations and thoughts arising and passing, so that the truth of anicca is known directly. At Wesak, the community reflects on the Buddha’s enlightenment, the supreme example of wisdom, and many adherents spend the day at the temple listening to Dhamma talks, meditating and renewing their precepts. These practices keep wisdom from coming to an end, as the statement warns it might.\n\nThe extent of this encouragement does have limits. For many lay Buddhists, especially in Theravada countries, daily religious life centres on generosity (dana), keeping the precepts and making merit, with deep insight left largely to monastics. Pure Land Buddhism places its trust in the vow of Amitabha Buddha rather than in one’s own striving for insight. Even in these cases, however, the tradition presents wisdom as the goal: merit is valued because it creates the conditions for future insight, and devotion is understood as part of a path that ends in awakening.\n\nOverall, Buddhism encourages adherents to strive for wisdom to a very great extent. The path, the example of teachers such as the Dalai Lama, the reflective nature of Buddhist ethics and practices such as meditation and Wesak all express the statement’s teaching that wisdom grows through effort. The differences in emphasis between schools and between monastics and lay people affect how this striving is carried out, not whether Buddhism calls for it.",
+                        "feedback": "Meets the 17–20 row: a comprehensive, sustained judgement that weighs limits (lay merit-making, Pure Land) against strong evidence (the path, the Dalai Lama, bioethics, meditation and Wesak), with the statement integrated throughout and accurate terminology.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-17-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Buddhism encourages adherents to strive for wisdom to a large extent. The statement says that wisdom comes from striving, and this is shown in the Noble Eightfold Path, the Dalai Lama and the practice of Wesak.\n\nThe Noble Eightfold Path includes right view and right intention, which are about wisdom. Buddhists believe they need to understand anicca, dukkha and anatta to reach Nirvana. Right effort shows that they must keep striving, as the statement says.\n\nThe XIVth Dalai Lama encourages Buddhists to study and meditate. He teaches that wisdom and compassion go together, and he studied for many years as a monk. Many Buddhists follow his example and try to become wiser.\n\nWesak is a festival celebrating the Buddha’s birth, enlightenment and death. At Wesak, Buddhists meditate and listen to teachings, which helps them grow in wisdom. They also keep the precepts.\n\nHowever, not all Buddhists focus on wisdom. Some lay people are more focused on making merit. Overall, Buddhism encourages adherents to strive for wisdom to a large extent.",
+                        "feedback": "Meets the 9–12 row: it gives a judgement, refers to the statement and supports it with relevant information. To move up it needs more detailed evidence, a developed discussion of the limits rather than one sentence, and the statement used throughout.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-17-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Buddhism teaches people to be wise. The Buddha became enlightened under the Bodhi tree and taught the Four Noble Truths. Buddhists meditate and go to the temple. They try to follow the Eightfold Path so they can reach Nirvana. Buddhism encourages wisdom a lot.",
+                        "feedback": "Meets the 5–8 row: a description of how Buddhism encourages wisdom with some terms, but no judgement of extent and no use of the statement.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "From striving comes wisdom; from not, wisdom’s end. Knowing these two courses… conduct yourself so that wisdom will grow.\nDhammapada 20:282\nAbridged extract from The Dhammapada, Chapter 20, verse 282, translated by Ṭhānissaro Bhikkhu. Source: dhammatalks.org. Licensed under CC BY-NC 4.0.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "17",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-buddhism-1-10",
@@ -1168,7 +1416,70 @@
               {
                 "id": "dp-sr1-12-buddhism-1-12",
                 "description": "Analyse the significance of this practice for both the individual and the Buddhist community",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-12c",
+                    "question": "Explain how this statement demonstrates the significance of ONE practice for the Buddhist community.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement has three parts: avoiding evil, cultivating good and cleansing the mind. Top responses connect each to features of the chosen practice, for example the precepts, generosity and meditation during Wesak.",
+                      "The question is about significance for the community. A response that stays with the individual practitioner sits in the 4–5 row at best.",
+                      "Accept Wesak, Pilgrimage or Temple Puja; the practice must come from the syllabus list."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the practice without ever returning to the statement.",
+                      "Quoting the statement and then writing a general essay on Buddhist ethics.",
+                      "Confusing Wesak with other festivals, or saying it marks only the Buddha’s birth."
+                    ],
+                    "keywords": [
+                      "Wesak",
+                      "Buddhist community",
+                      "Five Precepts",
+                      "meditation",
+                      "Dhamma",
+                      "merit",
+                      "Noble Eightfold Path"
+                    ],
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Buddhist community; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n6-7 marks: Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Buddhist community; Uses relevant evidence to support the response; Integrates relevant terminology\n4-5 marks: Provides an explanation of how the statement demonstrates the significance of ONE practice for the Buddhist community; Uses relevant evidence in the response; Uses some terminology\n2-3 marks: Provides a description of ONE practice and/or the significance of the practice for the Buddhist community; May use evidence and/or terminology\n1 mark: Makes general statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-12c-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The statement sums up the Buddha’s teaching as a path of ethics, mental training and wisdom, and Wesak shows this path being lived by the Buddhist community. Wesak commemorates the birth, enlightenment and passing away of the Buddha, so it is a time when lay people and monastics gather at the temple to recommit to the Dhamma.\n\nTo avoid all evil, many lay Buddhists take the Five Precepts again at the temple, and some observe the Eight Precepts for the day. Releasing animals and avoiding meat show the commitment to non-harming.\n\nTo cultivate good, the community practises dana. Families bring food for the monks, give to the poor and share meals, which generates merit and strengthens bonds between the lay and monastic Sangha.\n\nTo cleanse one’s mind, adherents meditate, chant and listen to Dhamma talks. In the bathing of the Buddha ritual, water poured over a statue symbolises purifying the mind of greed, hatred and delusion. Lanterns and candles symbolise the light of wisdom and the impermanence of life.\n\nWesak is therefore significant because it renews the whole community’s commitment to the Noble Eightfold Path, showing in shared ritual that the teaching in the statement is a collective way of life, not only an individual one.",
+                        "feedback": "Meets the 8-mark row: it explains how each part of the statement is demonstrated in Wesak and why this is significant for the community, with clear evidence (precepts, dana, bathing the Buddha) and accurate terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-12c-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Wesak is a festival that celebrates the birth, enlightenment and death of the Buddha. The statement says Buddhists should avoid evil and cultivate good. At Wesak, Buddhists go to the temple, give food to monks and keep the Five Precepts, which helps them avoid evil and do good. They also meditate, which cleanses the mind. Wesak is significant for the Buddhist community because people come together to celebrate and remember the Buddha’s teachings.",
+                        "feedback": "Meets the 4–5 row: an explanation that links the practice to the statement with relevant evidence and some terms. It needs more on why this matters for the community, for example how shared dana links lay people and monks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-12c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Wesak is an important Buddhist festival. Buddhists visit the temple, light candles and give gifts to monks. It is a happy time for the community.",
+                        "feedback": "Meets the 2–3 row: a description of one practice. It does not refer to the statement or explain its significance.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "To avoid all evil, to cultivate good, and to cleanse one’s mind – this is the teaching of the Buddhas.\nDhammapada 14:183",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "12(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               }
             ]
           }
@@ -1210,7 +1521,65 @@
               {
                 "id": "dp-sr1-12-christianity-1-6",
                 "description": "Explain the contribution to the development and expression of Christianity of ONE significant person OR school of thought, other than Jesus, drawn from: (Paul of Tarsus; Hildegard of Bingen; Martin Luther; Catherine Booth; Pope John XXIII; Billy Graham; Dennis Bennett; Sarah Maitland; Liberation Theology; Feminist Theology)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-13a",
+                    "question": "Describe ONE contribution of ONE significant person or school of thought, other than Jesus, on Christianity.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "One contribution described in detail is enough; a list of Paul’s achievements gains no more than the detail on one.",
+                      "Accept any person or school from the syllabus list, such as Martin Luther or Pope John XXIII, described with specific features."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about Jesus or the apostles generally.",
+                      "Naming the contribution without saying what it involved.",
+                      "Moving into impact, which belongs in part (b)."
+                    ],
+                    "keywords": [
+                      "Paul of Tarsus",
+                      "missionary journeys",
+                      "Christian communities",
+                      "Gentiles",
+                      "Church"
+                    ],
+                    "markingCriteria": "3 marks: Describes ONE contribution of ONE significant person or school of thought, other than Jesus, on Christianity; Integrates relevant terminology\n2 marks: Outlines ONE contribution of ONE significant person or school of thought, other than Jesus, on Christianity; Integrates some terminology\n1 mark: Makes statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-13a-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 3,
+                        "answer": "Paul of Tarsus contributed to the growth and development of Christianity through his three missionary journeys. Paul established Christian communities beyond the holy lands throughout Rome and the Mediterranean. This allowed Christianity to be more accessible among the masses, welcoming Gentiles and Jews into the Church, thus making Christianity universal.",
+                        "feedback": "Meets the 3-mark row: it describes one contribution, Paul’s missionary journeys, with detail on where communities were founded and who was welcomed, using terms such as Gentiles and Church.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-13a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Paul of Tarsus travelled on missionary journeys and started churches in different places.",
+                        "feedback": "Meets the 2-mark row: an outline of one contribution. A description would add where he went and why it mattered that Gentiles were included.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-13a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Paul was an important early Christian.",
+                        "feedback": "Meets the 1-mark row: a statement about Christianity with no contribution named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "13(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-christianity-1-7",
@@ -1220,12 +1589,138 @@
               {
                 "id": "dp-sr1-12-christianity-1-8",
                 "description": "Analyse the impact of this person OR school of thought on Christianity",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-13b",
+                    "question": "What impact has ONE significant person or school of thought, other than Jesus, had on the development and expression of Christianity?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Strong answers show impact on development (theology shaped by the letters) and expression (how Christians understand Baptism, faith and grace today).",
+                      "A short scripture reference that supports the point, as in NESA’s sample, lifts the answer; a long quotation adds little."
+                    ],
+                    "commonStudentErrors": [
+                      "Restating the missionary journeys from part (a) without showing impact.",
+                      "Claiming all Christians interpret Paul identically, ignoring differences between denominations.",
+                      "Using no terminology beyond “Christianity” and “church”."
+                    ],
+                    "keywords": [
+                      "Paul of Tarsus",
+                      "development and expression",
+                      "salvation",
+                      "grace",
+                      "faith",
+                      "Baptism"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than Jesus, on the development and expression of Christianity; Integrates relevant terminology\n3 marks: Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than Jesus, on the development and expression of Christianity; Uses relevant terminology\n2 marks: Makes general statements about the impact of ONE significant person or school of thought, other than Jesus; Uses some terminology\n1 mark: Makes statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-13b-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 4,
+                        "answer": "Paul of Tarsus had a significant impact on the development and expression of Christianity. He shaped both the early Church and contemporary Christian practices; his teachings on Baptism are observed by most Christian variants. In his letter to the Ephesians, Paul emphasises salvation by grace through faith, writing, ‘For it is by grace you have been saved, through faith’ (Ephesians 2:8). This teaching continues to influence contemporary Christians, highlighting the importance of faith in receiving forgiveness and participating in the salvation offered by Christ’s sacrifice. Therefore, Paul’s contributions were pivotal in both the development and expression of Christianity.",
+                        "feedback": "Meets the 4-mark row: it shows a thorough understanding of Paul’s impact on the development of Christian teaching about salvation and on its expression in Baptism and faith today, supported by Ephesians 2:8.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-13b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Paul of Tarsus had a large impact on Christianity. His letters became part of the New Testament and shaped teaching about salvation by grace through faith. This still affects Christians today, who read his letters in worship and see Baptism as joining the Body of Christ.",
+                        "feedback": "Meets the 3-mark row: a sound understanding of impact on both development and expression with relevant terms. It needs a more developed link, for example how a specific teaching changed Christian practice.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-13b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Paul had a big impact because he wrote many books of the Bible and helped Christianity spread.",
+                        "feedback": "Meets the 2-mark row: general statements about impact without explaining development or expression.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "13(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-christianity-1-9",
                 "description": "Describe and explain Christian ethical teachings on bioethics OR environmental ethics OR sexual ethics",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-18",
+                    "question": "To what extent does Christianity encourage adherents to do the ‘will of God’?",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "The question asks “to what extent”, so the top band needs a clear, sustained judgement. A response that agrees completely without weighing any limits, or that only describes, cannot reach 17–20.",
+                      "Top responses show how Christians come to know God’s will (scripture, Jesus’ example, Church teaching, conscience and prayer) and how a significant person, ethical teaching and practice encourage them to do it.",
+                      "The statement links doing God’s will with eternal life; strong answers connect this to the Christian understanding of salvation.",
+                      "Credit discussion of how denominations differ in discerning God’s will, for example the place of the Magisterium for Catholics and of scripture and conscience for many Protestants."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing Christian beliefs with no link to the “will of God”.",
+                      "Assuming all Christians agree on every ethical issue.",
+                      "Giving no judgement about extent."
+                    ],
+                    "keywords": [
+                      "will of God",
+                      "Ten Commandments",
+                      "Jesus’ commandment of love",
+                      "Martin Luther",
+                      "conscience",
+                      "bioethics",
+                      "Baptism",
+                      "Sunday worship"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive judgement of the extent to which Christianity encourages adherents to do the ‘will of God’; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough judgement of the extent to which Christianity encourages adherents to do the ‘will of God’; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides a judgement of the extent to which Christianity encourages adherents to do the ‘will of God’; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of how Christianity encourages adherents to do the ‘will of God’; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Christianity; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-18-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Christianity encourages adherents to a very great extent to do the “will of God”, because Christians believe that living by God’s will is the response of faith to God’s love and the path to eternal life. The statement from 1 John links the two directly. Scripture, the example of Jesus, significant people, ethical teaching and regular practice all point adherents towards God’s will, although Christians differ over how that will is known and applied.\n\nThe clearest expression of God’s will is found in scripture. In the Ten Commandments, God sets out duties towards God and towards neighbour. Jesus summed up the law in the commandment to love God and to love one’s neighbour, and in the Lord’s Prayer he taught his followers to pray “your will be done” (Matthew 6:10). Jesus himself is the model: in Gethsemane he prayed that the Father’s will, not his own, be done. For Christians, then, doing God’s will means following Christ in love and obedience, and the statement’s promise that such a person “lives forever” reflects the belief that this life leads to eternal life with God.\n\nSignificant people have shaped how adherents understand this. Martin Luther taught that salvation is by grace through faith, not earned by works. This might seem to reduce the stress on doing God’s will, yet Luther argued that good works flow naturally from faith. At the Diet of Worms in 1521 he refused to recant, appealing to scripture and conscience, and his example encouraged Christians to read the Bible for themselves and act on what they found there. Protestant traditions since have emphasised personal responsibility to discern and obey God’s will.\n\nEthical teaching applies God’s will to modern questions. In bioethics, many Christians hold that life is a gift from God, made in God’s image, and is therefore sacred. The Catholic Church teaches that euthanasia is morally wrong for this reason while supporting palliative care, and many other churches share this view. Christians thus see moral decisions about life and death as a matter of doing God’s will rather than personal preference. At the same time, some Christians reach different conclusions through conscience, showing that the will of God is not always understood identically.\n\nPractices form adherents in this way of life. In Baptism, Christians die to sin and rise to new life in Christ, and parents and godparents promise to bring the child up in the faith. Sunday worship renews this commitment: Christians hear scripture, pray together and, in the Eucharist, are strengthened to serve. The dismissal at the end of many services sends the community out to live what it has celebrated. These practices keep the will of God before adherents every week.\n\nThe extent of this encouragement is limited in some respects. Christians believe that God gives free will, so people can and do choose otherwise. Denominations disagree about who interprets God’s will authoritatively: Catholics look to the Magisterium alongside scripture and tradition, while many Protestants stress scripture and the individual conscience, and Pentecostals emphasise the guidance of the Holy Spirit. Discerning God’s will can therefore be a source of disagreement as well as unity.\n\nOverall, Christianity encourages adherents to do the will of God to a very great extent. Its scriptures, the example of Jesus, figures such as Martin Luther, its ethical teaching and its central practices all direct believers to live by God’s will, as the statement says. Differences in how that will is discerned shape the way Christians respond, but not the call itself.",
+                        "feedback": "Meets the 17–20 row: a comprehensive judgement sustained through scripture, Luther, bioethics and practice, with limits weighed (free will, denominational authority), the statement integrated throughout and accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-18-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Christianity encourages adherents to do the will of God to a large extent. The statement says that whoever does the will of God lives forever, which shows that doing God’s will is linked to eternal life.\n\nChristians learn God’s will from the Bible. The Ten Commandments tell them what to do and not do, and Jesus’ commandment of love tells them to love God and their neighbour. Jesus also taught the Lord’s Prayer, which asks for God’s will to be done.\n\nMartin Luther believed that the Bible was the most important authority. He encouraged Christians to read it for themselves so they could follow God’s will.\n\nIn bioethics, many Christians believe life is sacred because it comes from God, so they oppose euthanasia.\n\nPractices like Baptism and Sunday worship help Christians to commit to God and to live as he wants.\n\nHowever, people have free will and do not always do what God wants. Overall, Christianity strongly encourages doing God’s will.",
+                        "feedback": "Meets the 9–12 row: a judgement supported by relevant information, with the statement referred to. It needs more detailed, explained evidence for each point and a fuller weighing of the limits to reach the higher bands.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-18-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Christians believe in God and follow the Bible. They go to church on Sundays and pray. Jesus taught people to love one another. Christians try to be good people and do what God wants.",
+                        "feedback": "Meets the 5–8 row: a description of how Christians follow God with some terms, but no judgement and no use of the statement.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Whoever does the will of God lives forever.\nI John 2:17 NIV\n1 John 2:17, Holy Bible, New International Version®, NIV® Copyright ©1973, 1978, 1984, 2011 by Biblica, Inc.® Used by permission. All rights reserved worldwide.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "18",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-christianity-1-10",
@@ -1240,7 +1735,69 @@
               {
                 "id": "dp-sr1-12-christianity-1-12",
                 "description": "Analyse the significance of this practice for both the individual and the Christian community",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-13c",
+                    "question": "Explain how this statement demonstrates the significance of ONE practice for the Christian community.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement is about Christ’s presence when believers gather, so communal practices fit it best: Sunday worship, Baptism (NESA’s choice) or the marriage ceremony.",
+                      "Top responses explain how the practice shows Christ present in the community, not only that Christians meet together.",
+                      "Credit accurate distinctions between denominations, for example Catholic belief in the real presence in the Eucharist and many Protestant churches’ memorial understanding."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the order of a service with no link to the statement.",
+                      "Writing about private prayer, which does not fit “two or three gathered”.",
+                      "Treating every denomination as worshipping the same way."
+                    ],
+                    "keywords": [
+                      "Sunday worship",
+                      "Christian community",
+                      "Eucharist",
+                      "Body of Christ",
+                      "Liturgy of the Word",
+                      "real presence"
+                    ],
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Christian community; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n6-7 marks: Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Christian community; Uses relevant evidence to support the response; Integrates relevant terminology\n4-5 marks: Provides an explanation of how the statement demonstrates the significance of ONE practice for the Christian community; Uses relevant evidence in the response; Uses some terminology\n2-3 marks: Provides a description of ONE practice and/or the significance of the practice for the Christian community; May use evidence and/or terminology\n1 mark: Makes general statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-13c-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The statement teaches that Christ is present whenever believers gather in his name, and Sunday worship is the practice in which the Christian community most clearly lives this out. Christians gather on Sunday because it is the day of the resurrection, so each gathering celebrates the risen Christ among them.\n\nIn the Liturgy of the Word, the community hears the scriptures read aloud and preached. Christians believe Christ speaks to them through scripture, so the shared hearing of the Word expresses his presence in the gathered assembly.\n\nThe Eucharist, or Lord’s Supper, deepens this. Following Jesus’ command at the Last Supper, “Do this in remembrance of me” (Luke 22:19), the community shares bread and wine. Catholics and Orthodox Christians believe in the real presence of Christ in the consecrated bread and wine, while many Protestant churches understand the meal as a memorial in which Christ is present spiritually. In each case the shared meal unites participants as the Body of Christ.\n\nSunday worship is therefore significant because it builds and renews the community. Through shared prayer, singing and the sign of peace, believers support one another, and they are sent out to serve. The practice shows that Christian faith is lived together, just as the statement says.",
+                        "feedback": "Meets the 8-mark row: it explains how Sunday worship demonstrates the statement, using clear evidence (the Word, the Eucharist, Luke 22:19, denominational views) and integrating accurate terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-13c-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The statement says that Jesus is with Christians when they gather together. This is shown in Sunday worship, where Christians meet at church. They hear readings from the Bible and share the Eucharist, which reminds them of the Last Supper. Many Christians believe Jesus is present in the Eucharist. Sunday worship is significant because it brings the Christian community together to pray and support one another.",
+                        "feedback": "Meets the 4–5 row: an explanation with relevant evidence and some terms. To move up, it needs more on how each part of worship shows Christ’s presence and why that matters for the community.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-13c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "On Sundays Christians go to church to pray and sing hymns. The priest gives a sermon and people take communion.",
+                        "feedback": "Meets the 2–3 row: a description of the practice with no reference to the statement or to its significance.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "For where two or three are gathered in my name, there am I with them.\nMatthew 18:20 NIV\nMatthew 18:20, Holy Bible, New International Version® (NIV®). Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc. Used by permission. All rights reserved worldwide.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "13(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               }
             ]
           }
@@ -1282,7 +1839,65 @@
               {
                 "id": "dp-sr1-12-hinduism-1-6",
                 "description": "Explain the contribution to the development and expression of Hinduism of ONE significant person OR school of thought, other than the Vedas, drawn from: (Shankara; Ramanuja; Madhva; Mirabai (Mira Bai); Bhakti Movement; Ram Mohan Roy; Ramakrishna; Mohandas Gandhi; Purva Mimamsa school of thought; Vedanta school of thought)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-14a",
+                    "question": "Describe ONE contribution of ONE significant person or school of thought, other than the Vedas, on Hinduism.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "A description gives the features of one contribution: for Shankara, his teaching of Advaita Vedanta and the commentaries in which he set it out.",
+                      "Accept any person or school from the syllabus list, such as Ramanuja, Mirabai or Mohandas Gandhi, with specific detail."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about the Vedas, which the question rules out.",
+                      "Confusing Shankara’s non-dualism with Ramanuja’s qualified non-dualism.",
+                      "Listing several contributions with no detail on any."
+                    ],
+                    "keywords": [
+                      "Shankara",
+                      "Advaita Vedanta",
+                      "Atman",
+                      "Brahman",
+                      "Upanishads"
+                    ],
+                    "markingCriteria": "3 marks: Describes ONE contribution of ONE significant person or school of thought, other than the Vedas, on Hinduism; Integrates relevant terminology\n2 marks: Outlines ONE contribution of ONE significant person or school of thought, other than the Vedas, on Hinduism; Integrates some terminology\n1 mark: Makes statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-14a-1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Shankara, an eighth-century teacher, contributed the school of Advaita Vedanta, or non-dualism. In his commentaries on the Upanishads, the Bhagavad Gita and the Brahma Sutras, he taught that Atman, the true self, is identical with Brahman, the ultimate reality, and that liberation (moksha) comes through knowledge that removes the illusion of separateness.",
+                        "feedback": "Meets the 3-mark row: it describes one contribution, Advaita Vedanta, with its key teaching and the texts it was set out in, integrating terms such as Atman, Brahman and moksha.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-14a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Shankara taught Advaita Vedanta, which says that Atman and Brahman are the same.",
+                        "feedback": "Meets the 2-mark row: an outline of one contribution. A description would add how he spread the teaching or what it means for liberation.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-14a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Shankara was a famous Hindu teacher.",
+                        "feedback": "Meets the 1-mark row: a statement about Hinduism with no contribution named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "14(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-hinduism-1-7",
@@ -1292,12 +1907,139 @@
               {
                 "id": "dp-sr1-12-hinduism-1-8",
                 "description": "Analyse the impact of this person OR school of thought on Hinduism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-14b",
+                    "question": "What impact has ONE significant person or school of thought, other than the Vedas, had on the development and expression of Hinduism?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Impact on development: Shankara revived Vedic teaching and gave it a systematic philosophy. Impact on expression: monastic orders, the path of knowledge and teaching centres that still operate.",
+                      "The four mathas traditionally linked to Shankara are at Sringeri, Dwarka, Puri and Jyotirmath; credit any accurate detail, but do not require the list.",
+                      "Answers that mention Swami Vivekananda’s spread of Vedanta in the modern era show the lasting impact well."
+                    ],
+                    "commonStudentErrors": [
+                      "Repeating the description from part (a) without showing impact.",
+                      "Writing only about philosophy, with nothing on how Hindus practise or express it.",
+                      "Overstating that all Hindus follow Advaita."
+                    ],
+                    "keywords": [
+                      "Shankara",
+                      "development and expression",
+                      "Advaita Vedanta",
+                      "mathas",
+                      "Jñana Yoga",
+                      "Brahman"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than the Vedas, on the development and expression of Hinduism; Integrates relevant terminology\n3 marks: Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than the Vedas, on the development and expression of Hinduism; Uses relevant terminology\n2 marks: Makes general statements about the impact of ONE significant person or school of thought, other than the Vedas; Uses some terminology\n1 mark: Makes statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-14b-1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Shankara had a lasting impact on the development and expression of Hinduism. By setting out Advaita Vedanta in commentaries on the Upanishads, he gave Hinduism a systematic philosophy at a time when Buddhism and Jainism had strong followings, and he helped restore the authority of the Vedic texts. He is traditionally said to have founded four mathas, or monasteries, across India, which trained renunciants and still teach today. His emphasis on Jñana Yoga, the path of knowledge, shaped how many Hindus seek moksha through study and meditation on Brahman. In the modern era, teachers such as Swami Vivekananda spread Vedanta worldwide.",
+                        "feedback": "Meets the 4-mark row: it shows a thorough understanding of impact on development (systematic philosophy, revival of Vedic authority) and expression (mathas, Jñana Yoga), with relevant terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-14b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Shankara had a big impact on Hinduism because his Advaita Vedanta philosophy became one of the main schools of Hindu thought. He set up mathas, or monasteries, that still teach his ideas today. Many Hindus follow the path of knowledge because of him.",
+                        "feedback": "Meets the 3-mark row: a sound understanding of impact with relevant terms. It needs more precise links, for example how his commentaries restored the authority of the Upanishads.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-14b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Shankara changed Hinduism a lot and many people still follow his teachings today.",
+                        "feedback": "Meets the 2-mark row: a general statement about impact, without explaining what changed in development or expression.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "14(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-hinduism-1-9",
                 "description": "Describe and explain Hindu ethical teachings on bioethics OR environmental ethics OR sexual ethics",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-19",
+                    "question": "To what extent does Hinduism encourage adherents to live in the ‘mode of goodness’?",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "The question asks “to what extent”, so the top band needs a clear, sustained judgement. A response that agrees completely without weighing any limits, or that only describes, cannot reach 17–20.",
+                      "The mode of goodness is sattva, one of the three gunas (with rajas and tamas) described in the Bhagavad Gita. Strong answers explain what living in sattva involves: purity, self-discipline, truthfulness, non-violence and selfless action.",
+                      "NESA’s answers use Mohandas Gandhi’s vows of Ahimsa, Satya and Brahmacharya and his campaign against untouchability; credit balanced discussion of the controversies NESA notes.",
+                      "A sophisticated judgement notes that the Gita presents sattva as a stage towards moksha, which lies beyond all three gunas."
+                    ],
+                    "commonStudentErrors": [
+                      "Not explaining what the “mode of goodness” means.",
+                      "Writing a biography of Gandhi without linking it to the question.",
+                      "Ignoring the statement’s example of charity given without expectation of return."
+                    ],
+                    "keywords": [
+                      "mode of goodness",
+                      "sattva",
+                      "gunas",
+                      "Bhagavad Gita",
+                      "Mohandas Gandhi",
+                      "Ahimsa",
+                      "dharma",
+                      "moksha"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive judgement of the extent to which Hinduism encourages adherents to live in the ‘mode of goodness’; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough judgement of the extent to which Hinduism encourages adherents to live in the ‘mode of goodness’; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides a judgement of the extent to which Hinduism encourages adherents to live in the ‘mode of goodness’; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of how Hinduism encourages adherents to live in the ‘mode of goodness’; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Hinduism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-19-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Hinduism encourages adherents to a large extent to live in the “mode of goodness”, or sattva, because a sattvic life of purity, duty and selfless action supports dharma and prepares the soul for moksha. The statement from the Bhagavad Gita gives an example: charity given out of duty, at the right time and to a worthy person, without expecting anything back. Hindu scripture, the example of Mohandas Gandhi, ethical teaching and practice all encourage this way of life, although the Gita itself teaches that the final goal lies beyond even the mode of goodness.\n\nThe Bhagavad Gita describes three gunas, or qualities of nature: sattva (goodness), rajas (passion) and tamas (ignorance). Every action, food and gift can be classified by them. In chapter 17, Krishna explains that charity, worship, austerity and food each take sattvic, rajasic or tamasic forms. Sattvic charity, as in the statement, is given as a duty, without desire for reward; rajasic charity seeks return or is given grudgingly, and tamasic charity is given carelessly to the unworthy. This framework encourages Hindus to examine their motives as well as their actions, which links sattva closely to Karma Yoga, the path of selfless action taught throughout the Gita.\n\nMohandas Gandhi is a powerful example of this ideal. He drew on the Gita daily and built his life on vows including Ahimsa (non-violence), Satya (truthfulness) and Brahmacharya (self-control). His simple dress, homespun cloth and vegetarian diet expressed sattvic simplicity. He campaigned against untouchability, calling the oppressed Harijans, and led non-violent resistance such as the 1930 Salt March, showing that goodness could be active, not passive. Gandhi’s example encouraged millions of Hindus to see public service and non-violence as part of dharma. His legacy is not without criticism: Dalit leaders such as B. R. Ambedkar rejected the term Harijan as patronising and argued that Gandhi did not go far enough in challenging caste. Even so, his life shows clearly how a Hindu might strive to live in the mode of goodness.\n\nHindu ethical teaching reinforces sattva in daily life. Ahimsa underlies many Hindus’ vegetarianism, and the Gita describes fresh, wholesome food as sattvic. In bioethics and environmental ethics, the belief that Atman is present in all living beings encourages respect for life and care for nature. Fulfilling one’s dharma according to one’s stage of life (ashrama) is itself a sattvic act when done without selfish desire.\n\nPractice gives this form. In Temple Worship, devotees bathe, dress modestly and offer flowers, fruit and lamps to the deity, and the food offered becomes prasad shared with all. Many temples, including in Australia, run free kitchens and other charity work, practising exactly the kind of giving the statement describes. Pilgrimage, with its fasting and discipline, also cultivates purity of mind.\n\nThe extent of this encouragement has a limit built into Hindu teaching. In chapter 14 of the Gita, Krishna teaches that all three gunas bind the soul, even sattva, which binds through attachment to happiness and knowledge. The liberated person is described as gunatita, beyond the gunas. Sattva is therefore encouraged as the best condition for spiritual growth, not as the final goal, which is moksha. In practice, too, many adherents live by family and community custom rather than a conscious striving for sattva.\n\nOverall, Hinduism encourages adherents to live in the mode of goodness to a large extent. The Gita’s teaching on the gunas, Gandhi’s example, the ethics of Ahimsa and dharma, and practices such as Temple Worship all promote the selfless goodness the statement describes, while the tradition reminds adherents that this goodness serves the higher aim of moksha.",
+                        "feedback": "Meets the 17–20 row: a comprehensive judgement built on the Gita’s teaching on the gunas, Gandhi (with the controversies weighed), ethics and practice, with the statement integrated throughout and the built-in limit of gunatita discussed.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-19-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Hinduism encourages adherents to live in the mode of goodness to a large extent. The mode of goodness, or sattva, is one of the three gunas in the Bhagavad Gita. The statement shows that giving charity without wanting anything back is part of the mode of goodness.\n\nMohandas Gandhi encouraged Hindus to live in the mode of goodness. He followed Ahimsa, or non-violence, and Satya, or truth. He lived simply and made his own clothes. He also fought against untouchability and led the Salt March. His example showed Hindus how to live a good life.\n\nHindus also follow dharma, which is their duty. Many Hindus are vegetarian because of Ahimsa, and the Gita says sattvic food is pure.\n\nIn Temple Worship, Hindus make offerings to the gods and share prasad.\n\nSome people criticised Gandhi, for example for calling Dalits Harijans. Overall, Hinduism encourages people to live in the mode of goodness to a large extent.",
+                        "feedback": "Meets the 9–12 row: a judgement with relevant information and reference to the statement. It needs fuller explanation of each point, the statement used throughout and a developed weighing of limits, such as the goal of moksha beyond the gunas.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-19-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hindus believe in karma and dharma. Gandhi was a famous Hindu who believed in non-violence. Hindus go to the temple and make offerings to the gods. Hinduism teaches people to be good.",
+                        "feedback": "Meets the 5–8 row: a description with some terms, but no explanation of the mode of goodness, no judgement and no use of the statement.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Charity given out of duty, without expectation of return, at the proper time and place, and to a worthy person is considered to be in the mode of goodness.\nBhagavad Gita 17:20\nCourtesy of The Bhaktivedanta Book Trust International, Inc. Used with permission.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "19",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-hinduism-1-10",
@@ -1312,7 +2054,70 @@
               {
                 "id": "dp-sr1-12-hinduism-1-12",
                 "description": "Analyse the significance of this practice for both the individual and the Hindu community",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-14c",
+                    "question": "Explain how this statement demonstrates the significance of ONE practice for the Hindu community.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement stresses common intention and union among people, so communal practices fit best: Temple Worship, the marriage ceremony or pilgrimage.",
+                      "Top responses link the statement’s idea of shared purpose to specific features of the practice and then say why this matters for the community.",
+                      "The statement comes from the Rig Veda; students do not need to identify the hymn but should use its wording."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about puja in the home, which is an individual or family practice and does not fit the statement well.",
+                      "Describing temple architecture at length with no link to community.",
+                      "Ignoring the statement after the first sentence."
+                    ],
+                    "keywords": [
+                      "Temple Worship",
+                      "Hindu community",
+                      "mandir",
+                      "aarti",
+                      "bhajans",
+                      "prasad",
+                      "puja"
+                    ],
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Hindu community; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n6-7 marks: Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Hindu community; Uses relevant evidence to support the response; Integrates relevant terminology\n4-5 marks: Provides an explanation of how the statement demonstrates the significance of ONE practice for the Hindu community; Uses relevant evidence in the response; Uses some terminology\n2-3 marks: Provides a description of ONE practice and/or the significance of the practice for the Hindu community; May use evidence and/or terminology\n1 mark: Makes general statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-14c-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The statement calls on people to share one intention, one wish and one thought so that they are united, and Temple Worship shows this ideal being lived by the Hindu community. A mandir is the home of the deity, and worship there draws devotees together around a shared focus.\n\nDuring aarti, the priest waves a lamp before the murti while the congregation sings together. Everyone directs their attention and devotion to the same deity at the same moment, so their “thoughts” are held in common, as the statement asks. Singing bhajans and kirtan has the same effect, joining many voices into one act of bhakti.\n\nAfter puja, prasad, food offered to the deity, is shared among all present. Receiving blessed food from the same offering expresses equality and unity among devotees.\n\nTemples are also community centres. In Australia, temples such as the Sri Venkateswara Temple at Helensburgh host festivals like Diwali, language classes and celebrations that keep families connected to their tradition.\n\nTemple Worship is therefore significant because it turns individual devotion into collective devotion. By worshipping together, Hindus strengthen the shared identity and harmony the statement describes, and pass on their dharma to the next generation.",
+                        "feedback": "Meets the 8-mark row: it explains how the statement is demonstrated in Temple Worship, with clear evidence (aarti, bhajans, prasad, a named Australian temple) and accurate terms throughout.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-14c-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The statement says people should have common thoughts and be united. Temple Worship shows this because Hindus go to the mandir together to worship the gods. They take part in aarti and sing bhajans together, and then share prasad. This makes the Hindu community feel united because they are all worshipping as one.",
+                        "feedback": "Meets the 4–5 row: an explanation that links the practice to the statement with relevant evidence and some terms. It needs more on why this unity is significant for the community.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-14c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hindus worship at the temple. They make offerings to the gods and the priest says prayers.",
+                        "feedback": "Meets the 2–3 row: a brief description of a practice with no link to the statement or its significance.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Common… be your intention; common be the wishes of your hearts; common be your thoughts, so that there may be thorough union among you.\nRig Veda 10.191.4\nExtract from Rig Veda, 10.191.4, translated by H. H. Wilson (1866). Public Domain.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "14(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               }
             ]
           }
@@ -1354,7 +2159,66 @@
               {
                 "id": "dp-sr1-12-islam-1-6",
                 "description": "Explain the contribution to the development and expression of Islam of ONE significant person OR school of thought, other than Muhammad and the Four Rightly Guided Caliphs, drawn from: (Khadijah Bint Khuwaylid; A’isha Bint AbuBakar; Fatima Al Zahra; Imam Malik; Imam Abu Hanifa; Imam Al-Shafi; Abu ali Hussein Ibn Sina; Rabi’a al-Adawiyya; Al-Ghazali; Sayyid Maududi; Sayyid Qutb)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-15a",
+                    "question": "Describe ONE contribution of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on Islam.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "A description gives the features of one contribution: for Al-Shafi, the method for deriving law from four sources set out in his al-Risala.",
+                      "Accept any person from the syllabus list, such as A’isha, Imam Malik or Al-Ghazali, with specific detail."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about the Prophet Muhammad or the Four Rightly Guided Caliphs, which the question rules out.",
+                      "Muddling the founders of the four Sunni schools of law.",
+                      "Naming the person with no contribution described."
+                    ],
+                    "keywords": [
+                      "Imam Al-Shafi",
+                      "usul al-fiqh",
+                      "Qur’an",
+                      "Sunnah",
+                      "ijma",
+                      "qiyas"
+                    ],
+                    "markingCriteria": "3 marks: Describes ONE contribution of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on Islam; Integrates relevant terminology\n2 marks: Outlines ONE contribution of ONE significant person or school of thought, other Muhammad the Four Rightly Guided Caliphs, on Islam; Integrates some terminology\n1 mark: Makes statements about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-15a-1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Imam Al-Shafi contributed a method for deriving Islamic law, known as usul al-fiqh. In his work al-Risala, he set out four sources to be used in order: the Qur’an, the Sunnah of the Prophet, ijma (the consensus of scholars) and qiyas (reasoning by analogy). This gave jurists a consistent way to reach rulings.",
+                        "feedback": "Meets the 3-mark row: it describes one contribution, his method of jurisprudence, with its four sources and the work it appears in, integrating relevant terms.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-15a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Imam Al-Shafi founded one of the schools of Islamic law and said law should come from the Qur’an and Sunnah.",
+                        "feedback": "Meets the 2-mark row: an outline with some terms. A description would add his other sources, ijma and qiyas, and how they are used.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-15a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Imam Al-Shafi was an important Islamic scholar.",
+                        "feedback": "Meets the 1-mark row: a statement about Islam with no contribution named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "15(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-islam-1-7",
@@ -1364,12 +2228,138 @@
               {
                 "id": "dp-sr1-12-islam-1-8",
                 "description": "Analyse the impact of this person OR school of thought on Islam",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-15b",
+                    "question": "What impact has ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, had on the development and expression of Islam?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Impact on development: Al-Shafi’s method became the framework later jurists in every Sunni school used. Impact on expression: millions follow Shafi’i rulings on prayer, fasting and family life.",
+                      "Accurate regional detail, such as the school’s strength in South-East Asia and East Africa, is good evidence; do not reward invented numbers of followers."
+                    ],
+                    "commonStudentErrors": [
+                      "Restating part (a) without showing impact.",
+                      "Writing about development only, with nothing on how Muslims practise their faith.",
+                      "Confusing Shariah, the divine law, with fiqh, the human understanding of it."
+                    ],
+                    "keywords": [
+                      "Imam Al-Shafi",
+                      "development and expression",
+                      "Shafi’i school",
+                      "Shariah",
+                      "usul al-fiqh",
+                      "madhhab"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on the development and expression of Islam; Integrates relevant terminology\n3 marks: Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs, on the development and expression of Islam; Uses relevant terminology\n2 marks: Makes general statements about the impact of ONE significant person or school of thought, other than Muhammad and the Four Rightly Guided Caliphs; Uses some terminology\n1 mark: Makes statements about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-15b-1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Imam Al-Shafi had a deep impact on the development and expression of Islam. His usul al-fiqh gave Islamic jurisprudence a clear method, and later scholars in all the Sunni schools used his framework of the Qur’an, Sunnah, ijma and qiyas to interpret Shariah. His followers formed the Shafi’i school, one of the four Sunni madhhab, which is widely followed today in places such as Indonesia, Malaysia and East Africa. As a result, many Muslims express their faith through Shafi’i rulings on matters like prayer, fasting and marriage, showing how his work still guides daily religious life.",
+                        "feedback": "Meets the 4-mark row: it shows a thorough understanding of impact on development (a shared legal method) and expression (Shafi’i rulings in daily life), with relevant terms and accurate examples.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-15b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Imam Al-Shafi had a large impact on Islam because the Shafi’i school is still one of the four main Sunni schools of law. Muslims who follow it use his rulings in prayer and family life, and other scholars used his method of usul al-fiqh.",
+                        "feedback": "Meets the 3-mark row: a sound understanding of impact with relevant terms. It needs more precise links between his method and how Islamic law developed.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-15b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Imam Al-Shafi had a big impact because many Muslims follow his school of law.",
+                        "feedback": "Meets the 2-mark row: a general statement about impact without explaining development or expression.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "15(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-islam-1-9",
                 "description": "Describe and explain Islamic ethical teachings on bioethics OR environmental ethics OR sexual ethics",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-20",
+                    "question": "To what extent does Islam encourage adherents to ‘follow the Right Way’?",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "The question asks “to what extent”, so the top band needs a clear, sustained judgement. A response that agrees completely without weighing any limits, or that only describes, cannot reach 17–20.",
+                      "Islam means submission to the will of Allah; the Right Way is the straight path (sirat al-mustaqim) asked for in every prayer. Strong answers explain how Muslims know the Right Way, through the Qur’an, Sunnah and Shariah.",
+                      "NESA’s answers use A’isha, organ donation and Hajj; any significant person, ethical issue and practice from the syllabus is acceptable.",
+                      "The statement stresses personal accountability: each person gains or loses by their own choice. Top answers use this idea, for example in the Day of Judgement and the role of intention (niyyah)."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing the Five Pillars with no link to following the Right Way.",
+                      "Presenting a single ruling as the view of all Muslims, ignoring differences between scholars and schools of law.",
+                      "Giving no judgement about extent."
+                    ],
+                    "keywords": [
+                      "Right Way",
+                      "submission",
+                      "Shariah",
+                      "Five Pillars",
+                      "Hadith",
+                      "Hajj",
+                      "taqwa",
+                      "organ donation"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive judgement of the extent to which Islam encourages adherents to ‘follow the Right Way’; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough judgement of the extent to which Islam encourages adherents to ‘follow the Right Way’; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides a judgement of the extent to which Islam encourages adherents to ‘follow the Right Way’; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of how Islam encourages adherents to ‘follow the Right Way’; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Islam; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-20-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Islam encourages adherents to a very great extent to “follow the Right Way”, because the religion is itself defined as submission to the will of Allah, and the straight path is the goal of every Muslim’s life. The statement from the Qur’an stresses personal responsibility: the one who follows the Right Way gains, and the one who strays loses. Scripture and law, significant people, ethical teaching and practice all guide adherents on this path, though Muslims vary in how they interpret and live it.\n\nMuslims ask for guidance on the straight path every time they recite Surah al-Fatiha in prayer, at least seventeen times a day across the five daily prayers. The Right Way is made known in the Qur’an, the word of Allah, and in the Sunnah, the example of the Prophet. From these, scholars derive Shariah, the divine law that covers worship, family life, business and ethics. Because Shariah touches every part of life, following the Right Way is not limited to religious occasions. The statement’s warning that the one who strays “shall incur his own loss” reflects the belief in the Day of Judgement, when each person will answer for their own deeds and intentions (niyyah).\n\nA’isha bint Abu Bakr shows how the Right Way has been passed on. One of the most important transmitters of Hadith, she is credited with around two thousand narrations about the Prophet’s words and practice, including details of prayer, purification and family life. She also explained the meaning of Qur’anic verses to the early community and was consulted by companions on points of law. Through her, later generations learned how to apply the Qur’an to daily life, so her contribution directly supports Muslims in following the Right Way.\n\nEthical teaching applies the Right Way to new questions. Islam teaches that life belongs to Allah and that saving a life is of great value; the Qur’an states that saving one life is like saving all humanity (5:32). On this basis many contemporary scholars and Islamic councils permit organ donation, within conditions such as consent and respect for the body, while some scholars do not. Muslims facing such decisions are therefore encouraged to seek guidance from scholars so that their choice follows the Right Way.\n\nPractice shapes the believer. The Five Pillars, the shahadah, salah, zakat, sawm and Hajj, make submission concrete and regular. Hajj in particular is a model of the Right Way. Pilgrims enter ihram, a state of purity in which differences of wealth disappear. In the tawaf they circle the Ka’ba seven times, reminding them that Allah is the centre of life. At Arafat they stand in prayer and repentance, and the stoning of the pillars at Mina symbolises rejecting evil. Hajj cultivates humility and God-consciousness (taqwa), and pilgrims return resolved to live more faithfully.\n\nThere are limits to the extent of this encouragement. The Qur’an states that there is no compulsion in religion (2:256), so following the Right Way must be freely chosen. Muslims also interpret it in different ways: the Sunni schools of law and Shi’a scholars reach different rulings on some matters, and individual Muslims differ in how strictly they observe the law. Yet these differences concern how the path is understood, not whether Muslims are called to follow it.\n\nOverall, Islam encourages adherents to follow the Right Way to a very great extent. Daily prayer, Shariah, the example preserved by A’isha, ethical guidance on questions such as organ donation and practices such as Hajj all direct believers to the straight path, while the statement reminds them that the choice, and its consequences, remain their own.",
+                        "feedback": "Meets the 17–20 row: a comprehensive judgement supported by Shariah, A’isha, organ donation and Hajj, with limits weighed (no compulsion, different interpretations), the statement integrated throughout and accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-20-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Islam encourages adherents to follow the Right Way to a large extent. Islam means submission to Allah, and the statement shows that those who follow the Right Way will benefit.\n\nMuslims learn the Right Way from the Qur’an and the Sunnah of the Prophet. These are the basis of Shariah law, which guides all parts of life.\n\nA’isha was one of the Prophet’s wives and she passed on many Hadith. These teach Muslims how to pray and live, which helps them follow the Right Way.\n\nIn bioethics, many scholars allow organ donation because saving a life is important in Islam. This shows how ethics guide Muslims.\n\nThe Five Pillars also help Muslims follow the Right Way. On Hajj, pilgrims circle the Ka’ba and pray at Arafat, which makes them closer to Allah.\n\nHowever, some Muslims do not follow all the rules. Overall, Islam encourages people to follow the Right Way a lot.",
+                        "feedback": "Meets the 9–12 row: a judgement supported by relevant information, with the statement referred to. It needs more explained detail, the statement used throughout and a real weighing of limits to reach the higher bands.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-20-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Muslims follow the Five Pillars of Islam. They pray five times a day, fast during Ramadan and go on Hajj. The Qur’an is their holy book. Muslims try to do what Allah says.",
+                        "feedback": "Meets the 5–8 row: a description of Muslim practice with some terms, but no judgement and no use of the statement.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "He who follows the Right Way shall do so to his own advantage; and he who strays shall incur his own loss.\nQur’an 17:15\nExtract from Towards Understanding the Qur’an by Sayyid Abul A‘lā Mawdūdī, translated by Zafar Ishaq Ansari, Surah Al-Isra (17:15). Reproduced with permission of Kube Publishing Ltd.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "20",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-islam-1-10",
@@ -1436,7 +2426,65 @@
               {
                 "id": "dp-sr1-12-judaism-1-8",
                 "description": "Explain the contribution to the development and expression of Judaism of ONE significant person OR school of thought, other than Abraham or Moses, drawn from: (Isaiah; Hillel (and Shamai); Beruriah; Rabbi Solomon Isaac (Rashi); Moses Maimonides; Kabbalah; The Hassidim; Moses Mendelssohn; Abraham Geiger)",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-16a",
+                    "question": "Describe ONE contribution of ONE significant person or school of thought, other than Abraham or Moses, on Judaism.",
+                    "totalMarks": 3,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Describe one contribution with its features. For Maimonides this could be the Mishneh Torah, the Guide for the Perplexed or the Thirteen Principles of Faith; one is enough.",
+                      "Accept any person or school from the syllabus list, such as Hillel, Rashi or Abraham Geiger."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about Moses or Abraham, which the question rules out.",
+                      "Confusing Moses Maimonides with Moses Mendelssohn.",
+                      "Listing all three of Maimonides’ major works with no detail on any."
+                    ],
+                    "keywords": [
+                      "Moses Maimonides",
+                      "Mishneh Torah",
+                      "halakhah",
+                      "Talmud",
+                      "Thirteen Principles of Faith"
+                    ],
+                    "markingCriteria": "3 marks: Describes ONE contribution of ONE significant person or school of thought, other than Abraham or Moses, on Judaism; Integrates relevant terminology\n2 marks: Outlines ONE contribution of ONE significant person or school of thought, other than Abraham or Moses, on Judaism; Integrates some terminology\n1 mark: Makes statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-16a-1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Moses Maimonides, a twelfth-century rabbi and physician, wrote the Mishneh Torah, a code of Jewish law in fourteen books. It organised all of halakhah from the Torah and Talmud by topic and stated the final ruling clearly, so that Jews could know how to observe the mitzvot without studying every Talmudic debate.",
+                        "feedback": "Meets the 3-mark row: it describes one contribution, the Mishneh Torah, with detail on its structure and purpose and accurate terms such as halakhah and mitzvot.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-16a-2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Maimonides wrote the Mishneh Torah, which is a book that explains Jewish law.",
+                        "feedback": "Meets the 2-mark row: an outline of one contribution. A description would add how the code was organised and why that helped Jews.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-16a-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Maimonides was a famous Jewish thinker.",
+                        "feedback": "Meets the 1-mark row: a statement about Judaism with no contribution named.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "16(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-judaism-1-9",
@@ -1456,12 +2504,138 @@
               {
                 "id": "dp-sr1-12-judaism-1-12",
                 "description": "Analyse the impact of this person OR school of thought on Judaism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-16b",
+                    "question": "What impact has ONE significant person or school of thought, other than Abraham or Moses, had on the development and expression of Judaism?",
+                    "totalMarks": 4,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Impact on development: the Mishneh Torah shaped later codes such as the Shulchan Aruch, and the Guide for the Perplexed brought philosophy into Jewish thought. Impact on expression: the Thirteen Principles are sung as Yigdal and recited as Ani Ma’amin in many prayer books.",
+                      "Credit students who note that his works were controversial in his lifetime, which shows a thorough understanding of impact."
+                    ],
+                    "commonStudentErrors": [
+                      "Repeating part (a) without showing impact.",
+                      "Claiming the Thirteen Principles are accepted unchanged by every Jewish movement.",
+                      "Writing about his medical work, which is not part of his impact on Judaism."
+                    ],
+                    "keywords": [
+                      "Moses Maimonides",
+                      "development and expression",
+                      "Mishneh Torah",
+                      "Thirteen Principles of Faith",
+                      "Shulchan Aruch",
+                      "Guide for the Perplexed"
+                    ],
+                    "markingCriteria": "4 marks: Demonstrates a thorough understanding of the impact of ONE significant person or school of thought, other than Abraham or Moses, on the development and expression of Judaism; Integrates relevant terminology\n3 marks: Demonstrates a sound understanding of the impact of ONE significant person or school of thought, other than Abraham or Moses, on the development and expression of Judaism; Uses relevant terminology\n2 marks: Makes general statements about the impact of ONE significant person or school of thought, other than Abraham or Moses; Uses some terminology\n1 mark: Makes statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-16b-1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Moses Maimonides had a lasting impact on the development and expression of Judaism. His Mishneh Torah became a model for later codes of law, including the Shulchan Aruch, which many Orthodox Jews still follow. His Guide for the Perplexed showed that Torah and philosophy could be reconciled, shaping Jewish thought for centuries, although it was controversial at first. His Thirteen Principles of Faith became the best-known summary of Jewish belief; they are sung in the hymn Yigdal and recited in many prayer books, so Jews express his teaching in worship today.",
+                        "feedback": "Meets the 4-mark row: it shows a thorough understanding of impact on development (later codes, Jewish philosophy) and expression (Yigdal and the prayer book), with relevant terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-16b-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Maimonides had a big impact on Judaism. His Mishneh Torah made Jewish law easier to follow and influenced later codes. His Thirteen Principles of Faith are still found in Jewish prayer books, so many Jews use his ideas when they pray.",
+                        "feedback": "Meets the 3-mark row: a sound understanding of impact on development and expression with relevant terms. It needs more detail, such as which later code followed his model.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-16b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Maimonides changed Judaism because he wrote important books that Jews still read.",
+                        "feedback": "Meets the 2-mark row: a general statement about impact without explaining development or expression.",
+                        "band": 2
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "16(b)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-judaism-1-13",
                 "description": "Describe and explain Jewish ethical teachings on bioethics OR environmental ethics OR sexual ethics",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-21",
+                    "question": "To what extent does Judaism encourage adherents to ‘love the Lord’?",
+                    "totalMarks": 20,
+                    "verb": "ASSESS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "The question asks “to what extent”, so the top band needs a clear, sustained judgement. A response that agrees completely without weighing any limits, or that only describes, cannot reach 17–20.",
+                      "NESA withheld the printed statement for copyright. NESA’s own guidelines link the question to Deuteronomy 6:5 and the Shema, so credit answers that use that commandment as the statement.",
+                      "To “love the Lord” in Judaism is expressed through loyalty to the Covenant and observance of the mitzvot, not only feeling. Top answers make this link and support it with a significant person, ethics and a practice.",
+                      "Credit discussion of differences between Orthodox, Conservative and Reform Judaism in how the mitzvot are observed."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating love of God as an emotion only, with no link to observance.",
+                      "Describing Maimonides’ life without showing how his work helps Jews love God.",
+                      "Giving no judgement about extent."
+                    ],
+                    "keywords": [
+                      "love the Lord",
+                      "Covenant",
+                      "mitzvot",
+                      "Shema",
+                      "Moses Maimonides",
+                      "Mishneh Torah",
+                      "marriage",
+                      "pikuach nefesh"
+                    ],
+                    "markingCriteria": "17-20 marks: Provides a comprehensive judgement of the extent to which Judaism encourages adherents to ‘love the Lord’; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Provides a thorough judgement of the extent to which Judaism encourages adherents to ‘love the Lord’; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Provides a judgement of the extent to which Judaism encourages adherents to ‘love the Lord’; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Provides a description of how Judaism encourages adherents to ‘love the Lord’; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Judaism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-21-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Judaism encourages adherents to a very great extent to “love the Lord”, because love of God is commanded in the Shema, the central declaration of Jewish faith, and is expressed through loyalty to the Covenant and observance of the mitzvot. Deuteronomy 6:5 commands Jews to “love the Lord your God” with all their heart, soul and strength. Through the teaching of figures such as Moses Maimonides, ethical teaching and practices such as marriage, Judaism shapes a life in which love of God is shown in action, although Jewish movements differ in how that observance is understood.\n\nThe Shema is recited in the morning and evening prayers and is written on the parchment inside the mezuzah on the doorposts of Jewish homes and in tefillin. Its command to love God is immediately followed by instructions to teach these words to one’s children and to speak of them at home and on the way. Love of God is therefore not only a private feeling but a whole way of life passed on through family and community. Within the Covenant, God’s love for Israel is answered by Israel’s faithful obedience to the 613 mitzvot.\n\nMoses Maimonides deepened this understanding. His Mishneh Torah codified halakhah so that every Jew could know how to observe the commandments, making faithful obedience possible in everyday life. In it he teaches that contemplating God’s works in creation leads a person to love and awe of God. His Thirteen Principles of Faith, set out in his Commentary on the Mishnah, summarised core Jewish belief and are sung in the hymn Yigdal, so that each act of worship affirms faith in God. Maimonides therefore encouraged Jews to love God with the mind as well as the heart.\n\nEthical teaching expresses love of God through care for others and for life. The principle of pikuach nefesh, saving a life, overrides almost every other commandment, so a Jew may break Shabbat to save someone in danger. In bioethics this principle supports organ donation and medical treatment, because preserving life honours the Creator who gave it. Ethical action is understood as part of loving God, since the Torah links love of God with justice and kindness towards one’s neighbour.\n\nMarriage shows love of God in family life. Marriage fulfils the mitzvah to “be fruitful and multiply” (Genesis 1:28). The ceremony takes place under the chuppah, symbolising the new Jewish home, and the ketubah sets out the husband’s obligations. The seven blessings, the Sheva Brachot, praise God as Creator and pray for the joy of the couple, placing God at the centre of the union. The Jewish home that results becomes a place where Shabbat and festivals are kept, so marriage builds the setting in which love of God is lived and taught.\n\nThe extent of this encouragement varies. Orthodox Judaism regards the mitzvot as binding divine law, while Reform Judaism treats many ritual commandments as a matter of personal choice, placing greater weight on ethics. Many Jews today are secular in practice, expressing their identity through culture rather than observance. Yet across movements, the Shema remains central to prayer, and love of God is still presented as the heart of Jewish faith.\n\nOverall, Judaism encourages adherents to love the Lord to a very great extent. The Shema, the work of Maimonides, the ethics of pikuach nefesh and the practice of marriage all express a love of God shown through obedience, study and care for others. Differences between movements affect how this love is expressed, not whether Judaism calls for it.",
+                        "feedback": "Meets the 17–20 row: a comprehensive judgement supported by the Shema, Maimonides, pikuach nefesh and marriage, with differences between movements weighed, the commandment used throughout and accurate terms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-21-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Judaism encourages adherents to love the Lord to a large extent. The Shema says that Jews must love the Lord with all their heart, soul and strength, and it is said every day.\n\nJews show their love of God by keeping the mitzvot of the Covenant. Moses Maimonides wrote the Mishneh Torah, which explains Jewish law so that Jews can follow the mitzvot. He also wrote the Thirteen Principles of Faith, which are in the prayer book.\n\nIn ethics, pikuach nefesh means saving a life is very important, so Jews can break Shabbat to save someone.\n\nMarriage is also important. The couple stand under the chuppah and sign a ketubah, and blessings are said that praise God.\n\nHowever, Reform Jews do not follow all the mitzvot, and some Jews are not religious. Overall, Judaism encourages Jews to love the Lord to a large extent.",
+                        "feedback": "Meets the 9–12 row: a judgement with relevant information and some reference to the commandment. It needs more explanation of how each point shows love of God and a fuller weighing of the differences between movements.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-21-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Jews believe in one God. They go to the synagogue on Shabbat and read the Torah. They keep kosher food laws and celebrate Passover. Jews love God.",
+                        "feedback": "Meets the 5–8 row: a description of Jewish practice with some terms, but no judgement and nothing on loving the Lord.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "[Due to copyright restrictions, this material cannot be displayed.]\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-judaism-1-14",
@@ -1476,7 +2650,69 @@
               {
                 "id": "dp-sr1-12-judaism-1-16",
                 "description": "Analyse the significance of this practice for both the individual and the Jewish community",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2026-16c",
+                    "question": "Explain how this statement demonstrates the significance of ONE practice for the Jewish community.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The psalm praises people dwelling together in unity, so communal practices fit best: Synagogue services, marriage or death and mourning.",
+                      "The minyan is strong evidence because some prayers, including the Mourner’s Kaddish and the public Torah reading, need a quorum of ten.",
+                      "Credit accurate differences between movements, such as Orthodox minyanim counting men only and many Reform and Conservative congregations counting women."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the synagogue building rather than the service.",
+                      "Writing about private prayer at home, which does not fit the statement.",
+                      "Giving no reason why community matters in Jewish practice."
+                    ],
+                    "keywords": [
+                      "Synagogue services",
+                      "Jewish community",
+                      "minyan",
+                      "Shabbat",
+                      "Torah",
+                      "Kaddish"
+                    ],
+                    "markingCriteria": "8 marks: Provides a thorough explanation of how the statement demonstrates the significance of ONE practice for the Jewish community; Uses clear and relevant evidence to support the response; Integrates relevant and accurate terminology\n6-7 marks: Provides a sound explanation of how the statement demonstrates the significance of ONE practice for the Jewish community; Uses relevant evidence to support the response; Integrates relevant terminology\n4-5 marks: Provides an explanation of how the statement demonstrates the significance of ONE practice for the Jewish community; Uses relevant evidence in the response; Uses some terminology\n2-3 marks: Provides a description of ONE practice and/or the significance of the practice for the Jewish community; May use evidence and/or terminology\n1 mark: Makes general statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2026-16c-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The psalm praises the goodness of people dwelling together in unity, and Synagogue services show this unity in the life of the Jewish community. The synagogue is a house of prayer, study and assembly, and its services gather Jews to worship God together as a covenant people.\n\nMuch of the service depends on the community being present. Certain prayers, including the Mourner’s Kaddish and the Barchu, and the public reading of the Torah are recited only with a minyan, a quorum of ten adults. A Jew who comes to say Kaddish for a parent therefore relies on others to come too, which shows that worship is a shared obligation.\n\nOn Shabbat, the Torah is taken from the Ark and read aloud, and congregants are called up for an aliyah. Hearing the same portion each week links the community to the covenant and to Jews around the world reading it at the same time.\n\nPsalm 133:1 is itself sung as “Hinei ma tov” at many gatherings, expressing the joy of togetherness the statement describes.\n\nSynagogue services are significant because they sustain Jewish identity and support members through life events. By praying, studying and mourning together, the community lives out the unity the psalm calls good and pleasant.",
+                        "feedback": "Meets the 8-mark row: it explains how the statement is demonstrated in Synagogue services, with clear evidence (the minyan, Kaddish, the Torah reading, Hinei ma tov) and accurate terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-16c-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The statement says it is good for people to live together. In Synagogue services, Jews pray together on Shabbat and read from the Torah. Some prayers like the Kaddish need a minyan of ten people. This shows that the Jewish community is important and that Jews worship together.",
+                        "feedback": "Meets the 4–5 row: an explanation with relevant evidence and some terms. It needs more on why this shared worship is significant, for example in supporting mourners.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2026-16c-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Jews go to the synagogue on Saturday. The rabbi leads prayers and they read the Torah.",
+                        "feedback": "Meets the 2–3 row: a description of the practice with no link to the statement.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Behold how good and how pleasant it is for brothers also to dwell together!\nPsalm 133:1\nJudaica Press English translation.",
+                    "isPastHSC": true,
+                    "hscYear": 2026,
+                    "hscQuestionNumber": "16(c)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  }
+                ]
               }
             ]
           }
