@@ -1,8 +1,11 @@
 # Go live on Vercel, Supabase and Stripe
 
-**Status (19 Dec 2026):** the repo is ready. Nothing is deployed to Vercel yet, no Supabase
-project is connected and Stripe is not set up. The GitHub Pages test site carries on
-unchanged as the demo build (browser storage, demo logins, no AI).
+## Deployment status
+
+- The [Vercel production URL](https://hsc-writing-master.vercel.app/) serves the app and its curriculum manifest. GitHub reports a Vercel Git integration deployment. The optional CLI workflow skips when its separate credentials are absent.
+- The deployment review observed `FUNCTION_INVOCATION_FAILED` on the API routes. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixes a reproducible Node module-resolution error. Verify the production functions after that deploy before testing a live checkout.
+- The GitHub Actions history has no Supabase setup runs. The schema and Stripe test configuration need confirmation in their dashboards or through the checks below.
+- GitHub Pages remains the demo with browser storage and simulated subject purchases.
 
 This is the short, ordered version. The long guides are still the reference for every
 setting: [`VERCEL_SETUP.md`](VERCEL_SETUP.md), [`SUPABASE_SETUP.md`](SUPABASE_SETUP.md),
@@ -194,6 +197,8 @@ Actions → **Supabase setup** → **Run workflow**. Each run is safe to repeat.
 No access to Actions? The schema can also be pasted into Supabase → **SQL Editor** and run
 (`supabase/schema.sql`, all of it), with the other steps as in `SUPABASE_SETUP.md`.
 
+**Student subject choices:** apply the latest schema to create `student_subject_preferences` before testing a second-device sign-in. The picker saves only study preferences. Stripe test purchases still grant access through the webhook. For individual student registration, set up the allowed domains and test one permitted student account before inviting a class.
+
 **After a change to `public/courseData/`:** run the workflow again with only
 **seed_curriculum** ticked. The live app reads the library from the database once it is
 seeded, so content changes reach the live site only after a re-seed. The seed adds and
@@ -209,6 +214,7 @@ updates; it does not delete questions removed from the JSON.
 - **By hand:** sign in, open a question, write a short answer and mark it. Then sign in as a
   second, student account and check that it cannot see the first account's work.
 - **Locally:** `npm run check:deploy -- --url https://<your-app>.vercel.app`.
+- **Subject onboarding:** sign in as a student, select two subjects and continue to writing. Sign in again and add another under **My subjects**. With test-mode subject unlocks enabled on both the client and server, set the one-off price, then purchase one subject and confirm a later purchase leaves the first intact. Test cancellation and check that the choices sync on a second device. Use the same default one-off price across pilot subjects until per-subject price display is verified.
 - **Stripe:** on a student account, press an upgrade button, pay with `4242 4242 4242 4242`
   (any future date, any CVC) and check that the plan changes. Stripe → **Developers →
   Webhooks** → your endpoint should show the events delivered with a 200 answer.

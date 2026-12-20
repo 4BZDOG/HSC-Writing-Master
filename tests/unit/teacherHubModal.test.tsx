@@ -74,7 +74,7 @@ describe('TeacherHubModal', () => {
     await screen.findByText(/This is a demo class/);
     fireEvent.click(screen.getByRole('tab', { name: 'Moderation' }));
     const queue = screen.getByRole('region', { name: 'Check these next' });
-    fireEvent.click(within(queue).getAllByRole('button', { name: 'Moderate this mark' })[0]);
+    fireEvent.click((await within(queue).findAllByRole('button', { name: 'Moderate this mark' }))[0]);
     const input = within(queue).getByLabelText(/Your mark \(out of \d+\)/);
     fireEvent.change(input, { target: { value: '0' } });
     fireEvent.click(within(queue).getByRole('button', { name: 'Save mark' }));

@@ -5785,3 +5785,25 @@ grant select on public.pdf_export_usage to authenticated;
 -- End of schema.
 -- Next: run supabase/seed.mjs to import courseData/*.json as approved content.
 -- =============================================================================
+
+-- Classroom subject selection is independent of checkout and course access.
+create table if not exists public.student_subject_preferences (
+  user_id uuid primary key references public.profiles(id) on delete cascade,
+  course_ids text[] not null default '{}',
+  primary_course_id text,
+  constraint primary_subject_selected
+    check (primary_course_id is null or primary_course_id = any(course_ids))
+);
+
+alter table public.student_subject_preferences enable row level security;
+
+drop policy if exists "Students manage their subject preferences"
+  on public.student_subject_preferences;
+create policy "Students manage their subject preferences"
+  on public.student_subject_preferences
+  for all to authenticated
+  using (user_id = (select auth.uid()))
+  with check (user_id = (select auth.uid()));
+
+revoke all on table public.student_subject_preferences from public, anon, authenticated;
+grant select, insert, update on table public.student_subject_preferences to authenticated;

@@ -1,5 +1,10 @@
 import { discardAttempts } from './attemptQueue';
 import { discardJournal } from './attemptJournal';
+import {
+  discardLocalStudentSubjects,
+  loadStudentSubjects,
+  type StudentSubjects,
+} from './studentSubjects';
 import { discardClassRecords } from './classRecordStore';
 import type { User } from '../types';
 import { authService } from './authService';
@@ -53,6 +58,7 @@ export interface DataExport {
   };
   agreement: User['agreement'];
   preferences: User['preferences'];
+  subjects?: StudentSubjects;
   progress: User['stats'];
   /** Empty in mock/guest mode, where nothing is stored server-side. */
   responses: ExportedResponse[];
@@ -67,6 +73,7 @@ export interface DataExport {
  * actually about them.
  */
 export const buildDataExport = async (user: User): Promise<DataExport> => {
+  const subjects = user.role === 'user' ? await loadStudentSubjects(user) : null;
   const responses: ExportedResponse[] = [];
   let responsesAvailable = false;
 
@@ -132,6 +139,7 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
     },
     agreement: user.agreement,
     preferences: user.preferences,
+    ...(subjects ? { subjects } : {}),
     progress: user.stats,
     responses,
   };
@@ -244,6 +252,7 @@ export const deleteMyAccount = async (user: User): Promise<DeletionResult> => {
         () => false
       )
     : true;
+  discardLocalStudentSubjects(user);
   await deleteUserProfile(user.username);
   authService.logout();
   if (!cleared)
