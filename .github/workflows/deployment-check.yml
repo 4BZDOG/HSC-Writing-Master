@@ -4,15 +4,14 @@ name: Check live deployment
 # do its assets resolve, is the course library served, and is the AI proxy
 # closed to anonymous callers. Reads the deployment itself, not settings.
 #
-# Runs by itself after each successful Vercel PRODUCTION deployment (Vercel's
-# Git integration reports deployments to GitHub), and by hand from the Actions
-# tab with any URL. Preview deployments are skipped: Vercel protects them with
-# a sign-in by default, so a probe would only ever see that.
+# Runs after a successful Vercel commit status for main or a successful
+# Production deployment event. It can also be run by hand for any URL.
 #
 # Advisory: a red run means the live site has a problem worth looking at, not
 # that anything was rolled back.
 
 on:
+  status:
   deployment_status:
   workflow_dispatch:
     inputs:
@@ -29,19 +28,40 @@ jobs:
     name: Probe the live site
     if: >-
       github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'status' &&
+       github.event.context == 'Vercel' &&
+       github.event.state == 'success') ||
       (github.event.deployment_status.state == 'success' &&
        github.event.deployment.environment == 'Production')
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
+      - name: Match the Vercel status to main
+        if: github.event_name == 'status'
+        id: production
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYED_SHA: ${{ github.event.sha }}
+        run: |
+          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          if [ "$DEPLOYED_SHA" = "$main_sha" ]; then
+            echo "verify=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "This status does not belong to the current main commit."
+          fi
+
       - uses: actions/checkout@v4
+        if: github.event_name != 'status' || steps.production.outputs.verify == 'true'
 
       - uses: actions/setup-node@v4
+        if: github.event_name != 'status' || steps.production.outputs.verify == 'true'
         with:
           node-version: '20'
 
       - name: Probe
+        if: github.event_name != 'status' || steps.production.outputs.verify == 'true'
         env:
-          PROBE_URL: ${{ inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
+          PROBE_URL: ${{ inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url || vars.VERCEL_PRODUCTION_URL || 'https://hsc-writing-master.vercel.app' }}
         run: |
           case "$PROBE_URL" in
             https://*) ;;
