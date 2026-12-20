@@ -9,11 +9,11 @@
  * direct `runGeminiProxy` callers/tests keep working unchanged.
  */
 
-import { runGeminiProxy, type ProxyResult } from './generate';
-import { runAnthropicProxy } from './anthropic';
-import { runOpenRouterProxy } from './openrouter';
-import { runGroqProxy } from './groq';
-import { runKimiProxy } from './kimi';
+import { runGeminiProxy, type ProxyResult } from './generate.js';
+import { runAnthropicProxy } from './anthropic.js';
+import { runOpenRouterProxy } from './openrouter.js';
+import { runGroqProxy } from './groq.js';
+import { runKimiProxy } from './kimi.js';
 
 export interface ProviderKeys {
   gemini?: string;

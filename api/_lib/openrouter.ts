@@ -13,12 +13,12 @@
  * the app changes. The translation is split into pure functions for testing.
  */
 
-import type { ProxyResult } from './generate';
+import type { ProxyResult } from './generate.js';
 import {
   PROVIDER_TIMEOUT_MESSAGE,
   PROVIDER_TIMEOUT_MS,
   isProviderTimeout,
-} from './providerTimeout';
+} from './providerTimeout.js';
 
 const OPENROUTER_ENDPOINT = 'https://openrouter.ai/api/v1/chat/completions';
 const DEFAULT_MAX_TOKENS = 8192;

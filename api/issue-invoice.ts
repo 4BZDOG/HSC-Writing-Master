@@ -26,9 +26,9 @@
  * blindly.
  */
 import type Stripe from 'stripe';
-import { getStripe, getSupabaseAdmin, isStripeConfigured } from './_lib/stripe';
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
+import { getStripe, getSupabaseAdmin, isStripeConfigured } from './_lib/stripe.js';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
 import {
   INVOICE_DISABLED_ERROR,
   LICENCE_REQUEST_COLUMNS,
@@ -39,7 +39,7 @@ import {
   validateDecisionRequest,
   type InvoiceAddress,
   type LicenceRequestRow,
-} from './_lib/schoolLicence';
+} from './_lib/schoolLicence.js';
 
 /** The custom field that puts the purchase order number on the invoice. */
 const PO_FIELD_NAME = 'Purchase order';

@@ -25,7 +25,7 @@
  * drive the server and the client, as planPolicy.ts does.
  */
 import { createClient } from '@supabase/supabase-js';
-import { PLAN_ORDER, type Plan } from './planPolicy';
+import { PLAN_ORDER, type Plan } from './planPolicy.js';
 
 /** Upper bound on one Supabase request made from the marking path. */
 const SUPABASE_TIMEOUT_MS = 5000;

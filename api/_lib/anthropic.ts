@@ -12,12 +12,12 @@
  * a network call or an API key.
  */
 
-import type { ProxyResult } from './generate';
+import type { ProxyResult } from './generate.js';
 import {
   PROVIDER_TIMEOUT_MESSAGE,
   PROVIDER_TIMEOUT_MS,
   isProviderTimeout,
-} from './providerTimeout';
+} from './providerTimeout.js';
 
 const ANTHROPIC_ENDPOINT = 'https://api.anthropic.com/v1/messages';
 const ANTHROPIC_VERSION = '2023-06-01';

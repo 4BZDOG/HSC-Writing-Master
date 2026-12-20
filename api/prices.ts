@@ -15,8 +15,8 @@
  * is set, and it is a one-time price, so it has no interval.
  */
 import type Stripe from 'stripe';
-import { getStripe } from './_lib/stripe';
-import { corsHeadersFor } from './_lib/cors';
+import { getStripe } from './_lib/stripe.js';
+import { corsHeadersFor } from './_lib/cors.js';
 
 export interface PublicPrice {
   /** Whole dollars, or dollars and cents, e.g. 59 or 7.99. */
