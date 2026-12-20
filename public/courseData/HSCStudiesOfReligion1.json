@@ -1149,7 +1149,67 @@
               {
                 "id": "dp-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-14",
                 "description": "Describe the impact of Christian ecumenical movements in Australia",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-sr1-hsc-2024-11",
+                    "question": "With reference to ONE of the following ecumenical organisations, describe the impact of a Christian ecumenical movement in Australia.\n• National Council of Churches\n• NSW Ecumenical Council",
+                    "totalMarks": 5,
+                    "verb": "DESCRIBE",
+                    "linkedOutcomes": [
+                      "H3",
+                      "H2",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Describe asks for the features of the organisation’s work and what that work has changed. The top row names concrete actions, such as joint campaigns or shared worship, and says what they achieve.",
+                      "Either the National Council of Churches in Australia or the NSW Ecumenical Council is accepted. A response that moves between both without settling on one is not penalised, but the description must stay on Christian ecumenism.",
+                      "Interfaith dialogue between different religions is not ecumenism. Responses about Christian and Muslim cooperation, for example, sit in the 2-mark row at best."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing ecumenism (between Christian denominations) with interfaith dialogue.",
+                      "Defining ecumenism without describing any impact.",
+                      "Naming the organisation but giving no example of its work."
+                    ],
+                    "keywords": [
+                      "National Council of Churches",
+                      "ecumenical",
+                      "homelessness",
+                      "World Day of Prayer",
+                      "Week of Prayer for Christian unity"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed and accurate description of the impact of ONE Christian ecumenical movement in Australia\n4 marks: Provides an accurate description of the impact of ONE Christian ecumenical movement in Australia\n3 marks: Provides a description of the impact of ONE Christian ecumenical movement in Australia\n2 marks: Makes general statements about the ecumenical movement in Australia\n1 mark: Makes statement(s) about aspects of religion in Australia",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-11-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "The National Council of Churches Australia (NCCA) seeks to promote greater understanding and cooperation between Christian denominations. The National Council of Churches works for justice for those in need such as facing homelessness in Australia. The NCCA is supporting the ‘Everybody’s home’ campaign petitioning for an end to homelessness in Australia. The NCCA also promotes ecumenical prayer opportunities such as the World Day of Prayer and the Week of Prayer for Christian unity. These actions reinforce the ongoing impact of the ecumenical movement in Australia.",
+                        "feedback": "Meets the 5-mark row: a detailed, accurate description of the NCCA’s impact, with specific actions such as the ‘Everybody’s home’ campaign and the Week of Prayer for Christian unity.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-11-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The National Council of Churches brings different Christian churches together so they can work and pray as one. It runs ecumenical events such as the Week of Prayer for Christian unity and speaks out on social justice issues. This helps the churches cooperate rather than compete.",
+                        "feedback": "Meets the 3-mark row: a description of the impact, but in general terms. Naming a specific campaign and saying what it has changed would lift it.",
+                        "band": 1
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-11-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Many Christians in Australia belong to different churches.",
+                        "feedback": "Meets the 1-mark row: a statement about religion in Australia with no ecumenical movement described.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "11",
+                    "hscSection": "Section I — Religion and Belief Systems in Australia post-1945"
+                  }
+                ]
               },
               {
                 "id": "dp-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-15",
@@ -1450,6 +1510,73 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "12(c)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-17",
+                    "question": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than the Buddha.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the person’s or school’s contribution and show how each one changed the tradition. A biography with impact only in the conclusion sits in the 5–8 row.",
+                      "The statement has three ideas: agents of change, enriching the faith, and new forms of religious expression. Top responses use all three throughout, not only in the introduction.",
+                      "NESA’s answers could include gives a figure of about 80 000 stupas; the traditional figure is 84 000 and neither is verifiable. Credit the claim, but students need not give a number.",
+                      "Credit balanced judgements that note the limits of the sources or of Asoka’s impact."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling Asoka’s life without analysing its effect on Buddhism.",
+                      "Using the statement only in the introduction and conclusion.",
+                      "Claiming that Asoka made Buddhism the state religion without qualification."
+                    ],
+                    "keywords": [
+                      "Asoka",
+                      "Kalinga",
+                      "Edicts of Asoka",
+                      "Sangha",
+                      "Third Buddhist Council",
+                      "Mahinda",
+                      "Theravada",
+                      "stupas",
+                      "agents of change",
+                      "dhamma"
+                    ],
+                    "markingCriteria": "17-20 marks: Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Buddhism; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Presents an accurate analysis of the impact of ONE significant person/school of thought on Buddhism; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Presents some analysis of the impact of ONE significant person/school of thought on Buddhism; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Makes general statements about ONE significant person/school of thought on Buddhism; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Buddhism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-17-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Asoka, the Mauryan emperor who ruled most of the Indian subcontinent in the third century BCE, was one of the most significant agents of change in Buddhism. His conversion and patronage turned a monastic movement in north India into a religion that spread across Asia, enriching the faith with royal support and inspiring new forms of religious expression.\n\nThe turning point was the Kalinga War. The slaughter and suffering it caused filled Asoka with remorse, recorded in his own inscriptions, and he turned to Buddhism. This conversion changed the status of the faith: Buddhism now had an emperor as its patron and practitioner. Asoka’s renunciation of conquest by force in favour of “conquest by dhamma” showed that Buddhist ethics could guide government, an idea that has shaped Buddhist kingship ever since.\n\nAsoka’s most lasting means of change was the Edicts of Asoka, carved on rocks and pillars throughout his empire. They promoted non-violence, compassion, respect for parents and teachers, and tolerance of other religious groups. By placing them on trade routes and in public places, Asoka brought Buddhist ethics into everyday life for ordinary people and foreign visitors alike. The edicts enriched the faith by making its moral teachings a shared public standard rather than the concern of monks alone. They also changed practice in the court, where Asoka restricted the killing of animals.\n\nAsoka also strengthened the Sangha. He gave land, resources and protection to monks and nuns, supporting the growth of monasteries and making the Sangha more organised and stable. Theravada tradition records that he supported the Third Buddhist Council at Pataliputra, which addressed divisions in the community and helped preserve the teachings that became the Pali Tipitaka. This enriched the faith by securing its doctrine for later generations.\n\nPerhaps Asoka’s greatest impact was the spread of Buddhism beyond India. He sent emissaries and missionaries in many directions. Most significantly, his son Mahinda took the Dharma to Sri Lanka, where it was accepted by the king and established a Sangha. Sri Lanka became the centre of Theravada Buddhism, from which it later spread to Southeast Asia. This was a new form of religious expression: a Buddhism rooted in local cultures and supported by kings who looked to Asoka as their model.\n\nAsoka also encouraged the building of stupas and monuments at sites linked to the Buddha’s life, such as the Great Stupa at Sanchi, which he began. These became centres of pilgrimage and devotion, giving lay Buddhists a tangible way to express their faith and connect with the Three Jewels. Pilgrimage to such sites remains an important practice today.\n\nThere are limits to Asoka’s impact that a balanced analysis must recognise. Much of what is known about him comes from his own edicts and later Buddhist chronicles, which may idealise him, and his edicts stress a general dhamma of ethical conduct rather than detailed Buddhist doctrine. Buddhism also declined in India itself in later centuries. Nevertheless, the spread of the faith to Sri Lanka and beyond depended heavily on his support.\n\nAsoka was therefore an agent of change who transformed Buddhism from a regional movement into a world religion. His edicts brought its ethics into public life, his patronage strengthened the Sangha and preserved its teachings, and his missions and stupas inspired new forms of religious expression that continue to shape Buddhism today.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis of how Asoka’s conversion, edicts, support for the Sangha, missions and stupas changed Buddhism, with the statement integrated and a balanced judgement on the sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-17-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Asoka was an Indian emperor who became a Buddhist after the Kalinga War, because he was sorry for the deaths he caused. He was an agent of change because he spread Buddhism. He wrote the Edicts of Asoka on pillars, which taught people about non-violence and compassion. This enriched the faith. He also supported the Sangha by giving land to monks. He sent his son Mahinda to Sri Lanka, where Theravada Buddhism began, which was a new form of religious expression. Asoka built many stupas, which are still visited today. Asoka had a big impact on Buddhism.",
+                        "feedback": "Meets the 9–12 row: some analysis of Asoka’s impact, with relevant information and the statement referred to. Explaining how each change affected Buddhism, rather than listing them, would lift it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-17-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Asoka was a king in India who became a Buddhist. He was kind and built stupas. Buddhism is a big religion today.",
+                        "feedback": "Meets the 1–4 row: general statements about Buddhism with no analysis of impact.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "17",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -1644,6 +1771,114 @@
                     "hscQuestionNumber": "17",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-12ai",
+                    "question": "Outline ONE ethical teaching in Buddhism.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Outline needs the teaching named and one or two of its main features. NESA’s sample names the Five Precepts and says what they are for.",
+                      "Choose a teaching that can be applied in part (a)(ii); a teaching with no clear link to bioethics, environmental or sexual ethics makes the next part harder."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a teaching with no feature at all.",
+                      "Listing several teachings instead of ONE."
+                    ],
+                    "keywords": [
+                      "Five Precepts",
+                      "ethical teaching",
+                      "compassion",
+                      "ethical guidelines"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE ethical teaching in Buddhism\n1 mark: Provides some relevant information about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-12ai-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 2,
+                        "answer": "The Five Precepts are an ethical teaching in Buddhism. These are the five fundamental ethical guidelines that help Buddhists behave in a moral and ethical way, leading to a life lived with compassion.",
+                        "feedback": "Meets the 2-mark row: it names the Five Precepts and outlines their purpose, a moral life lived with compassion.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-12ai-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Buddhists follow the Five Precepts.",
+                        "feedback": "Meets the 1-mark row: relevant information, but the teaching is only named, not outlined.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "12(a)(i)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-12aii",
+                    "question": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Buddhism:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top row needs the teaching from (a)(i) applied to one ethical area, with the reason it leads to that position. NESA’s sample links the first precept to voluntary assisted dying and to rebirth in samsara.",
+                      "NESA’s sample is missing a closing quotation mark after the source title and says “Buddhist would perceive”; neither is held against students.",
+                      "Credit responses that note the role of intention (cetana) or differing Buddhist views, but these are not needed for full marks."
+                    ],
+                    "commonStudentErrors": [
+                      "Explaining the precept without applying it to an ethical area.",
+                      "Writing about all three ethical areas.",
+                      "Using a different teaching from the one outlined in (a)(i)."
+                    ],
+                    "keywords": [
+                      "Five Precepts",
+                      "first precept",
+                      "voluntary assisted dying",
+                      "Samsara",
+                      "bioethics",
+                      "Nirvana"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Buddhism in the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Buddhism in the chosen ethical area; Integrates relevant terminology\n3 marks: Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Buddhism in the chosen ethical area; Uses some terminology\n2 marks: Makes general statements about ethical teachings in Buddhism\n1 mark: Makes statements about Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-12aii-1",
+                        "source": "HSC_EXEMPLAR",
+                        "mark": 5,
+                        "answer": "Buddhists apply the Five Precepts, specifically the first precept, to refrain from taking a life, to the bioethical issue of voluntary assisted dying. Theravada Buddhists recognise death as ‘part of the human condition’ (Pinit Ratanakul, ‘To Save or Let Go: Thai Buddhist Perspectives on Euthanasia, p. 172). Therefore, they do not partake in voluntary assisted dying to enable the cycle of Samsara. Buddhist would perceive this action as applying the first of the Five Precepts to bioethics, placing adherents further along the path to Nirvana and rendering Buddhism as a lived religion tradition.",
+                        "feedback": "Meets the 5-mark row: NESA’s sample explains how the first of the Five Precepts leads Theravada Buddhists to refuse voluntary assisted dying, with accurate terms such as Samsara and Nirvana.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-12aii-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Buddhists apply the first precept, not taking life, to bioethics. Because of this, many Buddhists oppose voluntary assisted dying. They believe death should come naturally so that karma can work itself out in the cycle of rebirth.",
+                        "feedback": "Meets the 3-mark row: some explanation of how the first precept shapes a bioethical view, with some terminology. Explaining why ending life early matters for samsara and karma would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-12aii-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Buddhists have views about euthanasia.",
+                        "feedback": "Meets the 1-mark row: a statement about Buddhism with no teaching applied.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "(a) (i) Outline ONE ethical teaching in Buddhism.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "12(a)(ii)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -1710,6 +1945,69 @@
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "12(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-12b",
+                    "question": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Buddhism:\n• Pilgrimage\n• Temple Puja\n• Wesak.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement must be integrated throughout, not quoted once. Top responses use its ideas (“sacred threads”, “weave together”, “connect them to the divine”) to frame how each belief is expressed.",
+                      "The practice must be from the syllabus list (Pilgrimage, Temple Puja or Wesak). Each feature of the practice should be tied to a named belief, as in NESA’s answers could include.",
+                      "Buddhism has no creator god, so strong responses explain what “the divine” means for Buddhists, such as the Three Jewels or enlightenment."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the steps of Puja without naming the beliefs they express.",
+                      "Treating the Buddha as a god without comment.",
+                      "Using the statement only in the first sentence."
+                    ],
+                    "keywords": [
+                      "Temple Puja",
+                      "sacred threads",
+                      "Three Jewels",
+                      "Threefold Refuge",
+                      "Noble Eightfold Path",
+                      "dana",
+                      "karma",
+                      "Nirvana"
+                    ],
+                    "markingCriteria": "8 marks: Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Buddhism; Integrates the statement effectively throughout the response; Uses clear and relevant evidence to support response; Integrates relevant and accurate terminology\n6-7 marks: Provides an accurate explanation of how ONE significant practice expresses the beliefs of Buddhism; Integrates the statement throughout the response; Uses relevant evidence to support response; Integrates relevant terminology\n4-5 marks: Provides some explanation of how ONE significant practice expresses the beliefs of Buddhism; Refers to the statement in the response; Uses evidence in response; Uses some terminology\n2-3 marks: Outlines how ONE significant practice expresses the beliefs of Buddhism; May refer to the statement; May use evidence AND/OR terminology in response\n1 mark: Makes general statements about practices in Buddhism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-12b-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Temple Puja is one of the sacred threads that weaves Buddhist beliefs into the life of the adherent and connects them to the Three Jewels. Puja begins with chanting the Threefold Refuge, “I go to the Buddha for refuge”, followed by refuge in the Dharma and the Sangha. In doing so, Buddhists affirm their central belief in the Three Jewels as the source of liberation, and because they chant together the practice binds the individual to the wider Buddhist community.\n\nOfferings of flowers, light and incense express the teachings directly. Flowers that wilt remind adherents of anicca, impermanence, while light symbolises the wisdom of the Buddha that dispels ignorance. Bowing before the Buddha image is not worship of a god but an act of reverence that connects the adherent to the Buddha as a model of enlightenment, which is how Buddhists understand the “divine”.\n\nPuja also expresses the Noble Eightfold Path in action. Meditation during puja develops Right Mindfulness and Right Concentration, and chanting is a form of Right Speech. Food given to monks and later shared with the poor expresses dana, generosity, which weakens attachment.\n\nFinally, Puja generates positive karma, improving a person’s rebirth within samsara and moving them closer to Nirvana. In this way the practice weaves the beliefs of Buddhism together and makes them part of daily life.",
+                        "feedback": "Meets the 8-mark row: it explains how the Threefold Refuge, offerings, meditation and dana express the Three Jewels, impermanence and the Noble Eightfold Path, and weaves the statement through each paragraph.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-12b-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Temple Puja expresses Buddhist beliefs. Buddhists chant the Threefold Refuge, which shows their belief in the Three Jewels. They make offerings of flowers, which shows impermanence. Puja is a sacred thread because it connects Buddhists to the Buddha and builds good karma.",
+                        "feedback": "Meets the 4–5 row: some explanation of how Puja expresses beliefs, with a reference to the statement and some terms. Explaining each link more fully and integrating the statement throughout would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-12b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Buddhists go to the temple to pray to the Buddha and give gifts.",
+                        "feedback": "Meets the 2–3 row: an outline of the practice with no belief explained.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "12(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
@@ -2009,6 +2307,71 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "13(c)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-18",
+                    "question": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than Jesus.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the person’s or school’s contribution and show how each one changed the tradition. A biography with impact only in the conclusion sits in the 5–8 row.",
+                      "The statement has three ideas: agents of change, enriching the faith, and new forms of religious expression. Top responses use all three throughout, not only in the introduction.",
+                      "Credit accurate use of the epistles and of later influence (Augustine, Luther, Pentecostalism) as evidence of lasting impact.",
+                      "Paul may be discussed as a person or as the source of a school of thought, but the focus must stay on his impact."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling Paul’s life without analysing his impact.",
+                      "Treating every letter attributed to Paul as undisputed without comment.",
+                      "Using the statement only at the start."
+                    ],
+                    "keywords": [
+                      "Paul of Tarsus",
+                      "epistles",
+                      "Gentiles",
+                      "justification by faith",
+                      "Council of Jerusalem",
+                      "agents of change",
+                      "Reformation",
+                      "New Testament"
+                    ],
+                    "markingCriteria": "17-20 marks: Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Christianity; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Presents an accurate analysis of the impact of ONE significant person/school of thought on Christianity; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Presents some analysis of the impact of ONE significant person/school of thought on Christianity; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Makes general statements about ONE significant person/school of thought on Christianity; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Christianity; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-18-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Paul of Tarsus was one of the most significant agents of change in the history of Christianity. A Pharisee who had persecuted the first followers of Jesus, he became, after his conversion on the road to Damascus, the faith’s most influential missionary and theologian. Through his journeys, his letters and his insistence that Gentiles belonged in the Church, Paul enriched the faith and inspired new forms of religious expression that still shape Christianity.\n\nPaul’s missionary journeys changed the reach of Christianity. Travelling across the eastern Mediterranean, he preached in synagogues and marketplaces and founded communities in cities such as Corinth, Ephesus, Philippi and Thessalonica. These were among the first churches made up largely of Gentiles. Paul’s work moved Christianity beyond its origins as a movement within Judaism and set it on the path to becoming a world religion.\n\nPaul’s role in the question of the Gentiles was decisive. Early followers of Jesus debated whether non-Jewish converts had to be circumcised and keep the Jewish law. At the Council of Jerusalem, around 50 CE, Paul argued that Gentiles could become Christians without these requirements, and the Council agreed. This decision changed the identity of the Church: membership now depended on faith in Christ rather than on observance of the law, a new form of religious expression open to all peoples.\n\nPaul’s epistles enriched the faith by giving it a theology. His letters, such as Romans, Galatians and 1 Corinthians, make up a large part of the New Testament. In them Paul explains the meaning of Jesus’ death and resurrection, the nature of God’s grace and the Church as the Body of Christ. His teaching that a person is put right with God through faith rather than works of the law, justification by faith, became one of the central ideas of Christian thought. Christians read his letters in worship to this day.\n\nThe impact of Paul’s theology continued long after his death. In the sixteenth century Martin Luther drew on Paul’s letter to the Romans in rejecting the sale of indulgences and the idea that salvation could be earned. Justification by faith became the foundation of Protestant belief, and the Reformation that followed produced new churches and new forms of worship centred on the Bible and preaching. In this sense Paul remained an agent of change fifteen centuries later.\n\nPaul also shaped Christian ethics. His hymn to love in 1 Corinthians 13, “love is patient, love is kind”, enriched the faith with a vision of community based on love and unity. His teaching on spiritual gifts has influenced modern movements such as Pentecostalism, which stresses gifts such as prophecy and speaking in tongues.\n\nPaul’s legacy is also debated. Some of his teachings, such as instructions about women in worship, are contested today, and scholars question whether every letter attributed to him was his own work. These debates themselves show how central Paul remains to Christian thought.\n\nPaul of Tarsus therefore transformed Christianity. His journeys spread the faith, his stance at the Council of Jerusalem opened it to the Gentiles, and his epistles gave it a theology that enriched the faith and inspired new expressions, from the early Gentile churches to the Reformation and beyond.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis of how Paul’s missions, his stance on the Gentiles and his epistles changed Christianity, with the statement integrated and lasting influence through the Reformation.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-18-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Paul of Tarsus was an agent of change in Christianity. He converted on the road to Damascus and then travelled to spread the faith to the Gentiles. He started many churches. At the Council of Jerusalem he argued that Gentiles did not need to follow Jewish law, which opened Christianity to everyone. Paul wrote epistles that are in the New Testament and teach about grace and justification by faith. These enriched the faith. Later, Martin Luther used Paul’s ideas in the Reformation, which was a new form of religious expression.",
+                        "feedback": "Meets the 9–12 row: some analysis of Paul’s impact, with relevant information and the statement referred to. Explaining how each change altered Christianity, with specific evidence, would lift it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-18-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Paul was a follower of Jesus who travelled a lot and wrote letters. He is important to Christians.",
+                        "feedback": "Meets the 1–4 row: general statements about Christianity with no analysis of impact.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "18",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -2202,6 +2565,114 @@
                     "hscQuestionNumber": "18",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-13ai",
+                    "question": "Outline ONE ethical teaching in Christianity.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Outline asks for the teaching and its main feature. Accept the Ten Commandments, the Beatitudes, the commandment to love one’s neighbour or the sanctity of life.",
+                      "A teaching specific to one denomination, such as Catholic natural law, is accepted if it is named accurately."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a belief, such as the Trinity, that is not an ethical teaching.",
+                      "Giving the teaching with no feature or reason."
+                    ],
+                    "keywords": [
+                      "sanctity of life",
+                      "ethical teaching",
+                      "image of God",
+                      "Genesis"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE ethical teaching in Christianity\n1 mark: Provides some relevant information about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-13ai-1",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The sanctity of life is an ethical teaching in Christianity. It holds that human life is sacred because each person is made in the image of God (Genesis 1:27), so life must be respected and protected.",
+                        "feedback": "Meets the 2-mark row: it names the sanctity of life and gives its basis, that humans are made in the image of God.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-13ai-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Christians believe life is sacred.",
+                        "feedback": "Meets the 1-mark row: relevant, but no teaching is outlined or explained.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "13(a)(i)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-13aii",
+                    "question": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Christianity:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top row links the teaching to a specific bioethical issue and explains why it leads to the position taken. A response that only states “Christians are against euthanasia” sits in the 2-mark row.",
+                      "Credit responses that show the teaching in action, such as church support for palliative care, or that note other denominations reach different conclusions, if this is accurate.",
+                      "The teaching must be the one outlined in (a)(i)."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating a position with no link to the teaching.",
+                      "Treating all Christian denominations as holding identical views without saying so.",
+                      "Describing euthanasia law instead of Christian teaching."
+                    ],
+                    "keywords": [
+                      "sanctity of life",
+                      "bioethics",
+                      "euthanasia",
+                      "Catholic Church",
+                      "palliative care",
+                      "image of God"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Christianity in the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Christianity in the chosen ethical area; Integrates relevant terminology\n3 marks: Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Christianity in the chosen ethical area; Uses some terminology\n2 marks: Makes general statements about ethical teachings in Christianity\n1 mark: Makes statements about Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-13aii-1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Christians apply the sanctity of life to bioethics, most clearly in the debate on euthanasia. Because each person is made in the image of God, life is seen as a gift that humans hold in trust rather than own. The commandment “You shall not kill” (Exodus 20:13) is read as forbidding the deliberate ending of an innocent life, even with consent. The Catholic Church therefore teaches that euthanasia is morally unacceptable, and Catholic bishops in NSW opposed the state’s Voluntary Assisted Dying Act in 2022. The teaching does not demand every possible treatment: Christians may refuse burdensome treatment and instead support palliative care, which relieves suffering while respecting the natural end of life.",
+                        "feedback": "Meets the 5-mark row: it explains how the sanctity of life, grounded in the image of God and the commandment against killing, leads to Catholic opposition to euthanasia and support for palliative care.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-13aii-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Christians believe in the sanctity of life, so they are against euthanasia. They believe only God should decide when someone dies. Many Christians support palliative care instead.",
+                        "feedback": "Meets the 3-mark row: some explanation linking the teaching to euthanasia. Explaining why the sanctity of life rules out euthanasia, with a scriptural or church source, would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-13aii-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Christians care about life and death.",
+                        "feedback": "Meets the 1-mark row: a statement about Christianity with no teaching applied.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "(a) (i) Outline ONE ethical teaching in Christianity.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "13(a)(ii)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -2268,6 +2739,68 @@
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "13(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-13b",
+                    "question": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Christianity:\n• Baptism\n• Marriage ceremony\n• Saturday/Sunday worship.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement must be integrated throughout, not quoted once. Top responses use its ideas (“sacred threads”, “weave together”, “connect them to the divine”) to frame how each belief is expressed.",
+                      "Top responses tie each element (water, words, symbols, community) to a named belief: Trinity, salvation, resurrection, the Church.",
+                      "Credit accurate differences between denominations, such as infant and believer’s Baptism, but this is not required."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the ceremony without linking it to beliefs.",
+                      "Confusing Baptism with Confirmation.",
+                      "Using the statement only in the introduction."
+                    ],
+                    "keywords": [
+                      "Baptism",
+                      "sacred threads",
+                      "Trinity",
+                      "original sin",
+                      "resurrection",
+                      "grace",
+                      "Body of Christ"
+                    ],
+                    "markingCriteria": "8 marks: Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Christianity; Integrates the statement effectively throughout the response; Uses clear and relevant evidence to support response; Integrates relevant and accurate terminology\n6-7 marks: Provides an accurate explanation of how ONE significant practice expresses the beliefs of Christianity; Integrates the statement throughout the response; Uses relevant evidence to support response; Integrates relevant terminology\n4-5 marks: Provides some explanation of how ONE significant practice expresses the beliefs of Christianity; Refers to the statement in the response; Uses evidence in response; Uses some terminology\n2-3 marks: Outlines how ONE significant practice expresses the beliefs of Christianity; May refer to the statement; May use evidence AND/OR terminology\n1 mark: Makes general statements about practices in Christianity",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-13b-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Baptism is one of the sacred threads of Christianity because it weaves together the central beliefs of the faith in a single rite of initiation and connects the believer to God. Christians baptise “in the name of the Father”, the Son and the Holy Spirit (Matthew 28:19), so the words of the rite express belief in the Trinity, one God in three persons, from the moment a person enters the Church.\n\nThe water expresses belief in salvation. For Catholic and Orthodox Christians, Baptism washes away original sin, the brokenness inherited from Adam, and gives sanctifying grace. Paul describes being buried with Christ in Baptism so that the believer may rise to new life (Romans 6:4). Immersion or pouring water therefore expresses belief in the death and resurrection of Jesus and the hope of eternal life.\n\nBaptism also expresses belief in the Church as the Body of Christ. The newly baptised are welcomed into the community, and in infant Baptism parents and godparents promise to raise the child in faith. Symbols such as the lit candle, which shows Christ as the light of the world, and the white garment, which shows new life, reinforce these beliefs.\n\nDenominations differ in practice. Baptists baptise only believers who can profess faith, which expresses their emphasis on personal commitment. In each case, Baptism connects the believer to the divine and binds them to the community of faith.",
+                        "feedback": "Meets the 8-mark row: it explains how the words, water, symbols and community of Baptism express the Trinity, salvation, the resurrection and the Church, with scriptural evidence and the statement integrated.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-13b-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Baptism is a sacred thread that connects Christians to God. It uses water, which shows that sins are washed away. The priest baptises in the name of the Father, Son and Holy Spirit, which shows belief in the Trinity. The person becomes part of the Church.",
+                        "feedback": "Meets the 4–5 row: some explanation of how Baptism expresses beliefs, with a reference to the statement. Using evidence such as scripture and explaining each belief more fully would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-13b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Christians baptise babies with water in church.",
+                        "feedback": "Meets the 2–3 row: an outline of the practice with no belief explained.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "13(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
@@ -2567,6 +3100,71 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "14(c)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-19",
+                    "question": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than the Vedas.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the person’s or school’s contribution and show how each one changed the tradition. A biography with impact only in the conclusion sits in the 5–8 row.",
+                      "The statement has three ideas: agents of change, enriching the faith, and new forms of religious expression. Top responses use all three throughout, not only in the introduction.",
+                      "Credit balanced responses that note criticism of Gandhi’s position on caste, for example by B. R. Ambedkar.",
+                      "The focus must be Gandhi’s impact on Hinduism, not only on Indian independence."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a history of Indian independence with little reference to Hinduism.",
+                      "Describing satyagraha without explaining its basis in ahimsa.",
+                      "Using the statement only in the introduction."
+                    ],
+                    "keywords": [
+                      "Mohandas Gandhi",
+                      "satyagraha",
+                      "ahimsa",
+                      "Bhagavad Gita",
+                      "untouchability",
+                      "Harijans",
+                      "sarvodaya",
+                      "agents of change"
+                    ],
+                    "markingCriteria": "17-20 marks: Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Hinduism; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Presents an accurate analysis of the impact of ONE significant person/school of thought on Hinduism; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Presents some analysis of the impact of ONE significant person/school of thought on Hinduism; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Makes general statements about ONE significant person/school of thought on Hinduism; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Hinduism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-19-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Mohandas Gandhi was one of the most significant agents of change in modern Hinduism. A lawyer who led India’s struggle for independence, Gandhi drew on Hindu teachings to create a new form of religious and political action. His reinterpretation of ahimsa, his challenge to untouchability and his example of a life of service enriched the faith and inspired new forms of religious expression in India and beyond.\n\nGandhi’s central contribution was satyagraha, which he described as truth-force or soul-force. It was based on ahimsa, non-violence, a long-standing Hindu ethical teaching, but Gandhi turned it from a personal discipline into a method of collective action. Through non-violent resistance, such as the Salt March of 1930, Indians protested British rule while refusing to harm their opponents. This changed how Hindus understood ahimsa: it became a positive force for justice rather than only the avoidance of harm. In this way Gandhi was an agent of change, showing how ancient teachings could respond to modern problems.\n\nGandhi’s religious life centred on the Bhagavad Gita, which he called his spiritual guide. He read its teaching of karma yoga, action without attachment to its results, as a call to selfless service in the world. This interpretation enriched the faith by presenting the Gita as a guide for social and political life, not only for individual spiritual progress. His daily prayer meetings, which included readings from the Gita and other scriptures, became a model of devotional practice for many.\n\nGandhi also challenged practices he saw as contrary to the true spirit of Hinduism. He campaigned against untouchability, which excluded the lowest castes from temples, wells and social life. He called those affected Harijans, “children of God”, and worked for their entry to temples. His campaign helped prepare the way for the Indian Constitution of 1950, which abolished untouchability. Some Dalit leaders, such as B. R. Ambedkar, criticised Gandhi for not rejecting the caste system itself, and many now reject the term Harijan. This debate shows that Gandhi’s reforms were significant but limited.\n\nGandhi’s vision of sarvodaya, the welfare of all, drew on the Hindu belief that the same atman is present in every being. He promoted simple living, self-reliance through spinning cloth, and service to the poor. These practices became new forms of religious expression for his followers, combining devotion with social action, and continue in the work of Gandhian organisations in India today.\n\nGandhi also promoted respect between religions, teaching that all faiths contain truth. He worked for unity between Hindus and Muslims, and his assassination in 1948 by a Hindu nationalist showed how strongly his inclusive view was opposed by some.\n\nGandhi’s impact extended beyond Hinduism. His methods of non-violent resistance inspired leaders such as Martin Luther King Jr in the American civil rights movement, spreading a Hindu ethical idea across the world.\n\nGandhi was therefore an agent of change who enriched Hinduism by reinterpreting ahimsa and the Bhagavad Gita for the modern world. Through satyagraha, his campaign against untouchability and his vision of sarvodaya, he inspired new forms of religious expression that joined devotion with justice.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis of how satyagraha, Gandhi’s reading of the Bhagavad Gita, his campaign against untouchability and sarvodaya changed Hinduism, with the statement integrated and a balanced judgement on caste.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-19-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Mohandas Gandhi was an agent of change in Hinduism. He used ahimsa, non-violence, to create satyagraha, which helped India gain independence. He was inspired by the Bhagavad Gita and taught selfless service. Gandhi also fought against untouchability and called the untouchables Harijans. This enriched the faith because it made Hinduism fairer. His ideas inspired new forms of religious expression, like using non-violence to protest. He also inspired Martin Luther King.",
+                        "feedback": "Meets the 9–12 row: some analysis of Gandhi’s impact, with relevant information and the statement referred to. Explaining how each change altered Hindu belief or practice would lift it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-19-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Gandhi was a famous Hindu leader who believed in peace. He helped India become free.",
+                        "feedback": "Meets the 1–4 row: general statements with no analysis of impact on Hinduism.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "19",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -2760,6 +3358,114 @@
                     "hscQuestionNumber": "19",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-14ai",
+                    "question": "Outline ONE ethical teaching in Hinduism.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Outline asks for the teaching and its main feature. Accept ahimsa, dharma, the purusharthas or the Yamas and Niyamas.",
+                      "The link to atman or karma is a strong feature but not required for 2 marks if another accurate feature is given."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a belief such as Brahman without an ethical element.",
+                      "Defining the word only, with no feature."
+                    ],
+                    "keywords": [
+                      "ahimsa",
+                      "ethical teaching",
+                      "karma",
+                      "atman"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE ethical teaching in Hinduism\n1 mark: Provides some relevant information about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-14ai-1",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Ahimsa, non-violence, is an ethical teaching in Hinduism. It means avoiding harm to any living being in thought, word and action, because the same atman lives in all beings and harmful acts create bad karma.",
+                        "feedback": "Meets the 2-mark row: it names ahimsa, says what it requires and gives its basis in atman and karma.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-14ai-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hindus believe in non-violence.",
+                        "feedback": "Meets the 1-mark row: relevant, but the teaching is not outlined.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "14(a)(i)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-14aii",
+                    "question": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Hinduism:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top row shows why ahimsa leads to care for the environment (atman in all beings, karma) and gives an example of it applied.",
+                      "The Bishnoi and the Chipko movement are good examples; accept others such as cow protection or the reverence for rivers, if linked to ahimsa.",
+                      "The teaching must be the one outlined in (a)(i)."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing Hindu reverence for nature without linking it to the teaching.",
+                      "Writing about bioethics and environmental ethics together.",
+                      "Overstating that all Hindus are vegetarian."
+                    ],
+                    "keywords": [
+                      "ahimsa",
+                      "environmental ethics",
+                      "atman",
+                      "karma",
+                      "vegetarianism",
+                      "Bishnoi"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Hinduism in the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Hinduism in the chosen ethical area; Integrates relevant terminology\n3 marks: Demonstrates some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Hinduism in the chosen ethical area; Uses some terminology\n2 marks: Makes general statements about ethical teachings in Hinduism\n1 mark: Makes statements about Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-14aii-1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hindus apply ahimsa to environmental ethics by extending non-violence beyond humans to animals, plants and the earth. Because the atman is present in every living being, harming nature is harming the divine within it, and such acts create negative karma that binds a person to rebirth. This explains why vegetarianism is widely practised by Hindus: avoiding meat reduces harm to animals. The teaching also shapes action to protect the environment. The Bishnoi community of Rajasthan follows rules against cutting green trees and killing animals, and in 1730 at Khejarli many Bishnoi gave their lives to protect trees from being felled. Their example inspired later movements to protect forests in India, showing ahimsa as a lived environmental ethic.",
+                        "feedback": "Meets the 5-mark row: it explains how ahimsa, through atman and karma, leads to vegetarianism and care for nature, with the Bishnoi as an example.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-14aii-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Hindus apply ahimsa to the environment by not harming animals and nature. This is why many Hindus are vegetarian. Hurting other beings creates bad karma.",
+                        "feedback": "Meets the 3-mark row: some explanation of how ahimsa shapes environmental ethics. Explaining why harming nature matters, through atman, and giving a real example would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-14aii-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hindus respect nature.",
+                        "feedback": "Meets the 1-mark row: a statement about Hinduism with no teaching applied.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "(a) (i) Outline ONE ethical teaching in Hinduism.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "14(a)(ii)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -2826,6 +3532,69 @@
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "14(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-14b",
+                    "question": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Hinduism:\n• Marriage ceremony\n• Pilgrimage\n• Temple worship.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement must be integrated throughout, not quoted once. Top responses use its ideas (“sacred threads”, “weave together”, “connect them to the divine”) to frame how each belief is expressed.",
+                      "Accept any accurate pilgrimage site (Varanasi, Prayagraj and the Kumbh Mela, Vrindavan). Each feature should be tied to a belief: Brahman, karma, samsara, moksha.",
+                      "Darshan is a key term for how pilgrimage connects Hindus to the divine."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing places visited without explaining the beliefs.",
+                      "Treating Hindu deities as unrelated gods rather than forms of Brahman, without comment.",
+                      "Writing about two practices."
+                    ],
+                    "keywords": [
+                      "pilgrimage",
+                      "sacred threads",
+                      "Varanasi",
+                      "Ganges",
+                      "darshan",
+                      "samsara",
+                      "moksha",
+                      "Brahman"
+                    ],
+                    "markingCriteria": "8 marks: Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Hinduism; Integrates the statement effectively throughout the response; Uses clear and relevant evidence to support response; Integrates relevant and accurate terminology\n6-7 marks: Provides an accurate of how ONE significant practice expresses the beliefs of Hinduism; Integrates the statement throughout the response; Uses relevant evidence to support response; Integrates relevant terminology\n4-5 marks: Provides some explanation of how ONE significant practice expresses the beliefs of Hinduism; Refers to the statement in the response; Uses evidence in response; Uses some terminology\n2-3 marks: Outlines how ONE significant practice expresses the beliefs of Hinduism; May refer to the statement; May use evidence AND/OR terminology\n1 mark: Makes general statements about practices in Hinduism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-14b-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Pilgrimage is one of the sacred threads of Hinduism, weaving together beliefs about Brahman, the soul and liberation and connecting pilgrims to the divine. Varanasi, on the banks of the Ganges, is among the holiest destinations, and the journey itself, often made with family or in large groups, expresses the belief that the spiritual life is a journey towards God.\n\nBathing in the Ganges expresses belief in purification. The river is revered as the goddess Ganga, and Hindus believe that bathing in her waters removes bad karma. This links pilgrimage to the belief in samsara, the cycle of birth, death and rebirth governed by karma.\n\nPilgrims seek darshan, the seeing of and being seen by the deity, at temples such as the Kashi Vishwanath temple dedicated to Shiva. Darshan expresses the belief that Brahman is present in the murti and can be encountered directly, which is how the practice connects adherents to the divine.\n\nVaranasi is also linked to the final goal of moksha. Many Hindus believe that dying or being cremated in Varanasi brings liberation from samsara, so families bring the ashes of loved ones to the Ganges. Pilgrimage therefore expresses the hope that the atman will be freed and united with Brahman.\n\nThrough each of these acts, pilgrimage gathers the main beliefs of Hinduism into one experience and renews the pilgrim’s devotion.",
+                        "feedback": "Meets the 8-mark row: it explains how the journey, bathing, darshan and the hope of moksha express Hindu beliefs, with specific evidence and the statement integrated throughout.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-14b-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Pilgrimage connects Hindus to the divine. Pilgrims go to Varanasi and bathe in the Ganges to wash away bad karma. They visit temples for darshan of the gods. Many hope for moksha, which is freedom from samsara.",
+                        "feedback": "Meets the 4–5 row: some explanation linking pilgrimage to beliefs, with some terms. Integrating the statement and explaining how each act expresses a belief would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-14b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hindus travel to holy places like the Ganges River.",
+                        "feedback": "Meets the 2–3 row: an outline of the practice with no belief explained.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
@@ -3126,6 +3895,70 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "15(c)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-20",
+                    "question": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than Muhammad and the Four Rightly Guided Caliphs.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the person’s or school’s contribution and show how each one changed the tradition. A biography with impact only in the conclusion sits in the 5–8 row.",
+                      "The statement has three ideas: agents of change, enriching the faith, and new forms of religious expression. Top responses use all three throughout, not only in the introduction.",
+                      "Credit balanced responses on the debate over al-Ghazali’s effect on philosophy and science.",
+                      "The focus must be his impact, not his biography."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling al-Ghazali’s life without analysing his impact.",
+                      "Confusing him with Ibn Sina or Ibn Rushd.",
+                      "Using the statement only once."
+                    ],
+                    "keywords": [
+                      "Al-Ghazali",
+                      "Sufism",
+                      "Ihya Ulum al-Din",
+                      "Incoherence of the Philosophers",
+                      "Shariah",
+                      "Hujjat al-Islam",
+                      "agents of change"
+                    ],
+                    "markingCriteria": "17-20 marks: Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Islam; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Presents an accurate analysis of the impact of ONE significant person/school of thought on Islam; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Presents some analysis of the impact of ONE significant person/school of thought on Islam; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Makes general statements about ONE significant person/school of thought on Islam; May refer to the statement within the response; Uses some information and/or terminology\n1-4 marks: Makes general statements about Islam; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-20-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Al-Ghazali, the eleventh-century scholar known as Hujjat al-Islam, the Proof of Islam, was one of the most significant agents of change in Islamic thought. Living at a time of division between legal scholars, philosophers and Sufi mystics, he brought these strands together. By reconciling Sufism with Sunni orthodoxy and challenging the philosophers, he enriched the faith and inspired new forms of religious expression that continue to shape Islam.\n\nAl-Ghazali was a leading teacher of law and theology at the Nizamiyya college in Baghdad. At the height of his career he experienced a spiritual crisis, doubting whether his learning brought him closer to Allah. He left his post and spent years in travel, prayer and Sufi practice. His autobiography, Deliverance from Error, describes how he found certainty not through argument alone but through direct experience of Allah. This personal journey gave his later writing its authority and made him a model for Muslims seeking a deeper faith.\n\nHis most important work was the Ihya Ulum al-Din, the Revival of the Religious Sciences. In it al-Ghazali argued that outward observance of the Shariah must be joined with inward purity and sincerity. Prayer, fasting and charity are not only duties to be performed correctly, but acts whose spiritual meaning must be understood and felt. This changed how many Muslims practised their faith: ritual and law became a path to the love and knowledge of Allah. The Ihya enriched the faith by giving ordinary believers a guide to inner spiritual life, and it is still widely read.\n\nAl-Ghazali’s greatest change was to make Sufism acceptable within mainstream Sunni Islam. Before him, many legal scholars viewed Sufis with suspicion, especially those whose ecstatic statements seemed to blur the line between Allah and creation. Al-Ghazali insisted that true Sufism must remain within the Shariah. By showing that mysticism and law could support one another, he opened the way for Sufi orders to grow and become part of everyday Muslim life across the Islamic world, a new form of religious expression.\n\nAl-Ghazali also challenged the philosophers. In The Incoherence of the Philosophers he argued that thinkers such as Ibn Sina had accepted ideas from Greek philosophy, such as the eternity of the world, that contradicted the Qur’an. This defended revelation as the final source of truth. The philosopher Ibn Rushd later wrote a reply, showing how strongly al-Ghazali’s work shaped debate.\n\nHis impact is debated. Some historians argue that his critique discouraged philosophy and science in the Muslim world, while others point out that he accepted logic and mathematics and that science continued to flourish after him. This debate shows how significant his influence was.\n\nAl-Ghazali was therefore an agent of change who transformed Islamic thought. By joining law and spirituality, bringing Sufism into the mainstream and defending revelation against philosophy, he enriched the faith and inspired forms of religious expression that remain central to Islam today.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis of how al-Ghazali’s Ihya, his reconciliation of Sufism with the Shariah and his critique of the philosophers changed Islam, with the statement integrated and a balanced judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-20-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Al-Ghazali was an agent of change in Islam. He was a teacher in Baghdad who left his job to become a Sufi. He wrote the Ihya Ulum al-Din, which taught Muslims that following the Shariah should be sincere and come from the heart. This enriched the faith. He made Sufism accepted in Sunni Islam, which was a new form of religious expression. He also criticised philosophers in The Incoherence of the Philosophers.",
+                        "feedback": "Meets the 9–12 row: some analysis of al-Ghazali’s impact, with relevant information and the statement referred to. Explaining how each work changed Muslim belief or practice would lift it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-20-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Al-Ghazali was an important Muslim scholar who wrote many books about Islam.",
+                        "feedback": "Meets the 1–4 row: general statements with no analysis of impact.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "20",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -3318,6 +4151,114 @@
                     "hscQuestionNumber": "20",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-15ai",
+                    "question": "Outline ONE ethical teaching in Islam.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Outline asks for the teaching and its main feature. Accept khalifah, the sanctity of life, the Five Pillars’ ethical dimension, or teachings on modesty and marriage.",
+                      "Choose a teaching that can be applied in part (a)(ii)."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a belief, such as tawhid, without its ethical element.",
+                      "Listing several teachings."
+                    ],
+                    "keywords": [
+                      "khalifah",
+                      "ethical teaching",
+                      "Allah",
+                      "Qur’an"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE ethical teaching in Islam\n1 mark: Provides some relevant information about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-15ai-1",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Khalifah, stewardship, is an ethical teaching in Islam. The Qur’an teaches that humans are trustees of Allah’s creation (2:30), so they are responsible to Allah for how they treat the earth and each other.",
+                        "feedback": "Meets the 2-mark row: it names khalifah, gives its basis in the Qur’an and says what it requires of Muslims.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-15ai-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Muslims believe they should look after the world.",
+                        "feedback": "Meets the 1-mark row: relevant, but the teaching is not named or outlined.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "15(a)(i)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-15aii",
+                    "question": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Islam:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top row explains why khalifah leads to environmental responsibility (the earth is Allah’s trust, humans are accountable) and shows it applied.",
+                      "Credit accurate use of mizan, tawhid and the prohibition on waste (israf).",
+                      "The teaching must be the one outlined in (a)(i)."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing Muslim care for nature without linking it to khalifah.",
+                      "Quoting the Qur’an without explaining what it requires.",
+                      "Writing about all three ethical areas."
+                    ],
+                    "keywords": [
+                      "khalifah",
+                      "environmental ethics",
+                      "tawhid",
+                      "mizan",
+                      "Qur’an",
+                      "Islamic Declaration on Global Climate Change"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed and comprehensive explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Islam in the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides an explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Islam in the chosen ethical area; Integrates relevant terminology\n3 marks: Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Islam in the chosen ethical area; Uses some terminology\n2 marks: Makes general statements about ethical teachings in Islam\n1 mark: Makes statements about Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-15aii-1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Muslims apply khalifah to environmental ethics because the earth belongs to Allah and humans hold it only in trust. Tawhid, the oneness of Allah, means all of creation is a single order made by one Creator, so damaging it disrespects Allah. The Qur’an describes creation as set in a balance, mizan, which humans must not upset (55:7–9), and it warns against waste (7:31). These teachings lead Muslims to conserve water, avoid excess and protect animals and land. In 2015 Muslim scholars and leaders issued the Islamic Declaration on Global Climate Change, which used khalifah and mizan to call on Muslims to cut emissions and live sustainably. This shows the teaching guiding responses to a modern issue.",
+                        "feedback": "Meets the 5-mark row: it explains how khalifah, with tawhid and mizan, leads Muslims to environmental responsibility, and gives the 2015 declaration as an example.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-15aii-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Muslims are khalifah, so they must look after the earth Allah made. The Qur’an says not to waste things. Muslims try to protect the environment.",
+                        "feedback": "Meets the 3-mark row: some explanation of how khalifah shapes environmental ethics. Explaining accountability to Allah and giving a real example would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-15aii-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Islam has teachings about nature.",
+                        "feedback": "Meets the 1-mark row: a statement about Islam with no teaching applied.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "(a) (i) Outline ONE ethical teaching in Islam.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "15(a)(ii)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -3384,6 +4325,69 @@
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "15(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-15b",
+                    "question": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Islam:\n• Friday prayer at the mosque\n• Funeral ceremony\n• Hajj.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement must be integrated throughout, not quoted once. Top responses use its ideas (“sacred threads”, “weave together”, “connect them to the divine”) to frame how each belief is expressed.",
+                      "Top responses tie each rite to a belief: tawhid, prophethood (Ibrahim, Muhammad), the ummah, akhirah.",
+                      "Accept accurate references to the Qur’an or hadith; quotations are not required."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing the rites of Hajj in order without explaining their meaning.",
+                      "Confusing Hajj with Umrah.",
+                      "Using the statement only once."
+                    ],
+                    "keywords": [
+                      "Hajj",
+                      "sacred threads",
+                      "tawhid",
+                      "Kaaba",
+                      "ihram",
+                      "ummah",
+                      "Arafat",
+                      "Day of Judgement"
+                    ],
+                    "markingCriteria": "8 marks: Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Islam; Integrates the statement effectively throughout the response; Uses clear and relevant evidence to support response; Integrates relevant and accurate terminology\n6-7 marks: Provides an accurate explanation of how ONE significant practice expresses the beliefs of Islam; Integrates the statement throughout the response; Uses relevant evidence to support response; Integrates relevant terminology\n4-5 marks: Provides some explanation of how ONE significant practice expresses the beliefs of Islam; Refers to the statement in the response; Uses evidence in response; Uses some terminology\n2-3 marks: Outlines how ONE significant practice expresses the belief of Islam; May refer to the statement; May use evidence AND/OR terminology\n1 mark: Makes general statements about practices in Islam",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-15b-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The Hajj, the pilgrimage to Makkah, is one of the sacred threads of Islam, weaving the beliefs of the faith into a single journey that connects Muslims to Allah. It is the fifth pillar of Islam, required once in a lifetime of every adult Muslim who is able, so the practice itself expresses submission to Allah’s command.\n\nThe circling of the Kaaba, tawaf, expresses tawhid, the oneness of Allah. Pilgrims move around the house built, according to the Qur’an, by Ibrahim and Isma’il as a place of worship for the one God. Circling it together expresses the belief that Allah is the centre of life.\n\nBefore Hajj, men put on ihram, two plain white cloths, and all pilgrims enter a state of purity. Ihram expresses the belief that all people are equal before Allah, and the gathering of millions from every nation expresses the unity of the ummah.\n\nThe standing at Arafat, where pilgrims pray from noon until sunset, is the high point of Hajj. It recalls the Prophet’s Farewell Sermon and foreshadows the Day of Judgement, when all will stand before Allah. Pilgrims seek forgiveness, expressing belief in Allah’s mercy and in akhirah, life after death.\n\nOther rites, such as stoning the pillars at Mina and the sacrifice at Eid al-Adha, recall Ibrahim’s obedience. In this way the Hajj gathers the central beliefs of Islam together and renews each pilgrim’s faith.",
+                        "feedback": "Meets the 8-mark row: it explains how tawaf, ihram, the standing at Arafat and the rites at Mina express tawhid, equality, the ummah and akhirah, with the statement integrated.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-15b-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hajj is a sacred thread because it connects Muslims to Allah. Pilgrims circle the Kaaba, which shows belief in tawhid. They wear ihram to show everyone is equal. At Arafat they pray for forgiveness before the Day of Judgement.",
+                        "feedback": "Meets the 4–5 row: some explanation linking rites to beliefs, with a reference to the statement. Explaining each link more fully, with evidence, would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-15b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Muslims travel to Makkah once in their life.",
+                        "feedback": "Meets the 2–3 row: an outline of the practice with no belief explained.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "15(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
@@ -3640,6 +4644,70 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "16(c)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-21",
+                    "question": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than Abraham or Moses.",
+                    "totalMarks": 20,
+                    "verb": "DISCUSS",
+                    "linkedOutcomes": [
+                      "H5",
+                      "H4",
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Analyse asks students to identify the parts of the person’s or school’s contribution and show how each one changed the tradition. A biography with impact only in the conclusion sits in the 5–8 row.",
+                      "The statement has three ideas: agents of change, enriching the faith, and new forms of religious expression. Top responses use all three throughout, not only in the introduction.",
+                      "Credit balanced responses that note the controversy over his works or Progressive views of the principles.",
+                      "The focus must be his impact, not his biography."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling Maimonides’ life without analysing his impact.",
+                      "Listing his works without explaining what each changed.",
+                      "Using the statement only in the introduction."
+                    ],
+                    "keywords": [
+                      "Moses Maimonides",
+                      "Mishneh Torah",
+                      "Thirteen Principles of Faith",
+                      "Guide for the Perplexed",
+                      "halakhah",
+                      "tzedakah",
+                      "agents of change"
+                    ],
+                    "markingCriteria": "17-20 marks: Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Judaism; Integrates the statement effectively throughout the response; Supports a cohesive and well-structured response with detailed, relevant and accurate information; Integrates relevant and accurate terminology\n13-16 marks: Presents an accurate analysis of the impact of ONE significant person/school of thought on Judaism; Integrates the statement within the response; Supports a structured response with relevant and accurate information; Uses relevant and accurate terminology\n9-12 marks: Presents some analysis of the impact of ONE significant person/school of thought on Judaism; Refers to the statement within the response; Supports the response with relevant information; Uses accurate terminology\n5-8 marks: Makes general statements about ONE significant person/school of thought on Judaism; May refer to the statement; Uses some examples and/or terminology\n1-4 marks: Makes general statements about Judaism; May use some terminology",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-21-1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Moses Maimonides, the twelfth-century rabbi, philosopher and physician, was one of the most significant agents of change in the history of Judaism. Born in Córdoba and later living in Egypt, he wrote works of law, belief and philosophy that reshaped Jewish life. Through the Mishneh Torah, the Thirteen Principles of Faith and the Guide for the Perplexed, Maimonides enriched the faith and inspired new forms of religious expression that remain central today.\n\nMaimonides’ greatest legal achievement was the Mishneh Torah, a code of Jewish law in fourteen books. Before it, finding the halakhah on a question meant searching the vast Talmud and later rulings. Maimonides arranged the whole of Jewish law by subject, in clear Hebrew, so that any Jew could learn what the law required. This changed how halakhah was studied and applied. The Mishneh Torah became a foundation for later codes, including Joseph Karo’s Shulchan Aruch, which is still the main reference for Orthodox practice. It also enriched Jewish ethics: its ladder of eight levels of tzedakah, with helping a person become self-supporting at the top, still guides Jewish giving.\n\nMaimonides also set out the Thirteen Principles of Faith, in his commentary on the Mishnah. These include belief in one God who has no body, in the prophecy of Moses, in the unchanging Torah, and in the coming of the Messiah and the resurrection of the dead. For the first time Judaism had a clear statement of its core beliefs. The principles inspired new forms of religious expression: the hymn Yigdal and the prayer Ani Ma’amin, “I believe”, are based on them and are recited in many synagogues.\n\nIn the Guide for the Perplexed, Maimonides addressed Jews troubled by conflicts between Torah and the philosophy of Aristotle. He argued that reason and revelation do not contradict each other, and that passages describing God in human terms must be read as metaphors. This enriched the faith by showing that Jews could engage with philosophy and science without abandoning the Torah, an approach that influenced later Jewish thinkers and Christian scholars such as Thomas Aquinas.\n\nMaimonides’ work was controversial. Some rabbis objected to a code that gave rulings without sources, fearing it would replace study of the Talmud, and his philosophical works were attacked and even burned in parts of France in the thirteenth century. Progressive Jews today question some of the principles, such as bodily resurrection. These debates show how deeply his work affected Judaism.\n\nMaimonides was also a model of a life combining Torah, learning and service. As physician to the court in Cairo and leader of Egypt’s Jewish community, he showed how faith could be lived in the wider world.\n\nMaimonides was therefore an agent of change who transformed Judaism. His Mishneh Torah made halakhah accessible, his Thirteen Principles defined Jewish belief and inspired new prayers, and his Guide for the Perplexed joined faith and reason, enriching Judaism in ways that continue today.",
+                        "feedback": "Meets the 17–20 row: a comprehensive analysis of how the Mishneh Torah, the Thirteen Principles and the Guide for the Perplexed changed Judaism, with the statement integrated and a balanced judgement on the controversy.",
+                        "band": 6
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-21-2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Moses Maimonides was an agent of change in Judaism. He wrote the Mishneh Torah, which organised Jewish law so it was easier to understand. He also wrote the Thirteen Principles of Faith, which explain what Jews believe. These are said in prayers today, which is a new form of religious expression. His Guide for the Perplexed showed that faith and reason can work together. This enriched the faith.",
+                        "feedback": "Meets the 9–12 row: some analysis of Maimonides’ impact, with relevant information and the statement referred to. Explaining how each work changed Jewish life, with evidence, would lift it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-21-3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Maimonides was a famous rabbi and doctor who wrote books about Judaism.",
+                        "feedback": "Meets the 1–4 row: general statements with no analysis of impact.",
+                        "band": 3
+                      }
+                    ],
+                    "scenario": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.\n\nYour answer will be assessed on how well you:\n• demonstrate knowledge and understanding relevant to the question\n• incorporate significant aspects of religion to illustrate your answer\n• communicate using language and terminology appropriate to the study of religion\n• present ideas clearly in a cohesive response",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "21",
+                    "hscSection": "Section III — Religious Tradition Depth Study",
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -3834,6 +4902,114 @@
                     "hscQuestionNumber": "21",
                     "hscSection": "Section III — Religious Tradition Depth Study",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-16ai",
+                    "question": "Outline ONE ethical teaching in Judaism.",
+                    "totalMarks": 2,
+                    "verb": "OUTLINE",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "Outline asks for the teaching and its main feature. Accept pikuach nefesh, b’tselem Elohim, tikkun olam, bal tashchit or the Ten Commandments.",
+                      "NESA spelt the term “Pikauch” in its 2025 guidelines; spelling variants of Hebrew terms are not penalised."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming the teaching with no feature.",
+                      "Confusing an ethical teaching with a practice such as Shabbat."
+                    ],
+                    "keywords": [
+                      "pikuach nefesh",
+                      "ethical teaching",
+                      "Torah",
+                      "Shabbat"
+                    ],
+                    "markingCriteria": "2 marks: Outlines ONE ethical teaching in Judaism\n1 mark: Provides some relevant information about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-16ai-1",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Pikuach nefesh, saving a life, is an ethical teaching in Judaism. It holds that preserving human life overrides almost every other commandment of the Torah, including the laws of Shabbat.",
+                        "feedback": "Meets the 2-mark row: it names pikuach nefesh and gives its key feature, that saving life overrides other commandments.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-16ai-2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Jews believe it is important to save lives.",
+                        "feedback": "Meets the 1-mark row: relevant, but the teaching is not named or outlined.",
+                        "band": 1
+                      }
+                    ],
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "16(a)(i)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-16aii",
+                    "question": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Judaism:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+                    "totalMarks": 5,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The top row explains why pikuach nefesh supports a bioethical practice and how it is weighed against other laws.",
+                      "Credit accurate reference to the debate over brain death, or to living donation, but either is enough.",
+                      "The teaching must be the one outlined in (a)(i)."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating that Judaism allows organ donation without explaining why.",
+                      "Ignoring the halakhic issues that donation raises.",
+                      "Writing about euthanasia and organ donation without connecting either to the teaching."
+                    ],
+                    "keywords": [
+                      "pikuach nefesh",
+                      "bioethics",
+                      "organ donation",
+                      "Talmud",
+                      "halakhah",
+                      "brain death"
+                    ],
+                    "markingCriteria": "5 marks: Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Judaism in the chosen ethical area; Integrates relevant and accurate terminology\n4 marks: Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Judaism in the chosen ethical area; Integrates relevant terminology\n3 marks: Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Judaism in the chosen ethical area; Uses some terminology\n2 marks: Makes general statements about ethical teachings in Judaism\n1 mark: Makes statements about Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-16aii-1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Jews apply pikuach nefesh to bioethics, especially organ donation. Because saving a life overrides almost every other commandment, many rabbis rule that donating an organ to save another person is a great mitzvah. The Talmud teaches that whoever saves one life “saves an entire world” (Sanhedrin 37a), which gives donation deep religious value. Pikuach nefesh can even outweigh other halakhah, such as the duty to bury the body whole and promptly. There is debate in Orthodox communities over brain death, the point at which organs may be taken, because ending a life early would itself break the teaching. So pikuach nefesh both supports donation and shapes when it is allowed.",
+                        "feedback": "Meets the 5-mark row: it explains how pikuach nefesh supports organ donation, weighs it against burial law and notes the debate over brain death.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-16aii-2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Because of pikuach nefesh, Jews can donate organs to save other people’s lives. Saving a life is more important than other rules.",
+                        "feedback": "Meets the 3-mark row: some explanation of how pikuach nefesh applies to organ donation. Explaining what it overrides and the debate over brain death would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-16aii-3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Judaism has rules about medicine.",
+                        "feedback": "Meets the 1-mark row: a statement about Judaism with no teaching applied.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "(a) (i) Outline ONE ethical teaching in Judaism.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "16(a)(ii)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
               },
@@ -3900,6 +5076,69 @@
                     "isPastHSC": true,
                     "hscYear": 2025,
                     "hscQuestionNumber": "16(a)",
+                    "hscSection": "Section II — Religious Tradition Depth Study"
+                  },
+                  {
+                    "id": "prompt-sr1-hsc-2024-16b",
+                    "question": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Judaism:\n• Death and mourning\n• Marriage\n• Synagogue services.",
+                    "totalMarks": 8,
+                    "verb": "EXPLAIN",
+                    "linkedOutcomes": [
+                      "H4",
+                      "H5",
+                      "H8"
+                    ],
+                    "markerNotes": [
+                      "The statement must be integrated throughout, not quoted once. Top responses use its ideas (“sacred threads”, “weave together”, “connect them to the divine”) to frame how each belief is expressed.",
+                      "Top responses tie each custom to a belief: the image of God, God’s sovereignty, the covenant community, the afterlife.",
+                      "Accept Orthodox and Progressive variations if accurate."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the stages of mourning without explaining the beliefs.",
+                      "Saying the Kaddish is a prayer about death.",
+                      "Using the statement only once."
+                    ],
+                    "keywords": [
+                      "death and mourning",
+                      "sacred threads",
+                      "chevra kadisha",
+                      "keriah",
+                      "shiva",
+                      "Kaddish",
+                      "b’tselem Elohim",
+                      "resurrection"
+                    ],
+                    "markingCriteria": "8 marks: Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Judaism; Integrates the statement effectively throughout the response; Uses clear and relevant evidence to support response; Integrates relevant and accurate terminology\n6-7 marks: Provides an accurate explanation of how ONE significant practice expresses the beliefs of Judaism; Integrates the statement throughout the response; Uses relevant evidence to support response; Integrates relevant terminology\n4-5 marks: Provides some explanation of how ONE significant practice expresses the beliefs of Judaism; Refers to the statement in the response; Uses evidence in response; Uses some terminology\n2-3 marks: Outlines how ONE significant practice expresses the beliefs of Judaism; May refer to the statement; May use evidence AND/OR terminology\n1 mark: Makes general statements about practices in Judaism",
+                    "sampleAnswers": [
+                      {
+                        "id": "sa-sr1-hsc-2024-16b-1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Death and mourning is one of the sacred threads of Judaism. Its customs weave together beliefs about God, the human person and the community, and connect mourners to the divine at the moment of loss.\n\nWhen a person dies, the chevra kadisha, the burial society, washes and prepares the body in a rite called tahara and dresses it in simple white shrouds. This expresses the belief that every person is created b’tselem Elohim, in the image of God, so the body is treated with dignity. Plain coffins and prompt burial express the belief that all are equal before God.\n\nAt the funeral, mourners perform keriah, tearing a garment, and recite the blessing “Baruch Dayan HaEmet”, blessed is the true Judge. This expresses acceptance of God’s sovereignty even in grief.\n\nAfter burial the family sits shiva for seven days. The community brings food and forms a minyan so that prayers can be said in the home, expressing the belief in a covenant community responsible for one another.\n\nMourners recite the Mourner’s Kaddish for eleven months for a parent. The prayer does not mention death; it praises God’s name, expressing faith in God. Many Jews also hold beliefs in the world to come and the resurrection of the dead, which give mourning its hope. In this way the practice binds grief, belief and community together.",
+                        "feedback": "Meets the 8-mark row: it explains how tahara, keriah, shiva and the Kaddish express the image of God, God’s sovereignty, the covenant community and hope in the afterlife, with the statement integrated.",
+                        "band": 3
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-16b-2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Death and mourning connect Jews to God. The family sits shiva for seven days and the community supports them. Mourners say the Kaddish, which praises God. The body is treated with respect because people are made in God’s image.",
+                        "feedback": "Meets the 4–5 row: some explanation linking customs to beliefs. Integrating the statement and explaining each belief more fully would lift it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "sa-sr1-hsc-2024-16b-3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Jews bury the dead quickly and mourn for a week.",
+                        "feedback": "Meets the 2–3 row: an outline of the practice with no belief explained.",
+                        "band": 1
+                      }
+                    ],
+                    "scenario": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+                    "isPastHSC": true,
+                    "hscYear": 2024,
+                    "hscQuestionNumber": "16(b)",
                     "hscSection": "Section II — Religious Tradition Depth Study"
                   }
                 ]
