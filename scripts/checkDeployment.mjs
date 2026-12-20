@@ -746,7 +746,7 @@ const probe = async (origin) => {
   }
 
   // The public price feed should work even when Stripe has no configured prices.
-  const pricesUrl = base + '/api/prices';
+  const pricesUrl = proxyOrigin.replace(/\/+$/, '') + '/api/prices';
   const prices = await fetchSafe(pricesUrl);
   if (prices.networkError || (prices.res && prices.res.status >= 500)) {
     error(
@@ -759,17 +759,22 @@ const probe = async (origin) => {
     prices.res.headers.get('content-type')?.includes('application/json')
   ) {
     const data = await prices.res.json().catch(() => null);
-    if (!data || typeof data !== 'object' || Array.isArray(data)) {
-      error('probe-prices', 'The pricing endpoint did not return a JSON object.');
+    const offers = data?.prices;
+    if (!offers || typeof offers !== 'object' || Array.isArray(offers)) {
+      error('probe-prices', 'The pricing endpoint did not return a prices object.');
     } else {
-      const offers = Object.keys(data).length;
-      info(
-        'probe-prices',
-        offers
-          ? `The price feed lists ${offers} configured offers.`
-          : 'The price feed works and lists no configured offers.'
-      );
+      const offerCount = Object.keys(offers).length;
+      if (offerCount === 0) {
+        warn('probe-prices', 'The price feed is reachable and lists no Stripe offers.');
+      } else {
+        info('probe-prices', `The price feed lists ${offerCount} Stripe offer(s).`);
+      }
     }
+  } else if (prices.res.status !== 404 || proxy.res?.status !== 404) {
+    error(
+      'probe-prices',
+      `${pricesUrl} did not serve the expected pricing JSON (HTTP ${prices.res.status}).`
+    );
   }
 
   // 8e. CORS posture, but only where it is load-bearing.

@@ -5,7 +5,13 @@
 // CI) runs it.
 
 import { describe, it, expect } from 'vitest';
-import { execFileSync, type ExecFileSyncOptionsWithStringEncoding } from 'node:child_process';
+import {
+  execFile,
+  execFileSync,
+  type ExecFileSyncOptionsWithStringEncoding,
+} from 'node:child_process';
+import { createServer } from 'node:http';
+import { promisify } from 'node:util';
 
 /**
  * The deployment preflight is the only automated thing standing between an
@@ -65,6 +71,52 @@ const HEALTHY = {
   VITE_ALLOWED_EMAIL_DOMAINS: 'education.nsw.gov.au',
   VITE_OAUTH_PROVIDERS: 'azure',
 };
+
+describe('deployed Stripe price probe', () => {
+  it.each([
+    { body: { prices: {} }, level: 'warn', message: 'no Stripe offers' },
+    {
+      body: { prices: { plusMonthly: {}, courseUnlock: {} } },
+      level: 'info',
+      message: '2 Stripe offer(s)',
+    },
+    { body: {}, level: 'error', message: 'did not return a prices object' },
+  ])('reports $level for $body', async ({ body, level, message }) => {
+    const server = createServer((req, res) => {
+      const isPrices = req.url === '/api/prices';
+      res.writeHead(req.url === '/api/gemini' ? 401 : 200, {
+        'content-type': isPrices ? 'application/json' : 'text/html',
+      });
+      res.end(isPrices ? JSON.stringify(body) : '<script src="/assets/test.js"></script>');
+    });
+    try {
+      await new Promise<void>((resolve, reject) => {
+        server.once('error', reject);
+        server.listen(0, '127.0.0.1', resolve);
+      });
+      const address = server.address();
+      if (!address || typeof address === 'string') throw new Error('Probe server has no port');
+      const { stdout } = await promisify(execFile)(
+        'node',
+        [
+          'scripts/checkDeployment.mjs',
+          '--no-env-file',
+          '--json',
+          '--url',
+          `http://127.0.0.1:${address.port}`,
+        ],
+        { env: { PATH: process.env.PATH ?? '', ...HEALTHY } }
+      ).catch((failure: { stdout: string }) => failure);
+      const findings: Finding[] = JSON.parse(stdout).findings;
+      expect(findings.find((finding) => finding.check === 'probe-prices')).toMatchObject({
+        level,
+        message: expect.stringContaining(message),
+      });
+    } finally {
+      server.close();
+    }
+  });
+});
 
 describe('deployment preflight — configurations it must NOT complain about', () => {
   it('passes a correctly configured Vercel deployment', () => {

@@ -3,8 +3,8 @@
 ## Deployment status
 
 - The [Vercel production URL](https://hsc-writing-master.vercel.app/) serves the app and its curriculum manifest. GitHub reports a Vercel Git integration deployment. The optional CLI workflow skips when its separate credentials are absent.
-- The deployment review observed `FUNCTION_INVOCATION_FAILED` on the API routes. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixes a reproducible Node module-resolution error. Verify the production functions after that deploy before testing a live checkout.
-- The GitHub Actions history has no Supabase setup runs. The schema and Stripe test configuration need confirmation in their dashboards or through the checks below.
+- Vercel's pricing endpoint returns HTTP 200 and the AI proxy responds with 401 to anonymous calls. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixed the function startup failure. The price feed currently lists no Stripe offers.
+- The configured Supabase project's auth service responds. PostgREST reports that the course and course unlock tables are missing from its schema cache. The setup workflow's connection check stopped before connecting because the `SUPABASE_DB_URL` repository secret was missing. Add the session pooler connection string in step 4, then apply the schema and seed the curriculum.
 - GitHub Pages remains the demo with browser storage and simulated subject purchases.
 
 This is the short, ordered version. The long guides are still the reference for every
@@ -208,9 +208,10 @@ updates; it does not delete questions removed from the JSON.
 
 ## Part C — check it
 
-- **Automatic:** each production deployment runs **Check live deployment**, which loads the
-  site, its assets and the course library, and checks that the AI proxy turns away a caller
-  with no sign-in. Run it by hand from the Actions tab with any URL.
+- **Automatic:** **Check live deployment** reacts to Vercel's successful commit status for
+  the current `main` commit. It checks the site's assets, bundled curriculum, public Stripe
+  price feed and AI sign-in requirement. Set the `VERCEL_PRODUCTION_URL` repository variable
+  if the public address changes. To check another URL, run the workflow from the Actions tab.
 - **By hand:** sign in, open a question, write a short answer and mark it. Then sign in as a
   second, student account and check that it cannot see the first account's work.
 - **Locally:** `npm run check:deploy -- --url https://<your-app>.vercel.app`.
