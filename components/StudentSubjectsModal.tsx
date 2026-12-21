@@ -13,6 +13,7 @@ interface StudentSubjectsModalProps {
   selection: StudentSubjects | null;
   isLoading: boolean;
   catalogueError: boolean;
+  needsSync: boolean;
   canBuy: boolean;
   availabilityOf: (course: Course) => CourseAvailability;
   onClose: () => void;
@@ -37,6 +38,7 @@ const StudentSubjectsModal = ({
   selection,
   isLoading,
   catalogueError,
+  needsSync,
   canBuy,
   availabilityOf,
   onClose,
@@ -77,6 +79,11 @@ const StudentSubjectsModal = ({
               Add the subjects you study. You can browse questions and decide about paid marking
               later.
             </p>
+            {needsSync && (
+              <p role="status" className="mt-2 text-sm text-[rgb(var(--color-text-secondary))]">
+                Your choices are saved on this device. Save subjects to sync them to your account.
+              </p>
+            )}
           </div>
           <button
             type="button"

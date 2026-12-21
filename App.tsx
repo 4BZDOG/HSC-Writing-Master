@@ -29,7 +29,11 @@ import { useModalManager } from './hooks/useModalManager';
 import { useCourseUnlockGate, useCourseUnlockSession } from './hooks/useCourseUnlocks';
 import { useCourseUnlockPrice } from './hooks/useLivePrices';
 import { useStudentSubjects } from './hooks/useStudentSubjects';
-import { saveStudentSubjects, type StudentSubjects } from './services/studentSubjects';
+import {
+  hasPendingStudentSubjects,
+  saveStudentSubjects,
+  type StudentSubjects,
+} from './services/studentSubjects';
 import type { ShippedCourseOffer } from './utils/shippedCatalogue';
 import { getPromptTermInfo } from './data/commandTerms';
 import CourseLockNotice from './components/CourseLockNotice';
@@ -713,15 +717,14 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     subjectSaveInProgress.current = true;
     const stored = await saveStudentSubjects(user, selection);
     subjectSaveInProgress.current = false;
+    if (stored === 'failed') {
+      showToast('Subject preferences could not be saved. Try again.', 'error');
+      return;
+    }
     setMySubjects(selection);
     setSubjectsOpen(false);
-    if (!stored) {
-      showToast(
-        user.accountId
-          ? 'Subject preferences could not sync to your account. Save them again when connected.'
-          : 'Subject preferences could not be saved on this device.',
-        'info'
-      );
+    if (stored === 'device' && user.accountId) {
+      showToast('Subjects saved on this device. Save again in My subjects to sync them.', 'info');
     }
     if (!user.accountId && storageStatus !== 'Supabase') {
       const existing = new Set(navigatorCourses.map((course) => course.id));
@@ -1570,6 +1573,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
               selection={mySubjects}
               isLoading={catalogueLoading}
               catalogueError={catalogueError}
+              needsSync={hasPendingStudentSubjects(user)}
               canBuy={courseUnlocksTestSite() || Boolean(user.accountId && courseUnlockPrice)}
               availabilityOf={courseUnlockGate.availabilityOf}
               onClose={() => setSubjectsOpen(false)}
