@@ -1,5 +1,58 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-20 (Studies of Religion I: 2024 HSC paper)
+
+- **Added.** 21 past questions from the 2024 Studies of Religion I paper (`prompt-sr1-hsc-2024-…`, DATA_VERSION 2.95.0): Section I Question 11, parts (a)(i), (a)(ii) and (b) for each of the five traditions, and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. NESA's sample answers are the full-mark exemplars for Question 11 and Buddhism (a)(i) and (a)(ii); the rest have written answers built from NESA's "answers could include" where it gives them. Each (a)(ii) carries its (a)(i) question as stimulus, since it refers back to it.
+- **Left out.** The Section I multiple choice.
+- **Source.** Transcribed from NESA's PDFs as displayed and checked against an OCR read. The extract is `data/referencePapers/studies-of-religion-1-2024-paper-and-guidelines.json`.
+
+## [Unreleased] - 2026-12-20 (Studies of Religion I: 2025 HSC paper)
+
+- **Added.** 21 past questions from the 2025 Studies of Religion I paper (`prompt-sr1-hsc-2025-…`, DATA_VERSION 2.94.0): Section I Question 11, all three Section II parts for each of the five traditions, and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. Question 11 and every part (a) and (b) use NESA's sample answers as the full-mark exemplars; the parts (c) and the essays have written answers built from NESA's "answers could include".
+- **Left out.** The Section I multiple choice.
+- **Source.** As for 2026, the paper and guidelines were transcribed from NESA's PDFs as displayed and checked against an OCR read. The extract is `data/referencePapers/studies-of-religion-1-2025-paper-and-guidelines.json`.
+
+## [Unreleased] - 2026-12-20 (Studies of Religion I: 2026 HSC paper)
+
+- **Added.** Studies of Religion I's first past HSC questions: 20 from the 2026 paper (`prompt-sr1-hsc-2026-…`, DATA_VERSION 2.93.0). Section I Question 11, every Section II part for the five traditions and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. Questions 11, 12(a)–(b) and 13(a)–(b) use NESA's sample answers as the full-mark exemplars; the rest have written answers built from NESA's "answers could include".
+- **Left out.** The Section I multiple choice, and 15(c), whose printed statement NESA withheld for copyright. Question 21 is kept with NESA's withheld-material line, because its stem names the phrase it asks about and NESA's guidelines tie it to the Shema (Deuteronomy 6:5); a marker note says so.
+- **Source.** The NESA PDFs could not be downloaded in this session, so the paper and guidelines were transcribed from the pages as displayed and checked word for word against an OCR read of the same pages. The extract is `data/referencePapers/studies-of-religion-1-2026-paper-and-guidelines.json`. Marker notes flag two claims in NESA's Asoka sample (the Abhidhamma and the number of stupas).
+
+## [Unreleased] - 2026-12-19 (Search engines and link previews)
+
+- **Added.** Link previews: Open Graph and Twitter card tags in `index.html`, with a 1200 by 630 preview image (`public/og-image.png`) and an Apple touch icon.
+- **Added.** Build-time search tags from one setting, `SITE_URL` (`utils/seo.ts`, `seoPlugin` in `vite.config.ts`): the canonical link, absolute preview image URLs, `WebSite` and `WebApplication` structured data, `robots.txt` and `sitemap.xml`. On Vercel, unset `SITE_URL` falls back to the project's production domain. The structured data claims no rating, price or endorsement.
+- **Added.** Vercel preview builds and the GitHub Pages test site (`SEARCH_INDEXING=off`) carry a noindex tag, so only the production site is listed.
+- **Added.** A `<noscript>` summary of what the app is, for visitors and crawlers without JavaScript, which says Band 6 is not affiliated with or endorsed by NESA.
+- **Changed.** The meta description now says what the app does, and the page declares `lang="en-AU"`.
+
+## [Unreleased] - 2026-12-18 (Going live on Vercel, Supabase and Stripe)
+
+- **Added.** `projectDocs/GO-LIVE.md`: the steps to put the app on Vercel with a Supabase database, in order, with every variable, where its value comes from, and what stays off (real charges, course unlocks, SSO, demo logins). It opens with what each service does and the terms it uses (env var, anon and service_role keys, RLS, webhook, test mode), and has a Stripe test-mode step: products and prices, the secret key, the webhook and its nine events, and the eight Stripe variables. It no longer suggests `MONETISATION_ENABLED=false`, which would hide checkout. The GitHub Pages test site is unchanged.
+- **Added.** The **Supabase setup** workflow (`.github/workflows/supabase-setup.yml`), run by hand: applies `supabase/schema.sql`, makes an account an admin, seeds the course library and sets the allowed sign-up domains, then lists what the database holds. It reads `SUPABASE_DB_URL` (the Session pooler string), `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` from repository secrets.
+- **Added.** The **Check live deployment** workflow (`.github/workflows/deployment-check.yml`): probes each successful Vercel production deployment with `scripts/checkDeployment.mjs --url`, and any URL by hand. Advisory; the findings go in the run summary.
+- **Changed.** `vercel-deploy.yml` says plainly that it is the alternative to Vercel's Git integration, and its "nothing was deployed" warning says that is expected when the Git integration deploys.
+
+## [Unreleased] - 2026-12-17 (Course unlocks: the plan's open questions decided)
+
+- **Decided.** No bundles for now, an unlock never expires, and a School licence includes every course (`projectDocs/course-unlocks.md`, "Decided"). The live code already behaved this way.
+- **Changed.** The test site's unlocks now never expire by default, in place of a year. A browser that already saved its test settings keeps them until Reset in the panel's Settings tab.
+
+## [Unreleased] - 2026-12-17 (Course unlocks: design and usability review)
+
+- **Added.** A notice above the answer box in a locked course says marking needs a one-off unlock and that writing and saving still work, with an Unlock button (`components/CourseLockNotice.tsx`). A student used to find out only after writing a whole answer and pressing Evaluate.
+- **Fixed.** A guest who opened the unlock dialog had no way forward. It now has a Sign in or create an account button.
+- **Changed.** The unlock dialog says what stays free without an unlock. The success toast says answers in the course can be marked now. The secondary button's hover is visible in light mode, and the pay button no longer grows on hover.
+- **Changed.** The Course unlocks panel: the Unlocks list shows as cards on a phone; Revoke asks once more first; the tabs link to their panel and move with the arrow keys, Home and End; the test price can be cleared and retyped (A$1 to A$999); the plan override shows only for student and parent views, where it changes the result.
+
+## [Unreleased] - 2026-12-17 (Course unlocks: review fixes and a test site)
+
+- **Fixed.** Returning from the server's mock course-unlock checkout (Stripe not set up) showed "Payment received" and waited for an unlock that could never come. It now says it was a test checkout and that nothing was charged (`hooks/useCourseUnlocks.ts`, `parseCourseUnlockReturn`).
+- **Fixed.** A course the catalogue marks as needing no unlock was shown with a lock and opened the unlock dialog, though the server lets it be marked. The client now reads the catalogue too (`loadCourseCatalogue` in `services/courseAccess.ts`).
+- **Added.** The webhook records a course unlock paid by a delayed method on `checkout.session.async_payment_succeeded`. The checkout is card-only, so this is a guard for later.
+- **Added.** Tools → Billing → Course unlocks, for admins: why each course is open or locked, the newest unlocks with Revoke, a Grant form, and the catalogue switch (`components/CourseUnlocksPanel.tsx`, `services/courseUnlockAdminService.ts`).
+- **Added.** The GitHub Pages test site runs course unlocks with a test checkout that charges nothing, and a header button that opens the panel for every demo account. Every setting, grant, revoke, refund and expiry can be tried there, and it all stays in the browser (`services/courseUnlockDemo.ts`, `VITE_COURSE_UNLOCKS_DEMO`).
+
 ## [Unreleased] - 2026-12-15 (Handwritten answers: printed writing-prompt sheets)
 
 - **Changed.** A photo or PDF of a printed writing prompt (`pdf/exportWritingPrompt.ts`) now transcribes only the handwriting on its ANSWER lines and later ruled pages. The printed WRITING PROMPT heading, course line, verb and marks line, Name / Class / Date boxes, question, SCENARIO, "Full-mark answer" line, running heads and footer are left out. The transcription's notes say once that only the answer lines were read (`transcribeHandwriting` in `services/geminiService.ts`).

@@ -1,0 +1,172 @@
+name: Supabase setup
+
+# Sets up (or updates) the LIVE Supabase project behind the Vercel deployment.
+# It never runs by itself: start it from the Actions tab → "Supabase setup" →
+# Run workflow, and tick the steps you want. Every step is safe to repeat.
+#
+#   apply_schema     runs supabase/schema.sql (designed to be re-run; CI checks
+#                    that a second apply changes no data)
+#   admin_email      makes the account with this email an admin. Sign up in the
+#                    live app first, so the account exists.
+#   seed_curriculum  uploads public/courseData into the database as approved
+#                    content (supabase/seed.mjs). Re-run after content changes.
+#                    Owned by the admin_email account when one is given.
+#   signup_domains   who may make an account, e.g. education.nsw.gov.au
+#                    (comma list; "any" clears the limit). Only takes effect
+#                    once the Before User Created hook is on — see
+#                    projectDocs/GO-LIVE.md.
+#
+# Repository secrets it reads (Settings → Secrets and variables → Actions):
+#   SUPABASE_DB_URL            Supabase → Connect → "Session pooler" URI, with
+#                              the database password filled in. Not the
+#                              "Direct connection" one: that host is IPv6-only
+#                              and GitHub's runners cannot reach it.
+#   SUPABASE_URL               Supabase → Project Settings → API → Project URL
+#   SUPABASE_SERVICE_ROLE_KEY  Supabase → Project Settings → API keys →
+#                              service_role (secret). Seeding only.
+#
+# Nothing here touches the GitHub Pages test site, Stripe or course unlocks.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply_schema:
+        description: 'Apply supabase/schema.sql'
+        type: boolean
+        default: true
+      admin_email:
+        description: 'Make this account an admin (sign up in the app first)'
+        type: string
+        default: ''
+      seed_curriculum:
+        description: 'Upload the course library (public/courseData)'
+        type: boolean
+        default: false
+      signup_domains:
+        description: 'Allowed sign-up email domains, comma separated ("any" clears)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-live
+  cancel-in-progress: false
+
+jobs:
+  setup:
+    name: Set up the live database
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      ADMIN_EMAIL: ${{ inputs.admin_email }}
+      SIGNUP_DOMAINS: ${{ inputs.signup_domains }}
+    steps:
+      - name: Check secrets
+        run: |
+          missing=""
+          [ -n "$SUPABASE_DB_URL" ] || missing="$missing SUPABASE_DB_URL"
+          if [ "${{ inputs.seed_curriculum }}" = "true" ]; then
+            [ -n "${{ secrets.SUPABASE_URL }}" ] || missing="$missing SUPABASE_URL"
+            [ -n "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" ] || missing="$missing SUPABASE_SERVICE_ROLE_KEY"
+          fi
+          if [ -n "$missing" ]; then
+            echo "::error::Missing repository secret(s):$missing. See projectDocs/GO-LIVE.md."
+            exit 1
+          fi
+          case "$SUPABASE_DB_URL" in
+            *db.*.supabase.co*)
+              echo "::error::SUPABASE_DB_URL is the Direct connection string, which GitHub's runners cannot reach (IPv6 only). Use the Session pooler string from Supabase → Connect."
+              exit 1 ;;
+          esac
+
+      - uses: actions/checkout@v4
+
+      - name: Connect
+        run: |
+          psql --version
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -Atc "select 'Connected to Postgres ' || current_setting('server_version')"
+
+      - name: Apply schema
+        if: inputs.apply_schema
+        run: psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f supabase/schema.sql
+
+      - name: Make admin
+        if: inputs.admin_email != ''
+        run: |
+          n=$(psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -v email="$ADMIN_EMAIL" -At <<'SQL'
+          with target as (
+            select id from auth.users where lower(email) = lower(:'email')
+          ), updated as (
+            update public.profiles p set role = 'admin', updated_at = now()
+              from target where p.id = target.id
+            returning p.id
+          )
+          select count(*) from updated;
+          SQL
+          )
+          if [ "$n" != "1" ]; then
+            echo "::error::No account with that email. Sign up in the live app first, then run this again."
+            exit 1
+          fi
+          echo "Admin set." | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Set sign-up domains
+        if: inputs.signup_domains != ''
+        run: |
+          raw=$(echo "$SIGNUP_DOMAINS" | tr 'A-Z' 'a-z' | tr -d ' ')
+          if [ "$raw" = "any" ]; then
+            list=""
+          else
+            for d in $(echo "$raw" | tr ',' ' '); do
+              echo "$d" | grep -Eq '^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$' \
+                || { echo "::error::Not a plain email domain: $d"; exit 1; }
+            done
+            list="$raw"
+          fi
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -v domains="$list" -q <<'SQL'
+          update public.signup_settings
+             set allowed_email_domains = coalesce(string_to_array(nullif(:'domains', ''), ','), '{}'),
+                 updated_at = now();
+          SQL
+          echo "Sign-up domains: ${list:-any}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/setup-node@v4
+        if: inputs.seed_curriculum
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Seed the course library
+        if: inputs.seed_curriculum
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          npm ci --legacy-peer-deps
+          npm run content:check
+          if [ -n "$ADMIN_EMAIL" ]; then
+            SEED_ADMIN_ID=$(psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -v email="$ADMIN_EMAIL" -At <<'SQL'
+          select p.id from public.profiles p join auth.users u on u.id = p.id
+           where lower(u.email) = lower(:'email') and p.role = 'admin';
+          SQL
+            )
+            export SEED_ADMIN_ID
+          fi
+          node supabase/seed.mjs
+
+      - name: Report
+        if: always()
+        run: |
+          psql "$SUPABASE_DB_URL" -At -F ' ' <<'SQL' | tee -a "$GITHUB_STEP_SUMMARY" || true
+          select '| Check | Value |';
+          select '| --- | --- |';
+          select '| Tables in public | ' || count(*) || ' |' from information_schema.tables where table_schema = 'public';
+          select '| Sign-up hook function | ' || case when to_regprocedure('public.hook_before_user_created(jsonb)') is null then 'missing' else 'present' end || ' |';
+          select '| Courses | ' || (select count(*) from public.courses) || ' |' where to_regclass('public.courses') is not null;
+          select '| Prompts | ' || (select count(*) from public.prompts) || ' |' where to_regclass('public.prompts') is not null;
+          select '| Accounts | ' || (select count(*) from public.profiles) || ' |' where to_regclass('public.profiles') is not null;
+          select '| Admins | ' || (select count(*) from public.profiles where role = 'admin') || ' |' where to_regclass('public.profiles') is not null;
+          select '| Sign-up domains | ' || coalesce(nullif(array_to_string(allowed_email_domains, ', '), ''), 'any') || ' |' from public.signup_settings where to_regclass('public.signup_settings') is not null limit 1;
+          SQL

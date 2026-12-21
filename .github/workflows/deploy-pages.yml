@@ -60,6 +60,16 @@ jobs:
           # With a proxy origin configured this build is NOT static, so the
           # client should call it.
           VITE_STATIC_HOSTING: ${{ vars.API_BASE_URL == '' && 'true' || 'false' }}
+          # Course unlocks on, as a test site: unlocks are bought with a test checkout
+          # and kept in the browser, never charged (services/courseUnlockDemo.ts).
+          # Both are ignored once a Supabase project is configured.
+          VITE_COURSE_UNLOCKS_ENABLED: 'true'
+          VITE_COURSE_UNLOCKS_DEMO: 'true'
+          # The Pages copy is a test site with demo sign-ins, so it asks search
+          # engines not to list it. Its canonical link points at the public site
+          # when the SITE_URL repository variable is set (utils/seo.ts).
+          SEARCH_INDEXING: 'off'
+          SITE_URL: ${{ vars.SITE_URL }}
         run: npm run build
 
       # The bug this catches only ever appeared on the Pages build, so check the

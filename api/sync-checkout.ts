@@ -48,14 +48,14 @@ import {
   isStripeMisconfigured,
   priceToPlan,
   STRIPE_MISCONFIGURED_ERROR,
-} from './_lib/stripe';
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
+} from './_lib/stripe.js';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
 import {
   applySubscriptionUpsert,
   lastEventAtOf,
   linkStripeCustomer,
-} from './_lib/subscriptionSync';
+} from './_lib/subscriptionSync.js';
 
 interface RequestLike {
   method?: string;

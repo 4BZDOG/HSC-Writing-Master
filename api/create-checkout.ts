@@ -54,11 +54,11 @@ import {
   isStripeMisconfigured,
   resolveReturnBase,
   STRIPE_MISCONFIGURED_ERROR,
-} from './_lib/stripe';
-import { SCHOOL_SEAT_LIMITS } from './_lib/entitlements';
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
-import { isMissingColumnError } from './_lib/stripeLedger';
+} from './_lib/stripe.js';
+import { SCHOOL_SEAT_LIMITS } from './_lib/entitlements.js';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
+import { isMissingColumnError } from './_lib/stripeLedger.js';
 import {
   checkoutRequestKey,
   expireDisplacedCheckout,
@@ -69,7 +69,7 @@ import {
   type PurchaseRow,
   releaseCheckout,
   swapOpenCheckout,
-} from './_lib/openCheckout';
+} from './_lib/openCheckout.js';
 import {
   BENEFICIARY_HAS_PLAN_MESSAGE,
   BENEFICIARY_PURCHASE_PENDING_MESSAGE,
@@ -77,7 +77,7 @@ import {
   guardianPurchaseRefusal,
   type GuardianRefusal,
   NOT_A_GUARDIAN_MESSAGE,
-} from './_lib/guardianPurchase';
+} from './_lib/guardianPurchase.js';
 
 /** A canonical UUID, as Supabase writes profile ids. Anything else is not a student. */
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;

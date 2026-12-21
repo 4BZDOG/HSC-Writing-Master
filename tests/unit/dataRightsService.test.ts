@@ -43,11 +43,13 @@ vi.mock('../../services/entitlements', () => ({
   postBillingJson: (...args: unknown[]) => postBillingJson(...args),
 }));
 
-vi.mock('../../utils/storageUtils', () => ({
+vi.mock('../../utils/storageUtils', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../utils/storageUtils')>()),
   deleteUserProfile: (username: string) => deleteUserProfile(username),
 }));
 
 const { buildDataExport, deleteMyAccount } = await import('../../services/dataRightsService');
+const { saveStudentSubjects } = await import('../../services/studentSubjects');
 
 const makeUser = (overrides: Partial<User> = {}): User => ({
   username: 'student@example.com',
@@ -74,6 +76,7 @@ const makeUser = (overrides: Partial<User> = {}): User => ({
 
 beforeEach(() => {
   supabaseConfigured = true;
+  localStorage.clear();
   rpc.mockReset();
   eq.mockReset();
   from.mockClear();
@@ -122,6 +125,16 @@ describe('exporting my data', () => {
     expect(output.agreement?.version).toBe('1.0');
     expect(output.progress.questionsAnswered).toBe(4);
     expect(output.notes.length).toBeGreaterThan(0);
+  });
+
+  it('includes the subjects selected by the student', async () => {
+    const user = makeUser();
+    eq.mockResolvedValue({ data: [], error: null });
+    await saveStudentSubjects(user, { ids: ['course-test'], primaryId: 'course-test' });
+    expect((await buildDataExport(user)).subjects).toEqual({
+      ids: ['course-test'],
+      primaryId: 'course-test',
+    });
   });
 
   it('says so when responses could not be read, rather than implying there are none', async () => {

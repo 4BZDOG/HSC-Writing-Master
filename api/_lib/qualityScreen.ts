@@ -14,7 +14,7 @@
  * NOTE: this directory is prefixed with `_`, so Vercel does not treat it as an
  * API route — it is a plain shared library.
  */
-import { runAiProxy, type ProviderKeys } from './providers';
+import { runAiProxy, type ProviderKeys } from './providers.js';
 
 export type ScreenableKind = 'prompt' | 'sample_answer';
 

@@ -1,33 +1,83 @@
 // pdf/exportWritingPrompt.ts
 //
-// A printable writing prompt: the question, its scenario and a ruled answer
-// space sized to the marks, as a vector PDF (A4 by default, Letter on request).
+// A printable writing prompt. Page 1 carries the question, its scenario and the
+// student's ruled response space, sized to the marks. A longer answer carries on
+// over full pages of ruled lines. The marking always comes last, on its own page.
+// Every page is drawn in the product's letterhead (the brand mark, the band strip)
+// and the verb's tier colour, so a printed sheet reads as the same product as the
+// screen.
+//
+// Page 1, top to bottom:
+//   - the letterhead, closed by the band strip;
+//   - the syllabus breadcrumb, across the full width on ONE line, shortened word by
+//     word from its longest part (`fitCrumbs`) rather than wrapped;
+//   - the masthead: the command verb in the display voice, its NESA meaning beneath,
+//     and the Name / Class / Date fill-ins on the right (a signed-in student's name
+//     and the date are filled in already);
+//   - the question as the hero, large, with its command verb and syllabus terms in
+//     bold, the way the question card emphasises them on screen;
+//   - the stat strip: marks, full-mark length, suggested time and the top band;
+//   - how to answer: the verb's method, linking words and what a full-mark answer
+//     holds, from the same command-term data the "How to answer" card reads;
+//   - the scenario, then the response.
+//
+// The marking page holds the marker's result boxes, a code that opens this
+// question in the app for live marking, the stored marking ladder (each row with
+// the band it earns), the syllabus key terms, what markers look for and the common
+// mistakes, then a ruled space for feedback. Everything on it is stored on the
+// question, so printing needs no AI call. The per-criterion breakdown in the app's
+// feedback is written by the marker model for each answer, so it is not printed.
 //
 // The print rules are the ones the Maths, Puzzle and Sudoku sheets follow:
 //   - rules are grey enough to survive a greyscale laser, and the text is ink
 //     black or secondary grey at 4.5:1 or better;
-//   - a heavy black rule closes the head, above the question;
-//   - Name / Class / Date fill-in lines sit in the head when the teacher keeps
-//     them on (the same preference the report exports use);
+//   - band colours are fills; band text takes the ink step (`bandInkColor`);
 //   - writing rules sit on an 8 mm pitch, the pitch the maths worksheets use for
 //     working, so a pen has room between them.
 //
-// The answer space comes from the marks. A full-mark answer's upper word count
+// The response space comes from the marks. A full-mark answer's upper word count
 // (`getFullMarkWordRange`) is divided by the words a line of handwriting holds,
-// so a 2-mark answer gets a few lines and a 20-mark essay gets several pages.
+// so a 2-mark answer gets a few lines.
 
-import { getCommandTermInfo, getFullMarkWordRange, getRecommendedTime } from '../data/commandTerms';
+import qrcode from 'qrcode-generator';
+import {
+  getFullMarkWordRange,
+  getPromptTermInfo,
+  getRecommendedTime,
+  getStructureExpectation,
+} from '../data/commandTerms';
 import type { Prompt } from '../types';
 import { normalizeContent, toText } from './text';
-import { parseMarkingCriteria } from '../utils/markingGuideParse';
+import {
+  isBandLabelled,
+  parseMarkingCriteria,
+  questionCeilingBand,
+} from '../utils/markingGuideParse';
+import {
+  collectStrategyDetail,
+  displayStepText,
+  groupStrategyMoves,
+  parseStrategyTip,
+  splitMethodMoves,
+} from '../utils/strategyTip';
+import { withIndefiniteArticle } from '../utils/grammar';
 import { FONT_FAMILY, FontSource, loadInterFont, loadJsPdf } from './fontLoader';
+import { bandRgb, drawBrandStrip } from './brand';
+import { bandInkColor } from './buildBlocks';
+import { parseInlineSpans, spansToText } from './inline';
+import { wrapRich } from './wrapRich';
 import {
   createMeasurer,
+  drawDisplayLine,
   drawFields,
   drawFooter,
+  drawLetterhead,
   drawLines,
+  FieldValues,
   HELVETICA,
+  measureDisplayLine,
   TextStyleCtx,
+  tint,
 } from './helpers';
 import {
   formatDate,
@@ -40,7 +90,9 @@ import {
 import { domToast } from './toast';
 import {
   FontStyle,
+  InlineSpan,
   JsPdfLike,
+  LETTERHEAD,
   MM_PER_PT,
   PAGE_DIMENSIONS,
   PAGE_MARGIN_MM,
@@ -62,15 +114,31 @@ export const MIN_ANSWER_LINES = 3;
 
 /** Space kept clear above the footer for its disclaimer and rule. */
 const FOOTER_RESERVE_MM = 14;
-/** The ruled head's heavy rule: 1.5 pt, the same weight as the other sheets. */
-const HEAD_RULE_MM = 0.53;
 const HAIRLINE_MM = 0.2;
+/** The rule under the masthead: a little heavier than a hairline, in the verb's tier colour. */
+const ACCENT_RULE_MM = 0.6;
 /** Right-hand column for the Name / Class / Date fill-ins. */
 const FIELDS_WIDTH_MM = 62;
-/** Tick boxes on the reverse page: a 4 mm square, as a student can tick with a pen. */
+/** Tick boxes: a 4 mm square, as a student can tick with a pen. */
 const TICK_MM = 4;
-/** Where a ladder row's description starts, clear of its tick box and mark label. */
+/** Where a ladder row's description starts, clear of its tick box, mark label and band. */
 const LADDER_TEXT_LEFT_MM = 34;
+/** A section label's tier bar: short, and centred on the capitals beside it. */
+const BAR_W_MM = 5;
+const BAR_H_MM = 0.9;
+const LABEL_INDENT_MM = 7;
+/** The stat strip's height: a label over a value, between two hairlines. */
+const STAT_STRIP_MM = 12.5;
+/** The hero question: large enough to be the first thing read, in ink. */
+export const QUESTION_PT = 15;
+const QUESTION_LEADING = 1.32;
+/** The question's tier bar, and the indent its text takes beside it. */
+const QUESTION_BAR_MM = 1.2;
+const QUESTION_INDENT_MM = 5;
+/** The breadcrumb, one line across the full width. */
+const CRUMB_PT = 8;
+/** The QR code that opens the question for live marking: big enough for a phone at arm's length. */
+const QR_MM = 28;
 const EPS = 1e-6;
 
 type RGB = [number, number, number];
@@ -80,13 +148,17 @@ const INK: RGB = [17, 17, 17];
 const MUTED: RGB = [100, 116, 139];
 /** Fill-in labels and their rules: darker than the writing rules so they read on a laser. */
 const FIELD_GREY: RGB = [110, 110, 110];
-/** Writing rules: visible when printed greyscale, lighter than the ink. */
+/** Writing rules and hairlines: visible when printed greyscale, lighter than the ink. */
 const WRITE_RULE: RGB = [140, 140, 140];
 
 const DISCLAIMER =
   'Practice prompt from HSC Writing Coach. Length and time guides are estimates, not NESA requirements.';
 
 const RENDER_TEXT = 'The writing prompt could not be drawn. Try again.';
+
+/** The separator between breadcrumb parts, as the screen's breadcrumb draws it. */
+export const CRUMB_SEPARATOR = '  \u203a  ';
+const ELLIPSIS = '\u2026';
 
 /**
  * The ruled answer rows a prompt needs: the upper end of its full-mark word range,
@@ -103,7 +175,10 @@ export const guidanceFor = (
   verb?: Prompt['verb']
 ): { minWords: number; maxWords: number; minutes: number } => {
   const [minWords, maxWords] = getFullMarkWordRange(marks);
-  const minutes = Math.max(1, Math.round(getRecommendedTime(marks, getCommandTermInfo(verb)) / 60));
+  const minutes = Math.max(
+    1,
+    Math.round(getRecommendedTime(marks, getPromptTermInfo({ verb })) / 60)
+  );
   return { minWords, maxWords, minutes };
 };
 
@@ -120,21 +195,215 @@ export const writingPromptFilename = (prompt: PromptForSheet): string =>
 /** The fields a printed prompt needs. A full `Prompt` satisfies this. */
 export type PromptForSheet = Pick<
   Prompt,
-  'question' | 'verb' | 'totalMarks' | 'scenario' | 'markingCriteria' | 'keywords'
+  | 'question'
+  | 'verb'
+  | 'totalMarks'
+  | 'scenario'
+  | 'markingCriteria'
+  | 'keywords'
+  | 'bandCeiling'
+  | 'markerNotes'
+  | 'commonStudentErrors'
 >;
+
+/**
+ * Who printed the sheet, when they are signed in. A student's name goes on the
+ * Name line with the date; a teacher prints for a class, so their name goes in the
+ * letterhead as the person who set it and the Name line stays blank for a pen.
+ */
+export interface SheetPrinter {
+  name: string;
+  role: 'student' | 'teacher';
+}
 
 export interface ExportWritingPromptOptions {
   prompt: PromptForSheet;
-  /** Where the prompt sits in the course, e.g. "Module C › The craft of writing". */
-  context?: string;
+  /** The course the question belongs to, e.g. "Software Engineering". */
+  course?: string;
+  /** The course's syllabus year when it is not the Year 12 default, e.g. "Year 11". */
+  courseYear?: string;
+  /** The syllabus path under the course: topic, sub-topic, then dot point. */
+  path?: string[];
   pageSize?: PageSizeName;
-  /** Name / Class / Date fill-in lines in the head of the first page. */
+  /** Name / Class / Date fill-in lines in the masthead of the first page. */
   showFields?: boolean;
+  /** The signed-in person printing, if any. */
+  printedBy?: SheetPrinter;
+  /** The date the sheet is printed. Today when absent. */
+  printedOn?: Date;
+  /** The link that opens this question in the app, for live marking (see `buildAssignmentLink`). */
+  liveUrl?: string;
   filename?: string;
   fontSources?: FontSource[];
   onToast?: ToastFn;
   onProgress?: ProgressFn;
 }
+
+/**
+ * The breadcrumb's parts, fitted to ONE line of `maxWidthMm`.
+ *
+ * Nothing is dropped and nothing wraps. While the line is too long, the widest part
+ * after the first (the course, which is short and names the sheet) gives up its
+ * last word, and an ellipsis stands in for what went. Every part keeps its opening
+ * words, which are the readable ones, and the longest part (usually the dot point)
+ * shortens first, so the parts end up balanced rather than one of them vanishing.
+ * Only when no part has a word left to give is the widest clipped by characters.
+ *
+ * `measure(text, index)` is the width of part `index` as it will be drawn, so the
+ * caller can draw the course in bold; index -1 is the separator.
+ */
+export const fitCrumbs = (
+  segments: string[],
+  maxWidthMm: number,
+  measure: (text: string, index: number) => number
+): string[] => {
+  const parts = segments.map((s) => toText(s).trim()).filter(Boolean);
+  if (parts.length === 0) return [];
+  const words = parts.map((p) => p.split(/\s+/));
+  const cut = parts.map(() => false);
+  const chars: Array<string | null> = parts.map(() => null);
+  const textOf = (i: number): string => {
+    if (chars[i] !== null) return chars[i] as string;
+    const joined = words[i].join(' ');
+    return cut[i] ? joined.replace(/[\s,;:.\-\u2013\u2014(]+$/, '') + ELLIPSIS : joined;
+  };
+  const sepWidth = measure(CRUMB_SEPARATOR, -1);
+  const total = () =>
+    parts.reduce((sum, _, i) => sum + measure(textOf(i), i), 0) + sepWidth * (parts.length - 1);
+  const first = parts.length > 1 ? 1 : 0;
+
+  while (total() > maxWidthMm + EPS) {
+    let pick = -1;
+    let widest = -1;
+    for (let i = first; i < parts.length; i++) {
+      if (words[i].length <= 1) continue;
+      const w = measure(textOf(i), i);
+      if (w > widest) {
+        widest = w;
+        pick = i;
+      }
+    }
+    if (pick < 0) break;
+    words[pick] = words[pick].slice(0, -1);
+    cut[pick] = true;
+  }
+
+  // Still too long: a part of one long word, or a long course. Clip the widest.
+  let guard = 2000;
+  while (total() > maxWidthMm + EPS && guard-- > 0) {
+    let pick = 0;
+    for (let i = 1; i < parts.length; i++) {
+      if (measure(textOf(i), i) > measure(textOf(pick), pick)) pick = i;
+    }
+    const current = textOf(pick).replace(new RegExp(`${ELLIPSIS}$`), '');
+    if (current.length <= 1) break;
+    chars[pick] = current.slice(0, -1).trimEnd() + ELLIPSIS;
+  }
+  return parts.map((_, i) => textOf(i));
+};
+
+/** How to answer the question: what the "How to answer" card shows, as plain parts. */
+export interface AnswerGuide {
+  term: string;
+  /** The NESA glossary meaning of the verb. */
+  definition: string;
+  /** The method, in order. The first step leads. */
+  steps: string[];
+  /** Words that carry the verb, such as "because, leads to". */
+  words: string[];
+  /** A sentence shape to borrow, when the verb's tip gives one. */
+  shapes: string[];
+  /** What a full-mark answer holds: one or more alternatives. */
+  fullMark: string[];
+  /** What to avoid: the tip's closing caveat. */
+  watch: string[];
+  /** The highest band the question awards. */
+  band: number;
+}
+
+/**
+ * The verb's guidance, from the command-term data the app's "How to answer" card
+ * and the marker read (`parseStrategyTip`, `getStructureExpectation`), so the sheet
+ * gives the same advice as the screen.
+ */
+export const howToAnswerFor = (
+  prompt: Pick<PromptForSheet, 'verb' | 'totalMarks' | 'bandCeiling'>
+): AnswerGuide => {
+  const info = getPromptTermInfo(prompt);
+  const moves = groupStrategyMoves(parseStrategyTip(info.tip));
+  const { method, watch } = splitMethodMoves(moves);
+  const { terms, examples } = collectStrategyDetail(moves);
+  const fullMark = getStructureExpectation(prompt.totalMarks)
+    .replace(/\.$/, '')
+    .split(/\s+OR\s+/)
+    .map((alt) => `${alt.charAt(0).toUpperCase()}${alt.slice(1)}.`);
+  return {
+    term: info.term,
+    definition: info.definition,
+    steps: method.map((move) => displayStepText(move.text)),
+    words: terms,
+    shapes: examples,
+    fullMark,
+    watch: watch.map((move) => move.text),
+    band: questionCeilingBand(prompt.totalMarks, prompt.verb, prompt.bandCeiling),
+  };
+};
+
+/** The fill-ins a signed-in student's sheet arrives with: their name and the date. */
+export const fieldValuesFor = (printedBy: SheetPrinter | undefined, date: string): FieldValues =>
+  printedBy?.role === 'student' && printedBy.name.trim()
+    ? { Name: printedBy.name.trim(), Date: date }
+    : {};
+
+/** The link as a reader would type it: no scheme, no query. */
+export const displayUrl = (url: string): string => {
+  try {
+    const parsed = new URL(url);
+    return `${parsed.host}${parsed.pathname}`.replace(/\/$/, '');
+  } catch {
+    return url;
+  }
+};
+
+/**
+ * Draw a QR code for `url`, `size` mm square, quiet zone included. Each run of dark
+ * modules in a row is one rectangle, so a code is a few hundred fills, not thousands.
+ * Returns false when the link cannot be encoded, and the sheet goes on without it.
+ */
+const drawQr = (doc: JsPdfLike, url: string, x: number, y: number, size: number): boolean => {
+  let qr: ReturnType<typeof qrcode>;
+  try {
+    qr = qrcode(0, 'M');
+    qr.addData(url);
+    qr.make();
+  } catch {
+    return false;
+  }
+  const n = qr.getModuleCount();
+  const quiet = 2;
+  const cell = size / (n + quiet * 2);
+  doc.setFillColor(...INK);
+  for (let r = 0; r < n; r++) {
+    let c = 0;
+    while (c < n) {
+      if (!qr.isDark(r, c)) {
+        c++;
+        continue;
+      }
+      const start = c;
+      while (c < n && qr.isDark(r, c)) c++;
+      // A hair of overlap closes the seams some viewers leave between rows.
+      doc.rect(
+        x + (quiet + start) * cell,
+        y + (quiet + r) * cell,
+        (c - start) * cell,
+        cell + 0.02,
+        'F'
+      );
+    }
+  }
+  return true;
+};
 
 /**
  * Generate and save a printable PDF of one writing prompt. Resolves with the page
@@ -179,7 +448,7 @@ export const exportWritingPromptPdf = async (
   };
 
   const exportId = makeExportId();
-  const dateStr = formatDate();
+  const dateStr = formatDate(opts.printedOn);
   const margin = PAGE_MARGIN_MM;
   const left = margin;
   const right = dims.width - margin;
@@ -195,57 +464,92 @@ export const exportWritingPromptPdf = async (
   const scenario = prompt.scenario ? normalizeContent(prompt.scenario) : '';
   const verbLabel = String(prompt.verb ?? 'Question').toUpperCase();
   const marksLabel = `${prompt.totalMarks} ${prompt.totalMarks === 1 ? 'mark' : 'marks'}`;
+  const courseName = opts.course?.trim() ?? '';
+  const courseYear = opts.courseYear?.trim() ?? '';
+  const pathParts = (opts.path ?? []).map((part) => part.trim()).filter(Boolean);
+  const pathLine = pathParts.join(' › ');
   const runningHead = `Writing prompt · ${verbLabel} · ${marksLabel}`;
-  const backHead = `Back of page 1 · ${verbLabel} · ${marksLabel}`;
+  const markingHead = `Marking · ${verbLabel} · ${marksLabel}`;
   const { minWords, maxWords, minutes } = guidanceFor(prompt.totalMarks, prompt.verb);
   const answerRows = answerLinesFor(prompt.totalMarks);
+  const guide = howToAnswerFor(prompt);
+  const keywords = [
+    ...new Set((prompt.keywords ?? []).map((k) => toText(k).trim()).filter(Boolean)),
+  ];
+  const printer = opts.printedBy?.name.trim() ? opts.printedBy : undefined;
+  const fieldValues = fieldValuesFor(printer, dateStr);
+  // The question's tier, in the product's colour for it. Fills only: text stays ink.
+  const tier = getPromptTermInfo(prompt).tier;
+  const accent = bandRgb(tier);
+  const accentInk = bandInkColor(tier);
 
   progress(0.35, 'Laying out the prompt…');
   try {
-    /** The reverse of page 1 is drawn once, straight after it. */
-    let backDrawn = false;
+    /** One rule-and-pitch run of writing lines, from the cursor down. */
+    const drawRuledRows = (rows: number) => {
+      doc.setDrawColor(...WRITE_RULE);
+      doc.setLineWidth(HAIRLINE_MM);
+      for (let k = 1; k <= rows; k++) {
+        const ry = y + k * ANSWER_PITCH_MM;
+        doc.line(left, ry, right, ry);
+      }
+      y += rows * ANSWER_PITCH_MM;
+    };
 
-    /** Open a page with a quiet running head, so a loose sheet still says what it is. */
-    const openPage = (back: boolean) => {
+    /**
+     * Open a page with a quiet running head, so a loose sheet still says what it is:
+     * the BAND 6 wordmark in the display voice, then what the page holds, and the
+     * course on the right.
+     */
+    const openPage = (head: string) => {
       doc.addPage();
       pages += 1;
       y = top;
       const base = top + 3;
-      drawLines(doc, [back ? backHead : runningHead], {
+      drawDisplayLine(doc, 'BAND 6', { ...ctx, x: left, y: base, fontPt: 8, color: INK });
+      const markW = measureDisplayLine(doc, 'BAND 6', ctx, 8);
+      drawLines(doc, [head], {
         ...ctx,
-        x: left,
+        x: left + markW + 3,
         y: base,
         fontPt: 8,
         style: 'normal',
         color: MUTED,
         lineHeightFactor: 1.2,
       });
+      if (courseName) {
+        drawLines(doc, [courseName], {
+          ...ctx,
+          x: right,
+          y: base,
+          fontPt: 8,
+          style: 'bold',
+          color: MUTED,
+          align: 'right',
+          lineHeightFactor: 1.2,
+        });
+      }
       doc.setDrawColor(...WRITE_RULE);
       doc.setLineWidth(HAIRLINE_MM);
       doc.line(left, base + 2, right, base + 2);
       y = base + 6;
     };
 
-    /** Writing goes on to a new page. The first page after page 1 is the reverse side, so it prints on the back of it. */
-    const newPage = () => {
-      if (!backDrawn) {
-        backDrawn = true;
-        openPage(true);
-        drawBackContent();
-      }
-      openPage(false);
-    };
+    /** Writing carries on to a new page, under the running head. */
+    const newPage = () => openPage(runningHead);
 
     /**
      * Draw wrapped text from the cursor, moving to a new page when the lines run
-     * out of room. `y` is the top of the next line box.
+     * out of room. `y` is the top of the next line box. Spans carry the bold.
      */
-    const flow = (
-      raw: string,
-      run: { fontPt: number; style: FontStyle; color: RGB; factor: number }
+    const flowSpans = (
+      spans: InlineSpan[],
+      run: { fontPt: number; style: FontStyle; color: RGB; factor: number; indent?: number },
+      onChunk?: (top: number, height: number) => void
     ) => {
+      const indent = run.indent ?? 0;
       const lineMm = run.fontPt * run.factor * MM_PER_PT;
-      const lines = measurer.wrap(toText(raw), width, run.fontPt, run.style);
+      const lines = wrapRich(spans, width - indent, run.fontPt, measurer);
       let i = 0;
       while (i < lines.length) {
         const room = Math.floor((bottom - y) / lineMm + EPS);
@@ -255,48 +559,59 @@ export const exportWritingPromptPdf = async (
           continue;
         }
         const take = Math.min(room, lines.length - i);
-        drawLines(doc, lines.slice(i, i + take), {
-          ...ctx,
-          x: left,
-          y: y + run.fontPt * MM_PER_PT * 0.8,
-          fontPt: run.fontPt,
-          style: run.style,
-          color: run.color,
-          lineHeightFactor: run.factor,
-          align: 'left',
-        });
+        const chunk = lines.slice(i, i + take);
+        onChunk?.(y, take * lineMm);
+        drawLines(
+          doc,
+          chunk.map((line) => spansToText(line)),
+          {
+            ...ctx,
+            x: left + indent,
+            y: y + run.fontPt * MM_PER_PT * 0.8,
+            fontPt: run.fontPt,
+            style: run.style,
+            color: run.color,
+            lineHeightFactor: run.factor,
+            align: 'left',
+            richLines: chunk,
+          }
+        );
         y += take * lineMm;
         i += take;
       }
     };
 
-    /** A small caps-style label above a block, such as ANSWER or SCENARIO. */
-    const label = (text: string) => {
-      if (bottom - y < 8) newPage();
+    /** Plain text, flowed as one span. */
+    const flow = (
+      raw: string,
+      run: { fontPt: number; style: FontStyle; color: RGB; factor: number }
+    ) => flowSpans([{ text: toText(raw), style: run.style }], run);
+
+    /** A section label at `x`: a short bar in the verb's tier colour, then the caps. */
+    const drawLabelAt = (text: string, x: number, atY: number) => {
+      doc.setFillColor(accent[0], accent[1], accent[2]);
+      doc.rect(x, atY + 1.2, BAR_W_MM, BAR_H_MM, 'F');
       drawLines(doc, [text], {
         ...ctx,
-        x: left,
-        y: y + 2.6,
+        x: x + LABEL_INDENT_MM,
+        y: atY + 2.6,
         fontPt: 8,
         style: 'bold',
         color: INK,
         lineHeightFactor: 1.2,
       });
+    };
+
+    /** A section label across the page. */
+    const drawSectionLabel = (text: string) => {
+      drawLabelAt(text, left, y);
       y += 4.5;
     };
 
-    /** A small label on the reverse page. Its content is short, so it never starts a page itself. */
-    const backLabel = (text: string) => {
-      drawLines(doc, [text], {
-        ...ctx,
-        x: left,
-        y: y + 2.6,
-        fontPt: 8,
-        style: 'bold',
-        color: INK,
-        lineHeightFactor: 1.2,
-      });
-      y += 4.5;
+    /** A section label on page 1, which moves to a new page when it would sit at the foot. */
+    const label = (text: string) => {
+      if (bottom - y < 8) newPage();
+      drawSectionLabel(text);
     };
 
     /** A tick box a student can mark with a pen, centred on the text beside it at this baseline. */
@@ -307,36 +622,324 @@ export const exportWritingPromptPdf = async (
       doc.setLineWidth(HAIRLINE_MM);
     };
 
+    /** A placeholder line in muted text, for a question with nothing stored for a section. */
+    const drawEmptyNote = (text: string) => {
+      drawLines(doc, [text], {
+        ...ctx,
+        x: left,
+        y: y + 2.8,
+        fontPt: 9,
+        style: 'normal',
+        color: MUTED,
+        lineHeightFactor: 1.3,
+      });
+      y += 7;
+    };
+
+    /** A small caps heading inside a panel, in secondary grey. */
+    const drawEyebrow = (text: string, x: number, baseline: number) =>
+      drawLines(doc, [text], {
+        ...ctx,
+        x,
+        y: baseline,
+        fontPt: 6.8,
+        style: 'bold',
+        color: MUTED,
+        lineHeightFactor: 1.2,
+      });
+
+    // ---- The breadcrumb: one line, the full width -------------------------
     /**
-     * The reverse of page 1: the question's stored marking ladder and its syllabus
-     * key terms, each with a tick box. Both are stored on the question, so the
-     * sheet needs no AI call to print them. The feedback's own tick boxes are
-     * generated per response and cannot be printed in advance.
+     * The course in bold ink with its year beside it, then the syllabus path in
+     * secondary grey, the dot point (where the question sits) back in ink. Parts
+     * shorten word by word to keep it to one line (see `fitCrumbs`).
      */
-    const drawBackContent = () => {
-      const ladder = parseMarkingCriteria(
-        prompt.markingCriteria ?? '',
-        prompt.totalMarks,
-        getCommandTermInfo(prompt.verb).tier
+    const drawCrumbs = (baseline: number) => {
+      const segments = [courseName, ...pathParts].filter(Boolean);
+      if (segments.length === 0) return false;
+      const hasCourse = !!courseName;
+      const yearText = hasCourse && courseYear ? courseYear : '';
+      const yearW = yearText ? measurer.measure(yearText, CRUMB_PT - 1, 'bold') + 2.4 : 0;
+      const styleOf = (i: number): FontStyle => (hasCourse && i === 0 ? 'bold' : 'normal');
+      const fitted = fitCrumbs(segments, width, (text, i) =>
+        i < 0
+          ? measurer.measure(text, CRUMB_PT, 'normal')
+          : measurer.measure(text, CRUMB_PT, styleOf(i)) + (i === 0 ? yearW : 0)
       );
+      let x = left;
+      const sepW = measurer.measure(CRUMB_SEPARATOR, CRUMB_PT, 'normal');
+      fitted.forEach((text, i) => {
+        const last = i === fitted.length - 1;
+        const colour = (hasCourse && i === 0) || last ? INK : MUTED;
+        drawLines(doc, [text], {
+          ...ctx,
+          x,
+          y: baseline,
+          fontPt: CRUMB_PT,
+          style: styleOf(i),
+          color: colour,
+          lineHeightFactor: 1.2,
+        });
+        x += measurer.measure(text, CRUMB_PT, styleOf(i));
+        if (i === 0 && yearText) {
+          drawLines(doc, [yearText], {
+            ...ctx,
+            x: x + 2.4,
+            y: baseline,
+            fontPt: CRUMB_PT - 1,
+            style: 'bold',
+            color: accentInk,
+            lineHeightFactor: 1.2,
+          });
+          x += yearW;
+        }
+        if (!last) {
+          drawLines(doc, [CRUMB_SEPARATOR], {
+            ...ctx,
+            x,
+            y: baseline,
+            fontPt: CRUMB_PT,
+            style: 'normal',
+            color: MUTED,
+            lineHeightFactor: 1.2,
+          });
+          x += sepW;
+        }
+      });
+      return true;
+    };
+
+    // ---- How to answer --------------------------------------------------------
+    /**
+     * The verb's method on the left, numbered; the words that carry it, a sentence
+     * shape, what a full-mark answer holds and what to avoid on the right. Measured
+     * before it is drawn, so the panel never splits across a page.
+     */
+    const drawHowToAnswer = () => {
+      const pad = 3;
+      const gap = 6;
+      const leftW = (width - pad * 2 - gap) * 0.55;
+      const rightW = width - pad * 2 - gap - leftW;
+      const bodyPt = 8.8;
+      const bodyMm = bodyPt * 1.32 * MM_PER_PT;
+      const numW = 4.5;
+
+      const stepLines = guide.steps.map((step) =>
+        measurer.wrap(toText(step), leftW - numW, bodyPt, 'normal')
+      );
+      type Part = { eyebrow: string; lines: string[]; style: FontStyle };
+      // The left column is what to do: the method, then what full marks need. The
+      // right is how to sound: the words, a sentence shape, and what to avoid.
+      const leftParts: Part[] = [];
+      leftParts.push({
+        eyebrow: guide.fullMark.length > 1 ? 'FULL MARKS NEED ONE OF' : 'FULL MARKS NEED',
+        lines: guide.fullMark.flatMap((alt, i) =>
+          measurer.wrap(
+            `${guide.fullMark.length > 1 ? (i > 0 ? 'or ' : '') : ''}${toText(alt)}`,
+            leftW,
+            bodyPt,
+            'normal'
+          )
+        ),
+        style: 'normal',
+      });
+      const rightParts: Part[] = [];
+      if (guide.words.length) {
+        rightParts.push({
+          eyebrow: 'WORDS THAT DO THE WORK',
+          lines: measurer.wrap(guide.words.join('  ·  '), rightW, bodyPt, 'bold'),
+          style: 'bold',
+        });
+      }
+      for (const shape of guide.shapes.slice(0, 1)) {
+        rightParts.push({
+          eyebrow: 'A SENTENCE SHAPE TO BORROW',
+          lines: measurer.wrap(toText(shape), rightW, bodyPt, 'normal'),
+          style: 'normal',
+        });
+      }
+      if (guide.watch.length) {
+        rightParts.push({
+          eyebrow: 'WATCH FOR',
+          lines: measurer.wrap(toText(guide.watch.join(' ')), rightW, bodyPt, 'normal'),
+          style: 'normal',
+        });
+      }
+      const eyebrowMm = 4;
+      const partGap = 2.2;
+      const partsH = (parts: Part[], gapFirst: boolean) =>
+        parts.reduce(
+          (sum, part, i) =>
+            sum + eyebrowMm + part.lines.length * bodyMm + (i > 0 || gapFirst ? partGap : 0),
+          0
+        );
+      const stepsH =
+        guide.steps.length > 0
+          ? eyebrowMm + stepLines.reduce((sum, lines) => sum + lines.length * bodyMm + 1, 0)
+          : 0;
+      const leftH = stepsH + partsH(leftParts, stepsH > 0);
+      const rightH = partsH(rightParts, false);
+      const boxH = Math.max(leftH, rightH) + pad * 2;
+
+      if (bottom - y < boxH + 6) newPage();
+      drawSectionLabel(`HOW TO ANSWER ${withIndefiniteArticle(guide.term).toUpperCase()} QUESTION`);
+      const boxTop = y + 0.5;
+      // A wash of the tier colour, light enough to print as a pale grey.
+      const wash = tint(accent, 0.9);
+      doc.setFillColor(wash[0], wash[1], wash[2]);
+      doc.rect(left, boxTop, width, boxH, 'F');
+      doc.setFillColor(accent[0], accent[1], accent[2]);
+      doc.rect(left, boxTop, 0.8, boxH, 'F');
+
+      // Left: the method.
+      let ly = boxTop + pad + 2.6;
+      if (guide.steps.length) {
+        drawEyebrow('METHOD', left + pad, ly);
+        ly += eyebrowMm - 2.6 + bodyPt * MM_PER_PT * 0.8 + 0.4;
+        stepLines.forEach((lines, i) => {
+          drawLines(doc, [`${i + 1}`], {
+            ...ctx,
+            x: left + pad,
+            y: ly,
+            fontPt: bodyPt,
+            style: 'bold',
+            color: accentInk,
+            lineHeightFactor: 1.32,
+          });
+          drawLines(doc, lines, {
+            ...ctx,
+            x: left + pad + numW,
+            y: ly,
+            fontPt: bodyPt,
+            style: 'normal',
+            color: INK,
+            lineHeightFactor: 1.32,
+          });
+          ly += lines.length * bodyMm + 1;
+        });
+      }
+
+      /** A column of headed parts from `startY`; returns where it ends. */
+      const drawParts = (parts: Part[], x: number, startY: number, gapFirst: boolean) => {
+        let py = startY;
+        parts.forEach((part, i) => {
+          if (i > 0 || gapFirst) py += partGap;
+          drawEyebrow(part.eyebrow, x, py + 2.6);
+          py += eyebrowMm;
+          drawLines(doc, part.lines, {
+            ...ctx,
+            x,
+            y: py + bodyPt * MM_PER_PT * 0.8,
+            fontPt: bodyPt,
+            style: part.style,
+            color: INK,
+            lineHeightFactor: 1.32,
+          });
+          py += part.lines.length * bodyMm;
+        });
+        return py;
+      };
+      drawParts(leftParts, left + pad, boxTop + pad + stepsH, stepsH > 0);
+
+      // Right: the words, a shape and the caveat.
+      drawParts(rightParts, left + pad + leftW + gap, boxTop + pad, false);
+      y = boxTop + boxH;
+    };
+
+    /**
+     * The marking page, always last: the marker's result, a code that opens the
+     * question for live marking, the stored marking ladder with the band each row
+     * earns, the syllabus key terms, what markers look for and the common
+     * mistakes, then a ruled space for feedback. All of it is stored on the
+     * question, so the sheet needs no AI call to print it.
+     */
+    const drawMarkingPage = () => {
+      openPage(markingHead);
+      const ladder = parseMarkingCriteria(prompt.markingCriteria ?? '', prompt.totalMarks, tier);
       const ensureRoom = (h: number) => {
-        if (y + h > bottom) openPage(true);
+        if (y + h > bottom) openPage(markingHead);
       };
       const ladderLineMm = 9.5 * 1.3 * MM_PER_PT;
 
-      backLabel('MARKING LADDER');
-      if (ladder.length === 0) {
-        ensureRoom(7);
-        drawLines(doc, ['No marking ladder is stored for this question.'], {
+      // ---- Result, and live marking -------------------------------------------
+      const liveUrl = opts.liveUrl?.trim() ?? '';
+      const panelH = liveUrl ? QR_MM + 2 : 17;
+      const panelTop = y;
+      // The marker's result: a box for the mark out of the total, and one for the band.
+      drawEyebrow('RESULT', left, panelTop + 3);
+      const boxTop = panelTop + 5;
+      const boxH = 11;
+      doc.setDrawColor(...INK);
+      doc.setLineWidth(0.35);
+      doc.rect(left, boxTop, 17, boxH, 'S');
+      drawLines(doc, [`/ ${prompt.totalMarks}`], {
+        ...ctx,
+        x: left + 19.5,
+        y: boxTop + 7.6,
+        fontPt: 13,
+        style: 'bold',
+        color: INK,
+        lineHeightFactor: 1.2,
+      });
+      const bandX = left + 38;
+      drawDisplayLine(doc, 'BAND', { ...ctx, x: bandX, y: boxTop + 7.6, fontPt: 13, color: INK });
+      const bandWordW = measureDisplayLine(doc, 'BAND', ctx, 13);
+      doc.setDrawColor(...INK);
+      doc.setLineWidth(0.35);
+      doc.rect(bandX + bandWordW + 2.5, boxTop, 11, boxH, 'S');
+      doc.setLineWidth(HAIRLINE_MM);
+
+      if (liveUrl) {
+        const qrX = right - QR_MM;
+        const drawn = drawQr(doc, liveUrl, qrX, panelTop, QR_MM);
+        const textX = bandX + bandWordW + 2.5 + 11 + 10;
+        const textW = (drawn ? qrX - 3 : right) - textX;
+        drawDisplayLine(doc, 'MARK IT LIVE ON BAND 6', {
           ...ctx,
-          x: left,
-          y: y + 2.8,
-          fontPt: 9,
+          x: textX,
+          y: panelTop + 6.2,
+          fontPt: 10.5,
+          color: INK,
+        });
+        const blurb = drawn
+          ? 'Scan to open this question in HSC Writing Coach. Type your answer and get it marked against this ladder, with feedback on every criterion.'
+          : 'Open this question in HSC Writing Coach, type your answer and get it marked against this ladder, with feedback on every criterion.';
+        const blurbLines = measurer.wrap(blurb, textW, 8.2, 'normal');
+        drawLines(doc, blurbLines, {
+          ...ctx,
+          x: textX,
+          y: panelTop + 10.8,
+          fontPt: 8.2,
           style: 'normal',
           color: MUTED,
           lineHeightFactor: 1.3,
         });
-        y += 7;
+        const urlY = panelTop + 10.8 + blurbLines.length * 8.2 * 1.3 * MM_PER_PT + 0.6;
+        const urlText = displayUrl(liveUrl);
+        const urlLines = measurer.wrap(urlText, textW, 8, 'bold').slice(0, 1);
+        drawLines(doc, urlLines, {
+          ...ctx,
+          x: textX,
+          y: urlY,
+          fontPt: 8,
+          style: 'bold',
+          color: accentInk,
+          lineHeightFactor: 1.2,
+        });
+        // The code and the words open the question when the PDF is read on a screen.
+        doc.link?.(textX, panelTop, right - textX, QR_MM, { url: liveUrl });
+      }
+      y = panelTop + panelH + 3;
+      doc.setDrawColor(...WRITE_RULE);
+      doc.setLineWidth(HAIRLINE_MM);
+      doc.line(left, y, right, y);
+      y += 4;
+
+      // ---- The marking ladder -------------------------------------------------
+      drawSectionLabel('MARKING LADDER');
+      if (ladder.length === 0) {
+        ensureRoom(7);
+        drawEmptyNote('No marking ladder is stored for this question.');
       }
       for (const item of ladder) {
         const lines = measurer.wrap(
@@ -345,11 +948,16 @@ export const exportWritingPromptPdf = async (
           9.5,
           'normal'
         );
-        const rowH = Math.max(lines.length * ladderLineMm, TICK_MM + 2);
-        ensureRoom(rowH + 2.5);
-        const baseline = y + 9.5 * MM_PER_PT * 0.8;
+        const bandRow = isBandLabelled(item);
+        const rowH = Math.max(lines.length * ladderLineMm, TICK_MM + 2, bandRow ? 0 : 8.2);
+        ensureRoom(rowH + 5);
+        const baseline = y + 1.6 + 9.5 * MM_PER_PT * 0.8;
         tickBox(left, baseline);
-        const markText = /mark/i.test(item.markLabel) ? item.markLabel : `${item.markLabel} marks`;
+        const markText = bandRow
+          ? item.markLabel
+          : /mark/i.test(item.markLabel)
+            ? item.markLabel
+            : `${item.markLabel} ${item.markLabel === '1' ? 'mark' : 'marks'}`;
         drawLines(doc, [markText], {
           ...ctx,
           x: left + TICK_MM + 3,
@@ -359,6 +967,21 @@ export const exportWritingPromptPdf = async (
           color: INK,
           lineHeightFactor: 1.3,
         });
+        if (!bandRow && item.band >= 1) {
+          // The band the row earns, in the product's display voice: a swatch in the
+          // band's colour, the words in its ink step.
+          const chipY = baseline + 4.2;
+          const swatch = bandRgb(item.band);
+          doc.setFillColor(swatch[0], swatch[1], swatch[2]);
+          doc.rect(left + TICK_MM + 3, chipY - 2.1, 2.2, 2.2, 'F');
+          drawDisplayLine(doc, `BAND ${item.band}`, {
+            ...ctx,
+            x: left + TICK_MM + 6.4,
+            y: chipY,
+            fontPt: 7,
+            color: bandInkColor(item.band),
+          });
+        }
         drawLines(doc, lines, {
           ...ctx,
           x: left + LADDER_TEXT_LEFT_MM,
@@ -368,156 +991,310 @@ export const exportWritingPromptPdf = async (
           color: INK,
           lineHeightFactor: 1.3,
         });
-        y += rowH + 2.5;
+        // A hairline closes each row, so the ladder reads as a table, not a list.
+        y += rowH + 2.4;
+        doc.setDrawColor(...WRITE_RULE);
+        doc.setLineWidth(HAIRLINE_MM);
+        doc.line(left, y, right, y);
+        y += 1.2;
       }
 
+      // ---- Syllabus key terms -------------------------------------------------
       y += 3;
-      backLabel('SYLLABUS KEY TERMS');
-      const terms = [
-        ...new Set((prompt.keywords ?? []).map((k) => toText(k).trim()).filter(Boolean)),
-      ];
-      if (terms.length === 0) {
+      ensureRoom(14);
+      drawSectionLabel('SYLLABUS KEY TERMS');
+      if (keywords.length === 0) {
         ensureRoom(7);
-        drawLines(doc, ['No key terms are stored for this question.'], {
-          ...ctx,
-          x: left,
-          y: y + 2.8,
-          fontPt: 9,
-          style: 'normal',
-          color: MUTED,
-          lineHeightFactor: 1.3,
-        });
-        y += 7;
-        return;
-      }
-      // Two columns, read across: the terms a student should use, each ticked off.
-      const colGap = 8;
-      const colW = (width - colGap) / 2;
-      const termLineMm = 9 * 1.3 * MM_PER_PT;
-      for (let i = 0; i < terms.length; i += 2) {
-        const pair = terms.slice(i, i + 2);
-        const cells = pair.map((term) => measurer.wrap(term, colW - TICK_MM - 3, 9, 'normal'));
-        const rowH = Math.max(TICK_MM + 2, ...cells.map((lines) => lines.length * termLineMm));
-        ensureRoom(rowH + 1.5);
-        cells.forEach((lines, c) => {
-          const x = left + c * (colW + colGap);
-          const baseline = y + 9 * MM_PER_PT * 0.8;
-          tickBox(x, baseline);
-          drawLines(doc, lines, {
-            ...ctx,
-            x: x + TICK_MM + 3,
-            y: baseline,
-            fontPt: 9,
-            style: 'normal',
-            color: INK,
-            lineHeightFactor: 1.3,
+        drawEmptyNote('No key terms are stored for this question.');
+      } else {
+        // Two columns, read across: the terms a student should use, each ticked off.
+        const colGap = 8;
+        const colW = (width - colGap) / 2;
+        const termLineMm = 9 * 1.3 * MM_PER_PT;
+        for (let i = 0; i < keywords.length; i += 2) {
+          const pair = keywords.slice(i, i + 2);
+          const cells = pair.map((term) => measurer.wrap(term, colW - TICK_MM - 3, 9, 'normal'));
+          const rowH = Math.max(TICK_MM + 2, ...cells.map((lines) => lines.length * termLineMm));
+          ensureRoom(rowH + 1.5);
+          cells.forEach((lines, c) => {
+            const x = left + c * (colW + colGap);
+            const baseline = y + 1.6 + 9 * MM_PER_PT * 0.8;
+            tickBox(x, baseline);
+            drawLines(doc, lines, {
+              ...ctx,
+              x: x + TICK_MM + 3,
+              y: baseline,
+              fontPt: 9,
+              style: 'normal',
+              color: INK,
+              lineHeightFactor: 1.3,
+            });
           });
-        });
-        y += rowH + 1.5;
+          y += rowH + 1.5;
+        }
       }
+
+      // ---- What markers look for, and the common mistakes ---------------------
+      const lookFor = (prompt.markerNotes ?? []).map((n) => toText(n).trim()).filter(Boolean);
+      const mistakes = (prompt.commonStudentErrors ?? [])
+        .map((n) => toText(n).trim())
+        .filter(Boolean);
+      if (lookFor.length || mistakes.length) {
+        const colGap = 8;
+        const both = lookFor.length > 0 && mistakes.length > 0;
+        const colW = both ? (width - colGap) / 2 : width;
+        const notePt = 8.6;
+        const noteMm = notePt * 1.3 * MM_PER_PT;
+        const textIndent = 5;
+        const columns = [
+          { title: 'WHAT MARKERS LOOK FOR', items: lookFor, tick: true },
+          { title: 'COMMON MISTAKES', items: mistakes, tick: false },
+        ].filter((col) => col.items.length > 0);
+        y += 4;
+        ensureRoom(16);
+        columns.forEach((col, c) => drawLabelAt(col.title, left + c * (colW + colGap), y));
+        y += 4.5;
+        const rows = Math.max(...columns.map((col) => col.items.length));
+        for (let r = 0; r < rows; r++) {
+          const cells = columns.map((col) =>
+            col.items[r] ? measurer.wrap(col.items[r], colW - textIndent, notePt, 'normal') : []
+          );
+          const rowH = Math.max(TICK_MM + 1, ...cells.map((lines) => lines.length * noteMm));
+          ensureRoom(rowH + 1.5);
+          cells.forEach((lines, c) => {
+            if (!lines.length) return;
+            const x = left + c * (colW + colGap);
+            const baseline = y + 1.4 + notePt * MM_PER_PT * 0.8;
+            if (columns[c].tick) {
+              tickBox(x, baseline);
+            } else {
+              // A short dash in secondary grey: a mistake is avoided, not ticked off.
+              doc.setDrawColor(...MUTED);
+              doc.setLineWidth(0.5);
+              doc.line(x + 0.6, baseline - 1.1, x + 3, baseline - 1.1);
+              doc.setLineWidth(HAIRLINE_MM);
+            }
+            drawLines(doc, lines, {
+              ...ctx,
+              x: x + textIndent + (columns[c].tick ? 0.6 : 0),
+              y: baseline,
+              fontPt: notePt,
+              style: 'normal',
+              color: INK,
+              lineHeightFactor: 1.3,
+            });
+          });
+          y += rowH + 1.5;
+        }
+      }
+
+      // Feedback fills what is left of the page, on the response's pitch. It needs
+      // a label and at least three lines, or it starts a sheet of its own.
+      y += 4;
+      if (bottom - y < 3 * ANSWER_PITCH_MM + 8) openPage(markingHead);
+      drawSectionLabel('FEEDBACK');
+      drawRuledRows(Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS));
     };
 
-    // ---- Head (page 1) ------------------------------------------------------
-    const labelBase = top + 3.6;
-    drawLines(doc, ['WRITING PROMPT'], {
+    // ---- Head (page 1): letterhead and breadcrumb ----------------------------
+    drawLetterhead(doc, {
       ...ctx,
-      x: left,
-      y: labelBase,
-      fontPt: 8,
+      title: '',
+      accent: INK,
+      muted: MUTED,
+      pScale: 1,
+      margin,
+      pageWidth: dims.width,
+    });
+    // The letterhead's right: what the sheet is, and who set it or whose it is.
+    drawLines(doc, ['Writing prompt'], {
+      ...ctx,
+      x: right,
+      y: top + 3.8,
+      fontPt: 9,
       style: 'bold',
       color: INK,
+      align: 'right',
       lineHeightFactor: 1.2,
     });
-    let headY = labelBase + 4;
-    if (opts.context) {
-      const contextWidth = showFields ? width - FIELDS_WIDTH_MM - 6 : width;
-      const contextLines = measurer.wrap(toText(opts.context), contextWidth, 9, 'normal');
-      drawLines(doc, contextLines, {
+    const byline =
+      printer?.role === 'teacher'
+        ? `Set by ${printer.name} · ${dateStr}`
+        : printer?.role === 'student' && !showFields
+          ? `${printer.name} · ${dateStr}`
+          : '';
+    if (byline) {
+      drawLines(doc, [byline], {
         ...ctx,
-        x: left,
-        y: headY + 3.4,
-        fontPt: 9,
+        x: right,
+        y: top + 7.6,
+        fontPt: 7.5,
         style: 'normal',
         color: MUTED,
-        lineHeightFactor: 1.3,
+        align: 'right',
+        lineHeightFactor: 1.2,
       });
-      headY += contextLines.length * 9 * 1.3 * MM_PER_PT + 1.5;
     }
-    drawLines(doc, [`${verbLabel}  ·  ${marksLabel}`], {
+    // The band strip closes the letterhead, as on the feedback report.
+    const stripY = top + LETTERHEAD.tileBaseMm + 2;
+    drawBrandStrip(doc, left, stripY, width, LETTERHEAD.stripBaseMm);
+    let headBottom = stripY + LETTERHEAD.stripBaseMm;
+    if (drawCrumbs(headBottom + 4.6)) headBottom += 5.8;
+
+    // ---- Masthead: the verb, its meaning, and the fill-ins ------------------
+    const mastTop = headBottom + LETTERHEAD.titleGapBaseMm + 0.5;
+    drawDisplayLine(doc, verbLabel, {
       ...ctx,
       x: left,
-      y: headY + 7,
-      fontPt: 16,
-      style: 'bold',
+      y: mastTop + 6.4,
+      fontPt: 22,
       color: INK,
-      lineHeightFactor: 1.2,
     });
-    let headBottom = headY + 9;
+    let mastBottom = mastTop + 7.6;
+    if (guide.definition) {
+      const defWidth = showFields ? width - FIELDS_WIDTH_MM - 8 : width;
+      const defLines = measurer.wrap(toText(guide.definition), defWidth, 8.8, 'normal');
+      const defLineMm = 8.8 * 1.32 * MM_PER_PT;
+      const defBase = mastTop + 11.2;
+      drawLines(doc, defLines, {
+        ...ctx,
+        x: left,
+        y: defBase,
+        fontPt: 8.8,
+        style: 'normal',
+        color: MUTED,
+        lineHeightFactor: 1.32,
+      });
+      mastBottom = Math.max(mastBottom, defBase + (defLines.length - 1) * defLineMm + 1.2);
+    }
     if (showFields) {
       const fieldsHeight = drawFields(
         doc,
         ctx,
         right - FIELDS_WIDTH_MM,
-        top + 6,
+        mastTop + 1,
         FIELDS_WIDTH_MM,
         1,
-        FIELD_GREY
+        FIELD_GREY,
+        fieldValues
       );
-      headBottom = Math.max(headBottom, top + 6 + fieldsHeight);
+      mastBottom = Math.max(mastBottom, mastTop + 1 + fieldsHeight);
     }
-    const ruleY = headBottom + 2;
-    doc.setDrawColor(0, 0, 0);
-    doc.setLineWidth(HEAD_RULE_MM);
+
+    // The accent rule: the verb's tier colour, the one colour the sheet takes from the question.
+    const ruleY = mastBottom + 2.2;
+    doc.setDrawColor(accent[0], accent[1], accent[2]);
+    doc.setLineWidth(ACCENT_RULE_MM);
     doc.line(left, ruleY, right, ruleY);
-    doc.setDrawColor(0, 0, 0);
-    doc.setLineWidth(HAIRLINE_MM);
     y = ruleY + 5;
 
-    // ---- Question, stimulus and guidance ------------------------------------
-    flow(question, { fontPt: 12, style: 'normal', color: INK, factor: 1.3 });
-    y += 3;
-    if (scenario) {
-      label('SCENARIO');
-      flow(scenario, { fontPt: 10, style: 'normal', color: INK, factor: 1.4 });
-      y += 3;
-    }
-    flow(
-      `Full-mark answer: about ${minWords}–${maxWords} words. Suggested time: about ${minutes} min.`,
+    // ---- The question, as the hero -------------------------------------------
+    // Large and in ink, the command verb and the syllabus terms in bold, a bar of
+    // the tier colour beside it: the first thing read on the page.
+    const questionSpans = parseInlineSpans(question, {
+      keywords,
+      verb: prompt.verb,
+      verbBold: true,
+      keywordBold: true,
+    }).map(({ underline: _underline, ...span }) => span);
+    flowSpans(
+      questionSpans,
       {
-        fontPt: 9,
+        fontPt: QUESTION_PT,
         style: 'normal',
-        color: MUTED,
-        factor: 1.3,
+        color: INK,
+        factor: QUESTION_LEADING,
+        indent: QUESTION_INDENT_MM,
+      },
+      (chunkTop, height) => {
+        doc.setFillColor(accent[0], accent[1], accent[2]);
+        doc.rect(left, chunkTop + 0.6, QUESTION_BAR_MM, height - 0.6, 'F');
       }
     );
-
-    // ---- Answer space --------------------------------------------------------
     y += 4;
+
+    // ---- The stat strip: marks, length, time and the top band ----------------
+    if (bottom - y < STAT_STRIP_MM + 4) newPage();
+    const stripTop = y;
+    const cells: Array<{ label: string; value: string; band?: number }> = [
+      { label: 'Marks', value: String(prompt.totalMarks) },
+      { label: 'Full-mark length', value: `${minWords}–${maxWords} words` },
+      { label: 'Suggested time', value: `about ${minutes} min` },
+      { label: 'Top band', value: `BAND ${guide.band}`, band: guide.band },
+    ];
+    const cellW = width / cells.length;
+    doc.setDrawColor(...WRITE_RULE);
+    doc.setLineWidth(HAIRLINE_MM);
+    doc.line(left, stripTop, right, stripTop);
+    doc.line(left, stripTop + STAT_STRIP_MM, right, stripTop + STAT_STRIP_MM);
+    cells.forEach((cell, i) => {
+      const cellX = left + i * cellW;
+      if (i > 0) {
+        doc.setDrawColor(...WRITE_RULE);
+        doc.line(cellX, stripTop, cellX, stripTop + STAT_STRIP_MM);
+      }
+      const textX = cellX + (i > 0 ? 4 : 0);
+      drawLines(doc, [cell.label], {
+        ...ctx,
+        x: textX,
+        y: stripTop + 4,
+        fontPt: 7,
+        style: 'normal',
+        color: MUTED,
+        lineHeightFactor: 1.2,
+      });
+      if (cell.band) {
+        // The top band in the product's own voice: a swatch, then BAND N in display italics.
+        const swatch = bandRgb(cell.band);
+        doc.setFillColor(swatch[0], swatch[1], swatch[2]);
+        doc.rect(textX, stripTop + 6.6, 3, 3, 'F');
+        drawDisplayLine(doc, cell.value, {
+          ...ctx,
+          x: textX + 4.6,
+          y: stripTop + 9.6,
+          fontPt: 12,
+          color: INK,
+        });
+        return;
+      }
+      drawLines(doc, [cell.value], {
+        ...ctx,
+        x: textX,
+        y: stripTop + 9.6,
+        fontPt: 12,
+        style: 'bold',
+        color: INK,
+        lineHeightFactor: 1.2,
+      });
+    });
+    y = stripTop + STAT_STRIP_MM + 5;
+
+    // ---- How to answer, the stimulus and the response -------------------------
+    drawHowToAnswer();
+    if (scenario) {
+      y += 5;
+      label('SCENARIO');
+      flow(scenario, { fontPt: 10, style: 'normal', color: INK, factor: 1.4 });
+    }
+
+    y += 5;
     // The label and two rules stay together: a lone label at a page foot reads as a mistake.
     if (bottom - y < 2 * ANSWER_PITCH_MM + 8) newPage();
-    label('ANSWER');
+    label('YOUR RESPONSE');
+    // Page 1 takes the rows its marks call for, as far as it reaches.
     let remaining = answerRows;
+    const onPageOne = Math.min(Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS), remaining);
+    drawRuledRows(onPageOne);
+    remaining -= onPageOne;
+    // Only a longer answer needs more lines: they run on over full pages of ruled lines.
     while (remaining > 0) {
-      const room = Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS);
-      if (room < 1) {
-        newPage();
-        continue;
-      }
-      const take = Math.min(room, remaining);
-      doc.setDrawColor(...WRITE_RULE);
-      doc.setLineWidth(HAIRLINE_MM);
-      for (let k = 1; k <= take; k++) {
-        const ry = y + k * ANSWER_PITCH_MM;
-        doc.line(left, ry, right, ry);
-      }
-      y += take * ANSWER_PITCH_MM;
-      remaining -= take;
+      newPage();
+      const rows = Math.floor((bottom - y) / ANSWER_PITCH_MM + EPS);
+      drawRuledRows(rows);
+      remaining -= rows;
     }
-    if (!backDrawn) {
-      backDrawn = true;
-      openPage(true);
-      drawBackContent();
-    }
+    // The marking always has a page of its own, after the writing.
+    drawMarkingPage();
   } catch (err) {
     toast(RENDER_TEXT, 'error');
     throw new PdfExportError('render', RENDER_TEXT, err);
@@ -527,10 +1304,10 @@ export const exportWritingPromptPdf = async (
   try {
     doc.setProperties({
       title: `Writing prompt — ${verbLabel}, ${marksLabel}`,
-      subject: opts.context ?? 'Writing prompt',
-      author: 'HSC Writing Coach',
-      creator: 'HSC Writing Coach PDF exporter',
-      keywords: ['HSC', 'writing prompt', 'practice', String(prompt.verb ?? '')]
+      subject: [courseName, pathLine].filter(Boolean).join(' · ') || 'Writing prompt',
+      author: printer?.name ?? 'HSC Writing Coach',
+      creator: 'BAND 6 HSC Writing Coach PDF exporter',
+      keywords: ['HSC', 'BAND 6', 'writing prompt', 'practice', String(prompt.verb ?? '')]
         .filter(Boolean)
         .join(', '),
     });

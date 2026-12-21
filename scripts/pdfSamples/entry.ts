@@ -15,7 +15,8 @@
 
 import { exportEvaluationPdf } from '../../pdf/exportEvaluation';
 import { exportProgressReportPdf } from '../../pdf/exportProgressReport';
-import { REPORT_SAMPLES, SAMPLES } from './fixtures';
+import { exportWritingPromptPdf } from '../../pdf/exportWritingPrompt';
+import { REPORT_SAMPLES, SAMPLES, WRITING_PROMPT_SAMPLES } from './fixtures';
 
 const main = async (): Promise<void> => {
   for (const sample of SAMPLES) {
@@ -34,6 +35,16 @@ const main = async (): Promise<void> => {
       report: sample.report,
       filename: sample.name,
       pageSize: sample.pageSize,
+      onToast: () => {},
+      onProgress: () => {},
+    });
+    console.log(`  ${sample.name}.pdf — ${pages} page${pages === 1 ? '' : 's'}`);
+  }
+
+  for (const sample of WRITING_PROMPT_SAMPLES) {
+    const { pages } = await exportWritingPromptPdf({
+      ...sample.options,
+      filename: sample.name,
       onToast: () => {},
       onProgress: () => {},
     });

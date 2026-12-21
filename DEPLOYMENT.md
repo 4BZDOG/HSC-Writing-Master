@@ -24,14 +24,15 @@ variable means, and how to tell a working deployment from one that only looks
 like it. The click-by-click walkthroughs live elsewhere, and there is no point
 duplicating them here.
 
-| You want to…                                       | Read                                                             |
-| -------------------------------------------------- | ---------------------------------------------------------------- |
-| Get the app onto the internet, screen by screen    | [`projectDocs/VERCEL_SETUP.md`](projectDocs/VERCEL_SETUP.md)     |
-| Add real accounts, a shared library, quotas        | [`projectDocs/SUPABASE_SETUP.md`](projectDocs/SUPABASE_SETUP.md) |
-| Understand the database itself, seeding, demo data | [`supabase/README.md`](supabase/README.md)                       |
-| Charge for it                                      | [`docs/stripesetup.md`](docs/stripesetup.md)                     |
-| Know what a school will ask about student data     | [`docs/privacy-for-schools.md`](docs/privacy-for-schools.md)     |
-| Know what every environment variable does          | [`.env.example`](.env.example), and the reference below          |
+| You want to…                                                | Read                                                             |
+| ----------------------------------------------------------- | ---------------------------------------------------------------- |
+| Go live, in order: the owner's steps and the setup workflow | [`projectDocs/GO-LIVE.md`](projectDocs/GO-LIVE.md)               |
+| Get the app onto the internet, screen by screen             | [`projectDocs/VERCEL_SETUP.md`](projectDocs/VERCEL_SETUP.md)     |
+| Add real accounts, a shared library, quotas                 | [`projectDocs/SUPABASE_SETUP.md`](projectDocs/SUPABASE_SETUP.md) |
+| Understand the database itself, seeding, demo data          | [`supabase/README.md`](supabase/README.md)                       |
+| Charge for it                                               | [`docs/stripesetup.md`](docs/stripesetup.md)                     |
+| Know what a school will ask about student data              | [`docs/privacy-for-schools.md`](docs/privacy-for-schools.md)     |
+| Know what every environment variable does                   | [`.env.example`](.env.example), and the reference below          |
 
 ---
 

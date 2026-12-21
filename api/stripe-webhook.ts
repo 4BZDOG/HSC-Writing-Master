@@ -9,6 +9,10 @@
  *     with metadata.kind === 'course_unlock' is a one-off course unlock instead, and
  *     is recorded in course_unlocks; it never reaches the subscription path
  *     (projectDocs/course-unlocks.md, schema §34)
+ *   - checkout.session.async_payment_succeeded — a course unlock paid by a delayed
+ *     method lands here, not on completion. The checkout is card-only today, so this
+ *     is a guard for the day another method is added. Subscription sessions ignore it:
+ *     their subscription events carry the state
  *   - customer.subscription.created/updated/deleted — sync subscription state
  *   - invoice.payment_failed / invoice.payment_action_required — flag the
  *     profile for grace-period UI (SCA challenge is handled the same way)
@@ -34,16 +38,20 @@ import {
   isDeployedRuntime,
   isStripeConfigured,
   priceToPlan,
-} from './_lib/stripe';
-import { claimEvent, markEventProcessed, releaseEvent } from './_lib/stripeLedger';
-import { unlockDurationDays } from './_lib/courseAccess';
-import { handleChargeRefunded, handleDisputeClosed, handleDisputeCreated } from './_lib/disputes';
+} from './_lib/stripe.js';
+import { claimEvent, markEventProcessed, releaseEvent } from './_lib/stripeLedger.js';
+import { unlockDurationDays } from './_lib/courseAccess.js';
+import {
+  handleChargeRefunded,
+  handleDisputeClosed,
+  handleDisputeCreated,
+} from './_lib/disputes.js';
 import {
   applySubscriptionUpsert,
   eventStamp,
   isStaleEvent,
   linkStripeCustomer,
-} from './_lib/subscriptionSync';
+} from './_lib/subscriptionSync.js';
 
 interface RequestLike {
   method?: string;
@@ -194,6 +202,14 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       case 'checkout.session.completed':
         await handleCheckoutCompleted(supabase, stripe, obj, eventCreated);
         break;
+
+      case 'checkout.session.async_payment_succeeded': {
+        // Only a course unlock is recorded from the session. Idempotent on the session id,
+        // so a completion and an async success for the same session leave one row.
+        const meta = (obj.metadata ?? {}) as Record<string, string | undefined>;
+        if (meta.kind === 'course_unlock') await handleCourseUnlockCheckout(supabase, obj);
+        break;
+      }
 
       case 'customer.subscription.created':
       case 'customer.subscription.updated':

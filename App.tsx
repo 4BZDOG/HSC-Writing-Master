@@ -20,14 +20,25 @@ import ResetPasswordPage from './components/ResetPasswordPage';
 import UserAgreementModal from './components/UserAgreementModal';
 import { useNavigation } from './hooks/useNavigation';
 import { useNavigatorFocusHandoff } from './hooks/useNavigatorFocusHandoff';
-import { resolveSyllabusYear, yearShortLabel } from './utils/syllabusYear';
+import { resolveSyllabusYear, yearOfTopic, yearShortLabel } from './utils/syllabusYear';
 import { useSyllabusData } from './hooks/useSyllabusData';
 import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
 import { clearAttemptCache } from './services/responseService';
 import { useGemini } from './hooks/useGemini';
 import { useModalManager } from './hooks/useModalManager';
-import { useCourseUnlockSession } from './hooks/useCourseUnlocks';
-import { getOwnedCourseUnlocks, isCourseLocked } from './services/courseAccess';
+import { useCourseUnlockGate, useCourseUnlockSession } from './hooks/useCourseUnlocks';
+import { useCourseUnlockPrice } from './hooks/useLivePrices';
+import { useStudentSubjects } from './hooks/useStudentSubjects';
+import { saveStudentSubjects, type StudentSubjects } from './services/studentSubjects';
+import type { ShippedCourseOffer } from './utils/shippedCatalogue';
+import { getPromptTermInfo } from './data/commandTerms';
+import CourseLockNotice from './components/CourseLockNotice';
+import {
+  courseUnlocksTestSite,
+  getOwnedCourseUnlocks,
+  isCourseLocked,
+  parseCourseUnlockReturn,
+} from './services/courseAccess';
 import { useToast } from './hooks/useToast';
 import { usePlanFreshness } from './hooks/usePlanFreshness';
 import { applyPlanFields } from './utils/planFreshness';
@@ -65,6 +76,7 @@ import {
   syncCheckoutSession,
   PLAN_LABELS,
   isFeatureLocked,
+  isQuestionTierLocked,
 } from './services/entitlements';
 import { guardianCheckoutSuccessMessage } from './services/guardianService';
 import { readStoredWritingMode, writeStoredWritingMode } from './utils/writingModeStore';
@@ -77,16 +89,21 @@ import BillingAlertBanner from './components/BillingAlertBanner';
 import SeatOverageNotice from './components/SeatOverageNotice';
 import UpdateAvailableBanner from './components/UpdateAvailableBanner';
 import SyllabusNavBar from './components/SyllabusNavBar';
+import AssignmentLinkModal from './components/AssignmentLinkModal';
 import ParentWorkspaceBar from './components/guardian/ParentWorkspaceBar';
 import { loadUserProfile, STORAGE_KEYS } from './utils/storageUtils';
 import {
+  ASSIGNMENT_MODE_PARAM,
   ASSIGNMENT_PARAM,
   buildAssignmentLink,
+  parseAssignmentMode,
   parseAssignmentParam,
   resolveAssignmentPath,
 } from './utils/assignmentLink';
 import { getDotPointLabel, parseSubItemsFromDescription } from './utils/dataManagerUtils';
 import { findAndUpdateItem } from './utils/stateUtils';
+
+const StudentSubjectsModal = lazy(() => import('./components/StudentSubjectsModal'));
 
 const AnimatedBackground: React.FC = () => {
   return (
@@ -527,7 +544,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     ),
     user,
     onUpdateUser,
-    onCourseLocked: requestCourseUnlock,
+    onCourseLocked: (id) => requestCourseUnlock(id, true),
   });
 
   const globalLoadingMessage = useMemo(() => {
@@ -597,16 +614,192 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     return () => clearTimeout(timer);
   }, [newlyAddedIds]);
 
-  // Loads the viewer's course unlocks, and handles the #/course-unlocked return from
-  // checkout. Does nothing while course unlocks are off (projectDocs/course-unlocks.md).
-  useCourseUnlockSession({ user, courses, showToast });
+  const courseUnlockGate = useCourseUnlockGate(user);
+  const courseUnlockPrice = useCourseUnlockPrice();
+  const {
+    selection: mySubjects,
+    setSelection: setMySubjects,
+    loaded: subjectsLoaded,
+  } = useStudentSubjects(user);
+  const [subjectsOpen, setSubjectsOpen] = useState(false);
+  const [catalogueLoading, setCatalogueLoading] = useState(false);
+  const [catalogueError, setCatalogueError] = useState(false);
+  const [subjectOffers, setSubjectOffers] = useState<ShippedCourseOffer[]>([]);
+  const [subjectVisit, setSubjectVisit] = useState<{ id: string; unlock?: boolean } | null>(null);
+  const subjectSaveInProgress = useRef(false);
+  const offeredOnboarding = useRef(false);
+  const [hasIncomingWork] = useState(() => {
+    const query = new URLSearchParams(window.location.search);
+    return (
+      query.has(ASSIGNMENT_PARAM) ||
+      query.has('checkout') ||
+      Boolean(parseCourseUnlockReturn(window.location.hash))
+    );
+  });
+
+  useEffect(() => {
+    if (
+      offeredOnboarding.current ||
+      hasIncomingWork ||
+      user.role !== 'user' ||
+      (!user.accountId && !courseUnlocksTestSite()) ||
+      !isReady ||
+      !subjectsLoaded ||
+      mySubjects ||
+      activeModals.size > 0 ||
+      navigatorCourses.length === 0
+    )
+      return;
+    offeredOnboarding.current = true;
+    setSubjectsOpen(true);
+  }, [
+    activeModals,
+    hasIncomingWork,
+    isReady,
+    mySubjects,
+    navigatorCourses.length,
+    subjectsLoaded,
+    user.accountId,
+    user.role,
+  ]);
+
+  useEffect(() => {
+    if (!subjectsOpen || user.accountId || storageStatus === 'Supabase') return;
+    let active = true;
+    setCatalogueError(false);
+    setCatalogueLoading(true);
+    void loadCourseLibrary()
+      .then(
+        (offers) => {
+          if (active) setSubjectOffers(offers);
+        },
+        () => {
+          if (active) setCatalogueError(true);
+        }
+      )
+      .finally(() => {
+        if (active) setCatalogueLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [loadCourseLibrary, storageStatus, subjectsOpen, user.accountId]);
+
+  const subjectCatalogue = useMemo(() => {
+    const index = new Map(navigatorCourses.map((course) => [course.id, course]));
+    if (!user.accountId && storageStatus !== 'Supabase') {
+      for (const { id, course } of subjectOffers) {
+        if (!index.has(id) && course.status !== 'draft') index.set(id, course);
+      }
+    }
+    return [...index.values()].sort((a, b) => a.name.localeCompare(b.name));
+  }, [navigatorCourses, storageStatus, subjectOffers, user.accountId]);
+
+  const subjectsFirst = useMemo(() => {
+    const preferred = new Set(mySubjects?.ids);
+    return [
+      ...navigatorCourses.filter((course) => preferred.has(course.id)),
+      ...navigatorCourses.filter((course) => !preferred.has(course.id)),
+    ];
+  }, [mySubjects, navigatorCourses]);
+
+  const saveSubjects = async (
+    selection: StudentSubjects,
+    target?: { id: string; unlock?: boolean }
+  ) => {
+    if (subjectSaveInProgress.current) return;
+    subjectSaveInProgress.current = true;
+    const stored = await saveStudentSubjects(user, selection);
+    subjectSaveInProgress.current = false;
+    setMySubjects(selection);
+    setSubjectsOpen(false);
+    if (!stored) {
+      showToast(
+        user.accountId
+          ? 'Subject preferences could not sync to your account. Save them again when connected.'
+          : 'Subject preferences could not be saved on this device.',
+        'info'
+      );
+    }
+    if (!user.accountId && storageStatus !== 'Supabase') {
+      const existing = new Set(navigatorCourses.map((course) => course.id));
+      const added = subjectOffers.filter(
+        ({ id }) => selection.ids.includes(id) && !existing.has(id)
+      );
+      if (added.length) addShippedCourses(added);
+    }
+    const visit =
+      target ??
+      (selection.primaryId && selection.primaryId !== mySubjects?.primaryId
+        ? { id: selection.primaryId }
+        : null);
+    if (visit) setSubjectVisit(visit);
+  };
+
+  // Wait for a newly imported local subject to be present in the navigation tree.
+  useEffect(() => {
+    if (!subjectVisit) return;
+    const course = navigatorCourses.find((item) => item.id === subjectVisit.id);
+    if (!course) return;
+    setSubjectVisit(null);
+    if (currentCourse?.id !== course.id || !currentPrompt) {
+      let path: StatePath = { courseId: course.id };
+      findQuestion: for (const topic of course.topics) {
+        for (const sub of topic.subTopics) {
+          for (const point of sub.dotPoints) {
+            const prompt = point.prompts.find(
+              (item) => !isQuestionTierLocked(getPromptTermInfo(item).tier, user)
+            );
+            if (!prompt) continue;
+            path = {
+              courseId: course.id,
+              syllabusYear: yearOfTopic(topic),
+              topicId: topic.id,
+              subTopicId: sub.id,
+              dotPointId: point.id,
+              promptId: prompt.id,
+            };
+            break findQuestion;
+          }
+        }
+      }
+      setStatePath(path);
+    }
+    if (subjectVisit.unlock) requestCourseUnlock(course.id);
+  }, [
+    currentCourse?.id,
+    currentPrompt,
+    navigatorCourses,
+    requestCourseUnlock,
+    setStatePath,
+    subjectVisit,
+    user,
+  ]);
+
+  useCourseUnlockSession({
+    user,
+    courses,
+    showToast,
+    onUnlocked: (id) => {
+      if (navigatorCourses.some((course) => course.id === id)) setSubjectVisit({ id });
+    },
+  });
+
+  const courseLockNotice =
+    currentCourse && courseUnlockGate.isLocked(currentCourse.id) ? (
+      <CourseLockNotice
+        courseName={currentCourse.name}
+        priceText={courseUnlockPrice?.display}
+        onUnlock={() => requestCourseUnlock(currentCourse.id)}
+      />
+    ) : undefined;
 
   const handleEvaluate = useCallback(() => {
     if (!currentPrompt || !userAnswer.trim()) return;
     // A locked course is refused before any quota is spent, so the unlock prompt
     // opens here rather than after a server 402. With unlocks off this is never true.
     if (currentCourse && isCourseLocked(currentCourse.id, user, getOwnedCourseUnlocks())) {
-      requestCourseUnlock(currentCourse.id);
+      requestCourseUnlock(currentCourse.id, true);
       return;
     }
     if (isEvalLimitReached(user)) {
@@ -720,35 +913,53 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   // Teachers copy a link to the selected question; students opening it land
   // directly on that question (see utils/assignmentLink.ts).
 
-  const handleShareAssignment = useCallback(async () => {
-    const link = buildAssignmentLink(statePath);
-    if (!link) {
-      showToast('Select a question first, then copy its assignment link.', 'info');
-      return;
-    }
+  const [shareAssignmentPath, setShareAssignmentPath] = useState<StatePath | null>(null);
+  const handleShareAssignment = useCallback(() => {
+    if (!currentPrompt) return;
+    setShareAssignmentPath(statePath);
+  }, [currentPrompt, statePath]);
+
+  const copyAssignmentLink = async (mode: WritingMode) => {
+    if (!shareAssignmentPath) return;
+    const link = buildAssignmentLink(shareAssignmentPath, undefined, mode);
+    if (!link) return;
+    setShareAssignmentPath(null);
+    const modeName = mode === 'exam' ? 'Exam Mode' : 'Coach Mode';
     try {
       await navigator.clipboard.writeText(link);
-      showToast('Assignment link copied — share it with your class.', 'success');
+      showToast(`${modeName} assignment link copied.`, 'success');
     } catch {
-      // Clipboard API can be unavailable (http, permissions) — show the link
-      // via prompt() as a copyable fallback rather than failing silently.
-      window.prompt('Copy this assignment link:', link);
+      window.prompt(`Copy this ${modeName} assignment link:`, link);
     }
-  }, [statePath, showToast]);
+  };
 
   // Open an incoming assignment link once the course library is ready.
   const assignmentHandledRef = useRef(false);
   useEffect(() => {
-    if (!isReady || assignmentHandledRef.current) return;
+    // First-time readers may still be importing the bundled course library.
+    if (!isReady || courses.length === 0 || assignmentHandledRef.current) return;
     const params = new URLSearchParams(window.location.search);
     const raw = params.get(ASSIGNMENT_PARAM);
     if (!raw) return;
     assignmentHandledRef.current = true;
-    window.history.replaceState({}, '', window.location.pathname);
+    const requestedMode = parseAssignmentMode(params.get(ASSIGNMENT_MODE_PARAM));
+    const url = new URL(window.location.href);
+    url.searchParams.delete(ASSIGNMENT_PARAM);
+    url.searchParams.delete(ASSIGNMENT_MODE_PARAM);
+    window.history.replaceState(window.history.state, '', url);
 
     const resolved = resolveAssignmentPath(courses, parseAssignmentParam(raw));
     if (resolved) {
       setStatePath(resolved.path);
+      if (requestedMode === 'exam' && isFeatureLocked('examMode')) {
+        setWritingMode('coach');
+        showToast(
+          'Exam Mode is unavailable on your plan. Assignment opened in Coach Mode.',
+          'info'
+        );
+        return;
+      }
+      if (requestedMode) setWritingMode(requestedMode);
       const preview =
         resolved.question.length > 80 ? `${resolved.question.slice(0, 80)}…` : resolved.question;
       showToast(`Assignment loaded: "${preview}"`, 'success');
@@ -966,6 +1177,9 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           storageStatus={storageStatus}
           auditRunning={isAuditRunning}
           openModal={openModal}
+          onOpenMySubjects={
+            user.role === 'user' && subjectsLoaded ? () => setSubjectsOpen(true) : undefined
+          }
           onOpenAudit={() => setIsAuditModalOpen(true)}
           onOpenReviewQueue={() => setIsReviewQueueOpen(true)}
           onOpenClassInsights={() => setIsClassInsightsOpen(true)}
@@ -1098,7 +1312,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
                 className="relative z-50"
               >
                 <PromptSelector
-                  courses={navigatorCourses}
+                  courses={subjectsFirst}
                   user={user}
                   statePath={statePath}
                   onPathChange={handlePathChange}
@@ -1265,6 +1479,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             improveAnswerError={improveAnswerError}
             evaluatedAnswer={evaluatedAnswer || userAnswer}
             handleEvaluate={handleEvaluate}
+            courseLockNotice={courseLockNotice}
             geminiHandlers={geminiHandlers}
             modalHandlers={modalHandlers}
             syllabusHandlers={syllabusHandlers}
@@ -1345,6 +1560,28 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           </div>
         )}
 
+        {subjectsOpen && (
+          <Suspense fallback={null}>
+            <StudentSubjectsModal
+              subjects={subjectCatalogue}
+              selection={mySubjects}
+              isLoading={catalogueLoading}
+              catalogueError={catalogueError}
+              canBuy={courseUnlocksTestSite() || Boolean(user.accountId && courseUnlockPrice)}
+              availabilityOf={courseUnlockGate.availabilityOf}
+              onClose={() => setSubjectsOpen(false)}
+              onSave={(selection) => void saveSubjects(selection)}
+              onOpen={(selection, id) => void saveSubjects(selection, { id })}
+              onUnlock={(selection, id) => void saveSubjects(selection, { id, unlock: true })}
+            />
+          </Suspense>
+        )}
+        {shareAssignmentPath && (
+          <AssignmentLinkModal
+            onClose={() => setShareAssignmentPath(null)}
+            onCopy={copyAssignmentLink}
+          />
+        )}
         <AppModals
           activeModals={activeModals}
           modalProps={modalProps}
@@ -1360,7 +1597,9 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           user={user}
           onUpdateUser={onUpdateUser}
           onLogout={handleLogout}
-          onCourseIncluded={proceedAfterCourseIncluded}
+          onCourseIncluded={
+            modalProps.resumeEvaluationAfterUnlock ? proceedAfterCourseIncluded : undefined
+          }
         />
         <UpgradeModal showToast={showToast} user={user} />
         <CourseRequestModal

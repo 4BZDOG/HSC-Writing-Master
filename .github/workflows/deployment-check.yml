@@ -1,0 +1,102 @@
+name: Check live deployment
+
+# Probes a deployed site with scripts/checkDeployment.mjs: does the page load,
+# do its assets resolve, is the course library served, and is the AI proxy
+# closed to anonymous callers. Reads the deployment itself, not settings.
+#
+# Runs after a successful Vercel commit status for main or a successful
+# Production deployment event. It can also be run by hand for any URL.
+#
+# Advisory: a red run means the live site has a problem worth looking at, not
+# that anything was rolled back.
+
+on:
+  status:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Site to probe, e.g. https://your-app.vercel.app'
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    name: Probe the live site
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'status' &&
+       github.event.context == 'Vercel' &&
+       github.event.state == 'success') ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Match the Vercel status to main
+        if: github.event_name == 'status'
+        id: production
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYED_SHA: ${{ github.event.sha }}
+        run: |
+          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          if [ "$DEPLOYED_SHA" = "$main_sha" ]; then
+            echo "verify=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "This status does not belong to the current main commit."
+          fi
+
+      - uses: actions/checkout@v4
+        if: github.event_name != 'status' || steps.production.outputs.verify == 'true'
+
+      - uses: actions/setup-node@v4
+        if: github.event_name != 'status' || steps.production.outputs.verify == 'true'
+        with:
+          node-version: '20'
+
+      - name: Probe
+        if: github.event_name != 'status' || steps.production.outputs.verify == 'true'
+        env:
+          PROBE_URL: ${{ inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url || vars.VERCEL_PRODUCTION_URL || 'https://hsc-writing-master.vercel.app' }}
+          DEPLOYED_SHA: ${{ github.event.sha }}
+        run: |
+          case "$PROBE_URL" in
+            https://*) ;;
+            *) echo "::error::Not an https URL: $PROBE_URL"; exit 1 ;;
+          esac
+          if [ "$GITHUB_EVENT_NAME" = "status" ]; then
+            expected_build="${DEPLOYED_SHA:0:12}"
+            for attempt in 1 2 3 4 5; do
+              current_build=$(curl -fsSL --max-time 5 "${PROBE_URL%/}/version.json?commit=$DEPLOYED_SHA" | jq -r '.build // empty') || current_build=""
+              if [ "$current_build" = "$expected_build" ]; then break; fi
+              if [ "$attempt" -lt 5 ]; then sleep 5; fi
+            done
+            if [ "$current_build" != "$expected_build" ]; then
+              echo "::error::The live site is still serving build ${current_build:-unknown}. Expected $expected_build."
+              exit 1
+            fi
+          fi
+          # Only the probe findings: this runner has none of the deployment's
+          # variables, so the configuration half of the audit has nothing to say.
+          node scripts/checkDeployment.mjs --no-env-file --json --url "$PROBE_URL" > report.json || true
+          jq -r '.findings[] | select(.check | startswith("probe")) | "\(.level)\t\(.check)\t\(.message)"' report.json > probes.tsv
+          {
+            echo "### Live check: $PROBE_URL"
+            echo
+            echo "| Result | Check | Finding |"
+            echo "| --- | --- | --- |"
+            awk -F'\t' '{ r = ($1 == "error") ? "❌" : ($1 == "warn") ? "⚠️" : "✅"; printf "| %s | %s | %s |\n", r, $2, $3 }' probes.tsv
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat probes.tsv
+          if [ ! -s probes.tsv ]; then
+            echo "::error::The probe produced no findings."
+            exit 1
+          fi
+          if grep -q '^error' probes.tsv; then
+            grep '^error' probes.tsv | while IFS="$(printf '\t')" read -r _ check msg; do echo "::error::$check: $msg"; done
+            exit 1
+          fi

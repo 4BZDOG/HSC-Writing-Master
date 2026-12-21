@@ -728,6 +728,12 @@ const probe = async (origin) => {
       );
     } else if (status === 405) {
       warn('probe-proxy', `${proxyUrl} answered 405 to a POST, which is unexpected.`);
+    } else if (status >= 500) {
+      error(
+        'probe-proxy',
+        `${proxyUrl} answered ${status} before the auth check could be confirmed.`,
+        'Check the deployed function runtime logs and configuration. A failing response cannot verify access.'
+      );
     } else {
       error(
         'probe-proxy',
@@ -737,6 +743,38 @@ const probe = async (origin) => {
           '(projectDocs/SUPABASE_SETUP.md) and redeploy.'
       );
     }
+  }
+
+  // The public price feed should work even when Stripe has no configured prices.
+  const pricesUrl = proxyOrigin.replace(/\/+$/, '') + '/api/prices';
+  const prices = await fetchSafe(pricesUrl);
+  if (prices.networkError || (prices.res && prices.res.status >= 500)) {
+    error(
+      'probe-prices',
+      `${pricesUrl} could not serve prices (${prices.networkError ?? prices.res.status}).`,
+      'Check the function runtime logs before trying a Stripe checkout.'
+    );
+  } else if (
+    prices.res.ok &&
+    prices.res.headers.get('content-type')?.includes('application/json')
+  ) {
+    const data = await prices.res.json().catch(() => null);
+    const offers = data?.prices;
+    if (!offers || typeof offers !== 'object' || Array.isArray(offers)) {
+      error('probe-prices', 'The pricing endpoint did not return a prices object.');
+    } else {
+      const offerCount = Object.keys(offers).length;
+      if (offerCount === 0) {
+        warn('probe-prices', 'The price feed is reachable and lists no Stripe offers.');
+      } else {
+        info('probe-prices', `The price feed lists ${offerCount} Stripe offer(s).`);
+      }
+    }
+  } else if (prices.res.status !== 404 || proxy.res?.status !== 404) {
+    error(
+      'probe-prices',
+      `${pricesUrl} did not serve the expected pricing JSON (HTTP ${prices.res.status}).`
+    );
   }
 
   // 8e. CORS posture, but only where it is load-bearing.

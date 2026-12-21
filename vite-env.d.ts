@@ -75,6 +75,12 @@ interface ImportMetaEnv {
   /** Course ids that never need an unlock, comma-separated. */
   readonly VITE_COURSE_UNLOCK_FREE_COURSES?: string;
   /**
+   * Test-site mode for course unlocks (services/courseUnlockDemo.ts): the knobs, the
+   * catalogue and the unlocks are kept in this browser, and checkout charges nothing.
+   * Honoured only on a build with no Supabase, so it can never stand in for the server.
+   */
+  readonly VITE_COURSE_UNLOCKS_DEMO?: string;
+  /**
    * Plan policy overrides for this deployment — `feature:plan` pairs, e.g.
    * `sampleAnswers:free,aiContentStudio:plus`. Set the unprefixed
    * PLAN_FEATURE_OVERRIDES to the same value so the API enforces what the UI

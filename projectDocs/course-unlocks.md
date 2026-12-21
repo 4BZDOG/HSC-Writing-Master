@@ -1,7 +1,8 @@
 # Course unlocks: a one-off fee per course, on top of a plan
 
-Status: hooks in place, **off by default**. Nothing changes for anyone until `COURSE_UNLOCKS_ENABLED=true` (server)
-and `VITE_COURSE_UNLOCKS_ENABLED=true` (client) are set.
+Status: built, **off by default** on any deployment with Supabase. Nothing changes for anyone there until
+`COURSE_UNLOCKS_ENABLED=true` (server) and `VITE_COURSE_UNLOCKS_ENABLED=true` (client) are set. The GitHub Pages
+test site runs it on, with test checkouts only (see "Test site").
 
 ## The model
 
@@ -82,6 +83,9 @@ The server copy of each knob is the one that enforces. The `VITE_` copies only s
   - **`checkout.session.completed`:** when `metadata.kind === 'course_unlock'` and `payment_status === 'paid'`, it
     inserts into `course_unlocks`. This is idempotent on the session id, and sets `expires_at` from
     `COURSE_UNLOCK_DURATION_DAYS`.
+  - **`checkout.session.async_payment_succeeded`:** a course-unlock session paid by a delayed method is recorded
+    here, through the same idempotent insert. The checkout is card-only, so this is a guard for later; subscription
+    sessions ignore the event. Subscribe to it in Stripe only if a delayed method is ever added.
   - **`charge.refunded`:** a full refund of a course-unlock payment sets `revoked_at`. The row is found by its
     payment intent.
   - **Before this change:** every completed checkout was treated as a subscription link. A `course_unlock` session
@@ -98,19 +102,63 @@ The server copy of each knob is the one that enforces. The `VITE_` copies only s
   - **Queries:** `courseUnlocksEnabled()`, `isCourseIncluded(courseId, user)`,
     `isCourseLocked(courseId, user, owned: Set<string>)`.
   - **Loading:** `loadOwnedCourseUnlocks()`, which calls the RPC and caches the result. Without Supabase it returns
-    an empty set.
-  - **Buying:** `startCourseUnlockCheckout(courseId)`.
+    an empty set. `loadCourseCatalogue()` reads the courses the catalogue marks `unlock_required = false`, for
+    everyone, guests included, so a course the server treats as free is never shown with a lock. That rule sits
+    after the free courses list, as on the server (reason `catalogue-free`).
+  - **Buying:** `startCourseUnlockCheckout(courseId, user)`.
 - **Marking requests** send `__courseId` alongside `__feature`.
 - **Course picker:** a locked course shows a small lock and the price ("Unlock · $X") next to its name. It stays
   selectable, so the course can still be browsed.
 - **Evaluate on a locked course:** opens `CourseUnlockModal`. It names the course, says what unlocking gives
   ("Marking and feedback for every question in <Course>"), shows the one-off price, and has an **Unlock** button
-  that starts checkout. The same modal opens on a server `402 course_locked`.
-- **After checkout:** the `#/course-unlocked` return refreshes the owned set and shows a toast.
+  that starts checkout. The same modal opens on a server `402 course_locked`. It also says that reading, writing
+  and saving stay free. A guest is told an unlock belongs to an account, with a **Sign in or create an account**
+  button that goes to the sign-in screen.
+- **Workspace notice:** in a locked course, `CourseLockNotice` sits above the answer box. It says marking needs a
+  one-off unlock, that writing and saving still work, and has an **Unlock** button that opens the same modal. A
+  student learns about the lock before writing, not at Evaluate.
+- **After checkout:** the `#/course-unlocked` return refreshes the owned set and shows a toast. The server's mock
+  return when Stripe is not set up, `#/course-unlock-test`, says it was a test checkout and that nothing was charged.
+  It used to be read as a real payment, and ended in a "Payment received" toast for an unlock that never came.
+- **Admin panel:** Tools → Billing → Course unlocks (`components/CourseUnlocksPanel.tsx`). For each course, why it
+  is open or locked; the newest 200 unlocks with Revoke; a Grant form (username, course, length) using
+  `grant_course_unlock`; and the catalogue's "Needs an unlock" switch, which writes `course_catalogue` with no
+  redeploy. The env knobs are shown, not changed. Revoke asks once more before it takes the unlock back. On a phone
+  each unlock shows as a card in place of the seven-column table. The tabs follow the ARIA tabs pattern, so the
+  arrow keys, Home and End move between them.
 
-## Not decided yet (tune later)
+## Test site
 
-- **Bundles,** such as "all Science courses". Add a `bundle` column to the catalogue, and accept a list of course
-  ids in checkout.
-- **Whether an unlock carries over to the next HSC year.** Use `COURSE_UNLOCK_DURATION_DAYS` for now.
-- **Whether a School licence includes only its school's selected courses.** Today the whole plan is included.
+The GitHub Pages build has no server and no Supabase, so it sets `VITE_COURSE_UNLOCKS_ENABLED=true` and
+`VITE_COURSE_UNLOCKS_DEMO=true` (`deploy-pages.yml`, and the Pages rebuild in `build.yml`). The demo flag does
+nothing on a build with Supabase.
+
+- **The store:** `services/courseUnlockDemo.ts` keeps the knobs, the catalogue and the unlock rows in this
+  browser's localStorage. `services/courseAccess.ts` reads its settings in place of the `VITE_` lists.
+- **Test checkout:** the unlock dialog answers as the server would (disabled, already unlocked, included) and
+  otherwise shows a test checkout step with the item, the price, GST and the length. Completing it records a
+  purchase and goes through the normal `#/course-unlocked` return. Nothing is charged, and no Stripe page opens.
+- **The panel:** a flask button in the header opens the same Course unlocks panel for every demo account, with:
+  - **Who can mark what:** view the courses as the student, teacher, admin, parent or a guest, and set the plan
+    used for the check. Each course says which rule opens or locks it. A locked course can be tried from the
+    signed-in account's own seat.
+  - **Unlocks:** grant, revoke, refund a test purchase, or expire an unlock now.
+  - **Catalogue:** the "Needs an unlock" switch and the free courses list.
+  - **Settings:** the master switch, the plans that include every course, how long an unlock lasts, the test price,
+    and a reset.
+- **Defaults:** on, School plan included, an unlock that never expires, A$19. The demo `admin` (School) and `teacher` (staff)
+  logins stay open; the `user` and `parent` logins and guests meet the lock. Switch it off in Settings to test
+  anything else without the lock.
+
+## Decided (2026-12-17)
+
+David settled the three questions that were left open. None of them changes how the live code behaves.
+
+- **Bundles:** none for now. A student unlocks one course at a time. Look again if students often buy three or
+  more courses; a bundle would then need a `bundle` column in the catalogue and a checkout that takes a list of
+  course ids.
+- **Carrying over to the next HSC year:** an unlock never expires. Leave `COURSE_UNLOCK_DURATION_DAYS` empty. A
+  year (`365`) was ruled out because an unlock bought in Term 4 of Year 11 would run out before the HSC exams. The
+  test site's default is now never expires too.
+- **What a School licence includes:** every course, as today (`COURSE_UNLOCK_INCLUDED_PLANS=school`). Limit it to
+  a school's chosen courses only if a school asks; that would need a per-school course list and a screen for it.

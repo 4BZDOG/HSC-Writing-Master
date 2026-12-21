@@ -19,10 +19,10 @@
  * database. Kill switch: SCHOOL_INVOICE_ENABLED=false answers 404 on this and
  * on issue-invoice.
  */
-import { getSupabaseAdmin } from './_lib/stripe';
-import { verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
-import { notifyOperator } from './_lib/operatorAlert';
+import { getSupabaseAdmin } from './_lib/stripe.js';
+import { verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
+import { notifyOperator } from './_lib/operatorAlert.js';
 import {
   INVOICE_DISABLED_ERROR,
   LICENCE_REQUEST_COLUMNS,
@@ -33,7 +33,7 @@ import {
   schoolHoldsLiveLicence,
   validateInvoiceRequest,
   type LicenceRequestRow,
-} from './_lib/schoolLicence';
+} from './_lib/schoolLicence.js';
 
 /**
  * How many requests one account may raise in a rolling 24 hours. Counts every

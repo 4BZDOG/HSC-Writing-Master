@@ -1,0 +1,744 @@
+{
+  "year": 2024,
+  "course": "Studies of Religion I",
+  "papers": ["2024-hsc-studies-of-religion-1.pdf", "2024-hsc-studies-of-religion-mg.pdf"],
+  "source": "Transcribed from NESA's PDFs as displayed in a browser (the session could not download them); checked word for word against an OCR read of the same pages.",
+  "skipped": [
+    {
+      "number": "1–10",
+      "reason": "Section I multiple-choice"
+    }
+  ],
+  "edits": [
+    "12(a)(ii): the stimulus repeats part (a)(i)’s question, which the stem refers to",
+    "13(a)(ii): the stimulus repeats part (a)(i)’s question, which the stem refers to",
+    "14(a)(ii): the stimulus repeats part (a)(i)’s question, which the stem refers to",
+    "15(a)(ii): the stimulus repeats part (a)(i)’s question, which the stem refers to",
+    "16(a)(ii): the stimulus repeats part (a)(i)’s question, which the stem refers to"
+  ],
+  "questions": [
+    {
+      "number": "11",
+      "section": "I",
+      "sectionHeading": "Section I — Religion and Belief Systems in Australia post-1945",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "With reference to ONE of the following ecumenical organisations, describe the impact of a Christian ecumenical movement in Australia.\n• National Council of Churches\n• NSW Ecumenical Council",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed and accurate description of the impact of ONE Christian ecumenical movement in Australia"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an accurate description of the impact of ONE Christian ecumenical movement in Australia"
+        },
+        {
+          "marks": "3",
+          "text": "Provides a description of the impact of ONE Christian ecumenical movement in Australia"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about the ecumenical movement in Australia"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statement(s) about aspects of religion in Australia"
+        }
+      ],
+      "sampleAnswer": "The National Council of Churches Australia (NCCA) seeks to promote greater understanding and cooperation between Christian denominations. The National Council of Churches works for justice for those in need such as facing homelessness in Australia. The NCCA is supporting the ‘Everybody’s home’ campaign petitioning for an end to homelessness in Australia. The NCCA also promotes ecumenical prayer opportunities such as the World Day of Prayer and the Week of Prayer for Christian unity. These actions reinforce the ongoing impact of the ecumenical movement in Australia.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(a)(i)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE ethical teaching in Buddhism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE ethical teaching in Buddhism"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about Buddhism"
+        }
+      ],
+      "sampleAnswer": "The Five Precepts are an ethical teaching in Buddhism. These are the five fundamental ethical guidelines that help Buddhists behave in a moral and ethical way, leading to a life lived with compassion.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(a)(ii)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Buddhism:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "(a) (i) Outline ONE ethical teaching in Buddhism.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Buddhism in the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Buddhism in the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Buddhism in the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about ethical teachings in Buddhism"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Buddhism"
+        }
+      ],
+      "sampleAnswer": "Buddhists apply the Five Precepts, specifically the first precept, to refrain from taking a life, to the bioethical issue of voluntary assisted dying. Theravada Buddhists recognise death as ‘part of the human condition’ (Pinit Ratanakul, ‘To Save or Let Go: Thai Buddhist Perspectives on Euthanasia, p. 172). Therefore, they do not partake in voluntary assisted dying to enable the cycle of Samsara. Buddhist would perceive this action as applying the first of the Five Precepts to bioethics, placing adherents further along the path to Nirvana and rendering Buddhism as a lived religion tradition.",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "12(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Buddhism:\n• Pilgrimage\n• Temple Puja\n• Wesak.",
+      "stimulus": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Buddhism ; Integrates the statement effectively throughout the response ; Uses clear and relevant evidence to support response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an accurate explanation of how ONE significant practice expresses the beliefs of Buddhism ; Integrates the statement throughout the response ; Uses relevant evidence to support response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation of how ONE significant practice expresses the beliefs of Buddhism ; Refers to the statement in the response ; Uses evidence in response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines how ONE significant practice expresses the beliefs of Buddhism ; May refer to the statement ; May use evidence AND/OR terminology in response"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about practices in Buddhism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Temple Puja is the ‘sacred thread’ facilitates a spiritual connection between Buddhists and the ‘divine’ Three Jewels, placing them on the path to Nirvana.",
+        "Participation in Temple Puja allows Buddhists to engage with and express their principal beliefs – namely the Three Jewels and the Noble Eightfold Path.",
+        "Temple Puja provides an access point to Buddhist beliefs through various rituals, that ‘connect them to the divine’.",
+        "Meditation allows for physical and spiritual participation in the Noble Eightfold path – most notably ‘Right Mindfulness’ and ‘Right Concentration’. This allows Buddhists to directly imitate the Buddha, a key element of the belief in the Three Jewels.",
+        "Chanting the ‘Threefold Refuge’ hymn facilitates ‘Right Speech’, engages adherents in focused meditation and affirms the belief in Dharma (Three Jewels).",
+        "Offerings of food and flowers to the Buddha allow for the worship of the Buddha, ‘who is the light’ (The Threefold Puja). They also allow a Buddhist to manifest dana (generosity) through the donation of this food to the poor after worship. Through doing so, Buddhists follow the Buddha’s instruction to ‘give, even if you have a little’ (Dhammapada 224).",
+        "Engaging in Temple Puja also promotes and generates positive karma, improving one’s cycle of samsara to strive for Nirvana."
+      ]
+    },
+    {
+      "number": "13(a)(i)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE ethical teaching in Christianity.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE ethical teaching in Christianity"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about Christianity"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(a)(ii)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Christianity:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "(a) (i) Outline ONE ethical teaching in Christianity.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Christianity in the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Christianity in the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Christianity in the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about ethical teachings in Christianity"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Christianity"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "13(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Christianity:\n• Baptism\n• Marriage ceremony\n• Saturday/Sunday worship.",
+      "stimulus": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Christianity ; Integrates the statement effectively throughout the response ; Uses clear and relevant evidence to support response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an accurate explanation of how ONE significant practice expresses the beliefs of Christianity ; Integrates the statement throughout the response ; Uses relevant evidence to support response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation of how ONE significant practice expresses the beliefs of Christianity ; Refers to the statement in the response ; Uses evidence in response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines how ONE significant practice expresses the beliefs of Christianity ; May refer to the statement ; May use evidence AND/OR terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about practices in Christianity"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(a)(i)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE ethical teaching in Hinduism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE ethical teaching in Hinduism"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(a)(ii)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Hinduism:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "(a) (i) Outline ONE ethical teaching in Hinduism.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Hinduism in the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Hinduism in the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Demonstrates some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Hinduism in the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about ethical teachings in Hinduism"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "14(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Hinduism:\n• Marriage ceremony\n• Pilgrimage\n• Temple worship.",
+      "stimulus": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Hinduism ; Integrates the statement effectively throughout the response ; Uses clear and relevant evidence to support response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an accurate of how ONE significant practice expresses the beliefs of Hinduism ; Integrates the statement throughout the response ; Uses relevant evidence to support response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation of how ONE significant practice expresses the beliefs of Hinduism ; Refers to the statement in the response ; Uses evidence in response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines how ONE significant practice expresses the beliefs of Hinduism ; May refer to the statement ; May use evidence AND/OR terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about practices in Hinduism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(a)(i)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE ethical teaching in Islam.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE ethical teaching in Islam"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about Islam"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(a)(ii)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Islam:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "(a) (i) Outline ONE ethical teaching in Islam.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed and comprehensive explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Islam in the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Islam in the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Islam in the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about ethical teachings in Islam"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Islam"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "15(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Islam:\n• Friday prayer at the mosque\n• Funeral ceremony\n• Hajj.",
+      "stimulus": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Islam ; Integrates the statement effectively throughout the response ; Uses clear and relevant evidence to support response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an accurate explanation of how ONE significant practice expresses the beliefs of Islam ; Integrates the statement throughout the response ; Uses relevant evidence to support response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation of how ONE significant practice expresses the beliefs of Islam ; Refers to the statement in the response ; Uses evidence in response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines how ONE significant practice expresses the belief of Islam ; May refer to the statement ; May use evidence AND/OR terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about practices in Islam"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(a)(i)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 2,
+      "kind": "text",
+      "needsStimulus": false,
+      "stem": "Outline ONE ethical teaching in Judaism.",
+      "stimulus": "",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "2",
+          "text": "Outlines ONE ethical teaching in Judaism"
+        },
+        {
+          "marks": "1",
+          "text": "Provides some relevant information about Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(a)(ii)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 5,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "Explain how the teaching outlined in part (a) (i) is reflected in ONE of the following areas within the religious tradition of Judaism:\n• Bioethics\n• Environmental ethics\n• Sexual ethics.",
+      "stimulus": "(a) (i) Outline ONE ethical teaching in Judaism.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "5",
+          "text": "Provides a detailed and accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Judaism in the chosen ethical area ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "4",
+          "text": "Provides an accurate explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Judaism in the chosen ethical area ; Integrates relevant terminology"
+        },
+        {
+          "marks": "3",
+          "text": "Provides some explanation of how the ethical teaching outlined in part (a) (i) is reflected within the religious tradition of Judaism in the chosen ethical area ; Uses some terminology"
+        },
+        {
+          "marks": "2",
+          "text": "Makes general statements about ethical teachings in Judaism"
+        },
+        {
+          "marks": "1",
+          "text": "Makes statements about Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "16(b)",
+      "section": "II",
+      "sectionHeading": "Section II — Religious Tradition Depth Study",
+      "marks": 8,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to this statement, explain how ONE of the following practices expresses the beliefs of Judaism:\n• Death and mourning\n• Marriage\n• Synagogue services.",
+      "stimulus": "Religious practices are the sacred threads that weave together adherents’ beliefs and connect them to the divine.",
+      "assessedOn": [],
+      "criteria": [
+        {
+          "marks": "8",
+          "text": "Provides a detailed and accurate explanation of how ONE significant practice expresses the beliefs of Judaism ; Integrates the statement effectively throughout the response ; Uses clear and relevant evidence to support response ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "6–7",
+          "text": "Provides an accurate explanation of how ONE significant practice expresses the beliefs of Judaism ; Integrates the statement throughout the response ; Uses relevant evidence to support response ; Integrates relevant terminology"
+        },
+        {
+          "marks": "4–5",
+          "text": "Provides some explanation of how ONE significant practice expresses the beliefs of Judaism ; Refers to the statement in the response ; Uses evidence in response ; Uses some terminology"
+        },
+        {
+          "marks": "2–3",
+          "text": "Outlines how ONE significant practice expresses the beliefs of Judaism ; May refer to the statement ; May use evidence AND/OR terminology"
+        },
+        {
+          "marks": "1",
+          "text": "Makes general statements about practices in Judaism"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "17",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than the Buddha.",
+      "stimulus": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Buddhism ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Presents an accurate analysis of the impact of ONE significant person/school of thought on Buddhism ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Presents some analysis of the impact of ONE significant person/school of thought on Buddhism ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Makes general statements about ONE significant person/school of thought on Buddhism ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Buddhism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Asoka, also known as Asoka the Great, was an Indian emperor of the Maurya Dynasty who ruled almost all of the Indian subcontinent during the 3rd century BCE. His reign from 268 to 232 BCE is significant for various reasons, including his role as an ‘agent of change’ in the context of Buddhism.",
+        "One of the most significant acts of Asoka was his conversion to Buddhism after the destructive Kalinga War, resulting in his proactive agency of ‘change’ in his kingdom. The intense remorse he felt due to the massive loss of life prompted a spiritual transformation. This conversion had a profound impact on the status of Buddhism, as the emperor himself became a patron and practitioner of the faith, advocating for and implementing change within his dynasty, and ‘inspiring’ the Theravada Buddhist expression in Sri Lanka. Asoka founded his foreign and diplomatic relations on a policy of peace in a context of historical tribal warfare. Asoka was also an ‘agent of change’ in his conversion of his kingdom to a vegetarian court based on the Buddhist ethics of compassion for sentient beings.",
+        "Asoka actively propagated the core values of Buddhism, including non-violence, compassion (karuna), and moral conduct. He inscribed these principles on pillars and rocks throughout his empire, creating what are now known as the Edicts of Asoka. These edicts served as a form of moral and ethical guidance for his subjects enriching the faith and reflected the emperor's commitment to Buddhist ideals. These edicts facilitated the everyday implementation of these Buddhist ideals, transforming the Indian empire into a collective Buddhist community, and continue to do so today. The edicts not only provided an avenue of education for Asoka’s subjects, but due to being placed in ports and prominent trade areas, exposed foreign subjects to these Buddhist ideals also, resulting in the conversion of foreigners to Buddhism and creating a new form of religious expression.",
+        "Asoka played a crucial role in supporting and promoting Buddhist monastic institutions. He provided resources, monetary funds, land, and other forms of assistance to Buddhist monks and nuns, fostering the growth and stability of the Buddhist Sangha and ‘enriching the faith’. This support contributed to the establishment of a more organised and institutionalised form of Buddhism, and provided common Buddhists with opportunities for further understanding and guidance in practising their faith, through access to the Sangha.",
+        "Asoka dispatched emissaries and missionaries to various parts of the Indian subcontinent and beyond to spread the teachings of Buddhism. Notably, his son, Mahinda, played a key role in the spread of Buddhism to Sri Lanka, ‘inspiring new forms of religious expression’ (Theravada Buddhism). This missionary activity helped establish Buddhism in regions beyond the emperor's immediate domain, demonstrating how Asoka was an ‘agent of change’.",
+        "Asoka convened the Third Buddhist Council in Pataliputra. While the primary purpose of this council was to address schisms within the Buddhist community, it also served as a platform for the consolidation and dissemination of Buddhist teachings. The council helped standardise and preserve the Tripitaka scriptures, contributing to the continuity and coherence of Buddhist doctrine and ‘enriching the faith’.",
+        "Asoka erected approximately 80 000 stupas and monuments associated with important events in the life of the Buddha. These structures served as religious symbols and pilgrimage sites, ‘enriching the faith’ and fostering a sense of religious identity among Buddhists and enabling the tangible and lived expression of Buddhism in his context to this day. The most famous of these is the Sanchi Stupa in India, which stands as a testament to Asoka's commitment to Buddhism. As the stupas serve as shrines and landmarks of worship for the Buddha, Buddhists continue to be able to dynamically engage with the Three Jewels in their faith life."
+      ]
+    },
+    {
+      "number": "18",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than Jesus.",
+      "stimulus": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Christianity ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Presents an accurate analysis of the impact of ONE significant person/school of thought on Christianity ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Presents some analysis of the impact of ONE significant person/school of thought on Christianity ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Makes general statements about ONE significant person/school of thought on Christianity ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Christianity ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": [
+        "Paul of Tarsus played a crucial role in the development and expression of Christianity. Paul is considered an agent of change, who enriched the faith and inspired new forms of religious expression",
+        "Theological Contributions: Paul's letters, or epistles, make up a significant portion of the New Testament. His writings, such as Romans, Corinthians, Galatians, and others, are foundational to Christian theology, enriching the faith. Paul addressed various theological issues including the nature of God's grace, the role of faith in salvation, and the relationship between Jews and Gentiles in the Christian community.",
+        "Doctrine of Justification by Faith: One of Paul's key theological impacts was the doctrine of justification by faith. He emphasised that salvation comes through faith in Jesus Christ rather than adherence to the Jewish law. As an agent of change, Paul’s concept became central to Protestant theology during the Reformation, inspiring a new form of religious expression which continues to be a key aspect of contemporary Protestant belief.",
+        "Missionary Journeys: Paul of Tarsus embarked on several missionary journeys throughout the eastern Mediterranean, spreading the message of Christianity to both Jews and Gentiles. His efforts were instrumental in establishing communities in cities such as Corinth, Ephesus, and Thessalonica, changing the face of Christianity. His missionary work contributed significantly to the expansion of Christianity beyond its Jewish roots, inspiring new forms of religious expression",
+        "Role in the Council of Jerusalem: as an agent of change, Paul played a crucial role in the Council of Jerusalem (around 50 AD), where early Christian leaders gathered to address the question of whether Gentile converts needed to follow Jewish practices, such as circumcision. Paul argued for the inclusion of Gentiles without imposing Jewish customs (dietary laws and circumcision), helping to define the early Christian identity and inspiring new forms of religious expression",
+        "Emphasis on Love and Unity: Paul's letters also emphasised the importance of love, unity, and the operation of spiritual gifts within the Christian community. His teachings on love, as articulated in 1 Corinthians 13, enriched the faith and continue to affect Christian ethics."
+      ]
+    },
+    {
+      "number": "19",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than the Vedas.",
+      "stimulus": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Hinduism ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Presents an accurate analysis of the impact of ONE significant person/school of thought on Hinduism ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Presents some analysis of the impact of ONE significant person/school of thought on Hinduism ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Makes general statements about ONE significant person/school of thought on Hinduism ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Hinduism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "20",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than Muhammad and the Four Rightly Guided Caliphs.",
+      "stimulus": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Islam ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Presents an accurate analysis of the impact of ONE significant person/school of thought on Islam ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Presents some analysis of the impact of ONE significant person/school of thought on Islam ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Makes general statements about ONE significant person/school of thought on Islam ; May refer to the statement within the response ; Uses some information and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Islam ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    },
+    {
+      "number": "21",
+      "section": "III",
+      "sectionHeading": "Section III — Religious Tradition Depth Study",
+      "marks": 20,
+      "kind": "text",
+      "needsStimulus": true,
+      "stem": "With reference to the statement, analyse the impact of ONE significant person OR school of thought, other than Abraham or Moses.",
+      "stimulus": "Significant people or schools of thought have been agents of change, enriching the faith and inspiring new forms of religious expression.",
+      "assessedOn": [
+        "demonstrate knowledge and understanding relevant to the question",
+        "incorporate significant aspects of religion to illustrate your answer",
+        "communicate using language and terminology appropriate to the study of religion",
+        "present ideas clearly in a cohesive response"
+      ],
+      "criteria": [
+        {
+          "marks": "17–20",
+          "text": "Presents a comprehensive and accurate analysis of the impact of ONE significant person/school of thought on Judaism ; Integrates the statement effectively throughout the response ; Supports a cohesive and well-structured response with detailed, relevant and accurate information ; Integrates relevant and accurate terminology"
+        },
+        {
+          "marks": "13–16",
+          "text": "Presents an accurate analysis of the impact of ONE significant person/school of thought on Judaism ; Integrates the statement within the response ; Supports a structured response with relevant and accurate information ; Uses relevant and accurate terminology"
+        },
+        {
+          "marks": "9–12",
+          "text": "Presents some analysis of the impact of ONE significant person/school of thought on Judaism ; Refers to the statement within the response ; Supports the response with relevant information ; Uses accurate terminology"
+        },
+        {
+          "marks": "5–8",
+          "text": "Makes general statements about ONE significant person/school of thought on Judaism ; May refer to the statement ; Uses some examples and/or terminology"
+        },
+        {
+          "marks": "1–4",
+          "text": "Makes general statements about Judaism ; May use some terminology"
+        }
+      ],
+      "sampleAnswer": "",
+      "answersCouldInclude": []
+    }
+  ]
+}

@@ -86,6 +86,9 @@ jobs:
 
       - run: npm ci --legacy-peer-deps
 
+      - name: Check Vercel API imports in Node
+        run: npm exec -- tsc --noEmit --module NodeNext --moduleResolution NodeNext --target es2022 --skipLibCheck api/*.ts
+
       - name: Build
         run: npm run build
 
@@ -139,6 +142,8 @@ jobs:
           VITE_ENABLE_DEMO_AUTH: 'true'
           VITE_API_BASE_URL: ${{ vars.API_BASE_URL }}
           VITE_STATIC_HOSTING: ${{ vars.API_BASE_URL == '' && 'true' || 'false' }}
+          VITE_COURSE_UNLOCKS_ENABLED: 'true'
+          VITE_COURSE_UNLOCKS_DEMO: 'true'
         run: npm run build
 
       - name: Check both guards hold on the Pages artefact
@@ -224,6 +229,7 @@ jobs:
           psql -v ON_ERROR_STOP=1 -f supabase/tests/guardian_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/signup_settings_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/course_unlock_tests.sql
+          psql -v ON_ERROR_STOP=1 -f supabase/tests/student_subject_preferences_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/ai_units_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/pdf_export_tests.sql
 

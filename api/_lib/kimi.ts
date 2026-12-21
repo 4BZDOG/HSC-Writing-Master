@@ -10,12 +10,12 @@
  * translates to the OpenAI Chat Completions shape and back.
  */
 
-import type { ProxyResult } from './generate';
+import type { ProxyResult } from './generate.js';
 import {
   PROVIDER_TIMEOUT_MESSAGE,
   PROVIDER_TIMEOUT_MS,
   isProviderTimeout,
-} from './providerTimeout';
+} from './providerTimeout.js';
 
 const KIMI_ENDPOINT = 'https://api.moonshot.ai/v1/chat/completions';
 const DEFAULT_MAX_TOKENS = 8192;

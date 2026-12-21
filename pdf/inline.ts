@@ -40,6 +40,8 @@ export interface InlineOptions {
   verbColor?: [number, number, number];
   /** Print the verb in bold as well. Set where the verb is read as prose. */
   verbBold?: boolean;
+  /** Print the syllabus terms in bold as well: the printed question's hero line. */
+  keywordBold?: boolean;
 }
 
 /** Combine an emphasis with whatever the block was already set in. */
@@ -163,6 +165,7 @@ export const parseInlineSpans = (input: string, opts: InlineOptions = {}): Inlin
   });
   spans = emphasise(spans, createKeywordRegex(opts.keywords ?? []), {
     color: opts.keywordColor,
+    bold: opts.keywordBold,
   });
 
   return coalesce(spans.map((span) => ({ ...span, text: toText(span.text) })));

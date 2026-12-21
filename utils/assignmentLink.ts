@@ -1,4 +1,4 @@
-import { Course, StatePath } from '../types';
+import type { Course, StatePath, WritingMode } from '../types';
 import { yearOfTopic } from './syllabusYear';
 
 /**
@@ -23,19 +23,25 @@ import { yearOfTopic } from './syllabusYear';
 const PARAM_SEPARATOR = ',';
 
 export const ASSIGNMENT_PARAM = 'assign';
+export const ASSIGNMENT_MODE_PARAM = 'assignMode';
+
+export const parseAssignmentMode = (raw: string | null): WritingMode | undefined =>
+  raw === 'coach' || raw === 'exam' ? raw : undefined;
 
 /** Builds the shareable URL, or null while any level is still unselected. */
 export const buildAssignmentLink = (
   path: StatePath,
   baseUrl: string = typeof window !== 'undefined'
     ? `${window.location.origin}${import.meta.env.BASE_URL}`
-    : ''
+    : '',
+  mode?: WritingMode
 ): string | null => {
   const { courseId, topicId, subTopicId, dotPointId, promptId } = path;
   if (!courseId || !topicId || !subTopicId || !dotPointId || !promptId) return null;
   const joined = [courseId, topicId, subTopicId, dotPointId, promptId].join(PARAM_SEPARATOR);
   const base = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
-  return `${base}?${ASSIGNMENT_PARAM}=${joined}`;
+  const modeParam = mode ? `&${ASSIGNMENT_MODE_PARAM}=${mode}` : '';
+  return `${base}?${ASSIGNMENT_PARAM}=${joined}${modeParam}`;
 };
 
 /**

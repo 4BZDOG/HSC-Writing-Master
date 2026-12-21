@@ -27,7 +27,8 @@ export type ModalName =
   | 'courseRequest'
   | 'legalDocuments'
   | 'progressReport'
-  | 'courseUnlock';
+  | 'courseUnlock'
+  | 'courseUnlocksPanel';
 
 export type RenameTarget = {
   type: 'course' | 'topic' | 'subTopic' | 'dotPoint' | 'prompt';
@@ -64,6 +65,7 @@ export const useModalManager = ({ onRename, onDelete }: ModalManagerOptions) => 
   const [confirmationProps, setConfirmationProps] = useState<ConfirmationProps | null>(null);
   const [qualityCheckProps, setQualityCheckProps] = useState<QualityCheckProps | null>(null);
   /** The course the unlock prompt is for. Kept after close, as the dialog's own state is. */
+  const [resumeEvaluationAfterUnlock, setResumeEvaluationAfterUnlock] = useState(false);
   const [courseUnlockCourseId, setCourseUnlockCourseId] = useState<string | null>(null);
 
   const openModal = useCallback((name: ModalName) => {
@@ -163,7 +165,8 @@ export const useModalManager = ({ onRename, onDelete }: ModalManagerOptions) => 
   }, [closeModal]);
 
   const requestCourseUnlock = useCallback(
-    (courseId: string) => {
+    (courseId: string, resumeEvaluation = false) => {
+      setResumeEvaluationAfterUnlock(resumeEvaluation);
       setCourseUnlockCourseId(courseId);
       openModal('courseUnlock');
     },
@@ -178,6 +181,7 @@ export const useModalManager = ({ onRename, onDelete }: ModalManagerOptions) => 
       confirmationProps,
       qualityCheckProps,
       courseUnlockCourseId,
+      resumeEvaluationAfterUnlock,
     },
     openModal,
     closeModal,

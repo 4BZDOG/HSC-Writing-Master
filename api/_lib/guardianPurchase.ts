@@ -16,7 +16,7 @@
  * parent may pay for several children.
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { isLiveStatus, LIVE_STATUSES } from './openCheckout';
+import { isLiveStatus, LIVE_STATUSES } from './openCheckout.js';
 
 export const NOT_A_GUARDIAN_MESSAGE = 'You can only buy Plus for a student you are linked to.';
 

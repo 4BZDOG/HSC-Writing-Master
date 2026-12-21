@@ -9,8 +9,8 @@
  * Stripe would redeliver an event whose plan write has already succeeded.
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { isMissingTableError } from './stripeLedger';
-import { notifyOperator, type OperatorAlert } from './operatorAlert';
+import { isMissingTableError } from './stripeLedger.js';
+import { notifyOperator, type OperatorAlert } from './operatorAlert.js';
 
 type SB = SupabaseClient;
 

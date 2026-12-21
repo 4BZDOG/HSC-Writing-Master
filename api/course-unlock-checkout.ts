@@ -35,16 +35,16 @@ import {
   isStripeMisconfigured,
   resolveReturnBase,
   STRIPE_MISCONFIGURED_ERROR,
-} from './_lib/stripe';
-import { extractBearerToken, verifyRequestAuth } from './_lib/auth';
-import { corsHeadersFor } from './_lib/cors';
+} from './_lib/stripe.js';
+import { extractBearerToken, verifyRequestAuth } from './_lib/auth.js';
+import { corsHeadersFor } from './_lib/cors.js';
 import {
   coursePolicy,
   courseUnlocksEnabled,
   decideCourseAccess,
   defaultCourseUnlockPriceId,
   loadCourseFacts,
-} from './_lib/courseAccess';
+} from './_lib/courseAccess.js';
 
 /** A course id as the catalogue writes it: letters, digits, hyphens and underscores. */
 const COURSE_ID = /^[A-Za-z0-9][A-Za-z0-9_-]{0,99}$/;
