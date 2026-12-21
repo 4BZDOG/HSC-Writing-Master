@@ -177,6 +177,15 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
   // A wrong email or password marks both fields, not only the banner above the
   // button, so the eye goes to the fields that need changing. Cleared on typing.
   const [credentialsRejected, setCredentialsRejected] = useState(false);
+  const credentialsEdited = useRef(false);
+
+  const handleCredentialsEdit = () => {
+    credentialsEdited.current = true;
+    if (credentialsRejected) {
+      setCredentialsRejected(false);
+      setError(null);
+    }
+  };
 
   const [mode, setMode] = useState<'signin' | 'signup' | 'reset'>('signin');
   const [resetSentTo, setResetSentTo] = useState<string | null>(null);
@@ -312,6 +321,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     setFieldErrors(errors);
     if (hasSignupErrors(errors)) return;
 
+    credentialsEdited.current = false;
     setPending('submit');
     try {
       const user = await authService.login(trimmedUsername, password);
@@ -323,6 +333,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
       // and flattening it into "bad password" sends the reader the wrong way.
       const message = err instanceof Error ? err.message : '';
       const rejected = !message || /invalid username or password/i.test(message);
+      if (rejected && credentialsEdited.current) return;
       setCredentialsRejected(rejected);
       setError(
         rejected
@@ -567,7 +578,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                       onChange={(e) => {
                         setUsername(e.target.value);
                         setFieldErrors((prev) => ({ ...prev, email: undefined }));
-                        setCredentialsRejected(false);
+                        handleCredentialsEdit();
                       }}
                       type={isSupabaseConfigured ? 'email' : 'text'}
                       icon={UserIcon}
@@ -592,7 +603,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                         onChange={(e) => {
                           setPassword(e.target.value);
                           setFieldErrors((prev) => ({ ...prev, password: undefined }));
-                          setCredentialsRejected(false);
+                          handleCredentialsEdit();
                         }}
                         type="password"
                         icon={Lock}
@@ -807,6 +818,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                     onClick={() => {
                       setUsername(demo);
                       setPassword(demo);
+                      handleCredentialsEdit();
                       setFieldErrors({});
                       setError(null);
                     }}
