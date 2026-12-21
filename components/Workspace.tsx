@@ -169,6 +169,8 @@ interface WorkspaceProps {
   evaluatedAnswer: string;
   handleEvaluate: () => void;
   evaluationRequiresSignIn?: boolean;
+  sampleAnswersFailed?: boolean;
+  onRetrySampleAnswers?: () => void;
   /** Says above the writing card that marking this course needs an unlock. */
   courseLockNotice?: React.ReactNode;
   geminiHandlers: AppGeminiHandlers;
@@ -230,6 +232,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
   evaluatedAnswer,
   handleEvaluate,
   evaluationRequiresSignIn,
+  sampleAnswersFailed,
+  onRetrySampleAnswers,
   courseLockNotice,
   geminiHandlers,
   modalHandlers,
@@ -807,7 +811,22 @@ const Workspace: React.FC<WorkspaceProps> = ({
     />
   );
 
-  const sampleAnswersCard = (
+  const sampleAnswersCard = currentPrompt.pendingSampleAnswersId ? (
+    <div className="rounded-surface border border-white/10 p-4 text-sm">
+      <p role="status">
+        {sampleAnswersFailed ? 'Sample answers could not be loaded.' : 'Loading sample answers…'}
+      </p>
+      {sampleAnswersFailed && (
+        <button
+          type="button"
+          className="mt-2 rounded-lg bg-indigo-600 px-3 py-2 font-semibold text-white"
+          onClick={onRetrySampleAnswers}
+        >
+          Retry sample answers
+        </button>
+      )}
+    </div>
+  ) : (
     <SampleAnswersAccordion
       prompt={currentPrompt}
       // The syllabus above this question, so an exemplar is written on the

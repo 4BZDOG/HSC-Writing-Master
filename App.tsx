@@ -60,7 +60,7 @@ import {
   needsQuickStart,
 } from './services/agreementService';
 import { AGREEMENT_VERSION } from './data/legalContent';
-import { isCurriculumRemote } from './services/curriculumService';
+import { fetchRemoteSampleAnswers, isCurriculumRemote } from './services/curriculumService';
 import { savePromptContribution, requestQualityScreen } from './services/contributionService';
 import { visibleCourses } from './utils/courseVisibility';
 import { User, WritingMode } from './types';
@@ -106,7 +106,12 @@ import {
   parseAssignmentParam,
   resolveAssignmentPath,
 } from './utils/assignmentLink';
-import { getDotPointLabel, parseSubItemsFromDescription } from './utils/dataManagerUtils';
+import {
+  getDotPointLabel,
+  parseSubItemsFromDescription,
+  wholeSampleMark,
+} from './utils/dataManagerUtils';
+import { promptBandForMark } from './utils/guideBands';
 import { findAndUpdateItem } from './utils/stateUtils';
 
 const StudentSubjectsModal = lazy(() => import('./components/StudentSubjectsModal'));
@@ -187,7 +192,12 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     stashPendingDraft,
     foreignDrafts,
     savedDrafts,
-  } = useSyllabusData({ showToast, accountId: user.accountId, isGuest: user.role === 'guest' });
+  } = useSyllabusData({
+    showToast,
+    accountId: user.accountId,
+    isGuest: user.role === 'guest',
+    deferSamples: !canCurateContent(user.role),
+  });
 
   // Every user-facing surface — the navigator (PromptSelector, Workspace) AND
   // the current-selection resolution below — only ever sees published
@@ -219,6 +229,44 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     currentDotPoint,
     currentPrompt,
   } = useNavigation(navigatorCourses, isReady);
+  const pendingSampleAnswersId = currentPrompt?.pendingSampleAnswersId;
+  const [failedSamplePromptId, setFailedSamplePromptId] = useState<string>();
+  const [sampleRetry, setSampleRetry] = useState(0);
+  const retrySampleAnswers = useCallback(() => setSampleRetry((attempt) => attempt + 1), []);
+  const sampleAnswersFailed = Boolean(
+    pendingSampleAnswersId && failedSamplePromptId === pendingSampleAnswersId
+  );
+
+  useEffect(() => {
+    if (!pendingSampleAnswersId) return;
+    let active = true;
+    setFailedSamplePromptId(undefined);
+    void fetchRemoteSampleAnswers(pendingSampleAnswersId).then(
+      (answers) => {
+        if (!active) return;
+        updateCourses((draft) => {
+          findAndUpdateItem(draft, statePath, (prompt) => {
+            if (prompt.pendingSampleAnswersId !== pendingSampleAnswersId) return;
+            const fetchedIds = new Set(answers.map((answer) => answer.id));
+            const localAnswers =
+              prompt.sampleAnswers?.filter((answer) => !fetchedIds.has(answer.id)) ?? [];
+            prompt.sampleAnswers = [...answers, ...localAnswers].map((answer) => {
+              const mark = wholeSampleMark(answer.mark, prompt.totalMarks);
+              return { ...answer, mark, band: promptBandForMark(prompt, mark) };
+            });
+            delete prompt.pendingSampleAnswersId;
+          });
+        });
+      },
+      () => {
+        if (active) setFailedSamplePromptId(pendingSampleAnswersId);
+      }
+    );
+    return () => {
+      active = false;
+    };
+  }, [pendingSampleAnswersId, sampleRetry, statePath, updateCourses]);
+
   const currentSelection = useMemo(
     () => ({
       currentCourse,
@@ -810,6 +858,16 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       showToast('Sign in for AI marking. You can keep writing as a guest.', 'info');
       return;
     }
+    if (currentPrompt.pendingSampleAnswersId) {
+      showToast(
+        sampleAnswersFailed
+          ? 'Retry loading sample answers before marking this response.'
+          : 'Sample answers are loading for this question.',
+        'info',
+        sampleAnswersFailed ? { label: 'Retry', onClick: retrySampleAnswers } : undefined
+      );
+      return;
+    }
     // A locked course is refused before any quota is spent, so the unlock prompt
     // opens here rather than after a server 402. With unlocks off this is never true.
     if (currentCourse && isCourseLocked(currentCourse.id, user, getOwnedCourseUnlocks())) {
@@ -838,6 +896,8 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     evaluate,
     requestCourseUnlock,
     aiRequiresSignIn,
+    sampleAnswersFailed,
+    retrySampleAnswers,
   ]);
 
   // The course turned out to be included after all (the server's 409 course_included):
@@ -1503,6 +1563,8 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             evaluatedAnswer={evaluatedAnswer || userAnswer}
             handleEvaluate={handleEvaluate}
             evaluationRequiresSignIn={aiRequiresSignIn}
+            sampleAnswersFailed={sampleAnswersFailed}
+            onRetrySampleAnswers={retrySampleAnswers}
             courseLockNotice={courseLockNotice}
             geminiHandlers={geminiHandlers}
             modalHandlers={modalHandlers}

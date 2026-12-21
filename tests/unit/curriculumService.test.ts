@@ -477,6 +477,16 @@ describe('withheld exemplars keep their place in the tree', () => {
     ],
   });
 
+  it('keeps a hosted question selectable while deferring its entire sample list', () => {
+    const [course] = assembleCourses(withOneOfEach(), true);
+    const prompt = course.topics[0].subTopics[0].dotPoints[0].prompts[0];
+    expect(prompt).toMatchObject({
+      id: 'prompt-1',
+      pendingSampleAnswersId: 'p',
+      sampleAnswers: [],
+    });
+  });
+
   const samplesOf = (rows: CurriculumRows) =>
     assembleCourses(rows)[0].topics[0].subTopics[0].dotPoints[0].prompts[0].sampleAnswers;
 
