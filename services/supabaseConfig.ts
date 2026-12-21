@@ -63,3 +63,25 @@ export const fetchAllRows = async <T>(
   }
   return rows;
 };
+
+/** Pages through UUID-keyed rows without making Postgres rescan the earlier pages. */
+export const fetchAllRowsById = async <T extends { id: string }>(
+  buildQuery: () => PageableQuery & { gt(column: string, id: string): PageableQuery },
+  label: string,
+  pageSize: number = PAGE_SIZE
+): Promise<T[]> => {
+  const rows: T[] = [];
+  let after: string | undefined;
+  for (;;) {
+    const query = buildQuery();
+    const pageQuery = after === undefined ? query : query.gt('id', after);
+    const { data, error } = await pageQuery.order('id').range(0, pageSize - 1);
+    if (error) throw new Error(`${label}: ${error.message}`);
+    const page = (data ?? []) as T[];
+    rows.push(...page);
+    if (page.length < pageSize) return rows;
+    const next = page.at(-1)?.id;
+    if (!next || next === after) throw new Error(`${label}: answer page did not advance`);
+    after = next;
+  }
+};

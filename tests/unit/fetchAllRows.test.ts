@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { fetchAllRows } from '../../services/supabaseConfig';
+import { fetchAllRows, fetchAllRowsById } from '../../services/supabaseConfig';
 
 /** Builds a fake PostgREST query whose .range() serves slices of `rows`. */
 const fakeQuery = (rows: unknown[], calls: Array<[number, number]>) => () => ({
@@ -63,6 +63,50 @@ describe('fetchAllRows (pages past the PostgREST row cap)', () => {
     });
     await expect(fetchAllRows(failing as never, 'Curriculum load failed', 2)).rejects.toThrow(
       /Curriculum load failed: boom/
+    );
+  });
+});
+
+describe('fetchAllRowsById', () => {
+  const buildQuery =
+    (range: (after: string | undefined, from: number, to: number) => unknown[]) => () => {
+      let after: string | undefined;
+      const query = {
+        gt: (column: string, value: string) => {
+          expect(column).toBe('id');
+          after = value;
+          return query;
+        },
+        order: (column: string) => {
+          expect(column).toBe('id');
+          return query;
+        },
+        range: async (from: number, to: number) => ({
+          data: range(after, from, to),
+          error: null,
+        }),
+      };
+      return query;
+    };
+
+  it('walks visible IDs while keeping every request at offset zero', async () => {
+    const rows = ['a', 'c', 'd', 'g', 'z'].map((id) => ({ id }));
+    const range = vi.fn((after: string | undefined, from: number, to: number) =>
+      rows.filter(({ id }) => !after || id > after).slice(from, to + 1)
+    );
+
+    await expect(fetchAllRowsById(buildQuery(range), 'sample answers', 2)).resolves.toEqual(rows);
+    expect(range.mock.calls).toEqual([
+      [undefined, 0, 1],
+      ['c', 0, 1],
+      ['g', 0, 1],
+    ]);
+  });
+
+  it('fails if a full page repeats the same final ID', async () => {
+    const query = buildQuery(() => [{ id: 'a' }, { id: 'c' }]);
+    await expect(fetchAllRowsById(query, 'sample answers', 2)).rejects.toThrow(
+      'sample answers: answer page did not advance'
     );
   });
 });

@@ -10,7 +10,7 @@
  * source of truth when configured and falls back to the cache on failure.
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { isSupabaseConfigured, fetchAllRows } from './supabaseConfig';
+import { isSupabaseConfigured, fetchAllRows, fetchAllRowsById } from './supabaseConfig';
 import { getSupabase } from './supabaseClient';
 import {
   Course,
@@ -389,7 +389,7 @@ export const fetchRemoteCourses = async (): Promise<Course[]> => {
         label
       ),
       fetchAllRows<PromptRow>(() => visible('prompts', '*'), label),
-      fetchAllRows<SampleAnswerRow>(() => visible('sample_answers', '*'), label),
+      fetchAllRowsById<SampleAnswerRow>(() => visible('sample_answers', '*'), label),
       withheldSampleAnswers(client),
     ]);
 
