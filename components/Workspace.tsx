@@ -82,7 +82,14 @@ const useKeyboardShortcuts = (shortcuts: { [key: string]: (e: KeyboardEvent) => 
       }
       // The Enter handler checks Ctrl/⌘ itself; Escape must always reach the
       // focus-mode exit, even while the student is typing.
-      if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && !isInput) {
+      if (
+        e.key === 'Enter' &&
+        (e.ctrlKey || e.metaKey) &&
+        !isInput &&
+        !e.defaultPrevented &&
+        !e.repeat &&
+        !isOverlayOpen()
+      ) {
         shortcuts['Enter']?.(e);
         return;
       }
