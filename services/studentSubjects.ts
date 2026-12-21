@@ -1,11 +1,21 @@
 import type { User } from '../types';
 import { getSupabase } from './supabaseClient';
+import { generateId } from '../utils/idUtils';
 import { safeGetItem, safeSetItem } from '../utils/storageUtils';
 
 export interface StudentSubjects {
   ids: string[];
   primaryId: string | null;
 }
+
+type StudentIdentity = Pick<User, 'accountId' | 'username'>;
+
+interface StoredSubjects extends StudentSubjects {
+  saveId?: string;
+  needsSync?: boolean;
+}
+
+type SubjectSaveResult = 'account' | 'device' | 'failed';
 
 export const studentSubjects = (ids: string[], primaryId: string | null): StudentSubjects => {
   const unique = [...new Set(ids.filter(Boolean))];
@@ -15,10 +25,10 @@ export const studentSubjects = (ids: string[], primaryId: string | null): Studen
   };
 };
 
-const storageKey = (user: Pick<User, 'accountId' | 'username'>) =>
+const storageKey = (user: StudentIdentity) =>
   `hsc:student-subjects:${user.accountId ?? `demo:${user.username}`}`;
 
-export const discardLocalStudentSubjects = (user: Pick<User, 'accountId' | 'username'>): void => {
+export const discardLocalStudentSubjects = (user: StudentIdentity): void => {
   try {
     localStorage.removeItem(storageKey(user));
   } catch {
@@ -26,60 +36,77 @@ export const discardLocalStudentSubjects = (user: Pick<User, 'accountId' | 'user
   }
 };
 
-export const readLocalStudentSubjects = (
-  user: Pick<User, 'accountId' | 'username'>
-): StudentSubjects | null => {
-  const local = safeGetItem<StudentSubjects | null>(storageKey(user), null, (value) => {
+const readStoredSubjects = (user: StudentIdentity): StoredSubjects | null =>
+  safeGetItem<StoredSubjects | null>(storageKey(user), null, (value) => {
     if (!value || typeof value !== 'object') return false;
-    const entry = value as StudentSubjects;
+    const entry = value as StoredSubjects;
     return (
       Array.isArray(entry.ids) &&
       entry.ids.every((id) => typeof id === 'string') &&
-      (entry.primaryId === null || typeof entry.primaryId === 'string')
+      (entry.primaryId === null || typeof entry.primaryId === 'string') &&
+      (entry.saveId === undefined || typeof entry.saveId === 'string') &&
+      (entry.needsSync === undefined || typeof entry.needsSync === 'boolean')
     );
   });
-  return local && studentSubjects(local.ids, local.primaryId);
-};
+
+const selectionFrom = (stored: StoredSubjects | null): StudentSubjects | null =>
+  stored && studentSubjects(stored.ids, stored.primaryId);
+
+export const readLocalStudentSubjects = (user: StudentIdentity): StudentSubjects | null =>
+  selectionFrom(readStoredSubjects(user));
+
+export const hasPendingStudentSubjects = (user: StudentIdentity): boolean =>
+  Boolean(user.accountId && readStoredSubjects(user)?.needsSync);
 
 export const loadStudentSubjects = async (
-  user: Pick<User, 'accountId' | 'username'>
+  user: StudentIdentity
 ): Promise<StudentSubjects | null> => {
-  const local = readLocalStudentSubjects(user);
-  if (!user.accountId) return local;
+  const local = readStoredSubjects(user);
+  // An explicit save lets the student review their device-only choices before
+  // pushing them over any changes made on another device.
+  if (!user.accountId || local?.needsSync) return selectionFrom(local);
   try {
     const client = await getSupabase();
-    if (!client) return local;
+    if (!client) return readLocalStudentSubjects(user);
     const { data, error } = await client
       .from('student_subject_preferences')
       .select('course_ids, primary_course_id')
       .eq('user_id', user.accountId)
       .maybeSingle();
-    if (error || !data) return local;
+    const current = readStoredSubjects(user);
+    if (error || !data || current?.saveId !== local?.saveId) return selectionFrom(current);
     const result = studentSubjects(data.course_ids, data.primary_course_id);
-    safeSetItem(storageKey(user), result);
+    safeSetItem(storageKey(user), { ...result, saveId: current?.saveId });
     return result;
   } catch {
-    return local;
+    return readLocalStudentSubjects(user);
   }
 };
 
-/** Returns whether the choice reached the account, or local storage in demo mode. */
 export const saveStudentSubjects = async (
-  user: Pick<User, 'accountId' | 'username'>,
+  user: StudentIdentity,
   selection: StudentSubjects
-): Promise<boolean> => {
-  const localSaved = safeSetItem(storageKey(user), selection);
-  if (!user.accountId) return localSaved;
+): Promise<SubjectSaveResult> => {
+  const key = storageKey(user);
+  if (!user.accountId) return safeSetItem(key, selection) ? 'device' : 'failed';
+
+  const saveId = generateId('subjects');
+  const fallback = safeSetItem(key, { ...selection, saveId, needsSync: true })
+    ? 'device'
+    : 'failed';
   try {
     const client = await getSupabase();
-    if (!client) return false;
+    if (!client) return fallback;
     const { error } = await client.from('student_subject_preferences').upsert({
       user_id: user.accountId,
       course_ids: selection.ids,
       primary_course_id: selection.primaryId,
     });
-    return !error;
+    if (error) return fallback;
+    // A delayed confirmation must never clear a newer edit from another tab.
+    if (readStoredSubjects(user)?.saveId === saveId) safeSetItem(key, { ...selection, saveId });
+    return 'account';
   } catch {
-    return false;
+    return fallback;
   }
 };
