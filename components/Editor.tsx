@@ -909,7 +909,7 @@ const Editor = forwardRef<
         onDrop={(e) => {
           if (hasFiles(e)) routeFileDrop(e);
         }}
-        className={`clip-stable relative flex flex-col w-full h-auto bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface overflow-hidden border-2 ${chroma.border} ${isExamMode ? '' : 'band-card-body'} shadow-lg ${readinessAccent ? readinessAccent.glow : chroma.glow} transition-[box-shadow,border-color,background-color] duration-700 ease-in-out ${className}`}
+        className={`clip-stable relative flex flex-col w-full h-auto bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface overflow-hidden frame-ring ${chroma.border} ${isExamMode ? '' : 'band-card-body'} shadow-lg ${readinessAccent ? readinessAccent.glow : chroma.glow} transition-[box-shadow,border-color,background-color] duration-700 ease-in-out ${className}`}
         // Pinned to the question prompt's height: min and max are the same
         // value, so the writing area matches the card beside it exactly and a
         // response longer than that scrolls inside it. The fallback applies
@@ -1559,7 +1559,7 @@ const Editor = forwardRef<
           {fileDragging && (
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 z-30 flex items-center justify-center p-6 bg-[rgb(var(--color-bg-surface))]/85 backdrop-blur-sm border-2 border-dashed border-[rgb(var(--color-accent))] rounded-surface"
+              className="pointer-events-none absolute inset-[2px] z-30 flex items-center justify-center p-6 bg-[rgb(var(--color-bg-surface))]/85 backdrop-blur-sm border-2 border-dashed border-[rgb(var(--color-accent))] rounded-surface-inner"
             >
               <p className="t-label text-[rgb(var(--color-text-primary))] text-center">
                 Drop a photo or PDF of your handwritten answer

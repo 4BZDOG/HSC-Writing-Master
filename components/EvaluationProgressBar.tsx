@@ -128,12 +128,12 @@ const EvaluationProgressBar: React.FC<{ verb?: string }> = ({ verb }) => {
 
   // The veil is the shared AiBusyOverlay, so this wait is the same object as
   // every other one. It is laid over the writing card's body, below the header
-  // (see Editor), which is why its bottom corners take the card's INNER radius
-  // and its top edge is the header's own edge. The card sits inside the veil and
+  // (see Editor), which is why its bottom corners take the card's outer radius (the
+  // card's frame is a `.frame-ring` drawn over it) and its top edge is the header's own edge. The card sits inside the veil and
   // is held to its height, so on a phone it scrolls rather than running off. The
   // wider column is for the card's two-column layout on a desktop box (index.css).
   return (
-    <AiBusyOverlay show rounded="rounded-b-surface-inner" maxWidth="max-w-3xl">
+    <AiBusyOverlay show rounded="rounded-b-surface" maxWidth="max-w-3xl">
       <WaitCard accent={WAIT_INK} cardRef={contentRef} quiz>
         <div className="ai-wait-main flex min-w-0 flex-col">
           <WaitStage task="evaluation" accent={WAIT_INK} />

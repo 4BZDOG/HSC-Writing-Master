@@ -213,17 +213,18 @@ describe('EvaluationProgressBar', () => {
     expect(figureLabels).toHaveLength(0);
   });
 
-  it('is the shared veil, with the writing card inner radius at its bottom corners', () => {
+  it('is the shared veil, with the writing card radius at its bottom corners', () => {
     render(<EvaluationProgressBar />);
     const veil = screen.getByRole('status').closest('[role="presentation"]') as HTMLElement;
     // A wider column than the default, so the card can split into two on a desktop box.
     expect(veil.querySelector('.ai-wait-frame > div')?.className).toContain('max-w-3xl');
 
     // The same recipe as every other AI wait: a near-opaque surface sheet, with
-    // no blur, and the card's inner radius, not the outer one. A bare white here
-    // is the seam that used to show on the card.
+    // no blur, and the card's own outer radius: the card's frame is a ring drawn
+    // over the veil, so there is no inner edge to follow. A bare white here is
+    // the seam that used to show on the card.
     expect(veil.className).toContain('absolute inset-0');
-    expect(veil.className).toContain('rounded-b-surface-inner');
+    expect(veil.className).toMatch(/\brounded-b-surface(?![-\w])/);
     expect(veil.className).not.toContain('backdrop-blur');
     expect(veil.className).toContain('bg-surface/95');
     expect(veil.className).not.toMatch(/(^|\s)bg-white(\s|$)/);

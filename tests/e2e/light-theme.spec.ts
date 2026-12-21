@@ -312,7 +312,7 @@ const SESSION_SURFACES: {
     // The writing card's header and the prompt card's header: both are
     // `CARD_HEADER_BOX` on the workspace.
     name: 'workspace card headers',
-    reach: async (page) => page.locator('.rounded-t-surface-inner'),
+    reach: async (page) => page.locator('.rounded-t-surface'),
   },
   { name: 'verb sheet', reach: openVerbSheet },
   { name: 'outcome brief', reach: openOutcomeBrief },
@@ -416,7 +416,7 @@ test.describe('text over gradients, the surfaces that shipped unseen', () => {
     const headerColour = new Map<number, string>();
     for (let tier = 1; tier <= 6; tier++) {
       await openQuestionAtPath(page, paths.get(tier)!);
-      const root = page.locator('.rounded-t-surface-inner');
+      const root = page.locator('.rounded-t-surface');
       for (const theme of ['light', 'dark'] as const) {
         await setTheme(page, theme);
         await page.waitForTimeout(800);

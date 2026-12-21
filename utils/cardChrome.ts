@@ -33,7 +33,7 @@ import { getBandInkRgb } from './renderUtils';
  * /15: a whisper, rather than white/10 on dark and slate-300 on light.
  */
 export const CARD_FOOTER_BOX =
-  'flex-shrink-0 rounded-b-surface-inner px-4 sm:px-6 py-3 border-t border-[rgb(var(--color-border-secondary))]/15 bg-[rgb(var(--color-bg-surface-inset))]';
+  'flex-shrink-0 rounded-b-surface px-4 sm:px-6 py-3 border-t border-[rgb(var(--color-border-secondary))]/15 bg-[rgb(var(--color-bg-surface-inset))]';
 
 /**
  * The ground under a card header's title, for the band the card is drawn in.
@@ -66,7 +66,7 @@ export const cardHeaderWash = (band: number): string =>
  *  gained a reading size above its bar, the rows differed, and the bars were 4px
  *  apart. The headings stay top-aligned either way (see `CARD_HEADER_ROW`). */
 export const CARD_HEADER_BOX =
-  'px-4 sm:px-6 py-3.5 sm:py-3.5 text-white flex justify-between items-stretch relative overflow-hidden flex-shrink-0 rounded-t-surface-inner';
+  'px-4 sm:px-6 py-3.5 sm:py-3.5 text-white flex justify-between items-stretch relative overflow-hidden flex-shrink-0 rounded-t-surface';
 
 /**
  * The row inside it. TOP-aligned, and it must stay that way: the two headers
