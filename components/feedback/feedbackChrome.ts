@@ -97,9 +97,13 @@ export const NEUTRAL_PRIMARY =
  * The header strip of both post-marking windows. The same box as `CARD_HEADER_BOX`, but its
  * row wraps: the title and the window's actions share the first line, and the level key
  * (`LevelKey`) takes a line of its own below `sm`, so nothing wraps mid-tile.
+ *
+ * It takes the OUTER radius, not `surface-inner`: both windows draw their frame as a
+ * `.frame-ring` overlay, so the strip runs to the window's outer edge and the ring covers
+ * where they meet. An inner radius here would put a second curve back under the ring.
  */
 export const POST_MARKING_HEADER =
-  'px-4 sm:px-6 py-3.5 text-white flex flex-wrap items-center justify-between gap-x-4 gap-y-3 relative overflow-hidden flex-shrink-0 rounded-t-surface-inner';
+  'px-4 sm:px-6 py-3.5 text-white flex flex-wrap items-center justify-between gap-x-4 gap-y-3 relative overflow-hidden flex-shrink-0 rounded-t-surface';
 
 /** A control on the band's solid fill, in its ink. It is 44px on a phone. */
 export const INK_BUTTON =

@@ -306,7 +306,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
         aria-labelledby="outcome-brief-title"
         // Separate reading columns keep the question beside the marking guide.
         style={ladderBandVars(targetBand)}
-        className="clip-stable w-full max-w-5xl max-h-[92dvh] flex flex-col rounded-surface border-2 band-edge bg-surface shadow-lg animate-fade-in-up overflow-hidden"
+        className="clip-stable w-full max-w-5xl max-h-[92dvh] flex flex-col rounded-surface frame-ring band-edge bg-surface shadow-lg animate-fade-in-up overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* The head stays put while the body scrolls. Its tabs sit on its bottom
@@ -590,7 +590,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
 
         {/* The explicit writing action moves focus to the draft. Dismissal returns to the opener. */}
         {(hasTabs || onWrite) && (
-          <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex flex-wrap items-center justify-end gap-2 rounded-b-surface-inner flex-shrink-0">
+          <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex flex-wrap items-center justify-end gap-2 rounded-b-surface flex-shrink-0">
             {hasTabs && (
               <>
                 <button

@@ -193,7 +193,7 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
       className="fixed inset-0 z-modal bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto"
     >
       <div
-        className={`clip-stable w-full max-w-6xl min-h-[80vh] max-h-[95vh] bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame border-2 ${frameBand.border} flex flex-col relative animate-fade-in-up overflow-hidden`}
+        className={`clip-stable w-full max-w-6xl min-h-[80vh] max-h-[95vh] bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame frame-ring ${frameBand.border} flex flex-col relative animate-fade-in-up overflow-hidden`}
         style={frameVars as React.CSSProperties}
       >
         {/* The card header, in the student's own band: the same strip as the workspace

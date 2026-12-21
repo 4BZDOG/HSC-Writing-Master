@@ -928,7 +928,7 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
         aria-labelledby={titleId}
         aria-describedby={descId}
         style={bandStyle}
-        className={`clip-stable bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame w-full max-w-6xl xl:max-w-[min(94vw,1500px)] border-2 ${bandConfig.border} animate-fade-in-up motion-reduce:animate-none overflow-hidden flex flex-col review-window max-h-[96dvh] sm:max-h-[92dvh] ${comparing ? 'h-[96dvh] sm:h-[min(92dvh,860px)]' : ''}`}
+        className={`clip-stable bg-[rgb(var(--color-bg-surface))] light:bg-white rounded-surface band-frame w-full max-w-6xl xl:max-w-[min(94vw,1500px)] frame-ring ${bandConfig.border} animate-fade-in-up motion-reduce:animate-none overflow-hidden flex flex-col review-window max-h-[96dvh] sm:max-h-[92dvh] ${comparing ? 'h-[96dvh] sm:h-[min(92dvh,860px)]' : ''}`}
         onKeyDown={(event) => {
           if (
             !comparing ||

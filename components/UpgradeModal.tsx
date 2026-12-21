@@ -397,7 +397,7 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
       aria-modal="true"
       aria-labelledby="upgrade-modal-title"
     >
-      <div className="clip-stable w-full max-w-md rounded-surface bg-[rgb(var(--color-bg-surface))] border-2 border-amber-400/40 shadow-[0_32px_96px_-16px_rgba(0,0,0,0.7)] overflow-hidden animate-fade-in-up flex flex-col max-h-[90vh]">
+      <div className="clip-stable w-full max-w-md rounded-surface bg-[rgb(var(--color-bg-surface))] frame-ring border-amber-400/40 shadow-[0_32px_96px_-16px_rgba(0,0,0,0.7)] overflow-hidden animate-fade-in-up flex flex-col max-h-[90vh]">
         {/* Golden header */}
         <div className="relative px-6 py-6 bg-amber-400 text-slate-900 overflow-hidden shrink-0">
           <button

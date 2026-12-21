@@ -110,7 +110,7 @@ const FlagContentModal: React.FC<FlagContentModalProps> = ({
         role="dialog"
         aria-modal="true"
         aria-labelledby="flag-modal-title"
-        className="clip-stable w-full max-w-md max-h-[90vh] flex flex-col rounded-surface border-2 border-amber-500/40 bg-surface shadow-lg animate-fade-in-up overflow-hidden"
+        className="clip-stable w-full max-w-md max-h-[90vh] flex flex-col rounded-surface frame-ring border-amber-500/40 bg-surface shadow-lg animate-fade-in-up overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* The head stays put while a long report scrolls beneath it. Amber is the
@@ -208,7 +208,7 @@ const FlagContentModal: React.FC<FlagContentModalProps> = ({
           )}
         </div>
 
-        <div className="flex-shrink-0 px-5 sm:px-6 py-3 sm:py-4 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex justify-end gap-3 rounded-b-surface-inner">
+        <div className="flex-shrink-0 px-5 sm:px-6 py-3 sm:py-4 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex justify-end gap-3 rounded-b-surface">
           <button
             type="button"
             onClick={onClose}
