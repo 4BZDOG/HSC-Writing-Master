@@ -837,7 +837,15 @@ export const useGemini = ({
 
   useEffect(() => {
     const promptId = currentPrompt?.id;
-    if (!currentPrompt || !currentCourse || !promptId || aiRequiresSignIn) return;
+    if (
+      !currentPrompt ||
+      !currentCourse ||
+      !promptId ||
+      aiRequiresSignIn ||
+      currentPrompt.isPastHSC
+    ) {
+      return;
+    }
 
     if (enrichmentAttempted.current.has(promptId)) return;
     if (enrichingRef.current.has(promptId)) return;
@@ -877,7 +885,7 @@ export const useGemini = ({
         if (result && !aborted && isMounted.current) {
           updateCourses((draft) => {
             findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
-              if (p.id === promptId) {
+              if (p.id === promptId && !p.isPastHSC) {
                 if (result.scenario && !p.scenario) p.scenario = result.scenario;
                 if (result.keywords && (!p.keywords || p.keywords.length === 0))
                   p.keywords = result.keywords;
@@ -908,6 +916,7 @@ export const useGemini = ({
     };
   }, [
     currentPrompt?.id,
+    currentPrompt?.isPastHSC,
     currentCourse?.id,
     aiRequiresSignIn,
     updateCourses,
@@ -917,7 +926,7 @@ export const useGemini = ({
   ]);
 
   const handleGenerateScenario = useCallback(async () => {
-    if (!currentPrompt) return;
+    if (!currentPrompt || currentPrompt.isPastHSC) return;
     setIsGeneratingScenario(true);
     setGenerateScenarioError(null);
     try {
@@ -925,7 +934,7 @@ export const useGemini = ({
       if (scenario) {
         updateCourses((draft) =>
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
-            p.scenario = scenario;
+            if (!p.isPastHSC) p.scenario = scenario;
           })
         );
         showToast('New scenario generated.', 'success');

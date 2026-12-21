@@ -25,7 +25,12 @@ import type { Course, Prompt, PromptVerb, UserFeedback } from '../../types';
 
 vi.mock('../../services/geminiService', async (importOriginal) => {
   const actual = await importOriginal<typeof import('../../services/geminiService')>();
-  return { ...actual, evaluateAnswer: vi.fn(), enrichPromptDetails: vi.fn() };
+  return {
+    ...actual,
+    evaluateAnswer: vi.fn(),
+    enrichPromptDetails: vi.fn(),
+    generateScenarioForPrompt: vi.fn(),
+  };
 });
 
 vi.mock('../../services/responseService', () => ({
@@ -93,6 +98,32 @@ it('waits for sign-in before automatically enriching a question on a hosted acco
   rerender({ ...props, aiRequiresSignIn: false });
   await waitFor(() => expect(settings).toHaveBeenCalledTimes(1));
 });
+
+it.each(['', 'Official source text'])(
+  'keeps a past-paper stimulus unchanged (%s)',
+  async (scenario) => {
+    vi.clearAllMocks();
+    const prompt = { ...makePrompt('official-paper'), scenario, keywords: [], isPastHSC: true };
+    const props = {
+      ...baseProps(prompt),
+      currentCourse: { id: 'c', name: 'Biology', topics: [], outcomes: [] } as Course,
+    };
+    vi.mocked(gemini.evaluateAnswer).mockResolvedValue(evaluation as never);
+    const { result } = renderHook(() => useGemini(props));
+
+    await act(async () => {
+      await result.current.handleGenerateScenario();
+      await result.current.evaluate('A student response.', prompt);
+    });
+
+    expect(gemini.enrichPromptDetails).not.toHaveBeenCalled();
+    expect(gemini.generateScenarioForPrompt).not.toHaveBeenCalled();
+    expect(vi.mocked(gemini.evaluateAnswer).mock.calls[0][1]).toMatchObject({
+      scenario,
+      isPastHSC: true,
+    });
+  }
+);
 
 describe('free-tier evaluation counter — one spend per marking call', () => {
   beforeEach(() => {
