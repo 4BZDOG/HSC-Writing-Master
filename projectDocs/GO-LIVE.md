@@ -216,6 +216,8 @@ For an interrupted upload, enter the unfinished filenames in **seed_course_files
 separated by commas. The workflow accepts course filenames from the manifest and
 logs `Completed <filename>` after each file. Replay the interrupted file as well as
 the files that have yet to start. Leave **Apply schema** unchecked for a curriculum-only retry.
+The importer writes each level of a course in batches of up to 100 rows. On replay, existing
+seed IDs are retained so assignment links and relationships continue to resolve.
 
 ---
 
