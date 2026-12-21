@@ -42,6 +42,10 @@ on:
         description: 'Upload the course library (public/courseData)'
         type: boolean
         default: false
+      seed_course_files:
+        description: 'Exact course filenames, comma separated. Blank uploads all courses.'
+        type: string
+        default: ''
       signup_domains:
         description: 'Allowed sign-up email domains, comma separated ("any" clears)'
         type: string
@@ -143,6 +147,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SEED_COURSE_FILES: ${{ inputs.seed_course_files }}
         run: |
           npm ci --legacy-peer-deps
           npm run content:check

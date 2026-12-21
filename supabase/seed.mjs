@@ -15,6 +15,8 @@
 //        export SEED_ADMIN_ID="<uuid of an existing admin profile>"  # optional
 //   4. npm run content:check   # the files must be canonical — see below
 //   5. node supabase/seed.mjs
+//      Set SEED_COURSE_FILES to a comma-separated list of manifest filenames
+//      to resume an interrupted import or refresh just the courses that changed.
 //
 // The files are uploaded AS THEY ARE, so run `npm run content:canonicalise`
 // after editing anything under public/courseData/ (CI fails until you do). It
@@ -109,7 +111,11 @@ async function importCourse(course, subject) {
   });
 
   // Outcomes (clear + reinsert keeps them in sync without legacy ids)
-  await db.from('course_outcomes').delete().eq('course_id', courseId);
+  const { error: deleteError } = await db
+    .from('course_outcomes')
+    .delete()
+    .eq('course_id', courseId);
+  if (deleteError) throw new Error(`outcomes reset failed: ${deleteError.message}`);
   const outcomes = arr(course.outcomes).map((o, i) => ({
     course_id: courseId,
     code: o.code,
@@ -228,10 +234,27 @@ async function main() {
   const courseEntries = arr(manifest.entries).filter(
     (e) => e.type === 'course' && e.file !== 'templateCourseData.json'
   );
+  const selection = process.env.SEED_COURSE_FILES;
+  const requested =
+    selection === undefined || selection === ''
+      ? null
+      : new Set(selection.split(',').map((file) => file.trim()));
+  if (
+    requested &&
+    [...requested].some((file) => !courseEntries.some((entry) => entry.file === file))
+  ) {
+    throw new Error(
+      'SEED_COURSE_FILES must contain exact course filenames from the curriculum manifest.'
+    );
+  }
+  const entries = requested
+    ? courseEntries.filter((entry) => requested.has(entry.file))
+    : courseEntries;
 
-  console.log(`Seeding ${courseEntries.length} course file(s) from courseData/…\n`);
+  console.log(`Seeding ${entries.length} course file(s) from courseData/…\n`);
 
-  for (const entry of courseEntries) {
+  for (const entry of entries) {
+    console.log(`Importing ${entry.file}`);
     const raw = await readFile(join(COURSE_DATA_DIR, entry.file), 'utf8');
     const parsed = JSON.parse(raw);
     // Course files are arrays of Course objects.
@@ -239,9 +262,10 @@ async function main() {
     for (const course of courses) {
       await importCourse(course, entry.subject);
     }
+    console.log(`Completed ${entry.file}`);
   }
 
-  console.log('\nDone. Seeded content is owned by the admin and marked approved.');
+  console.log('\nDone. Seeded curriculum is marked approved.');
 }
 
 main().catch((err) => {
