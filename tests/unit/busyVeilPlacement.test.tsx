@@ -19,7 +19,7 @@ import type { PromptVerb } from '../../types';
 
 afterEach(cleanup);
 
-const WRITING_HEADER = '[class*="rounded-t-surface-inner"]';
+const WRITING_HEADER = '.rounded-t-surface';
 
 const renderEditorWithWait = () =>
   render(
@@ -48,23 +48,26 @@ describe('the writing card wait veil', () => {
     const { container } = renderEditorWithWait();
     const busy = screen.getByTestId('busy');
     const wrapper = busy.parentElement as HTMLElement;
-    const footer = container.querySelector('[class*="rounded-b-surface-inner"]') as HTMLElement;
+    const footer = container.querySelector('.rounded-b-surface') as HTMLElement;
 
     // The wrapper is the box the veil is laid in: it starts under the header
-    // and ends at the card's inner bottom edge, so the veil is centred on the
+    // and ends at the card's bottom edge, so the veil is centred on the
     // visible body and not on the whole card.
     expect(wrapper.className).toContain('relative');
     expect(wrapper.contains(footer)).toBe(true);
     expect(wrapper.contains(container.querySelector(WRITING_HEADER) as HTMLElement)).toBe(false);
   });
 
-  it('leaves the 2px card border outside the veil by clipping the card to its padding edge', () => {
+  it('keeps the card frame drawn over the veil, and clips the veil to the card curve', () => {
     const { container } = renderEditorWithWait();
     const card = container.firstElementChild as HTMLElement;
 
-    // `border-2` is the width the inner radius is computed from, and
-    // `overflow-hidden` is what clips the veil's bottom corners to that edge.
-    expect(card.className).toContain('border-2');
+    // The frame is a `.frame-ring` overlay (index.css) at z-60, above the veil's
+    // z-50, so the 2px frame stays drawn while the wait is up. With no border
+    // width of its own, `overflow-hidden` clips the veil's bottom corners to the
+    // card's one outer curve.
+    expect(card.className).toMatch(/\bframe-ring\b/);
+    expect(card.className).not.toMatch(/\bborder-2\b/);
     expect(card.className).toContain('overflow-hidden');
     expect(card.className).toContain('rounded-surface');
   });

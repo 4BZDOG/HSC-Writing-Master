@@ -852,7 +852,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
       className={`
  clip-stable relative overflow-hidden rounded-surface
             bg-[rgb(var(--color-bg-surface))] light:bg-white
-            border-2 ${bandConfig.border} shadow-lg ${bandConfig.glow}
+            frame-ring ${bandConfig.border} shadow-lg ${bandConfig.glow}
             transition-[box-shadow,border-color,background-color] duration-500
             group/prompt flex flex-col h-full band-card-body
         `}

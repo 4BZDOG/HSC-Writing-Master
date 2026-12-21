@@ -1011,10 +1011,12 @@ a:focus-visible,
  * the window's own `border-color` (`border-amber-400/40`, `.band-edge`, a
  * band's `border-*`), so every state that set the border still sets the ring.
  *
- * `z-index: 30` sits above the tallest child of any framed window (headers,
- * footers and close buttons are `z-20` at most). The window already makes a
- * stacking context (`.clip-stable` isolates), so the ring never rises past
- * anything outside it.
+ * `z-index: 60` sits above everything a framed box holds, the marking wait's
+ * `z-50` veil on the writing card included, so the frame stays drawn while the
+ * veil is up, as it was when the border sat outside the veil. The box already
+ * makes a stacking context (`.clip-stable` and this class both isolate), so the
+ * ring never rises past anything outside it. The workspace cards (writing and
+ * question) use it too, for the same corner.
  */
 .frame-ring {
   position: relative;
@@ -1024,7 +1026,7 @@ a:focus-visible,
   content: '';
   position: absolute;
   inset: 0;
-  z-index: 30;
+  z-index: 60;
   border: 2px solid;
   border-color: inherit;
   border-radius: inherit;

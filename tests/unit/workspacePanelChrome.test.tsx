@@ -257,7 +257,7 @@ describe('the two headers are built from one vocabulary', () => {
  */
 describe('the two card feet share one ground and rule', () => {
   const footerOf = (container: HTMLElement) =>
-    container.querySelector('[class*="rounded-b-surface-inner"]') as HTMLElement;
+    container.querySelector('.rounded-b-surface') as HTMLElement;
 
   it('builds the writing card footer from the shared footer vocabulary', () => {
     const { container } = render(
