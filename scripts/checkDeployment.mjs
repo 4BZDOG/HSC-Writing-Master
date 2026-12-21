@@ -640,6 +640,42 @@ const probe = async (origin) => {
     }
   };
 
+  const probeStripeWebhook = async (apiOrigin, offerCount) => {
+    const url = `${apiOrigin}/api/stripe-webhook`;
+    const { res } = await fetchSafe(url, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: '{}',
+      redirect: 'error',
+      signal: AbortSignal.timeout(8000),
+    });
+    const check = 'probe-stripe-webhook';
+    if (res?.ok) {
+      error(check, 'The Stripe webhook accepted an unsigned request.');
+      return;
+    }
+    const body = await res?.json().catch(() => null);
+    const status = res?.status;
+    if (status === 400 && body?.error === 'Missing stripe-signature header.') {
+      info(check, 'The Stripe webhook requires a signature.');
+      return;
+    }
+
+    const report = offerCount > 0 ? error : warn;
+    if (status === 501 && body?.error === 'Stripe not configured.') {
+      report(check, 'The deployed Stripe function has no STRIPE_SECRET_KEY.');
+    } else if (status === 501 && body?.error === 'Supabase service role not configured.') {
+      report(check, 'The Stripe webhook cannot access Supabase. Check its service-role settings.');
+    } else if (status === 500 && body?.error === 'Webhook signing secret not configured.') {
+      report(check, 'The deployed Stripe webhook has no STRIPE_WEBHOOK_SECRET.');
+    } else {
+      report(
+        check,
+        `Could not confirm the Stripe webhook is ready (HTTP ${status ?? 'unreachable'}).`
+      );
+    }
+  };
+
   // 8a. Does the site load at all?
   const index = await fetchSafe(base + '/', { redirect: 'follow' });
   if (index.networkError) {
@@ -651,6 +687,7 @@ const probe = async (origin) => {
     return;
   }
   const html = await index.res.text();
+  const pageUrl = new URL(index.res.url);
   info('probe-index', `${base}/ responds ${index.res.status}.`);
 
   // 8b. Do the assets the page names actually resolve? This is how a wrong
@@ -659,10 +696,9 @@ const probe = async (origin) => {
   const assetPaths = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css))"/g)].map((m) => m[1]);
   const firstAsset = assetPaths.find((p) => p.includes('assets/'));
   if (firstAsset) {
-    const assetUrl = firstAsset.startsWith('http')
-      ? firstAsset
-      : base + (firstAsset.startsWith('/') ? '' : '/') + firstAsset;
-    const asset = await fetchSafe(assetUrl);
+    const asset = URL.canParse(firstAsset, pageUrl)
+      ? await fetchSafe(new URL(firstAsset, pageUrl))
+      : { networkError: 'invalid asset URL' };
     if (asset.networkError || !asset.res.ok) {
       error(
         'probe-assets',
@@ -679,7 +715,7 @@ const probe = async (origin) => {
 
   // 8c. Is the curriculum library shipped? Its absence is a working app with
   // an empty library — easy to mistake for a data problem.
-  const manifestUrl = base + '/courseData/manifest.json';
+  const manifestUrl = new URL('courseData/manifest.json', pageUrl);
   const manifest = await fetchSafe(manifestUrl);
   if (manifest.networkError || !manifest.res.ok) {
     warn(
@@ -693,9 +729,17 @@ const probe = async (origin) => {
     info('probe-course-data', 'The bundled curriculum manifest is served.');
   }
 
+  if (!apiBase && (staticHosting || pageUrl.hostname.endsWith('.github.io'))) {
+    info(
+      'probe-static-hosting',
+      'Static frontend detected. AI and billing probes require an API base URL.'
+    );
+    return;
+  }
+
   // 8d. The one that matters: is the AI proxy closed?
-  const proxyOrigin = apiBase ?? base;
-  const proxyUrl = proxyOrigin.replace(/\/+$/, '') + '/api/gemini';
+  const proxyOrigin = (apiBase ?? base).replace(/\/+$/, '');
+  const proxyUrl = proxyOrigin + '/api/gemini';
   const proxy = await fetchSafe(proxyUrl, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
@@ -746,7 +790,7 @@ const probe = async (origin) => {
   }
 
   // The public price feed should work even when Stripe has no configured prices.
-  const pricesUrl = proxyOrigin.replace(/\/+$/, '') + '/api/prices';
+  const pricesUrl = proxyOrigin + '/api/prices';
   const prices = await fetchSafe(pricesUrl);
   if (prices.networkError || (prices.res && prices.res.status >= 500)) {
     error(
@@ -769,6 +813,7 @@ const probe = async (origin) => {
       } else {
         info('probe-prices', `The price feed lists ${offerCount} Stripe offer(s).`);
       }
+      await probeStripeWebhook(proxyOrigin, offerCount);
     }
   } else if (prices.res.status !== 404 || proxy.res?.status !== 404) {
     error(

@@ -223,8 +223,10 @@ the files that have yet to start. Leave **Apply schema** unchecked for a curricu
 
 - **Automatic:** **Check live deployment** reacts to Vercel's successful commit status for
   the current `main` commit. It checks the site's assets, bundled curriculum, public Stripe
-  price feed and AI sign-in requirement. Set the `VERCEL_PRODUCTION_URL` repository variable
-  if the public address changes. To check another URL, run the workflow from the Actions tab.
+  price feed, Stripe webhook and AI sign-in requirement. The webhook check uses an unsigned
+  request to confirm that the deployed function requires a signature. Set the
+  `VERCEL_PRODUCTION_URL` repository variable if the public address changes. To check another
+  URL, run the workflow from the Actions tab.
 - **By hand:** sign in, open a question, write a short answer and mark it. Then sign in as a
   second, student account and check that it cannot see the first account's work.
 - **Locally:** `npm run check:deploy -- --url https://<your-app>.vercel.app`.
