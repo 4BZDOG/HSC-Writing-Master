@@ -4,7 +4,7 @@
 
 - The [Vercel production URL](https://hsc-writing-master.vercel.app/) serves the app and its curriculum manifest. GitHub reports a Vercel Git integration deployment. The optional CLI workflow skips when its separate credentials are absent.
 - Vercel's pricing endpoint returns HTTP 200 and the AI proxy responds with 401 to anonymous calls. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixed the function startup failure. The price feed currently lists no Stripe offers.
-- The configured Supabase project's auth service responds. PostgREST reports that the course and course unlock tables are missing from its schema cache. The setup workflow's connection check stopped before connecting because the `SUPABASE_DB_URL` repository secret was missing. Add the session pooler connection string in step 4, then apply the schema and seed the curriculum.
+- The Supabase connection check and schema apply have passed. The public course table responds, and requests for purchases and subject preferences require sign-in. The curriculum upload uses Node 24.
 - GitHub Pages remains the demo with browser storage and simulated subject purchases.
 
 This is the short, ordered version. The long guides are still the reference for every
@@ -131,6 +131,14 @@ GitHub repo → **Settings → Secrets and variables → Actions → New reposit
 Use the **Session pooler** string (host ends `pooler.supabase.com`), not **Direct
 connection**: the direct host is IPv6-only and GitHub's runners cannot reach it. The
 workflow refuses a direct-connection string with a message saying so.
+
+Use the full PostgreSQL URI in `SUPABASE_DB_URL`. Its shape is
+`postgresql://postgres.PROJECT_REF:PASSWORD@POOLER_HOST:5432/postgres`.
+Replace the password placeholder if Supabase shows one. If the URI already contains
+your database password, paste it as shown. If the password includes special URI
+characters such as `@` or `#`, percent-encode those characters in the password segment.
+To check the connection by itself, run **Supabase setup** with **Apply schema**
+and **Upload the course library** both unchecked, and leave the text fields blank.
 
 ### 5. Stripe: test mode
 
