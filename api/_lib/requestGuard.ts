@@ -35,7 +35,7 @@ import {
   HANDWRITING_MAX_INLINE_CHARS,
   HANDWRITING_MAX_PAGES,
   HANDWRITING_MIME_TYPES,
-} from './handwriting';
+} from './handwriting.js';
 
 /** The provider and model pairs the app offers. Mirrors AI_MODELS. */
 export const ALLOWED_MODELS: ReadonlyArray<readonly [provider: string, model: string]> = [

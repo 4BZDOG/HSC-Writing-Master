@@ -1,5 +1,5 @@
 import { GoogleGenAI } from '@google/genai';
-import { PROVIDER_TIMEOUT_MS } from './providerTimeout';
+import { PROVIDER_TIMEOUT_MS } from './providerTimeout.js';
 
 /**
  * Shared Gemini proxy logic, used by both the Vercel serverless function

@@ -62,6 +62,11 @@ const STEPS = [
   { file: 'supabase/tests/guardian_tests.sql', what: 'guardian (parent) tests', tests: true },
   { file: 'supabase/tests/signup_settings_tests.sql', what: 'sign-up limit tests', tests: true },
   { file: 'supabase/tests/course_unlock_tests.sql', what: 'course unlock tests', tests: true },
+  {
+    file: 'supabase/tests/student_subject_preferences_tests.sql',
+    what: 'student subject preferences',
+    tests: true,
+  },
 ];
 
 const psql = (args, over = env) => spawnSync('psql', args, { env: over, encoding: 'utf8' });

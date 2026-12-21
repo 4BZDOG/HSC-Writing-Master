@@ -15,8 +15,8 @@
  */
 import type Stripe from 'stripe';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { recordIncident } from './billingIncidents';
-import { notifyOperator, type OperatorAlert } from './operatorAlert';
+import { recordIncident } from './billingIncidents.js';
+import { notifyOperator, type OperatorAlert } from './operatorAlert.js';
 
 type SB = SupabaseClient;
 type Obj = Record<string, unknown>;

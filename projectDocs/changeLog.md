@@ -2,10 +2,16 @@
 
 ## [Unreleased] - 2026-12-20 (Studies of Religion II: 2026 HSC paper)
 
-- **Added.** Studies of Religion II's first past HSC questions: 21 from the 2026 paper (`prompt-sr2-hsc-2026-…`, DATA_VERSION 2.95.0). Section I Question 11, every Section II part for the five traditions, all five Section III essays and the Section IV Religion and Peace essay (Question 33), each on its Year 12 dot point with NESA's marking guidelines as the ladder.
+- **Added.** Studies of Religion II's first past HSC questions: 21 from the 2026 paper (`prompt-sr2-hsc-2026-…`, DATA_VERSION 2.96.0). Section I Question 11, every Section II part for the five traditions, all five Section III essays and the Section IV Religion and Peace essay (Question 33), each on its Year 12 dot point with NESA's marking guidelines as the ladder.
 - **Shared with Studies of Religion I.** Question 11, Questions 23–27 and Questions 28–32 are the questions Studies of Religion I sets as Questions 11, 12–16 and 17–21, under the same marking guidelines, so they are built from the same checked transcription and match the Studies of Religion I questions word for word.
 - **Left out.** The Section I multiple choice (Part A and Part B), Question 22 and 26(c), whose printed statements NESA withheld for copyright. Question 33 is kept with NESA's withheld-material line, because its stem stands without the statement; a marker note says so, and another notes that NESA's answers cite Matthew 5:9 for "turn the other cheek" (Matthew 5:39).
 - **Source.** The Question 33 paper page and guidelines were transcribed from NESA's PDFs as displayed and checked against an OCR read. The extract is `data/referencePapers/studies-of-religion-2-2026-paper-and-guidelines.json`.
+
+## [Unreleased] - 2026-12-20 (Studies of Religion I: 2024 HSC paper)
+
+- **Added.** 21 past questions from the 2024 Studies of Religion I paper (`prompt-sr1-hsc-2024-…`, DATA_VERSION 2.95.0): Section I Question 11, parts (a)(i), (a)(ii) and (b) for each of the five traditions, and all five Section III essays, each on its Year 12 dot point with NESA's marking guidelines as the ladder. NESA's sample answers are the full-mark exemplars for Question 11 and Buddhism (a)(i) and (a)(ii); the rest have written answers built from NESA's "answers could include" where it gives them. Each (a)(ii) carries its (a)(i) question as stimulus, since it refers back to it.
+- **Left out.** The Section I multiple choice.
+- **Source.** Transcribed from NESA's PDFs as displayed and checked against an OCR read. The extract is `data/referencePapers/studies-of-religion-1-2024-paper-and-guidelines.json`.
 
 ## [Unreleased] - 2026-12-20 (Studies of Religion I: 2025 HSC paper)
 

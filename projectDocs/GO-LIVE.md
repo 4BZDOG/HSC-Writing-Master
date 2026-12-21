@@ -1,8 +1,11 @@
 # Go live on Vercel, Supabase and Stripe
 
-**Status (19 Dec 2026):** the repo is ready. Nothing is deployed to Vercel yet, no Supabase
-project is connected and Stripe is not set up. The GitHub Pages test site carries on
-unchanged as the demo build (browser storage, demo logins, no AI).
+## Deployment status
+
+- The [Vercel production URL](https://hsc-writing-master.vercel.app/) serves the app and its curriculum manifest. GitHub reports a Vercel Git integration deployment. The optional CLI workflow skips when its separate credentials are absent.
+- Vercel's pricing endpoint returns HTTP 200 and the AI proxy responds with 401 to anonymous calls. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixed the function startup failure. The price feed currently lists no Stripe offers.
+- The configured Supabase project's auth service responds. PostgREST reports that the course and course unlock tables are missing from its schema cache. The setup workflow's connection check stopped before connecting because the `SUPABASE_DB_URL` repository secret was missing. Add the session pooler connection string in step 4, then apply the schema and seed the curriculum.
+- GitHub Pages remains the demo with browser storage and simulated subject purchases.
 
 This is the short, ordered version. The long guides are still the reference for every
 setting: [`VERCEL_SETUP.md`](VERCEL_SETUP.md), [`SUPABASE_SETUP.md`](SUPABASE_SETUP.md),
@@ -194,6 +197,8 @@ Actions → **Supabase setup** → **Run workflow**. Each run is safe to repeat.
 No access to Actions? The schema can also be pasted into Supabase → **SQL Editor** and run
 (`supabase/schema.sql`, all of it), with the other steps as in `SUPABASE_SETUP.md`.
 
+**Student subject choices:** apply the latest schema to create `student_subject_preferences` before testing a second-device sign-in. The picker saves only study preferences. Stripe test purchases still grant access through the webhook. For individual student registration, set up the allowed domains and test one permitted student account before inviting a class.
+
 **After a change to `public/courseData/`:** run the workflow again with only
 **seed_curriculum** ticked. The live app reads the library from the database once it is
 seeded, so content changes reach the live site only after a re-seed. The seed adds and
@@ -203,12 +208,14 @@ updates; it does not delete questions removed from the JSON.
 
 ## Part C — check it
 
-- **Automatic:** each production deployment runs **Check live deployment**, which loads the
-  site, its assets and the course library, and checks that the AI proxy turns away a caller
-  with no sign-in. Run it by hand from the Actions tab with any URL.
+- **Automatic:** **Check live deployment** reacts to Vercel's successful commit status for
+  the current `main` commit. It checks the site's assets, bundled curriculum, public Stripe
+  price feed and AI sign-in requirement. Set the `VERCEL_PRODUCTION_URL` repository variable
+  if the public address changes. To check another URL, run the workflow from the Actions tab.
 - **By hand:** sign in, open a question, write a short answer and mark it. Then sign in as a
   second, student account and check that it cannot see the first account's work.
 - **Locally:** `npm run check:deploy -- --url https://<your-app>.vercel.app`.
+- **Subject onboarding:** sign in as a student, select two subjects and continue to writing. Sign in again and add another under **My subjects**. With test-mode subject unlocks enabled on both the client and server, set the one-off price, then purchase one subject and confirm a later purchase leaves the first intact. Test cancellation and check that the choices sync on a second device. Use the same default one-off price across pilot subjects until per-subject price display is verified.
 - **Stripe:** on a student account, press an upgrade button, pay with `4242 4242 4242 4242`
   (any future date, any CVC) and check that the plan changes. Stripe → **Developers →
   Webhooks** → your endpoint should show the events delivered with a 200 answer.

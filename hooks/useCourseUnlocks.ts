@@ -63,6 +63,7 @@ interface CourseUnlockSessionOptions {
   user: User | null | undefined;
   courses: readonly { id: string; name: string }[];
   showToast: (message: string, type: ToastType) => void;
+  onUnlocked?: (courseId: string) => void;
 }
 
 /**
@@ -82,6 +83,7 @@ export const useCourseUnlockSession = ({
   user,
   courses,
   showToast,
+  onUnlocked,
 }: CourseUnlockSessionOptions) => {
   const uid = user?.username;
   const role = user?.role;
@@ -90,8 +92,13 @@ export const useCourseUnlockSession = ({
 
   const pendingRef = useRef<CourseUnlockReturn | null>(null);
   const signedInRef = useRef(signedIn);
+  const accountRef = useRef(signedIn ? uid : undefined);
+  const mounted = useRef(false);
+  accountRef.current = signedIn ? uid : undefined;
   const coursesRef = useRef(courses);
   const toastRef = useRef(showToast);
+  const onUnlockedRef = useRef(onUnlocked);
+  onUnlockedRef.current = onUnlocked;
   signedInRef.current = signedIn;
   coursesRef.current = courses;
   toastRef.current = showToast;
@@ -102,6 +109,7 @@ export const useCourseUnlockSession = ({
     if (!pending || !signedInRef.current) return;
     pendingRef.current = null;
     const courseId = pending.courseId;
+    const account = accountRef.current;
     if (pending.test) {
       // The server's stand-in return when Stripe is not set up: nothing was charged and
       // nothing was recorded, so waiting for the unlock would only end in a wrong message.
@@ -112,13 +120,16 @@ export const useCourseUnlockSession = ({
       return;
     }
     for (let attempt = 0; attempt < COURSE_UNLOCK_POLL_ATTEMPTS; attempt++) {
-      const held = await loadOwnedCourseUnlocks();
+      if (!mounted.current || !account || accountRef.current !== account) return;
+      const held = await loadOwnedCourseUnlocks(account);
+      if (!mounted.current || accountRef.current !== account) return;
       if (courseId && held.has(courseId)) {
         const name = coursesRef.current.find((c) => c.id === courseId)?.name ?? 'The course';
         toastRef.current(
           `${name} is unlocked, so your answers in it can be marked now.`,
           'success'
         );
+        onUnlockedRef.current?.(courseId);
         return;
       }
       if (attempt < COURSE_UNLOCK_POLL_ATTEMPTS - 1) {
@@ -126,13 +137,19 @@ export const useCourseUnlockSession = ({
       }
     }
     toastRef.current(
-      'Payment received. Your unlock will appear within a minute. Refresh if the course stays locked.',
+      'Your course unlock is still unconfirmed. Refresh shortly to check access.',
       'info'
     );
   }, []);
 
   // Unmounting happens on sign-out: the next signed-in viewer must not see this one's unlocks.
-  useEffect(() => () => clearOwnedCourseUnlocks(), []);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+      clearOwnedCourseUnlocks();
+    };
+  }, []);
 
   // Loads once per sign-in; clears on sign-out or an account change.
   useEffect(() => {
