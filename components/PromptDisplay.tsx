@@ -67,7 +67,7 @@ import {
 } from '../utils/cardChrome';
 import { getPastHscLabel, getQuestionSeconds } from '../utils/pastHscUtils';
 import PastHscExamLine from './PastHscExamLine';
-import { ownTextQuestion } from '../utils/ownTextAnswer';
+import { ownTextPracticePrompt, ownTextQuestion } from '../utils/ownTextAnswer';
 import { useOwnTextAnswer } from '../hooks/useOwnTextAnswer';
 import PastHscScenario from './PastHscScenario';
 import { splitPastHscScenario } from '../utils/pastHscScenario';
@@ -512,6 +512,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   const [isFlagModalOpen, setIsFlagModalOpen] = useState(false);
   const [isEditingProvenance, setIsEditingProvenance] = useState(false);
   const [isPrinting, setIsPrinting] = useState(false);
+  const printInProgress = useRef(false);
 
   /**
    * Print this prompt as a PDF with ruled answer space, using the page size and
@@ -519,7 +520,9 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
    * exporter loads on first use, so the PDF engine stays out of the question card.
    */
   const handlePrintPrompt = async () => {
-    if (isPrinting) return;
+    if (printInProgress.current) return;
+    const printablePrompt = onOwnText ? ownTextPracticePrompt(prompt) : prompt;
+    printInProgress.current = true;
     setIsPrinting(true);
     try {
       // Load the exporter before the allowance is spent, so a module that will not
@@ -533,7 +536,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
       if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
       const prefs = readPdfPreferences();
       await exporter.exportWritingPromptPdf({
-        prompt,
+        prompt: printablePrompt,
         // The first crumb is the course; the rest are the syllabus path beneath it.
         course: breadcrumb?.[0],
         courseYear,
@@ -547,6 +550,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
     } catch {
       // The exporter has already reported its own failures as a toast.
     } finally {
+      printInProgress.current = false;
       setIsPrinting(false);
     }
   };
@@ -1814,7 +1818,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
             }}
             outcomes={linkedOutcomes}
             initialCode={selectedOutcome.code}
-            question={prompt.question}
+            question={shownQuestion}
             tier={verbInfo.tier}
             verb={prompt.verb}
             totalMarks={prompt.totalMarks}

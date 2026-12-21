@@ -60,6 +60,15 @@ describe('attemptJournal (memory fallback)', () => {
     expect(await listAllAttempts('u1')).toHaveLength(3);
   });
 
+  it('assigns concurrent attempts distinct numbers and keeps duplicate writes idempotent', async () => {
+    const first = attempt('u1', 'p1', 3);
+    const second = attempt('u1', 'p1', 4);
+    await Promise.all([recordAttempt(first), recordAttempt(second), recordAttempt(first)]);
+    const rows = await listAttempts('u1', 'p1');
+    expect(rows.map((row) => row.attemptNumber)).toEqual([1, 2]);
+    expect(rows.map((row) => row.id)).toEqual([first.id, second.id]);
+  });
+
   it('keeps owners apart and discards one owner only', async () => {
     await recordAttempt(attempt('u1', 'p1', 3));
     await recordAttempt(attempt('u2', 'p1', 4));

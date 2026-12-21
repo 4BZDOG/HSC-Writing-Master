@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import React from 'react';
-import { render, screen, cleanup, fireEvent } from '@testing-library/react';
+import { render, screen, cleanup, fireEvent, waitFor } from '@testing-library/react';
 import PromptDisplay from '../../components/PromptDisplay';
 import { Prompt, PromptVerb } from '../../types';
 
@@ -11,6 +11,17 @@ import { Prompt, PromptVerb } from '../../types';
 
 vi.mock('../../services/geminiService', () => ({
   explainOutcomeInContext: vi.fn(),
+}));
+
+const print = vi.hoisted(() => ({
+  exportWritingPromptPdf: vi.fn().mockResolvedValue(undefined),
+  reservePdfExport: vi.fn().mockResolvedValue(true),
+}));
+vi.mock('../../pdf/exportWritingPrompt', () => ({
+  exportWritingPromptPdf: print.exportWritingPromptPdf,
+}));
+vi.mock('../../services/pdfExportQuota', () => ({
+  reservePdfExport: print.reservePdfExport,
 }));
 
 const makePrompt = (overrides: Partial<Prompt> = {}): Prompt =>
@@ -125,5 +136,40 @@ describe('the Focus Mode scenario toggle', () => {
     const regionId = open.getAttribute('aria-controls');
     expect(regionId).toBeTruthy();
     expect(document.getElementById(regionId!)).not.toBeNull();
+  });
+});
+
+describe('printing an English extract question', () => {
+  it('exports the chosen practice wording, with the original extract available on switching back', async () => {
+    const prompt = makePrompt({
+      isPastHSC: true,
+      hscText: 'Emma',
+      question:
+        'In what ways does this excerpt reflect the concerns and aesthetic qualities of Emma?',
+      scenario:
+        'The printed extract. Your answer will be assessed on how well you: evaluate the text.',
+    });
+    render(<PromptDisplay {...propsFor(prompt)} />);
+    const button = screen.getByRole('button', { name: 'Print this writing prompt as a PDF' });
+    fireEvent.click(screen.getByRole('button', { name: 'Use my own text' }));
+    fireEvent.click(button);
+    await waitFor(() =>
+      expect(print.exportWritingPromptPdf).toHaveBeenCalledWith(
+        expect.objectContaining({
+          prompt: expect.objectContaining({
+            question: expect.stringContaining('a text you have studied'),
+            scenario: 'Your answer will be assessed on how well you: evaluate the text.',
+          }),
+        })
+      )
+    );
+    await waitFor(() => expect((button as HTMLButtonElement).disabled).toBe(false));
+    fireEvent.click(screen.getByRole('button', { name: 'Use the paper’s extract' }));
+    fireEvent.click(button);
+    await waitFor(() =>
+      expect(print.exportWritingPromptPdf).toHaveBeenLastCalledWith(
+        expect.objectContaining({ prompt })
+      )
+    );
   });
 });

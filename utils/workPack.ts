@@ -175,11 +175,21 @@ export const parseWorkPack = (text: string): ParsedPack => {
 
 const normaliseName = (name: string) => name.trim().replace(/\s+/g, ' ').toLowerCase();
 
-/** The roll entry a pack belongs to: same account name first, then same name. */
-export const matchStudent = (students: ClassStudent[], who: WorkPackStudent): ClassStudent | null =>
-  (who.username && students.find((s) => s.username && s.username === who.username)) ||
-  students.find((s) => normaliseName(s.name) === normaliseName(who.name)) ||
-  null;
+/** Match an account first. Name matching requires one unambiguous roll entry. */
+export const matchStudent = (
+  students: ClassStudent[],
+  who: WorkPackStudent
+): ClassStudent | null => {
+  if (who.username) {
+    const accounts = students.filter((student) => student.username === who.username);
+    if (accounts.length > 0) return accounts.length === 1 ? accounts[0] : null;
+  }
+  const names = students.filter(
+    (student) => normaliseName(student.name) === normaliseName(who.name)
+  );
+  if (names.length !== 1 || (who.username && names[0].username)) return null;
+  return names[0];
+};
 
 export interface MergeResult {
   record: ClassRecord;
@@ -203,14 +213,24 @@ export const mergeWorkPack = (
   makeId: () => string
 ): MergeResult => {
   const known = matchStudent(record.students, pack.student);
-  const student: ClassStudent = known ?? {
-    id: makeId(),
-    name: pack.student.name.trim(),
-    ...(pack.student.username ? { username: pack.student.username } : {}),
-  };
-  const nextRecord: ClassRecord = known
-    ? record
-    : { ...record, students: [...record.students, student] };
+  const linkedAccount = known && !known.username && pack.student.username;
+  const student: ClassStudent = known
+    ? linkedAccount
+      ? { ...known, username: pack.student.username }
+      : known
+    : {
+        id: makeId(),
+        name: pack.student.name.trim(),
+        ...(pack.student.username ? { username: pack.student.username } : {}),
+      };
+  const nextRecord: ClassRecord = !known
+    ? { ...record, students: [...record.students, student] }
+    : linkedAccount
+      ? {
+          ...record,
+          students: record.students.map((entry) => (entry.id === known.id ? student : entry)),
+        }
+      : record;
 
   const attempts: ClassAttempt[] = [];
   let skipped = 0;

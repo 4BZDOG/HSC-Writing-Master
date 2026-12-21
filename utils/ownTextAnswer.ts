@@ -69,16 +69,22 @@ export const ownTextQuestion = (
 
 const ASSESSED_ON = /Your answer will be assessed on how well you:[\s\S]*$/;
 
-/**
- * The question as the marker should read it when the student answered on their
- * own text: the question worded for any text, and in place of the extract (which
- * the student did not write about) a note saying what they did instead. NESA's
- * criteria stay. Returns the prompt unchanged when it has no such wording.
- */
-export const promptAnsweredOnOwnText = <P extends Prompt>(prompt: P): P => {
+/** A printable practice question for the student's own text. */
+export const ownTextPracticePrompt = <P extends Prompt>(prompt: P): P => {
   const question = ownTextQuestion(prompt);
   if (!question) return prompt;
-  const criteria = prompt.scenario?.match(ASSESSED_ON)?.[0];
+  return {
+    ...prompt,
+    question,
+    scenario: prompt.scenario?.match(ASSESSED_ON)?.[0],
+    scenarioImage: undefined,
+  };
+};
+
+/** The practice question with the marking context for the substituted extract. */
+export const promptAnsweredOnOwnText = <P extends Prompt>(prompt: P): P => {
+  const practice = ownTextPracticePrompt(prompt);
+  if (practice === prompt) return prompt;
   const note =
     `On the paper this question prints an extract from ${prompt.hscText}. ` +
     'The student chose to answer it on a text they have studied instead, so the extract is not ' +
@@ -86,12 +92,7 @@ export const promptAnsweredOnOwnText = <P extends Prompt>(prompt: P): P => {
     'Judge their close reference against the text they wrote on, and do not mark them down for ' +
     'not discussing the printed extract. Any benchmark samples answer the printed extract: use ' +
     'them to judge the quality of the writing, not its content.';
-  return {
-    ...prompt,
-    question,
-    scenario: criteria ? `${note}\n\n${criteria}` : note,
-    scenarioImage: undefined,
-  };
+  return { ...practice, scenario: practice.scenario ? `${note}\n\n${practice.scenario}` : note };
 };
 
 const REMEMBERED = 200;

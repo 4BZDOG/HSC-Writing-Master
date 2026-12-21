@@ -313,7 +313,14 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
       const notes: string[] = [];
       const problems: string[] = [];
       for (const file of Array.from(files)) {
-        const { pack, error } = parseWorkPack(await file.text());
+        let contents: string;
+        try {
+          contents = await file.text();
+        } catch {
+          problems.push(`${file.name}: This file could not be read.`);
+          continue;
+        }
+        const { pack, error } = parseWorkPack(contents);
         if (!pack) {
           problems.push(`${file.name}: ${error}`);
           continue;
