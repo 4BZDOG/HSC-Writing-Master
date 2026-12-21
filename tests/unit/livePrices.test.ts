@@ -66,11 +66,32 @@ beforeEach(() => {
 
 afterEach(() => {
   vi.useRealTimers();
+  vi.unstubAllEnvs();
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
 
 describe('loadLivePrices: the answer arrives', () => {
+  it('uses fallback prices without fetching on static hosting with no API origin', async () => {
+    vi.stubEnv('VITE_STATIC_HOSTING', 'true');
+    vi.stubEnv('VITE_API_BASE_URL', '');
+
+    await expect(loadLivePrices()).resolves.toBeNull();
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('requests prices from the configured API origin on a separate frontend', async () => {
+    vi.stubEnv('VITE_STATIC_HOSTING', 'true');
+    vi.stubEnv('VITE_API_BASE_URL', 'https://api.example.test/');
+    fetchMock.mockResolvedValue(okResponse(LIVE_BODY));
+
+    expect((await loadLivePrices())?.plusMonthly?.display).toBe('A$9');
+    expect(fetchMock).toHaveBeenCalledWith(
+      'https://api.example.test/api/prices',
+      expect.anything()
+    );
+  });
+
   it('asks the price endpoint and keeps what it returns', async () => {
     fetchMock.mockResolvedValue(okResponse(LIVE_BODY));
 

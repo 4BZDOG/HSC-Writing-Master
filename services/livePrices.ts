@@ -238,13 +238,14 @@ export const parseLivePrices = (body: unknown): LivePrices | null => {
 /** How long the screens wait for prices before showing the env text. */
 export const LIVE_PRICES_TIMEOUT_MS = 4000;
 
-const apiBase = import.meta.env.VITE_API_BASE_URL ?? '';
-
 let settled: LivePrices | null = null;
 let request: Promise<LivePrices | null> | null = null;
 
 /** Resolves to the live prices, or null on any failure. Never rejects. */
 const fetchLivePrices = async (): Promise<LivePrices | null> => {
+  const apiBase = (import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/+$/, '');
+  if (import.meta.env.VITE_STATIC_HOSTING === 'true' && !apiBase) return null;
+
   const controller = new AbortController();
   let timer: ReturnType<typeof setTimeout> | undefined;
   // The race means a fetch that ignores the abort still gives up on time.
