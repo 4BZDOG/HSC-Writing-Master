@@ -41,6 +41,7 @@ import { PlusLockChip } from './UpgradeModal';
 
 import { useOpenedOnce } from './PanelDisclosure';
 import { useSupportResource } from '../hooks/useSupportResource';
+import { isOverlayOpen } from '../hooks/useEscapeKey';
 import {
   CARD_FOOTER_BOX,
   CARD_HEADER_BAR,
@@ -723,7 +724,7 @@ const Editor = forwardRef<
         if (e.metaKey || e.ctrlKey) {
           e.preventDefault();
           // An empty draft submits nothing, here as on the Evaluate button.
-          if (!value.trim()) return;
+          if (!value.trim() || e.repeat || isOverlayOpen()) return;
           onSave?.();
           onEvaluate?.();
           return;

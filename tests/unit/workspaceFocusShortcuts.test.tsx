@@ -59,7 +59,11 @@ const statePath = {
   promptId: 'p-focus',
 } as unknown as StatePath;
 
-const ui = (isFocusMode: boolean, onToggleFocusMode = vi.fn()) => (
+const ui = (
+  isFocusMode: boolean,
+  onToggleFocusMode = vi.fn(),
+  overrides: Partial<React.ComponentProps<typeof Workspace>> = {}
+) => (
   <Workspace
     courses={[] as Course[]}
     statePath={statePath}
@@ -86,8 +90,28 @@ const ui = (isFocusMode: boolean, onToggleFocusMode = vi.fn()) => (
     onWritingModeChange={vi.fn()}
     showBreadcrumb={false}
     crumbs={[]}
+    {...overrides}
   />
 );
+
+describe('Ctrl/⌘ + Enter', () => {
+  it.each(['editor', 'workspace'])('only marks an intentional shortcut from the %s', (surface) => {
+    const handleEvaluate = vi.fn();
+    render(ui(false, vi.fn(), { userAnswer: 'My response.', handleEvaluate }));
+    const target =
+      surface === 'editor' ? screen.getByRole('textbox', { name: 'Your response' }) : window;
+    const chord = { key: 'Enter', ctrlKey: true };
+
+    fireEvent.keyDown(target, { ...chord, repeat: true });
+    vi.mocked(isOverlayOpen).mockReturnValue(true);
+    fireEvent.keyDown(target, chord);
+    expect(handleEvaluate).not.toHaveBeenCalled();
+
+    vi.mocked(isOverlayOpen).mockReturnValue(false);
+    fireEvent.keyDown(target, chord);
+    expect(handleEvaluate).toHaveBeenCalledTimes(1);
+  });
+});
 
 describe('Ctrl/⌘ + Shift + F', () => {
   it('toggles Focus Mode on the chord', () => {
