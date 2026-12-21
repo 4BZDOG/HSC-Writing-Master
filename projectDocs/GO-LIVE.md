@@ -237,6 +237,27 @@ the files that have yet to start. Leave **Apply schema** unchecked for a curricu
 
 ---
 
+### Hosted student pilot
+
+Use a confirmed, dedicated student in the pilot environment. Provide the following
+variables in your shell or a local environment file outside the repository.
+
+- `PILOT_URL` for the deployed pilot site.
+- `SUPABASE_URL` and `SUPABASE_ANON_KEY` for the same pilot project.
+- `PILOT_STUDENT_EMAIL` and `PILOT_STUDENT_PASSWORD` for the test student.
+- `STRIPE_SECRET_KEY` and `STRIPE_PLUS_MONTHLY_PRICE_ID` for the monthly sandbox offer.
+
+Run `npm run check:pilot`, or `node --env-file=/path/to/pilot.env scripts/checkHostedPilot.mjs`.
+The check verifies the confirmed student, access to their study preferences, the
+matching public monthly offer, and the webhook's signature requirement. It reads
+account and billing state without creating a Checkout session.
+
+Then use two fresh browser sessions. Select subjects in the first, type a draft,
+and confirm that the preferences and draft reopen in the second. Start checkout
+and cancel once. Start it again and verify the Stripe Checkout URL contains a
+`cs_test_` session before using the sandbox card. On return, confirm the student's
+entitlement and find the delivered sandbox event in the Stripe dashboard.
+
 ## Later, when you choose
 
 - **Real charges and course unlocks:** `docs/stripesetup.md` and `course-unlocks.md`.
