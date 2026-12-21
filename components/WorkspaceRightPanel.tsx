@@ -68,6 +68,7 @@ interface WorkspaceRightPanelProps {
   resultSave?: import('../hooks/useResultSave').ResultSave;
   evaluationResult: EvaluationResult | null;
   evaluationError: string | null;
+  evaluationRequiresSignIn?: boolean;
   onEvaluate: () => void;
   onSaveDraft: () => void;
   isImproving: boolean;
@@ -121,6 +122,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   resultSave,
   evaluationResult,
   evaluationError,
+  evaluationRequiresSignIn,
   onEvaluate,
   onSaveDraft,
   isImproving,
@@ -501,7 +503,11 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   const draftEmpty = !userAnswer.trim();
   const emptyHintId = useId();
 
-  const evaluateButton = (
+  const evaluateButton = evaluationRequiresSignIn ? (
+    <p className="ml-auto px-3 py-2 text-xs font-semibold text-[rgb(var(--color-text-secondary))] sm:text-sm">
+      Sign in for AI marking
+    </p>
+  ) : (
     <>
       {/* The reason the button is muted, for a screen reader and for the
           button's aria-describedby. Not drawn: on a desktop it took ~200px of the

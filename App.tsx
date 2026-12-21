@@ -45,6 +45,8 @@ import { applyPlanFields } from './utils/planFreshness';
 import { focusTrapCompanion } from './hooks/useFocusTrap';
 import { useDebounce } from './hooks/useDebounce';
 import { authService } from './services/authService';
+import { isProxyConfigured } from './services/aiCore';
+import { isSupabaseConfigured } from './services/supabaseConfig';
 import { subscribeQuotaWarnings, subscribeAiNotices } from './services/quotaNotifier';
 import {
   acceptAgreement,
@@ -796,8 +798,15 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       />
     ) : undefined;
 
+  const evaluationRequiresSignIn =
+    user.role === 'guest' && isSupabaseConfigured && isProxyConfigured();
+
   const handleEvaluate = useCallback(() => {
     if (!currentPrompt || !userAnswer.trim()) return;
+    if (evaluationRequiresSignIn) {
+      showToast('Sign in for AI marking. You can keep writing as a guest.', 'info');
+      return;
+    }
     // A locked course is refused before any quota is spent, so the unlock prompt
     // opens here rather than after a server 402. With unlocks off this is never true.
     if (currentCourse && isCourseLocked(currentCourse.id, user, getOwnedCourseUnlocks())) {
@@ -817,7 +826,16 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       return;
     }
     evaluate(userAnswer, currentPrompt);
-  }, [currentPrompt, currentCourse, userAnswer, user, showToast, evaluate, requestCourseUnlock]);
+  }, [
+    currentPrompt,
+    currentCourse,
+    userAnswer,
+    user,
+    showToast,
+    evaluate,
+    requestCourseUnlock,
+    evaluationRequiresSignIn,
+  ]);
 
   // The course turned out to be included after all (the server's 409 course_included):
   // the marking the student asked for simply goes ahead.
@@ -1481,6 +1499,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             improveAnswerError={improveAnswerError}
             evaluatedAnswer={evaluatedAnswer || userAnswer}
             handleEvaluate={handleEvaluate}
+            evaluationRequiresSignIn={evaluationRequiresSignIn}
             courseLockNotice={courseLockNotice}
             geminiHandlers={geminiHandlers}
             modalHandlers={modalHandlers}

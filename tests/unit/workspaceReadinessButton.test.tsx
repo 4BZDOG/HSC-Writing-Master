@@ -106,6 +106,16 @@ const renderPanel = (over: Partial<React.ComponentProps<typeof WorkspaceRightPan
 };
 
 describe('the Evaluate button + readiness meter (step 4)', () => {
+  it('explains the sign-in requirement while leaving the guest draft editable', () => {
+    renderPanel({ userAnswer: SUBSTANTIAL_DRAFT, evaluationRequiresSignIn: true });
+
+    expect(screen.getByText('Sign in for AI marking')).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /^evaluate/i })).toBeNull();
+    expect(screen.getByRole('textbox', { name: 'Your response' })).toHaveProperty(
+      'disabled',
+      false
+    );
+  });
   it('mounts ONE readiness meter, in the footer, for a non-exam draft', () => {
     renderPanel({ userAnswer: SUBSTANTIAL_DRAFT });
 
