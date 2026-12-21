@@ -409,6 +409,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
   const isSingleColumn = !isSideBySide && !isFocusMode;
   // `undefined` rather than 0 so each card falls back to its own natural
   // sizing: content-height chrome, and a writing area free to grow to its cap.
+  // Keep the last paired header measurements while the cards are stacked so a
+  // taller stacked header cannot set the desktop minimum on return.
   const syncedHeader = syncChrome ? syncedHeaderHeight : undefined;
   const syncedFooter = syncChrome ? syncedFooterHeight : undefined;
   const syncedTotal = syncChrome ? syncedTotalHeight : undefined;
@@ -929,7 +931,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               isSuggestingOutcomes={isSuggestingOutcomes}
               fontSize={promptFontSize}
               onFontSizeChange={setPromptFontSize}
-              onHeaderResize={setPromptHeaderHeight}
+              onHeaderResize={syncChrome ? setPromptHeaderHeight : undefined}
               minHeaderHeight={syncedHeader}
               onTotalHeightChange={setPromptTotalHeight}
               onFooterResize={setPromptFooterHeight}
@@ -979,8 +981,6 @@ const Workspace: React.FC<WorkspaceProps> = ({
               isSuggestingOutcomes={isSuggestingOutcomes}
               fontSize={promptFontSize}
               onFontSizeChange={setPromptFontSize}
-              onHeaderResize={setPromptHeaderHeight}
-              minHeaderHeight={syncedHeader}
               condensed
               scenarioAlwaysOpen={focusSide}
               focusFrame={
@@ -1064,7 +1064,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           handleRunQualityCheck={handleRunQualityCheck}
           onToggleFocusMode={onToggleFocusMode}
           promptFontSize={promptFontSize}
-          onHeaderResize={setEditorHeaderHeight}
+          onHeaderResize={syncChrome ? setEditorHeaderHeight : undefined}
           minHeaderHeight={syncedHeader}
           minEditorHeight={syncedTotal}
           onFooterResize={setEditorFooterHeight}
