@@ -254,9 +254,13 @@ The check verifies the confirmed student, access to their study preferences, the
 matching public monthly offer, and the webhook's signature requirement. It reads
 account and billing state without creating a Checkout session.
 
-Then use two fresh browser sessions. Select subjects in the first, type a draft,
-and confirm that the preferences and draft reopen in the second. Start checkout
-and cancel once. Start it again and verify the Stripe Checkout URL contains a
+In the first browser, select subjects and type a response. Reload that browser
+to confirm the unsubmitted draft reopens from device storage. In a second browser
+signed in to the same account, verify the subject choices and any marked attempt
+in the student's history. Cross-device sync for unsubmitted drafts is tracked in
+[#619](https://github.com/4BZDOG/HSC-Writing-Master/issues/619).
+
+Start checkout and cancel once. Start it again and verify the Stripe Checkout URL contains a
 `cs_test_` session before using the sandbox card. On return, confirm the student's
 entitlement and find the delivered sandbox event in the Stripe dashboard.
 
