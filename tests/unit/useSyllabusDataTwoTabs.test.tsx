@@ -68,7 +68,9 @@ vi.mock('../../services/curriculumService', () => ({
 }));
 
 import { useSyllabusData } from '../../hooks/useSyllabusData';
+import { fetchRemoteCourses, isCurriculumRemote } from '../../services/curriculumService';
 import { DATA_VERSION, STORAGE_KEYS } from '../../utils/storageUtils';
+import { writePendingDraft } from '../../utils/pendingDraft';
 
 /** A library with two questions in one dot point, Q1 (p1) and Q2 (p2), both without a draft. */
 const library = (): Course[] =>
@@ -140,6 +142,8 @@ const openTab = async (showToast = vi.fn()) => {
 };
 
 beforeEach(() => {
+  vi.mocked(isCurriculumRemote).mockReturnValue(false);
+  vi.mocked(fetchRemoteCourses).mockReset();
   fake.stores.clear();
   fake.writes.length = 0;
   window.localStorage.clear();
@@ -156,6 +160,44 @@ beforeEach(() => {
 afterEach(() => {
   vi.useRealTimers();
   vi.restoreAllMocks();
+});
+
+describe('remote curriculum and device drafts', () => {
+  it('restores saved and pending drafts without carrying them between accounts', async () => {
+    vi.mocked(isCurriculumRemote).mockReturnValue(true);
+    const remote = library();
+    vi.mocked(fetchRemoteCourses).mockResolvedValue(remote);
+    const first = renderHook(() => useSyllabusData({ showToast: vi.fn(), accountId: 'student-a' }));
+    await waitFor(() => expect(first.result.current.isReady).toBe(true));
+    typeIn(first.result, 'p1', 'My saved response');
+    await act(async () => {
+      await first.result.current.persistNow();
+    });
+    first.unmount();
+    writePendingDraft(
+      { promptId: 'p2', text: 'My pending response', prev: '', at: 1 },
+      'student-a'
+    );
+
+    const other = renderHook(() => useSyllabusData({ showToast: vi.fn(), accountId: 'student-b' }));
+    await waitFor(() => expect(other.result.current.isReady).toBe(true));
+    expect(promptIn(other.result.current.courses, 'p1').userDraft).toBeUndefined();
+    expect(promptIn(other.result.current.courses, 'p2').userDraft).toBeUndefined();
+    other.unmount();
+
+    const refreshed = library();
+    promptIn(refreshed, 'p1').question = 'Updated curriculum question';
+    vi.mocked(fetchRemoteCourses).mockResolvedValue(refreshed);
+    const returning = renderHook(() =>
+      useSyllabusData({ showToast: vi.fn(), accountId: 'student-a' })
+    );
+    await waitFor(() => expect(returning.result.current.isReady).toBe(true));
+    expect(promptIn(returning.result.current.courses, 'p1')).toMatchObject({
+      question: 'Updated curriculum question',
+      userDraft: 'My saved response',
+    });
+    expect(promptIn(returning.result.current.courses, 'p2').userDraft).toBe('My pending response');
+  });
 });
 
 describe('two tabs on one library', () => {

@@ -145,6 +145,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
 }) => {
   const {
     courses,
+    cacheScope,
     updateCourses,
     storageStatus,
     discoveredDocs,
@@ -179,7 +180,8 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     persistNow,
     stashPendingDraft,
     foreignDrafts,
-  } = useSyllabusData({ showToast });
+    savedDrafts,
+  } = useSyllabusData({ showToast, accountId: user.accountId, isGuest: user.role === 'guest' });
 
   // Every user-facing surface — the navigator (PromptSelector, Workspace) AND
   // the current-selection resolution below — only ever sees published
@@ -1491,6 +1493,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             showBreadcrumb={!isNavCollapsed}
             crumbs={syllabusCrumbs}
             showToast={showToast}
+            draftSaved={(savedDrafts.get(currentPrompt.id)?.userDraft ?? '') === userAnswer}
             draftSaveFailed={storageStatus === 'Error'}
           />
         ) : (
@@ -1583,6 +1586,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           />
         )}
         <AppModals
+          courseCacheScope={cacheScope}
           activeModals={activeModals}
           modalProps={modalProps}
           modalHandlers={modalHandlers}

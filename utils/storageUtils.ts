@@ -384,8 +384,15 @@ export const clearStore = async (storeName: string): Promise<void> => {
   try {
     const db = await getDB();
     await db.clear(storeName as any);
-    // The stamp describes a backup in the store just emptied.
-    if (storeName === STORE_BACKUPS) await db.delete(STORE_MAIN, KEY_BACKUP_STAMP);
+    // The stamps describe backups in the store just emptied.
+    if (storeName === STORE_BACKUPS) {
+      const keys = await db.getAllKeys(STORE_MAIN);
+      await Promise.all(
+        keys
+          .filter((key) => key === KEY_BACKUP_STAMP || key.startsWith(`${KEY_BACKUP_STAMP}:`))
+          .map((key) => db.delete(STORE_MAIN, key))
+      );
+    }
     console.log(`Store '${storeName}' cleared.`);
   } catch (error) {
     console.error(`Failed to clear store '${storeName}':`, error);
@@ -532,11 +539,29 @@ const nextRev = (previous: unknown): number => {
 };
 
 /** The fallback when IndexedDB refuses a write: the library goes to LocalStorage, or nowhere. */
-const saveToLocalStorageFallback = (courses: Course[]): StorageStatus => {
+const scopedCourseKey = (key: string, scope?: string): string => (scope ? `${key}:${scope}` : key);
+
+const readLocalCourses = (scope?: string): Course[] | undefined => {
+  if (typeof window === 'undefined') return undefined;
+  try {
+    const raw = window.localStorage.getItem(scopedCourseKey(STORAGE_KEYS.COURSES, scope));
+    if (!raw) return undefined;
+    const result = CoursesArraySchema.safeParse(JSON.parse(raw));
+    return result.success ? (result.data as Course[]) : undefined;
+  } catch (error) {
+    console.warn('Failed to read the local library fallback:', error);
+    return undefined;
+  }
+};
+
+const saveToLocalStorageFallback = (courses: Course[], scope?: string): StorageStatus => {
   try {
     // Fallback to LocalStorage if IDB fails (e.g. QuotaExceeded or Private Browsing restrictions)
     if (typeof window !== 'undefined') {
-      window.localStorage.setItem(STORAGE_KEYS.COURSES, JSON.stringify(courses));
+      window.localStorage.setItem(
+        scopedCourseKey(STORAGE_KEYS.COURSES, scope),
+        JSON.stringify(courses)
+      );
       return 'LocalStorage';
     }
   } catch (lsError) {
@@ -546,18 +571,22 @@ const saveToLocalStorageFallback = (courses: Course[]): StorageStatus => {
   return 'Error';
 };
 
-export const saveCoursesToDB = async (courses: Course[]): Promise<StorageStatus> => {
+export const saveCoursesToDB = async (
+  courses: Course[],
+  scope?: string
+): Promise<StorageStatus> => {
   try {
     const db = await getDB();
     const tx = db.transaction(STORE_MAIN, 'readwrite');
-    const rev = nextRev(await tx.store.get(KEY_COURSES_REV));
-    await tx.store.put(courses, KEY_COURSES);
-    await tx.store.put(rev, KEY_COURSES_REV);
+    const revisionKey = scopedCourseKey(KEY_COURSES_REV, scope);
+    const rev = nextRev(await tx.store.get(revisionKey));
+    await tx.store.put(courses, scopedCourseKey(KEY_COURSES, scope));
+    await tx.store.put(rev, revisionKey);
     await tx.done;
     return 'IndexedDB';
   } catch (error) {
     console.error('Failed to save to IDB, falling back to LocalStorage:', error);
-    return saveToLocalStorageFallback(courses);
+    return saveToLocalStorageFallback(courses, scope);
   }
 };
 
@@ -589,44 +618,45 @@ export interface MergedSave {
  */
 export const saveCoursesMerged = async (
   courses: Course[],
-  opts: { knownRev: number | null; base: DraftBase }
+  opts: { knownRev: number | null; base: DraftBase; scope?: string }
 ): Promise<MergedSave> => {
+  const revisionKey = scopedCourseKey(KEY_COURSES_REV, opts.scope);
+  const coursesKey = scopedCourseKey(KEY_COURSES, opts.scope);
+  let result = { merged: courses, adopted: new Map<string, DraftFields>() };
+  let readCache = false;
   try {
     const db = await getDB();
     const tx = db.transaction(STORE_MAIN, 'readwrite');
-    const storedRev = await tx.store.get(KEY_COURSES_REV);
-    let toWrite = courses;
-    let adopted = new Map<string, DraftFields>();
+    const storedRev = await tx.store.get(revisionKey);
     const fastPath = opts.knownRev !== null && storedRev === opts.knownRev;
     if (!fastPath) {
-      const stored = (await tx.store.get(KEY_COURSES)) as Course[] | undefined;
-      if (stored) {
-        const result = mergeForeignDrafts(courses, stored, opts.base);
-        toWrite = result.merged;
-        adopted = result.adopted;
-      }
+      const stored = (await tx.store.get(coursesKey)) as Course[] | undefined;
+      const cached = stored ?? (opts.scope ? readLocalCourses(opts.scope) : undefined);
+      if (cached) result = mergeForeignDrafts(courses, cached, opts.base);
+      readCache = true;
     }
     const rev = nextRev(storedRev);
-    await tx.store.put(toWrite, KEY_COURSES);
-    await tx.store.put(rev, KEY_COURSES_REV);
+    await tx.store.put(result.merged, coursesKey);
+    await tx.store.put(rev, revisionKey);
     await tx.done;
-    return { status: 'IndexedDB', rev, merged: toWrite, adopted };
+    return { status: 'IndexedDB', rev, ...result };
   } catch (error) {
     console.error('Failed to save to IDB, falling back to LocalStorage:', error);
+    const cached = opts.scope && !readCache ? readLocalCourses(opts.scope) : undefined;
+    if (cached) result = mergeForeignDrafts(courses, cached, opts.base);
     return {
-      status: saveToLocalStorageFallback(courses),
+      status: saveToLocalStorageFallback(result.merged, opts.scope),
       rev: null,
-      merged: courses,
-      adopted: new Map(),
+      ...result,
     };
   }
 };
 
 /** The stored revision, or null when there is none (or IndexedDB cannot be read). */
-export const readCoursesRev = async (): Promise<number | null> => {
+export const readCoursesRev = async (scope?: string): Promise<number | null> => {
   try {
     const db = await getDB();
-    const rev = await db.get(STORE_MAIN, KEY_COURSES_REV);
+    const rev = await db.get(STORE_MAIN, scopedCourseKey(KEY_COURSES_REV, scope));
     return typeof rev === 'number' ? rev : null;
   } catch (error) {
     console.warn('Could not read the library revision:', error);
@@ -638,15 +668,17 @@ export const readCoursesRev = async (): Promise<number | null> => {
  * The stored revision and library, read in one transaction so they belong together. Null when
  * IndexedDB cannot be read. Does not migrate from LocalStorage (see `loadCoursesFromDB`).
  */
-export const readStoredCourses = async (): Promise<{
+export const readStoredCourses = async (
+  scope?: string
+): Promise<{
   rev: number | null;
   courses: Course[] | null;
 } | null> => {
   try {
     const db = await getDB();
     const tx = db.transaction(STORE_MAIN, 'readonly');
-    const rev = await tx.store.get(KEY_COURSES_REV);
-    const courses = await tx.store.get(KEY_COURSES);
+    const rev = await tx.store.get(scopedCourseKey(KEY_COURSES_REV, scope));
+    const courses = await tx.store.get(scopedCourseKey(KEY_COURSES, scope));
     await tx.done;
     return {
       rev: typeof rev === 'number' ? rev : null,
@@ -658,71 +690,68 @@ export const readStoredCourses = async (): Promise<{
   }
 };
 
-export const loadCoursesFromDB = async (): Promise<{
+export const loadCoursesFromDB = async (
+  scope?: string
+): Promise<{
   data: Course[];
   source: StorageStatus;
 } | null> => {
   try {
     const db = await getDB();
-    const courses = await db.get(STORE_MAIN, KEY_COURSES);
+    const courses = await db.get(STORE_MAIN, scopedCourseKey(KEY_COURSES, scope));
 
     if (courses) {
       return { data: courses as Course[], source: 'IndexedDB' };
     }
 
-    // Migration Strategy: Check LocalStorage if DB is empty
-    if (typeof window !== 'undefined') {
-      const localData = window.localStorage.getItem(STORAGE_KEYS.COURSES);
-      if (localData) {
-        try {
-          const parsed = JSON.parse(localData);
-          const validation = CoursesArraySchema.safeParse(parsed);
-          if (validation.success) {
-            console.log('Migrating data from LocalStorage to IndexedDB...');
-            // Use the validated/transformed data
-            const migratedData = validation.data as Course[];
-            await saveCoursesToDB(migratedData);
-            return { data: migratedData, source: 'IndexedDB' };
-          }
-        } catch (e) {
-          console.warn('Failed to migrate legacy data:', e);
-        }
-      }
+    const fallback = readLocalCourses(scope);
+    if (fallback) {
+      const status = await saveCoursesToDB(fallback, scope);
+      return { data: fallback, source: status === 'IndexedDB' ? status : 'LocalStorage' };
     }
     return null;
   } catch (error) {
     console.error('Failed to load courses from IDB:', error);
-    // Fallback attempt from LocalStorage in case IDB is completely broken
-    if (typeof window !== 'undefined') {
-      try {
-        const localData = window.localStorage.getItem(STORAGE_KEYS.COURSES);
-        if (localData) {
-          const parsed = JSON.parse(localData);
-          const validation = CoursesArraySchema.safeParse(parsed);
-          if (validation.success) {
-            return { data: validation.data as Course[], source: 'LocalStorage' };
-          }
-        }
-      } catch (e) {
-        console.error('Failed to load fallback from LocalStorage', e);
-      }
-    }
-    return null;
+    const fallback = readLocalCourses(scope);
+    return fallback ? { data: fallback, source: 'LocalStorage' } : null;
   }
 };
 
-/**
- * Writes today's rolling backup snapshot. Returns `true` when the backup is in
- * place (written now, or already fresh enough to skip) and `false` when the
- * write failed — so callers can tell that the restore-from-backup safety net
- * has a hole, rather than the failure vanishing into the console.
- */
-export const createBackup = async (courses: Course[]): Promise<boolean> => {
+const backupPrefix = (scope?: string): string => (scope ? `scope:${scope}:` : '');
+
+const backupKeys = async (db: IDBPDatabase<AppDB>, scope?: string): Promise<string[]> => {
+  const keys = (await db.getAllKeys(STORE_BACKUPS)).map(String);
+  return scope
+    ? keys.filter((key) => key.startsWith(backupPrefix(scope)))
+    : keys.filter((key) => !key.startsWith('scope:'));
+};
+
+/** Removes the device's hosted catalogue cache and backups for an erased account. */
+export const discardCourseCache = async (scope: string): Promise<void> => {
+  try {
+    const db = await getDB();
+    const keys = await backupKeys(db, scope);
+    await Promise.all([
+      db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES, scope)),
+      db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES_REV, scope)),
+      db.delete(STORE_MAIN, scopedCourseKey(KEY_BACKUP_STAMP, scope)),
+      ...keys.map((key) => db.delete(STORE_BACKUPS, key)),
+    ]);
+  } finally {
+    if (typeof window !== 'undefined') {
+      window.localStorage.removeItem(scopedCourseKey(STORAGE_KEYS.COURSES, scope));
+    }
+  }
+};
+
+/** Writes today's rolling backup, or returns false when the device cannot save it. */
+export const createBackup = async (courses: Course[], scope?: string): Promise<boolean> => {
   if (courses.length === 0) return true;
   try {
     const timestamp = Date.now();
     const dateStr = new Date().toISOString().split('T')[0];
-    const key = `backup-${dateStr}`;
+    const key = `${backupPrefix(scope)}backup-${dateStr}`;
+    const stampKey = scopedCourseKey(KEY_BACKUP_STAMP, scope);
 
     const db = await getDB();
 
@@ -732,7 +761,7 @@ export const createBackup = async (courses: Course[]): Promise<boolean> => {
     // Strategy: Update the daily backup if the existing one is older than 1 hour.
     // The check reads the stamp the last write left, not the backup: the backup holds the whole
     // library, and reading it on every save and launch cost a full deserialise each time.
-    const stamp = (await db.get(STORE_MAIN, KEY_BACKUP_STAMP)) as BackupStamp | undefined;
+    const stamp = (await db.get(STORE_MAIN, stampKey)) as BackupStamp | undefined;
     if (stamp?.key === key) {
       if (timestamp - stamp.at < BACKUP_INTERVAL_MS) {
         // Existing backup is fresh enough (less than 1 hour old)
@@ -754,10 +783,10 @@ export const createBackup = async (courses: Course[]): Promise<boolean> => {
       key
     );
     const written: BackupStamp = { key, at: timestamp };
-    await db.put(STORE_MAIN, written, KEY_BACKUP_STAMP);
+    await db.put(STORE_MAIN, written, stampKey);
 
     console.log(`Backup updated for: ${dateStr}`);
-    await cleanupOldBackups();
+    await cleanupOldBackups(scope);
     return true;
   } catch (error) {
     console.error('Backup failed:', error);
@@ -771,12 +800,12 @@ export const createBackup = async (courses: Course[]): Promise<boolean> => {
  * be silently dropped by the once-an-hour daily-rollup throttle, and must
  * never overwrite today's automatic snapshot.
  */
-export const saveImportedBackup = async (courses: Course[]): Promise<void> => {
+export const saveImportedBackup = async (courses: Course[], scope?: string): Promise<void> => {
   if (courses.length === 0) throw new Error('Backup file contains no courses.');
   const db = await getDB();
   const timestamp = Date.now();
   const dateStr = new Date().toISOString().split('T')[0];
-  const key = `import-${timestamp}`;
+  const key = `${backupPrefix(scope)}import-${timestamp}`;
   await db.put(
     STORE_BACKUPS,
     {
@@ -786,13 +815,13 @@ export const saveImportedBackup = async (courses: Course[]): Promise<void> => {
     },
     key
   );
-  await cleanupOldBackups();
+  await cleanupOldBackups(scope);
 };
 
-export const getBackupsList = async () => {
+export const getBackupsList = async (scope?: string) => {
   try {
     const db = await getDB();
-    const keys = await db.getAllKeys(STORE_BACKUPS);
+    const keys = await backupKeys(db, scope);
     const backups = await Promise.all(
       keys.map(async (k) => {
         const item = await db.get(STORE_BACKUPS, k);
@@ -803,7 +832,7 @@ export const getBackupsList = async () => {
           timestamp: item.timestamp ?? 0,
           // Imported snapshots share a dateStr with that day's automatic
           // backup — the flag lets the UI tell the two apart.
-          isImported: k.toString().startsWith('import-'),
+          isImported: k.startsWith(`${backupPrefix(scope)}import-`),
           size: JSON.stringify(item.data).length,
           courseCount: item.data.length,
         };
@@ -829,11 +858,11 @@ export const restoreBackup = async (key: string): Promise<Course[] | null> => {
   }
 };
 
-export const deleteBackup = async (key: string) => {
+export const deleteBackup = async (key: string, scope?: string) => {
   try {
     const db = await getDB();
     await db.delete(STORE_BACKUPS, key);
-    await forgetStampFor(db, [key]);
+    await forgetStampFor(db, [key], scope);
   } catch (error) {
     console.error('Failed to delete backup:', error);
   }
@@ -843,15 +872,20 @@ export const deleteBackup = async (key: string) => {
  * Drops the stamp when the backup it describes has been deleted, so the next backup check
  * finds no fresh stamp and writes one.
  */
-const forgetStampFor = async (db: IDBPDatabase<AppDB>, deletedKeys: string[]): Promise<void> => {
-  const stamp = (await db.get(STORE_MAIN, KEY_BACKUP_STAMP)) as BackupStamp | undefined;
-  if (stamp && deletedKeys.includes(stamp.key)) await db.delete(STORE_MAIN, KEY_BACKUP_STAMP);
+const forgetStampFor = async (
+  db: IDBPDatabase<AppDB>,
+  deletedKeys: string[],
+  scope?: string
+): Promise<void> => {
+  const stampKey = scopedCourseKey(KEY_BACKUP_STAMP, scope);
+  const stamp = (await db.get(STORE_MAIN, stampKey)) as BackupStamp | undefined;
+  if (stamp && deletedKeys.includes(stamp.key)) await db.delete(STORE_MAIN, stampKey);
 };
 
-const cleanupOldBackups = async () => {
+const cleanupOldBackups = async (scope?: string) => {
   try {
     const db = await getDB();
-    const keys = await db.getAllKeys(STORE_BACKUPS);
+    const keys = await backupKeys(db, scope);
     if (keys.length <= 7) return;
 
     // Get timestamps to sort correctly
@@ -872,7 +906,8 @@ const cleanupOldBackups = async () => {
     }
     await forgetStampFor(
       db,
-      toDelete.map((item) => item.key)
+      toDelete.map((item) => item.key),
+      scope
     );
   } catch (error) {
     console.error('Backup cleanup error:', error);

@@ -80,6 +80,7 @@ const CourseUnlockModal = lazy(() => import('./CourseUnlockModal'));
 const CourseUnlocksPanel = lazy(() => import('./CourseUnlocksPanel'));
 
 interface AppModalsProps {
+  courseCacheScope?: string;
   activeModals: Set<string>;
   modalProps: AppModalProps;
   modalHandlers: AppModalHandlers;
@@ -103,6 +104,7 @@ interface AppModalsProps {
 }
 
 const AppModals: React.FC<AppModalsProps> = ({
+  courseCacheScope,
   activeModals,
   modalProps,
   modalHandlers,
@@ -449,6 +451,7 @@ const AppModals: React.FC<AppModalsProps> = ({
       {user && isSystemAdmin(user.role) && (
         <Suspense fallback={null}>
           <DatabaseDashboard
+            courseCacheScope={courseCacheScope}
             isOpen={isModalOpen('databaseDashboard')}
             onClose={() => closeModal('databaseDashboard')}
             courses={courses}

@@ -65,6 +65,7 @@ interface BackupSummary {
 }
 
 interface DatabaseDashboardProps {
+  courseCacheScope?: string;
   isOpen: boolean;
   onClose: () => void;
   courses: Course[];
@@ -118,6 +119,7 @@ const SnapshotPreview: React.FC<{ data: Course[] | null }> = ({ data }) => {
 };
 
 const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
+  courseCacheScope,
   isOpen,
   onClose,
   courses,
@@ -169,7 +171,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
   const fetchBackups = async () => {
     setIsLoadingBackups(true);
     try {
-      const list = await getBackupsList();
+      const list = await getBackupsList(courseCacheScope);
       setBackups(list);
     } catch (e) {
       showToast('Failed to load backups.', 'error');
@@ -188,7 +190,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
   const handleForceSync = async () => {
     setIsSyncing(true);
     try {
-      const status = await saveCoursesToDB(courses);
+      const status = await saveCoursesToDB(courses, courseCacheScope);
       if (status === 'Error') {
         showToast('Failed to sync database.', 'error');
       } else {
@@ -278,7 +280,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
           const fixedData = recalculateSampleAnswerBands(
             validateAndFixCourses(migrateAnalyseVerb(rawData))
           );
-          const status = await saveCoursesToDB(fixedData);
+          const status = await saveCoursesToDB(fixedData, courseCacheScope);
           if (status === 'Error') {
             showToast(
               'Could not write to storage, so nothing was restored. Your existing data is unchanged.',
@@ -304,7 +306,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
       confirmButtonText: 'Delete Backup',
       onConfirm: async () => {
         try {
-          await deleteBackup(key);
+          await deleteBackup(key, courseCacheScope);
           await fetchBackups();
           if (previewId === key) {
             setPreviewId(null);
@@ -350,7 +352,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
         // Uses a distinct key so it can never be silently dropped by
         // createBackup()'s once-an-hour daily rollup, or overwrite today's
         // automatic snapshot.
-        await saveImportedBackup(courses);
+        await saveImportedBackup(courses, courseCacheScope);
         await fetchBackups();
         showToast('Backup imported successfully.', 'success');
       } catch (err) {

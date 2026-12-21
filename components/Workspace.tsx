@@ -188,6 +188,7 @@ interface WorkspaceProps {
   showToast?: ShowToast;
   /** The storage layer has failed (App's storage status is 'Error'), so nothing
    *  typed is reaching the device. The footer must say so, not say "Saved". */
+  draftSaved?: boolean;
   draftSaveFailed?: boolean;
 }
 
@@ -239,6 +240,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   showBreadcrumb = true,
   crumbs,
   showToast,
+  draftSaved,
   draftSaveFailed,
 }) => {
   const { currentCourse, currentTopic, currentSubTopic, currentDotPoint, currentPrompt } =
@@ -539,6 +541,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
     answer: userAnswer,
     stored: currentPrompt?.userDraft,
     storedElapsed: currentPrompt?.draftElapsedSeconds ?? 0,
+    draftSaved,
   });
   latestDraft.current = {
     promptId: currentPrompt?.id,
@@ -546,11 +549,12 @@ const Workspace: React.FC<WorkspaceProps> = ({
     answer: userAnswer,
     stored: currentPrompt?.userDraft,
     storedElapsed: currentPrompt?.draftElapsedSeconds ?? 0,
+    draftSaved,
   };
 
   const flushDraft = useCallback(
     ({ final = false }: { final?: boolean } = {}) => {
-      const { promptId, path, answer, stored, storedElapsed } = latestDraft.current;
+      const { promptId, path, answer, stored, storedElapsed, draftSaved } = latestDraft.current;
       if (!promptId || answerBelongsTo.current !== promptId) return;
 
       const answerChanged = answer !== (stored ?? '');
@@ -573,7 +577,19 @@ const Workspace: React.FC<WorkspaceProps> = ({
       const elapsedChanged = final
         ? elapsed !== storedElapsed
         : Math.floor(elapsed / 60) !== Math.floor(storedElapsed / 60);
-      if (!answerChanged && !elapsedChanged) return;
+      const needsFinalWrite = final && (answerChanged || draftSaved === false);
+      if (needsFinalWrite) {
+        // The library can already hold the text while its IndexedDB save is still queued.
+        syllabusHandlers.stashPendingDraft({
+          promptId,
+          text: answer,
+          elapsed: Math.max(elapsed, storedElapsed),
+        });
+      }
+      if (!answerChanged && !elapsedChanged) {
+        if (needsFinalWrite) void syllabusHandlers.persistNow();
+        return;
+      }
 
       const recipe = (draft: any) => {
         findAndUpdateItem(draft, path, (p: any) => {
@@ -587,19 +603,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
       // On the way out the write starts at once (persistNow): a timer-based save
       // is the one thing a closing page does not wait for. Otherwise it is the
       // ordinary state update that the autosave timer then writes.
-      // Leaving the page: first a synchronous stash of the words (it survives the page going
-      // away, an IndexedDB write may not), then the write itself for the case where the page is
-      // only hidden and the write completes.
-      if (final) {
-        if (answerChanged) {
-          syllabusHandlers.stashPendingDraft({
-            promptId,
-            text: answer,
-            elapsed: Math.max(elapsed, storedElapsed),
-          });
-        }
-        syllabusHandlers.persistNow(recipe);
-      } else syllabusHandlers.updateCourses(recipe);
+      if (final) void syllabusHandlers.persistNow(recipe);
+      else syllabusHandlers.updateCourses(recipe);
     },
     [syllabusHandlers]
   );
@@ -1078,11 +1083,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           // Exam Mode is the exception to the exception: it simulates sitting
           // the paper, and nobody pastes into an exam booklet.
           blockPaste={isExamMode || !canCurateContent(userRole)}
-          // What is on screen matches the draft held in the course state, which is
-          // where every save writes it. That state is not yet the device: whether
-          // the write reached storage is `draftSaveFailed`, and the footer says
-          // "Not saved" rather than "Saved" when it did not.
-          draftSaved={userAnswer === (currentPrompt.userDraft ?? '')}
+          draftSaved={draftSaved}
           draftSaveFailed={draftSaveFailed}
           draftElapsedSeconds={currentPrompt.draftElapsedSeconds}
           onElapsedChange={handleElapsedChange}

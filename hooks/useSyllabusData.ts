@@ -25,7 +25,6 @@ import {
   isOlderThan,
   createBackup,
   loadCoursesFromDB,
-  saveCoursesToDB,
   saveCoursesMerged,
   readCoursesRev,
   readStoredCourses,
@@ -420,7 +419,26 @@ export interface ForeignDraftEvent {
   changes: Array<{ promptId: string; previous: string | undefined; userDraft: string }>;
 }
 
-export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
+const restorePendingDraft = (courses: Course[], stored: Course[], scope?: string): Course[] => {
+  const pending = readPendingDraft(scope);
+  if (!pending) return courses;
+  if (decidePendingDraft(pending, stored) === 'apply') return applyPendingDraft(courses, pending);
+  clearPendingDraft(scope);
+  return courses;
+};
+
+export const useSyllabusData = ({
+  showToast,
+  accountId,
+  isGuest,
+}: {
+  showToast: ShowToast;
+  accountId?: string;
+  isGuest?: boolean;
+}) => {
+  const cacheScope = isCurriculumRemote()
+    ? (accountId ?? (isGuest ? 'guest' : undefined))
+    : undefined;
   const [courses, updateCourses] = useImmer<Course[]>([]);
   const [storageStatus, setStorageStatus] = useState<StorageStatus>('Loading');
   const [libraryItems, setLibraryItems] = useState<LibraryItem[]>([]);
@@ -429,6 +447,7 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
   const [isDiscoveryInProgress, setIsDiscoveryInProgress] = useState(false);
 
   const initAttempted = useRef(false);
+  const remoteLibraryLoaded = useRef(false);
   // Tracks whether the last auto-save failed, so the "your work isn't saving"
   // toast fires once on the transition into failure — not on every 1s tick
   // while storage stays broken, and again (as a recovery note) when it clears.
@@ -445,6 +464,12 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
   const knownRevRef = useRef<number | null>(null);
   // The personal draft fields this tab last read or wrote, by question id (utils/draftMerge.ts).
   const draftBaseRef = useRef<DraftBase>(new Map());
+  const [savedDrafts, setSavedDrafts] = useState<DraftBase>(() => new Map());
+  const rememberSavedDrafts = useCallback((stored: Course[]) => {
+    const drafts = collectDrafts(stored);
+    draftBaseRef.current = drafts;
+    setSavedDrafts(drafts);
+  }, []);
   // The library as the last render saw it, for the handlers that run outside a render.
   const latestCoursesRef = useRef<Course[]>(courses);
   latestCoursesRef.current = courses;
@@ -492,12 +517,20 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
           const remoteCourses = await fetchRemoteCourses();
           if (remoteCourses.length > 0) {
             const recalibrated = hideDuplicates(recalculateSampleAnswerBands(remoteCourses));
-            updateCourses(() => recalibrated);
-            draftBaseRef.current = collectDrafts(recalibrated);
-            setStorageStatus('Supabase');
-            saveCoursesToDB(recalibrated).catch((err) =>
-              console.warn('[Curriculum] Failed to cache remote courses locally:', err)
-            );
+            // Keep the server's curriculum and merge this account's stored drafts in the
+            // same transaction that refreshes its cache, including writes from other tabs.
+            const cached = await saveCoursesMerged(recalibrated, {
+              knownRev: null,
+              base: new Map(),
+              scope: cacheScope,
+            });
+            knownRevRef.current = cached.rev;
+            lastPersistedRef.current = cached.status === 'Error' ? null : cached.merged;
+            if (cached.status !== 'Error') rememberSavedDrafts(cached.merged);
+            const restored = restorePendingDraft(cached.merged, cached.merged, cacheScope);
+            updateCourses(() => restored);
+            remoteLibraryLoaded.current = true;
+            setStorageStatus(cached.status === 'Error' ? 'Error' : 'Supabase');
             setIsDiscoveryInProgress(false);
             setIsReady(true);
             fetchLibrary().then(setLibraryItems).catch(console.error);
@@ -511,8 +544,8 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
 
       // The revision is read first. Read before the library, it can only be older than what
       // was loaded, which makes the next save take the merge path and never skip a write.
-      const revAtLoad = await readCoursesRev();
-      const loadResult = await loadCoursesFromDB();
+      const revAtLoad = await readCoursesRev(cacheScope);
+      const loadResult = await loadCoursesFromDB(cacheScope);
 
       if (loadResult && loadResult.data.length > 0) {
         setStorageStatus(loadResult.source);
@@ -561,21 +594,14 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
         // A draft stashed as the last session closed (utils/pendingDraft.ts) goes back onto its
         // question when the stored draft is still the one it was written over. Otherwise it is
         // dropped. Either way the next save writes the result and clears the entry.
-        const pending = readPendingDraft();
-        if (pending) {
-          if (decidePendingDraft(pending, loadResult.data) === 'apply') {
-            dataToLoad = applyPendingDraft(dataToLoad, pending);
-          } else {
-            clearPendingDraft();
-          }
-        }
+        dataToLoad = restorePendingDraft(dataToLoad, loadResult.data, cacheScope);
         // A library read from IndexedDB is already there, so it is not written back on launch. A
         // copy from the fallback store is written, which moves it into IndexedDB. Anything the
         // migration changed is a new reference, so it is written too.
         if (loadResult.source === 'IndexedDB') lastPersistedRef.current = loadResult.data;
         // What this tab read: the drafts it will merge against, and the revision they were at.
         knownRevRef.current = loadResult.source === 'IndexedDB' ? revAtLoad : null;
-        draftBaseRef.current = collectDrafts(loadResult.data);
+        rememberSavedDrafts(loadResult.data);
         // Last, after the sync, which can add a shipped course beside a same-named copy.
         dataToLoad = hideDuplicates(dataToLoad);
         updateCourses(() => dataToLoad);
@@ -678,7 +704,7 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
     };
 
     loadInitialData();
-  }, [updateCourses]);
+  }, [updateCourses, cacheScope, rememberSavedDrafts]);
 
   const importDiscoveredDocs = useCallback(
     async (docsToImport: DiscoveredDoc[]): Promise<boolean> => {
@@ -863,24 +889,23 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
       const done: Promise<StorageStatus> = saveCoursesMerged(next, {
         knownRev: knownRevRef.current,
         base,
+        scope: cacheScope,
       }).then((result) => {
         savesInFlightRef.current -= 1;
         if (inFlightRef.current?.done === done) inFlightRef.current = null;
         const status = result.status;
-        if (status === 'IndexedDB') {
+        if (status === 'IndexedDB' || status === 'LocalStorage') {
           knownRevRef.current = result.rev;
-          draftBaseRef.current = collectDrafts(result.merged);
+          rememberSavedDrafts(result.merged);
           lastPersistedRef.current = result.merged;
-          const pending = readPendingDraft();
-          if (pending && holdsPendingText(result.merged, pending)) clearPendingDraft();
+          const pending = readPendingDraft(cacheScope);
+          if (pending && holdsPendingText(result.merged, pending)) clearPendingDraft(cacheScope);
           if (result.adopted.size > 0) applyAdoption(result.adopted, base);
         }
         // In Supabase mode the badge reports the source of truth; the local save
         // is just the offline cache, so don't let it overwrite 'Supabase' —
         // unless the cache write actually failed, which is worth surfacing.
-        if (!isCurriculumRemote() || status === 'Error') {
-          setStorageStatus(status);
-        }
+        setStorageStatus(remoteLibraryLoaded.current && status !== 'Error' ? 'Supabase' : status);
         // A failed save means edits are no longer persisting — the header badge
         // alone is easy to miss while typing, so raise (and later clear) an
         // active toast on the transition, guarded so it fires once per change.
@@ -902,7 +927,7 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
       inFlightRef.current = { courses: next, done };
       return done;
     },
-    [applyAdoption]
+    [applyAdoption, cacheScope, rememberSavedDrafts]
   );
 
   /**
@@ -917,10 +942,10 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
     // The revision first, and the library only if it has moved. This runs on
     // every return to the tab, and the library is many megabytes: reading it
     // to learn that nothing changed made each focus cost a full deserialise.
-    const rev = await readCoursesRev();
+    const rev = await readCoursesRev(cacheScope);
     if (rev === knownRevRef.current) return;
     if (savesInFlightRef.current > 0) return;
-    const stored = await readStoredCourses();
+    const stored = await readStoredCourses(cacheScope);
     if (!stored || !stored.courses) return;
     if (savesInFlightRef.current > 0) return;
     if (stored.rev === knownRevRef.current) return;
@@ -931,9 +956,9 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
     if (adopted.size > 0) applyAdoption(adopted, base);
     if (!unsaved) {
       knownRevRef.current = stored.rev;
-      draftBaseRef.current = collectDrafts(merged);
+      rememberSavedDrafts(merged);
     }
-  }, [applyAdoption]);
+  }, [applyAdoption, cacheScope, rememberSavedDrafts]);
 
   /**
    * Stashes the draft about to be written on the way out. Synchronous: it is one localStorage
@@ -943,13 +968,18 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
   const stashPendingDraft = useCallback(
     (draft: { promptId: string; text: string; elapsed?: number }): void => {
       if (!readyRef.current) return;
-      writePendingDraft({
-        ...draft,
-        prev: draftBaseRef.current.get(draft.promptId)?.userDraft ?? '',
-        at: Date.now(),
-      });
+      const prev = draftBaseRef.current.get(draft.promptId)?.userDraft ?? '';
+      if (prev === draft.text) return;
+      writePendingDraft(
+        {
+          ...draft,
+          prev,
+          at: Date.now(),
+        },
+        cacheScope
+      );
     },
-    []
+    [cacheScope]
   );
 
   /**
@@ -997,7 +1027,7 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
         status = await writeCourses(courses);
       }
       if (courses.length > 0 && status !== 'Error') {
-        createBackup(courses)
+        createBackup(courses, cacheScope)
           .then((ok) => {
             if (!ok && !backupWarnedRef.current) {
               backupWarnedRef.current = true;
@@ -1012,7 +1042,7 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
     }, 1000);
     saveTimerRef.current = handler;
     return () => clearTimeout(handler);
-  }, [courses, isReady, writeCourses]);
+  }, [courses, isReady, cacheScope, writeCourses]);
 
   // Coming back into view takes what another tab has written (see pullForeignDrafts).
   useEffect(() => {
@@ -1488,10 +1518,12 @@ export const useSyllabusData = ({ showToast }: { showToast: ShowToast }) => {
 
   return {
     courses,
+    cacheScope,
     updateCourses,
     persistNow,
     stashPendingDraft,
     foreignDrafts,
+    savedDrafts,
     storageStatus,
     libraryItems,
     discoveredDocs,

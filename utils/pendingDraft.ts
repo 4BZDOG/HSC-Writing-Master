@@ -14,6 +14,8 @@ import type { Course } from '../types';
  */
 
 export const PENDING_DRAFT_KEY = 'hsc.pendingDraft';
+const pendingDraftKey = (scope?: string): string =>
+  scope ? `${PENDING_DRAFT_KEY}:${scope}` : PENDING_DRAFT_KEY;
 
 /** Longer than this, the text is not stashed (it would not fit the quota anyway). */
 const MAX_TEXT_LENGTH = 200_000;
@@ -28,19 +30,19 @@ export interface PendingDraft {
 }
 
 /** Writes the entry now, synchronously. Silently does nothing when it cannot. */
-export const writePendingDraft = (pending: PendingDraft): void => {
+export const writePendingDraft = (pending: PendingDraft, scope?: string): void => {
   if (pending.text.length > MAX_TEXT_LENGTH) return;
   try {
-    window.localStorage.setItem(PENDING_DRAFT_KEY, JSON.stringify(pending));
+    window.localStorage.setItem(pendingDraftKey(scope), JSON.stringify(pending));
   } catch {
     // Quota, private browsing, or storage blocked: nothing to do but carry on.
   }
 };
 
 /** The entry, or null when there is none or it is not one this build wrote. */
-export const readPendingDraft = (): PendingDraft | null => {
+export const readPendingDraft = (scope?: string): PendingDraft | null => {
   try {
-    const raw = window.localStorage.getItem(PENDING_DRAFT_KEY);
+    const raw = window.localStorage.getItem(pendingDraftKey(scope));
     if (!raw) return null;
     const value: unknown = JSON.parse(raw);
     if (typeof value !== 'object' || value === null) return null;
@@ -60,9 +62,9 @@ export const readPendingDraft = (): PendingDraft | null => {
   }
 };
 
-export const clearPendingDraft = (): void => {
+export const clearPendingDraft = (scope?: string): void => {
   try {
-    window.localStorage.removeItem(PENDING_DRAFT_KEY);
+    window.localStorage.removeItem(pendingDraftKey(scope));
   } catch {
     // Nothing to clear if storage is unavailable.
   }
