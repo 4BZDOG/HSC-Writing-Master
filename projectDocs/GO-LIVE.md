@@ -212,6 +212,11 @@ No access to Actions? The schema can also be pasted into Supabase → **SQL Edit
 seeded, so content changes reach the live site only after a re-seed. The seed adds and
 updates; it does not delete questions removed from the JSON.
 
+For an interrupted upload, enter the unfinished filenames in **seed_course_files**,
+separated by commas. The workflow accepts course filenames from the manifest and
+logs `Completed <filename>` after each file. Replay the interrupted file as well as
+the files that have yet to start. Leave **Apply schema** unchecked for a curriculum-only retry.
+
 ---
 
 ## Part C — check it
