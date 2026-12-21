@@ -136,7 +136,7 @@ const CommandTermGuideModal: React.FC<CommandTermGuideModalProps> = ({
         // tile, the edge and every ladder row draw from it without the colour
         // being handed down by hand.
         style={ladderBandVars(bandTarget)}
-        className="clip-stable w-full max-w-xl max-h-[90vh] flex flex-col rounded-surface border-2 band-edge-strong bg-surface shadow-lg animate-fade-in-up overflow-hidden"
+        className="clip-stable w-full max-w-xl max-h-[90vh] flex flex-col rounded-surface frame-ring band-edge-strong bg-surface shadow-lg animate-fade-in-up overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* The head stays put while the body scrolls. */}

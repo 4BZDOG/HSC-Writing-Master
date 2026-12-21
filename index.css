@@ -998,6 +998,40 @@ a:focus-visible,
 }
 
 /*
+ * A modal's 2px frame, drawn OVER the window instead of round it.
+ *
+ * As a plain `border-2` the frame sat outside the padding edge, and the
+ * coloured header strip was clipped to that edge's 30px curve. Two curves,
+ * each anti-aliased on its own, left a sliver of the window's own ground
+ * (white in the light theme, the surface in the dark one) showing between the
+ * frame and the strip, and it read as a jagged, pale edge round each top
+ * corner. Here the window has no border width of its own: the header and
+ * footer run to the outer edge, the window's `overflow-hidden` clips them to
+ * the one 32px curve, and this ring paints the frame on top. The ring takes
+ * the window's own `border-color` (`border-amber-400/40`, `.band-edge`, a
+ * band's `border-*`), so every state that set the border still sets the ring.
+ *
+ * `z-index: 30` sits above the tallest child of any framed window (headers,
+ * footers and close buttons are `z-20` at most). The window already makes a
+ * stacking context (`.clip-stable` isolates), so the ring never rises past
+ * anything outside it.
+ */
+.frame-ring {
+  position: relative;
+  isolation: isolate;
+}
+.frame-ring::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  border: 2px solid;
+  border-color: inherit;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/*
  * A band-coloured TINT, for a header that has to say which tier it belongs to
  * without becoming a wall of that colour.
  *
