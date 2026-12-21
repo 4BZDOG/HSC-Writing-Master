@@ -80,18 +80,47 @@ describe('LoginPage sign-in', () => {
     expect(loginMock).not.toHaveBeenCalled();
   });
 
-  it('says plainly when the details do not match an account', async () => {
-    loginMock.mockRejectedValue(new Error('Invalid username or password'));
+  it.each([/username/i, /^password$/i])(
+    'clears a credential rejection when %s changes',
+    async (field) => {
+      loginMock.mockRejectedValue(new Error('Invalid username or password'));
+      const user = userEvent.setup();
+      render(<LoginPage onLogin={onLogin} />);
+
+      await user.type(screen.getByLabelText(/username/i), 'user');
+      await user.type(screen.getByLabelText(/^password$/i), 'wrong');
+      await user.click(screen.getByRole('button', { name: /^sign in$/i }));
+
+      expect(
+        await screen.findByText(/that username and password do not match an account/i)
+      ).toBeTruthy();
+      await user.type(screen.getByLabelText(field), 'a');
+      expect(screen.queryByRole('alert')).toBeNull();
+      expect(screen.getByLabelText(/username/i).getAttribute('aria-invalid')).toBeNull();
+      expect(screen.getByLabelText(/^password$/i).getAttribute('aria-invalid')).toBeNull();
+    }
+  );
+
+  it('leaves edited credentials clear when an earlier attempt is rejected', async () => {
+    let rejectAttempt!: (reason: Error) => void;
+    loginMock.mockImplementationOnce(
+      () =>
+        new Promise((_, reject) => {
+          rejectAttempt = reject;
+        })
+    );
     const user = userEvent.setup();
     render(<LoginPage onLogin={onLogin} />);
 
+    const password = screen.getByLabelText(/^password$/i);
     await user.type(screen.getByLabelText(/username/i), 'user');
-    await user.type(screen.getByLabelText(/^password$/i), 'wrong');
+    await user.type(password, 'wrong');
     await user.click(screen.getByRole('button', { name: /^sign in$/i }));
+    await user.type(password, 'a');
+    rejectAttempt(new Error('Invalid username or password'));
 
-    expect(
-      await screen.findByText(/that username and password do not match an account/i)
-    ).toBeTruthy();
+    await screen.findByRole('button', { name: /^sign in$/i });
+    expect(screen.queryByRole('alert')).toBeNull();
   });
 
   it('fills the form from a demo-account chip', async () => {
@@ -129,6 +158,8 @@ describe('LoginPage sign-in', () => {
     await user.click(screen.getByRole('button', { name: /^sign in$/i }));
 
     expect(await screen.findByText(/could not reach the sign-in service/i)).toBeTruthy();
+    await user.type(screen.getByLabelText(/^password$/i), 'a');
+    expect(screen.getByText(/could not reach the sign-in service/i)).toBeTruthy();
     expect(screen.queryByText(/do not match an account/i)).toBeNull();
   });
 
