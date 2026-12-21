@@ -3937,9 +3937,11 @@ returns table (id uuid, prompt_id uuid, legacy_id text, band integer, mark integ
 language sql stable security definer set search_path = public as $$
   -- The plan, admin exemption and cap are properties of this request. Resolving
   -- them per exemplar can time out before PostgREST returns the first page.
+  -- A guest has no profile, so is_admin() returns null and above-cap prose is
+  -- already withheld by the table policy. Guests can still see the labels.
   with viewer as materialized (
     select auth.uid() as uid, public.free_sample_band_cap() as cap
-    where public.caller_plan() = 'free' and not public.is_admin()
+    where public.caller_plan() = 'free' and public.is_admin() is not true
   )
   select s.id, s.prompt_id, s.legacy_id, s.band, s.mark, s.source, s.created_at
     from public.sample_answers s
