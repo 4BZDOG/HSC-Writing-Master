@@ -549,6 +549,13 @@ begin
   if v_n <> 2 then
     raise exception 'TEST FAILED: a guest was not shown both withheld exemplar labels (%)', v_n;
   end if;
+  select count(*) into v_n
+    from public.withheld_sample_answers('00000000-0000-0000-0000-00000000ea06'::uuid);
+  if v_n <> 2 or exists (
+    select 1 from public.withheld_sample_answers('00000000-0000-0000-0000-00000000ffff'::uuid)
+  ) then
+    raise exception 'TEST FAILED: scoped exemplar labels did not stay on the selected question';
+  end if;
   if exists (select 1 from public.sample_answers
               where id in ('00000000-0000-0000-0000-00000000ea08', '00000000-0000-0000-0000-00000000ea09')) then
     raise exception 'TEST FAILED: a guest could read an above-cap exemplar';

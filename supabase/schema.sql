@@ -3931,7 +3931,7 @@ end $$;
 -- `security definer` because the policy above has, correctly, already hidden
 -- these rows from the caller; approved content only, so it can never disclose
 -- the existence of somebody's unpublished draft.
-create or replace function public.withheld_sample_answers()
+create or replace function public.withheld_sample_answers(p_prompt_id uuid)
 returns table (id uuid, prompt_id uuid, legacy_id text, band integer, mark integer,
                source answer_source, created_at timestamptz)
 language sql stable security definer set search_path = public as $$
@@ -3947,8 +3947,19 @@ language sql stable security definer set search_path = public as $$
     from public.sample_answers s
     cross join viewer v
    where s.status = 'approved'
+     and (p_prompt_id is null or s.prompt_id = p_prompt_id)
      and s.band > v.cap
      and (s.created_by is null or s.created_by is distinct from v.uid);
+$$;
+
+revoke all on function public.withheld_sample_answers(uuid) from public;
+grant execute on function public.withheld_sample_answers(uuid) to anon, authenticated;
+
+create or replace function public.withheld_sample_answers()
+returns table (id uuid, prompt_id uuid, legacy_id text, band integer, mark integer,
+               source answer_source, created_at timestamptz)
+language sql stable security definer set search_path = public as $$
+  select * from public.withheld_sample_answers(null::uuid);
 $$;
 
 revoke all on function public.withheld_sample_answers() from public;

@@ -431,10 +431,12 @@ export const useSyllabusData = ({
   showToast,
   accountId,
   isGuest,
+  deferSamples,
 }: {
   showToast: ShowToast;
   accountId?: string;
   isGuest?: boolean;
+  deferSamples?: boolean;
 }) => {
   const cacheScope = isCurriculumRemote()
     ? (accountId ?? (isGuest ? 'guest' : undefined))
@@ -514,7 +516,7 @@ export const useSyllabusData = ({
       // fall through to the local cache / seed discovery on any failure.
       if (isCurriculumRemote()) {
         try {
-          const remoteCourses = await fetchRemoteCourses();
+          const remoteCourses = await fetchRemoteCourses(deferSamples);
           if (remoteCourses.length > 0) {
             const recalibrated = hideDuplicates(recalculateSampleAnswerBands(remoteCourses));
             // Keep the server's curriculum and merge this account's stored drafts in the
@@ -704,7 +706,7 @@ export const useSyllabusData = ({
     };
 
     loadInitialData();
-  }, [updateCourses, cacheScope, rememberSavedDrafts]);
+  }, [updateCourses, cacheScope, rememberSavedDrafts, deferSamples]);
 
   const importDiscoveredDocs = useCallback(
     async (docsToImport: DiscoveredDoc[]): Promise<boolean> => {

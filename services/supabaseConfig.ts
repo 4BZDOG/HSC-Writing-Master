@@ -34,7 +34,7 @@ export interface PageableQuery {
   range(
     from: number,
     to: number
-  ): PromiseLike<{ data: unknown[] | null; error: { message: string } | null }>;
+  ): PromiseLike<{ data: unknown[] | null; error: { message: string; code?: string } | null }>;
 }
 
 const PAGE_SIZE = 1000;
@@ -76,7 +76,7 @@ export const fetchAllRowsById = async <T extends { id: string }>(
     const query = buildQuery();
     const pageQuery = after === undefined ? query : query.gt('id', after);
     const { data, error } = await pageQuery.order('id').range(0, pageSize - 1);
-    if (error) throw new Error(`${label}: ${error.message}`);
+    if (error) throw Object.assign(new Error(`${label}: ${error.message}`), { code: error.code });
     const page = (data ?? []) as T[];
     rows.push(...page);
     if (page.length < pageSize) return rows;

@@ -177,6 +177,8 @@ export interface Prompt {
    * and Zod strips them from any old file on import.
    */
   sampleAnswers?: SampleAnswer[];
+  /** Hosted prompt UUID while its examples are still to be loaded. */
+  pendingSampleAnswersId?: string;
   isPastHSC?: boolean;
   hscYear?: number;
   hscQuestionNumber?: string;

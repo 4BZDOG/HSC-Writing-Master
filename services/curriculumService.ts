@@ -172,6 +172,14 @@ const mapSampleAnswer = (row: SampleAnswerRow): SampleAnswer => ({
   ...(row.withheld ? { withheld: true } : {}),
 });
 
+const mapSampleAnswers = (answers: SampleAnswerRow[]): SampleAnswer[] =>
+  dedupeById(
+    answers
+      .slice()
+      .sort((a, b) => a.band - b.band)
+      .map(mapSampleAnswer)
+  );
+
 const mapPrompt = (row: PromptRow, answers: SampleAnswerRow[]): Prompt => ({
   id: appId(row),
   question: row.question,
@@ -205,12 +213,7 @@ const mapPrompt = (row: PromptRow, answers: SampleAnswerRow[]): Prompt => ({
           ...(row.scenario_image_src ? { src: row.scenario_image_src } : {}),
         }
       : undefined,
-  sampleAnswers: dedupeById(
-    answers
-      .slice()
-      .sort((a, b) => a.band - b.band)
-      .map(mapSampleAnswer)
-  ),
+  sampleAnswers: mapSampleAnswers(answers),
 });
 
 /**
@@ -218,7 +221,7 @@ const mapPrompt = (row: PromptRow, answers: SampleAnswerRow[]): Prompt => ({
  * tree, wiring children to parents by foreign key and ordering by `position`.
  * Kept free of any Supabase/IO dependency so it can be unit-tested directly.
  */
-export const assembleCourses = (rows: CurriculumRows): Course[] => {
+export const assembleCourses = (rows: CurriculumRows, deferSamples = false): Course[] => {
   const answersByPrompt = groupBy(rows.sampleAnswers, (r) => r.prompt_id);
   const promptsByDot = groupBy(rows.prompts, (r) => r.dot_point_id);
   const dotsBySub = groupBy(rows.dotPoints, (r) => r.sub_topic_id);
@@ -234,7 +237,11 @@ export const assembleCourses = (rows: CurriculumRows): Course[] => {
       (promptsByDot.get(row.id) ?? [])
         .slice()
         .sort((a, b) => appId(a).localeCompare(appId(b)))
-        .map((p) => mapPrompt(p, answersByPrompt.get(p.id) ?? []))
+        .map((p) => {
+          const prompt = mapPrompt(p, deferSamples ? [] : (answersByPrompt.get(p.id) ?? []));
+          if (deferSamples) prompt.pendingSampleAnswersId = p.id;
+          return prompt;
+        })
     ),
   });
 
@@ -298,30 +305,62 @@ export const assembleCourses = (rows: CurriculumRows): Course[] => {
  * be described; the worst case is the old behaviour, which is that nothing is
  * offered for sale here.
  */
+const mapWithheldAnswer = (row: WithheldAnswerRow): SampleAnswerRow => ({
+  ...row,
+  answer: '',
+  source: row.source ?? 'AI',
+  feedback: null,
+  quick_tip: null,
+  withheld: true,
+});
+
 const withheldSampleAnswers = async (client: SupabaseClient): Promise<SampleAnswerRow[]> => {
   try {
     const { data, error } = await client.rpc('withheld_sample_answers');
     if (error || !Array.isArray(data)) return [];
-    return (data as WithheldAnswerRow[]).map((row) => ({
-      id: row.id,
-      prompt_id: row.prompt_id,
-      legacy_id: row.legacy_id,
-      band: row.band,
-      mark: row.mark,
-      // Empty rather than a placeholder sentence: nothing should ever render
-      // it, and a sentence would be one refactor away from being rendered.
-      answer: '',
-      source: row.source ?? 'AI',
-      feedback: null,
-      quick_tip: null,
-      withheld: true,
-    }));
+    return (data as WithheldAnswerRow[]).map(mapWithheldAnswer);
   } catch {
     return [];
   }
 };
 
 export const isCurriculumRemote = (): boolean => isSupabaseConfigured;
+
+export const fetchRemoteSampleAnswers = async (promptId: string): Promise<SampleAnswer[]> => {
+  const client = await getSupabase();
+  if (!client) throw new Error('Supabase is unavailable.');
+  const { data: auth } = await client.auth.getUser();
+  const uid = auth.user?.id;
+  const visible = fetchAllRowsById<SampleAnswerRow>(() => {
+    const query = client.from('sample_answers').select('*').eq('prompt_id', promptId);
+    return uid
+      ? query.or(`status.eq.approved,created_by.eq.${uid}`)
+      : query.eq('status', 'approved');
+  }, 'Sample answers could not be loaded');
+  const missingRpc = (failure: unknown): boolean =>
+    failure instanceof Error && 'code' in failure && failure.code === 'PGRST202';
+  const withheld = async (): Promise<WithheldAnswerRow[]> => {
+    const label = 'Locked sample answer labels could not be loaded';
+    try {
+      return await fetchAllRowsById<WithheldAnswerRow>(
+        () => client.rpc('withheld_sample_answers', { p_prompt_id: promptId }),
+        label
+      );
+    } catch (error) {
+      if (!missingRpc(error)) throw error;
+      // The existing function also supports a PostgREST filter during a rolling schema update.
+      return fetchAllRowsById<WithheldAnswerRow>(
+        () => client.rpc('withheld_sample_answers').eq('prompt_id', promptId),
+        label
+      ).catch((fallbackError) => {
+        if (missingRpc(fallbackError)) return [];
+        throw fallbackError;
+      });
+    }
+  };
+  const [answers, locked] = await Promise.all([visible, withheld()]);
+  return mapSampleAnswers([...answers, ...locked.map(mapWithheldAnswer)]);
+};
 
 /**
  * Loads the full visible curriculum from Supabase and assembles it into
@@ -330,7 +369,7 @@ export const isCurriculumRemote = (): boolean => isSupabaseConfigured;
  * filtering stay simple. Throws on any query error so the caller can fall back
  * to the local cache.
  */
-export const fetchRemoteCourses = async (): Promise<Course[]> => {
+export const fetchRemoteCourses = async (deferSamples = false): Promise<Course[]> => {
   const client = await getSupabase();
   if (!client) return [];
 
@@ -389,17 +428,22 @@ export const fetchRemoteCourses = async (): Promise<Course[]> => {
         label
       ),
       fetchAllRows<PromptRow>(() => visible('prompts', '*'), label),
-      fetchAllRowsById<SampleAnswerRow>(() => visible('sample_answers', '*'), label),
-      withheldSampleAnswers(client),
+      deferSamples
+        ? []
+        : fetchAllRowsById<SampleAnswerRow>(() => visible('sample_answers', '*'), label),
+      deferSamples ? [] : withheldSampleAnswers(client),
     ]);
 
-  return assembleCourses({
-    courses,
-    outcomes,
-    topics,
-    subTopics,
-    dotPoints,
-    prompts,
-    sampleAnswers: [...sampleAnswers, ...withheld],
-  });
+  return assembleCourses(
+    {
+      courses,
+      outcomes,
+      topics,
+      subTopics,
+      dotPoints,
+      prompts,
+      sampleAnswers: [...sampleAnswers, ...withheld],
+    },
+    deferSamples
+  );
 };
