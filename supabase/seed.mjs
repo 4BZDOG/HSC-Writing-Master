@@ -36,6 +36,7 @@ import { readFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createClient } from '@supabase/supabase-js';
+import { upsertSeedRows } from './seedBatch.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 // The syllabus JSON lives under public/ so the Vite build ships it; this script
@@ -54,41 +55,7 @@ const db = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, {
   auth: { persistSession: false },
 });
 
-const createdBy = SEED_ADMIN_ID || null; // owner of seeded content
-
-// --- helpers ---------------------------------------------------------------
-
-/** Insert a row and return its new id, reusing an existing row by legacy_id. */
-async function upsert(table, matchCol, matchVal, row) {
-  if (matchVal) {
-    // Look up by the same owner the partial unique indexes key on (schema.sql
-    // ~607-626). A user's own copy of a seeded item can carry the same legacy_id,
-    // so matching on legacy_id alone found two rows (maybeSingle() errors) or
-    // overwrote the user's private copy as approved. Rows the seed writes without
-    // a created_by (topics, sub-topics, dot points) match on null, as they are stored.
-    // With an owner set, an owner-less row from an earlier seed run (before
-    // SEED_ADMIN_ID was set) is adopted rather than duplicated; the owner's own
-    // row wins when both exist.
-    const owner = row.created_by ?? null;
-    let query = db.from(table).select('id').eq(matchCol, matchVal);
-    query = owner
-      ? query
-          .or(`created_by.eq.${owner},created_by.is.null`)
-          .order('created_by', { ascending: true, nullsFirst: false })
-          .limit(1)
-      : query.is('created_by', null);
-    const { data: existing, error: selErr } = await query.maybeSingle();
-    if (selErr) throw new Error(`${table} lookup failed: ${selErr.message}`);
-    if (existing) {
-      const { error: updErr } = await db.from(table).update(row).eq('id', existing.id);
-      if (updErr) throw new Error(`${table} update failed: ${updErr.message}`);
-      return existing.id;
-    }
-  }
-  const { data, error } = await db.from(table).insert(row).select('id').single();
-  if (error) throw new Error(`${table} insert failed: ${error.message}`);
-  return data.id;
-}
+const createdBy = SEED_ADMIN_ID?.toLowerCase() || null; // owner of seeded content
 
 const arr = (v) => (Array.isArray(v) ? v : []);
 
@@ -102,13 +69,20 @@ const yearCol = (item) => (item?.year === 'year11' ? { year: 'year11' } : {});
 // --- import one course tree -------------------------------------------------
 
 async function importCourse(course, subject) {
-  const courseId = await upsert('courses', 'legacy_id', course.id, {
-    legacy_id: course.id,
-    name: course.name,
-    subject: course.subject || subject || null,
-    status: 'approved',
-    created_by: createdBy,
-  });
+  const [courseId] = await upsertSeedRows(
+    db,
+    'courses',
+    [
+      {
+        legacy_id: course.id,
+        name: course.name,
+        subject: course.subject || subject || null,
+        status: 'approved',
+        created_by: createdBy,
+      },
+    ],
+    createdBy
+  );
 
   // Outcomes (clear + reinsert keeps them in sync without legacy ids)
   const { error: deleteError } = await db
@@ -128,96 +102,107 @@ async function importCourse(course, subject) {
     if (error) throw new Error(`outcomes insert failed: ${error.message}`);
   }
 
-  let nTopics = 0,
-    nPrompts = 0,
-    nAnswers = 0;
-
-  for (const [ti, topic] of arr(course.topics).entries()) {
-    const topicId = await upsert('topics', 'legacy_id', topic.id, {
+  const topics = arr(course.topics);
+  const topicIds = await upsertSeedRows(
+    db,
+    'topics',
+    topics.map((topic, position) => ({
       course_id: courseId,
       legacy_id: topic.id,
       name: topic.name,
-      position: ti,
+      position,
       band_descriptors: topic.performanceBandDescriptors ?? [],
       ...yearCol(topic),
-      // Structure is now moderated (default 'private'); seeds are canonical.
       status: 'approved',
-    });
-    nTopics++;
+    }))
+  );
 
-    for (const [si, sub] of arr(topic.subTopics).entries()) {
-      const subId = await upsert('sub_topics', 'legacy_id', sub.id, {
-        topic_id: topicId,
-        legacy_id: sub.id,
-        name: sub.name,
-        position: si,
-        status: 'approved',
-      });
+  const subTopics = topics.flatMap((topic, ti) =>
+    arr(topic.subTopics).map((sub, position) => ({ sub, position, topicId: topicIds[ti] }))
+  );
+  const subIds = await upsertSeedRows(
+    db,
+    'sub_topics',
+    subTopics.map(({ sub, position, topicId }) => ({
+      topic_id: topicId,
+      legacy_id: sub.id,
+      name: sub.name,
+      position,
+      status: 'approved',
+    }))
+  );
 
-      for (const [di, dp] of arr(sub.dotPoints).entries()) {
-        const dpId = await upsert('dot_points', 'legacy_id', dp.id, {
-          sub_topic_id: subId,
-          legacy_id: dp.id,
-          description: dp.description,
-          position: di,
-          status: 'approved',
-        });
+  const dots = subTopics.flatMap(({ sub }, si) =>
+    arr(sub.dotPoints).map((dot, position) => ({ dot, position, subId: subIds[si] }))
+  );
+  const dotIds = await upsertSeedRows(
+    db,
+    'dot_points',
+    dots.map(({ dot, position, subId }) => ({
+      sub_topic_id: subId,
+      legacy_id: dot.id,
+      description: dot.description,
+      position,
+      status: 'approved',
+    }))
+  );
 
-        for (const prompt of arr(dp.prompts)) {
-          const promptId = await upsert('prompts', 'legacy_id', prompt.id, {
-            dot_point_id: dpId,
-            legacy_id: prompt.id,
-            question: prompt.question,
-            total_marks: prompt.totalMarks ?? 0,
-            verb: prompt.verb ?? null,
-            scenario: prompt.scenario ?? null,
-            marking_criteria: prompt.markingCriteria ?? null,
-            linked_outcomes: arr(prompt.linkedOutcomes),
-            related_topics: arr(prompt.relatedTopics),
-            prerequisite_knowledge: arr(prompt.prerequisiteKnowledge),
-            marker_notes: arr(prompt.markerNotes),
-            common_student_errors: arr(prompt.commonStudentErrors),
-            keywords: arr(prompt.keywords),
-            is_past_hsc: !!prompt.isPastHSC,
-            hsc_year: prompt.hscYear ?? null,
-            hsc_question_number: prompt.hscQuestionNumber ?? null,
-            hsc_section: prompt.hscSection ?? null,
-            hsc_text: prompt.hscText ?? null,
-            // Only a shipped image is seeded: its bytes are in public/, not Storage.
-            ...(prompt.scenarioImage?.src
-              ? {
-                  scenario_image_src: prompt.scenarioImage.src,
-                  scenario_image_alt: prompt.scenarioImage.alt ?? null,
-                }
-              : {}),
-            status: 'approved',
-            created_by: createdBy,
-          });
-          nPrompts++;
-
-          for (const sa of arr(prompt.sampleAnswers)) {
-            await upsert('sample_answers', 'legacy_id', sa.id, {
-              prompt_id: promptId,
-              legacy_id: sa.id,
-              band: sa.band ?? 0,
-              mark: sa.mark ?? 0,
-              answer: sa.answer ?? '',
-              source: sa.source ?? 'AI',
-              feedback: sa.feedback ?? null,
-              quick_tip: sa.quickTip ?? null,
-              prescribed_text: sa.prescribedText ?? null,
-              status: 'approved',
-              created_by: createdBy,
-            });
-            nAnswers++;
+  const prompts = dots.flatMap(({ dot }, di) =>
+    arr(dot.prompts).map((prompt) => ({ prompt, dotId: dotIds[di] }))
+  );
+  const promptIds = await upsertSeedRows(
+    db,
+    'prompts',
+    prompts.map(({ prompt, dotId }) => ({
+      dot_point_id: dotId,
+      legacy_id: prompt.id,
+      question: prompt.question,
+      total_marks: prompt.totalMarks ?? 0,
+      verb: prompt.verb ?? null,
+      scenario: prompt.scenario ?? null,
+      marking_criteria: prompt.markingCriteria ?? null,
+      linked_outcomes: arr(prompt.linkedOutcomes),
+      related_topics: arr(prompt.relatedTopics),
+      prerequisite_knowledge: arr(prompt.prerequisiteKnowledge),
+      marker_notes: arr(prompt.markerNotes),
+      common_student_errors: arr(prompt.commonStudentErrors),
+      keywords: arr(prompt.keywords),
+      is_past_hsc: !!prompt.isPastHSC,
+      hsc_year: prompt.hscYear ?? null,
+      hsc_question_number: prompt.hscQuestionNumber ?? null,
+      hsc_section: prompt.hscSection ?? null,
+      hsc_text: prompt.hscText ?? null,
+      ...(prompt.scenarioImage?.src
+        ? {
+            scenario_image_src: prompt.scenarioImage.src,
+            scenario_image_alt: prompt.scenarioImage.alt ?? null,
           }
-        }
-      }
-    }
-  }
+        : {}),
+      status: 'approved',
+      created_by: createdBy,
+    })),
+    createdBy
+  );
+
+  const answers = prompts.flatMap(({ prompt }, pi) =>
+    arr(prompt.sampleAnswers).map((answer) => ({
+      prompt_id: promptIds[pi],
+      legacy_id: answer.id,
+      band: answer.band ?? 0,
+      mark: answer.mark ?? 0,
+      answer: answer.answer ?? '',
+      source: answer.source ?? 'AI',
+      feedback: answer.feedback ?? null,
+      quick_tip: answer.quickTip ?? null,
+      prescribed_text: answer.prescribedText ?? null,
+      status: 'approved',
+      created_by: createdBy,
+    }))
+  );
+  await upsertSeedRows(db, 'sample_answers', answers, createdBy);
 
   console.log(
-    `  ✓ ${course.name}: ${nTopics} topics, ${nPrompts} prompts, ${nAnswers} sample answers`
+    `  ✓ ${course.name}: ${topics.length} topics, ${prompts.length} prompts, ${answers.length} sample answers`
   );
 }
 
