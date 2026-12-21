@@ -10,7 +10,7 @@ import {
   execFileSync,
   type ExecFileSyncOptionsWithStringEncoding,
 } from 'node:child_process';
-import { createServer } from 'node:http';
+import { createServer, type RequestListener } from 'node:http';
 import { promisify } from 'node:util';
 
 /**
@@ -72,6 +72,84 @@ const HEALTHY = {
   VITE_OAUTH_PROVIDERS: 'azure',
 };
 
+const runLiveProbe = async (
+  listener: RequestListener,
+  path = '/',
+  env = HEALTHY as Record<string, string>
+): Promise<Finding[]> => {
+  const server = createServer(listener);
+  try {
+    await new Promise<void>((resolve, reject) => {
+      server.once('error', reject);
+      server.listen(0, '127.0.0.1', resolve);
+    });
+    const address = server.address();
+    if (!address || typeof address === 'string') throw new Error('Probe server has no port');
+    const { stdout } = await promisify(execFile)(
+      'node',
+      [
+        'scripts/checkDeployment.mjs',
+        '--no-env-file',
+        '--json',
+        '--url',
+        `http://127.0.0.1:${address.port}${path}`,
+      ],
+      { env: { PATH: process.env.PATH ?? '', ...env } }
+    ).catch((failure: { stdout: string }) => failure);
+    return JSON.parse(stdout).findings;
+  } finally {
+    server.close();
+  }
+};
+
+const runBillingProbe = (
+  priceBody: unknown,
+  webhook = { status: 400, message: 'Missing stripe-signature header.' }
+): Promise<Finding[]> =>
+  runLiveProbe((req, res) => {
+    if (req.url === '/api/stripe-webhook' && req.method === 'POST') {
+      res.writeHead(webhook.status, { 'content-type': 'application/json' });
+      res.end(JSON.stringify({ error: webhook.message }));
+    } else if (req.url === '/api/prices') {
+      res.writeHead(200, { 'content-type': 'application/json' });
+      res.end(JSON.stringify(priceBody));
+    } else {
+      res.writeHead(req.url === '/api/gemini' ? 401 : 200, { 'content-type': 'text/html' });
+      res.end('<script src="/assets/test.js"></script>');
+    }
+  });
+
+it('checks a static project under its path without guessing an API origin', async () => {
+  const paths: (string | undefined)[] = [];
+  const findings = await runLiveProbe(
+    (req, res) => {
+      paths.push(req.url);
+      if (req.url === '/HSC-Writing-Master/') {
+        res.end('<script src="/HSC-Writing-Master/assets/test.js"></script>');
+      } else if (
+        req.url === '/HSC-Writing-Master/assets/test.js' ||
+        req.url === '/HSC-Writing-Master/courseData/manifest.json'
+      ) {
+        res.end('');
+      } else {
+        res.writeHead(404).end();
+      }
+    },
+    '/HSC-Writing-Master/',
+    { VITE_STATIC_HOSTING: 'true' }
+  );
+  expect(paths).toEqual([
+    '/HSC-Writing-Master/',
+    '/HSC-Writing-Master/assets/test.js',
+    '/HSC-Writing-Master/courseData/manifest.json',
+  ]);
+  expect(
+    findings
+      .filter((finding) => finding.check.startsWith('probe'))
+      .every((finding) => finding.level === 'info')
+  ).toBe(true);
+});
+
 describe('deployed Stripe price probe', () => {
   it.each([
     { body: { prices: {} }, level: 'warn', message: 'no Stripe offers' },
@@ -82,40 +160,64 @@ describe('deployed Stripe price probe', () => {
     },
     { body: {}, level: 'error', message: 'did not return a prices object' },
   ])('reports $level for $body', async ({ body, level, message }) => {
-    const server = createServer((req, res) => {
-      const isPrices = req.url === '/api/prices';
-      res.writeHead(req.url === '/api/gemini' ? 401 : 200, {
-        'content-type': isPrices ? 'application/json' : 'text/html',
-      });
-      res.end(isPrices ? JSON.stringify(body) : '<script src="/assets/test.js"></script>');
+    const findings = await runBillingProbe(body);
+    expect(findings.find((finding) => finding.check === 'probe-prices')).toMatchObject({
+      level,
+      message: expect.stringContaining(message),
     });
-    try {
-      await new Promise<void>((resolve, reject) => {
-        server.once('error', reject);
-        server.listen(0, '127.0.0.1', resolve);
-      });
-      const address = server.address();
-      if (!address || typeof address === 'string') throw new Error('Probe server has no port');
-      const { stdout } = await promisify(execFile)(
-        'node',
-        [
-          'scripts/checkDeployment.mjs',
-          '--no-env-file',
-          '--json',
-          '--url',
-          `http://127.0.0.1:${address.port}`,
-        ],
-        { env: { PATH: process.env.PATH ?? '', ...HEALTHY } }
-      ).catch((failure: { stdout: string }) => failure);
-      const findings: Finding[] = JSON.parse(stdout).findings;
-      expect(findings.find((finding) => finding.check === 'probe-prices')).toMatchObject({
-        level,
-        message: expect.stringContaining(message),
-      });
-    } finally {
-      server.close();
-    }
   });
+});
+
+describe('deployed Stripe webhook probe', () => {
+  it.each([
+    {
+      status: 400,
+      message: 'Missing stripe-signature header.',
+      offers: true,
+      level: 'info',
+      summary: 'requires a signature',
+    },
+    {
+      status: 501,
+      message: 'Stripe not configured.',
+      offers: false,
+      level: 'warn',
+      summary: 'no STRIPE_SECRET_KEY',
+    },
+    {
+      status: 501,
+      message: 'Supabase service role not configured.',
+      offers: true,
+      level: 'error',
+      summary: 'cannot access Supabase',
+    },
+    {
+      status: 500,
+      message: 'Webhook signing secret not configured.',
+      offers: true,
+      level: 'error',
+      summary: 'no STRIPE_WEBHOOK_SECRET',
+    },
+    {
+      status: 200,
+      message: '',
+      offers: false,
+      level: 'error',
+      summary: 'accepted an unsigned request',
+    },
+  ])(
+    'reports $level for HTTP $status with offers=$offers',
+    async ({ status, message, offers, level, summary }) => {
+      const findings = await runBillingProbe(
+        { prices: offers ? { plusMonthly: {} } : {} },
+        { status, message }
+      );
+      expect(findings.find((finding) => finding.check === 'probe-stripe-webhook')).toMatchObject({
+        level,
+        message: expect.stringContaining(summary),
+      });
+    }
+  );
 });
 
 describe('deployment preflight — configurations it must NOT complain about', () => {
