@@ -3,7 +3,7 @@ import { test, expect, Page } from '@playwright/test';
 // reach services/entitlements → supabaseClient → import.meta.env, which the
 // Playwright runner (plain Node) cannot load.
 import { AGREEMENT_VERSION, QUICK_START_VERSION } from '../../data/agreementVersion';
-import { openHeaderTool } from './support/workspace';
+import { clearOnboarding, openHeaderTool } from './support/workspace';
 
 /**
  * Contribution-loop e2e — runs ONLY in the `supabase-chromium` project, which
@@ -315,6 +315,31 @@ const login = async (page: Page, persona: Persona) => {
 
 test.describe('Shared-library contribution loop (stubbed Supabase)', () => {
   test.setTimeout(90_000);
+
+  test('guest keeps a saved response when the shared curriculum reloads', async ({ page }) => {
+    await installSupabaseStub(page, STUDENT);
+    await page.addInitScript(() => {
+      window.localStorage.setItem(
+        'hsc-ai-evaluator-path',
+        JSON.stringify({
+          courseId: 'course-e2e-1',
+          topicId: 'topic-e2e-1',
+          subTopicId: 'sub-e2e-1',
+          dotPointId: 'dp-e2e-1',
+          promptId: 'prompt-e2e-1',
+        })
+      );
+    });
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Try it as a guest' }).click();
+    await clearOnboarding(page, 10_000);
+
+    const answer = page.getByRole('textbox', { name: 'Your response', exact: true });
+    await answer.fill('My saved guest draft.');
+    await expect(page.getByText('Saved', { exact: true })).toBeVisible();
+    await page.reload();
+    await expect(answer).toHaveValue('My saved guest draft.');
+  });
 
   test('author submits a question to the shared library with an AI quality score', async ({
     page,

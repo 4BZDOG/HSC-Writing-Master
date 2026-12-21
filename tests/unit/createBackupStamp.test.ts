@@ -45,7 +45,12 @@ vi.mock('idb', () => ({
   openDB: vi.fn(async () => fake.db),
 }));
 
-import { createBackup, deleteBackup, getBackupsList } from '../../utils/storageUtils';
+import {
+  createBackup,
+  deleteBackup,
+  discardCourseCache,
+  getBackupsList,
+} from '../../utils/storageUtils';
 
 const HOUR = 60 * 60 * 1000;
 const courses = (name = 'Software Engineering'): Course[] => [
@@ -65,6 +70,21 @@ afterEach(() => {
 });
 
 describe('createBackup', () => {
+  it('lists and removes only the backups belonging to the account scope', async () => {
+    await createBackup(courses());
+    await createBackup(courses('Account A'), 'account-a');
+    await createBackup(courses('Account B'), 'account-b');
+
+    expect((await getBackupsList('account-a')).map((backup) => backup?.key)).toEqual([
+      `scope:account-a:${today(new Date())}`,
+    ]);
+
+    await discardCourseCache('account-a');
+    expect(await getBackupsList('account-a')).toEqual([]);
+    expect(await getBackupsList('account-b')).toHaveLength(1);
+    expect(await getBackupsList()).toHaveLength(1);
+  });
+
   it("writes today's backup on the first call", async () => {
     expect(await createBackup(courses())).toBe(true);
 

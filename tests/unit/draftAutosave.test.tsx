@@ -72,7 +72,12 @@ const statePath: StatePath = {
  * matters — the autosave only claims an answer once what is on screen is
  * demonstrably the selected question's own text.
  */
-const setup = (opts: { answer: string; current?: Prompt; debounced?: string }) => {
+const setup = (opts: {
+  answer: string;
+  current?: Prompt;
+  debounced?: string;
+  draftSaved?: boolean;
+}) => {
   const saved: string[] = [];
   /** What each save wrote for the clock, alongside the words. */
   const savedElapsed: (number | undefined)[] = [];
@@ -100,7 +105,9 @@ const setup = (opts: { answer: string; current?: Prompt; debounced?: string }) =
 
   // The way out goes through persistNow (starts the write now). It applies the same recipe, so the
   // tree read below is the one a real save would write.
-  const persistNow = vi.fn((recipe: (draft: unknown) => void) => updateCourses(recipe));
+  const persistNow = vi.fn((recipe?: (draft: unknown) => void) => {
+    if (recipe) updateCourses(recipe);
+  });
   // The way out also stashes the words synchronously (utils/pendingDraft.ts).
   const stashPendingDraft = vi.fn();
 
@@ -115,6 +122,7 @@ const setup = (opts: { answer: string; current?: Prompt; debounced?: string }) =
     currentSelection: { currentPrompt: current },
     userAnswer: answer,
     debouncedUserAnswer: answer,
+    draftSaved: opts.draftSaved,
   });
 
   const view = render(
@@ -237,6 +245,23 @@ describe('the draft saves itself', () => {
       value: 'visible',
       configurable: true,
     });
+  });
+
+  it('flushes the device write even when the course state already has the text', () => {
+    const answer = 'In memory, but the device save may still be queued.';
+    const { persistNow, stashPendingDraft } = setup({
+      answer,
+      current: prompt({ userDraft: answer }),
+      draftSaved: false,
+    });
+    persistNow.mockClear();
+
+    act(() => {
+      window.dispatchEvent(new Event('pagehide'));
+    });
+
+    expect(stashPendingDraft).toHaveBeenCalledWith(expect.objectContaining({ text: answer }));
+    expect(persistNow).toHaveBeenCalledWith();
   });
 
   it('writes on unmount, so navigating away costs nothing', () => {

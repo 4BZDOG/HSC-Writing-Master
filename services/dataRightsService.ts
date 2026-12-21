@@ -11,7 +11,8 @@ import { authService } from './authService';
 import { isSupabaseConfigured } from './supabaseConfig';
 import { getSupabase } from './supabaseClient';
 import { postBillingJson } from './entitlements';
-import { deleteUserProfile } from '../utils/storageUtils';
+import { deleteUserProfile, discardCourseCache } from '../utils/storageUtils';
+import { clearPendingDraft } from '../utils/pendingDraft';
 import { AGREEMENT_VERSION, LEGAL_CONFIG } from '../data/legalContent';
 
 /**
@@ -247,11 +248,13 @@ export const deleteMyAccount = async (user: User): Promise<DeletionResult> => {
         discardAttempts(user.accountId),
         discardJournal(user.accountId),
         discardClassRecords(user.accountId),
+        discardCourseCache(user.accountId),
       ]).then(
         () => true,
         () => false
       )
     : true;
+  if (user.accountId) clearPendingDraft(user.accountId);
   discardLocalStudentSubjects(user);
   await deleteUserProfile(user.username);
   authService.logout();
