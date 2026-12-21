@@ -538,6 +538,25 @@ begin
 end $$;
 reset role;
 
+set local request.jwt.claims = '{"role":"anon"}';
+set local role anon;
+do $$
+declare v_n int;
+begin
+  select count(*) into v_n
+    from public.withheld_sample_answers()
+   where id in ('00000000-0000-0000-0000-00000000ea08', '00000000-0000-0000-0000-00000000ea09');
+  if v_n <> 2 then
+    raise exception 'TEST FAILED: a guest was not shown both withheld exemplar labels (%)', v_n;
+  end if;
+  if exists (select 1 from public.sample_answers
+              where id in ('00000000-0000-0000-0000-00000000ea08', '00000000-0000-0000-0000-00000000ea09')) then
+    raise exception 'TEST FAILED: a guest could read an above-cap exemplar';
+  end if;
+  raise notice 'PASS: guests can see both locked exemplar labels';
+end $$;
+reset role;
+
 -- A paying reader.
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000e2","role":"authenticated"}';
 set local role authenticated;

@@ -168,6 +168,7 @@ interface WorkspaceProps {
   improveAnswerError: string | null;
   evaluatedAnswer: string;
   handleEvaluate: () => void;
+  evaluationRequiresSignIn?: boolean;
   /** Says above the writing card that marking this course needs an unlock. */
   courseLockNotice?: React.ReactNode;
   geminiHandlers: AppGeminiHandlers;
@@ -228,6 +229,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   improveAnswerError,
   evaluatedAnswer,
   handleEvaluate,
+  evaluationRequiresSignIn,
   courseLockNotice,
   geminiHandlers,
   modalHandlers,
@@ -1057,6 +1059,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           resultSave={resultSave}
           evaluationResult={evaluationResult}
           evaluationError={evaluationError}
+          evaluationRequiresSignIn={evaluationRequiresSignIn}
           onEvaluate={onInternalEvaluate}
           onSaveDraft={handleSaveDraft}
           isImproving={isImproving}
