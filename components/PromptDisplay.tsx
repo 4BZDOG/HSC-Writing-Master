@@ -1386,7 +1386,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   )}
                   {canCurate && !isEditingScenario && !scenarioCollapsed && (
                     <div className="flex gap-2 opacity-100 sm:opacity-0 sm:group-hover/prompt:opacity-100 sm:focus-within:opacity-100 transition-opacity">
-                      {canGenerate && (
+                      {canGenerate && !prompt.isPastHSC && (
                         <button
                           onClick={studioAction(onGenerateScenario)}
                           disabled={isGeneratingScenario}
@@ -1542,7 +1542,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                             <p className="text-xs text-slate-600 dark:text-slate-400 font-medium">
                               No scenario provided.
                             </p>
-                            {canGenerate && (
+                            {canGenerate && !prompt.isPastHSC && (
                               <button
                                 onClick={studioAction(onGenerateScenario)}
                                 disabled={isGeneratingScenario}
