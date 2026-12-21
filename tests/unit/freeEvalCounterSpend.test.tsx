@@ -144,6 +144,56 @@ describe('free-tier evaluation counter — one spend per marking call', () => {
     expect(freeEvalsRemaining()).toBe(FREE_TIER_EVAL_LIMIT - 1);
   });
 
+  it('deduplicates submissions in the same render and keeps the marking slot across navigation', async () => {
+    const first = makePrompt('first');
+    const second = makePrompt('second');
+    const mark = vi.mocked(gemini.evaluateAnswer);
+    let finish!: (result: Awaited<ReturnType<typeof gemini.evaluateAnswer>>) => void;
+    mark.mockImplementationOnce(
+      () =>
+        new Promise((resolve) => {
+          finish = resolve;
+        })
+    );
+    mark.mockResolvedValue(evaluation as never);
+    const firstProps = baseProps(first);
+    const { result, rerender } = renderHook((props) => useGemini(props), {
+      initialProps: firstProps,
+    });
+    let firstRequest!: Promise<void>;
+
+    await act(async () => {
+      firstRequest = result.current.evaluate('First response', first);
+      await result.current.evaluate('First response', first);
+    });
+    expect(mark).toHaveBeenCalledTimes(1);
+    expect(result.current.isEvaluating).toBe(true);
+
+    const secondProps = baseProps(second);
+    rerender(secondProps);
+    expect(result.current.isEvaluating).toBe(false);
+    await act(() => result.current.evaluate('Second response', second));
+    expect(mark).toHaveBeenCalledTimes(1);
+    expect(secondProps.showToast).toHaveBeenCalledWith(
+      expect.stringContaining('still being marked'),
+      'info'
+    );
+
+    rerender(firstProps);
+    expect(result.current.isEvaluating).toBe(true);
+    await act(async () => {
+      finish(evaluation as never);
+      await firstRequest;
+    });
+    expect(result.current.isEvaluating).toBe(false);
+    expect(freeEvalsRemaining()).toBe(FREE_TIER_EVAL_LIMIT - 1);
+
+    rerender(secondProps);
+    await act(() => result.current.evaluate('Second response', second));
+    expect(mark).toHaveBeenCalledTimes(2);
+    expect(freeEvalsRemaining()).toBe(FREE_TIER_EVAL_LIMIT - 2);
+  });
+
   it('does not charge a second evaluation for rating the feedback', async () => {
     const prompt = makePrompt('p1');
     vi.mocked(gemini.evaluateAnswer).mockResolvedValue(evaluation as never);

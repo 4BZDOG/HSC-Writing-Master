@@ -143,7 +143,9 @@ export const useGemini = ({
    * and "Improve my answer" rewrote the rewrite and diffed it against itself.
    */
   const [evaluatedAnswer, setEvaluatedAnswer] = useState('');
-  const [isEvaluating, setIsEvaluating] = useState(false);
+  const evaluationInFlight = useRef<string | undefined>(undefined);
+  const [evaluatingPromptId, setEvaluatingPromptId] = useState<string>();
+  const isEvaluating = evaluatingPromptId !== undefined && evaluatingPromptId === currentPrompt?.id;
   const [evaluationError, setEvaluationError] = useState<string | null>(null);
 
   const [isEnriching, setIsEnriching] = useState(false);
@@ -346,7 +348,20 @@ export const useGemini = ({
 
   const evaluate = useCallback(
     async (answer: string, prompt: Prompt) => {
-      setIsEvaluating(true);
+      // A ref claims the marking slot before React can render a disabled
+      // button. Switching questions leaves the other editor usable while the
+      // original request finishes and stores its result.
+      if (evaluationInFlight.current !== undefined) {
+        if (evaluationInFlight.current !== prompt.id) {
+          showToast(
+            'Your previous response is still being marked. Try again when it finishes.',
+            'info'
+          );
+        }
+        return;
+      }
+      evaluationInFlight.current = prompt.id;
+      setEvaluatingPromptId(prompt.id);
       setEvaluationError(null);
       setImprovement(null);
       setShowImprovementReview(false);
@@ -601,7 +616,8 @@ export const useGemini = ({
         const message = handleApiError(error);
         if (activePromptIdRef.current === prompt.id) setEvaluationError(message);
       } finally {
-        setIsEvaluating(false);
+        evaluationInFlight.current = undefined;
+        setEvaluatingPromptId(undefined);
       }
     },
     [
@@ -627,7 +643,6 @@ export const useGemini = ({
     setImprovement(null);
     setShowImprovementReview(false);
     setImprovementReviewLeadsToFeedback(false);
-    setIsEvaluating(false);
     setIsImproving(false);
   }, []);
 
