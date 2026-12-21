@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { renderHook, act } from '@testing-library/react';
-import type { Prompt, PromptVerb, UserFeedback } from '../../types';
+import { renderHook, act, waitFor } from '@testing-library/react';
+import type { Course, Prompt, PromptVerb, UserFeedback } from '../../types';
 
 /**
  * The local free-evaluation mirror must be spent ONCE PER MARKING CALL, and
@@ -25,14 +25,13 @@ import type { Prompt, PromptVerb, UserFeedback } from '../../types';
 
 vi.mock('../../services/geminiService', async (importOriginal) => {
   const actual = await importOriginal<typeof import('../../services/geminiService')>();
-  return { ...actual, evaluateAnswer: vi.fn() };
+  return { ...actual, evaluateAnswer: vi.fn(), enrichPromptDetails: vi.fn() };
 });
 
 vi.mock('../../services/responseService', () => ({
   persistResponse: vi.fn().mockResolvedValue(undefined),
   saveResponseFeedback: vi.fn().mockResolvedValue(undefined),
 }));
-
 
 // A signed-in free student, so the counter is keyed and actually consulted.
 vi.mock('../../services/authService', () => ({
@@ -76,6 +75,23 @@ const baseProps = (prompt: Prompt) => ({
   currentPrompt: prompt,
   currentCourse: null,
   onApiKeyInvalid: vi.fn(),
+});
+
+it('waits for sign-in before automatically enriching a question on a hosted account', async () => {
+  const settings = vi.mocked(gemini.enrichPromptDetails);
+  settings.mockResolvedValue({ scenario: 'Example scenario', keywords: [], linkedOutcomes: [] });
+  const prompt = { ...makePrompt('guest-question'), scenario: '' };
+  const props = {
+    ...baseProps(prompt),
+    currentCourse: { id: 'c', name: 'Biology', topics: [], outcomes: [] } as Course,
+    aiRequiresSignIn: true,
+  };
+
+  const { rerender } = renderHook((input) => useGemini(input), { initialProps: props });
+  expect(settings).not.toHaveBeenCalled();
+
+  rerender({ ...props, aiRequiresSignIn: false });
+  await waitFor(() => expect(settings).toHaveBeenCalledTimes(1));
 });
 
 describe('free-tier evaluation counter — one spend per marking call', () => {
