@@ -110,6 +110,7 @@ interface GeminiHookProps {
   statePath: StatePath;
   currentPrompt?: Prompt | null;
   currentCourse?: Course | null;
+  aiRequiresSignIn?: boolean;
   onApiKeyInvalid: () => void;
   user?: User;
   onUpdateUser?: (user: User) => void;
@@ -124,6 +125,7 @@ export const useGemini = ({
   statePath,
   currentPrompt,
   currentCourse,
+  aiRequiresSignIn,
   onApiKeyInvalid,
   user,
   onUpdateUser,
@@ -835,7 +837,7 @@ export const useGemini = ({
 
   useEffect(() => {
     const promptId = currentPrompt?.id;
-    if (!currentPrompt || !currentCourse || !promptId) return;
+    if (!currentPrompt || !currentCourse || !promptId || aiRequiresSignIn) return;
 
     if (enrichmentAttempted.current.has(promptId)) return;
     if (enrichingRef.current.has(promptId)) return;
@@ -907,6 +909,7 @@ export const useGemini = ({
   }, [
     currentPrompt?.id,
     currentCourse?.id,
+    aiRequiresSignIn,
     updateCourses,
     handleApiError,
     statePath,

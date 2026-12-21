@@ -496,6 +496,8 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       });
   }, [user, openModal, onUpdateUser]);
 
+  const aiRequiresSignIn = user.role === 'guest' && isSupabaseConfigured && isProxyConfigured();
+
   const {
     resultSave,
     evaluationResult,
@@ -543,6 +545,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     statePath,
     currentPrompt,
     currentCourse,
+    aiRequiresSignIn,
     // Stable reference — an inline arrow here destabilised handleApiError and,
     // through it, every generation handler in useGemini on each App render,
     // defeating Workspace's React.memo.
@@ -801,12 +804,9 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       />
     ) : undefined;
 
-  const evaluationRequiresSignIn =
-    user.role === 'guest' && isSupabaseConfigured && isProxyConfigured();
-
   const handleEvaluate = useCallback(() => {
     if (!currentPrompt || !userAnswer.trim()) return;
-    if (evaluationRequiresSignIn) {
+    if (aiRequiresSignIn) {
       showToast('Sign in for AI marking. You can keep writing as a guest.', 'info');
       return;
     }
@@ -837,7 +837,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     showToast,
     evaluate,
     requestCourseUnlock,
-    evaluationRequiresSignIn,
+    aiRequiresSignIn,
   ]);
 
   // The course turned out to be included after all (the server's 409 course_included):
@@ -1502,7 +1502,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             improveAnswerError={improveAnswerError}
             evaluatedAnswer={evaluatedAnswer || userAnswer}
             handleEvaluate={handleEvaluate}
-            evaluationRequiresSignIn={evaluationRequiresSignIn}
+            evaluationRequiresSignIn={aiRequiresSignIn}
             courseLockNotice={courseLockNotice}
             geminiHandlers={geminiHandlers}
             modalHandlers={modalHandlers}

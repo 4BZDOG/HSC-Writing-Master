@@ -764,9 +764,9 @@ export const enrichPromptDetails = async (
     // NOT tagged, and this one is not an oversight — it is the difference
     // between an authoring action and the app repairing itself.
     //
-    // Enrichment fires from an unguarded effect in hooks/useGemini.ts whenever
-    // a question is opened without keywords, a scenario or linked outcomes,
-    // whoever opens it. A large share of the shipped courseData is missing at
+    // Enrichment fires automatically in hooks/useGemini.ts when someone with
+    // AI access opens a question without keywords, a scenario or linked outcomes.
+    // A large share of the shipped courseData is missing at
     // least one, so this runs routinely for ordinary STUDENTS just reading a
     // question. Tagged, the proxy answered 402 and the client turned that into
     // an unsolicited "AI Content Studio" upgrade prompt — selling a teacher
