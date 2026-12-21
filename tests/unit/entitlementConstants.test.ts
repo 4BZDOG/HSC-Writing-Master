@@ -83,13 +83,18 @@ describe('entitlement constants stay in sync', () => {
     // withheld_sample_answers() exists to describe the rows the policy just
     // refused. The moment it selects a prose column it becomes the leak it was
     // written to close.
-    const fn = /create or replace function public\.withheld_sample_answers\(\)[\s\S]*?\$\$;/.exec(
-      schemaSql
-    );
-    expect(fn, 'withheld_sample_answers() not found in schema.sql').not.toBeNull();
-    expect(fn![0]).not.toMatch(/s\.answer|s\.feedback|s\.quick_tip/);
-    // And it must never describe an unpublished draft.
-    expect(fn![0]).toMatch(/s\.status = 'approved'/);
+    const scoped =
+      /create or replace function public\.withheld_sample_answers\(p_prompt_id uuid\)[\s\S]*?\$\$;/.exec(
+        schemaSql
+      )?.[0] ?? '';
+    const legacy =
+      /create or replace function public\.withheld_sample_answers\(\)[\s\S]*?\$\$;/.exec(
+        schemaSql
+      )?.[0] ?? '';
+    expect(scoped).not.toMatch(/s\.answer|s\.feedback|s\.quick_tip/);
+    expect(scoped).toMatch(/s\.status = 'approved'/);
+    expect(scoped).toMatch(/s\.prompt_id = p_prompt_id/);
+    expect(legacy).toMatch(/select \* from public\.withheld_sample_answers\(null::uuid\)/);
   });
 
   it('an admin can retune the limit without a migration', () => {

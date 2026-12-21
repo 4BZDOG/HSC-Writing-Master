@@ -341,21 +341,35 @@ export const fetchRemoteSampleAnswers = async (promptId: string): Promise<Sample
     failure instanceof Error && 'code' in failure && failure.code === 'PGRST202';
   const withheld = async (): Promise<WithheldAnswerRow[]> => {
     const label = 'Locked sample answer labels could not be loaded';
+    // These rows only describe locked examples. A slow or unavailable label
+    // endpoint must not hold up the visible examples used for marking.
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 5000);
     try {
-      return await fetchAllRowsById<WithheldAnswerRow>(
-        () => client.rpc('withheld_sample_answers', { p_prompt_id: promptId }),
-        label
-      );
-    } catch (error) {
-      if (!missingRpc(error)) throw error;
-      // The existing function also supports a PostgREST filter during a rolling schema update.
-      return fetchAllRowsById<WithheldAnswerRow>(
-        () => client.rpc('withheld_sample_answers').eq('prompt_id', promptId),
-        label
-      ).catch((fallbackError) => {
-        if (missingRpc(fallbackError)) return [];
-        throw fallbackError;
-      });
+      try {
+        return await fetchAllRowsById<WithheldAnswerRow>(
+          () =>
+            client
+              .rpc('withheld_sample_answers', { p_prompt_id: promptId })
+              .abortSignal(controller.signal),
+          label
+        );
+      } catch (error) {
+        if (!missingRpc(error)) throw error;
+        // The original RPC supports a prompt filter while the new schema rolls out.
+        return await fetchAllRowsById<WithheldAnswerRow>(
+          () =>
+            client
+              .rpc('withheld_sample_answers')
+              .eq('prompt_id', promptId)
+              .abortSignal(controller.signal),
+          label
+        );
+      }
+    } catch {
+      return [];
+    } finally {
+      clearTimeout(timeout);
     }
   };
   const [answers, locked] = await Promise.all([visible, withheld()]);
