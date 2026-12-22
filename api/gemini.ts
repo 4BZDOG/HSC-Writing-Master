@@ -449,6 +449,17 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       unitsUserId = auth.userId;
     } else {
       quota = token ? await consumeAiQuota(token, callUnits(forwardBody)) : null;
+      if (quota && !quota.allowed && quota.outage) {
+        // The quota could not be read, and this caller is over the small allowance that
+        // applies meanwhile (api/_lib/quota.ts). Not a daily limit, so not a 429: the
+        // client may retry shortly, and nothing was spent.
+        await refundIfSpent();
+        res.status(503).json({
+          error: 'The AI service is busy right now. Try again in a minute or two.',
+          code: 'quota_unavailable',
+        });
+        return;
+      }
       if (quota && !quota.allowed) {
         // Both wordings must keep the "Daily AI limit" phrase — services/aiCore.ts
         // fast-fails (no retries) on /daily ai limit/i.
