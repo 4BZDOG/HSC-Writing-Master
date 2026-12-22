@@ -75,9 +75,13 @@ describe('the E2E matrix', () => {
     for (const leg of legs) expect(leg.slug).toMatch(/^[a-z0-9-]+$/);
   });
 
-  it('points the Supabase project at the Supabase dev server and nothing else', () => {
+  it('points each special project at its own dev server and the rest at the default one', () => {
+    const servers: Record<string, string> = {
+      'supabase-chromium': 'supabase',
+      'test-site-chromium': 'test-site',
+    };
     for (const leg of matrixFor('push')) {
-      expect(leg.servers).toBe(leg.project === 'supabase-chromium' ? 'supabase' : 'default');
+      expect(leg.servers).toBe(servers[leg.project] ?? 'default');
     }
   });
 
@@ -89,6 +93,7 @@ describe('the E2E matrix', () => {
       firefox: 'firefox',
       webkit: 'webkit',
       'Mobile Safari': 'webkit',
+      'test-site-chromium': 'chromium',
     };
     for (const leg of matrixFor('push')) expect(leg.engine).toBe(expected[leg.project]);
   });

@@ -10,10 +10,10 @@
  *   node scripts/e2eMatrix.mjs pull_request   # what a pull request runs
  *   node scripts/e2eMatrix.mjs push           # what a push to main runs
  *
- * Pull requests run the trimmed set (Chromium, Mobile Safari, and the Supabase
- * project) so a review round stays short. A push to main runs every browser, so
- * nothing ships without Firefox, desktop WebKit and Mobile Chrome having seen
- * it. `playwright.config.ts` keeps the same split for local `PW_FAST=1` runs;
+ * Pull requests run the trimmed set (Chromium, Mobile Safari, the Supabase
+ * project and the test site) so a review round stays short. A push to main runs
+ * every browser, so nothing ships without Firefox, desktop WebKit and Mobile
+ * Chrome having seen it. `playwright.config.ts` keeps the same split for local `PW_FAST=1` runs;
  * `tests/unit/e2eMatrix.test.ts` pins that the two agree.
  *
  * A project's shard count is a cost/benefit call. Each extra shard buys back
@@ -24,12 +24,12 @@
  * pole.
  */
 
-/** @typedef {{ project: string, engine: 'chromium'|'webkit'|'firefox', servers: 'default'|'supabase', shards: number, fast: boolean }} E2eProject */
+/** @typedef {{ project: string, engine: 'chromium'|'webkit'|'firefox', servers: 'default'|'supabase'|'test-site', shards: number, fast: boolean }} E2eProject */
 
 /**
  * `project` is the Playwright project name, `engine` the browser that has to be
  * installed for it, and `servers` which Vite dev server the project talks to
- * (the Supabase project needs the second one, with its stub env).
+ * (the Supabase and test-site projects each need their own server, with its env).
  *
  * @type {E2eProject[]}
  */
@@ -37,6 +37,13 @@ export const E2E_PROJECTS = [
   { project: 'chromium', engine: 'chromium', servers: 'default', shards: 1, fast: true },
   { project: 'Mobile Safari', engine: 'webkit', servers: 'default', shards: 2, fast: true },
   { project: 'supabase-chromium', engine: 'chromium', servers: 'supabase', shards: 1, fast: true },
+  {
+    project: 'test-site-chromium',
+    engine: 'chromium',
+    servers: 'test-site',
+    shards: 1,
+    fast: true,
+  },
   { project: 'firefox', engine: 'firefox', servers: 'default', shards: 1, fast: false },
   { project: 'webkit', engine: 'webkit', servers: 'default', shards: 2, fast: false },
   { project: 'Mobile Chrome', engine: 'chromium', servers: 'default', shards: 1, fast: false },
