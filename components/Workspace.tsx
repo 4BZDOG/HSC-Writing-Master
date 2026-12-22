@@ -199,6 +199,8 @@ interface WorkspaceProps {
   /** The storage layer has failed (App's storage status is 'Error'), so nothing
    *  typed is reaching the device. The footer must say so, not say "Saved". */
   draftSaved?: boolean;
+  /** The account's draft sync panel for this question (#619), shown above the writing surface. */
+  draftSyncNotice?: React.ReactNode;
   draftSaveFailed?: boolean;
 }
 
@@ -255,6 +257,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   showToast,
   draftSaved,
   draftSaveFailed,
+  draftSyncNotice,
 }) => {
   const { currentCourse, currentTopic, currentSubTopic, currentDotPoint, currentPrompt } =
     currentSelection;
@@ -1114,6 +1117,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           blockPaste={isExamMode || !canCurateContent(userRole)}
           draftSaved={draftSaved}
           draftSaveFailed={draftSaveFailed}
+          draftSyncNotice={draftSyncNotice}
           draftElapsedSeconds={currentPrompt.draftElapsedSeconds}
           onElapsedChange={handleElapsedChange}
         />

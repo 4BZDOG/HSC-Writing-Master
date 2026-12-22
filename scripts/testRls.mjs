@@ -68,6 +68,7 @@ const STEPS = [
     tests: true,
   },
   { file: 'supabase/tests/staff_registration_tests.sql', what: 'staff registration', tests: true },
+  { file: 'supabase/tests/response_draft_tests.sql', what: 'account drafts', tests: true },
 ];
 
 const psql = (args, over = env) => spawnSync('psql', args, { env: over, encoding: 'utf8' });

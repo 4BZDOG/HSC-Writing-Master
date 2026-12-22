@@ -726,6 +726,34 @@ const backupKeys = async (db: IDBPDatabase<AppDB>, scope?: string): Promise<stri
     : keys.filter((key) => !key.startsWith('scope:'));
 };
 
+/**
+ * What this device last saw on the account for each question (utils/draftSync.ts), kept per
+ * account like the library. Stored as a plain record; the caller validates it on the way out.
+ */
+const KEY_DRAFT_SYNC_BASE = 'draft_sync_base';
+
+export const readDraftSyncBase = async (scope: string): Promise<unknown> => {
+  try {
+    const db = await getDB();
+    return await db.get(STORE_MAIN, scopedCourseKey(KEY_DRAFT_SYNC_BASE, scope));
+  } catch (error) {
+    console.warn('Could not read the draft sync base:', error);
+    return undefined;
+  }
+};
+
+/** Returns false when the record could not be written, so a caller can retry rather than assume. */
+export const writeDraftSyncBase = async (scope: string, record: unknown): Promise<boolean> => {
+  try {
+    const db = await getDB();
+    await db.put(STORE_MAIN, record, scopedCourseKey(KEY_DRAFT_SYNC_BASE, scope));
+    return true;
+  } catch (error) {
+    console.warn('Could not write the draft sync base:', error);
+    return false;
+  }
+};
+
 /** Removes the device's hosted catalogue cache and backups for an erased account. */
 export const discardCourseCache = async (scope: string): Promise<void> => {
   try {
@@ -735,6 +763,7 @@ export const discardCourseCache = async (scope: string): Promise<void> => {
       db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES, scope)),
       db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES_REV, scope)),
       db.delete(STORE_MAIN, scopedCourseKey(KEY_BACKUP_STAMP, scope)),
+      db.delete(STORE_MAIN, scopedCourseKey(KEY_DRAFT_SYNC_BASE, scope)),
       ...keys.map((key) => db.delete(STORE_BACKUPS, key)),
     ]);
   } finally {

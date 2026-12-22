@@ -867,6 +867,17 @@ export const useSyllabusData = ({
     []
   );
 
+  /**
+   * Tells the open question that its draft changed from outside the typing in this tab (the
+   * account's copy, see useDraftSync). The writing card takes the new text when it still shows
+   * the text it was announced against.
+   */
+  const announceDraftChanges = useCallback((changes: ForeignDraftEvent['changes']) => {
+    if (changes.length === 0) return;
+    foreignSeqRef.current += 1;
+    setForeignDrafts({ seq: foreignSeqRef.current, changes });
+  }, []);
+
   /** Puts drafts another tab wrote into this library, where this tab has not changed them. */
   const applyAdoption = useCallback(
     (adopted: Map<string, DraftFields>, base: DraftBase) => {
@@ -1525,6 +1536,7 @@ export const useSyllabusData = ({
     persistNow,
     stashPendingDraft,
     foreignDrafts,
+    announceDraftChanges,
     savedDrafts,
     storageStatus,
     libraryItems,

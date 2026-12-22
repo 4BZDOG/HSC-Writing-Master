@@ -65,6 +65,17 @@ export interface DataExport {
   staffRegistrationRequests?: Omit<StaffRegistrationRequest, 'user_id'>[];
   /** Empty in mock/guest mode, where nothing is stored server-side. */
   responses: ExportedResponse[];
+  /** Unsubmitted responses held on the account, so a second device can pick them up (schema §37). */
+  unsubmittedDrafts?: ExportedDraft[];
+  /** Versions set aside when two devices disagreed about a response (schema §37). */
+  keptDraftCopies?: ExportedDraft[];
+}
+
+export interface ExportedDraft {
+  promptId: string | null;
+  answer: string;
+  elapsedSeconds: number;
+  savedAt: string | null;
 }
 
 /**
@@ -80,6 +91,8 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
   const responses: ExportedResponse[] = [];
   let responsesAvailable = false;
   let staffRegistrationRequests: DataExport['staffRegistrationRequests'];
+  let unsubmittedDrafts: ExportedDraft[] | undefined;
+  let keptDraftCopies: ExportedDraft[] | undefined;
 
   if (isSupabaseConfigured && user.role !== 'guest') {
     try {
@@ -119,6 +132,30 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
           .eq('user_id', userId);
         if (!staff.error && staff.data)
           staffRegistrationRequests = staff.data as DataExport['staffRegistrationRequests'];
+        const drafts = await supabase
+          .from('response_drafts')
+          .select('prompt_app_id, draft, elapsed_seconds, updated_at')
+          .eq('user_id', userId);
+        if (!drafts.error && drafts.data) {
+          unsubmittedDrafts = drafts.data.map((row) => ({
+            promptId: (row.prompt_app_id as string) ?? null,
+            answer: (row.draft as string) ?? '',
+            elapsedSeconds: (row.elapsed_seconds as number) ?? 0,
+            savedAt: (row.updated_at as string) ?? null,
+          }));
+        }
+        const copies = await supabase
+          .from('response_draft_copies')
+          .select('prompt_app_id, draft, elapsed_seconds, kept_at')
+          .eq('user_id', userId);
+        if (!copies.error && copies.data) {
+          keptDraftCopies = copies.data.map((row) => ({
+            promptId: (row.prompt_app_id as string) ?? null,
+            answer: (row.draft as string) ?? '',
+            elapsedSeconds: (row.elapsed_seconds as number) ?? 0,
+            savedAt: (row.kept_at as string) ?? null,
+          }));
+        }
       }
     } catch {
       /* Offline or unreachable — the export still carries everything held
@@ -130,6 +167,11 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
   const notes = [
     'This file contains the personal data held about your account.',
     'Curriculum content (courses, topics, questions, sample answers) is not included — it is the app’s material, not your personal data.',
+    ...(unsubmittedDrafts || keptDraftCopies
+      ? [
+          'Unsubmitted responses kept on your account, and any copies you set aside when two devices disagreed, are included below.',
+        ]
+      : []),
     responsesAvailable
       ? 'Your saved responses are included below.'
       : user.role === 'guest'
@@ -155,6 +197,8 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
     progress: user.stats,
     ...(staffRegistrationRequests ? { staffRegistrationRequests } : {}),
     responses,
+    ...(unsubmittedDrafts ? { unsubmittedDrafts } : {}),
+    ...(keptDraftCopies ? { keptDraftCopies } : {}),
   };
 };
 

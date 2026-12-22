@@ -120,6 +120,8 @@ interface EditorProps {
   onWritingModeChange?: (mode: WritingMode) => void;
   /** Whether everything typed has reached storage. See the footer. */
   draftSaved?: boolean;
+  /** Shown above the writing surface, e.g. the account's draft sync panel (#619). */
+  draftSyncNotice?: React.ReactNode;
   /** The storage layer has failed. The footer then says "Not saved" and never
    *  "Saved", whatever is on screen. */
   draftSaveFailed?: boolean;
@@ -375,6 +377,7 @@ const Editor = forwardRef<
       footerAction,
       blockPaste = false,
       draftSaved,
+      draftSyncNotice,
       draftSaveFailed,
       busyOverlay,
       attemptStatus,
@@ -1261,6 +1264,8 @@ const Editor = forwardRef<
                 read={strategyOpened}
               />
             )}
+
+            {draftSyncNotice}
 
             {/* Editor Body with Grid Stacking for Auto-Height. The gutter is
               reserved up front (`scroll-stable`) so the first overflow does
