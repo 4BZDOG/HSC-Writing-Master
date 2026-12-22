@@ -68,6 +68,7 @@ const STEPS = [
     tests: true,
   },
   { file: 'supabase/tests/staff_registration_tests.sql', what: 'staff registration', tests: true },
+  { file: 'supabase/tests/staff_domain_tests.sql', what: 'staff approval domains', tests: true },
   {
     file: 'supabase/tests/marking_submission_tests.sql',
     what: 'marking submission claims',

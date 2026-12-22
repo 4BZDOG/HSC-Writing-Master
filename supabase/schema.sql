@@ -5935,6 +5935,8 @@ declare
   v_school uuid := p_school_id;
   v_new_school text := nullif(btrim(p_new_school_name), '');
   v_email text;
+  v_allowed text[];
+  v_domain text;
 begin
   if public.is_admin() is not true then
     raise exception 'Only platform administrators can review staff requests.' using errcode = '42501';
@@ -5954,6 +5956,22 @@ begin
       where p.id = p_user_id and u.email_confirmed_at is not null for update of p;
     if v_email is distinct from v_request.contact_email or v_role = 'parent' then
       raise exception 'The account changed. Ask the applicant to confirm their details before approving.' using errcode = '22023';
+    end if;
+
+    -- An approval needs an address on the sign-up allowlist, when one is set. The
+    -- sign-up hook applies the same list, but only once it is switched on, so this
+    -- check holds either way. The domain is named so the admin knows what to add.
+    select coalesce(s.allowed_email_domains, '{}'::text[]) into v_allowed
+      from public.signup_settings s where s.id;
+    v_domain := substring(lower(btrim(v_email)) from '@([^@]+)$');
+    if cardinality(coalesce(v_allowed, '{}'::text[])) > 0 and not exists (
+         select 1 from unnest(v_allowed) as d
+          where v_domain = d or right(v_domain, length(d) + 1) = '.' || d
+       ) then
+      raise exception '%', format(
+        '%s is not on the sign-up allowlist, so this request cannot be approved yet. To approve it, add %s under Admin → AI Usage Dashboard → Sign-up limits, then approve the request again. Adding a domain also lets people at that domain create accounts.',
+        coalesce(v_domain, 'This email'), coalesce(v_domain, 'the domain')
+      ) using errcode = '22023';
     end if;
     if p_kind = 'school' then
       if (v_school is null) = (v_new_school is null) then

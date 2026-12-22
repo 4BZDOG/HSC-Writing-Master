@@ -287,7 +287,9 @@ pay for. The limits that cost money therefore live in the database (`schema.sql`
 
 - **Sign-ups on or off.** Off refuses every new account.
 - **Allowed email domains.** Case-insensitive, and sub-domains of a listed domain pass.
-  Empty allows any domain.
+  Empty allows any domain. Teacher and school approvals check the same list, even while
+  the hook is off. An approval for an address outside it is refused, and the refusal names
+  the domain and says to add it under Admin → AI Usage Dashboard → Sign-up limits.
 - **Daily cap.** The most new accounts per UTC day. Blank means no cap.
 
 The defaults are on, any domain, no cap, so an upgrade changes nothing until you set a value.
