@@ -27,6 +27,9 @@ if (
  */
 const FAST_PROJECTS = new Set(['chromium', 'Mobile Safari', 'supabase-chromium']);
 
+/** Specs that need the stubbed Supabase server (port 3100); only the supabase-chromium project runs them. */
+const SUPABASE_STUB_SPECS = /contribution-loop|class-analytics-ranking|signed-in-subjects/;
+
 /**
  * Which dev servers to start. A CI leg runs one project, so it needs one server
  * (`PW_SERVERS=default` or `supabase`); unset starts both, which is what a local
@@ -129,31 +132,31 @@ export default defineConfig({
             ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
             : {},
         },
-        testIgnore: /contribution-loop|class-analytics-ranking/,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       {
         name: 'firefox',
         use: { ...devices['Desktop Firefox'] },
-        testIgnore: /contribution-loop|class-analytics-ranking/,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       {
         name: 'webkit',
         use: { ...devices['Desktop Safari'] },
-        testIgnore: /contribution-loop|class-analytics-ranking/,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       /* Test against mobile viewports. */
       {
         name: 'Mobile Chrome',
         use: { ...devices['Pixel 5'] },
-        testIgnore: /contribution-loop|class-analytics-ranking/,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
       {
         name: 'Mobile Safari',
         use: { ...devices['iPhone 12'] },
-        testIgnore: /contribution-loop|class-analytics-ranking/,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       /* Supabase-mode app (second dev server below) with every Supabase/AI call
@@ -172,7 +175,7 @@ export default defineConfig({
             ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
             : {},
         },
-        testMatch: /contribution-loop|class-analytics-ranking|signed-in-subjects/,
+        testMatch: SUPABASE_STUB_SPECS,
       },
     ] as const
   ).filter((project) => !process.env.PW_FAST || FAST_PROJECTS.has(project.name)),
