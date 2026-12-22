@@ -326,7 +326,23 @@ const withheldSampleAnswers = async (client: SupabaseClient): Promise<SampleAnsw
 
 export const isCurriculumRemote = (): boolean => isSupabaseConfigured;
 
-export const fetchRemoteSampleAnswers = async (promptId: string): Promise<SampleAnswer[]> => {
+/**
+ * Marking waits on a question's examples, so a stalled request has to end in the
+ * retry state. Without a deadline, a hung connection leaves the question loading.
+ */
+const SAMPLE_ANSWER_LOAD_LIMIT_MS = 15_000;
+
+const withinLoadLimit = <T>(work: Promise<T>, message: string): Promise<T> => {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  return Promise.race([
+    work,
+    new Promise<never>((_, reject) => {
+      timer = setTimeout(() => reject(new Error(message)), SAMPLE_ANSWER_LOAD_LIMIT_MS);
+    }),
+  ]).finally(() => clearTimeout(timer));
+};
+
+const loadRemoteSampleAnswers = async (promptId: string): Promise<SampleAnswer[]> => {
   const client = await getSupabase();
   if (!client) throw new Error('Supabase is unavailable.');
   const { data: auth } = await client.auth.getUser();
@@ -375,6 +391,12 @@ export const fetchRemoteSampleAnswers = async (promptId: string): Promise<Sample
   const [answers, locked] = await Promise.all([visible, withheld()]);
   return mapSampleAnswers([...answers, ...locked.map(mapWithheldAnswer)]);
 };
+
+export const fetchRemoteSampleAnswers = (promptId: string): Promise<SampleAnswer[]> =>
+  withinLoadLimit(
+    loadRemoteSampleAnswers(promptId),
+    'Sample answers could not be loaded. Try again.'
+  );
 
 /**
  * Loads the full visible curriculum from Supabase and assembles it into
