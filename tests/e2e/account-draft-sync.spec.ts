@@ -335,11 +335,16 @@ const openDevice = async (browser: import('@playwright/test').Browser, device: D
   return { context, page };
 };
 
-const signIn = async (page: Page, persona: Persona) => {
-  await page.goto('/');
+const submitCredentials = async (page: Page, persona: Persona) => {
   await page.fill('#username', persona.email);
   await page.fill('#password', 'stub-password');
   await page.getByRole('button', { name: /sign in/i }).click();
+};
+
+/** Opens the app in a fresh load, then signs in. */
+const signIn = async (page: Page, persona: Persona) => {
+  await page.goto('/');
+  await submitCredentials(page, persona);
 };
 
 const answerBox = (page: Page) => page.getByRole('textbox', { name: 'Your response', exact: true });
@@ -440,9 +445,11 @@ test.describe('Account draft sync (stubbed Supabase)', () => {
     await page.getByRole('button', { name: 'Log Out', exact: true }).click();
     await expect(page.locator('#username')).toBeVisible({ timeout: 30_000 });
 
-    // The next student, on the same browser and with no reload between.
+    // The next student, on the same page: no reload between the two sign-ins. A reload right
+    // after sign-out races the app's own write-back of the cached user, which is not what this
+    // test is about.
     device.persona = OTHER;
-    await signIn(page, OTHER);
+    await submitCredentials(page, OTHER);
     await expect(answerBox(page)).toBeVisible({ timeout: 30_000 });
     await expect(answerBox(page)).toHaveValue('');
     await expect(conflictPanel(page)).toHaveCount(0);
