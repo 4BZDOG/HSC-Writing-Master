@@ -412,6 +412,10 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const [staffRegistration, setStaffRegistration] = useState<StaffRegistrationKind | null>(() =>
     user.accountId ? readStaffRegistration() : null
   );
+  const openStaffRegistration = (kind: StaffRegistrationKind) => {
+    setStaffRegistrationPath(kind);
+    setStaffRegistration(kind);
+  };
   const closeStaffRegistration = () => {
     setStaffRegistration(null);
     setStaffRegistrationPath(null);
@@ -1707,7 +1711,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           onUpdateUser={onUpdateUser}
           onLogout={handleLogout}
           onOpenStaffRegistration={
-            user.accountId && user.role !== 'parent' ? setStaffRegistration : undefined
+            user.accountId && user.role !== 'parent' ? openStaffRegistration : undefined
           }
           onCourseIncluded={
             modalProps.resumeEvaluationAfterUnlock ? proceedAfterCourseIncluded : undefined
