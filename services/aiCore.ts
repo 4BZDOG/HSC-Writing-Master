@@ -49,6 +49,12 @@ const API_TIMEOUT = 90000;
 const MAX_RETRIES = 3;
 const MAX_TIMEOUT_RETRIES = 1;
 const BASE_DELAY = 1000;
+// The same marking submit, retried while its first request is still running on the
+// server, is answered 409 `marking_in_progress` (api/gemini.ts, schema §36). Waiting
+// costs nothing; a new request would be charged again, so keep asking the same way.
+// 90s of polling outlasts the server's own limit (60s), so the outcome is always seen.
+const MARKING_IN_PROGRESS_POLL_MS = 3000;
+const MARKING_IN_PROGRESS_MAX_POLLS = 30;
 
 // --- Evaluation progress events ---
 // Lightweight pub/sub so the progress bar can show what's actually happening
@@ -571,6 +577,7 @@ const callGeminiWithRetry = async <T>(
 
   let attempt = 0;
   let timeoutRetries = 0;
+  let inProgressPolls = 0;
   const callStart = Date.now();
   while (true) {
     try {
@@ -626,6 +633,25 @@ const callGeminiWithRetry = async <T>(
         error instanceof CourseLockedError
       ) {
         throw error;
+      }
+
+      // Our own first attempt at this submit is still being marked. Wait for its outcome
+      // rather than sending a new request, which the server would charge again. Not a
+      // fault, so it stays out of the circuit breaker.
+      if (error?.code === 'marking_in_progress') {
+        inProgressPolls++;
+        if (inProgressPolls > MARKING_IN_PROGRESS_MAX_POLLS) {
+          throw new Error(
+            'Your answer is still being marked on the server. Wait a moment and check your feedback before you submit it again.'
+          );
+        }
+        emitEvalProgress({
+          phase: 'waiting',
+          message: 'Still marking your answer from the first attempt…',
+          elapsedMs: Date.now() - callStart,
+        });
+        await new Promise((resolve) => setTimeout(resolve, MARKING_IN_PROGRESS_POLL_MS));
+        continue;
       }
 
       apiGuard.recordError(error);

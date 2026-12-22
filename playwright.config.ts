@@ -27,8 +27,9 @@ if (
  */
 const FAST_PROJECTS = new Set(['chromium', 'Mobile Safari', 'supabase-chromium']);
 
-/** Specs that need the Supabase stub server, so only the supabase-chromium project runs them. */
-const SUPABASE_ONLY_SPECS = /contribution-loop|class-analytics-ranking|account-draft-sync/;
+/** Specs that need the stubbed Supabase server (port 3100); only the supabase-chromium project runs them. */
+const SUPABASE_STUB_SPECS =
+  /contribution-loop|class-analytics-ranking|signed-in-subjects|account-draft-sync/;
 
 /**
  * Which dev servers to start. A CI leg runs one project, so it needs one server
@@ -132,31 +133,31 @@ export default defineConfig({
             ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
             : {},
         },
-        testIgnore: SUPABASE_ONLY_SPECS,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       {
         name: 'firefox',
         use: { ...devices['Desktop Firefox'] },
-        testIgnore: SUPABASE_ONLY_SPECS,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       {
         name: 'webkit',
         use: { ...devices['Desktop Safari'] },
-        testIgnore: SUPABASE_ONLY_SPECS,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       /* Test against mobile viewports. */
       {
         name: 'Mobile Chrome',
         use: { ...devices['Pixel 5'] },
-        testIgnore: SUPABASE_ONLY_SPECS,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
       {
         name: 'Mobile Safari',
         use: { ...devices['iPhone 12'] },
-        testIgnore: SUPABASE_ONLY_SPECS,
+        testIgnore: SUPABASE_STUB_SPECS,
       },
 
       /* Supabase-mode app (second dev server below) with every Supabase/AI call
@@ -175,7 +176,7 @@ export default defineConfig({
             ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
             : {},
         },
-        testMatch: SUPABASE_ONLY_SPECS,
+        testMatch: SUPABASE_STUB_SPECS,
       },
     ] as const
   ).filter((project) => !process.env.PW_FAST || FAST_PROJECTS.has(project.name)),
