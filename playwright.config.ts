@@ -22,21 +22,35 @@ if (
  */
 /**
  * The projects a local `PW_FAST=1` run keeps. CI no longer reads this: it runs
- * one job per project from `scripts/e2eMatrix.mjs`, which names the same three
+ * one job per project from `scripts/e2eMatrix.mjs`, which names the same set
  * for a pull request (`tests/unit/e2eMatrix.test.ts` pins that they agree).
  */
-const FAST_PROJECTS = new Set(['chromium', 'Mobile Safari', 'supabase-chromium']);
+const FAST_PROJECTS = new Set([
+  'chromium',
+  'Mobile Safari',
+  'supabase-chromium',
+  'test-site-chromium',
+]);
 
 /** Specs that need the stubbed Supabase server (port 3100); only the supabase-chromium project runs them. */
 const SUPABASE_STUB_SPECS =
   /contribution-loop|class-analytics-ranking|signed-in-subjects|account-draft-sync/;
 
 /**
+ * Specs that need the test-site build (port 3200): no Supabase, with the course
+ * unlock test site switched on. Only the test-site-chromium project runs them.
+ */
+const TEST_SITE_SPECS = /student-subject-onboarding/;
+
+/** Specs that need a dev server other than the default one. Every other project skips them. */
+const SPECIAL_SERVER_SPECS = [SUPABASE_STUB_SPECS, TEST_SITE_SPECS];
+
+/**
  * Which dev servers to start. A CI leg runs one project, so it needs one server
  * (`PW_SERVERS=default` or `supabase`); unset starts both, which is what a local
  * run of the whole suite wants.
  */
-const wantsServer = (kind: 'default' | 'supabase'): boolean => {
+const wantsServer = (kind: 'default' | 'supabase' | 'test-site'): boolean => {
   const wanted = process.env.PW_SERVERS;
   return !wanted || wanted.split(',').includes(kind);
 };
@@ -63,6 +77,19 @@ if (wantsServer('supabase')) {
     env: {
       VITE_SUPABASE_URL: 'https://stub.supabase.test',
       VITE_SUPABASE_ANON_KEY: 'stub-anon-key',
+    },
+  });
+}
+// The course unlock test site (the Pages build's mode) with no Supabase. The
+// flags have to reach the server, not the test runner, so they go here.
+if (wantsServer('test-site')) {
+  webServers.push({
+    command: 'npm run dev -- --port 3200',
+    url: 'http://localhost:3200',
+    reuseExistingServer: !process.env.CI,
+    env: {
+      VITE_COURSE_UNLOCKS_ENABLED: 'true',
+      VITE_COURSE_UNLOCKS_DEMO: 'true',
     },
   });
 }
@@ -133,31 +160,31 @@ export default defineConfig({
             ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
             : {},
         },
-        testIgnore: SUPABASE_STUB_SPECS,
+        testIgnore: SPECIAL_SERVER_SPECS,
       },
 
       {
         name: 'firefox',
         use: { ...devices['Desktop Firefox'] },
-        testIgnore: SUPABASE_STUB_SPECS,
+        testIgnore: SPECIAL_SERVER_SPECS,
       },
 
       {
         name: 'webkit',
         use: { ...devices['Desktop Safari'] },
-        testIgnore: SUPABASE_STUB_SPECS,
+        testIgnore: SPECIAL_SERVER_SPECS,
       },
 
       /* Test against mobile viewports. */
       {
         name: 'Mobile Chrome',
         use: { ...devices['Pixel 5'] },
-        testIgnore: SUPABASE_STUB_SPECS,
+        testIgnore: SPECIAL_SERVER_SPECS,
       },
       {
         name: 'Mobile Safari',
         use: { ...devices['iPhone 12'] },
-        testIgnore: SUPABASE_STUB_SPECS,
+        testIgnore: SPECIAL_SERVER_SPECS,
       },
 
       /* Supabase-mode app (second dev server below) with every Supabase/AI call
@@ -177,6 +204,21 @@ export default defineConfig({
             : {},
         },
         testMatch: SUPABASE_STUB_SPECS,
+      },
+
+      /* The course unlock test site (port 3200, see webServers above): the
+       demo onboarding flow with unlocks on and no Supabase. Its own server keeps
+       the flags away from every other demo test. */
+      {
+        name: 'test-site-chromium',
+        use: {
+          ...devices['Desktop Chrome'],
+          baseURL: 'http://localhost:3200',
+          launchOptions: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH
+            ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
+            : {},
+        },
+        testMatch: TEST_SITE_SPECS,
       },
     ] as const
   ).filter((project) => !process.env.PW_FAST || FAST_PROJECTS.has(project.name)),

@@ -1,13 +1,12 @@
 import { test, expect } from '@playwright/test';
 import { clearOnboarding, signIn } from './support/workspace';
 
+// Runs only in the test-site-chromium project (port 3200), whose server has the
+// course unlock test site switched on. playwright.config.ts keeps it out of the
+// other projects, so it needs no skip of its own.
 test('a demo student chooses subjects and unlocks another one on a later sign-in', async ({
   page,
 }) => {
-  test.skip(
-    process.env.VITE_COURSE_UNLOCKS_DEMO !== 'true',
-    'Uses the opt-in Pages test checkout.'
-  );
   test.setTimeout(120_000);
   page.on('pageerror', (error) => console.error(error.stack));
   page.on('console', (message) => {
