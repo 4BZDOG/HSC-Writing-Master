@@ -172,7 +172,7 @@ export default defineConfig({
             ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
             : {},
         },
-        testMatch: /contribution-loop|class-analytics-ranking/,
+        testMatch: /contribution-loop|class-analytics-ranking|signed-in-subjects/,
       },
     ] as const
   ).filter((project) => !process.env.PW_FAST || FAST_PROJECTS.has(project.name)),
