@@ -86,7 +86,9 @@ const KeywordEditor: React.FC<KeywordEditorProps> = ({
   const [keywords, setKeywords] = useState<string[]>(prompt.keywords || []);
   const [newKeyword, setNewKeyword] = useState('');
   const canCurate = canCurateContent(userRole);
-  const canGenerate = canUseAiGeneration(userRole);
+  // Official past-paper questions keep the terms they were published with, so
+  // the AI suggest and regenerate actions are not offered for them.
+  const canGenerate = canUseAiGeneration(userRole) && !prompt.isPastHSC;
   // Keyword suggestion is an AI Content Studio action, so it carries the same
   // plan lock as the rest of the authoring surface. Role decides whether the
   // buttons exist; plan decides whether they fire.
