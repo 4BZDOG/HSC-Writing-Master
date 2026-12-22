@@ -198,6 +198,11 @@ Actions → **Supabase setup** → **Run workflow**. Each run is safe to repeat.
 3. **Admin, library and sign-up limit.** Run again with **admin_email** set to that email,
    **seed_curriculum** ticked and **signup_domains** `education.nsw.gov.au`. Sign out and in
    again to pick up the admin role.
+   The domains and the daily cap do nothing until the hook is on. In Supabase, go to
+   **Authentication → Hooks → Add hook → Before User Created**, choose **Postgres function**
+   and select `public.hook_before_user_created`. Until then a sign-up on any email domain still
+   succeeds, and the run summary's "present" line does not mean the hook is on.
+   Keep **email confirmation** on too. Teacher and school requests need a confirmed address.
 4. **Turn the sign-up hook on.** Supabase → **Authentication → Hooks → Add hook → Before
    User Created** → Postgres function → `public.hook_before_user_created`. Until this is on,
    the database stores the domain limit but does not apply it.
