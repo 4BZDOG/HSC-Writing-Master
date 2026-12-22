@@ -239,6 +239,19 @@ describe('useDraftSync', () => {
     expect(textOf(courses)).toBe('Written offline');
   });
 
+  it('reports an error and changes nothing while online when the account cannot be read', async () => {
+    // What a device sees before schema §37 is applied: the tables do not exist yet.
+    mocks.fetchResponseDrafts.mockRejectedValue(new Error('Could not read your drafts: not found'));
+    const courses = libraryWith('Written before the schema');
+    const { hook } = mount(courses);
+
+    await waitFor(() => expect(hook.result.current.status).toBe('error'));
+    expect(mocks.saveResponseDraft).not.toHaveBeenCalled();
+    expect(hook.result.current.conflicts.size).toBe(0);
+    expect(hook.result.current.copies.size).toBe(0);
+    expect(textOf(courses)).toBe('Written before the schema');
+  });
+
   it('does nothing for an account that is not synced', async () => {
     const { hook } = mount(libraryWith('Local only'), false);
 
