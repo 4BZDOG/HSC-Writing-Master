@@ -28,7 +28,8 @@ if (
 const FAST_PROJECTS = new Set(['chromium', 'Mobile Safari', 'supabase-chromium']);
 
 /** Specs that need the stubbed Supabase server (port 3100); only the supabase-chromium project runs them. */
-const SUPABASE_STUB_SPECS = /contribution-loop|class-analytics-ranking|signed-in-subjects/;
+const SUPABASE_STUB_SPECS =
+  /contribution-loop|class-analytics-ranking|signed-in-subjects|account-draft-sync/;
 
 /**
  * Which dev servers to start. A CI leg runs one project, so it needs one server

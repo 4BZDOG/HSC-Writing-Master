@@ -6172,3 +6172,195 @@ grant execute on function public.claim_marking_submission(uuid, uuid, integer) t
 grant execute on function public.note_marking_spend(uuid, uuid, boolean, integer) to service_role;
 grant execute on function public.complete_marking_submission(uuid, uuid, jsonb) to service_role;
 grant execute on function public.release_marking_submission(uuid, uuid) to service_role;
+
+-- §37 · Unsubmitted drafts on the account (#619)
+--
+-- A signed-in student's unsubmitted response is kept in the browser that wrote
+-- it (IndexedDB). It is also copied here, so a second device can pick it up.
+-- There is one current draft per student and question. Every save names the
+-- revision it was based on: when the account has moved on since, nothing is
+-- overwritten and the caller gets the account's copy back, so the two versions
+-- can both be kept.
+--
+-- A version that is set aside is kept as a copy, never dropped, so a conflict
+-- cannot lose writing. Copies are capped per question. Both tables are
+-- owner-only. Writes go through the functions below, which run as the caller
+-- (security invoker) under the owner policies.
+-- =============================================================================
+create table if not exists public.response_drafts (
+  user_id         uuid not null references public.profiles (id) on delete cascade,
+  prompt_id       uuid not null references public.prompts (id) on delete cascade,
+  prompt_app_id   text not null,
+  draft           text not null default '' check (length(draft) <= 200000),
+  elapsed_seconds int  not null default 0 check (elapsed_seconds >= 0),
+  rev             int  not null default 1 check (rev >= 1),
+  updated_at      timestamptz not null default now(),
+  primary key (user_id, prompt_id)
+);
+
+create table if not exists public.response_draft_copies (
+  id              uuid primary key default gen_random_uuid(),
+  user_id         uuid not null references public.profiles (id) on delete cascade,
+  prompt_id       uuid not null references public.prompts (id) on delete cascade,
+  prompt_app_id   text not null,
+  draft           text not null check (length(draft) <= 200000),
+  elapsed_seconds int  not null default 0 check (elapsed_seconds >= 0),
+  kept_at         timestamptz not null default now()
+);
+
+create index if not exists idx_response_draft_copies_owner
+  on public.response_draft_copies (user_id, prompt_id, kept_at);
+
+alter table public.response_drafts enable row level security;
+alter table public.response_draft_copies enable row level security;
+
+drop policy if exists "Students read their own drafts" on public.response_drafts;
+create policy "Students read their own drafts"
+  on public.response_drafts for select to authenticated
+  using (user_id = (select auth.uid()));
+
+drop policy if exists "Students write their own drafts" on public.response_drafts;
+create policy "Students write their own drafts"
+  on public.response_drafts for all to authenticated
+  using (user_id = (select auth.uid()))
+  with check (user_id = (select auth.uid()));
+
+drop policy if exists "Students read their own draft copies" on public.response_draft_copies;
+create policy "Students read their own draft copies"
+  on public.response_draft_copies for select to authenticated
+  using (user_id = (select auth.uid()));
+
+drop policy if exists "Students keep their own draft copies" on public.response_draft_copies;
+create policy "Students keep their own draft copies"
+  on public.response_draft_copies for insert to authenticated
+  with check (user_id = (select auth.uid()));
+
+drop policy if exists "Students remove their own draft copies" on public.response_draft_copies;
+create policy "Students remove their own draft copies"
+  on public.response_draft_copies for delete to authenticated
+  using (user_id = (select auth.uid()));
+
+revoke all on table public.response_drafts, public.response_draft_copies
+  from public, anon, authenticated;
+grant select, insert, update, delete on table public.response_drafts to authenticated;
+grant select, insert, delete on table public.response_draft_copies to authenticated;
+
+-- The question a draft belongs to. The app's own id (legacy id or row uuid),
+-- seeded content first, the same order the marking save uses.
+create or replace function public.response_draft_prompt(p_prompt text)
+returns uuid language sql stable security invoker set search_path = public as $$
+  select p.id from public.prompts p
+  where p.legacy_id = p_prompt or p.id::text = p_prompt
+  order by (p.created_by is not null), p.id
+  limit 1;
+$$;
+
+-- Keeps a set-aside version as a copy. Empty text keeps nothing.
+create or replace function public.response_draft_keep_copy(
+  p_prompt uuid, p_app text, p_text text, p_elapsed int
+) returns uuid language plpgsql security invoker set search_path = public as $$
+declare
+  v_id uuid;
+begin
+  if p_text is null or length(p_text) = 0 then return null; end if;
+  if (select count(*) from public.response_draft_copies
+        where user_id = auth.uid() and prompt_id = p_prompt) >= 20 then
+    raise exception 'This response already has 20 kept copies. Delete one before keeping another.'
+      using errcode = '22023';
+  end if;
+  insert into public.response_draft_copies (user_id, prompt_id, prompt_app_id, draft, elapsed_seconds)
+    values (auth.uid(), p_prompt, p_app, p_text, greatest(0, least(coalesce(p_elapsed, 0), 10000000)))
+    returning id into v_id;
+  return v_id;
+end; $$;
+
+-- One save of the current draft. Returns {status: 'saved', rev, elapsedSeconds}
+-- or {status: 'conflict', rev, draft, elapsedSeconds, updatedAt}. A conflict
+-- writes nothing. With p_keep_copy, the account's version is kept as a copy and
+-- replaced by p_text, whatever revision it is at now.
+create or replace function public.save_response_draft(
+  p_prompt text, p_text text, p_elapsed int, p_base_rev int, p_keep_copy boolean default false
+) returns jsonb language plpgsql security invoker set search_path = public as $$
+declare
+  v_uid uuid := auth.uid();
+  v_prompt uuid;
+  v_row public.response_drafts%rowtype;
+  v_elapsed int := greatest(0, least(coalesce(p_elapsed, 0), 10000000));
+  v_rev int;
+  v_saved int;
+begin
+  if v_uid is null then raise exception 'Sign in to save your draft.' using errcode = '42501'; end if;
+  if p_text is null or length(p_text) > 200000 then
+    raise exception 'This draft is too long to save.' using errcode = '22023';
+  end if;
+  if p_base_rev is null or p_base_rev < 0 then
+    raise exception 'Incomplete draft save.' using errcode = '22023';
+  end if;
+  v_prompt := public.response_draft_prompt(p_prompt);
+  if v_prompt is null then
+    raise exception 'That question is not in the library.' using errcode = '22023';
+  end if;
+
+  select * into v_row from public.response_drafts
+    where user_id = v_uid and prompt_id = v_prompt for update;
+
+  if not found then
+    insert into public.response_drafts (user_id, prompt_id, prompt_app_id, draft, elapsed_seconds, rev)
+      values (v_uid, v_prompt, p_prompt, p_text, v_elapsed, 1);
+    return jsonb_build_object('status', 'saved', 'rev', 1, 'elapsedSeconds', v_elapsed);
+  end if;
+
+  if v_row.rev <> p_base_rev and not p_keep_copy then
+    return jsonb_build_object('status', 'conflict', 'rev', v_row.rev, 'draft', v_row.draft,
+      'elapsedSeconds', v_row.elapsed_seconds, 'updatedAt', v_row.updated_at);
+  end if;
+
+  -- Nothing to change: same text, and no more time than the account holds.
+  if v_row.draft = p_text and v_elapsed <= v_row.elapsed_seconds then
+    return jsonb_build_object('status', 'saved', 'rev', v_row.rev,
+      'elapsedSeconds', v_row.elapsed_seconds);
+  end if;
+
+  if p_keep_copy and v_row.draft <> p_text then
+    perform public.response_draft_keep_copy(v_prompt, v_row.prompt_app_id,
+      v_row.draft, v_row.elapsed_seconds);
+  end if;
+
+  update public.response_drafts set
+      draft = p_text,
+      prompt_app_id = p_prompt,
+      elapsed_seconds = greatest(elapsed_seconds, v_elapsed),
+      rev = v_row.rev + 1,
+      updated_at = now()
+    where user_id = v_uid and prompt_id = v_prompt
+    returning rev, elapsed_seconds into v_rev, v_saved;
+
+  return jsonb_build_object('status', 'saved', 'rev', v_rev, 'elapsedSeconds', v_saved);
+end; $$;
+
+-- Sets a version aside as a copy, without touching the current draft.
+create or replace function public.keep_response_draft_copy(
+  p_prompt text, p_text text, p_elapsed int
+) returns uuid language plpgsql security invoker set search_path = public as $$
+declare
+  v_prompt uuid;
+begin
+  if auth.uid() is null then raise exception 'Sign in to keep a copy.' using errcode = '42501'; end if;
+  if p_text is null or length(p_text) > 200000 then
+    raise exception 'This draft is too long to keep.' using errcode = '22023';
+  end if;
+  v_prompt := public.response_draft_prompt(p_prompt);
+  if v_prompt is null then
+    raise exception 'That question is not in the library.' using errcode = '22023';
+  end if;
+  return public.response_draft_keep_copy(v_prompt, p_prompt, p_text, p_elapsed);
+end; $$;
+
+revoke all on function public.response_draft_prompt(text) from public, anon;
+revoke all on function public.response_draft_keep_copy(uuid, text, text, int) from public, anon;
+revoke all on function public.save_response_draft(text, text, int, int, boolean) from public, anon;
+revoke all on function public.keep_response_draft_copy(text, text, int) from public, anon;
+grant execute on function public.response_draft_prompt(text) to authenticated;
+grant execute on function public.response_draft_keep_copy(uuid, text, text, int) to authenticated;
+grant execute on function public.save_response_draft(text, text, int, int, boolean) to authenticated;
+grant execute on function public.keep_response_draft_copy(text, text, int) to authenticated;

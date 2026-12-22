@@ -74,6 +74,20 @@ Known limits:
 - Two tabs typing in the same question is last save wins too: a draft this tab has typed in since its last read or write is kept as it is.
 - Storage that refuses writes makes the stash a no-op, and the footer says "Not saved".
 
+### Account drafts (#619)
+
+A signed-in student's unsubmitted response is also copied to the account, so a second device can pick it up. The browser copy is still the one the editor reads and writes. The account is synced from it. Schema §37 holds `response_drafts` (one current draft per student and question, with a revision) and `response_draft_copies` (versions set aside).
+
+- `utils/draftSync.ts` decides each question from three things: this library's text, this device's **base** (the account revision it last saw, and the text at that revision), and the account's current text. The base is kept in IndexedDB under `draft_sync_base:<account id>`, so each account has its own and a shared computer never reads another student's base.
+- `hooks/useDraftSync.ts` runs a cycle 3 seconds after a library change, on focus or visibility, on `online`, and every 60 seconds. Cycles never overlap.
+- A save names the base revision (`save_response_draft`). A device that is behind gets the account's copy back, and nothing is overwritten.
+- When both devices typed in the response and the texts differ, `DraftSyncPanel` offers two choices above the writing surface. The version not chosen is kept as a copy, so both survive. Copies can be used (the current words are kept first) or deleted.
+- Time never goes backwards on any path, as in the local merge.
+- Guests and local-only libraries never sync. A draft for a question the shared library does not hold is refused by the account, and the device does not retry it until reload.
+- The personal export includes both tables. Deleting the account cascades from `profiles`.
+
+Verified by unit tests (`tests/unit/draftSync.test.ts`, `useDraftSync.test.tsx`, `DraftSyncPanel.test.tsx`) and the RLS suite (`supabase/tests/response_draft_tests.sql`). Not yet run against a live Supabase project: the two-device run, offline recovery on a real connection, and sign-out on a shared computer.
+
 ## 6. Export Schema
 
 Portability is maintained via a standard JSON array of `Course` objects. The importer handles duplicate IDs via a interactive resolution UI.

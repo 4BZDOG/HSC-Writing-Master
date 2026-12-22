@@ -94,6 +94,7 @@ interface WorkspaceRightPanelProps {
   blockPaste?: boolean;
   /** Whether everything typed has reached storage. */
   draftSaved?: boolean;
+  draftSyncNotice?: React.ReactNode;
   /** The storage layer has failed; the footer must not say "Saved". */
   draftSaveFailed?: boolean;
   /** Time already spent on this question's draft, and where to report it. */
@@ -144,6 +145,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   referenceSlot,
   blockPaste,
   draftSaved,
+  draftSyncNotice,
   draftSaveFailed,
   draftElapsedSeconds,
   onElapsedChange,
@@ -684,6 +686,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             blockPaste={blockPaste}
             questionText={currentPrompt.question}
             draftSaved={draftSaved}
+            draftSyncNotice={draftSyncNotice}
             draftSaveFailed={draftSaveFailed}
           />
         </div>

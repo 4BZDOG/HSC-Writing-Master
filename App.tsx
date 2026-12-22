@@ -27,6 +27,8 @@ import { useNavigation } from './hooks/useNavigation';
 import { useNavigatorFocusHandoff } from './hooks/useNavigatorFocusHandoff';
 import { resolveSyllabusYear, yearOfTopic, yearShortLabel } from './utils/syllabusYear';
 import { useSyllabusData } from './hooks/useSyllabusData';
+import { useDraftSync } from './hooks/useDraftSync';
+import DraftSyncPanel from './components/DraftSyncPanel';
 import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
 import { clearAttemptCache } from './services/responseService';
 import { useGemini } from './hooks/useGemini';
@@ -197,11 +199,23 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     stashPendingDraft,
     foreignDrafts,
     savedDrafts,
+    announceDraftChanges,
   } = useSyllabusData({
     showToast,
     accountId: user.accountId,
     isGuest: user.role === 'guest',
     deferSamples: !canCurateContent(user.role),
+  });
+
+  // Unsubmitted responses on the account, so a second device can pick one up (#619). Only a
+  // signed-in account on the shared library syncs; guests and local libraries never do.
+  const draftSync = useDraftSync({
+    enabled: !!user.accountId && user.role !== 'guest' && isCurriculumRemote(),
+    scope: user.accountId,
+    ready: isReady,
+    courses,
+    updateCourses,
+    announceDraftChanges,
   });
 
   // Every user-facing surface — the navigator (PromptSelector, Workspace) AND
@@ -1618,6 +1632,22 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             showToast={showToast}
             draftSaved={(savedDrafts.get(currentPrompt.id)?.userDraft ?? '') === userAnswer}
             draftSaveFailed={storageStatus === 'Error'}
+            draftSyncNotice={
+              currentPrompt && draftSync.status !== 'off' ? (
+                <DraftSyncPanel
+                  status={draftSync.status}
+                  conflict={draftSync.conflicts.get(currentPrompt.id)}
+                  localWords={userAnswer.trim().split(/\s+/).filter(Boolean).length}
+                  copies={draftSync.copies.get(currentPrompt.id) ?? []}
+                  error={draftSync.actionError}
+                  onKeepThisVersion={() => void draftSync.keepThisVersion(currentPrompt.id)}
+                  onUseOtherVersion={() => void draftSync.useOtherVersion(currentPrompt.id)}
+                  onUseCopy={(copyId) => void draftSync.useCopy(copyId)}
+                  onDeleteCopy={(copyId) => void draftSync.deleteCopy(copyId)}
+                  onDismissError={draftSync.clearActionError}
+                />
+              ) : undefined
+            }
           />
         ) : (
           <div className="min-h-[50vh] flex flex-col items-center justify-center animate-fade-in">
