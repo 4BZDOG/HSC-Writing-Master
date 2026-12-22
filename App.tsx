@@ -539,10 +539,25 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   });
 
   useEffect(() => {
-    if (isReady && !isDiscoveryInProgress && courses.length === 0 && discoveredDocs.length > 0) {
+    if (
+      !staffRegistration &&
+      !isTeacherHubOpen &&
+      isReady &&
+      !isDiscoveryInProgress &&
+      courses.length === 0 &&
+      discoveredDocs.length > 0
+    ) {
       openModal('manifestImport');
     }
-  }, [isReady, isDiscoveryInProgress, courses.length, discoveredDocs.length, openModal]);
+  }, [
+    staffRegistration,
+    isTeacherHubOpen,
+    isReady,
+    isDiscoveryInProgress,
+    courses.length,
+    discoveredDocs.length,
+    openModal,
+  ]);
 
   // First run: open the quick-start guide once — for a genuinely new account,
   // or after the guide is re-versioned. It is marked as seen on OPEN rather
