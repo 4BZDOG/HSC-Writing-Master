@@ -12,7 +12,7 @@ import {
   STORAGE_KEYS,
 } from '../utils/storageUtils';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { isSupabaseConfigured } from './supabaseConfig';
+import { isSupabaseConfigured, SUPABASE_ANON_KEY, SUPABASE_URL } from './supabaseConfig';
 import { getSupabase } from './supabaseClient';
 import { notifyAiNotice } from './quotaNotifier';
 import type { Provider } from '@supabase/auth-js';
@@ -691,6 +691,54 @@ const supabaseRefreshSession = async (cachedUser: User): Promise<User | null> =>
   return user;
 };
 
+/**
+ * Removes every Supabase session stored on this device, synchronously, and returns the access
+ * token it held. supabase-js keeps the session under `sb-<project>-auth-token`, and the next page
+ * load signs in as whatever is stored there.
+ */
+const takeStoredSupabaseSession = (): string | undefined => {
+  if (typeof window === 'undefined') return undefined;
+  const storage = window.localStorage;
+  const keys: string[] = [];
+  for (let i = 0; i < storage.length; i += 1) {
+    const key = storage.key(i);
+    if (key && /^sb-.*-auth-token/.test(key)) keys.push(key);
+  }
+  let accessToken: string | undefined;
+  for (const key of keys) {
+    if (key.endsWith('-auth-token')) {
+      try {
+        const session = JSON.parse(storage.getItem(key) ?? 'null') as {
+          access_token?: unknown;
+        } | null;
+        if (typeof session?.access_token === 'string') accessToken = session.access_token;
+      } catch {
+        // Unreadable: nothing to revoke, but the key is still removed below.
+      }
+    }
+    storage.removeItem(key);
+  }
+  return accessToken;
+};
+
+/**
+ * Asks the server to end the session, so the token stops working everywhere, not only on this
+ * device. Keepalive lets the request finish after the page moves on. Best effort: offline, the
+ * device has already forgotten the session.
+ */
+const revokeSupabaseSession = (accessToken: string): void => {
+  if (!SUPABASE_URL || !SUPABASE_ANON_KEY) return;
+  void fetch(`${SUPABASE_URL}/auth/v1/logout`, {
+    method: 'POST',
+    keepalive: true,
+    headers: {
+      apikey: SUPABASE_ANON_KEY,
+      Authorization: `Bearer ${accessToken}`,
+      'Content-Type': 'application/json',
+    },
+  }).catch(() => {});
+};
+
 export const authService = {
   login: async (username: string, password: string): Promise<User> => {
     // In Supabase mode the username field is treated as the account email.
@@ -1052,14 +1100,19 @@ export const authService = {
   },
 
   logout: (): void => {
-    if (isSupabaseConfigured) {
-      // Fire-and-forget; the local cache clear below is what gates the UI.
-      void getSupabase()
-        .then((client) => client?.auth.signOut())
-        .catch(() => {});
-    }
     if (typeof window !== 'undefined') {
       window.localStorage.removeItem(STORAGE_KEYS.AUTH_USER);
+    }
+    if (isSupabaseConfigured) {
+      // Synchronous, so a reload that follows at once cannot bring the session back. supabase-js
+      // clears its stored session only after the server accepts the sign-out, which an offline
+      // device never gets, so the session would otherwise stay on a shared computer.
+      const accessToken = takeStoredSupabaseSession();
+      if (accessToken) revokeSupabaseSession(accessToken);
+      // This page must not keep refreshing a session it no longer holds.
+      void getSupabase()
+        .then((client) => client?.auth.stopAutoRefresh())
+        .catch(() => {});
     }
   },
 
