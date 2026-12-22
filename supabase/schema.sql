@@ -6007,3 +6007,168 @@ grant execute on function public.request_staff_registration(text, text, text, te
   to authenticated;
 grant execute on function public.review_staff_registration(uuid, text, boolean, timestamptz, uuid, text)
   to authenticated;
+
+-- =============================================================================
+-- §36 · One charge per marking submission (recovering a lost answer)
+--
+-- A marking takes one free evaluation (§14) and one AI unit (§11) before the
+-- provider is called. Until now the server could not tell a retry from a new
+-- submit: a dropped connection that the browser retried, or a timeout retry,
+-- charged a second evaluation for one answer the student meant to submit once.
+--
+-- api/gemini.ts now reads an opaque id the browser stamps on each deliberate
+-- submit (`__submissionId`, reused for automatic retries of that submit) and
+-- claims it here BEFORE anything is charged. The row is a claim, not a log:
+--
+--   running    claimed. evaluation_spent and ai_units record what this submit
+--              has already been charged, so a claim that is taken over after its
+--              lease ran out (the earlier request died) is not charged again.
+--   succeeded  the provider's answer, kept only so a replay can hand it over
+--              again. Replays re-apply the caller's CURRENT plan redaction; they
+--              charge nothing and call no provider.
+--
+-- A refused or failed submit deletes its row (after the server has given back
+-- what it spent), so a later attempt with the same id starts clean.
+--
+-- Retention: a completed answer is kept for one hour, then removed by the next
+-- claim. Rows also go with the account (on delete cascade). The stored answer is
+-- the provider's raw response, which quotes the student's writing; the server
+-- never writes it to a log.
+--
+-- SERVER ONLY. Only service_role may call these functions, the same rule as
+-- refund_evaluation (§14). A caller who could complete or release a claim could
+-- read another submit's answer or erase a charge.
+-- =============================================================================
+
+create table if not exists public.marking_submissions (
+  user_id          uuid        not null references public.profiles (id) on delete cascade,
+  submission_id    uuid        not null,
+  status           text        not null default 'running'
+                               check (status in ('running', 'succeeded')),
+  lease_until      timestamptz,
+  evaluation_spent boolean     not null default false,
+  ai_units         integer     not null default 0 check (ai_units >= 0),
+  result           jsonb,
+  created_at       timestamptz not null default now(),
+  expires_at       timestamptz not null default (now() + interval '1 hour'),
+  primary key (user_id, submission_id),
+  check (status <> 'succeeded' or result is not null)
+);
+
+create index if not exists marking_submissions_expires_idx
+  on public.marking_submissions (expires_at);
+
+-- No policies: nobody reads or writes this table except the functions below.
+alter table public.marking_submissions enable row level security;
+revoke all on public.marking_submissions from public, anon, authenticated;
+
+-- Claim one submit. Returns one of:
+--   { state: 'claimed', evaluation_spent, ai_units }  go ahead; charge only what is not yet spent
+--   { state: 'replay', result }                       already answered: hand the answer over, charge nothing
+--   { state: 'in_progress' }                          another request holds a live claim: wait, charge nothing
+-- The insert is the race decider: of two concurrent claims, one inserts and the
+-- other sees the committed row.
+create or replace function public.claim_marking_submission(
+  p_user uuid, p_submission uuid, p_lease_seconds integer default 90)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare
+  v_row public.marking_submissions%rowtype;
+begin
+  if p_user is null or p_submission is null then
+    raise exception 'claim_marking_submission: p_user and p_submission are required';
+  end if;
+  if p_lease_seconds is null or p_lease_seconds < 1 then
+    raise exception 'claim_marking_submission: p_lease_seconds must be positive';
+  end if;
+
+  delete from public.marking_submissions where expires_at < now();
+
+  insert into public.marking_submissions (user_id, submission_id, status, lease_until)
+  values (p_user, p_submission, 'running', now() + make_interval(secs => p_lease_seconds))
+  on conflict (user_id, submission_id) do nothing;
+  if found then
+    return jsonb_build_object('state', 'claimed', 'evaluation_spent', false, 'ai_units', 0);
+  end if;
+
+  select * into v_row from public.marking_submissions
+   where user_id = p_user and submission_id = p_submission;
+  if not found then
+    -- Released between our insert and our read: the caller polls and claims again.
+    return jsonb_build_object('state', 'in_progress');
+  end if;
+
+  if v_row.status = 'succeeded' then
+    return jsonb_build_object('state', 'replay', 'result', v_row.result);
+  end if;
+
+  if v_row.lease_until > now() then
+    return jsonb_build_object('state', 'in_progress');
+  end if;
+
+  -- The lease ran out: the earlier request died before it answered. Take the claim
+  -- over, keeping what it already spent. The conditional update lets only one of
+  -- two racing takeovers win.
+  update public.marking_submissions
+     set lease_until = now() + make_interval(secs => p_lease_seconds)
+   where user_id = p_user and submission_id = p_submission
+     and status = 'running' and lease_until <= now()
+  returning * into v_row;
+  if not found then
+    return jsonb_build_object('state', 'in_progress');
+  end if;
+
+  return jsonb_build_object(
+    'state', 'claimed', 'evaluation_spent', v_row.evaluation_spent, 'ai_units', v_row.ai_units);
+end; $$;
+
+-- Record what a claimed submit has been charged, straight after the charge. A
+-- later takeover reads these back and does not charge them twice.
+create or replace function public.note_marking_spend(
+  p_user uuid, p_submission uuid, p_evaluation boolean default false, p_ai_units integer default 0)
+returns boolean language plpgsql security definer set search_path = public as $$
+begin
+  update public.marking_submissions
+     set evaluation_spent = evaluation_spent or coalesce(p_evaluation, false),
+         ai_units = greatest(ai_units, coalesce(p_ai_units, 0))
+   where user_id = p_user and submission_id = p_submission and status = 'running';
+  return found;
+end; $$;
+
+-- The provider answered: keep the answer for replays, for an hour.
+create or replace function public.complete_marking_submission(
+  p_user uuid, p_submission uuid, p_result jsonb)
+returns boolean language plpgsql security definer set search_path = public as $$
+begin
+  if p_result is null then
+    raise exception 'complete_marking_submission: p_result is required';
+  end if;
+  update public.marking_submissions
+     set status = 'succeeded', result = p_result, lease_until = null,
+         expires_at = now() + interval '1 hour'
+   where user_id = p_user and submission_id = p_submission and status = 'running';
+  return found;
+end; $$;
+
+-- No answer came of this submit (refused, or the provider failed and the charge
+-- was given back): remove the claim so a later attempt starts clean. Never removes
+-- a completed answer.
+create or replace function public.release_marking_submission(p_user uuid, p_submission uuid)
+returns boolean language plpgsql security definer set search_path = public as $$
+begin
+  delete from public.marking_submissions
+   where user_id = p_user and submission_id = p_submission and status = 'running';
+  return found;
+end; $$;
+
+revoke all on function public.claim_marking_submission(uuid, uuid, integer)
+  from public, anon, authenticated;
+revoke all on function public.note_marking_spend(uuid, uuid, boolean, integer)
+  from public, anon, authenticated;
+revoke all on function public.complete_marking_submission(uuid, uuid, jsonb)
+  from public, anon, authenticated;
+revoke all on function public.release_marking_submission(uuid, uuid)
+  from public, anon, authenticated;
+grant execute on function public.claim_marking_submission(uuid, uuid, integer) to service_role;
+grant execute on function public.note_marking_spend(uuid, uuid, boolean, integer) to service_role;
+grant execute on function public.complete_marking_submission(uuid, uuid, jsonb) to service_role;
+grant execute on function public.release_marking_submission(uuid, uuid) to service_role;

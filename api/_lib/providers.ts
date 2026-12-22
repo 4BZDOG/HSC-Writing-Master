@@ -37,11 +37,14 @@ export const runAiProxy = async (request: unknown, keys: ProviderKeys): Promise<
   // evaluations against the free-tier allowance); like `__keyOverride` it is
   // ours, not the provider's, so it is stripped here too. `__courseId` is the course a
   // marking run is for (api/gemini.ts gates it, see _lib/courseAccess.ts); stripped for
-  // the same reason.
+  // the same reason. `__submissionId` is the marking submit's id, which api/gemini.ts
+  // claims so a retry is not charged twice (see _lib/submissionClaims.ts).
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const { provider, __keyOverride, __feature, __courseId, ...rest } = request as any;
+  const { provider, __keyOverride, __feature, __courseId, __submissionId, ...rest } =
+    request as any;
   void __feature;
   void __courseId;
+  void __submissionId;
   const effective: ProviderKeys = {
     gemini: __keyOverride?.gemini || keys.gemini,
     anthropic: __keyOverride?.anthropic || keys.anthropic,
