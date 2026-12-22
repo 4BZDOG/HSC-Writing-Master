@@ -52,7 +52,8 @@ describe('LoginPage submit button during an OAuth redirect', () => {
     const submitButton = screen.getByRole('button', { name: /sign in/i }) as HTMLButtonElement;
     expect(submitButton.disabled).toBe(false);
 
-    await user.click(screen.getByRole('button', { name: /^google$/i }));
+    // PR #624 renamed the provider buttons to "Continue with Google".
+    await user.click(screen.getByRole('button', { name: /^continue with google$/i }));
 
     // Second argument is the sign-up account type: none for a sign-in.
     await waitFor(() => expect(loginWithOAuthMock).toHaveBeenCalledWith('google', undefined));
