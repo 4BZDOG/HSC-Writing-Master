@@ -115,9 +115,22 @@ describe('api/gemini free-tier evaluation gate', () => {
     expect(runAiProxyMock).toHaveBeenCalled();
   });
 
-  it('does not meter calls that are not evaluations', async () => {
+  it('meters an untagged call, because a call is exempt only when it says what it is', async () => {
+    // Default-deny (api/_lib/markingRun.ts): removing the marking tag used to let a
+    // call past the meter. Now an untagged call is a marking run.
     const res = makeRes();
     await handler(post({ provider: 'gemini', model: 'gemini-3-flash-preview' }), res);
+
+    expect(consumeEvaluationMock).toHaveBeenCalledTimes(1);
+    expect(res.statusCode).toBe(200);
+  });
+
+  it('does not meter the prompt-enrichment helper, which is not marking', async () => {
+    const res = makeRes();
+    await handler(
+      post({ provider: 'gemini', model: 'gemini-3-flash-preview', __feature: 'promptEnrichment' }),
+      res
+    );
 
     expect(consumeEvaluationMock).not.toHaveBeenCalled();
     expect(res.statusCode).toBe(200);
@@ -414,7 +427,14 @@ describe('the free-tier marking model (FREE_TIER_MARKING_MODEL)', () => {
 
   it('never moves a call that is not a marking', async () => {
     process.env.FREE_TIER_MARKING_MODEL = 'gemini-3-flash-preview';
-    await handler(post({ provider: 'gemini', model: 'gemini-3.1-pro-preview' }), makeRes());
+    await handler(
+      post({
+        provider: 'gemini',
+        model: 'gemini-3.1-pro-preview',
+        __feature: 'promptEnrichment',
+      }),
+      makeRes()
+    );
     expect(forwardedModel()).toBe('gemini-3.1-pro-preview');
   });
 });

@@ -15,6 +15,7 @@ const resolveCallerPlanMock = vi.fn();
 const runAiProxyMock = vi.fn();
 const rpcMock = vi.fn();
 const createClientMock = vi.fn();
+const resolveCallerIsStaffMock = vi.fn();
 
 let catalogueAnswer: { data: unknown; error: unknown } = { data: null, error: null };
 
@@ -29,7 +30,7 @@ vi.mock('../../api/_lib/quota', () => ({
   resolveCallerUnlimited: async () => null,
   recordAiModelUsage: async () => undefined,
   refundEvaluation: async () => undefined,
-  resolveCallerIsStaff: async () => false,
+  resolveCallerIsStaff: (...args: unknown[]) => resolveCallerIsStaffMock(...args),
   isQuotaEnabled: () => true,
 }));
 
@@ -125,6 +126,8 @@ beforeEach(() => {
   consumeAiQuotaMock.mockResolvedValue({ allowed: true, used: 1, limit: 300 });
   resolveCallerPlanMock.mockReset();
   resolveCallerPlanMock.mockResolvedValue('free');
+  resolveCallerIsStaffMock.mockReset();
+  resolveCallerIsStaffMock.mockResolvedValue(false);
   runAiProxyMock.mockReset();
   runAiProxyMock.mockResolvedValue({ status: 200, body: { text: 'ok' } });
   vi.spyOn(console, 'warn').mockImplementation(() => {});
@@ -206,6 +209,41 @@ describe('api/gemini course gate', () => {
     expect(consumeEvaluationMock).not.toHaveBeenCalled();
     expect(consumeAiQuotaMock).not.toHaveBeenCalled();
     expect(runAiProxyMock).not.toHaveBeenCalled();
+  });
+
+  it('refuses a call with no tag and no marking schema while unlocks are on, because it is a marking run by default', async () => {
+    const res = makeRes();
+    await handler(
+      evaluation({ __feature: undefined, __courseId: undefined, config: undefined }),
+      res
+    );
+
+    expect(res.statusCode).toBe(400);
+    expect(res.body?.code).toBe('course_required');
+    expect(runAiProxyMock).not.toHaveBeenCalled();
+  });
+
+  it('lets staff make the same untagged call without naming a course, since staff tools send them', async () => {
+    resolveCallerIsStaffMock.mockResolvedValue(true);
+    const res = makeRes();
+    await handler(
+      evaluation({ __feature: undefined, __courseId: undefined, config: undefined }),
+      res
+    );
+
+    expect(res.body?.code).not.toBe('course_required');
+    expect(res.statusCode).toBe(200);
+  });
+
+  it('lets the prompt-enrichment helper through without a course, because it is not marking', async () => {
+    const res = makeRes();
+    await handler(
+      evaluation({ __feature: 'promptEnrichment', __courseId: undefined, config: undefined }),
+      res
+    );
+
+    expect(res.body?.code).not.toBe('course_required');
+    expect(res.statusCode).toBe(200);
   });
 
   it('lets an untagged marking run through while unlocks are off', async () => {

@@ -143,7 +143,7 @@ describe('paid AI calls carry their feature tag', () => {
     }
   });
 
-  it('leaves the calls a STUDENT makes untagged', () => {
+  it('tags the calls a STUDENT makes with a name that is not a paid feature', () => {
     // `enrichPromptDetails` is the automatic backfill that runs when ANY user
     // opens a question missing a scenario, keywords or linked outcomes. It is
     // not an authoring action and is not sold on its own, so tagging it opened
@@ -163,7 +163,12 @@ describe('paid AI calls carry their feature tag', () => {
     // the studio's own batch tool, reached only from the studio. So it is
     // metered as studio work, and the assertion below is that it no longer
     // opts out.
-    expect(bodyOf('enrichPromptDetails')).not.toContain('__feature');
+    // Tagged `promptEnrichment`, which the plan gate does not know, so it is not gated
+    // and it is not a marking run (api/_lib/markingRun.ts). It must not carry a paid tag.
+    expect(bodyOf('enrichPromptDetails')).toContain("__feature: 'promptEnrichment'");
+    expect(bodyOf('enrichPromptDetails')).not.toMatch(
+      /__feature: '(aiContentStudio|answerUpgrades|outcomeBriefing|evaluation)'/
+    );
     expect(bodyOf('screenContentQuality')).not.toContain('studio: false');
   });
 });
