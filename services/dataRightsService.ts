@@ -1,3 +1,4 @@
+import type { StaffRegistrationRequest } from './staffRegistrationService';
 import { discardAttempts } from './attemptQueue';
 import { discardJournal } from './attemptJournal';
 import {
@@ -61,6 +62,7 @@ export interface DataExport {
   preferences: User['preferences'];
   subjects?: StudentSubjects;
   progress: User['stats'];
+  staffRegistrationRequests?: Omit<StaffRegistrationRequest, 'user_id'>[];
   /** Empty in mock/guest mode, where nothing is stored server-side. */
   responses: ExportedResponse[];
 }
@@ -77,6 +79,7 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
   const subjects = user.role === 'user' ? await loadStudentSubjects(user) : null;
   const responses: ExportedResponse[] = [];
   let responsesAvailable = false;
+  let staffRegistrationRequests: DataExport['staffRegistrationRequests'];
 
   if (isSupabaseConfigured && user.role !== 'guest') {
     try {
@@ -108,6 +111,14 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
             });
           });
         }
+        const staff = await supabase
+          .from('staff_registration_requests')
+          .select(
+            'kind,status,contact_name,contact_email,school_name,locality,representative_role,school_intent,requested_at,decided_at'
+          )
+          .eq('user_id', userId);
+        if (!staff.error && staff.data)
+          staffRegistrationRequests = staff.data as DataExport['staffRegistrationRequests'];
       }
     } catch {
       /* Offline or unreachable — the export still carries everything held
@@ -142,6 +153,7 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
     preferences: user.preferences,
     ...(subjects ? { subjects } : {}),
     progress: user.stats,
+    ...(staffRegistrationRequests ? { staffRegistrationRequests } : {}),
     responses,
   };
 };

@@ -58,7 +58,7 @@ describe('LoginPage sign-up', () => {
     await openSignUp(user);
 
     expect(document.activeElement).toBe(
-      screen.getByRole('heading', { name: /create your account/i })
+      screen.getByRole('heading', { name: /create your HSC Writing Master account/i })
     );
   });
 
@@ -71,7 +71,7 @@ describe('LoginPage sign-up', () => {
 
     expect(screen.getByLabelText(/confirm password/i)).toBeTruthy();
     expect(screen.getByLabelText(/full name/i)).toBeTruthy();
-    expect(screen.getByRole('button', { name: /create account/i })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /create student account/i })).toBeTruthy();
   });
 
   it('asks a password manager for a NEW password, not the saved one', async () => {
@@ -92,7 +92,7 @@ describe('LoginPage sign-up', () => {
     await user.type(screen.getByLabelText('Email'), 'student@example.com');
     await user.type(screen.getByLabelText('Password'), 'correct-horse');
     await user.type(screen.getByLabelText(/confirm password/i), 'different-horse');
-    await user.click(screen.getByRole('button', { name: /create account/i }));
+    await user.click(screen.getByRole('button', { name: /create student account/i }));
 
     expect(await screen.findByText(/do not match/i)).toBeTruthy();
     expect(signUpMock).not.toHaveBeenCalled();
@@ -108,7 +108,7 @@ describe('LoginPage sign-up', () => {
     await user.type(screen.getByLabelText('Email'), 'student@example.com');
     await user.type(screen.getByLabelText('Password'), 'correct-horse');
     await user.type(screen.getByLabelText(/confirm password/i), 'correct-horse');
-    await user.click(screen.getByRole('button', { name: /create account/i }));
+    await user.click(screen.getByRole('button', { name: /create student account/i }));
 
     await waitFor(() => expect(onLogin).toHaveBeenCalledWith(newUser));
   });
@@ -125,12 +125,12 @@ describe('LoginPage sign-up', () => {
     await user.type(screen.getByLabelText('Email'), 'student@example.com');
     await user.type(screen.getByLabelText('Password'), 'correct-horse');
     await user.type(screen.getByLabelText(/confirm password/i), 'correct-horse');
-    await user.click(screen.getByRole('button', { name: /create account/i }));
+    await user.click(screen.getByRole('button', { name: /create student account/i }));
 
     expect(await screen.findByTestId('signup-confirmation')).toBeTruthy();
     expect(screen.getByText(/student@example\.com/)).toBeTruthy();
     // The form is gone, so there is nothing to submit a second time.
-    expect(screen.queryByRole('button', { name: /create account/i })).toBeNull();
+    expect(screen.queryByRole('button', { name: /create student account/i })).toBeNull();
     // And nobody is logged in — the account is inert until the link is clicked.
     expect(onLogin).not.toHaveBeenCalled();
   });
@@ -146,11 +146,11 @@ describe('LoginPage sign-up', () => {
     await user.type(screen.getByLabelText('Email'), 'taken@example.com');
     await user.type(screen.getByLabelText('Password'), 'correct-horse');
     await user.type(screen.getByLabelText(/confirm password/i), 'correct-horse');
-    await user.click(screen.getByRole('button', { name: /create account/i }));
+    await user.click(screen.getByRole('button', { name: /create student account/i }));
 
     expect(await screen.findByText(/already exists/i)).toBeTruthy();
     // Still on the form, so they can correct it.
-    expect(screen.getByRole('button', { name: /create account/i })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /create student account/i })).toBeTruthy();
   });
 
   it('clears the typed password when switching back to sign in', async () => {

@@ -34,6 +34,7 @@ const onLogin = vi.fn();
 
 beforeEach(() => {
   vi.clearAllMocks();
+  window.history.replaceState(null, '', '/');
 });
 
 const openSignUp = async (user: ReturnType<typeof userEvent.setup>) => {
@@ -47,13 +48,15 @@ const fillForm = async (user: ReturnType<typeof userEvent.setup>) => {
 };
 
 describe('LoginPage sign-up: account type', () => {
-  it('offers the two options, with a student selected by default', async () => {
+  it('offers all four options, with a student selected by default', async () => {
     const user = userEvent.setup();
     render(<LoginPage onLogin={onLogin} />);
     await openSignUp(user);
 
-    const student = screen.getByRole('radio', { name: /i.m a student/i }) as HTMLInputElement;
+    const student = screen.getByRole('radio', { name: /^student/i }) as HTMLInputElement;
     const parent = screen.getByRole('radio', { name: /parent or guardian/i }) as HTMLInputElement;
+    expect(screen.getByRole('radio', { name: /^teacher/i })).toBeTruthy();
+    expect(screen.getByRole('radio', { name: /^school/i })).toBeTruthy();
     expect(student.checked).toBe(true);
     expect(parent.checked).toBe(false);
   });
@@ -66,7 +69,7 @@ describe('LoginPage sign-up: account type', () => {
 
     await user.click(screen.getByRole('radio', { name: /parent or guardian/i }));
     await fillForm(user);
-    await user.click(screen.getByRole('button', { name: /create account/i }));
+    await user.click(screen.getByRole('button', { name: /create parent or guardian account/i }));
 
     expect(signUpMock).toHaveBeenCalledTimes(1);
     expect(signUpMock.mock.calls[0][3]).toBe('parent');
@@ -79,9 +82,24 @@ describe('LoginPage sign-up: account type', () => {
     await openSignUp(user);
 
     await fillForm(user);
-    await user.click(screen.getByRole('button', { name: /create account/i }));
+    await user.click(screen.getByRole('button', { name: /create student account/i }));
 
     expect(signUpMock.mock.calls[0][3]).toBe('student');
+  });
+
+  it('lets a returning school representative sign in with Microsoft and continue school setup', async () => {
+    const user = userEvent.setup();
+    loginWithOAuthMock.mockResolvedValue(undefined);
+    render(<LoginPage onLogin={onLogin} />);
+    await openSignUp(user);
+
+    await user.click(screen.getByRole('radio', { name: /^school/i }));
+    await user.click(screen.getByRole('button', { name: 'Sign in' }));
+    expect(screen.getByRole('heading', { name: /sign in to continue school setup/i })).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Continue with Microsoft' }));
+
+    expect(loginWithOAuthMock).toHaveBeenCalledWith('azure', 'school');
+    expect(new URLSearchParams(window.location.search).get('registration')).toBe('school');
   });
 
   it('is not shown on the sign-in form', () => {

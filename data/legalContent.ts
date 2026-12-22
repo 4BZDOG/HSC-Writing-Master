@@ -442,6 +442,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
       body: ['Depending on how you signed in, some or all of the following:'],
       bullets: [
         'Account details — your email address and display name, from the sign-in method you chose (email and password, or Google, Microsoft or GitHub sign-in), plus your role (student, teacher or administrator) and the school you belong to, if any.',
+        'Teacher and school registration — we use your account email and the details you submit about your role and school to review access requests. You and platform administrators can see your request and its status.',
         'Your work — the responses you write, the questions you attempted, the marks and bands the AI awarded, and the feedback it gave.',
         'Progress data — questions answered, words written, average band, streak, and experience points.',
         'Preferences — theme, focus-mode default, auto-save and other settings.',

@@ -16,6 +16,11 @@ import QuickStartModal from './components/QuickStartModal';
 import UpgradeModal from './components/UpgradeModal';
 import CourseRequestModal from './components/CourseRequestModal';
 import LoginPage from './components/LoginPage';
+import {
+  readStaffRegistration,
+  setStaffRegistrationPath,
+  type StaffRegistrationKind,
+} from './utils/registrationPath';
 import ResetPasswordPage from './components/ResetPasswordPage';
 import UserAgreementModal from './components/UserAgreementModal';
 import { useNavigation } from './hooks/useNavigation';
@@ -404,6 +409,17 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const [isClassInsightsOpen, setIsClassInsightsOpen] = useState(false);
   const [isStudentProgressOpen, setIsStudentProgressOpen] = useState(false);
   const [isTeacherHubOpen, setIsTeacherHubOpen] = useState(false);
+  const [staffRegistration, setStaffRegistration] = useState<StaffRegistrationKind | null>(() =>
+    user.accountId ? readStaffRegistration() : null
+  );
+  const openStaffRegistration = (kind: StaffRegistrationKind) => {
+    setStaffRegistrationPath(kind);
+    setStaffRegistration(kind);
+  };
+  const closeStaffRegistration = () => {
+    setStaffRegistration(null);
+    setStaffRegistrationPath(null);
+  };
   const [isSubmittingPrompt, setIsSubmittingPrompt] = useState(false);
 
   // Shared-library contribution is only meaningful when Supabase is configured
@@ -523,10 +539,25 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   });
 
   useEffect(() => {
-    if (isReady && !isDiscoveryInProgress && courses.length === 0 && discoveredDocs.length > 0) {
+    if (
+      !staffRegistration &&
+      !isTeacherHubOpen &&
+      isReady &&
+      !isDiscoveryInProgress &&
+      courses.length === 0 &&
+      discoveredDocs.length > 0
+    ) {
       openModal('manifestImport');
     }
-  }, [isReady, isDiscoveryInProgress, courses.length, discoveredDocs.length, openModal]);
+  }, [
+    staffRegistration,
+    isTeacherHubOpen,
+    isReady,
+    isDiscoveryInProgress,
+    courses.length,
+    discoveredDocs.length,
+    openModal,
+  ]);
 
   // First run: open the quick-start guide once — for a genuinely new account,
   // or after the guide is re-versioned. It is marked as seen on OPEN rather
@@ -534,7 +565,13 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   // it again on the next render.
   const quickStartShownRef = useRef(false);
   useEffect(() => {
-    if (quickStartShownRef.current || !needsQuickStart(user)) return;
+    if (
+      staffRegistration ||
+      isTeacherHubOpen ||
+      quickStartShownRef.current ||
+      !needsQuickStart(user)
+    )
+      return;
     quickStartShownRef.current = true;
     openModal('quickStart');
     markQuickStartSeen(user)
@@ -542,7 +579,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       .catch(() => {
         /* Non-critical — the guide simply greets them once more. */
       });
-  }, [user, openModal, onUpdateUser]);
+  }, [user, openModal, onUpdateUser, staffRegistration, isTeacherHubOpen]);
 
   const aiRequiresSignIn = user.role === 'guest' && isSupabaseConfigured && isProxyConfigured();
 
@@ -699,6 +736,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   useEffect(() => {
     if (
       offeredOnboarding.current ||
+      staffRegistration ||
       hasIncomingWork ||
       user.role !== 'user' ||
       (!user.accountId && !courseUnlocksTestSite()) ||
@@ -718,6 +756,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     mySubjects,
     navigatorCourses.length,
     subjectsLoaded,
+    staffRegistration,
     user.accountId,
     user.role,
   ]);
@@ -1686,10 +1725,39 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           user={user}
           onUpdateUser={onUpdateUser}
           onLogout={handleLogout}
+          onOpenStaffRegistration={
+            user.accountId && user.role !== 'parent' ? openStaffRegistration : undefined
+          }
           onCourseIncluded={
             modalProps.resumeEvaluationAfterUnlock ? proceedAfterCourseIncluded : undefined
           }
         />
+        {staffRegistration && user.accountId && (
+          <Suspense fallback={null}>
+            <StaffRegistrationModal
+              key={staffRegistration}
+              user={{ ...user, accountId: user.accountId }}
+              kind={staffRegistration}
+              onClose={closeStaffRegistration}
+              onRefreshAccess={async () => {
+                const current = await authService.refreshSession(user);
+                if (
+                  !current ||
+                  !canModerate(current.role) ||
+                  (staffRegistration === 'school' && !current.schoolId)
+                ) {
+                  throw new Error('Approved access is not available in this session yet.');
+                }
+                onUpdateUser(current);
+              }}
+              onOpenTeacherHub={() => {
+                closeStaffRegistration();
+                setIsTeacherHubOpen(true);
+              }}
+              showToast={showToast}
+            />
+          </Suspense>
+        )}
         <UpgradeModal showToast={showToast} user={user} />
         <CourseRequestModal
           isOpen={isModalOpen('courseRequest')}
@@ -1783,6 +1851,7 @@ const UsageDashboard = lazy(() => import('./components/admin/UsageDashboard'));
 const RuntimeKeyModal = lazy(() => import('./components/admin/RuntimeKeyModal'));
 const ClassInsightsModal = lazy(() => import('./components/admin/ClassInsightsModal'));
 const StudentProgressModal = lazy(() => import('./components/admin/StudentProgressModal'));
+const StaffRegistrationModal = lazy(() => import('./components/StaffRegistrationModal'));
 const TeacherHubModal = lazy(() => import('./components/teacher/TeacherHubModal'));
 // A parent's home. Only a parent ever renders it, so it stays out of the first load.
 const GuardianDashboard = lazy(() => import('./components/guardian/GuardianDashboard'));
@@ -1826,6 +1895,7 @@ const App: React.FC = () => {
   useEffect(() => clearAttemptCache, [user?.accountId, user?.username]);
 
   const handleLogout = useCallback(() => {
+    setStaffRegistrationPath(null);
     authService.logout();
     setUser(null);
     setGuestNoticeDismissed(false);
