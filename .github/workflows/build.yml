@@ -232,6 +232,7 @@ jobs:
           psql -v ON_ERROR_STOP=1 -f supabase/tests/student_subject_preferences_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/response_draft_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/staff_registration_tests.sql
+          psql -v ON_ERROR_STOP=1 -f supabase/tests/staff_domain_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/ai_units_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/pdf_export_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/marking_submission_tests.sql
