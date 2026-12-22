@@ -168,7 +168,7 @@ jobs:
           select '| Check | Value |';
           select '| --- | --- |';
           select '| Tables in public | ' || count(*) || ' |' from information_schema.tables where table_schema = 'public';
-          select '| Sign-up hook function | ' || case when to_regprocedure('public.hook_before_user_created(jsonb)') is null then 'missing' else 'present' end || ' |';
+          select '| Sign-up hook function | ' || case when to_regprocedure('public.hook_before_user_created(jsonb)') is null then 'missing' else 'present (enforced only once switched on under Authentication → Hooks; this run does not check that)' end || ' |';
           select '| Courses | ' || (select count(*) from public.courses) || ' |' where to_regclass('public.courses') is not null;
           select '| Prompts | ' || (select count(*) from public.prompts) || ' |' where to_regclass('public.prompts') is not null;
           select '| Accounts | ' || (select count(*) from public.profiles) || ' |' where to_regclass('public.profiles') is not null;

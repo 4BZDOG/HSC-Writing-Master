@@ -57,7 +57,7 @@ describe('sign-out on a shared computer', () => {
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
     const [url, init] = fetchMock.mock.calls[0];
-    expect(url).toBe('https://project.supabase.co/auth/v1/logout');
+    expect(url).toBe('https://project.supabase.co/auth/v1/logout?scope=global');
     expect(init.keepalive).toBe(true);
     expect(init.headers.Authorization).toBe('Bearer token-1');
   });

@@ -38,10 +38,13 @@ vi.mock('../../services/supabaseClient', () => ({
 }));
 vi.mock('../../services/supabaseConfig', () => ({
   isSupabaseConfigured: true,
+  SUPABASE_URL: 'https://project.supabase.co',
+  SUPABASE_ANON_KEY: 'anon-key',
   fetchAllRows: vi.fn(),
 }));
 
 import { authService } from '../../services/authService';
+import { STORAGE_KEYS } from '../../utils/storageUtils';
 
 const sessionUser = { id: 'user-1', email: 'student@school.nsw.edu.au' };
 
@@ -194,11 +197,59 @@ describe('handleOAuthCallback', () => {
     expect(window.location.search).toBe('');
   });
 
-  it('uses the session directly when the exchange already completed', async () => {
+  it('uses the session directly when the exchange already completed on a return', async () => {
+    window.history.replaceState({}, '', '/?code=pkce-done');
     getSessionMock.mockResolvedValue({ data: { session: { user: sessionUser } } });
     const user = await authService.handleOAuthCallback();
     expect(user).not.toBeNull();
     expect(onAuthStateChangeMock).not.toHaveBeenCalled();
+  });
+
+  describe('a session left behind by a sign-out', () => {
+    const storedKey = 'sb-project-auth-token';
+    let fetchMock: ReturnType<typeof vi.fn>;
+
+    beforeEach(() => {
+      localStorage.setItem(storedKey, JSON.stringify({ access_token: 'left-behind' }));
+      getSessionMock.mockResolvedValue({ data: { session: { user: sessionUser } } });
+      fetchMock = vi.fn().mockResolvedValue({ ok: true });
+      vi.stubGlobal('fetch', fetchMock);
+    });
+
+    afterEach(() => {
+      vi.unstubAllGlobals();
+      localStorage.removeItem(storedKey);
+    });
+
+    it('is ended on a plain visit, not restored', async () => {
+      const user = await authService.handleOAuthCallback();
+
+      expect(user).toBeNull();
+      expect(localStorage.getItem(storedKey)).toBeNull();
+      expect(localStorage.getItem(STORAGE_KEYS.AUTH_USER)).toBeNull();
+    });
+
+    it('is ended on this device only on the server, so the student stays signed in elsewhere', async () => {
+      await authService.handleOAuthCallback();
+
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+      const [url, init] = fetchMock.mock.calls[0];
+      expect(url).toBe('https://project.supabase.co/auth/v1/logout?scope=local');
+      expect(init.headers.Authorization).toBe('Bearer left-behind');
+    });
+
+    it.each([
+      ['a password-reset link', '/?mode=reset&code=reset-1'],
+      ['an email link with a token hash', '/?token_hash=abc&type=email'],
+      ['a link with the tokens in the hash', '/#access_token=abc&type=signup'],
+    ])('keeps the session on %s', async (_label, url) => {
+      window.history.replaceState({}, '', url);
+
+      await authService.handleOAuthCallback();
+
+      expect(localStorage.getItem(storedKey)).not.toBeNull();
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
   });
 
   /**
@@ -217,6 +268,10 @@ describe('handleOAuthCallback', () => {
    */
   describe('email domain gate', () => {
     const outsider = { id: 'user-9', email: 'someone@gmail.com' };
+
+    beforeEach(() => {
+      window.history.replaceState({}, '', '/?code=pkce-gate');
+    });
 
     it('admits an address inside the allowlist', async () => {
       testEnv.VITE_ALLOWED_EMAIL_DOMAINS = 'school.nsw.edu.au';
@@ -266,6 +321,10 @@ describe('handleOAuthCallback', () => {
  * block the sign-in.
  */
 describe('parent choice across the OAuth redirect', () => {
+  beforeEach(() => {
+    window.history.replaceState({}, '', '/?code=pkce-parent');
+  });
+
   const PENDING_KEY = 'hsc.pendingAccountType';
   const googleUser = {
     id: 'user-7',
