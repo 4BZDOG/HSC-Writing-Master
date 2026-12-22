@@ -722,13 +722,13 @@ const takeStoredSupabaseSession = (): string | undefined => {
 };
 
 /**
- * Asks the server to end the session, so the token stops working everywhere, not only on this
- * device. Keepalive lets the request finish after the page moves on. Best effort: offline, the
- * device has already forgotten the session.
+ * Asks the server to end the session. `global` signs the student out on every device (the Log Out
+ * button, as before); `local` ends only this session. Keepalive lets the request finish after the
+ * page moves on. Best effort: offline, the device has already forgotten the session.
  */
-const revokeSupabaseSession = (accessToken: string): void => {
+const revokeSupabaseSession = (accessToken: string, scope: 'global' | 'local'): void => {
   if (!SUPABASE_URL || !SUPABASE_ANON_KEY) return;
-  void fetch(`${SUPABASE_URL}/auth/v1/logout`, {
+  void fetch(`${SUPABASE_URL}/auth/v1/logout?scope=${scope}`, {
     method: 'POST',
     keepalive: true,
     headers: {
@@ -738,6 +738,35 @@ const revokeSupabaseSession = (accessToken: string): void => {
     },
   }).catch(() => {});
 };
+
+/**
+ * Removes this device's copy of the Supabase session at once, asks the server to end it, and stops
+ * this page refreshing it.
+ */
+const endLocalSession = (scope: 'global' | 'local'): void => {
+  const accessToken = takeStoredSupabaseSession();
+  if (accessToken) revokeSupabaseSession(accessToken, scope);
+  // This page must not keep refreshing a session it no longer holds.
+  void getSupabase()
+    .then((client) => client?.auth.stopAutoRefresh())
+    .catch(() => {});
+};
+
+/**
+ * Query and hash parameters that mean a provider, email or reset link is returning to the app. Only
+ * such a return may create a session on load.
+ */
+const AUTH_RETURN_PARAMS = [
+  'code',
+  'access_token',
+  'refresh_token',
+  'token_hash',
+  'type',
+  'mode',
+  'error',
+  'error_code',
+  'error_description',
+];
 
 export const authService = {
   login: async (username: string, password: string): Promise<User> => {
@@ -1047,6 +1076,18 @@ export const authService = {
     if (!client) return null;
     let session = (await client.auth.getSession()).data.session;
 
+    // No return link in the URL, and no cached user (App only gets here without one). Nobody is
+    // signed in on this device, so a session still stored is one a sign-out left behind: an offline
+    // sign-out, or a reload before the server answered. Restoring it would sign the previous student
+    // back in, so it is ended here instead. Only the one session is ended on the server.
+    const returning = AUTH_RETURN_PARAMS.some(
+      (name) => authQuery.has(name) || authFragment.has(name)
+    );
+    if (!returning) {
+      if (session) endLocalSession('local');
+      return null;
+    }
+
     if (!session) {
       if (!authQuery.has('code') && !authFragment.has('access_token')) return null;
 
@@ -1109,12 +1150,7 @@ export const authService = {
       // Synchronous, so a reload that follows at once cannot bring the session back. supabase-js
       // clears its stored session only after the server accepts the sign-out, which an offline
       // device never gets, so the session would otherwise stay on a shared computer.
-      const accessToken = takeStoredSupabaseSession();
-      if (accessToken) revokeSupabaseSession(accessToken);
-      // This page must not keep refreshing a session it no longer holds.
-      void getSupabase()
-        .then((client) => client?.auth.stopAutoRefresh())
-        .catch(() => {});
+      endLocalSession('global');
     }
   },
 
