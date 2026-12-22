@@ -847,7 +847,7 @@ const PromptSchema = z
       .union([z.string(), z.number()])
       .optional()
       .transform((val) => Number(val) || 0),
-    verb: z.unknown().transform(normalizeVerb),
+    verb: z.unknown().optional().transform(normalizeVerb),
     scenario: z.string().optional().default(''),
     scenarioImage: z
       .object({
@@ -864,7 +864,7 @@ const PromptSchema = z
     markerNotes: z.array(z.string()).default([]),
     commonStudentErrors: z.array(z.string()).default([]),
     keywords: z.array(z.string()).default([]),
-    markingCriteria: z.unknown().transform(formatMarkingCriteria),
+    markingCriteria: z.unknown().optional().transform(formatMarkingCriteria),
     targetPerformanceBands: z.array(z.number()).default([]),
     sampleAnswers: z.array(SampleAnswerSchema).default([]),
     isPastHSC: z.boolean().optional().default(false),
