@@ -1,5 +1,6 @@
 // ... existing imports ...
 import { Type } from './aiResponseTypes';
+import { newSubmissionId } from '../utils/idUtils';
 import {
   Prompt,
   CourseOutcome,
@@ -249,6 +250,8 @@ export const evaluateAnswer = async (
   { withRewrite = true, courseId }: EvaluateOptions = {}
 ): Promise<EvaluationResult> => {
   const termInfo = tierInfo || getPromptTermInfo(prompt);
+  // Each call is one deliberate submit. The retries aiCore makes reuse this id.
+  const submissionId = newSubmissionId();
 
   // The cognitive demand of the verb caps the achievable NESA band. This is the
   // same tier-aware ceiling the rest of the app shows (e.g. the "Top Level: Band X"
@@ -341,6 +344,9 @@ ${buildUpgradeStyleRules(answer, revisionCeiling)}
     // client-side counter in entitlements.ts is only for display — this tag is
     // what makes the free-tier limit real. Stripped before the provider call.
     __feature: 'evaluation',
+    // One id per deliberate submit, reused by aiCore for its automatic retries, so the
+    // server charges the submit once even when a retry reaches it twice (schema §36).
+    __submissionId: submissionId,
     // Only when unlocks are on: a deployment that has not opted in sends exactly
     // the request it always has.
     ...(courseId && courseUnlocksEnabled() ? { __courseId: courseId } : {}),

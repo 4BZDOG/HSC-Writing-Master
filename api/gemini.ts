@@ -21,6 +21,14 @@ import { handwritingPagesOf, freeTierMarkingModel, guardAiRequest } from './_lib
 import { HANDWRITING_FEATURE, handwritingUnits } from './_lib/handwriting.js';
 import { isEvaluationRequest, redactEvaluationResponse } from './_lib/entitlements.js';
 import {
+  claimSubmission,
+  completeSubmission,
+  noteSubmissionSpend,
+  releaseSubmission,
+  submissionIdOf,
+  type SubmissionClaim,
+} from './_lib/submissionClaims.js';
+import {
   featureFromRequest,
   featureMinPlan,
   monetisationEnabled,
@@ -84,6 +92,73 @@ const requestModel = (body: unknown): string | undefined => {
   return typeof model === 'string' ? model : undefined;
 };
 
+/** What decides how much of a marking result the caller may see. */
+interface ResultPolicy {
+  /** A marking, so the paid parts may need removing from it. */
+  isEvaluation: boolean;
+  /** On the free tier: the per-criterion detail and improvement path are withheld. */
+  onFreeTier: boolean;
+  /** Whether the caller's plan includes the rewritten answer. */
+  rewriteAllowed: boolean;
+  /** The AI quota verdict, echoed on a successful response so the client can warn. */
+  quota: QuotaVerdict | null;
+}
+
+/**
+ * Sends a provider response with the content paywall applied. Used for a fresh
+ * marking and for a replay, so a replayed answer gets the caller's CURRENT plan.
+ *
+ * Enforce the content paywall HERE, not in the UI. The client blurs locked
+ * feedback, but blurred text is still in the DOM and readable in devtools —
+ * so the criterion-by-criterion detail, the improvement path and the
+ * rewritten answer are removed from a free-tier result before it is sent.
+ * Marks and bands are preserved, so the summary the free tier is promised
+ * (and every downstream stat) still works.
+ * Both policy switches are consulted, because the UI consults them too: a
+ * pilot deployment (MONETISATION_ENABLED=false) or a deliberately generous
+ * free tier (FREE_TIER_FULL_FEEDBACK=true) unlocks the feedback panel in the
+ * client, and stripping the content anyway would leave a free user looking
+ * at an unlocked panel full of "Upgrade to see this feedback."
+ * Two independent decisions, because they sell two different things:
+ * the per-criterion detail and improvement path belong to the free tier's
+ * summary trade-off, while the rewritten answer is the `answerUpgrades`
+ * feature. One switch used to govern both.
+ */
+const sendProviderResult = (
+  res: ResponseLike,
+  status: number,
+  providerBody: unknown,
+  policy: ResultPolicy
+): void => {
+  const withholdFeedbackDetail = policy.onFreeTier && shouldRedactFreeTierFeedback();
+  const withholdRewrite = policy.isEvaluation && !policy.rewriteAllowed;
+  const payload =
+    policy.isEvaluation && status === 200 && (withholdFeedbackDetail || withholdRewrite)
+      ? redactEvaluationResponse(providerBody, {
+          feedbackDetail: withholdFeedbackDetail,
+          rewrite: withholdRewrite,
+        })
+      : providerBody;
+
+  // Echo the caller's post-call usage on success so the client can warn as the
+  // budget runs low (80% / 100%) without a separate round trip. Additive and
+  // ignored by provider-response consumers; only attached to a plain object
+  // response (never overwrites an array/error body).
+  const quota = policy.quota;
+  const body =
+    quota && status === 200 && payload && typeof payload === 'object' && !Array.isArray(payload)
+      ? {
+          ...(payload as Record<string, unknown>),
+          __quota: {
+            used: quota.used,
+            limit: quota.limit,
+            ...(quota.units !== undefined && quota.units > 1 ? { units: quota.units } : {}),
+          },
+        }
+      : payload;
+  res.status(status).json(body);
+};
+
 export default async function handler(req: RequestLike, res: ResponseLike): Promise<void> {
   // Opt-in CORS for split hosting (static frontend elsewhere, API here).
   // No ALLOWED_ORIGIN configured → no CORS headers → same-origin only.
@@ -137,6 +212,16 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     const userId = refundUserId;
     refundUserId = null;
     await refundEvaluation(userId);
+  };
+  // The marking submit this call claimed (_lib/submissionClaims.ts, schema §36). Released
+  // when no answer comes of it, so a retry with the same id starts clean; completed with
+  // the provider's answer when one does, so a replay can hand it over without a charge.
+  let claimed: { userId: string; submissionId: string } | null = null;
+  const releaseClaimed = async (): Promise<void> => {
+    if (!claimed) return;
+    const { userId, submissionId } = claimed;
+    claimed = null;
+    await releaseSubmission(userId, submissionId);
   };
   let onFreeTier = false;
   // Whether this caller's plan covers the rewritten answer. Decided separately
@@ -205,6 +290,44 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       }
     }
 
+    // One charge per marking submit (schema §36). The browser stamps each deliberate
+    // submit with an id and reuses it for its automatic retries. Claimed here, before
+    // any charge below: a retry of a submit that already answered is handed that
+    // answer and charged nothing; a retry of one still running waits; anything else
+    // is charged once, by this call. A submit with no id, or a claim that cannot be
+    // read, goes ahead as it always has.
+    const submissionId = isEvaluationRequest(req.body) ? submissionIdOf(req.body) : null;
+    const claim: SubmissionClaim | null =
+      token && submissionId ? await claimSubmission(auth.userId, submissionId) : null;
+    if (claim?.state === 'in_progress') {
+      res.status(409).json({
+        error: 'Your answer is still being marked. It will not be charged again.',
+        code: 'marking_in_progress',
+        retryAfterMs: 3000,
+      });
+      return;
+    }
+    if (claim?.state === 'replay' && token) {
+      // The answer was paid for already. Its redaction follows the caller's current
+      // plan, as a fresh marking's would, so an account that has changed plan sees
+      // what its plan now allows. Nothing is charged and no provider is called.
+      const unlimited = await resolveCallerUnlimited(token);
+      const onFreeTier = unlimited === null ? (await callerPlan()) === 'free' : !unlimited;
+      const plan = await callerPlan();
+      sendProviderResult(res, 200, claim.result, {
+        isEvaluation: monetisationEnabled(),
+        onFreeTier,
+        rewriteAllowed: plan ? planUnlocks(plan, 'answerUpgrades') : !onFreeTier,
+        quota: null,
+      });
+      return;
+    }
+    // An earlier attempt at this submit made these charges; this one must not repeat them.
+    const earlier = claim?.state === 'claimed' ? claim : null;
+    if (claim?.state === 'claimed' && submissionId) {
+      claimed = { userId: auth.userId, submissionId };
+    }
+
     // Paywall gate: marking an answer is the metered product feature (schema
     // §14). Checked BEFORE the AI budget so a refused evaluation doesn't spend
     // a call the user never got. Only bites on the free tier; staff and paid
@@ -219,8 +342,12 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     // budget still needs protecting, monetisation or not.
     if (token && monetisationEnabled() && isEvaluationRequest(req.body)) {
       isEvaluation = true;
-      const evaluations = await consumeEvaluation(token);
+      // An earlier attempt at this submit already took the evaluation, so it is not taken
+      // again. It is still given back if this attempt produces no answer.
+      const alreadySpent = earlier?.evaluationSpent === true;
+      const evaluations = alreadySpent ? null : await consumeEvaluation(token);
       if (evaluations && !evaluations.allowed) {
+        await releaseClaimed();
         res.status(402).json({
           error: `You've used all ${evaluations.limit} free evaluations for today. Upgrade to Plus for unlimited marking.`,
           upgradeRequired: true,
@@ -228,7 +355,14 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
         });
         return;
       }
-      if (evaluations?.allowed && !evaluations.unlimited) refundUserId = auth.userId;
+      if (alreadySpent) {
+        refundUserId = auth.userId;
+      } else if (evaluations?.allowed && !evaluations.unlimited) {
+        refundUserId = auth.userId;
+        if (claimed) {
+          await noteSubmissionSpend(claimed.userId, claimed.submissionId, { evaluation: true });
+        }
+      }
       // The verdict doubles as the caller's plan: `unlimited` is true for
       // staff, paid plans and licensed schools. A false here means the free
       // tier, whose result must be redacted before it leaves the server.
@@ -284,6 +418,7 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       if (plan && !planUnlocks(plan, feature)) {
         const required = featureMinPlan(feature);
         await refundIfSpent();
+        await releaseClaimed();
         res.status(402).json({
           error:
             required === 'school'
@@ -299,23 +434,37 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
 
     // Charged before the provider call: a transcription's token count is unknown
     // until the call returns, so its page-weighted price is fixed up front.
-    quota = token ? await consumeAiQuota(token, callUnits(forwardBody)) : null;
-    if (quota && !quota.allowed) {
-      // Both wordings must keep the "Daily AI limit" phrase — services/aiCore.ts
-      // fast-fails (no retries) on /daily ai limit/i.
-      const message =
-        quota.scope === 'school'
-          ? `Daily AI limit reached for your school (${quota.used}/${quota.limit} shared calls used today). The pool resets at midnight UTC — ask an admin if your school needs more.`
-          : `Daily AI limit reached (${quota.used}/${quota.limit} calls used today). Your allowance resets at midnight UTC — ask an admin if you need more.`;
-      await refundIfSpent();
-      res.status(429).json({ error: message, quota });
-      return;
-    }
-    // Units the verdict says were spent (absent: one). Recorded only for a
-    // multi-unit call, which is the only kind a provider failure refunds.
-    if (token && quota?.allowed && quota.units !== undefined && quota.units > 1) {
-      unitsSpent = quota.units;
+    if (earlier && earlier.aiUnits > 0) {
+      // An earlier attempt at this submit already spent its AI units. Keep them for the
+      // refund rule below, but do not spend them again.
+      quota = null;
+      unitsSpent = earlier.aiUnits;
       unitsUserId = auth.userId;
+    } else {
+      quota = token ? await consumeAiQuota(token, callUnits(forwardBody)) : null;
+      if (quota && !quota.allowed) {
+        // Both wordings must keep the "Daily AI limit" phrase — services/aiCore.ts
+        // fast-fails (no retries) on /daily ai limit/i.
+        const message =
+          quota.scope === 'school'
+            ? `Daily AI limit reached for your school (${quota.used}/${quota.limit} shared calls used today). The pool resets at midnight UTC — ask an admin if your school needs more.`
+            : `Daily AI limit reached (${quota.used}/${quota.limit} calls used today). Your allowance resets at midnight UTC — ask an admin if you need more.`;
+        await refundIfSpent();
+        await releaseClaimed();
+        res.status(429).json({ error: message, quota });
+        return;
+      }
+      // Units the verdict says were spent (absent: one). Recorded only for a
+      // multi-unit call, which is the only kind a provider failure refunds.
+      if (token && quota?.allowed && quota.units !== undefined && quota.units > 1) {
+        unitsSpent = quota.units;
+        unitsUserId = auth.userId;
+      }
+      if (claimed && quota?.allowed) {
+        await noteSubmissionSpend(claimed.userId, claimed.submissionId, {
+          aiUnits: quota.units ?? 1,
+        });
+      }
     }
     // The call is going ahead and a unit has been spent — tally which model it
     // was for the dashboard's cost breakdown. Best-effort and reporting-only:
@@ -339,51 +488,18 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
   if (result.status !== 200) {
     await refundIfSpent();
     if (unitsUserId && unitsSpent > 1) await refundAiQuotaUnits(unitsUserId, unitsSpent);
+    // No answer came of this submit and its charges are given back, so a retry starts clean.
+    await releaseClaimed();
+  } else if (claimed) {
+    // Kept raw. Every response, this one and any replay, is redacted for the caller's plan.
+    await completeSubmission(claimed.userId, claimed.submissionId, result.body);
+    claimed = null;
   }
 
-  // Enforce the content paywall HERE, not in the UI. The client blurs locked
-  // feedback, but blurred text is still in the DOM and readable in devtools —
-  // so the criterion-by-criterion detail, the improvement path and the
-  // rewritten answer are removed from a free-tier result before it is sent.
-  // Marks and bands are preserved, so the summary the free tier is promised
-  // (and every downstream stat) still works.
-  // Both policy switches are consulted, because the UI consults them too: a
-  // pilot deployment (MONETISATION_ENABLED=false) or a deliberately generous
-  // free tier (FREE_TIER_FULL_FEEDBACK=true) unlocks the feedback panel in the
-  // client, and stripping the content anyway would leave a free user looking
-  // at an unlocked panel full of "Upgrade to see this feedback."
-  // Two independent decisions, because they sell two different things:
-  // the per-criterion detail and improvement path belong to the free tier's
-  // summary trade-off, while the rewritten answer is the `answerUpgrades`
-  // feature. One switch used to govern both.
-  const withholdFeedbackDetail = onFreeTier && shouldRedactFreeTierFeedback();
-  const withholdRewrite = isEvaluation && !rewriteAllowed;
-  const payload =
-    isEvaluation && result.status === 200 && (withholdFeedbackDetail || withholdRewrite)
-      ? redactEvaluationResponse(result.body, {
-          feedbackDetail: withholdFeedbackDetail,
-          rewrite: withholdRewrite,
-        })
-      : result.body;
-
-  // Echo the caller's post-call usage on success so the client can warn as the
-  // budget runs low (80% / 100%) without a separate round trip. Additive and
-  // ignored by provider-response consumers; only attached to a plain object
-  // response (never overwrites an array/error body).
-  const body =
-    quota &&
-    result.status === 200 &&
-    payload &&
-    typeof payload === 'object' &&
-    !Array.isArray(payload)
-      ? {
-          ...(payload as Record<string, unknown>),
-          __quota: {
-            used: quota.used,
-            limit: quota.limit,
-            ...(quota.units !== undefined && quota.units > 1 ? { units: quota.units } : {}),
-          },
-        }
-      : payload;
-  res.status(result.status).json(body);
+  sendProviderResult(res, result.status, result.body, {
+    isEvaluation,
+    onFreeTier,
+    rewriteAllowed,
+    quota,
+  });
 }
