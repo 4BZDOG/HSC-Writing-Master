@@ -51,6 +51,12 @@ export interface QuotaVerdict {
    * meaningful when `allowed`: a refused call spends nothing.
    */
   units?: number;
+  /**
+   * Set when the quota could not be read (a database fault or a timeout) and this
+   * call is over the small allowance admitted during such a fault. Refused, nothing
+   * spent. Not a daily limit: the proxy answers 503, not 429.
+   */
+  outage?: boolean;
 }
 
 export const isQuotaEnabled = (): boolean =>
@@ -73,11 +79,110 @@ const isMissingUnitsFunction = (error: { code?: string; message?: string }): boo
 };
 
 /**
+ * What a missing function means: the database has not had this schema applied. That
+ * is a deployment state, not a fault, so it stays unmetered as it always has.
+ */
+const isMissingFunction = (error: { code?: string; message?: string }, name: string): boolean => {
+  if (error.code === '42883' || error.code === 'PGRST202') return true;
+  const message = error.message ?? '';
+  return /does not exist|could not find the function/i.test(message) && message.includes(name);
+};
+
+/**
+ * Small allowance for a call whose quota could not be read, while the quota check is
+ * failing for a reason that is not a missing schema (a timeout, an outage, a reply
+ * that makes no sense). Before this, such a call was simply allowed and unmetered, so
+ * a database fault, or a flood that causes one, made every AI call free for its length.
+ *
+ * Kept in memory, so it is per serverless instance, not global. The real ceiling is
+ * roughly the instance count times these figures. It bounds what a fault can cost:
+ * a student in a brief fault can still mark a few answers, and a sustained fault or a
+ * flood is held to FALLBACK_INSTANCE_CALLS a minute per instance.
+ */
+export const FALLBACK_USER_CALLS = 10;
+export const FALLBACK_USER_WINDOW_MS = 10 * 60 * 1000;
+export const FALLBACK_INSTANCE_CALLS = 30;
+export const FALLBACK_INSTANCE_WINDOW_MS = 60 * 1000;
+const FALLBACK_MAX_KEYS = 5000;
+
+const fallbackByKey = new Map<string, number[]>();
+let fallbackInstanceStamps: number[] = [];
+
+/**
+ * The key a caller's fallback allowance is kept under: the `sub` claim of the access
+ * token, so one student's allowance follows them across tokens. The token has already
+ * been verified by the handler before this runs, so the unverified payload is only used
+ * to pick a bucket, never to decide who the caller is. A token without a readable
+ * `sub` keys on the token itself.
+ */
+const fallbackKeyOf = (accessToken: string): string => {
+  const payload = accessToken.split('.')[1];
+  if (payload) {
+    try {
+      const sub = (
+        JSON.parse(Buffer.from(payload, 'base64url').toString('utf8')) as { sub?: unknown }
+      ).sub;
+      if (typeof sub === 'string' && sub) return sub;
+    } catch {
+      /* not a JWT payload: key on the token */
+    }
+  }
+  return accessToken;
+};
+
+/** Drops keys with no call left in their window, so the map cannot grow without bound. */
+const pruneFallback = (now: number): void => {
+  for (const [key, stamps] of fallbackByKey) {
+    if (stamps.every((t) => now - t >= FALLBACK_USER_WINDOW_MS)) fallbackByKey.delete(key);
+  }
+  if (fallbackByKey.size > FALLBACK_MAX_KEYS) fallbackByKey.clear();
+};
+
+/**
+ * Whether a call may go ahead during a quota fault. Counts the call when it does.
+ * Exported for the tests; `now` is injectable for the same reason.
+ */
+export const admitFallbackCall = (key: string, now: number = Date.now()): boolean => {
+  fallbackInstanceStamps = fallbackInstanceStamps.filter(
+    (t) => now - t < FALLBACK_INSTANCE_WINDOW_MS
+  );
+  if (fallbackInstanceStamps.length >= FALLBACK_INSTANCE_CALLS) return false;
+  const recent = (fallbackByKey.get(key) ?? []).filter((t) => now - t < FALLBACK_USER_WINDOW_MS);
+  if (recent.length >= FALLBACK_USER_CALLS) {
+    fallbackByKey.set(key, recent);
+    return false;
+  }
+  recent.push(now);
+  fallbackByKey.set(key, recent);
+  fallbackInstanceStamps.push(now);
+  if (fallbackByKey.size > FALLBACK_MAX_KEYS) pruneFallback(now);
+  return true;
+};
+
+/** Test hook: clears the fallback allowance. */
+export const resetFallbackAllowance = (): void => {
+  fallbackByKey.clear();
+  fallbackInstanceStamps = [];
+};
+
+/**
+ * The verdict for a call whose quota could not be read. A missing function stays
+ * unmetered (null). Anything else is admitted against the fallback allowance (null,
+ * nothing spent), or refused with `outage` once that allowance is used up.
+ */
+const onUnreadableQuota = (accessToken: string, missingFunction: boolean): QuotaVerdict | null => {
+  if (missingFunction) return null;
+  if (admitFallbackCall(fallbackKeyOf(accessToken))) return null;
+  return { allowed: false, used: 0, limit: 0, scope: 'user', outage: true };
+};
+
+/**
  * Spend `units` of the caller's daily budget. One unit (the default) is the
  * one-unit consume_ai_quota() exactly as before; more than one goes through
- * consume_ai_quota_units(). Returns null when quotas are not enforceable
- * (Supabase unconfigured, RPC missing, transient failure) — the caller should
- * treat null as "allowed", with nothing spent.
+ * consume_ai_quota_units(). Returns null when the call may go ahead without a
+ * verdict: Supabase is unconfigured, the schema is not applied, or the quota could not
+ * be read and the call is inside the fallback allowance (see admitFallbackCall). A
+ * verdict with `outage` set refuses a call the fallback allowance no longer covers.
  *
  * Before the units migration is applied, a multi-unit call falls back to the
  * one-unit RPC, so deploying the proxy ahead of the SQL still works. That charges
@@ -104,29 +209,33 @@ export const consumeAiQuota = async (
       if (!error && data && typeof (data as QuotaVerdict).allowed === 'boolean') {
         return data as QuotaVerdict;
       }
-      if (!error || !isMissingUnitsFunction(error)) {
+      if (error && isMissingUnitsFunction(error)) {
         console.warn(
-          '[quota] consume_ai_quota_units unavailable — allowing request (fail-open):',
+          '[quota] consume_ai_quota_units not in the database yet — charging one unit instead'
+        );
+      } else {
+        console.warn(
+          '[quota] consume_ai_quota_units unavailable — fallback allowance applies:',
           error?.message ?? 'malformed response'
         );
-        return null;
+        return onUnreadableQuota(accessToken, false);
       }
-      console.warn(
-        '[quota] consume_ai_quota_units not in the database yet — charging one unit instead'
-      );
     }
     const { data, error } = await client.rpc('consume_ai_quota');
     if (error || !data || typeof (data as QuotaVerdict).allowed !== 'boolean') {
       console.warn(
-        '[quota] consume_ai_quota unavailable — allowing request (fail-open):',
+        '[quota] consume_ai_quota unavailable — fallback allowance applies:',
         error?.message ?? 'malformed response'
       );
-      return null;
+      return onUnreadableQuota(
+        accessToken,
+        Boolean(error && isMissingFunction(error, 'consume_ai_quota'))
+      );
     }
     return data as QuotaVerdict;
   } catch (e) {
-    console.warn('[quota] unexpected failure — allowing request (fail-open):', e);
-    return null;
+    console.warn('[quota] unexpected failure — fallback allowance applies:', e);
+    return onUnreadableQuota(accessToken, false);
   }
 };
 

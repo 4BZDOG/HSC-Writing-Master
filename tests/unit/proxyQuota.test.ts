@@ -455,6 +455,25 @@ describe('AI proxy handler quota gate', () => {
     runAiProxyMock.mockResolvedValue({ status: 200, body: { text: 'ok' } });
   });
 
+  it('answers 503 (not a daily limit) when the quota cannot be read and the fallback allowance is used up', async () => {
+    verifyMock.mockResolvedValue({ ok: true, userId: 'user-1' });
+    consumeMock.mockResolvedValue({
+      allowed: false,
+      used: 0,
+      limit: 0,
+      scope: 'user',
+      outage: true,
+    });
+
+    const res = makeRes();
+    await handler(request(), res as never);
+
+    expect(res.statusCode).toBe(503);
+    expect((res.body as { code: string }).code).toBe('quota_unavailable');
+    expect((res.body as { error: string }).error).not.toMatch(/daily ai limit/i);
+    expect(runAiProxyMock).not.toHaveBeenCalled();
+  });
+
   it('rejects with 429 and a "Daily AI limit" message when the budget is spent', async () => {
     verifyMock.mockResolvedValue({ ok: true, userId: 'user-1' });
     consumeMock.mockResolvedValue({ allowed: false, used: 60, limit: 60 });
