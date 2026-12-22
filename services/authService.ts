@@ -1073,8 +1073,10 @@ export const authService = {
     }
     const authUser = session.user;
 
-    // Mirror the deployment's client sign-in policy. Supabase's Before User
-    // Created hook enforces the account creation policy for password and OAuth.
+    // Mirror the deployment's client sign-in policy. This check is a hint the
+    // browser can skip. The server enforces the same domains through the Before
+    // User Created hook, but only once it is switched on in the dashboard (see
+    // supabase/README.md, "Sign-up limits").
     const allowedDomains = resolveAllowedDomains(import.meta.env);
     if (allowedDomains.length > 0 && !isEmailDomainAllowed(authUser.email ?? '', allowedDomains)) {
       // Drop the session before raising, or the rejected user stays signed in
