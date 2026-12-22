@@ -30,6 +30,7 @@ vi.mock('../../services/geminiService', async (importOriginal) => {
     evaluateAnswer: vi.fn(),
     enrichPromptDetails: vi.fn(),
     generateScenarioForPrompt: vi.fn(),
+    generateKeywordsForPrompt: vi.fn(),
   };
 });
 
@@ -100,7 +101,7 @@ it('waits for sign-in before automatically enriching a question on a hosted acco
 });
 
 it.each(['', 'Official source text'])(
-  'keeps a past-paper stimulus unchanged (%s)',
+  'keeps a past-paper stimulus and its syllabus terms unchanged (%s)',
   async (scenario) => {
     vi.clearAllMocks();
     const prompt = { ...makePrompt('official-paper'), scenario, keywords: [], isPastHSC: true };
@@ -113,11 +114,14 @@ it.each(['', 'Official source text'])(
 
     await act(async () => {
       await result.current.handleGenerateScenario();
+      await result.current.handleRegenerateKeywords();
+      await result.current.handleSuggestKeywords();
       await result.current.evaluate('A student response.', prompt);
     });
 
     expect(gemini.enrichPromptDetails).not.toHaveBeenCalled();
     expect(gemini.generateScenarioForPrompt).not.toHaveBeenCalled();
+    expect(gemini.generateKeywordsForPrompt).not.toHaveBeenCalled();
     expect(vi.mocked(gemini.evaluateAnswer).mock.calls[0][1]).toMatchObject({
       scenario,
       isPastHSC: true,

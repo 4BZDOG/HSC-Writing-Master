@@ -963,7 +963,9 @@ export const useGemini = ({
   }, [currentPrompt, statePath, updateCourses, showToast, handleApiError]);
 
   const handleRegenerateKeywords = useCallback(async () => {
-    if (!currentPrompt) return;
+    // Syllabus terms feed the marker's must-use list, so regenerating them would
+    // change how an official past-paper response is marked.
+    if (!currentPrompt || currentPrompt.isPastHSC) return;
     setIsRegeneratingKeywords(true);
     setRegenerateKeywordsError(null);
     try {
@@ -979,7 +981,7 @@ export const useGemini = ({
       if (keywords) {
         updateCourses((draft) =>
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
-            p.keywords = keywords;
+            if (!p.isPastHSC) p.keywords = keywords;
           })
         );
         showToast('Keywords have been regenerated.', 'success');
@@ -993,7 +995,7 @@ export const useGemini = ({
   }, [currentPrompt, statePath, updateCourses, showToast, handleApiError, buildSyllabusContext]);
 
   const handleSuggestKeywords = useCallback(async () => {
-    if (!currentPrompt) return;
+    if (!currentPrompt || currentPrompt.isPastHSC) return;
     setIsSuggestingKeywords(true);
     setSuggestKeywordsError(null);
     try {
@@ -1007,6 +1009,7 @@ export const useGemini = ({
       if (generated) {
         updateCourses((draft) =>
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
+            if (p.isPastHSC) return;
             const updatedKeywords = [...new Set([...(p.keywords || []), ...generated])];
             p.keywords = updatedKeywords;
           })
