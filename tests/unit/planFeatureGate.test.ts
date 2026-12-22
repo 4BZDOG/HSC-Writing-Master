@@ -122,12 +122,15 @@ describe('api/gemini paid-feature gate', () => {
     }
   });
 
-  it('does not gate untagged calls', async () => {
-    // Manual question entry, keyword suggestions, scenario generation: role- or
-    // quota-limited, not plan-limited. A new call site must opt IN to metering.
+  it('does not gate the prompt-enrichment helper', async () => {
+    // It runs by itself on any question a student opens, so it is not a paid
+    // feature and not a marking run (api/_lib/markingRun.ts).
     resolveCallerPlanMock.mockResolvedValue('free');
     const res = makeRes();
-    await handler(post({ provider: 'gemini', model: 'gemini-3-flash-preview' }), res);
+    await handler(
+      post({ provider: 'gemini', model: 'gemini-3-flash-preview', __feature: 'promptEnrichment' }),
+      res
+    );
 
     expect(res.statusCode).toBe(200);
     expect(resolveCallerPlanMock).not.toHaveBeenCalled();

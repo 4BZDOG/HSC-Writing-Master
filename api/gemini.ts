@@ -19,7 +19,8 @@ import {
 } from './_lib/courseAccess.js';
 import { handwritingPagesOf, freeTierMarkingModel, guardAiRequest } from './_lib/requestGuard.js';
 import { HANDWRITING_FEATURE, handwritingUnits } from './_lib/handwriting.js';
-import { isEvaluationRequest, redactEvaluationResponse } from './_lib/entitlements.js';
+import { redactEvaluationResponse } from './_lib/entitlements.js';
+import { isMarkingRun } from './_lib/markingRun.js';
 import {
   claimSubmission,
   completeSubmission,
@@ -267,17 +268,23 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     // tag off would otherwise skip the gate entirely. The app always sends it when
     // unlocks are on (services/courseAccess.ts). Naming a different, open course is
     // still possible from a tampered client; the server holds no question → course map.
+    // A marking run is now decided by api/_lib/markingRun.ts (default-deny), so the
+    // course-naming rule below also applies to an untagged call. Staff are exempt: their
+    // own tools send untagged calls, and a staff account is not held to a course lock.
     const unlocksOn = courseUnlocksEnabled();
     const courseId = unlocksOn ? courseIdFromRequest(req.body) : null;
-    if (token && unlocksOn && !courseId && isEvaluationRequest(req.body)) {
-      res.status(400).json({
-        error:
-          'This marking request did not say which course it is for. Reload the page and try again.',
-        code: 'course_required',
-      });
-      return;
+    if (token && unlocksOn && !courseId && isMarkingRun(req.body)) {
+      staffLookup ??= resolveCallerIsStaff(token);
+      if (!(await staffLookup)) {
+        res.status(400).json({
+          error:
+            'This marking request did not say which course it is for. Reload the page and try again.',
+          code: 'course_required',
+        });
+        return;
+      }
     }
-    if (token && courseId && isEvaluationRequest(req.body)) {
+    if (token && courseId && isMarkingRun(req.body)) {
       const access = await resolveCourseAccess(token, courseId);
       if (!access.open) {
         res.status(402).json({
@@ -296,7 +303,7 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     // answer and charged nothing; a retry of one still running waits; anything else
     // is charged once, by this call. A submit with no id, or a claim that cannot be
     // read, goes ahead as it always has.
-    const submissionId = isEvaluationRequest(req.body) ? submissionIdOf(req.body) : null;
+    const submissionId = isMarkingRun(req.body) ? submissionIdOf(req.body) : null;
     const claim: SubmissionClaim | null =
       token && submissionId ? await claimSubmission(auth.userId, submissionId) : null;
     if (claim?.state === 'in_progress') {
@@ -340,7 +347,7 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     // the student had written an answer, and opened an upgrade prompt for a
     // plan that isn't for sale. The AI quota below is untouched: the provider
     // budget still needs protecting, monetisation or not.
-    if (token && monetisationEnabled() && isEvaluationRequest(req.body)) {
+    if (token && monetisationEnabled() && isMarkingRun(req.body)) {
       isEvaluation = true;
       // An earlier attempt at this submit already took the evaluation, so it is not taken
       // again. It is still given back if this attempt produces no answer.

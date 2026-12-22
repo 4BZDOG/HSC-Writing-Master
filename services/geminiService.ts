@@ -767,19 +767,21 @@ export const enrichPromptDetails = async (
   const contextBlock = buildSyllabusContextBlock(context.syllabus);
   const request = {
     ...aiTarget('basic'),
-    // NOT tagged, and this one is not an oversight — it is the difference
-    // between an authoring action and the app repairing itself.
+    // Tagged with a name that is NOT a paid feature, so the proxy neither gates it
+    // nor counts it as a marking run (api/_lib/markingRun.ts). It must stay that way.
     //
     // Enrichment fires automatically in hooks/useGemini.ts when someone with
     // AI access opens a question without keywords, a scenario or linked outcomes.
     // A large share of the shipped courseData is missing at
     // least one, so this runs routinely for ordinary STUDENTS just reading a
-    // question. Tagged, the proxy answered 402 and the client turned that into
-    // an unsolicited "AI Content Studio" upgrade prompt — selling a teacher
-    // tool to a student who had only clicked a question.
+    // question. Tagged as a paid feature, the proxy answered 402 and the client turned
+    // that into an unsolicited "AI Content Studio" upgrade prompt, selling a teacher
+    // tool to a student who had only clicked a question. Tagged as marking, it would
+    // spend a free evaluation on every question a student opened.
     //
     // The AI quota still meters it, which is the gate that belongs here: this
     // spends budget on everyone's behalf, and it is nobody's paid feature.
+    __feature: 'promptEnrichment',
     contents: {
       parts: [
         {
