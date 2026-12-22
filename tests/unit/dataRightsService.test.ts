@@ -116,6 +116,19 @@ describe('exporting my data', () => {
     expect(output.responses[0].evaluation).toEqual({ overallFeedback: 'Solid' });
   });
 
+  it('includes only the caller’s staff registration requests', async () => {
+    eq.mockResolvedValueOnce({ data: [], error: null }).mockResolvedValueOnce({
+      data: [{ kind: 'school', status: 'pending', school_name: 'Example High School' }],
+      error: null,
+    });
+    const output = await buildDataExport(makeUser());
+    expect(from).toHaveBeenCalledWith('staff_registration_requests');
+    expect(eq).toHaveBeenLastCalledWith('user_id', 'uid-1');
+    expect(output.staffRegistrationRequests).toEqual([
+      { kind: 'school', status: 'pending', school_name: 'Example High School' },
+    ]);
+  });
+
   it('carries the account, agreement and progress', async () => {
     eq.mockResolvedValue({ data: [], error: null });
     const output = await buildDataExport(

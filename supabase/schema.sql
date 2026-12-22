@@ -5828,3 +5828,182 @@ create policy "Students manage their subject preferences"
 
 revoke all on table public.student_subject_preferences from public, anon, authenticated;
 grant select, insert, update on table public.student_subject_preferences to authenticated;
+
+-- =============================================================================
+-- Staff registration. A confirmed account can request access, and only a
+-- platform admin can approve it or attach an account to a verified school.
+-- =============================================================================
+create table if not exists public.staff_registration_requests (
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  kind text not null check (kind in ('teacher', 'school')),
+  status text not null default 'pending' check (status in ('pending', 'approved', 'declined')),
+  contact_name text not null check (length(contact_name) between 1 and 120),
+  contact_email text not null,
+  school_name text,
+  locality text,
+  representative_role text,
+  school_intent text check (school_intent in ('new', 'join')),
+  requested_at timestamptz not null default now(),
+  decided_at timestamptz,
+  decided_by uuid references public.profiles(id) on delete set null,
+  primary key (user_id, kind),
+  check (
+    kind = 'teacher' or (
+      school_name is not null and length(school_name) between 1 and 160
+      and locality is not null and length(locality) between 1 and 100
+      and representative_role is not null and length(representative_role) between 1 and 100
+      and school_intent is not null
+    )
+  )
+);
+
+alter table public.staff_registration_requests enable row level security;
+revoke all on public.staff_registration_requests from public, anon, authenticated;
+grant select (
+  user_id, kind, status, contact_name, contact_email, school_name, locality,
+  representative_role, school_intent, requested_at, decided_at
+) on public.staff_registration_requests to authenticated;
+
+drop policy if exists staff_registration_read on public.staff_registration_requests;
+create policy staff_registration_read on public.staff_registration_requests
+  for select to authenticated using (user_id = auth.uid() or public.is_admin());
+
+create index if not exists staff_registration_pending_idx
+  on public.staff_registration_requests (requested_at) where status = 'pending';
+
+create or replace function public.request_staff_registration(
+  p_kind text, p_contact_name text, p_school_name text default null,
+  p_locality text default null, p_representative_role text default null,
+  p_school_intent text default null
+)
+returns jsonb language plpgsql security definer
+set search_path = public, pg_temp as $$
+declare
+  v_request public.staff_registration_requests;
+  v_email text;
+  v_role public.app_role;
+begin
+  select u.email, p.role into v_email, v_role
+    from auth.users u join public.profiles p on p.id = u.id
+    where u.id = auth.uid() and u.email_confirmed_at is not null;
+  if v_email is null then
+    raise exception 'Sign in with a confirmed email address to request access.' using errcode = '42501';
+  end if;
+  if v_role = 'parent' then
+    raise exception 'Contact support to add staff access to a parent or guardian account.' using errcode = '42501';
+  end if;
+  if p_kind is null or p_kind not in ('teacher', 'school') then
+    raise exception 'Choose teacher or school registration.' using errcode = '22023';
+  end if;
+
+  insert into public.staff_registration_requests (
+    user_id, kind, contact_name, contact_email, school_name, locality,
+    representative_role, school_intent
+  )
+  values (
+    auth.uid(), p_kind, nullif(btrim(p_contact_name), ''), v_email,
+    case when p_kind = 'school' then nullif(btrim(p_school_name), '') end,
+    case when p_kind = 'school' then nullif(btrim(p_locality), '') end,
+    case when p_kind = 'school' then nullif(btrim(p_representative_role), '') end,
+    case when p_kind = 'school' then p_school_intent end
+  )
+  on conflict (user_id, kind) do update
+    set status = 'pending', contact_name = excluded.contact_name, contact_email = excluded.contact_email,
+      school_name = excluded.school_name, locality = excluded.locality,
+      representative_role = excluded.representative_role, school_intent = excluded.school_intent,
+      requested_at = now(), decided_at = null, decided_by = null
+    where staff_registration_requests.status = 'declined'
+  returning * into v_request;
+
+  if not found then
+    select * into v_request from public.staff_registration_requests
+      where user_id = auth.uid() and kind = p_kind;
+  end if;
+  return to_jsonb(v_request) - 'decided_by';
+end; $$;
+
+create or replace function public.review_staff_registration(
+  p_user_id uuid, p_kind text, p_approve boolean, p_requested_at timestamptz,
+  p_school_id uuid default null, p_new_school_name text default null
+)
+returns void language plpgsql security definer
+set search_path = public, pg_temp as $$
+declare
+  v_request public.staff_registration_requests;
+  v_role public.app_role;
+  v_current_school uuid;
+  v_school uuid := p_school_id;
+  v_new_school text := nullif(btrim(p_new_school_name), '');
+  v_email text;
+begin
+  if public.is_admin() is not true then
+    raise exception 'Only platform administrators can review staff requests.' using errcode = '42501';
+  end if;
+  select * into v_request from public.staff_registration_requests
+    where user_id = p_user_id and kind = p_kind for update;
+  if not found or v_request.status <> 'pending' or v_request.requested_at is distinct from p_requested_at then
+    raise exception 'The request changed. Reload the queue before reviewing it.' using errcode = '22023';
+  end if;
+  if p_approve is null then
+    raise exception 'Choose whether to approve the request.' using errcode = '22023';
+  end if;
+
+  if p_approve then
+    select u.email, p.role, p.school_id into v_email, v_role, v_current_school
+      from public.profiles p join auth.users u on u.id = p.id
+      where p.id = p_user_id and u.email_confirmed_at is not null for update of p;
+    if v_email is distinct from v_request.contact_email or v_role = 'parent' then
+      raise exception 'The account changed. Ask the applicant to confirm their details before approving.' using errcode = '22023';
+    end if;
+    if p_kind = 'school' then
+      if (v_school is null) = (v_new_school is null) then
+        raise exception 'Select an existing school or confirm a new school name.' using errcode = '22023';
+      end if;
+      if v_new_school is not null then
+        if length(v_new_school) > 160 then
+          raise exception 'Keep the verified school name under 161 characters.' using errcode = '22023';
+        end if;
+        if v_request.school_intent <> 'new' or v_current_school is not null then
+          raise exception 'Use an existing school for this request.' using errcode = '22023';
+        end if;
+        -- Serialise against school creation while checking for a near-identical name.
+        lock table public.schools in share row exclusive mode;
+        if exists (
+          select 1 from public.schools
+          where lower(regexp_replace(btrim(name), '[[:space:]]+', ' ', 'g'))
+            = lower(regexp_replace(v_new_school, '[[:space:]]+', ' ', 'g'))
+        ) then
+          raise exception 'A school with that name already exists. Select it from the school list.' using errcode = '22023';
+        end if;
+        v_school := public.create_school(v_new_school);
+      end if;
+      if v_current_school is not null and v_current_school <> v_school then
+        raise exception 'This account already belongs to another school. Review its membership first.' using errcode = '22023';
+      end if;
+      if not exists (select 1 from public.schools where id = v_school) then
+        raise exception 'The selected school no longer exists.' using errcode = '22023';
+      end if;
+      update public.profiles set school_id = v_school where id = p_user_id;
+    elsif v_school is not null or v_new_school is not null then
+      raise exception 'School membership needs a school registration request.' using errcode = '22023';
+    end if;
+
+    if v_role = 'student' then
+      perform public.set_user_role(p_user_id, 'teacher');
+    end if;
+  end if;
+
+  update public.staff_registration_requests
+    set status = case when p_approve then 'approved' else 'declined' end,
+      decided_at = now(), decided_by = auth.uid()
+    where user_id = p_user_id and kind = p_kind;
+end; $$;
+
+revoke all on function public.request_staff_registration(text, text, text, text, text, text)
+  from public, anon;
+revoke all on function public.review_staff_registration(uuid, text, boolean, timestamptz, uuid, text)
+  from public, anon;
+grant execute on function public.request_staff_registration(text, text, text, text, text, text)
+  to authenticated;
+grant execute on function public.review_staff_registration(uuid, text, boolean, timestamptz, uuid, text)
+  to authenticated;

@@ -36,6 +36,7 @@ create schema if not exists auth;
 create table if not exists auth.users (
   id                 uuid primary key default gen_random_uuid(),
   email              text,
+  email_confirmed_at timestamptz,
   raw_user_meta_data jsonb not null default '{}'::jsonb,
   -- The sign-up cap counts today's rows (schema.sql §33).
   created_at         timestamptz not null default now()

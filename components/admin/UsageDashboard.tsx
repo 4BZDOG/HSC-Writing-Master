@@ -1,3 +1,4 @@
+import StaffRegistrationQueue from './StaffRegistrationQueue';
 import React, {
   useState,
   useEffect,
@@ -246,7 +247,7 @@ const UsageDashboard: React.FC<UsageDashboardProps> = ({ isOpen, onClose, showTo
   const [extraLimit, setExtraLimit] = useState('');
   // Schools (shared quota pools, schema §12). null = the RPC is absent
   // (database pre-dates the migration) and the section hides itself.
-  const [schools, setSchools] = useState<SchoolRow[] | null>([]);
+  const [schools, setSchools] = useState<SchoolRow[] | null>(null);
   // null = the acceptance RPC is unavailable (mock mode / unmigrated database),
   // which hides the panel rather than reporting a false zero.
   const [acceptance, setAcceptance] = useState<AcceptanceRow[] | null>(null);
@@ -1142,6 +1143,14 @@ const UsageDashboard: React.FC<UsageDashboardProps> = ({ isOpen, onClose, showTo
 
               {/* Sign-up limits (schema §33). Hides itself on a database that pre-dates §33. */}
               <SignupLimitsSection isOpen={isOpen} showToast={showToast} />
+              {remote && isOpen && (
+                <StaffRegistrationQueue
+                  schools={schools}
+                  onSchoolApproved={() => {
+                    void fetchSchools().then(setSchools, () => setSchools(null));
+                  }}
+                />
+              )}
 
               {/* Schools — shared quota pools. Hidden when the database
                   pre-dates the schools migration (schema §12). */}

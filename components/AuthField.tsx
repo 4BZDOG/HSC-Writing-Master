@@ -24,6 +24,7 @@ interface AuthFieldProps {
   icon: LucideIcon;
   /** Focus this field when the screen opens. */
   autoFocus?: boolean;
+  maxLength?: number;
   /** Paint the field as wrong without a message: the card-level message says
    *  what happened, and this marks which fields it applies to. */
   invalid?: boolean;
@@ -52,6 +53,7 @@ const AuthField: React.FC<AuthFieldProps> = ({
   hint,
   revealable,
   autoFocus,
+  maxLength,
   invalid,
 }) => {
   const errorId = `${id}-error`;
@@ -98,6 +100,7 @@ const AuthField: React.FC<AuthFieldProps> = ({
             onChange={onChange}
             autoComplete={autoComplete}
             autoFocus={autoFocus}
+            maxLength={maxLength}
             aria-invalid={flagged ? true : undefined}
             aria-describedby={describedBy}
             // Caps Lock is tracked on the key events; blur clears it, because a

@@ -2,7 +2,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import { User } from '../types';
 import { authService, isDemoAuthEnabled, type SignUpAccountType } from '../services/authService';
 import { isSupabaseConfigured } from '../services/supabaseConfig';
-import { PLAN_LABELS } from '../services/entitlements';
+import {
+  readStaffRegistration,
+  setStaffRegistrationPath,
+  staffRegistrationKind,
+} from '../utils/registrationPath';
 import {
   isSignupEnabled,
   resolveAllowedDomains,
@@ -44,26 +48,32 @@ const DEMO_ACCOUNTS = [
   { username: 'parent', role: 'Parent' },
 ] as const;
 
-/**
- * The two things a new account can be. Read at call time, not at module scope:
- * the plan's name comes from `services/entitlements`.
- */
-const accountTypeOptions = (): {
-  value: SignUpAccountType;
-  label: string;
-  description: string;
-}[] => [
+const ACCOUNT_TYPE_OPTIONS = [
   {
     value: 'student',
-    label: 'I’m a student',
-    description: 'Write answers to HSC questions and get them marked.',
+    label: 'Student',
+    description: 'Practise HSC responses and get feedback on your writing.',
+    action: 'Create student account',
   },
   {
     value: 'parent',
-    label: 'I’m a parent or guardian',
-    description: `Link to your child’s account to see how they are going and pay for their ${PLAN_LABELS.plus}.`,
+    label: 'Parent or guardian',
+    description: 'Link to your child’s account to follow their progress.',
+    action: 'Create parent or guardian account',
   },
-];
+  {
+    value: 'teacher',
+    label: 'Teacher',
+    description: 'Share HSC questions in Coach or Exam mode and use sample answers in class.',
+    action: 'Create teacher account',
+  },
+  {
+    value: 'school',
+    label: 'School',
+    description: 'Set up access for teachers and students at your school.',
+    action: 'Request school setup',
+  },
+] as const;
 
 const GoogleIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24">
@@ -191,8 +201,15 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
   const [resetSentTo, setResetSentTo] = useState<string | null>(null);
   const [confirmPassword, setConfirmPassword] = useState('');
   const [displayName, setDisplayName] = useState('');
-  // Student unless the person picks otherwise: a parent account is the exception.
-  const [accountType, setAccountType] = useState<SignUpAccountType>('student');
+  const [accountType, setAccountType] = useState<SignUpAccountType>(
+    () => readStaffRegistration() ?? 'student'
+  );
+  const staffPath = staffRegistrationKind(accountType);
+  const [nameError, setNameError] = useState<string | undefined>();
+  const registrationAction = ACCOUNT_TYPE_OPTIONS.find(
+    (option) => option.value === accountType
+  )?.action;
+  const authBusy = pending !== null || oauthLoading !== null;
   const [fieldErrors, setFieldErrors] = useState<SignupFieldErrors>({});
   // Set once the account exists but needs its emailed link followed. The form
   // is replaced rather than kept alongside a success banner — leaving it there
@@ -229,7 +246,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     setFieldErrors({});
     setPassword('');
     setConfirmPassword('');
-    setAccountType('student');
+    setNameError(undefined);
   };
 
   const handleResetRequest = async () => {
@@ -268,8 +285,11 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
       allowedDomains: signupAllowedDomains(),
     });
     setFieldErrors(errors);
-    if (hasSignupErrors(errors)) return;
+    const missingName = Boolean(staffPath && !displayName.trim());
+    setNameError(missingName ? 'Enter your full name.' : undefined);
+    if (hasSignupErrors(errors) || missingName) return;
 
+    setStaffRegistrationPath(staffPath);
     setPending('submit');
     try {
       const result = await authService.signUp(username.trim(), password, displayName, accountType);
@@ -294,6 +314,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (authBusy) return;
     if (mode === 'signup') {
       await handleSignup();
       return;
@@ -322,6 +343,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     if (hasSignupErrors(errors)) return;
 
     credentialsEdited.current = false;
+    setStaffRegistrationPath(staffPath);
     setPending('submit');
     try {
       const user = await authService.login(trimmedUsername, password);
@@ -367,15 +389,21 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
       ? 'or continue with'
       : accountType === 'parent'
         ? 'Signing up as a parent or guardian'
-        : 'or sign up with';
+        : staffPath === 'teacher'
+          ? 'Continue to teacher registration'
+          : staffPath === 'school'
+            ? 'Continue to school setup'
+            : 'or sign up with';
 
   const handleOAuthLogin = async (provider: Provider) => {
     setError(null);
     setOauthLoading(provider);
     try {
-      // The picker applies to the provider buttons too. A sign-in passes no type, so
-      // it cannot carry a choice from an earlier sign-up.
-      await authService.loginWithOAuth(provider, mode === 'signup' ? accountType : undefined);
+      setStaffRegistrationPath(staffPath);
+      await authService.loginWithOAuth(
+        provider,
+        mode === 'signup' ? accountType : (staffPath ?? undefined)
+      );
     } catch (err) {
       setError(
         err instanceof Error
@@ -386,6 +414,35 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     }
   };
 
+  const providerButtons = isSupabaseConfigured && OAUTH_PROVIDERS.length > 0 && (
+    <div className={mode === 'signup' ? '' : 'mt-7'}>
+      <div className="flex items-center gap-4 mb-5">
+        <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
+        <span className="t-label text-slate-500 light:text-slate-600">{oauthHeading}</span>
+        <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
+      </div>
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(11rem,1fr))] gap-3">
+        {OAUTH_PROVIDERS.map(({ id, label, icon: Icon }) => (
+          <button
+            key={id}
+            type="button"
+            onClick={() => handleOAuthLogin(id)}
+            disabled={pending !== null || oauthLoading !== null}
+            aria-busy={oauthLoading === id || undefined}
+            className="flex-1 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 light:text-slate-700 bg-white/5 light:bg-surface-inset border-2 border-white/10 light:border-slate-500 hover:bg-white/10 light:hover:bg-surface-light active:scale-[0.98] transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--color-bg-surface))] light:focus-visible:ring-indigo-600"
+          >
+            {oauthLoading === id ? (
+              <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+            ) : (
+              <Icon />
+            )}
+            <span>Continue with {label}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+
   return (
     <div className={AUTH_PAGE}>
       <AuthBackdrop />
@@ -393,7 +450,9 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
       {/* From 1024px this is two columns: the brand, and how it works, on the
           left; the card on the right. Below that it is one column in the order
           brand, card, walkthrough, so the form is the first thing a phone shows. */}
-      <div className="relative z-10 my-auto w-full max-w-6xl grid grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-x-20 lg:items-center">
+      <div
+        className={`relative z-10 my-auto w-full max-w-6xl grid grid-cols-1 gap-8 sm:gap-10 lg:gap-x-16 lg:items-center ${mode === 'signup' ? 'lg:grid-cols-[minmax(0,1fr)_520px]' : 'lg:grid-cols-[minmax(0,1fr)_420px]'}`}
+      >
         <AuthBrand
           align="split"
           headline="Write an HSC answer. See the band it earns, and how to lift it."
@@ -403,7 +462,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
 
         {/* Main Login Card */}
         <div
-          className="w-full max-w-[420px] mx-auto lg:mx-0 relative z-10 animate-fade-in-up lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center"
+          className={`w-full mx-auto lg:mx-0 relative z-10 animate-fade-in-up lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center ${mode === 'signup' ? 'max-w-[520px]' : 'max-w-[420px]'}`}
           style={{ animationDelay: '200ms' }}
         >
           <div className={AUTH_CARD}>
@@ -472,8 +531,10 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                     <span className="font-bold text-slate-200 light:text-slate-800">
                       {confirmationSentTo}
                     </span>
-                    . Click it to activate the account, then come back and sign in. The account will
-                    not work until you do.
+                    .{' '}
+                    {staffPath
+                      ? 'Follow the link to confirm your account and continue your registration.'
+                      : 'Follow the link to confirm your account and sign in.'}
                   </p>
                   <p className="text-xs text-slate-500 light:text-slate-600 leading-relaxed">
                     Nothing arrived? Check the junk folder. School mail filters are often the
@@ -499,18 +560,33 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                     pressed and nothing said a different form was now there.
                     Sign-in's heading is visually hidden — the card is plainly
                     a sign-in card and a title would only repeat the button. */}
-                  <div className={mode === 'signin' ? 'sr-only' : 'space-y-2 mb-7'}>
+                  <div className={mode === 'signin' && !staffPath ? 'sr-only' : 'space-y-2 mb-7'}>
                     <h2
                       ref={headingRef}
                       tabIndex={-1}
                       className="text-lg font-bold text-white light:text-slate-900 outline-none"
                     >
                       {mode === 'signup'
-                        ? 'Create your account'
+                        ? 'Create your HSC Writing Master account'
                         : mode === 'reset'
                           ? 'Reset your password'
-                          : 'Sign in'}
+                          : staffPath
+                            ? `Sign in to continue ${staffPath === 'teacher' ? 'teacher registration' : 'school setup'}`
+                            : 'Sign in'}
                     </h2>
+                    {mode === 'signup' && (
+                      <p className="text-sm text-slate-400 light:text-slate-600">
+                        Already have an account?{' '}
+                        <button
+                          type="button"
+                          disabled={authBusy}
+                          className={AUTH_TEXT_LINK}
+                          onClick={() => switchMode('signin')}
+                        >
+                          Sign in
+                        </button>
+                      </p>
+                    )}
                     {mode === 'reset' && (
                       <p className="text-xs text-slate-400 light:text-slate-600 leading-relaxed">
                         Enter the email address on your account and we will send you a link to set a
@@ -519,14 +595,17 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                     )}
                   </div>
 
-                  <form onSubmit={handleSubmit} className="space-y-7">
+                  <form
+                    onSubmit={handleSubmit}
+                    className={mode === 'signup' ? 'space-y-5' : 'space-y-7'}
+                  >
                     {mode === 'signup' && (
-                      <fieldset className="space-y-2">
+                      <fieldset className="space-y-2" disabled={authBusy}>
                         <legend className="t-label block text-slate-400 light:text-slate-600 ml-1 mb-2">
-                          Which best describes you?
+                          How will you use HSC Writing Master?
                         </legend>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                          {accountTypeOptions().map((option) => {
+                          {ACCOUNT_TYPE_OPTIONS.map((option) => {
                             const checked = accountType === option.value;
                             return (
                               <label
@@ -542,7 +621,11 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                                   name="accountType"
                                   value={option.value}
                                   checked={checked}
-                                  onChange={() => setAccountType(option.value)}
+                                  onChange={() => {
+                                    setAccountType(option.value);
+                                    setNameError(undefined);
+                                    setError(null);
+                                  }}
                                   className="sr-only"
                                 />
                                 <span className="text-sm font-bold text-white light:text-slate-900">
@@ -558,82 +641,113 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                       </fieldset>
                     )}
 
-                    {mode === 'signup' && (
-                      <AuthField
-                        id="displayName"
-                        label="Full name (optional)"
-                        value={displayName}
-                        onChange={(e) => setDisplayName(e.target.value)}
-                        type="text"
-                        hint="Shown in the app. You can leave it blank."
-                        icon={UserIcon}
-                        autoComplete="name"
-                      />
+                    {mode === 'signup' && providerButtons}
+                    {mode === 'signup' && providerButtons && (
+                      <p className="text-center text-sm text-slate-400 light:text-slate-600">
+                        Or use email and password
+                      </p>
                     )}
-
-                    <AuthField
-                      id="username"
-                      label={isSupabaseConfigured ? 'Email' : 'Username'}
-                      value={username}
-                      onChange={(e) => {
-                        setUsername(e.target.value);
-                        setFieldErrors((prev) => ({ ...prev, email: undefined }));
-                        handleCredentialsEdit();
-                      }}
-                      type={isSupabaseConfigured ? 'email' : 'text'}
-                      icon={UserIcon}
-                      autoFocus
-                      autoComplete={isSupabaseConfigured ? 'email' : 'username'}
-                      error={fieldErrors.email}
-                      invalid={credentialsRejected}
-                      hint={
-                        mode === 'signup' && signupAllowedDomains().length > 0
-                          ? allowedDomainMessage(signupAllowedDomains())
-                          : undefined
+                    <div
+                      className={
+                        mode === 'signup' ? 'grid grid-cols-1 gap-4 sm:grid-cols-2' : 'space-y-7'
                       }
-                    />
+                    >
+                      {mode === 'signup' && (
+                        <AuthField
+                          id="displayName"
+                          label={staffPath ? 'Full name' : 'Full name (optional)'}
+                          value={displayName}
+                          onChange={(e) => {
+                            setDisplayName(e.target.value);
+                            setNameError(undefined);
+                          }}
+                          type="text"
+                          error={nameError}
+                          maxLength={120}
+                          hint={staffPath ? undefined : 'Shown in the app. You can leave it blank.'}
+                          icon={UserIcon}
+                          autoComplete="name"
+                        />
+                      )}
 
-                    {/* Kept mounted in reset mode, only hidden, so a password
-                      manager's association with the form survives the switch. */}
-                    <div className={mode === 'reset' ? 'hidden' : undefined}>
                       <AuthField
-                        id="password"
-                        label="Password"
-                        value={password}
+                        id="username"
+                        label={
+                          isSupabaseConfigured
+                            ? staffPath
+                              ? 'School or work email'
+                              : 'Email'
+                            : 'Username'
+                        }
+                        value={username}
                         onChange={(e) => {
-                          setPassword(e.target.value);
-                          setFieldErrors((prev) => ({ ...prev, password: undefined }));
+                          setUsername(e.target.value);
+                          setFieldErrors((prev) => ({ ...prev, email: undefined }));
                           handleCredentialsEdit();
                         }}
-                        type="password"
-                        icon={Lock}
-                        autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
-                        error={fieldErrors.password}
+                        type={isSupabaseConfigured ? 'email' : 'text'}
+                        icon={UserIcon}
+                        autoFocus={mode === 'signin' && !staffPath}
+                        autoComplete={isSupabaseConfigured ? 'email' : 'username'}
+                        error={fieldErrors.email}
                         invalid={credentialsRejected}
                         hint={
-                          mode === 'signup'
-                            ? `At least ${MIN_PASSWORD_LENGTH} characters.`
+                          mode === 'signup' && signupAllowedDomains().length > 0
+                            ? allowedDomainMessage(signupAllowedDomains())
                             : undefined
                         }
-                        revealable
                       />
+
+                      {/* Kept mounted in reset mode, only hidden, so a password
+                      manager's association with the form survives the switch. */}
+                      <div className={mode === 'reset' ? 'hidden' : undefined}>
+                        <AuthField
+                          id="password"
+                          label="Password"
+                          value={password}
+                          onChange={(e) => {
+                            setPassword(e.target.value);
+                            setFieldErrors((prev) => ({ ...prev, password: undefined }));
+                            handleCredentialsEdit();
+                          }}
+                          type="password"
+                          icon={Lock}
+                          autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
+                          error={fieldErrors.password}
+                          invalid={credentialsRejected}
+                          hint={
+                            mode === 'signup'
+                              ? `At least ${MIN_PASSWORD_LENGTH} characters.`
+                              : undefined
+                          }
+                          revealable
+                        />
+                      </div>
+
+                      {mode === 'signup' && (
+                        <AuthField
+                          id="confirmPassword"
+                          label="Confirm password"
+                          value={confirmPassword}
+                          onChange={(e) => {
+                            setConfirmPassword(e.target.value);
+                            setFieldErrors((prev) => ({ ...prev, confirmPassword: undefined }));
+                          }}
+                          type="password"
+                          icon={Lock}
+                          autoComplete="new-password"
+                          error={fieldErrors.confirmPassword}
+                          revealable
+                        />
+                      )}
                     </div>
 
-                    {mode === 'signup' && (
-                      <AuthField
-                        id="confirmPassword"
-                        label="Confirm password"
-                        value={confirmPassword}
-                        onChange={(e) => {
-                          setConfirmPassword(e.target.value);
-                          setFieldErrors((prev) => ({ ...prev, confirmPassword: undefined }));
-                        }}
-                        type="password"
-                        icon={Lock}
-                        autoComplete="new-password"
-                        error={fieldErrors.confirmPassword}
-                        revealable
-                      />
+                    {mode === 'signup' && staffPath && (
+                      <p className="text-sm text-slate-400 light:text-slate-600">
+                        {staffPath === 'teacher'
+                          ? 'After signing in, send a request so we can verify your teaching access.'
+                          : 'After signing in, tell us which school you represent so we can verify your request.'}
+                      </p>
                     )}
 
                     {error && (
@@ -668,7 +782,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                       ) : (
                         <>
                           {mode === 'signup'
-                            ? 'Create account'
+                            ? registrationAction
                             : mode === 'reset'
                               ? 'Send reset link'
                               : 'Sign in'}
@@ -703,17 +817,16 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                             </button>
                           </p>
                         )}
-                        {signupAvailable() && (
+                        {mode === 'signin' && signupAvailable() && (
                           <p className="text-center text-xs text-slate-400 light:text-slate-600">
-                            {mode === 'signin'
-                              ? "Don't have an account? "
-                              : 'Already have an account? '}
+                            Don’t have an account?{' '}
                             <button
                               type="button"
-                              onClick={() => switchMode(mode === 'signin' ? 'signup' : 'signin')}
+                              disabled={authBusy}
+                              onClick={() => switchMode('signup')}
                               className={AUTH_TEXT_LINK}
                             >
-                              {mode === 'signin' ? 'Create one' : 'Sign in'}
+                              Create one
                             </button>
                           </p>
                         )}
@@ -723,38 +836,14 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                 </>
               )}
 
-              {isSupabaseConfigured && OAUTH_PROVIDERS.length > 0 && (
-                <div className="mt-7">
-                  <div className="flex items-center gap-4 mb-5">
-                    <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
-                    <span className="t-label text-slate-500 light:text-slate-600">
-                      {oauthHeading}
-                    </span>
-                    <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
-                  </div>
-                  <div className="flex gap-3">
-                    {OAUTH_PROVIDERS.map(({ id, label, icon: Icon }) => (
-                      <button
-                        key={id}
-                        type="button"
-                        onClick={() => handleOAuthLogin(id)}
-                        disabled={pending !== null || oauthLoading !== null}
-                        aria-busy={oauthLoading === id || undefined}
-                        className="flex-1 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 light:text-slate-700 bg-white/5 light:bg-surface-inset border-2 border-white/10 light:border-slate-500 hover:bg-white/10 light:hover:bg-surface-light active:scale-[0.98] transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--color-bg-surface))] light:focus-visible:ring-indigo-600"
-                        title={`Sign in with ${label}`}
-                      >
-                        {oauthLoading === id ? (
-                          <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
-                        ) : (
-                          <Icon />
-                        )}
-                        {/* `sr-only`, not `hidden`, below `sm`: a phone has room
-                          for the logo only, but the button still needs a name. */}
-                        <span className="sr-only sm:not-sr-only">{label}</span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
+              {mode === 'signin' && !confirmationSentTo && providerButtons}
+
+              {!isSupabaseConfigured && (
+                <p className="mt-7 text-center text-sm text-slate-400 light:text-slate-600">
+                  <a href="https://hsc-writing-master.vercel.app/" className={AUTH_TEXT_LINK}>
+                    Create an account on the hosted site
+                  </a>
+                </p>
               )}
 
               <div className="mt-7 space-y-2.5">

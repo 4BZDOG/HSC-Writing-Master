@@ -1,3 +1,4 @@
+import type { StaffRegistrationKind } from '../utils/registrationPath';
 import React, { lazy, Suspense } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { Course, StatePath, Topic, User } from '../types';
@@ -99,6 +100,7 @@ interface AppModalsProps {
   user: User | null;
   onUpdateUser: (user: User) => void;
   onLogout: () => void;
+  onOpenStaffRegistration?: (kind: StaffRegistrationKind) => void;
   /** Carries on with the marking that asked for a course the server found already included. */
   onCourseIncluded?: () => void;
 }
@@ -119,6 +121,7 @@ const AppModals: React.FC<AppModalsProps> = ({
   user,
   onUpdateUser,
   onLogout,
+  onOpenStaffRegistration,
   onCourseIncluded,
 }) => {
   const { currentCourse, currentTopic, currentSubTopic, currentDotPoint } = currentSelection;
@@ -659,6 +662,13 @@ const AppModals: React.FC<AppModalsProps> = ({
               courses={courses}
               onUpdateUser={onUpdateUser}
               onLogout={onLogout}
+              onOpenStaffRegistration={
+                onOpenStaffRegistration &&
+                ((kind) => {
+                  closeModal('userProfile');
+                  onOpenStaffRegistration(kind);
+                })
+              }
               /*
                * Each of these three HANDS OFF to another modal, so the profile
                * closes behind them.

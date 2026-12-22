@@ -1,3 +1,8 @@
+import {
+  authReturnUrl,
+  staffRegistrationKind,
+  type StaffRegistrationKind,
+} from '../utils/registrationPath';
 import { User, UserRole, UserPreferences, UserStats } from '../types';
 import {
   safeSetItem,
@@ -94,10 +99,10 @@ const MOCK_USERS: Record<string, { password: string; role: UserRole; name: strin
 
 /**
  * What kind of account a sign-up creates. A student is the default and sends
- * no account type at all, which is what `handle_new_user` has always assumed.
- * Only `parent` is sent, as `options.data.account_type`.
+ * no account type at all. Only `parent` is sent to the profile trigger.
+ * Staff selections route to an access request after sign-in.
  */
-export type SignUpAccountType = 'student' | 'parent';
+export type SignUpAccountType = 'student' | 'parent' | StaffRegistrationKind;
 
 /**
  * The demo (mock) accounts exist for local development and evaluation. A
@@ -421,16 +426,30 @@ export const PASSWORD_RESET_QUERY = `?${PASSWORD_RESET_PARAM}`;
  */
 const clearAuthRedirectParams = (): void => {
   try {
-    if (typeof window === 'undefined') return;
+    const url = new URL(window.location.href);
+    for (const name of [
+      'code',
+      'error',
+      'error_code',
+      'error_description',
+      'access_token',
+      'refresh_token',
+      'type',
+    ]) {
+      url.searchParams.delete(name);
+    }
+    if (url.searchParams.get('mode') === 'reset') url.searchParams.delete('mode');
     if (
-      /access_token=|refresh_token=|[?&]code=|mode=reset|type=recovery/.test(
-        window.location.hash + window.location.search
+      /(?:^#|&)(?:access_token|refresh_token|type|error|error_code|error_description)=/.test(
+        url.hash
       )
     ) {
-      window.history.replaceState({}, '', window.location.pathname);
+      url.hash = '';
     }
+    if (url.href !== window.location.href)
+      window.history.replaceState(window.history.state, '', url);
   } catch {
-    // Non-fatal: a blocked history write leaves a messy URL, nothing worse.
+    // Auth has already completed.
   }
 };
 
@@ -733,7 +752,7 @@ export const authService = {
         },
         // Same base-path reasoning as loginWithOAuth: origin alone drops the
         // sub-path on Pages-style hosting and the confirmation link 404s.
-        emailRedirectTo: `${window.location.origin}${import.meta.env.BASE_URL ?? '/'}`,
+        emailRedirectTo: authReturnUrl(staffRegistrationKind(accountType)),
       },
     });
 
@@ -899,24 +918,22 @@ export const authService = {
   },
 
   /**
-   * `accountType` is the sign-up form's choice. Only `parent` matters: it is kept
-   * in the browser because the redirect leaves the page and `signInWithOAuth`
-   * cannot carry it, and handleOAuthCallback applies it on return. A sign-in
-   * passes nothing, which also clears any choice left from an earlier sign-up.
+   * Supabase keeps the account identity. The parent choice uses the existing
+   * claim flow, and staff choices return to an authenticated request form.
    */
   loginWithOAuth: async (provider: Provider, accountType?: SignUpAccountType): Promise<void> => {
     const supabase = await getSupabase();
     if (!supabase) {
       throw new Error('OAuth login requires Supabase to be configured.');
     }
-    rememberPendingAccountType(accountType);
+    rememberPendingAccountType(accountType === 'parent' ? accountType : undefined);
     const { error } = await supabase.auth.signInWithOAuth({
       provider,
       options: {
         // Origin alone drops the base path on sub-path hosting (GitHub Pages
         // serves at /<repo>/) — the provider would bounce the user to a 404
         // and the session tokens would never reach the app.
-        redirectTo: `${window.location.origin}${import.meta.env.BASE_URL ?? '/'}`,
+        redirectTo: authReturnUrl(staffRegistrationKind(accountType)),
         // School computers are shared: always let the student pick the account
         // rather than silently reusing whoever signed in last. This applied to
         // Google alone, which missed the provider a DoE school actually uses —
@@ -924,6 +941,7 @@ export const authService = {
         // into the first one's account, with their drafts and their marks.
         // Entra and GitHub take the same parameter.
         queryParams: { prompt: 'select_account' },
+        ...(provider === 'azure' ? { scopes: 'email' } : {}),
       },
     });
     // A provider that is not switched on in the Supabase dashboard fails here
@@ -960,6 +978,17 @@ export const authService = {
     // not.
     if (authService.isPasswordRecovery()) return null;
 
+    const authQuery = new URLSearchParams(window.location.search);
+    const authFragment = new URLSearchParams(window.location.hash.slice(1));
+    const redirectError = authQuery.get('error') ?? authFragment.get('error');
+    if (redirectError) {
+      clearPendingAccountType();
+      clearAuthRedirectParams();
+      throw new Error(
+        'Sign-in was cancelled or blocked. Try the account picker again, or use your email and password.'
+      );
+    }
+
     // supabase-js processes the provider redirect (URL hash tokens or PKCE
     // ?code exchange) ASYNCHRONOUSLY after the client is created. On a fast
     // mount, getSession() runs before that finishes and reports no session —
@@ -971,9 +1000,7 @@ export const authService = {
     let session = (await client.auth.getSession()).data.session;
 
     if (!session) {
-      const url = `${window.location.hash}${window.location.search}`;
-      const isOAuthReturn = /access_token=|refresh_token=|[?&]code=/.test(url);
-      if (!isOAuthReturn) return null;
+      if (!authQuery.has('code') && !authFragment.has('access_token')) return null;
 
       session = await new Promise((resolve) => {
         const timer = setTimeout(() => {
@@ -991,26 +1018,15 @@ export const authService = {
         });
       });
     }
-    if (!session?.user) return null;
+    if (!session?.user) {
+      clearPendingAccountType();
+      clearAuthRedirectParams();
+      throw new Error('Sign-in could not finish. Try again, or use your email and password.');
+    }
     const authUser = session.user;
 
-    // Domain gate on the SSO path.
-    //
-    // The allowlist previously covered self-registration only, which restricted
-    // nothing: a multi-tenant Entra registration — the account type a school
-    // needs so students can sign in — accepts ANY Microsoft work or school
-    // account in the world, and Google accepts any Google account. Either way
-    // the arrival lands as a `student` with a daily AI budget on this
-    // deployment's provider key.
-    //
-    // Be clear about what this is: the account row already exists by the time
-    // the app sees it (GoTrue inserts into auth.users, and handle_new_user
-    // creates the profile, before the redirect returns). This refuses the
-    // SESSION — the person cannot use the app or spend a quota unit — but it
-    // does not prevent the row. The authoritative control is a SINGLE-TENANT
-    // Entra app registration pinned to the school's tenant, which stops the
-    // sign-in ever reaching us. This is the layer that works regardless of how
-    // the provider is configured.
+    // Mirror the deployment's client sign-in policy. Supabase's Before User
+    // Created hook enforces the account creation policy for password and OAuth.
     const allowedDomains = resolveAllowedDomains(import.meta.env);
     if (allowedDomains.length > 0 && !isEmailDomainAllowed(authUser.email ?? '', allowedDomains)) {
       // Drop the session before raising, or the rejected user stays signed in
@@ -1020,6 +1036,7 @@ export const authService = {
         window.localStorage.removeItem(STORAGE_KEYS.AUTH_USER);
       }
       clearPendingAccountType();
+      clearAuthRedirectParams();
       throw new Error(
         `${authUser.email ?? 'That account'} cannot be used here. ` +
           allowedDomainMessage(allowedDomains)

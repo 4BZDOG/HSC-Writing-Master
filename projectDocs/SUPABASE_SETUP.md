@@ -339,27 +339,57 @@ account via email:
 
 Turn it back on before real users are added.
 
-### Add OAuth providers (recommended for schools)
+### Add Google and Microsoft sign-in
 
-Supabase supports Google, Microsoft (Azure/Entra), GitHub, and more:
+In the provider console, register an OAuth web app. Add the exact **Callback URL**
+shown in Supabase → **Authentication → Providers** as the provider’s authorised
+redirect URI. It normally looks like `https://<project-ref>.supabase.co/auth/v1/callback`.
+Copy the provider client ID and secret straight into its Supabase provider settings.
 
-1. Supabase dashboard → **Authentication** → **Providers**.
-2. Enable the provider you want and follow Supabase's instructions to set up
-   the OAuth app.
-3. Set `VITE_OAUTH_PROVIDERS` to the providers you enabled — e.g.
-   `VITE_OAUTH_PROVIDERS=azure` — and redeploy.
+- **Google.** In Google Auth Platform, configure the consent screen and create a
+  **Web application** OAuth client. Select an **External** audience for personal
+  Google accounts and managed accounts outside your own organisation. Add pilot
+  accounts as test users while the app is in testing. A managed account such as
+  `@education.nsw.gov.au` may require the organisation to approve the app.
+- **Microsoft.** In Microsoft Entra → **App registrations**, select
+  **Accounts in any organisational directory and personal Microsoft accounts**
+  for a deployment that supports both. Register the Supabase callback under
+  **Web**, create a client secret, and use the common tenant endpoint in
+  Supabase. The app requests the email scope. A school-only deployment can
+  instead use its single-tenant registration and the matching tenant URL.
+  Check school tenant consent with the administrator.
 
-Step 3 is not optional bookkeeping. The login page draws a button for every
-provider in that list, and a button for a provider Supabase has **not** got
-configured sends the user off to an error and back. Leaving the variable unset
-draws all three, which is wrong for almost every deployment. `none` hides the
-section entirely.
+In Supabase **URL Configuration**, allow the production app URL and the exact preview
+or development origins you use, including the auth return paths described above.
+Verify that the provider callback returns to the selected registration path and
+preserves assignment links. Preserve the **Before User Created** hook and keep its
+allowed-domain policy consistent with `VITE_ALLOWED_EMAIL_DOMAINS`. For deployments
+that accept personal accounts, set both policies to permit the intended accounts.
 
-For a NSW DoE school, `azure` is the one that matters: staff and students
-already hold `@education.nsw.gov.au` Entra accounts, so SSO both provisions
-them and removes the password-reset problem above. See `DEPLOYMENT.md` for the
-Entra app registration steps (prefer the single-tenant account type — see the
-account-type warning in DEPLOYMENT.md).
+In Vercel, set `VITE_OAUTH_PROVIDERS=google,azure` only after both are configured, or
+set `google` or `azure` to enable one. Use `none` when neither is configured.
+Redeploy after changing this client setting. Keep all provider credentials in Supabase.
+
+### Review teacher and school registrations
+
+Apply the current `supabase/schema.sql` before testing the staff paths. Hosted users
+can choose **Teacher** or **School** when signing up, then submit a request after
+confirming their email or completing provider sign-in. Returning users can open
+**Profile → Settings → Teacher and school access** to submit a request or check its
+status.
+
+Platform administrators review the queue under **AI Usage Dashboard → Teacher and school requests**.
+Verify someone’s staff role and school independently before you approve. For a
+school request, explicitly select an existing school or enter its verified name
+when it needs a new record. The shared NSW Department of Education email domain
+does not identify the person’s campus or role. Approval gives verified staff access
+and attaches a school representative to the verified school. Billing starts separately
+through the current school licence flow. A parent or guardian account retains its role
+and can contact support about staff access.
+
+Test both provider buttons in a hosted preview with personal and authorised school
+accounts. Also exercise cancellation, the account picker on a shared browser, a
+blocked domain, and email sign-in with the provider buttons disabled.
 
 ---
 

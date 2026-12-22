@@ -1,3 +1,4 @@
+import type { StaffRegistrationKind } from '../utils/registrationPath';
 import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import { Course, User, UserPreferences } from '../types';
@@ -73,6 +74,7 @@ interface UserProfileModalProps {
   user: User;
   onUpdateUser: (user: User) => void;
   onLogout: () => void;
+  onOpenStaffRegistration?: (kind: StaffRegistrationKind) => void;
   /** Re-open the quick-start guide. */
   onOpenQuickStart?: () => void;
   /** Open the guide straight on its plan-comparison tab. */
@@ -370,6 +372,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
   user,
   onUpdateUser,
   onLogout,
+  onOpenStaffRegistration,
   onOpenQuickStart,
   onComparePlans,
   onOpenLegal,
@@ -1324,6 +1327,30 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                             </button>
                           );
                         })}
+                    </div>
+                  </section>
+                )}
+
+                {onOpenStaffRegistration && (
+                  <section aria-labelledby="profile-registration-heading" className="space-y-3">
+                    <h3 id="profile-registration-heading" className={PROFILE_SECTION_TITLE}>
+                      Teacher and school access
+                    </h3>
+                    <div className={`${settingsCard} flex flex-wrap gap-x-5 gap-y-2 p-5`}>
+                      <button
+                        type="button"
+                        className="min-h-11 text-sm font-semibold text-accent underline underline-offset-4"
+                        onClick={() => onOpenStaffRegistration('teacher')}
+                      >
+                        Teacher access
+                      </button>
+                      <button
+                        type="button"
+                        className="min-h-11 text-sm font-semibold text-accent underline underline-offset-4"
+                        onClick={() => onOpenStaffRegistration('school')}
+                      >
+                        School setup
+                      </button>
                     </div>
                   </section>
                 )}

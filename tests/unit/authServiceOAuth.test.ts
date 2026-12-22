@@ -84,6 +84,18 @@ describe('loginWithOAuth', () => {
     expect(call.options.redirectTo).toBe(`${window.location.origin}/`);
   });
 
+  it('keeps a school registration and the assignment path in the Microsoft callback URL', async () => {
+    window.history.replaceState({}, '', '/?assign=school,question&assignMode=exam');
+    signInWithOAuthMock.mockResolvedValue({ data: {}, error: null });
+    await authService.loginWithOAuth('azure', 'school');
+    const { options } = signInWithOAuthMock.mock.calls[0][0];
+    const redirect = new URL(options.redirectTo);
+    expect(redirect.searchParams.get('assign')).toBe('school,question');
+    expect(redirect.searchParams.get('assignMode')).toBe('exam');
+    expect(redirect.searchParams.get('registration')).toBe('school');
+    expect(options.scopes).toBe('email');
+  });
+
   /**
    * A provider that is not switched on in the Supabase dashboard — which is
    * EVERY provider on a new project — fails with "Unsupported provider". That
@@ -132,6 +144,30 @@ describe('loginWithOAuth', () => {
 });
 
 describe('handleOAuthCallback', () => {
+  it('keeps the chosen path and assignment when an OAuth return is cancelled', async () => {
+    window.history.replaceState(
+      {},
+      '',
+      '/?registration=teacher&assign=school,question#error=access_denied'
+    );
+    await expect(authService.handleOAuthCallback()).rejects.toThrow(/cancelled or blocked/);
+    expect(window.location.hash).toBe('');
+    expect(new URLSearchParams(window.location.search).get('registration')).toBe('teacher');
+    expect(new URLSearchParams(window.location.search).get('assign')).toBe('school,question');
+    expect(rpcMock).not.toHaveBeenCalled();
+  });
+
+  it('cleans up a successful return and preserves the school path without claiming a role', async () => {
+    window.history.replaceState({}, '', '/?registration=school&assignMode=coach&code=test');
+    getSessionMock.mockResolvedValue({ data: { session: { user: sessionUser } } });
+    expect((await authService.handleOAuthCallback())?.role).toBe('user');
+    const params = new URLSearchParams(window.location.search);
+    expect(params.get('registration')).toBe('school');
+    expect(params.get('assignMode')).toBe('coach');
+    expect(params.has('code')).toBe(false);
+    expect(rpcMock).not.toHaveBeenCalledWith('claim_parent_account');
+  });
+
   it('returns null quickly on a plain visit (no session, no OAuth markers)', async () => {
     getSessionMock.mockResolvedValue({ data: { session: null } });
     const user = await authService.handleOAuthCallback();
