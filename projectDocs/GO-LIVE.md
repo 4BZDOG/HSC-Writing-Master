@@ -116,7 +116,9 @@ Without these, the confirmation email and password reset links fail.
 
 Leave **email confirmation** on. Supabase's built-in email sender only sends a few emails an
 hour, which is fine for testing; set up your own SMTP (Authentication → Emails) before a
-whole class signs up.
+whole class signs up. Then paste the two branded templates from `supabase/email-templates/`
+into **Authentication → Emails → Templates** (steps in `projectDocs/SUPABASE_SETUP.md`, under
+Email templates).
 
 ### 4. GitHub: three secrets for the setup workflow
 
