@@ -33,6 +33,7 @@ import {
   CREATOR_PRIMARY_BUTTON,
   CREATOR_FIELD_LABEL,
   CREATOR_INPUT,
+  CREATOR_SELECT,
 } from '../utils/creatorChrome';
 
 interface CourseCreatorModalProps {
@@ -282,7 +283,7 @@ const CourseCreatorModal: React.FC<CourseCreatorModalProps> = ({
                 id="course-faculty"
                 value={subject}
                 onChange={(e) => setSubject(e.target.value as SubjectArea | '')}
-                className={CREATOR_INPUT}
+                className={CREATOR_SELECT}
               >
                 <option value="">
                   {courseName.trim()
