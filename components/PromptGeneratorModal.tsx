@@ -594,7 +594,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
                 <div className="flex items-center justify-between gap-3 mb-6">
                   <h4 className="text-sm font-bold text-white light:text-slate-900 flex items-center gap-3">
                     <Briefcase
-                      className="w-5 h-5 text-blue-400 light:text-blue-700"
+                      className="w-5 h-5 text-indigo-400 light:text-indigo-700"
                       aria-hidden="true"
                     />
                     Scenario
@@ -607,7 +607,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
                     aria-checked={includeScenario}
                     aria-label="Include a scenario"
                     onClick={() => setIncludeScenario((v) => !v)}
-                    className={`min-h-11 sm:min-h-0 flex items-center gap-2.5 pl-3 pr-1.5 py-1.5 rounded-full border transition-all ${includeScenario ? 'bg-blue-500/10 border-blue-500/30 text-blue-300 light:text-blue-700' : 'bg-white/[0.03] light:bg-slate-100 border-white/10 light:border-slate-300 text-slate-400 light:text-slate-600'}`}
+                    className={`min-h-11 sm:min-h-0 flex items-center gap-2.5 pl-3 pr-1.5 py-1.5 rounded-full border transition-all ${includeScenario ? 'bg-indigo-500/10 border-indigo-500/30 text-indigo-300 light:text-indigo-700' : 'bg-white/[0.03] light:bg-slate-100 border-white/10 light:border-slate-300 text-slate-400 light:text-slate-600'}`}
                     title={
                       includeScenario
                         ? 'Scenario on — a context paragraph will be written'
@@ -616,7 +616,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
                   >
                     <span className="t-label">{includeScenario ? 'Scenario' : 'No scenario'}</span>
                     <span
-                      className={`relative w-9 h-5 rounded-full transition-colors ${includeScenario ? 'bg-blue-500' : 'bg-slate-600'}`}
+                      className={`relative w-9 h-5 rounded-full transition-colors ${includeScenario ? 'bg-indigo-500' : 'bg-slate-600'}`}
                     >
                       <span
                         className={`absolute top-0.5 w-4 h-4 rounded-full bg-white shadow-sm transition-all ${includeScenario ? 'left-[1.15rem]' : 'left-0.5'}`}
@@ -632,7 +632,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
                         type="button"
                         aria-pressed={scenarioType === type.id}
                         onClick={() => setScenarioType(type.id)}
-                        className={`flex items-center gap-4 p-4 rounded-2xl border text-left transition-all duration-300 ${scenarioType === type.id ? 'bg-blue-500/10 border-blue-500/30 shadow-lg' : 'bg-white/[0.03] light:bg-slate-50 border-white/5 light:border-slate-200 hover:bg-white/[0.05] light:hover:bg-slate-100'}`}
+                        className={`flex items-center gap-4 p-4 rounded-2xl border text-left transition-all duration-300 ${scenarioType === type.id ? 'bg-indigo-500/10 border-indigo-500/30 shadow-lg' : 'bg-white/[0.03] light:bg-slate-50 border-white/5 light:border-slate-200 hover:bg-white/[0.05] light:hover:bg-slate-100'}`}
                       >
                         <div
                           className={`p-2 rounded-xl flex-shrink-0 transition-colors ${scenarioType === type.id ? 'bg-indigo-600 text-white shadow-lg' : 'bg-black/20 light:bg-slate-200 text-muted'}`}
@@ -653,7 +653,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
                 ) : (
                   <div className="flex items-center gap-3 p-5 rounded-2xl border border-dashed border-white/10 light:border-slate-300 bg-white/[0.02] light:bg-slate-50 text-slate-400 light:text-slate-600">
                     <Info
-                      className="w-4 h-4 shrink-0 text-blue-400 light:text-blue-700"
+                      className="w-4 h-4 shrink-0 text-indigo-400 light:text-indigo-700"
                       aria-hidden="true"
                     />
                     <p className="text-xs font-medium leading-relaxed">
