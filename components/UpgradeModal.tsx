@@ -51,6 +51,14 @@ const lockLabelFor = (feature?: PremiumFeatureKey): string =>
     : PLAN_SHORT_LABELS.plus;
 
 /**
+ * The "Coming soon" tag for a plan that is not on sale. Opaque, like the lock chip, so it
+ * keeps its contrast on a band-coloured header; grey and dashed, so it does not look like
+ * the amber lock that opens a purchase.
+ */
+const soonChip = (className = ''): string =>
+  `t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg border border-dashed border-slate-500 bg-slate-100 text-slate-700 dark:border-slate-400 dark:bg-slate-800 dark:text-slate-200 ${className}`;
+
+/**
  * Small amber lock chip for a gated-but-visible control. Uses the SHORT plan
  * label ("Plus", "School") because a chip sits inline beside a control's own
  * label and has no room for the full name; everything with room — the overlay
@@ -98,12 +106,14 @@ export const PlusLockChip: React.FC<{
     ? 'w-2.5 h-2.5 min-[1600px]:hidden'
     : compactOnPhone
       ? 'w-2.5 h-2.5 sm:hidden'
-      : '';
+      : 'w-2.5 h-2.5';
   const chip = `t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-amber-100 border border-amber-500/50 text-amber-800 dark:bg-amber-950 dark:border-amber-400/40 dark:text-amber-200 ${className}`;
   const label = lockLabelFor(feature);
   return label === PLAN_SHORT_LABELS.plus && !isPlusOnSale() ? (
     // Plus is not on sale, so a lock would promise a purchase. Coming soon says the truth.
-    <span className={chip} title={wordClass ? 'Coming soon' : undefined}>
+    // It is grey and dashed, not amber: amber is the colour of a lock you can open today,
+    // and a student who reads it as a warning has been told something that is not so.
+    <span className={soonChip(className)} title={wordClass ? 'Coming soon' : undefined}>
       {soonIconClass && <Clock aria-hidden="true" className={soonIconClass} />}
       {wordClass ? <span className={wordClass}>Coming soon</span> : 'Coming soon'}
     </span>
@@ -147,15 +157,23 @@ export const ContentLockOverlay: React.FC<{
         <p className="text-xs leading-relaxed text-[rgb(var(--color-text-secondary))]">
           {access.explanation}
         </p>
-        {access.cta !== 'none' && (
-          <button
-            onClick={() =>
-              window.dispatchEvent(new CustomEvent(UPGRADE_REQUEST_EVENT, { detail: { feature } }))
-            }
-            className="t-label min-h-11 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 active:scale-[0.98] transition-all"
-          >
-            {access.ctaLabel}
-          </button>
+        {access.cta === 'upgrade' && !isPlusOnSale() ? (
+          // Nothing to buy yet, so nothing to press: a button labelled "Coming soon" that
+          // opened a dialog saying the same thing promised a purchase it could not make.
+          <span className={soonChip('px-3 py-1.5 text-xs')}>{access.ctaLabel}</span>
+        ) : (
+          access.cta !== 'none' && (
+            <button
+              onClick={() =>
+                window.dispatchEvent(
+                  new CustomEvent(UPGRADE_REQUEST_EVENT, { detail: { feature } })
+                )
+              }
+              className="t-label min-h-11 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 active:scale-[0.98] transition-all"
+            >
+              {access.ctaLabel}
+            </button>
+          )
         )}
       </div>
     </div>
@@ -333,6 +351,23 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
   const offersCheckout = access.cta === 'upgrade' && stripeReady;
   const offersParentRoute = offersCheckout && user?.role === 'user' && guardianAvailable();
   const perkKeys = planFeatureKeys(requiredPlan);
+  /**
+   * The header is the loudest thing in the prompt, and amber means "buy this now". While
+   * Plus is not on sale the prompt is an explanation, so it takes the neutral surface
+   * and the grey tag, and the amber stays for a purchase that can be made.
+   */
+  const headerTone = stripeReady
+    ? 'bg-amber-400 text-slate-900'
+    : 'bg-[rgb(var(--color-bg-surface-inset))] text-[rgb(var(--color-text-primary))] light:bg-slate-100 light:text-slate-900';
+  const closeTone = stripeReady
+    ? 'bg-black/10 hover:bg-black/20 text-slate-900'
+    : 'bg-white/10 hover:bg-white/15 text-[rgb(var(--color-text-primary))] light:bg-black/5 light:hover:bg-black/10 light:text-slate-900';
+  const crownTone = stripeReady
+    ? 'bg-white/25 backdrop-blur border border-white/40 shadow-lg'
+    : 'bg-white/10 border border-white/15 light:bg-white light:border-slate-300';
+  const eyebrowTone = stripeReady
+    ? 'text-slate-900/80'
+    : 'text-[rgb(var(--color-text-muted))] light:text-slate-600';
 
   /**
    * Lead with what actually just happened.
@@ -397,9 +432,11 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
       aria-modal="true"
       aria-labelledby="upgrade-modal-title"
     >
-      <div className="clip-stable w-full max-w-md rounded-surface bg-[rgb(var(--color-bg-surface))] frame-ring border-amber-400/40 shadow-[0_32px_96px_-16px_rgba(0,0,0,0.7)] overflow-hidden animate-fade-in-up flex flex-col max-h-[90vh]">
-        {/* Golden header */}
-        <div className="relative px-6 py-6 bg-amber-400 text-slate-900 overflow-hidden shrink-0">
+      <div
+        className={`clip-stable w-full max-w-md rounded-surface bg-[rgb(var(--color-bg-surface))] frame-ring ${stripeReady ? 'border-amber-400/40' : 'border-white/10 light:border-slate-300'} shadow-[0_32px_96px_-16px_rgba(0,0,0,0.7)] overflow-hidden animate-fade-in-up flex flex-col max-h-[90vh]`}
+      >
+        {/* Golden header while a purchase is on offer; neutral while Plus is not on sale. */}
+        <div className={`relative px-6 py-6 overflow-hidden shrink-0 ${headerTone}`}>
           <button
             onClick={close}
             aria-label="Close"
@@ -409,17 +446,19 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
                EVERY width, not just on a phone. The close button on the
                highest-intent surface in the product did nothing; the only ways
                out were "Maybe later", Escape or the backdrop. */
-            className="absolute top-3 right-3 w-11 h-11 flex items-center justify-center rounded-xl bg-black/10 hover:bg-black/20 text-slate-900 transition-colors z-20"
+            className={`absolute top-3 right-3 w-11 h-11 flex items-center justify-center rounded-xl transition-colors z-20 ${closeTone}`}
           >
             <X className="w-4 h-4" />
           </button>
           <div className="flex items-center gap-4 relative z-10">
-            <div className="w-14 h-14 shrink-0 rounded-2xl bg-white/25 backdrop-blur border border-white/40 flex items-center justify-center shadow-lg">
+            <div
+              className={`w-14 h-14 shrink-0 rounded-2xl flex items-center justify-center ${crownTone}`}
+            >
               <Crown className="w-7 h-7" />
             </div>
             {/* Room for the close button: a long title must not run under it on a phone. */}
             <div className="min-w-0 pr-10">
-              <span className="t-label text-slate-900/80 block">{eyebrow}</span>
+              <span className={`t-label block ${eyebrowTone}`}>{eyebrow}</span>
               <h2
                 id="upgrade-modal-title"
                 className="text-xl font-black tracking-tight leading-tight"

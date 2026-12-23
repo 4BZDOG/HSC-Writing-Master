@@ -83,13 +83,14 @@ describe('redacted free-tier feedback is presented as locked', () => {
   it('draws an unlock affordance for each redacted panel, not just one', () => {
     renderDisplay();
 
-    // The improved-answer section has its own upgrade button outside any
-    // overlay, so only the buttons inside an overlay count here.
+    // The improved-answer section has its own upgrade control outside any
+    // overlay, so only the controls inside an overlay count here. While Plus is not on
+    // sale an overlay's control is a "Coming soon" tag, not a button.
     const overlays = screen
-      .getAllByRole('button', {
-        name: new RegExp(`(upgrade to ${planLabelForFeature('fullFeedback')}|coming soon)`, 'i'),
-      })
-      .filter((button) => button.closest('.absolute.inset-0') !== null);
+      .getAllByText(
+        new RegExp(`(upgrade to ${planLabelForFeature('fullFeedback')}|coming soon)`, 'i')
+      )
+      .filter((label) => label.closest('.absolute.inset-0') !== null);
     expect(overlays).toHaveLength(2);
   });
 
@@ -105,9 +106,9 @@ describe('redacted free-tier feedback is presented as locked', () => {
 
     // The placeholder is inside it…
     expect(growth?.textContent).toContain(LOCKED_FEEDBACK_PLACEHOLDER);
-    // …and so is the reason it is there, with something to click.
+    // …and so is the reason it is there, and the overlay that carries it.
     expect(growth?.textContent).toMatch(/Plus|Coming soon/i);
-    expect(growth?.querySelector('button')).not.toBeNull();
+    expect(growth?.querySelector('.absolute.inset-0')).not.toBeNull();
   });
 
   it('leaves the free tier its promised summary untouched', () => {
