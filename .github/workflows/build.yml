@@ -327,10 +327,16 @@ jobs:
       # `--project` and `--shard` pick this leg's slice. PW_SERVERS keeps the
       # leg to the one Vite dev server it talks to: the Supabase project needs
       # the second, with its stub env; everything else needs only the first.
+      # The WebKit legs run one worker, not the default two. They share a
+      # runner with both Vite dev servers, and a starved worker fails as a
+      # timeout rather than as slowness (see playwright.config.ts). On the red
+      # run the WebKit shard's unrelated flows took 30 to 100% longer than on
+      # the green run before it, and the slowest flows ran into their budgets.
       - name: Run E2E tests
         run: npx playwright test --project="${{ matrix.project }}" --shard=${{ matrix.shard }}/${{ matrix.shards }}
         env:
           PW_SERVERS: ${{ matrix.servers }}
+          PW_WORKERS: ${{ (contains(matrix.project, 'Safari') || matrix.project == 'webkit') && '1' || '2' }}
 
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4
