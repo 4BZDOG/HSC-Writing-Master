@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-24 (Handwritten answers: check the reading against the page)
+
+- **Changed.** The review step shows the first photographed page large beside the transcription, with a thumbnail for each page to switch between, so a student can check the words against their page without losing their place. PDFs have no picture and get none (`components/HandwritingUploadModal.tsx`).
+- **Added.** "Go to next unclear word" selects each `[illegible]` in turn, wrapping to the first, and goes once none are left. On a phone the cost line takes its own row above Cancel and Transcribe, and the replace and add buttons stack full width with Back below them.
+
 ## [Unreleased] - 2026-12-23 (Focus and Exam Mode: hand-in and corner notices)
 
 - **Changed (Exam Mode).** Handing in ends the sitting. Submitting an Exam Mode response for marking returns the workspace to Coach, so the aids the placard put away come back, as the placard already promised ("until you submit your response for marking"). The exam clock stops at the time it had reached. It used to keep running through the marking, the comparison and the feedback.
