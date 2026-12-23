@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-23 (Focus and Exam Mode: hand-in and corner notices)
+
+- **Changed (Exam Mode).** Handing in ends the sitting. Submitting an Exam Mode response for marking returns the workspace to Coach, so the aids the placard put away come back, as the placard already promised ("until you submit your response for marking"). The exam clock stops at the time it had reached. It used to keep running through the marking, the comparison and the feedback.
+- **Changed (Focus Mode).** The healthy connection dot is left out in Focus Mode, where the writing card fills the bottom-left corner it sits in. A degraded connection still shows. The admin API usage counter is left out in Focus Mode too, because it sat over the Evaluate button. Focus Mode already drops the other corner notices.
+
 ## [Unreleased] - 2026-12-20 (Studies of Religion II: 2026 HSC paper)
 
 - **Added.** Studies of Religion II's first past HSC questions: 21 from the 2026 paper (`prompt-sr2-hsc-2026-…`, DATA_VERSION 2.96.0). Section I Question 11, every Section II part for the five traditions, all five Section III essays and the Section IV Religion and Peace essay (Question 33), each on its Year 12 dot point with NESA's marking guidelines as the ladder.
