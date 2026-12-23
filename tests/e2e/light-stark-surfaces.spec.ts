@@ -293,14 +293,14 @@ const STATES: { name: string; reach: (page: Page) => Promise<void> }[] = [
     name: 'profile, settings',
     reach: async (page) => {
       const profile = await openProfile(page);
-      await profile.getByRole('button', { name: /^Settings$/ }).click();
+      await profile.getByRole('tab', { name: /^Settings$/ }).click();
     },
   },
   {
     name: 'legal reader',
     reach: async (page) => {
       const profile = await openProfile(page);
-      await profile.getByRole('button', { name: /^Settings$/ }).click();
+      await profile.getByRole('tab', { name: /^Settings$/ }).click();
       await profile.getByRole('button', { name: /terms & privacy/i }).click();
       await expect(page.getByRole('dialog', { name: /terms|privacy|legal/i }).first()).toBeVisible({
         timeout: 15_000,

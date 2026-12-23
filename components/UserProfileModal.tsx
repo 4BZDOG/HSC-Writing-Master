@@ -517,12 +517,21 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
     return { text: sentences.join(' '), positive };
   }, [stats]);
 
+  /**
+   * Re-read the name when the modal opens, or when the name itself changes.
+   *
+   * This used to depend on `user`, so any change to the account object closed an
+   * open rename. A switch in Settings calls `commitPrefs`, which hands back a new
+   * `user`, so a student who had typed a new name and then flicked a preference
+   * lost the typed name without a word. Keyed on the name alone, a rename survives
+   * everything else that happens while the field is open.
+   */
   useEffect(() => {
     if (isOpen) {
       setDisplayName(user.displayName);
       setIsEditingName(false);
     }
-  }, [isOpen, user]);
+  }, [isOpen, user.displayName]);
 
   /**
    * Disarm account deletion whenever the modal opens.
@@ -882,7 +891,11 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
         {/* Tab Navigation */}
         {/* The selected tab is the one with the accent rule, drawn 3px deep and in
             ink, so it is read from across the bar without the colour alone. */}
-        <div className="flex-shrink-0 flex bg-surface-elevated dark:bg-surface border-b border-slate-300 dark:border-white/10 px-2 sm:px-10 overflow-x-auto scrollbar-hide">
+        <div
+          role="tablist"
+          aria-label="Profile sections"
+          className="flex-shrink-0 flex bg-surface-elevated dark:bg-surface border-b border-slate-300 dark:border-white/10 px-2 sm:px-10 overflow-x-auto scrollbar-hide"
+        >
           {[
             { id: 'overview', icon: Zap, label: 'Stats' },
             {
@@ -896,8 +909,12 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
             return (
               <button
                 key={tab.id}
+                type="button"
+                role="tab"
+                id={`profile-tab-${tab.id}`}
+                aria-selected={active}
+                aria-controls="profile-tabpanel"
                 onClick={() => setActiveTab(tab.id as typeof activeTab)}
-                aria-current={active ? 'true' : undefined}
                 className={`t-label flex-auto justify-center min-h-11 px-2 sm:px-6 py-3.5 border-b-[3px] -mb-px transition-colors flex items-center gap-2 whitespace-nowrap touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[rgb(var(--color-accent))] ${
                   active
                     ? 'border-[rgb(var(--color-accent))] text-primary'
@@ -924,6 +941,9 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
           <div
             ref={bodyRef}
             onScroll={measureEdge}
+            role="tabpanel"
+            id="profile-tabpanel"
+            aria-labelledby={`profile-tab-${activeTab}`}
             className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden p-5 sm:p-10 custom-scrollbar bg-[rgb(var(--color-bg-base))] dark:bg-transparent"
           >
             {activeTab === 'overview' && (
@@ -1306,7 +1326,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                             <button
                               onClick={handleDeleteAccount}
                               disabled={deleteConfirmText !== 'DELETE' || isDeleting}
-                              className={`t-label px-4 py-2.5 rounded-xl bg-red-700 text-white can-hover:hover:bg-red-600 dark:bg-red-600 dark:can-hover:hover:bg-red-700 transition-colors disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-secondary dark:disabled:bg-white/10 ${touchable}`}
+                              className={`t-label px-4 py-2.5 rounded-xl bg-red-700 text-white dark:bg-red-600 transition-colors can-hover:enabled:hover:bg-red-600 dark:can-hover:enabled:hover:bg-red-700 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-secondary dark:disabled:bg-white/10 ${touchable}`}
                             >
                               {isDeleting
                                 ? isGuest
