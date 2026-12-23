@@ -632,7 +632,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     // through it, every generation handler in useGemini on each App render,
     // defeating Workspace's React.memo.
     onApiKeyInvalid: useCallback(
-      () => showToast('API key mismatch detected.', 'error'),
+      () => showToast('The AI service did not accept that request.', 'error'),
       [showToast]
     ),
     user,
