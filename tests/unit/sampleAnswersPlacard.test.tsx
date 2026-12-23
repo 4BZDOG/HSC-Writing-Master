@@ -787,6 +787,11 @@ describe('the panel’s chrome is pinned', () => {
     expect(sampleAnswerChrome.SAMPLE_TOOLS).toContain('flex-wrap');
   });
 
+  it('pushes the tools to the right edge when they wrap onto their own line', () => {
+    // Without ml-auto a wrapped group sat at the caption's left edge on a phone.
+    expect(sampleAnswerChrome.SAMPLE_TOOLS).toContain('ml-auto');
+  });
+
   it('clamps the preview to two lines and never to one', () => {
     expect(sampleAnswerChrome.SAMPLE_ROW_PREVIEW).toContain('line-clamp-2');
     expect(sampleAnswerChrome.SAMPLE_ROW_PREVIEW).not.toContain('truncate');

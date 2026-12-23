@@ -736,7 +736,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                             <p className="text-sm font-semibold text-slate-900 dark:text-white">
                               A Band {displayBand} exemplar at {group.mark}/{prompt.totalMarks}
                             </p>
-                            <p className="text-xs leading-relaxed text-slate-700 dark:text-slate-300 max-w-sm">
+                            <p className="text-xs leading-relaxed text-slate-700 dark:text-slate-300 max-w-xl">
                               It is written and marked. Exemplars above Band{' '}
                               {freeTierLimits().maxSampleBand} are held back until your plan covers
                               them. {describeAccess('sampleAnswers').explanation}
