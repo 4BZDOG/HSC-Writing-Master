@@ -225,7 +225,7 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
           <div className="hidden md:block p-8 border-t border-white/5 light:border-slate-200">
             <button
               onClick={onClose}
-              className="t-label w-full py-4 rounded-2xl bg-white/5 light:bg-surface hover:bg-white/10 light:hover:bg-slate-200 text-slate-400 light:text-slate-600 hover:text-white light:hover:text-slate-900 transition-all flex items-center justify-center gap-3 border border-white/5 light:border-slate-300 shadow-sm"
+              className="t-label w-full py-4 rounded-2xl bg-white/5 light:bg-surface hover:bg-white/10 light:hover:bg-slate-200 text-slate-400 light:text-slate-600 hover:text-white light:hover:text-slate-900 transition-all flex items-center justify-center gap-3 border border-white/5 light:border-slate-500 shadow-sm"
             >
               <X className="w-4 h-4" /> Disconnect
             </button>

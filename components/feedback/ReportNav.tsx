@@ -101,7 +101,7 @@ const ReportNav: React.FC<ReportNavProps> = ({ items, className = '' }) => {
                 className={`t-label inline-flex items-center min-h-9 px-3 rounded-full border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900/40 dark:focus-visible:ring-white/60 ${
                   active
                     ? 'border-slate-700 bg-slate-200 text-slate-900 dark:border-white/60 dark:bg-white/10 dark:text-white'
-                    : 'border-slate-400 bg-surface text-slate-800 hover:bg-surface-inset dark:border-white/25 dark:text-slate-200'
+                    : 'border-slate-500 bg-surface text-slate-800 hover:bg-surface-inset dark:border-white/25 dark:text-slate-200'
                 }`}
               >
                 {item.label}
