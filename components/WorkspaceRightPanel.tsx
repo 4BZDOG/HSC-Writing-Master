@@ -15,6 +15,7 @@ import { SECONDARY_ACTION } from './feedback/feedbackChrome';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
 import { useWritingMetrics } from '../hooks/useWritingMetrics';
 import type { SyllabusPlacement } from '../utils/syllabusTermSource';
+import { FOCUS_STACKED_COLUMN } from '../utils/focusLayout';
 import { getReadinessChroma } from '../utils/draftReadiness';
 import { getBandRgb } from '../utils/renderUtils';
 import { rewriteTarget } from './feedback/rewriteText';
@@ -116,7 +117,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   courseLockNotice,
   isFocusMode,
   focusMinHeight,
-  focusColumnClass = 'max-w-5xl mx-auto w-full',
+  focusColumnClass = FOCUS_STACKED_COLUMN,
   columnRef,
   userAnswer,
   setUserAnswer,

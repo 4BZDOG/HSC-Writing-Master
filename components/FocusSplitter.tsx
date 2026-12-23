@@ -1,5 +1,9 @@
 import React, { useRef } from 'react';
-import { FOCUS_SIDE_PERCENT_STEP, FOCUS_SPLIT_STEP } from '../utils/focusLayout';
+import {
+  FOCUS_SIDE_PERCENT_STEP,
+  FOCUS_SPLIT_STEP,
+  FOCUS_STACKED_COLUMN,
+} from '../utils/focusLayout';
 
 interface FocusSplitterProps {
   /**
@@ -42,7 +46,7 @@ const FocusSplitter: React.FC<FocusSplitterProps> = ({
   onResize,
   onReset,
   containerRef,
-  className = 'max-w-5xl mx-auto w-full',
+  className = FOCUS_STACKED_COLUMN,
 }) => {
   const vertical = orientation === 'vertical';
   const drag = useRef<{ pointerId: number; start: number; startValue: number } | null>(null);
