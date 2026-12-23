@@ -23,6 +23,8 @@ import { findAndUpdateItem } from '../utils/stateUtils';
 import { getBandRgb } from '../utils/renderUtils';
 import { splitQuestionStem } from '../utils/questionStem';
 import {
+  EXAM_CARD_FIXED_RESERVE,
+  EXAM_ROW_ESTIMATE,
   MIN_CARD_HEIGHT,
   isTwoColumnWidth,
   isMeaningfulHeightChange,
@@ -58,6 +60,7 @@ import {
   writeFocusSidePercent,
   FOCUS_PROMPT_MAX_CSS,
   FOCUS_PROMPT_MIN,
+  FOCUS_READING_MEASURE,
   focusWritingCardMinHeight,
   maxFocusPromptHeight,
   focusEntryNeedsScroll,
@@ -308,6 +311,23 @@ const Workspace: React.FC<WorkspaceProps> = ({
   const [windowWidth, setWindowWidth] = useState(() =>
     typeof window === 'undefined' ? FOCUS_FILL_MIN_WIDTH : window.innerWidth
   );
+  const [windowHeight, setWindowHeight] = useState(() =>
+    typeof window === 'undefined' ? 0 : window.innerHeight
+  );
+  // The conditions row under the cards in Exam Mode, measured as it wraps.
+  const [examRowHeight, setExamRowHeight] = useState(EXAM_ROW_ESTIMATE);
+  const examRowObserver = useRef<ResizeObserver | null>(null);
+  const examRowRef = useCallback((el: HTMLDivElement | null) => {
+    examRowObserver.current?.disconnect();
+    examRowObserver.current = null;
+    if (!el) return;
+    const measure = () => setExamRowHeight(el.getBoundingClientRect().height);
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    examRowObserver.current = observer;
+  }, []);
   const isWideWindow = windowWidth >= FOCUS_FILL_MIN_WIDTH;
   // The arrangement the student chose beside the exit pill, and the one this
   // window can actually show: side by side needs room for two readable columns.
@@ -335,7 +355,10 @@ const Workspace: React.FC<WorkspaceProps> = ({
   }, [focusPromptHeight]);
 
   useEffect(() => {
-    const update = () => setWindowWidth(window.innerWidth);
+    const update = () => {
+      setWindowWidth(window.innerWidth);
+      setWindowHeight(window.innerHeight);
+    };
     window.addEventListener('resize', update);
     return () => window.removeEventListener('resize', update);
   }, []);
@@ -432,6 +455,14 @@ const Workspace: React.FC<WorkspaceProps> = ({
   const syncedHeader = syncChrome ? syncedHeaderHeight : undefined;
   const syncedFooter = syncChrome ? syncedFooterHeight : undefined;
   const syncedTotal = syncChrome ? syncedTotalHeight : undefined;
+  // Exam Mode, side by side: nothing is put away beside the writing card, so the
+  // two main cards take the window down to the conditions row, and both stand at
+  // the same height. The writing area is then the height of the screen, not a
+  // strip above empty space. Floored at the card minimum for a short window.
+  const examFillsWindow = isExamMode && syncChrome;
+  const cardTotal = examFillsWindow
+    ? Math.max(MIN_CARD_HEIGHT, windowHeight - EXAM_CARD_FIXED_RESERVE - examRowHeight)
+    : syncedTotal;
 
   // The prompt's own content height, floored so a one-line question still
   // leaves somewhere to write. The viewport cap that makes a very long
@@ -974,7 +1005,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               onTotalHeightChange={setPromptTotalHeight}
               onFooterResize={setPromptFooterHeight}
               minFooterHeight={syncedFooter}
-              minTotalHeight={syncedTotal}
+              minTotalHeight={cardTotal}
               breadcrumb={crumbs.map((c) => c.label)}
               courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
@@ -1020,6 +1051,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               fontSize={promptFontSize}
               onFontSizeChange={setPromptFontSize}
               condensed
+              readingMeasure={focusFills ? FOCUS_READING_MEASURE : undefined}
               scenarioAlwaysOpen={focusSide}
               focusFrame={
                 focusSide
@@ -1105,7 +1137,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
           promptFontSize={promptFontSize}
           onHeaderResize={syncChrome ? setEditorHeaderHeight : undefined}
           minHeaderHeight={syncedHeader}
-          minEditorHeight={syncedTotal}
+          minEditorHeight={cardTotal}
+          readingMeasure={focusFills ? FOCUS_READING_MEASURE : undefined}
           onFooterResize={setEditorFooterHeight}
           minFooterHeight={syncedFooter}
           writingMode={writingMode}
@@ -1125,7 +1158,10 @@ const Workspace: React.FC<WorkspaceProps> = ({
         />
 
         {!isFocusMode && (
-          <div className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-2 self-start">
+          <div
+            ref={examRowRef}
+            className="xl:col-span-5 min-[1880px]:col-span-6 xl:col-start-1 xl:row-start-2 self-start"
+          >
             {isExamMode ? (
               <ExamConditionsPlacard onBackToCoach={() => onWritingModeChange('coach')} />
             ) : (

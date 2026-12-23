@@ -73,3 +73,51 @@ test.describe('Focus Mode leaves out the corner notices', () => {
     await expect(counter).toBeVisible();
   });
 });
+
+test.describe('Exam Mode uses the window, and Focus Wide keeps a reading measure', () => {
+  test.describe.configure({ timeout: 120_000 });
+  // These measure the two-column and Wide layouts at desktop widths. A phone
+  // project is not the place for them, and its emulated viewport is not the one
+  // they set.
+  test.skip(({ isMobile }) => isMobile, 'Desktop layouts only');
+
+  test('the writing area takes the window, and one clock shows on screen', async ({ page }) => {
+    await page.setViewportSize({ width: 1920, height: 1080 });
+    await signIn(page, 'teacher');
+    await clearOnboarding(page);
+    await openFirstQuestion(page);
+
+    await page.getByRole('button', { name: 'Exam mode' }).first().click();
+    await page.locator('textarea').first().fill(ANSWER);
+
+    // The two main cards run down to the conditions row, so the writing area is
+    // the height of the window and not a strip above empty space.
+    const textarea = page.locator('textarea').first();
+    await expect.poll(async () => (await textarea.boundingBox())?.height ?? 0).toBeGreaterThan(500);
+    // Nothing sits below the fold: the page is no taller than the window.
+    const pageHeight = await page.evaluate(() => document.documentElement.scrollHeight);
+    expect(pageHeight).toBeLessThanOrEqual(1080);
+    // The timer strip is on screen, so the copy in the writing card's footer steps aside.
+    await expect(page.getByRole('timer').first()).toBeInViewport();
+    await expect(page.locator('.exam-footer-clock > *').first()).toBeHidden();
+  });
+
+  test('Focus Wide sets the writing lines in a column, not across the window', async ({ page }) => {
+    await page.setViewportSize({ width: 1920, height: 1080 });
+    await signIn(page, 'teacher');
+    await clearOnboarding(page);
+    await openFirstQuestion(page);
+
+    await page.getByRole('button', { name: 'Focus mode' }).first().click();
+    await page.getByRole('radio', { name: 'Wide' }).click();
+    await page.locator('textarea').first().fill(ANSWER);
+
+    // About 85 characters a line at the reading size: 640px, not the card's 1880px.
+    const textarea = page.locator('textarea').first();
+    await expect
+      .poll(async () => (await textarea.boundingBox())?.width ?? 0)
+      .toBeLessThanOrEqual(680);
+    const width = (await textarea.boundingBox())?.width ?? 0;
+    expect(width).toBeGreaterThanOrEqual(560);
+  });
+});

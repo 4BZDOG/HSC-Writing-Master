@@ -136,6 +136,10 @@ interface EditorProps {
    *  the primary action (Evaluate). Each is placed by the footer, so the
    *  caller hands over the pieces and not the layout. */
   footerCounter?: React.ReactNode;
+  /** Focus Mode, Wide: the longest line the writing lines set. The ruling and the
+   *  text sit in a column this wide, centred; the card and its footer keep the
+   *  full width. */
+  readingMeasure?: string;
   footerProgress?: React.ReactNode;
   footerAction?: React.ReactNode;
   /** The wait laid over the writing area while a request is in flight (see
@@ -373,6 +377,7 @@ const Editor = forwardRef<
       codeMode = false,
       onCodeModeChange,
       footerCounter,
+      readingMeasure,
       footerProgress,
       footerAction,
       blockPaste = false,
@@ -1358,11 +1363,12 @@ const Editor = forwardRef<
                   definite height needed, and never shrinking below the text keeps
                   a long draft scrolling. */}
               <div
-                className="editor-ruling grid w-full relative z-10 flex-auto shrink-0"
+                className={`editor-ruling grid w-full relative z-10 flex-auto shrink-0 ${readingMeasure ? 'mx-auto' : ''}`}
                 style={
                   {
                     '--editor-fs': `${internalFontSize}px`,
                     '--editor-margin': getBandHex(1),
+                    ...(readingMeasure ? { maxWidth: readingMeasure } : {}),
                   } as React.CSSProperties
                 }
               >
@@ -1528,10 +1534,12 @@ const Editor = forwardRef<
                 </div>
 
                 {/* Exam Mode has no readiness meter, so the exam clock takes the middle
-                  of the row. The strip above carries the running clock; this is the
-                  copy the student can see from the writing card (see ExamClockChip). */}
+                  of the row. This is the copy the student sees from the writing card
+                  (see ExamClockChip). Where the timer strip is on the same screen
+                  (index.css, `exam-footer-clock`) the copy is hidden and the row
+                  keeps its shape, so the action stays at the right. */}
                 {isExamMode && (
-                  <div className="flex items-center min-w-0 lg:flex-1">
+                  <div className="exam-footer-clock flex items-center min-w-0 lg:flex-1">
                     <ExamClockChip />
                   </div>
                 )}

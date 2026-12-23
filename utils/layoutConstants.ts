@@ -62,6 +62,19 @@ export const MAX_CARD_HEIGHT = 900;
 const VIEWPORT_RESERVE = 296;
 
 /**
+ * Exam Mode, side by side: the room the cards leave around themselves when the
+ * conditions row is the only thing under them. The cards start 186px down (the
+ * header and the breadcrumb; Exam Mode has no verb ribbon above them), sit 24px
+ * above the row, and stop 64px short of the foot: the connection dot sits in the
+ * bottom-left corner (fixed, 16px in) and must not cover the conditions row. The
+ * row itself is measured, because it wraps to a second line at a narrow width.
+ */
+export const EXAM_CARD_FIXED_RESERVE = 186 + 24 + 64;
+
+/** The conditions row's height before it has been measured (one line at 1920). */
+export const EXAM_ROW_ESTIMATE = 78;
+
+/**
  * The width at which the workspace becomes two columns — Tailwind's `xl`, the
  * breakpoint the grid itself uses.
  *

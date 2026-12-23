@@ -114,6 +114,9 @@ interface PromptDisplayProps {
   /** Focus Mode only: the card's height bounds, set by the splitter. Ignored
    *  unless `condensed`, where the card is a flex item of the focus column. */
   focusFrame?: { height?: string; maxHeight: string };
+  /** Focus Mode, Wide: the longest line the question and its footer set. The card
+   *  keeps its full width; the text sits in a column this wide, centred. */
+  readingMeasure?: string;
   /** Focus Mode, side by side: the card has the height of the window, so the
    *  scenario stays open and its Show/Hide toggle is not offered. */
   scenarioAlwaysOpen?: boolean;
@@ -475,6 +478,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   minTotalHeight,
   condensed = false,
   focusFrame,
+  readingMeasure,
   scenarioAlwaysOpen = false,
   breadcrumb,
   courseYear,
@@ -1188,6 +1192,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
         >
           <div
             ref={bodyContentRef}
+            style={readingMeasure ? { maxWidth: readingMeasure } : undefined}
             // `my-auto` when the question stands alone in the full card: the card
             // is floored at MIN_CARD_HEIGHT so the writing area beside it stays
             // usable, and a lone one-line question pinned to the top left the rest
@@ -1201,7 +1206,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
             // to read at (see the scenario's own classes).
             className={`${condensed ? 'pt-6 sm:pt-8 pb-4 px-6 max-sm:px-4 sm:px-8' : 'p-6 max-sm:px-4 sm:p-8 pb-4 sm:pb-4'} ${
               showScenarioSection || condensed ? '' : 'my-auto'
-            } relative z-10 flex flex-col ${condensed ? 'gap-4' : 'gap-6 sm:gap-8'}`}
+            } relative z-10 flex flex-col ${condensed ? 'gap-4' : 'gap-6 sm:gap-8'} ${readingMeasure ? 'mx-auto w-full' : ''}`}
           >
             {/* Provenance editor — opened from the header chip. */}
             {isEditingProvenance && canCurate && !examMode && (
@@ -1704,7 +1709,8 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
               minFooterHeight and cannot be measured. */}
             <div
               ref={footerContentRef}
-              className="outcome-footer w-full flex flex-wrap items-center gap-2"
+              style={readingMeasure ? { maxWidth: readingMeasure } : undefined}
+              className={`outcome-footer w-full flex flex-wrap items-center gap-2 ${readingMeasure ? 'mx-auto' : ''}`}
             >
               {/* The whole label is the entry point, not just the chips. The
                   chips say WHICH outcomes apply; this says what opening them
