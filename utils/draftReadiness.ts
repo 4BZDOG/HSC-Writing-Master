@@ -66,6 +66,12 @@ export interface ReadinessInput {
   /** Tier 4+ syllabus-term expectation. Part of the contract; not read by the
    *  score today (term-target prompting lives in Live Insights). */
   expectedTerms?: number;
+  /** The draft check's Length row is open because the draft runs past the usual
+   *  full-mark length (or its wording runs long for the verb). Length still
+   *  counts as complete in the score, so this is the one place the readiness
+   *  word hears about it: a draft with a Length to-do cannot read "Nearly ready"
+   *  or "Ready to submit" beside it. Omitted or false, nothing changes. */
+  lengthOverLong?: boolean;
 }
 
 export interface ReadinessResult {
@@ -156,6 +162,13 @@ const CHROMA_SPAN = 60;
 
 /** Highest `percent` a draft can show while it is held short of level 6. */
 const NEARLY_READY_CEILING = 83;
+
+/**
+ * Highest `percent` a draft over the usual length can show. It is the top of
+ * "Getting there" (level 4), so the word and the number stay in step, and it
+ * leaves "Nearly ready" for the drafts whose only open check is a gap to fill.
+ */
+const OVER_LENGTH_CEILING = 66;
 
 /**
  * The colour each readiness level may show below "Ready to submit", by the
@@ -265,6 +278,14 @@ export const computeDraftReadiness = (input: ReadinessInput): ReadinessResult =>
   if (level === 6 && !meetsTheCheck) {
     level = 5;
     percent = Math.min(percent, NEARLY_READY_CEILING);
+  }
+
+  // The same rule for a draft past the usual length. Its Length row reads "To do",
+  // so the word stays at "Getting there" until the draft is trimmed. Length is
+  // still a full sub-score above, so the number stays honest about the content.
+  if (input.lengthOverLong && level > 4) {
+    level = 4;
+    percent = Math.min(percent, OVER_LENGTH_CEILING);
   }
 
   // COLOUR is derived from the same `level`, so the hue can never disagree with

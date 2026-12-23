@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   buildDraftChecklist,
   describeChecklist,
+  isOverLength,
   summariseChecklist,
   MAX_CHECKLIST_TERMS,
   SENTENCE_CHECK_FROM_WORDS,
@@ -359,5 +360,22 @@ describe('describeChecklist', () => {
     });
     expect(describeChecklist(rows, 200)).toBe('All checks clear');
     expect(describeChecklist([], 0)).toBe('');
+  });
+});
+
+describe('isOverLength', () => {
+  it("is true for a draft past the usual length, in words or in the verb's units", () => {
+    expect(
+      isOverLength([insight('length-long', 'At 400 words this runs past the usual length.')])
+    ).toBe(true);
+    expect(
+      isOverLength([insight('chars-over', 'Your wording is longer than this verb usually needs.')])
+    ).toBe(true);
+  });
+
+  it('is false for a short draft, a clear length or an empty list', () => {
+    expect(isOverLength([insight('length-short', 'About 12 more words.')])).toBe(false);
+    expect(isOverLength([insight('length-good', 'A full-mark length.')])).toBe(false);
+    expect(isOverLength([])).toBe(false);
   });
 });

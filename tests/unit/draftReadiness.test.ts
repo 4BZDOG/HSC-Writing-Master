@@ -568,6 +568,53 @@ describe('computeDraftReadiness — colour caps at, and is calibrated within, th
   });
 });
 
+describe('computeDraftReadiness — a draft past the usual length', () => {
+  // A draft that has every term, its structure and full length, so its uncapped
+  // completeness reaches "Ready to submit". Only the over-length flag differs.
+  const complete = (over: Partial<ReadinessInput> = {}) =>
+    computeDraftReadiness(
+      makeInput({
+        analysis: analysis({
+          wordCount: 400,
+          sentenceCount: 8,
+          longestSentenceWords: 22,
+          paragraphCount: 5,
+        }),
+        wordCount: 400,
+        targetWordCount: 300,
+        targetWordCountMax: 420,
+        keywordsTotal: 4,
+        keywordsUsed: 4,
+        maxBand: 4,
+        ...over,
+      })
+    );
+
+  it('reads the complete draft as "Ready to submit" when it is within the length', () => {
+    const r = complete({ lengthOverLong: false });
+    expect(r.level).toBe(6);
+  });
+
+  it('holds an over-length draft at "Getting there", never "Nearly ready" or "Ready to submit"', () => {
+    const r = complete({ lengthOverLong: true });
+    expect(r.level).toBe(4);
+    expect(r.label).toBe('Getting there');
+    expect(r.percent).toBeLessThanOrEqual(66);
+    expect(r.percent).toBeGreaterThanOrEqual(50);
+  });
+
+  it('keeps the word and the number in step after the hold', () => {
+    const r = complete({ lengthOverLong: true });
+    // Level 4 is 50–66% in sixths: the number must fall inside the word's rung.
+    expect(Math.ceil((r.percent * 6) / 100)).toBe(r.level);
+  });
+
+  it('shows the held draft its calibrated colour for the level, not the top colour', () => {
+    // Band 4, level 4 ("Getting there") is the ceiling of 2 in CHROMA_CEILING.
+    expect(complete({ lengthOverLong: true }).chromaLevel).toBe(2);
+  });
+});
+
 describe('READINESS_LABELS never read as a band name', () => {
   it('no readiness label collides with a BAND_NAMES entry', () => {
     // The whole point of readiness is that it is NOT a band. A label that
