@@ -316,7 +316,7 @@ describe('the palette on paper', () => {
       data({ revisedAnswer: 'A better answer.', exemplarBand: 6, exemplarMark: 5, overallMark: 4 })
     );
     const heading = blocks.find(
-      (b) => b.kind === 'heading' && b.runs[0].text.startsWith('Improved Response')
+      (b) => b.kind === 'heading' && b.runs[0].text.startsWith('Improved response')
     );
     const rewrite = blocks.find((b) => b.id.startsWith('rev-'));
 
