@@ -330,9 +330,11 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
               onClick={handleUse}
               disabled={isImproving}
               aria-describedby={replacesNoteId}
-              className={`${canTryAgain ? SECONDARY_ACTION : `${PRIMARY_ACTION} ${NEXT_GROUND}`} min-w-0 flex-1 sm:flex-none`}
+              className={`${canTryAgain ? SECONDARY_ACTION : `${PRIMARY_ACTION} ${NEXT_GROUND}`} min-w-0 flex-1 sm:flex-none whitespace-nowrap`}
             >
-              <ArrowUpCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              {/* On a phone the row holds three actions, and the icon is what pushed
+                  "Use this version" onto three lines. The label and its note carry the words. */}
+              <ArrowUpCircle className="w-4 h-4 shrink-0 max-sm:hidden" aria-hidden="true" />
               <span className="flex flex-col items-start text-left leading-tight">
                 Use this version
                 <span aria-hidden="true" className="sm:hidden font-normal">

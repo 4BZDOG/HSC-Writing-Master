@@ -951,13 +951,14 @@ const ImprovementReviewModal: React.FC<ImprovementReviewModalProps> = ({
       >
         {/* The card's header, in the student's You band: the band's ink as the ground,
             the verdict as the all-caps hero, and the level key on the right, the same
-            key the feedback window carries. The replay's progress is a rule along its
-            foot, in the Improved band, and does not sit above the rounded corners. */}
+            key the feedback window carries. It is the same strip as that window's header
+            (`cardHeaderWash`), with no slate overlay: a navy wash over the band made this
+            window the only one in the app whose header was not the student's band. The
+            replay's progress is a rule along its foot, in the Improved band, and does not
+            sit above the rounded corners. */}
         <header
           className={`${POST_MARKING_HEADER} max-sm:gap-y-0 max-sm:!py-1 shrink-0 review-banner`}
-          style={{
-            background: `linear-gradient(105deg, rgba(15,23,42,.96) 35%, rgba(15,23,42,.58)), ${cardHeaderWash(youBand)}`,
-          }}
+          style={{ background: cardHeaderWash(youBand) }}
         >
           <div className="flex items-start gap-3 sm:gap-4 min-w-0 relative z-10 flex-1 lg:flex-none">
             <div className={`${CARD_HEADER_ICON} max-sm:hidden`} aria-hidden="true">
