@@ -45,10 +45,12 @@ import {
   PLAN_LABELS,
   createPortalUrl,
   fetchBillingLookup,
+  isFeatureLocked,
   monetisationEnabled,
   planUnlocks,
   requestUpgrade,
   type BillingLookup,
+  type PremiumFeatureKey,
   type BillingState,
   type Plan,
 } from '../services/entitlements';
@@ -69,6 +71,7 @@ import {
 import { HERO_HEAD_WASH } from '../utils/ladderChrome';
 import StudentGuardianSection, { showGuardianSection } from './guardian/StudentGuardianSection';
 import StudentDashboard, { useJournalAttempts } from './StudentDashboard';
+import { PlusLockChip } from './UpgradeModal';
 import { LOCAL_OWNER } from '../services/attemptJournal';
 
 interface UserProfileModalProps {
@@ -402,6 +405,11 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
   const stats = useMemo(() => withStatDefaults(user.stats), [user.stats]);
   // The per-answer history behind the charts. Read while the profile is open.
   const history = useOwnAttemptHistory(isOpen);
+  // The progress report's lock, read as ProgressReportModal reads it, so this card
+  // carries the same Plus chip as the report's Download PDF and the feedback's Export PDF.
+  const reportLockFeature: PremiumFeatureKey =
+    reportAudienceFor(user.role) === 'student' ? 'pdfExport' : 'cohortReports';
+  const reportLocked = isFeatureLocked(reportLockFeature, user);
   // Every attempt marked on this device, with its full marking: the source of
   // the progress dashboard. The same owner the marker writes under.
   const journal = useJournalAttempts(user.accountId || LOCAL_OWNER, isOpen);
@@ -1016,8 +1024,9 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                         <FileDown className="w-5 h-5" />
                       </span>
                       <span className="min-w-0">
-                        <span className="block text-sm font-bold text-primary">
+                        <span className="flex flex-wrap items-center gap-2 text-sm font-bold text-primary">
                           Download progress report
+                          {reportLocked && <PlusLockChip feature={reportLockFeature} />}
                         </span>
                         <span className="block text-xs leading-relaxed text-secondary mt-0.5">
                           Choose what to include, then save a PDF.

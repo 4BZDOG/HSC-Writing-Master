@@ -211,7 +211,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
           disabled={isExporting}
           aria-busy={isExporting}
           title={pdfLocked ? describeAccess('pdfExport').explanation : undefined}
-          className={`${SECONDARY_ACTION} rounded-r-none`}
+          className={`${SECONDARY_ACTION} rounded-r-none whitespace-nowrap`}
         >
           {isExporting ? (
             <>
