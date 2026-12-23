@@ -635,7 +635,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
                         className={`flex items-center gap-4 p-4 rounded-2xl border text-left transition-all duration-300 ${scenarioType === type.id ? 'bg-blue-500/10 border-blue-500/30 shadow-lg' : 'bg-white/[0.03] light:bg-slate-50 border-white/5 light:border-slate-200 hover:bg-white/[0.05] light:hover:bg-slate-100'}`}
                       >
                         <div
-                          className={`p-2 rounded-xl flex-shrink-0 transition-colors ${scenarioType === type.id ? 'bg-blue-600 text-white shadow-lg' : 'bg-black/20 light:bg-slate-200 text-muted'}`}
+                          className={`p-2 rounded-xl flex-shrink-0 transition-colors ${scenarioType === type.id ? 'bg-indigo-600 text-white shadow-lg' : 'bg-black/20 light:bg-slate-200 text-muted'}`}
                         >
                           <type.icon className="w-4 h-4" aria-hidden="true" />
                         </div>
