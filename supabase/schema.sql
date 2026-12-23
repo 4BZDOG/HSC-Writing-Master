@@ -6382,3 +6382,56 @@ grant execute on function public.response_draft_prompt(text) to authenticated;
 grant execute on function public.response_draft_keep_copy(uuid, text, text, int) to authenticated;
 grant execute on function public.save_response_draft(text, text, int, int, boolean) to authenticated;
 grant execute on function public.keep_response_draft_copy(text, text, int) to authenticated;
+
+-- =============================================================================
+-- §38 · Curriculum revision (repeat course loads)
+--
+-- A signed-in student's browser used to download the whole curriculum, and
+-- rewrite its saved copy, on every load. This section keeps one revision number
+-- that moves whenever a curriculum table changes. The app reads it first and,
+-- when its saved copy was built at the same revision, uses that copy and skips
+-- the download.
+--
+-- Until this section is applied, the revision call fails and the app loads the
+-- curriculum exactly as it did before. Nothing else depends on it.
+-- =============================================================================
+create table if not exists public.curriculum_state (
+  id  int primary key default 1 check (id = 1),
+  rev bigint not null default 1
+);
+
+insert into public.curriculum_state (id, rev) values (1, 1) on conflict (id) do nothing;
+
+-- No policies: the table is read and moved only through the security definer
+-- functions below, so no browser can write to it directly.
+alter table public.curriculum_state enable row level security;
+
+create or replace function public.bump_curriculum_revision()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  update public.curriculum_state set rev = rev + 1 where id = 1;
+  return null;
+end; $$;
+
+-- One statement-level trigger per curriculum table. A bulk seed or import moves
+-- the revision once per statement, not once per row.
+do $$
+declare
+  t text;
+begin
+  foreach t in array array['courses', 'course_outcomes', 'topics', 'sub_topics', 'dot_points', 'prompts'] loop
+    execute format('drop trigger if exists trg_%1$s_revision on public.%1$s;', t);
+    execute format(
+      'create trigger trg_%1$s_revision after insert or update or delete on public.%1$s
+         for each statement execute function public.bump_curriculum_revision();', t);
+  end loop;
+end $$;
+
+create or replace function public.curriculum_revision()
+returns bigint language sql stable security definer set search_path = public as $$
+  select rev from public.curriculum_state where id = 1;
+$$;
+
+revoke all on function public.bump_curriculum_revision() from public, anon, authenticated;
+revoke all on function public.curriculum_revision() from public;
+grant execute on function public.curriculum_revision() to anon, authenticated;

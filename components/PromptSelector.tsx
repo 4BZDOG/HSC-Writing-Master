@@ -115,6 +115,10 @@ import { isCourseDemandAvailable } from '../services/courseDemandService';
 import { PlusLockChip } from './UpgradeModal';
 import { parseSyllabusStructure } from '../services/geminiService';
 import BandSpinner from './BandSpinner';
+import BandLadderMark from './BandLadderMark';
+
+/** How long the course list may be arriving before the wait says it may be slow. */
+const SLOW_COURSES_MS = 3000;
 
 interface PromptSelectorProps {
   courses: Course[];
@@ -697,6 +701,16 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
   curationOpenOnPhone = false,
 }) => {
   const [focusEditorOpen, setFocusEditorOpen] = useState(false);
+  // Set once the course list has been arriving for SLOW_COURSES_MS, and cleared when it lands.
+  const [coursesSlow, setCoursesSlow] = useState(false);
+  useEffect(() => {
+    if (!isLoading) return;
+    const timer = window.setTimeout(() => setCoursesSlow(true), SLOW_COURSES_MS);
+    return () => {
+      window.clearTimeout(timer);
+      setCoursesSlow(false);
+    };
+  }, [isLoading]);
   const canCurate = canCurateContent(userRole);
   // Below `sm` the curation rows show only while the phone toggle is on; from
   // `sm` up they are always laid out. `sm:flex` restores the row whatever the
@@ -1824,6 +1838,22 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                         : undefined
                   }
                 />
+                {/* While the course list arrives, the mark climbs the scale so the
+                    wait reads as the app working, not a dead picker. It says why it
+                    may be slow after a few seconds. */}
+                {isLoading && (
+                  <div
+                    role="status"
+                    className="mt-3 flex items-center gap-3 text-sm text-secondary animate-fade-in"
+                  >
+                    <BandLadderMark size="compact" animated decorative />
+                    <span>
+                      {coursesSlow
+                        ? 'Still fetching the syllabus. Large courses take a little longer.'
+                        : 'Fetching your syllabus…'}
+                    </span>
+                  </div>
+                )}
               </div>
               {/* The year sits beside the course because that is what it belongs
                 to: one course name, two syllabuses. Everything below reads from
