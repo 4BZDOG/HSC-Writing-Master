@@ -43,7 +43,7 @@ import OverviewPanel from './OverviewPanel';
 import ReportsPanel from './ReportsPanel';
 import RevisionCard from './RevisionCard';
 import StudentsPanel from './StudentsPanel';
-import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY } from './hubUi';
+import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY, HUB_SELECT } from './hubUi';
 
 /**
  * The Teacher hub: a teacher's classes, what each has covered, the habits costing
@@ -412,13 +412,13 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
       }}
     >
       <h3 className="t-display text-base text-primary">New class</h3>
-      <div className="flex flex-col sm:flex-row gap-2">
+      <div className="flex flex-col gap-2">
         <label className="sr-only" htmlFor="hub-class-name">
           Class name
         </label>
         <input
           id="hub-class-name"
-          className={`${HUB_INPUT} flex-1`}
+          className={HUB_INPUT}
           placeholder="Class name, for example 12 Software Engineering"
           value={newName}
           onChange={(e) => setNewName(e.target.value)}
@@ -428,7 +428,7 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
         </label>
         <select
           id="hub-class-course"
-          className={HUB_INPUT}
+          className={HUB_SELECT}
           value={newCourse}
           onChange={(e) => setNewCourse(e.target.value)}
         >
@@ -498,7 +498,7 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
               </label>
               <select
                 id="hub-class"
-                className={`${HUB_INPUT} font-semibold max-w-full`}
+                className={`${HUB_SELECT} font-semibold`}
                 value={classId ?? ''}
                 onChange={(e) => {
                   setClassId(e.target.value);
@@ -583,7 +583,13 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
             {classes === null ? (
               <p className="text-sm text-secondary">Loading your classes…</p>
             ) : classes.length === 0 || creating ? (
-              <div className="max-w-2xl space-y-5">
+              <div
+                className={
+                  classes.length === 0
+                    ? 'grid gap-5 lg:grid-cols-2 lg:items-start'
+                    : 'max-w-2xl space-y-5'
+                }
+              >
                 {classes.length === 0 && (
                   <div className={`${HUB_CARD} space-y-3`}>
                     <h3 className="t-display text-base text-primary">How the Teacher hub works</h3>

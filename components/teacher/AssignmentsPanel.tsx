@@ -14,7 +14,7 @@ import {
   type StudentCompletion,
 } from '../../utils/assignments';
 import { formatVerbLabel } from '../../utils/profileHistory';
-import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY, HubCard } from './hubUi';
+import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY, HUB_SELECT, HubCard } from './hubUi';
 
 /**
  * Assignments: set a group of questions with a due date, and see who has done
@@ -129,7 +129,7 @@ const NewAssignment: React.FC<{
           </label>
           <select
             id="hub-assign-topic"
-            className={`${HUB_INPUT} w-full`}
+            className={`${HUB_SELECT} w-full`}
             value={topicKey}
             onChange={(e) => setTopicKey(e.target.value)}
           >

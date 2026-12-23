@@ -129,11 +129,17 @@ export const markOf = (a: JournalAttempt & { moderation?: Moderation }): number 
 export { indexQuestions };
 export type { QuestionPlace };
 
-/** The text of the question an attempt answered, from the library or the snapshot. */
+/**
+ * The text of the question an attempt answered, from the library or the snapshot.
+ * Backtick code ticks are dropped: a question that names a table as `Players` read as
+ * raw markup in the hub and the printed report. The words inside stay as they are.
+ */
 export const questionText = (attempt: ClassAttempt, places: Map<string, QuestionPlace>): string =>
-  places.get(attempt.promptId)?.prompt.question ??
-  attempt.snapshot?.question ??
-  'A question that is not in your library';
+  (
+    places.get(attempt.promptId)?.prompt.question ??
+    attempt.snapshot?.question ??
+    'A question that is not in your library'
+  ).replace(/`([^`]+)`/g, '$1');
 
 /** The courses a class is about: its own list, or the courses its work touches. */
 export const classCourses = (
