@@ -1,5 +1,14 @@
 import { test, expect } from '@playwright/test';
+import type { Page } from '@playwright/test';
 import { clearOnboarding, signIn } from './support/workspace';
+
+// Closes the Quick start guide if it opened. It can follow the subject picker,
+// so a test that goes on to write has to take it off the page first.
+const dismissQuickStart = async (page: Page) => {
+  const startWriting = page.getByRole('button', { name: 'Start writing' });
+  await startWriting.waitFor({ state: 'visible', timeout: 5_000 }).catch(() => {});
+  if (await startWriting.isVisible()) await startWriting.click();
+};
 
 // Runs only in the test-site-chromium project (port 3200), whose server has the
 // course unlock test site switched on. playwright.config.ts keeps it out of the
@@ -22,6 +31,9 @@ test('a demo student chooses subjects and unlocks another one on a later sign-in
     .getByRole('combobox', { name: 'Starting subject' })
     .selectOption({ label: 'Enterprise Computing' });
   await first.getByRole('button', { name: 'Continue to writing' }).click();
+  // The subject picker comes before the Quick start guide, so the guide opens
+  // once the picker is saved. A student closes it before writing.
+  await dismissQuickStart(page);
   await expect(page.getByRole('heading', { name: /writing prompt/i })).toBeVisible();
   await expect(page.getByText('Enterprise Computing', { exact: true }).first()).toBeVisible();
 
@@ -29,6 +41,7 @@ test('a demo student chooses subjects and unlocks another one on a later sign-in
   await page.getByRole('button', { name: 'Open your profile' }).click();
   await page.getByRole('button', { name: /^log out$/i }).click();
   await signIn(page);
+  await dismissQuickStart(page);
   await expect(page.getByRole('dialog', { name: 'Choose your HSC subjects' })).toHaveCount(0);
 
   const mySubjects = page.getByRole('button', { name: 'My subjects', exact: true });
