@@ -2581,7 +2581,7 @@ const AuditWarmView: React.FC<{
           <button
             type="button"
             onClick={onCancel}
-            className="t-label px-4 h-10 rounded-xl bg-white/5 light:bg-slate-100 border border-white/10 light:border-slate-200 text-slate-300 light:text-slate-700 hover:bg-white/10 light:hover:bg-slate-200 transition-colors"
+            className="t-label px-4 h-10 rounded-xl bg-white/5 light:bg-slate-100 border border-white/10 light:border-slate-500 text-slate-300 light:text-slate-700 hover:bg-white/10 light:hover:bg-slate-200 transition-colors"
           >
             {failed ? 'Close' : 'Cancel'}
           </button>
