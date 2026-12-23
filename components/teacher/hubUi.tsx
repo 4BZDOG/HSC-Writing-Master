@@ -13,16 +13,24 @@ export const HUB_CARD =
 
 export const HUB_TITLE = 't-display text-base tracking-tight text-primary';
 
-/** A quiet button for the hub's bars and cards. 44px tall on touch, compact on a mouse. */
+/** A quiet button for the hub's bars and cards. 44px tall on touch, compact on a mouse.
+ *  Its edge is `border-edge`, the control edge that clears 3:1 on paper in the light
+ *  theme (`slate-300` did not, at about 1.5:1). */
 export const HUB_BUTTON =
-  'inline-flex items-center justify-center gap-1.5 min-h-11 sm:min-h-9 px-3 rounded-lg text-xs font-bold border border-slate-300 dark:border-white/15 bg-surface text-primary can-hover:hover:bg-surface-inset transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--color-accent))] disabled:opacity-50';
+  'inline-flex items-center justify-center gap-1.5 min-h-11 sm:min-h-9 px-3 rounded-lg text-xs font-bold border border-edge bg-surface text-primary can-hover:hover:bg-surface-inset transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--color-accent))] disabled:opacity-50';
 
-/** The one main action on a card. */
+/** The one main action on a card. Solid indigo-600 in both themes, the same primary as
+ *  the creator dialogs and the teacher and school set-up beside the hub (creatorChrome.ts),
+ *  so a teacher meets one primary action across the tools, not a sky-blue one here. */
 export const HUB_PRIMARY =
-  'inline-flex items-center justify-center gap-1.5 min-h-11 sm:min-h-9 px-3 rounded-lg text-xs font-bold bg-[rgb(var(--color-accent))] text-white dark:text-slate-950 can-hover:hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[rgb(var(--color-accent))] disabled:opacity-50';
+  'inline-flex items-center justify-center gap-1.5 min-h-11 sm:min-h-9 px-3 rounded-lg text-xs font-bold text-white bg-indigo-600 shadow-sm can-hover:hover:bg-indigo-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--color-accent))] disabled:opacity-50 disabled:cursor-not-allowed';
 
 export const HUB_INPUT =
-  'min-h-11 sm:min-h-9 rounded-lg border border-slate-300 dark:border-white/15 bg-surface-inset px-3 text-sm text-primary outline-none focus:border-[rgb(var(--color-accent))]';
+  'min-h-11 sm:min-h-9 rounded-lg border border-edge bg-surface-inset px-3 text-sm text-primary outline-none focus:border-[rgb(var(--color-accent))] focus:ring-2 focus:ring-[rgb(var(--color-accent))]/30';
+
+/** A drop-down in the hub. The browser's own arrow sits against the border, so
+ *  `select-chevron` (index.css) draws one inside the padding, as the creator dialogs do. */
+export const HUB_SELECT = `${HUB_INPUT} select-chevron max-w-full pr-9`;
 
 export const HubCard: React.FC<{
   title: string;
@@ -48,12 +56,14 @@ export const HubCard: React.FC<{
   );
 };
 
+/** A figure in a card's head. `rounded-xl`, not `rounded-tile`: the tile is a wide box, and
+ *  a percentage radius on a wide box draws an ellipse. `rounded-tile` is for square icon tiles. */
 export const StatTile: React.FC<{ label: string; value: string; sub?: string }> = ({
   label,
   value,
   sub,
 }) => (
-  <div className="min-w-0 rounded-tile border border-slate-200 dark:border-white/10 bg-surface-inset px-4 py-3">
+  <div className="min-w-0 rounded-xl border border-slate-200 dark:border-white/10 bg-surface-inset px-4 py-3">
     <div className="t-label text-muted">{label}</div>
     <div className="text-2xl font-black tabular-nums text-primary mt-0.5">{value}</div>
     {sub && <div className="text-[11px] leading-snug text-secondary mt-0.5">{sub}</div>}

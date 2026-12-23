@@ -2643,6 +2643,26 @@ check:build` now runs them locally, and `test:all` runs it.
   are sentence-case bold. DesignSpec §4 chose the caps on purpose. Whether they stay is a
   product decision, not a fix.
 
+### 94. The Teacher hub drew its own chrome — FIXED
+
+- **Wrong.** The stat tiles on the hub's Overview, Moderation and student views drew as
+  ellipses: `rounded-tile` (a 32% radius, meant for square icon tiles) sat on wide boxes.
+  Its primary actions were solid sky-blue, where the creator dialogs and the teacher and
+  school set-up use indigo-600. Its drop-downs were the browser's own, with the arrow
+  against the border, and its controls took `slate-300` edges, about 1.5:1 against white
+  in the light theme. A question that named a table as `Players` read with its backticks.
+- **Fixed.** `StatTile` takes `rounded-xl`. `HUB_PRIMARY` takes the creator primary,
+  indigo-600. `HUB_BUTTON` and `HUB_INPUT` take `border-edge`, and every `<select>` takes
+  `HUB_SELECT`, which draws the chevron inside the padding. With no class yet, the hub
+  lays its two cards side by side on wide screens. `questionText` drops the code ticks
+  from question text in the hub and the printed class report.
+- **Why nothing caught it.** The hub's unit tests check labels and roles, not classes, and
+  no test or screenshot covered the hub with data in the light theme.
+  `teacherHubChrome.test.ts` now holds the radius, the select style and the edge token.
+- **Left open.** Whether a solid sky primary (the accent) should return on the hub is a
+  colour decision for the spec's owner. Indigo follows the creator dialogs. Sky is also
+  the tier 5 hue (open question 1).
+
 ### What the guards say now
 
 - **`npm run check:build`** would have caught 82 locally. It is in `test:all`.
