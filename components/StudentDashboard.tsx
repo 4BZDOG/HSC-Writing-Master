@@ -266,7 +266,7 @@ export const DashboardView: React.FC<{ dashboard: Dashboard }> = ({ dashboard: d
               ['AI-assisted', d.split.assisted],
             ] as const
           ).map(([label, s]) => (
-            <div key={label} className="min-w-0 rounded-tile bg-surface-inset p-4">
+            <div key={label} className="min-w-0 rounded-xl bg-surface-inset p-4">
               <dt className="t-label text-secondary">{label}</dt>
               <dd className="mt-1 font-mono text-2xl font-bold tabular-nums text-primary">
                 {s.share === null ? '–' : pct(s.share)}

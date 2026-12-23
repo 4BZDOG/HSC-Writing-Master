@@ -437,8 +437,7 @@ describe('a table in the page flow', () => {
     fullWidth: true,
     runs: [{ text: id, baseFontPt: 9, style: 'bold' }],
     icon: 'people',
-    display: true,
-    basePadTop: 4.6,
+      basePadTop: 4.6,
     basePadBottom: 2,
   });
 
