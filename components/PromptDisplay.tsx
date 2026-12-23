@@ -1716,7 +1716,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   aria-haspopup="dialog"
                   onClick={() => handleOutcomeClickInternal(linkedOutcomes[0])}
                   title="Open the outcome brief: what this question is assessing and what the marker is looking for"
-                  className={`${FOOTER_CHIP} flex-1 min-w-max justify-between gap-2 px-3 !min-h-12 band-fill border-[rgb(var(--band-rgb)/0.85)] ${bandConfig.text} text-xs font-bold hover:brightness-110`}
+                  className={`${FOOTER_CHIP} flex-1 min-w-max justify-between gap-2 px-3 !min-h-11 band-fill border-[rgb(var(--band-rgb)/0.85)] ${bandConfig.text} text-xs font-bold hover:brightness-110`}
                 >
                   <span className="inline-flex items-center gap-2">
                     {/* A book, not a link: this opens a brief to read. */}
@@ -1795,7 +1795,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                 className={`${FOOTER_TOOL} ${
                   hasOpenFlag
                     ? 'bg-amber-500/15 border-amber-500/50 text-amber-600 dark:text-amber-400 hover:bg-amber-500/25'
-                    : 'bg-[rgb(var(--color-bg-surface-light))] border-slate-500 dark:border-white/40 text-[rgb(var(--color-text-secondary))] hover:text-amber-600 hover:border-amber-500/60'
+                    : `${OUTCOME_FILL} ${bandConfig.text} hover:brightness-110`
                 }`}
                 title={flagTitle}
               >
