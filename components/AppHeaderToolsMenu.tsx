@@ -70,8 +70,31 @@ interface AppHeaderToolsMenuProps {
 
 /** Mirrors `w-64` in `HEADER_MENU_PANEL`; the clamping needs it as a number. */
 const PANEL_WIDTH = 256;
-/** Only used for the first frame, before the panel can be measured. */
-const ESTIMATED_PANEL_HEIGHT = 360;
+/** Clear space kept between the popover and the viewport's edges. */
+const EDGE = 12;
+/** The gap between the trigger and the popover beneath it. */
+const GAP = 8;
+
+/** Everything a Tab can land on, in the form `querySelectorAll` takes. */
+const TAB_STOPS =
+  'a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+
+/**
+ * The next tab stop after `from` in document order, ignoring anything inside
+ * the popover. Used to carry focus on past the popover's last item, the way Tab
+ * would have carried it past the trigger.
+ */
+const tabStopAfter = (
+  from: HTMLElement | null,
+  popover: HTMLElement | null
+): HTMLElement | null => {
+  if (!from) return null;
+  const stops = Array.from(document.querySelectorAll<HTMLElement>(TAB_STOPS)).filter(
+    (el) => !popover?.contains(el) && el.getClientRects().length > 0
+  );
+  const index = stops.indexOf(from);
+  return index >= 0 ? (stops[index + 1] ?? null) : null;
+};
 
 /**
  * `Data vault (import, export, reorder)` → `['Data vault', 'import, export, reorder']`.
@@ -156,7 +179,9 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
   onOpenRuntimeKeys,
 }) => {
   const [open, setOpen] = useState(false);
-  const [anchor, setAnchor] = useState<{ left: number; top: number } | null>(null);
+  const [anchor, setAnchor] = useState<{ left: number; top: number; maxHeight: number } | null>(
+    null
+  );
   const triggerRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   const panelId = useId();
@@ -180,14 +205,17 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
     // Right-aligned to the trigger, which sits near the right edge of the rail,
     // then clamped so it cannot hang off either side of a narrow viewport.
     const left = Math.max(
-      12,
-      Math.min(rect.right - PANEL_WIDTH, window.innerWidth - PANEL_WIDTH - 12)
+      EDGE,
+      Math.min(rect.right - PANEL_WIDTH, window.innerWidth - PANEL_WIDTH - EDGE)
     );
-    const height = panelRef.current?.offsetHeight ?? ESTIMATED_PANEL_HEIGHT;
-    const below = rect.bottom + 8;
-    const top =
-      below + height > window.innerHeight - 12 ? Math.max(12, rect.top - height - 8) : below;
-    setAnchor({ left, top });
+    // Always beneath the trigger. The rail is pinned to the top of the viewport,
+    // so there is no room above it to flip into. What a short viewport takes away
+    // is height, and the panel gives that back by scrolling. Without the cap it
+    // ran off the bottom edge on a landscape phone (844 × 390 measured 551px
+    // tall), and the last groups, Billing and the storage line, could not be
+    // reached at all.
+    const top = rect.bottom + GAP;
+    setAnchor({ left, top, maxHeight: Math.max(window.innerHeight - top - EDGE, 0) });
   }, []);
 
   // Passive, not layout: refs are attached child-first, so a layout effect here
@@ -198,10 +226,6 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
       return;
     }
     place();
-    // Again with the panel measured, so a flip decided from the estimate settles
-    // on the real height before anyone sees it.
-    const frame = requestAnimationFrame(place);
-    return () => cancelAnimationFrame(frame);
   }, [open, place]);
 
   // The header is sticky, so the trigger does not move on scroll — but the page
@@ -272,6 +296,48 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
     return () => window.removeEventListener('mousedown', onDown);
   }, [open]);
 
+  /**
+   * Tab from the trigger goes INTO the open popover.
+   *
+   * The popover is portalled to the end of `<body>`, so the next tab stop after
+   * the trigger is the header's own next control, and the focus-leaves rule above
+   * closed the popover there. Measured in the running app: Enter on the trigger,
+   * then Tab, closed the menu and landed on Quick start, so none of the tools
+   * could be reached from the keyboard. Focus stays on the trigger when the
+   * popover opens, which is the non-modal contract the tests pin; only the Tab
+   * that leaves the trigger moves it, into the first item.
+   */
+  const onTriggerKeyDown = (e: React.KeyboardEvent<HTMLButtonElement>) => {
+    if (!open || e.key !== 'Tab' || e.shiftKey) return;
+    const first = panelRef.current?.querySelector<HTMLButtonElement>('button');
+    if (!first) return;
+    e.preventDefault();
+    first.focus();
+  };
+
+  /**
+   * The popover's own ends hand focus back to the header.
+   *
+   * Tab off the last item lands on the header's next control, as it would have
+   * off the trigger. Shift+Tab off the first returns to the trigger. Either way
+   * the popover closes, so it never stands open over a focus that has moved on.
+   */
+  const onPanelKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== 'Tab') return;
+    const items = panelRef.current?.querySelectorAll<HTMLButtonElement>('button');
+    if (!items || items.length === 0) return;
+    const active = document.activeElement;
+    if (!e.shiftKey && active === items[items.length - 1]) {
+      e.preventDefault();
+      const next = tabStopAfter(triggerRef.current, panelRef.current);
+      close();
+      next?.focus();
+    } else if (e.shiftKey && active === items[0]) {
+      e.preventDefault();
+      close();
+    }
+  };
+
   const runTool = (action: () => void) => {
     close();
     action();
@@ -299,6 +365,7 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
         ref={triggerRef}
         type="button"
         onClick={() => (open ? close() : setOpen(true))}
+        onKeyDown={onTriggerKeyDown}
         aria-haspopup="dialog"
         aria-expanded={open}
         aria-controls={open ? panelId : undefined}
@@ -327,7 +394,8 @@ const AppHeaderToolsMenu: React.FC<AppHeaderToolsMenuProps> = ({
                the page behind a non-modal popover is live, and Tab is expected
                to move on out of it. */
             aria-label={triggerLabel}
-            style={{ left: anchor.left, top: anchor.top }}
+            style={{ left: anchor.left, top: anchor.top, maxHeight: anchor.maxHeight }}
+            onKeyDown={onPanelKeyDown}
             className={HEADER_MENU_PANEL}
           >
             {isSystemAdmin(user.role) && (

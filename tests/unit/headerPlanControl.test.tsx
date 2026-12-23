@@ -133,8 +133,8 @@ describe('what it opens', () => {
     renderHeader(makeUser('user'));
     const button = control()!;
     expect(button.getAttribute('aria-label')).toBe('Coming soon: see what it includes');
-    // The visible label is hidden below `sm`; the crown is decorative.
-    expect(button.querySelector('span')?.className).toContain('hidden sm:inline');
+    // The visible label is hidden below `lg`; the crown is decorative.
+    expect(button.querySelector('span')?.className).toContain('hidden lg:inline');
     expect(button.querySelector('svg')?.getAttribute('aria-hidden')).toBe('true');
   });
 

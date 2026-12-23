@@ -11,6 +11,7 @@ import {
   HEADER_LOCKUP_STACK,
   HEADER_MENU_ITEM,
   HEADER_MENU_PANEL,
+  HEADER_PLAN,
   HEADER_PROFILE,
   HEADER_STORAGE_ALERT,
   HEADER_SUBLABEL,
@@ -644,5 +645,84 @@ describe('the tools popover follows the non-modal contract', () => {
     expect(container.contains(panel)).toBe(false);
     expect(document.body.contains(panel)).toBe(true);
     expect(panel.className).toContain('fixed');
+  });
+
+  // Focus stays on the trigger when the popover opens (above). Tab from the
+  // trigger has to land IN it, though: the portal sits at the end of the body, so
+  // without this the next stop is the header's own Quick start, the focus-leaves
+  // rule closes the popover there, and no tool can be reached from the keyboard.
+  it('moves Tab from the trigger into the first item, and keeps the popover open', () => {
+    renderHeader('admin');
+    const trigger = openTools();
+
+    fireEvent.keyDown(trigger, { key: 'Tab' });
+
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByLabelText(ADMIN_TOOLS[0]));
+  });
+
+  it('carries Tab past the last item onto the header’s next control', () => {
+    // jsdom lays nothing out, so every element reports no client rects and the
+    // "is it on screen" filter would find no tab stops at all. Report one for each.
+    const rects = vi
+      .spyOn(Element.prototype, 'getClientRects')
+      .mockReturnValue([{}] as unknown as DOMRectList);
+    try {
+      renderHeader('admin');
+      openTools();
+      const items = screen.getByRole('dialog').querySelectorAll('button');
+      const last = items[items.length - 1] as HTMLElement;
+      last.focus();
+
+      fireEvent.keyDown(last, { key: 'Tab' });
+
+      expect(screen.queryByRole('dialog')).toBeNull();
+      expect(document.activeElement).toBe(
+        screen.getByLabelText('Quick start guide, plans and the fine print')
+      );
+    } finally {
+      rects.mockRestore();
+    }
+  });
+
+  it('returns Shift+Tab from the first item to the trigger, and closes', () => {
+    renderHeader('admin');
+    const trigger = openTools();
+    const first = screen.getByLabelText(ADMIN_TOOLS[0]);
+    first.focus();
+
+    fireEvent.keyDown(first, { key: 'Tab', shiftKey: true });
+
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(document.activeElement).toBe(trigger);
+  });
+
+  // A landscape phone is 390 high. Measured there the panel was 551px tall and ran
+  // off the bottom, so Billing and the storage line could not be reached. It now
+  // stops at the viewport and scrolls.
+  it('caps the popover to the viewport beneath the trigger, and lets it scroll', () => {
+    const height = window.innerHeight;
+    Object.defineProperty(window, 'innerHeight', { configurable: true, value: 390 });
+    try {
+      renderHeader('admin');
+      openTools();
+      const panel = screen.getByRole('dialog');
+
+      // jsdom reports a zero-height trigger, so the panel sits GAP (8px) below the
+      // top, and EDGE (12px) is kept clear at the bottom.
+      expect(panel.style.maxHeight).toBe(`${390 - 8 - 12}px`);
+      expect(panel.className).toContain('overflow-y-auto');
+    } finally {
+      Object.defineProperty(window, 'innerHeight', { configurable: true, value: height });
+    }
+  });
+
+  // Five rail controls for a free student (plan, subjects, quick start, theme and
+  // the profile) left the 56px scale 16px at 320px, and the crown painted over it.
+  // Below 360px the squares step to 40px so the scale keeps its room.
+  it('steps the rail down below 360px so the scale keeps its 56px', () => {
+    expect(HEADER_ACTION).toContain('max-[359px]:w-10 max-[359px]:h-10');
+    expect(HEADER_PROFILE).toContain('max-[359px]:pl-1');
+    expect(HEADER_PLAN).toContain('max-[359px]:w-10');
   });
 });
