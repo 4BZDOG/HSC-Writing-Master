@@ -361,7 +361,7 @@ const HandInCard: React.FC<{
       <button
         type="button"
         onClick={save}
-        className="mt-4 inline-flex items-center gap-2 min-h-11 px-4 rounded-lg text-sm font-bold bg-[rgb(var(--color-accent))] text-white dark:text-slate-950 can-hover:hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[rgb(var(--color-accent))]"
+        className="mt-4 inline-flex items-center gap-2 min-h-11 px-4 rounded-lg text-sm font-bold bg-indigo-600 text-white shadow-sm can-hover:hover:bg-indigo-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[rgb(var(--color-accent))]"
       >
         <Send className="w-4 h-4" aria-hidden="true" />
         Save work pack
