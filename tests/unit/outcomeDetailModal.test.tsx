@@ -208,11 +208,15 @@ describe('OutcomeDetailModal', () => {
     expect(onClose).not.toHaveBeenCalled();
   });
 
-  it('moves between outcomes with the footer buttons', () => {
+  it('moves between outcomes with the tabs, not a second pager in the footer', () => {
     renderModal();
-    fireEvent.click(screen.getByRole('button', { name: 'Next outcome' }));
+    // The tab row is the one way between outcomes: no Previous or Next beside it.
+    expect(screen.queryByRole('button', { name: /outcome$/i })).toBeNull();
+    fireEvent.click(screen.getAllByRole('tab')[1]);
     expect(screen.getAllByRole('tab')[1].getAttribute('aria-selected')).toBe('true');
     expect(screen.getByRole('dialog', { name: 'EC-04' })).toBeTruthy();
+    fireEvent.keyDown(screen.getAllByRole('tab')[1], { key: 'ArrowLeft' });
+    expect(screen.getAllByRole('tab')[0].getAttribute('aria-selected')).toBe('true');
   });
 
   describe('the verb sheet link', () => {

@@ -379,6 +379,8 @@ test.describe('workspace card chrome', () => {
         const zoom = header.querySelector('[role="group"][aria-label="Reading size"]')!;
         const bar = header.querySelector('[data-card-bar]')!;
         const verbChip = header.querySelector('button[aria-label^="Open the command verb guide"]');
+        // The "Syllabus outcome(s)" caption, if it is drawn at this width.
+        const caption = footer.querySelector('.outcome-caption') as HTMLElement | null;
         const buttons = Array.from(footer.querySelectorAll('button'));
         return {
           card: box(card),
@@ -387,6 +389,7 @@ test.describe('workspace card chrome', () => {
           bar: box(bar),
           heading: box(h3),
           verbChip: verbChip ? box(verbChip) : null,
+          caption: caption && getComputedStyle(caption).display !== 'none' ? box(caption) : null,
           zoomButtons: Array.from(zoom.querySelectorAll('button')).map((b) => box(b).h),
           footerButtons: buttons.map((b) => ({
             name: b.getAttribute('aria-label') ?? b.textContent?.trim() ?? '',
@@ -428,6 +431,14 @@ test.describe('workspace card chrome', () => {
         expect(b.clipped, `${b.name} text not cut off ${at}`).toBe(false);
       }
       expect(m.footerScrolls, `no hidden overflow in the footer ${at}`).toBe(false);
+      if (width < 400) {
+        // On a phone the chips take a line of their own, with room for their
+        // caption, so a lone code is never left unexplained.
+        expect(m.caption, `"Syllabus outcome" caption shown ${at}`).not.toBeNull();
+        expect(m.caption!.left, `caption inside the card ${at}`).toBeGreaterThanOrEqual(
+          m.card.left
+        );
+      }
 
       // The reading size is in the heading's top-right corner: inside the header,
       // against its right edge, above the stat bar, clear of the title and verb.
