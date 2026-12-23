@@ -62,6 +62,7 @@ A draft goes from the keyboard to IndexedDB in three steps, and each step has it
 | `hsc.pendingDraft`       | localStorage                                  | The closing-tab stash                                                      |
 | `hsc.focus.promptHeight` | localStorage                                  | The question card's height in Focus Mode, clamped on read                  |
 | `hsc.writingMode`        | sessionStorage                                | `exam` only: a reload mid-sitting stays in Exam; a new tab starts in Coach |
+| `hsc.guestDraft`         | sessionStorage                                | A guest's open response, on its way across a sign-in (below)               |
 
 Rules for changing it:
 
@@ -87,6 +88,17 @@ A signed-in student's unsubmitted response is also copied to the account, so a s
 - The personal export includes both tables. Deleting the account cascades from `profiles`.
 
 Verified by unit tests (`tests/unit/draftSync.test.ts`, `useDraftSync.test.tsx`, `DraftSyncPanel.test.tsx`) and the RLS suite (`supabase/tests/response_draft_tests.sql`). Not yet run against a live Supabase project: the two-device run, offline recovery on a real connection, and sign-out on a shared computer.
+
+### A guest's response at sign-in
+
+A guest's library is cached under the `guest` scope and an account's under its own, so signing in does not bring a guest's work with it. "Sign in for AI marking" carries one response across: the one open when it is pressed (`utils/guestDraft.ts`).
+
+- It is **offered, never added**. School computers are shared, so the person who signs in may not be the person who wrote it. `GuestDraftNotice` shows a line on that question's writing card, and the words reach the account only when the student reads them and presses "Use these words". If the account's response already has words, they go below them.
+- It is kept in sessionStorage, so it belongs to one tab and survives the redirect to Google or Microsoft. The first account to sign in claims it, and no other account is shown it. It is removed when it is used or left out, on sign-out, when a guest session starts, and if nobody signs in within 30 minutes.
+- The guest's own copy is not touched. Leaving the words out loses nothing: they are still there for the next guest in that browser, as all guest work is.
+- Only the open response is carried. A confirmation email opened in another tab does not have it, but signing in from the first tab does.
+
+Verified by `tests/unit/guestDraft.test.ts`, `guestDraftNotice.test.tsx` and `tests/e2e/account-draft-sync.spec.ts`.
 
 ## 6. Export Schema
 

@@ -346,7 +346,8 @@ The card has a fixed height, so whatever is added above the writing area is take
 from it. Draft sync listed the versions it had kept there in full, and a response
 with two of them had nowhere left to write. A notice says what happened in one
 line, with one button; what there is to read or choose opens in a dialog
-(`DraftSyncPanel` and `DraftVersionsModal`). A notice about the question rather
+(`DraftSyncPanel` and `DraftVersionsModal`, `GuestDraftNotice` and `GuestDraftModal`).
+The grounds are in `utils/noticeStrip.ts`. A notice about the question rather
 than the draft, such as `CourseLockNotice`, goes across both cards, or the writing
 card starts lower than the question beside it.
 

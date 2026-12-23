@@ -29,6 +29,8 @@ import { resolveSyllabusYear, yearOfTopic, yearShortLabel } from './utils/syllab
 import { useSyllabusData } from './hooks/useSyllabusData';
 import { useDraftSync } from './hooks/useDraftSync';
 import DraftSyncPanel from './components/DraftSyncPanel';
+import GuestDraftNotice from './components/GuestDraftNotice';
+import { claimGuestDraft, clearGuestDraft, keepGuestDraft } from './utils/guestDraft';
 import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
 import { clearAttemptCache } from './services/responseService';
 import { useGemini } from './hooks/useGemini';
@@ -145,6 +147,8 @@ interface AuthenticatedAppProps {
   user: User;
   onUpdateUser: (user: User) => void;
   handleLogout: () => void;
+  /** Takes a guest to sign in, keeping the response they have open to offer afterwards. */
+  onGuestSignIn: (open?: { promptId: string; text: string }) => void;
   /** Set only for a parent browsing questions: returns them to their dashboard. */
   onLeaveBrowse?: () => void;
   showToast: (
@@ -158,6 +162,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   user,
   onUpdateUser,
   handleLogout,
+  onGuestSignIn,
   onLeaveBrowse,
   showToast,
 }) => {
@@ -708,6 +713,23 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const courseLibraryAvailable = isReady && storageStatus !== 'Supabase';
   const [userAnswer, setUserAnswer] = useState('');
   const debouncedUserAnswer = useDebounce(userAnswer, 1000);
+
+  // What this student wrote as a guest just before signing in, waiting to be offered to them.
+  const [guestDraft, setGuestDraft] = useState(() => claimGuestDraft(user.accountId));
+  const offeredGuestDraft =
+    guestDraft && guestDraft.promptId === currentPrompt?.id && guestDraft.text !== userAnswer
+      ? guestDraft
+      : null;
+  const settleGuestDraft = useCallback(() => {
+    clearGuestDraft();
+    setGuestDraft(null);
+  }, []);
+
+  // Read when pressed: the sign-in toast can be on screen while the student is still typing.
+  const openResponse = useRef<{ promptId: string; text: string } | undefined>(undefined);
+  openResponse.current = currentPrompt && { promptId: currentPrompt.id, text: userAnswer };
+  const signInFromGuest = useCallback(() => onGuestSignIn(openResponse.current), [onGuestSignIn]);
+
   // Another tab wrote a newer draft to the question open here: show it, unless this question's text
   // has been typed in since (then the student's own words stand, and the next save keeps them).
   useEffect(() => {
@@ -748,6 +770,9 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   });
 
   useEffect(() => {
+    // Choosing subjects can open another question, so the words written as a guest come first,
+    // as an assignment link does. The subjects are offered on the next visit.
+    if (offeredGuestDraft) offeredOnboarding.current = true;
     if (
       offeredOnboarding.current ||
       staffRegistration ||
@@ -769,6 +794,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     isReady,
     mySubjects,
     navigatorCourses.length,
+    offeredGuestDraft,
     subjectsLoaded,
     staffRegistration,
     user.accountId,
@@ -908,7 +934,10 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const handleEvaluate = useCallback(() => {
     if (!currentPrompt || !userAnswer.trim()) return;
     if (aiRequiresSignIn) {
-      showToast('Sign in for AI marking. You can keep writing as a guest.', 'info');
+      showToast('Sign in for AI marking. You can keep writing as a guest.', 'info', {
+        label: 'Sign in',
+        onClick: signInFromGuest,
+      });
       return;
     }
     if (currentPrompt.pendingSampleAnswersId) {
@@ -1615,7 +1644,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             improveAnswerError={improveAnswerError}
             evaluatedAnswer={evaluatedAnswer || userAnswer}
             handleEvaluate={handleEvaluate}
-            evaluationRequiresSignIn={aiRequiresSignIn}
+            onSignInForMarking={aiRequiresSignIn ? signInFromGuest : undefined}
             sampleAnswersFailed={sampleAnswersFailed}
             onRetrySampleAnswers={retrySampleAnswers}
             courseLockNotice={courseLockNotice}
@@ -1632,21 +1661,40 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             showToast={showToast}
             draftSaved={(savedDrafts.get(currentPrompt.id)?.userDraft ?? '') === userAnswer}
             draftSaveFailed={storageStatus === 'Error'}
-            draftSyncNotice={
-              currentPrompt && draftSync.status !== 'off' ? (
-                <DraftSyncPanel
-                  key={currentPrompt.id}
-                  status={draftSync.status}
-                  conflict={draftSync.conflicts.get(currentPrompt.id)}
-                  localText={userAnswer}
-                  copies={draftSync.copies.get(currentPrompt.id) ?? []}
-                  error={draftSync.actionError}
-                  onKeepThisVersion={() => void draftSync.keepThisVersion(currentPrompt.id)}
-                  onUseOtherVersion={() => void draftSync.useOtherVersion(currentPrompt.id)}
-                  onUseCopy={(copyId) => void draftSync.useCopy(copyId)}
-                  onDeleteCopy={(copyId) => void draftSync.deleteCopy(copyId)}
-                  onDismissError={draftSync.clearActionError}
-                />
+            draftNotices={
+              offeredGuestDraft || draftSync.status !== 'off' ? (
+                <>
+                  {offeredGuestDraft && (
+                    <GuestDraftNotice
+                      draft={offeredGuestDraft}
+                      hasResponse={Boolean(userAnswer.trim())}
+                      onUse={() => {
+                        setUserAnswer((current) =>
+                          current.trim()
+                            ? `${current.trimEnd()}\n\n${offeredGuestDraft.text}`
+                            : offeredGuestDraft.text
+                        );
+                        settleGuestDraft();
+                      }}
+                      onLeaveOut={settleGuestDraft}
+                    />
+                  )}
+                  {draftSync.status !== 'off' && (
+                    <DraftSyncPanel
+                      key={currentPrompt.id}
+                      status={draftSync.status}
+                      conflict={draftSync.conflicts.get(currentPrompt.id)}
+                      localText={userAnswer}
+                      copies={draftSync.copies.get(currentPrompt.id) ?? []}
+                      error={draftSync.actionError}
+                      onKeepThisVersion={() => void draftSync.keepThisVersion(currentPrompt.id)}
+                      onUseOtherVersion={() => void draftSync.useOtherVersion(currentPrompt.id)}
+                      onUseCopy={(copyId) => void draftSync.useCopy(copyId)}
+                      onDeleteCopy={(copyId) => void draftSync.deleteCopy(copyId)}
+                      onDismissError={draftSync.clearActionError}
+                    />
+                  )}
+                </>
               ) : undefined
             }
           />
@@ -1756,6 +1804,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           user={user}
           onUpdateUser={onUpdateUser}
           onLogout={handleLogout}
+          onGuestSignIn={signInFromGuest}
           onOpenStaffRegistration={
             user.accountId && user.role !== 'parent' ? openStaffRegistration : undefined
           }
@@ -1932,7 +1981,19 @@ const App: React.FC = () => {
     setGuestNoticeDismissed(false);
     setIsBrowsingQuestions(false);
     setGuardianCheckoutReturns(0);
-  }, []);
+    // Whatever was offered to this student is not for the next one: neither the words they
+    // wrote as a guest, nor a toast whose button acts on the session that just ended.
+    clearGuestDraft();
+    hideToast();
+  }, [hideToast]);
+
+  const handleGuestSignIn = useCallback(
+    (open?: { promptId: string; text: string }) => {
+      handleLogout();
+      if (open) keepGuestDraft(open);
+    },
+    [handleLogout]
+  );
 
   // Surface daily-AI-quota warnings (80% / 100%) as toasts. The proxy feeds
   // usage back through aiCore → quotaNotifier on every call; dedupe is handled
@@ -2188,6 +2249,7 @@ const App: React.FC = () => {
           user={user}
           onUpdateUser={setUser}
           handleLogout={handleLogout}
+          onGuestSignIn={handleGuestSignIn}
           onLeaveBrowse={user.role === 'parent' ? () => setIsBrowsingQuestions(false) : undefined}
           showToast={showToast}
         />

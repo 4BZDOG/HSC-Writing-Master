@@ -16,6 +16,8 @@ import {
   MIN_PASSWORD_LENGTH,
   type SignupFieldErrors,
 } from '../services/signupPolicy';
+import { waitingGuestDraft } from '../utils/guestDraft';
+import { wordCountLabel } from '../utils/wordCount';
 import type { Provider } from '@supabase/auth-js';
 import AuthBackdrop from './AuthBackdrop';
 import AuthBrand from './AuthBrand';
@@ -235,6 +237,9 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
   // Readable BEFORE signing in — being asked to accept an agreement you had no
   // way of reading first is the thing everyone hates about consent dialogs.
   const [isLegalOpen, setIsLegalOpen] = useState(false);
+
+  // Set when a guest came here from the response they were writing.
+  const [guestDraft] = useState(() => waitingGuestDraft());
 
   // When the card's contents are swapped — a mode switch, or a form replaced by
   // its "check your email" panel — focus moves to the new heading, so a screen
@@ -581,6 +586,21 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                 </div>
               ) : (
                 <>
+                  {guestDraft && (
+                    <p
+                      data-testid="guest-draft-waiting"
+                      className="mb-6 flex items-start gap-3 rounded-xl border border-indigo-400/30 bg-indigo-500/10 px-4 py-3 text-sm leading-relaxed text-slate-200 light:border-indigo-200 light:bg-indigo-50 light:text-slate-800"
+                    >
+                      <PenLine
+                        className="mt-1 w-4 h-4 shrink-0 text-indigo-300 light:text-indigo-700"
+                        aria-hidden="true"
+                      />
+                      <span>
+                        Your guest response ({wordCountLabel(guestDraft.text)}) is kept. Once you
+                        sign in here, you can add it to your account.
+                      </span>
+                    </p>
+                  )}
                   {/* Every mode has a heading, and switching modes moves focus
                     to it. Swapping the form's fields under someone's cursor
                     used to be silent to a screen reader: "Create one" was

@@ -2,6 +2,7 @@ import React, { lazy, Suspense, useState } from 'react';
 import { AlertTriangle, Files, WifiOff, X } from 'lucide-react';
 import type { DraftSyncStatus } from '../hooks/useDraftSync';
 import type { AccountCopy, AccountDraft } from '../utils/draftSync';
+import { NOTICE_FAILED, NOTICE_NEUTRAL, NOTICE_TO_DO } from '../utils/noticeStrip';
 import { SECONDARY_ACTION } from './feedback/feedbackChrome';
 
 const DraftVersionsModal = lazy(() => import('./DraftVersionsModal'));
@@ -20,13 +21,6 @@ export interface DraftSyncPanelProps {
   onDeleteCopy: (copyId: string) => void;
   onDismissError: () => void;
 }
-
-/** One line under the definition row, on the writing card. The tone is its ground. */
-const STRIP =
-  'flex flex-shrink-0 flex-wrap items-center gap-x-3 gap-y-2 border-t px-5 py-2 sm:px-6 text-sm leading-snug';
-const NEUTRAL = `${STRIP} border-slate-300 dark:border-white/10 bg-surface-elevated text-[rgb(var(--color-text-secondary))]`;
-const TO_DO = `${STRIP} border-amber-300 bg-amber-100 text-amber-950 dark:border-amber-400/25 dark:bg-amber-400/10 dark:text-amber-100`;
-const FAILED = `${STRIP} border-red-300 bg-red-50 text-red-800 dark:border-red-500/30 dark:bg-red-500/10 dark:text-red-200`;
 
 /**
  * Account draft sync's place on the writing card (#619): one line that says what there is to
@@ -58,7 +52,7 @@ const DraftSyncPanel: React.FC<DraftSyncPanelProps> = ({
   return (
     <>
       {status === 'offline' && (
-        <p role="status" className={NEUTRAL}>
+        <p role="status" className={NOTICE_NEUTRAL}>
           <WifiOff className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span className="min-w-0 flex-1">
             You are offline. Your words are kept on this device and will sync when you reconnect.
@@ -67,7 +61,7 @@ const DraftSyncPanel: React.FC<DraftSyncPanelProps> = ({
       )}
 
       {error && (
-        <div role="alert" className={FAILED}>
+        <div role="alert" className={NOTICE_FAILED}>
           <AlertTriangle className="w-4 h-4 shrink-0" aria-hidden="true" />
           <p className="min-w-0 flex-1">{error}</p>
           <button
@@ -82,7 +76,7 @@ const DraftSyncPanel: React.FC<DraftSyncPanelProps> = ({
       )}
 
       {conflict ? (
-        <section aria-label="This response changed on another device" className={TO_DO}>
+        <section aria-label="This response changed on another device" className={NOTICE_TO_DO}>
           <Files className="w-4 h-4 shrink-0" aria-hidden="true" />
           <p className="min-w-0 flex-1">
             <span className="font-semibold">This response also changed on another device.</span>{' '}
@@ -99,7 +93,7 @@ const DraftSyncPanel: React.FC<DraftSyncPanelProps> = ({
         </section>
       ) : (
         copies.length > 0 && (
-          <section aria-label="Kept copies of this response" className={NEUTRAL}>
+          <section aria-label="Kept copies of this response" className={NOTICE_NEUTRAL}>
             <Files className="w-4 h-4 shrink-0" aria-hidden="true" />
             <p className="min-w-0 flex-1">
               {copies.length === 1

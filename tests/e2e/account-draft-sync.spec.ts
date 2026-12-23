@@ -351,6 +351,117 @@ const answerBox = (page: Page) => page.getByRole('textbox', { name: 'Your respon
 const conflictPanel = (page: Page) =>
   page.getByRole('region', { name: 'This response changed on another device' });
 
+const guestNotice = (page: Page) => page.getByRole('region', { name: 'Your guest response' });
+
+/** Opens the app as a guest, writes a response, and follows "Sign in for AI marking". */
+const writeAsGuestThenSignIn = async (page: Page, words: string) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Try it as a guest' }).click();
+  await page.getByRole('button', { name: /let me look around/i }).click();
+  // The first-visit guide is lazy, so it can arrive after the writing area does.
+  await expect(answerBox(page)).toBeVisible({ timeout: 30_000 });
+  const guide = page.getByRole('dialog');
+  await guide.waitFor({ state: 'visible', timeout: 5_000 }).catch(() => {});
+  if (await guide.count()) await page.keyboard.press('Escape');
+  await answerBox(page).fill(words);
+  await page.getByRole('button', { name: 'Sign in for AI marking' }).click();
+  await expect(page.getByTestId('guest-draft-waiting')).toBeVisible();
+};
+
+test.describe('A guest response at sign-in (stubbed Supabase)', () => {
+  test.setTimeout(120_000);
+
+  test('is offered to the student who signs in, and saved to their account once accepted', async ({
+    browser,
+  }) => {
+    const device: Device = { persona: STUDENT, online: true, stores: new Map() };
+    const { context, page } = await openDevice(browser, device);
+    await writeAsGuestThenSignIn(page, 'Words from the guest session.');
+    // Google and Microsoft sign-in leave the page and come back to a fresh load.
+    await page.reload();
+    await expect(page.getByTestId('guest-draft-waiting')).toBeVisible();
+
+    await submitCredentials(page, STUDENT);
+    await expect(guestNotice(page)).toBeVisible({ timeout: 30_000 });
+    await expect(answerBox(page)).toHaveValue('');
+    await guestNotice(page).getByRole('button', { name: 'See the words' }).click();
+    const dialog = page.getByRole('dialog', { name: 'Is this your writing?' });
+    await expect(dialog).toContainText('Words from the guest session.');
+    await dialog.getByRole('button', { name: 'Use these words' }).click();
+
+    await expect(answerBox(page)).toHaveValue('Words from the guest session.');
+    await expect(guestNotice(page)).toHaveCount(0);
+    await expect
+      .poll(() => storeFor(device).drafts.get(PROMPT_LEGACY_ID)?.draft, { timeout: 30_000 })
+      .toBe('Words from the guest session.');
+    await context.close();
+  });
+
+  test('goes below a response the account already has', async ({ browser }) => {
+    const device: Device = { persona: STUDENT, online: true, stores: new Map() };
+    storeFor(device).drafts.set(PROMPT_LEGACY_ID, {
+      prompt_app_id: PROMPT_LEGACY_ID,
+      draft: 'Already in the account.',
+      elapsed_seconds: 60,
+      rev: 1,
+      updated_at: new Date().toISOString(),
+    });
+    const { context, page } = await openDevice(browser, device);
+    await writeAsGuestThenSignIn(page, 'Added as a guest.');
+    await submitCredentials(page, STUDENT);
+    await expect(answerBox(page)).toHaveValue('Already in the account.', { timeout: 30_000 });
+    await guestNotice(page).getByRole('button', { name: 'See the words' }).click();
+    await page.getByRole('button', { name: 'Add below my response' }).click();
+    await expect(answerBox(page)).toHaveValue('Already in the account.\n\nAdded as a guest.');
+    await context.close();
+  });
+
+  test('never reaches the account of another student on the same computer', async ({ browser }) => {
+    const device: Device = { persona: STUDENT, online: true, stores: new Map() };
+    const { context, page } = await openDevice(browser, device);
+    await writeAsGuestThenSignIn(page, 'Student one wrote this.');
+    await submitCredentials(page, STUDENT);
+    await expect(guestNotice(page)).toBeVisible({ timeout: 30_000 });
+
+    // Signed out without choosing: the offer goes with them.
+    await page.getByRole('button', { name: 'Open your profile' }).click();
+    await page.getByRole('button', { name: 'Log Out', exact: true }).click();
+    await expect(page.locator('#username')).toBeVisible({ timeout: 30_000 });
+    await expect(page.getByTestId('guest-draft-waiting')).toHaveCount(0);
+
+    device.persona = OTHER;
+    await submitCredentials(page, OTHER);
+    await expect(answerBox(page)).toBeVisible({ timeout: 30_000 });
+    await expect(answerBox(page)).toHaveValue('');
+    await expect(guestNotice(page)).toHaveCount(0);
+    expect(JSON.stringify([...storeFor(device).drafts.values()])).not.toContain('Student one');
+    await context.close();
+  });
+
+  test('comes before choosing subjects for a new student, who can leave it out', async ({
+    browser,
+  }) => {
+    const device: Device = { persona: STUDENT, online: true, stores: new Map() };
+    storeFor(device).subjects = null;
+    const { context, page } = await openDevice(browser, device);
+    await writeAsGuestThenSignIn(page, 'Somebody else wrote this.');
+    await submitCredentials(page, STUDENT);
+    await guestNotice(page)
+      .getByRole('button', { name: 'See the words' })
+      .click({ timeout: 30_000 });
+    await page.getByRole('button', { name: 'Leave it out' }).click();
+    await expect(guestNotice(page)).toHaveCount(0);
+    await expect(answerBox(page)).toHaveValue('');
+    expect(storeFor(device).drafts.size).toBe(0);
+
+    // The subjects are offered on the next visit, and the words are not.
+    await page.reload();
+    await expect(page.getByRole('dialog', { name: /subjects/i })).toBeVisible({ timeout: 30_000 });
+    await expect(guestNotice(page)).toHaveCount(0);
+    await context.close();
+  });
+});
+
 test.describe('Account draft sync (stubbed Supabase)', () => {
   test.setTimeout(180_000);
 
