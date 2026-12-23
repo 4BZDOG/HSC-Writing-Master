@@ -77,7 +77,7 @@ Set each variable for the **Production**, **Preview**, and **Development** envir
 4. Expand **Environment Variables** and add `GEMINI_API_KEY` (plus any optional Sentry vars).
 5. Click **Deploy**.
 
-Vercel runs `npm install` → `npm run build`, publishes `dist/`, and gives you a `*.vercel.app` URL. Every push to the production branch triggers a new production deploy; every pull request gets its own preview URL.
+Vercel runs `npm install` → `npm run build`, publishes `dist/`, and gives you a `*.vercel.app` URL. Every push to the production branch triggers a new production deploy. Pull requests get their own preview URL when previews are on, and they are off for this project (see `projectDocs/GO-LIVE.md`).
 
 ---
 
@@ -195,12 +195,12 @@ After the first deploy, confirm:
 Once the Git integration is connected:
 
 - **Production**: pushes to the default branch deploy to your production domain.
-- **Previews**: every branch / pull request gets an isolated preview URL with the same env vars (Preview scope).
+- **Previews**: off for this project since 23 Dec 2026, when the Hobby storage limit filled up. When they are on, every branch / pull request gets an isolated preview URL with the same env vars (Preview scope). See `projectDocs/GO-LIVE.md` to turn them back on.
 - **Rollbacks**: use **Deployments → ⋯ → Promote to Production** on a previous build to roll back instantly.
 
 ### Option A — Vercel's native Git integration (simplest)
 
-Connect the repo at [vercel.com/new](https://vercel.com/new) and Vercel handles preview + production deploys automatically. No secrets or workflow needed; configure env vars in the Vercel dashboard.
+Connect the repo at [vercel.com/new](https://vercel.com/new) and Vercel handles production deploys automatically. Previews come with it unless they are switched off, and they are off for this project (see `projectDocs/GO-LIVE.md`). No secrets or workflow needed; configure env vars in the Vercel dashboard.
 
 ### Option B — GitHub Actions workflow (committed)
 
