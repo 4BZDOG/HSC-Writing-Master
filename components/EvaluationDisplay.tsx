@@ -507,7 +507,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
               id="report-response"
               className={`${FEEDBACK_CARD} overflow-hidden scroll-mt-20 xl:col-span-2`}
             >
-              <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-500 dark:border-white/40 band-header-strip bg-surface-elevated">
+              <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-300 dark:border-white/15 band-header-strip bg-surface-elevated">
                 <div className="flex items-center gap-3 min-w-0">
                   <div
                     className={`${FEEDBACK_TILE} bg-slate-200/70 dark:bg-white/10 text-slate-700 dark:text-slate-300`}

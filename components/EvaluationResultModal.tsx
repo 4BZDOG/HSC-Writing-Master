@@ -301,7 +301,7 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
             reach and the footer never stacks into a second band of controls.
             On a phone the note on what "Use this version" does has no row of its
             own: it is the second line of that button, and the button names it too. */}
-        <div className="shrink-0 relative z-20 px-4 sm:px-8 py-3 sm:py-4 border-t border-slate-500 dark:border-white/40 bg-[rgb(var(--color-bg-surface-elevated))] flex flex-nowrap items-center justify-end gap-2 sm:gap-3">
+        <div className="shrink-0 relative z-20 px-4 sm:px-8 py-3 sm:py-4 border-t border-slate-300 dark:border-white/15 bg-[rgb(var(--color-bg-surface-elevated))] flex flex-nowrap items-center justify-end gap-2 sm:gap-3">
           {canUse && (
             <p
               id={replacesNoteId}

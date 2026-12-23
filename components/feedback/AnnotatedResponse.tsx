@@ -3,7 +3,7 @@ import { PenLine } from 'lucide-react';
 import type { EvaluationResult, Prompt } from '../../types';
 import { paragraphsOf, type EvidenceMap } from '../../utils/evidenceMatch';
 import { renderFormattedText, renderHighlightedText } from '../../utils/renderUtils';
-import { FEEDBACK_CARD, FEEDBACK_HEADING, FEEDBACK_TILE } from './feedbackChrome';
+import { FEEDBACK_CARD_NEUTRAL, FEEDBACK_HEADING, FEEDBACK_TILE } from './feedbackChrome';
 
 interface AnnotatedResponseProps {
   answer: string;
@@ -71,9 +71,9 @@ const AnnotatedResponse: React.FC<AnnotatedResponseProps> = ({
     <section
       id="report-response"
       data-report="response"
-      className={`${FEEDBACK_CARD} overflow-hidden scroll-mt-20 ${className}`}
+      className={`${FEEDBACK_CARD_NEUTRAL} overflow-hidden scroll-mt-20 ${className}`}
     >
-      <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-500 dark:border-white/40 band-header-strip bg-surface-elevated">
+      <div className="px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-300 dark:border-white/15 bg-surface-elevated">
         <div className="flex items-center gap-3 min-w-0">
           <div
             className={`${FEEDBACK_TILE} bg-slate-200/70 dark:bg-white/10 text-slate-700 dark:text-slate-300`}

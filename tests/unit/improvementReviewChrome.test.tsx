@@ -13,7 +13,7 @@ import { Zap } from 'lucide-react';
 /**
  * The chrome the improve modal and the marking feedback share with the workspace
  * cards: the band strip and its all-caps hero, the band-coloured score, the
- * ruled sheet the response sits on, and the section headings in the display voice.
+ * ruled sheet the response sits on, and the section headings in the panel voice.
  * Structure only: jsdom does no layout, so none of this measures pixels.
  */
 afterEach(cleanup);
@@ -186,13 +186,15 @@ describe('ImprovementReviewModal chrome', () => {
 });
 
 describe('SectionHeading', () => {
-  it('sets the section in the display voice, at section size', () => {
+  it('sets the section in the panel voice, the same as the workspace panel names', () => {
     render(<SectionHeading icon={Zap} label="Improved response" />);
 
     const heading = screen.getByRole('heading', { name: 'Improved response' });
+    // Sentence case and bold, like `FEEDBACK_HEADING` ("Band 1 goal") and the rail's panel names.
     expect(heading.className).toBe(FEEDBACK_SECTION_HEADING);
-    expect(heading.className).toContain('t-display');
-    expect(heading.className).toContain('uppercase');
-    expect(heading.className).toContain('italic');
+    expect(heading.className).toContain('font-bold');
+    expect(heading.className).not.toContain('t-display');
+    expect(heading.className).not.toContain('uppercase');
+    expect(heading.className).not.toContain('italic');
   });
 });
