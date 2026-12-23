@@ -94,6 +94,13 @@ export const CREATOR_INPUT =
 export const CREATOR_SELECT =
   'select-chevron block w-full min-h-11 rounded-xl border border-slate-300 dark:border-white/15 bg-white dark:bg-[rgb(var(--color-bg-surface-inset))] py-3 pl-4 pr-11 text-base sm:text-sm text-[rgb(var(--color-text-primary))] disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))]';
 
+/** A drop-down inside a list row, such as a sub-topic's merge target. It keeps the
+ *  arrow inside the padding, but at the row's size: 36px from `sm` and the 44px touch
+ *  height on a phone, with the row's small type. The full `CREATOR_SELECT` is 46px and
+ *  made each row in the topic import read as a form field. */
+export const CREATOR_SELECT_COMPACT =
+  'select-chevron block w-full min-h-11 sm:min-h-9 rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-[rgb(var(--color-bg-surface-inset))] py-1.5 pl-3 pr-9 text-base sm:text-xs text-[rgb(var(--color-text-primary))] disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))]';
+
 /** A row or card the reader picks from a set: a subject, an assignment mode, a kind of
  *  school request. The chosen one is told by its edge AND its fill, never by hue
  *  alone, and the caller still draws the control that says so to a screen reader. */

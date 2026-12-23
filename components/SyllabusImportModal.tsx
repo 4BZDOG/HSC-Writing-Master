@@ -57,6 +57,8 @@ import {
   CREATOR_FOOTER,
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
+  CREATOR_SELECT,
+  CREATOR_INPUT,
 } from '../utils/creatorChrome';
 
 type PreviewNode = SyllabusPreviewNode;
@@ -798,7 +800,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                     onChange={(e) =>
                       handleChangeTargetCourse(e.target.value === '__new__' ? null : e.target.value)
                     }
-                    className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2.5 px-4 min-h-11 sm:min-h-0 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]"
+                    className={CREATOR_SELECT}
                   >
                     <option value="__new__">New course…</option>
                     {courses.length > 0 && (
@@ -820,7 +822,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                           onChange={(e) =>
                             setTargetTopicId(e.target.value === '__auto__' ? null : e.target.value)
                           }
-                          className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2 px-4 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]"
+                          className={CREATOR_SELECT}
                         >
                           <option value="__auto__">
                             Auto — match topic names / add new topics
@@ -847,7 +849,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                       value={courseName}
                       onChange={(e) => setCourseName(e.target.value)}
                       placeholder="New course name, e.g., Software Engineering"
-                      className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2.5 px-4 min-h-11 sm:min-h-0 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]"
+                      className={CREATOR_INPUT}
                     />
                   )}
                   {/* A NESA document is one year's. Everything in this import
@@ -890,7 +892,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                       value={outcomesText}
                       onChange={(e) => setOutcomesText(e.target.value)}
                       placeholder={`Paste outcomes text here, e.g.:\nSE-12-01 Describes methods used to plan…\nSE-12-02 Applies appropriate development…`}
-                      className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2.5 px-4 min-h-11 sm:min-h-0 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] resize-y min-h-[72px] leading-relaxed font-mono"
+                      className={CREATOR_INPUT}
                     />
                     <div className="flex items-center gap-2">
                       <button
@@ -1154,7 +1156,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                       type="text"
                       value={activeTab.name}
                       onChange={(e) => handleUpdateTab('name', e.target.value)}
-                      className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2.5 px-4 text-sm font-semibold text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))]"
+                      className={`${CREATOR_INPUT} font-semibold`}
                     />
                   </div>
                   <div className="flex-1 flex flex-col min-h-0">
