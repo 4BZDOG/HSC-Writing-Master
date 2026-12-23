@@ -2,7 +2,7 @@ import React from 'react';
 import { describe, it, expect } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { existsSync, readFileSync, readdirSync, statSync } from 'fs';
-import { join } from 'path';
+import { join, resolve } from 'path';
 import BandSpinner, { BAND_SPINNER_PX } from '../../components/BandSpinner';
 import { BAND_HEX } from '../../utils/renderUtils';
 
@@ -44,6 +44,26 @@ describe('BandSpinner', () => {
     render(<BandSpinner label="Saving your draft" />);
     const status = screen.getByRole('status', { name: 'Saving your draft' });
     expect(status.getAttribute('aria-hidden')).toBeNull();
+  });
+
+  it('pops each band as it reaches twelve o’clock, in band order, once a 1.2s walk', () => {
+    const { container } = render(<BandSpinner />);
+    // Band 2 arrives at the first settle (140ms); band 1 comes back after the sixth beat.
+    expect(dotsOf(container).map((d) => d.style.animationDelay)).toEqual([
+      '1140ms',
+      '140ms',
+      '340ms',
+      '540ms',
+      '740ms',
+      '940ms',
+    ]);
+    expect(container.querySelector('.band-spinner-ring')).not.toBeNull();
+  });
+
+  it('stops the ring and the pop under reduced motion, leaving all six bands lit', () => {
+    const css = readFileSync(resolve(process.cwd(), 'index.css'), 'utf8');
+    const block = css.slice(css.indexOf('.band-spinner-ring,\n  .band-spinner-dot {'));
+    expect(block.slice(0, 120)).toContain('animation: none');
   });
 
   it('paints every dot in the text colour inside a solid button', () => {

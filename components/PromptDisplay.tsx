@@ -114,9 +114,9 @@ interface PromptDisplayProps {
   /** Focus Mode only: the card's height bounds, set by the splitter. Ignored
    *  unless `condensed`, where the card is a flex item of the focus column. */
   focusFrame?: { height?: string; maxHeight: string };
-  /** Focus Mode, Wide: the longest line the question and its footer set. The card
-   *  keeps its full width; the text sits in a column this wide, centred. */
-  readingMeasure?: string;
+  /** Focus Mode, Wide: the question, the scenario and the footer sit on the writing
+   *  lines' inset, so every line of text in the card starts on one left edge. */
+  alignedInset?: boolean;
   /** Focus Mode, side by side: the card has the height of the window, so the
    *  scenario stays open and its Show/Hide toggle is not offered. */
   scenarioAlwaysOpen?: boolean;
@@ -478,7 +478,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   minTotalHeight,
   condensed = false,
   focusFrame,
-  readingMeasure,
+  alignedInset = false,
   scenarioAlwaysOpen = false,
   breadcrumb,
   courseYear,
@@ -1192,7 +1192,6 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
         >
           <div
             ref={bodyContentRef}
-            style={readingMeasure ? { maxWidth: readingMeasure } : undefined}
             // `my-auto` when the question stands alone in the full card: the card
             // is floored at MIN_CARD_HEIGHT so the writing area beside it stays
             // usable, and a lone one-line question pinned to the top left the rest
@@ -1203,10 +1202,18 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
             // floating in the middle of it reads as misplaced, so it sits at the top.
             // Below `sm` the sides come in to the header's 16px gutter, so the question
             // and the scenario line up with the icon, and the scenario has the width
-            // to read at (see the scenario's own classes).
-            className={`${condensed ? 'pt-6 sm:pt-8 pb-4 px-6 max-sm:px-4 sm:px-8' : 'p-6 max-sm:px-4 sm:p-8 pb-4 sm:pb-4'} ${
+            // to read at (see the scenario's own classes). In Focus Mode's Wide
+            // arrangement the sides take the writing lines' inset instead (px-5 /
+            // sm:px-7), so the question, the scenario and the writing start on one edge.
+            className={`${
+              alignedInset
+                ? 'pt-6 sm:pt-8 pb-4 px-5 sm:px-7'
+                : condensed
+                  ? 'pt-6 sm:pt-8 pb-4 px-6 max-sm:px-4 sm:px-8'
+                  : 'p-6 max-sm:px-4 sm:p-8 pb-4 sm:pb-4'
+            } ${
               showScenarioSection || condensed ? '' : 'my-auto'
-            } relative z-10 flex flex-col ${condensed ? 'gap-4' : 'gap-6 sm:gap-8'} ${readingMeasure ? 'mx-auto w-full' : ''}`}
+            } relative z-10 flex flex-col ${condensed ? 'gap-4' : 'gap-6 sm:gap-8'}`}
           >
             {/* Provenance editor — opened from the header chip. */}
             {isEditingProvenance && canCurate && !examMode && (
@@ -1262,7 +1269,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   </div>
                 </div>
               ) : (
-                <div className="relative pl-2">
+                <div className={alignedInset ? 'relative' : 'relative pl-2'}>
                   <PastHscExamLine
                     prompt={prompt}
                     ownText={ownTextWording ? { on: onOwnText, onChange: setOnOwnText } : undefined}
@@ -1709,8 +1716,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
               minFooterHeight and cannot be measured. */}
             <div
               ref={footerContentRef}
-              style={readingMeasure ? { maxWidth: readingMeasure } : undefined}
-              className={`outcome-footer w-full flex flex-wrap items-center gap-2 ${readingMeasure ? 'mx-auto' : ''}`}
+              className="outcome-footer w-full flex flex-wrap items-center gap-2"
             >
               {/* The whole label is the entry point, not just the chips. The
                   chips say WHICH outcomes apply; this says what opening them

@@ -644,7 +644,8 @@ body.ai-busy .aurora {
   .editor-hint-word,
   .editor-hint-word-nib,
   .ladder-drop,
-  .ladder-rung {
+  .ladder-rung,
+  .ladder-rung::after {
     animation-delay: 0ms !important;
   }
 }
@@ -1995,66 +1996,82 @@ a:focus-visible,
 }
 
 /*
- * The brand mark's motion (components/BandLadderMark). Only transforms move, and
- * the two variables are set per size on the caret: `--ladder-step` is the distance
- * from one rung to the next and `--ladder-hop` is how high it lifts at each rung.
+ * The brand mark's motion (components/BandLadderMark). Only transforms and `scale`
+ * move, and the variables are set per size on the caret: `--ladder-step` is the
+ * distance from one rung to the next and `--ladder-hop` is how high it lifts.
  *
  * `ladder-climb` is the waiting cue (the boot splash, DataLoading). The caret starts
- * on Band 1 and hops rung by rung, about 260ms a rung, rests on Band 6 for about
- * 1.4s, and starts again. Each hop is two half-arcs: up over the gap and down onto
- * the next rung, so it reads as a hop rather than a slide. The rest is the final
- * keyframe, and it is on rung 6, which is also the caret's resting place in the
- * CSS: when the global reduced-motion rule ends the animation at once, the mark is
- * left where it should be.
- *
- * The percentages are 260ms out of 2700ms: rung 2 at 9.63%, rung 3 at 19.26%, and
- * so on; the lift falls at the midpoint of each hop.
+ * on Band 1 and hops rung by rung, about 260ms a rung. It squashes a little as it
+ * lands on each rung and stretches at the top of each hop, so it moves like a weighted
+ * thing and not a dot. It rests on Band 6, then returns to Band 1 in one long arc, so
+ * the loop never snaps. The percentages are 260ms out of 2700ms: rung 2 lands at
+ * 9.63%, rung 3 at 19.26%, and so on; each lift falls at the midpoint of its hop.
+ * The squash is anchored at the caret's point (`.ladder-caret`), so it lands on the rung.
  */
 @keyframes ladder-climb {
   0% {
-    transform: translate(calc(var(--ladder-step) * -5), 0);
+    transform: translate(calc(var(--ladder-step) * -5), 0) scale(1.12, 0.88);
   }
   4.81% {
-    transform: translate(calc(var(--ladder-step) * -4.5), calc(var(--ladder-hop) * -1));
+    transform: translate(calc(var(--ladder-step) * -4.5), calc(var(--ladder-hop) * -1))
+      scale(0.94, 1.08);
   }
   9.63% {
-    transform: translate(calc(var(--ladder-step) * -4), 0);
+    transform: translate(calc(var(--ladder-step) * -4), 0) scale(1.12, 0.88);
   }
   14.44% {
-    transform: translate(calc(var(--ladder-step) * -3.5), calc(var(--ladder-hop) * -1));
+    transform: translate(calc(var(--ladder-step) * -3.5), calc(var(--ladder-hop) * -1))
+      scale(0.94, 1.08);
   }
   19.26% {
-    transform: translate(calc(var(--ladder-step) * -3), 0);
+    transform: translate(calc(var(--ladder-step) * -3), 0) scale(1.12, 0.88);
   }
   24.07% {
-    transform: translate(calc(var(--ladder-step) * -2.5), calc(var(--ladder-hop) * -1));
+    transform: translate(calc(var(--ladder-step) * -2.5), calc(var(--ladder-hop) * -1))
+      scale(0.94, 1.08);
   }
   28.89% {
-    transform: translate(calc(var(--ladder-step) * -2), 0);
+    transform: translate(calc(var(--ladder-step) * -2), 0) scale(1.12, 0.88);
   }
   33.7% {
-    transform: translate(calc(var(--ladder-step) * -1.5), calc(var(--ladder-hop) * -1));
+    transform: translate(calc(var(--ladder-step) * -1.5), calc(var(--ladder-hop) * -1))
+      scale(0.94, 1.08);
   }
   38.52% {
-    transform: translate(calc(var(--ladder-step) * -1), 0);
+    transform: translate(calc(var(--ladder-step) * -1), 0) scale(1.12, 0.88);
   }
   43.33% {
-    transform: translate(calc(var(--ladder-step) * -0.5), calc(var(--ladder-hop) * -1));
+    transform: translate(calc(var(--ladder-step) * -0.5), calc(var(--ladder-hop) * -1))
+      scale(0.94, 1.08);
   }
-  48.15%,
+  48.15% {
+    transform: translate(0, 0) scale(1.12, 0.88);
+  }
+  50.5%,
+  88% {
+    transform: translate(0, 0) scale(1, 1);
+  }
+  94% {
+    transform: translate(calc(var(--ladder-step) * -2.5), calc(var(--ladder-hop) * -3))
+      scale(0.94, 1.08);
+  }
   100% {
-    transform: translate(0, 0);
+    transform: translate(calc(var(--ladder-step) * -5), 0) scale(1.12, 0.88);
   }
 }
 .ladder-climb {
   animation: ladder-climb 2700ms ease-in-out infinite;
 }
 
+/* The caret is squashed and stretched from the point of its teardrop, so it stays on the rung. */
+.ladder-caret {
+  transform-origin: 50% 100%;
+}
+
 /*
- * `ladder-rung` is the scale answering the caret. Each rung gives one small lift at
- * the moment the caret lands on it, and settles in under 200ms. BandLadderMark sets
- * each rung's delay to its landing time, so the lift falls on the frame the caret
- * touches down. Transform only, and the lift is a fraction of the caret's own hop.
+ * `ladder-rung` is the scale answering the caret. Each rung lifts once, at the moment
+ * the caret lands on it, and settles in under 200ms. BandLadderMark sets each rung's
+ * delay to its landing time, so the lift falls on the frame the caret touches down.
  */
 @keyframes ladder-rung {
   0% {
@@ -2070,27 +2087,83 @@ a:focus-visible,
     transform: translateY(0);
   }
 }
+
+/*
+ * `ladder-build` is the mark's first moment. When an animated mark mounts, its rungs
+ * rise one after another from Band 1 to Band 6, with a small overshoot, like a
+ * staircase being set in place. It animates `scale`, not `transform`, so it runs
+ * alongside the lift, and `both` holds each rung flat until its turn.
+ */
+@keyframes ladder-build {
+  from {
+    scale: 1 0;
+  }
+  to {
+    scale: 1 1;
+  }
+}
+
 .ladder-rung {
-  animation: ladder-rung 2700ms ease-out infinite;
+  position: relative;
+  overflow: hidden;
+  transform-origin: 50% 100%;
+  animation:
+    ladder-build 460ms cubic-bezier(0.34, 1.56, 0.64, 1) both,
+    ladder-rung 2700ms ease-out infinite;
+}
+
+/*
+ * `ladder-sheen` is a band of light that crosses each rung as the caret lands on it,
+ * like light crossing a polished bar. It lives on the rung's own ::after, so one rung
+ * can be lit without touching the others. The rung clips it, and it rests off the
+ * edge, so the still picture is the plain scale.
+ */
+.ladder-rung::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.6) 50%,
+    transparent 65%
+  );
+  transform: translateX(-100%);
+  animation: ladder-sheen 2700ms ease-out infinite;
+  animation-delay: var(--ladder-land, 0ms);
+}
+
+@keyframes ladder-sheen {
+  0% {
+    transform: translateX(-100%);
+  }
+  6% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
 }
 
 /*
  * `ladder-drop` is the sign-in page's one entrance: the caret falls onto Band 6 once,
- * as the page opens, overshoots slightly and settles. It is not infinite, and it
- * leaves nothing behind it, so the resting caret is the element's own base position.
+ * as the page opens, lands with a squash, overshoots slightly and settles. It is not
+ * infinite, and it leaves nothing behind it, so the resting caret is the element's
+ * own base position.
  */
 @keyframes ladder-drop {
   0% {
-    transform: translateY(calc(var(--ladder-hop) * -4));
+    transform: translateY(calc(var(--ladder-hop) * -4)) scale(1, 1);
   }
   72% {
-    transform: translateY(calc(var(--ladder-hop) * 0.25));
+    transform: translateY(calc(var(--ladder-hop) * 0.25)) scale(1.1, 0.9);
   }
   86% {
-    transform: translateY(calc(var(--ladder-hop) * -0.12));
+    transform: translateY(calc(var(--ladder-hop) * -0.12)) scale(0.97, 1.03);
   }
   100% {
-    transform: translateY(0);
+    transform: translateY(0) scale(1, 1);
   }
 }
 /* It waits 280ms, and holds its first frame (`both`) while it waits. The brand
@@ -2817,37 +2890,110 @@ a:focus-visible,
 }
 
 /*
- * The inline spinner (components/BandSpinner.tsx): six band-coloured dots on a
- * ring, a bright one travelling round. Each dot runs a 1.2s cycle, a sixth of a
- * turn behind the last, so the lit dot moves clockwise in band order.
+ * The inline spinner (components/BandSpinner.tsx): six band-coloured dots on a ring
+ * that ticks round one band at a time, the way a clock's second hand steps. Each beat
+ * is a sixth of a turn in 200ms: the ring holds, moves with a small overshoot,
+ * settles, and holds again. The cycle is 1.2s, one full walk of the scale.
  *
- * The dots rest at full size and colour. The animation starts them dimmed and
- * small, so under reduced motion (the global rule above ends every animation at
- * once) the base style is what remains: the ring, all six bands lit. The
- * explicit rule below keeps that true even where the global rule is removed.
+ * The ring turns anticlockwise (negative angles), so the dot one place round is at
+ * the top after one beat, and the bands come up in band order. The dot that arrives
+ * at twelve o'clock pops once; BandSpinner sets each dot's delay to its arrival.
+ *
+ * Under reduced motion the global rule ends both animations at once, and with no
+ * fill the base style is what remains: the ring at rest, all six bands at full size.
+ */
+.band-spinner-ring {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 50%;
+  animation: band-spinner-tick 1200ms linear infinite;
+}
+
+@keyframes band-spinner-tick {
+  0%,
+  5% {
+    transform: rotate(0deg);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  9.17% {
+    transform: rotate(-66deg);
+    animation-timing-function: ease-in-out;
+  }
+  11.67%,
+  21.67% {
+    transform: rotate(-60deg);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  25.83% {
+    transform: rotate(-126deg);
+    animation-timing-function: ease-in-out;
+  }
+  28.33%,
+  38.33% {
+    transform: rotate(-120deg);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  42.5% {
+    transform: rotate(-186deg);
+    animation-timing-function: ease-in-out;
+  }
+  45%,
+  55% {
+    transform: rotate(-180deg);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  59.17% {
+    transform: rotate(-246deg);
+    animation-timing-function: ease-in-out;
+  }
+  61.67%,
+  71.67% {
+    transform: rotate(-240deg);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  75.83% {
+    transform: rotate(-306deg);
+    animation-timing-function: ease-in-out;
+  }
+  78.33%,
+  88.33% {
+    transform: rotate(-300deg);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  92.5% {
+    transform: rotate(-366deg);
+    animation-timing-function: ease-in-out;
+  }
+  95%,
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+/*
+ * The dot that reaches twelve o'clock pops: it swells to one and a half times its
+ * size and settles within the first sixth of a second of its beat.
  */
 .band-spinner-dot {
   transform-origin: center;
-  animation: band-spinner-pulse 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation: band-spinner-pop 1200ms ease-out infinite;
 }
 
-@keyframes band-spinner-pulse {
-  0%,
-  100% {
-    transform: scale(0.5);
-    opacity: 0.3;
-  }
-  16% {
+@keyframes band-spinner-pop {
+  0% {
     transform: scale(1);
-    opacity: 1;
   }
-  40% {
-    transform: scale(0.7);
-    opacity: 0.55;
+  6% {
+    transform: scale(1.5);
+  }
+  16%,
+  100% {
+    transform: scale(1);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .band-spinner-ring,
   .band-spinner-dot {
     animation: none;
   }

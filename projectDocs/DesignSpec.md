@@ -401,10 +401,12 @@ strip sits level with it. The clock in the writing card's footer steps aside whe
 is on the same screen (1280px wide and 800px tall or more); shorter windows keep it, because
 the strip is below the fold there.
 
-Focus Mode's Wide arrangement keeps the cards at the full width of the window, but sets the
-question, its footer and the writing lines in a column 40rem wide (`FOCUS_READING_MEASURE` in
-`utils/focusLayout.ts`), about 85 characters a line at the reading size. Across the whole
-window the writing ran to about 250. Stacked keeps its own 1024px column.
+Focus Mode's Wide arrangement sets the question, its scenario and the writing lines across the
+full width of the card, with normal padding, as §4 "Measure" asks. There is no narrow centred
+column. The question, the scenario and the writing text share one left edge: the writing text's
+inset (`px-5 sm:px-7`), which the prompt body takes in Wide only. At 1920 wide a line runs about
+250 characters at the reading size. Stacked is the arrangement for shorter lines: it keeps its
+own 1024px column.
 
 ### Radius
 

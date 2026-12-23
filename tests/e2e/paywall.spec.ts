@@ -50,7 +50,7 @@ const openPlanComparison = async (page: Page) => {
   // phone width "Settings" is its last item, so on webkit the click spent its
   // whole timeout waiting for an element that was never quite in position.
   await page.getByRole('dialog', { name: /your profile/i }).waitFor({ state: 'visible' });
-  const settings = page.getByRole('button', { name: /^Settings$/ });
+  const settings = page.getByRole('tab', { name: /^Settings$/ });
   await settings.scrollIntoViewIfNeeded();
   await settings.click();
   const compare = page.getByRole('button', { name: /compare plans/i }).first();

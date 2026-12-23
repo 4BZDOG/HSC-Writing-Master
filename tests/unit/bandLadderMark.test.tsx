@@ -112,7 +112,35 @@ describe('BandLadderMark', () => {
 
     const still = render(<BandLadderMark />);
     const caret = still.container.querySelector('svg')?.getAttribute('class') ?? '';
-    expect(caret).not.toContain('ladder-');
+    expect(caret).not.toMatch(/ladder-(climb|drop)/);
+  });
+
+  it('builds its rungs up in a staircase, then lifts each on its landing, when animated', () => {
+    const { container } = render(<BandLadderMark animated size="compact" />);
+    const bands = rungs(container);
+
+    // Band 1 first, each band 70ms after the one before; the lift waits for the caret.
+    expect(bands.map((el) => el.style.animationDelay)).toEqual([
+      '0ms, 0ms',
+      '70ms, 260ms',
+      '140ms, 520ms',
+      '210ms, 780ms',
+      '280ms, 1040ms',
+      '350ms, 1300ms',
+    ]);
+    bands.forEach((el, i) => {
+      expect(el.style.getPropertyValue('--ladder-land')).toBe(`${i * 260}ms`);
+      expect(el.className).toContain('ladder-rung');
+    });
+  });
+
+  it('leaves the rungs still when the mark is not animated', () => {
+    const { container } = render(<BandLadderMark />);
+
+    for (const el of rungs(container)) {
+      expect(el.className).not.toContain('ladder-rung');
+      expect(el.style.animationDelay).toBe('');
+    }
   });
 
   it('hands the climb its distances as variables, so one stylesheet serves every size', () => {

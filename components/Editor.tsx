@@ -136,10 +136,6 @@ interface EditorProps {
    *  the primary action (Evaluate). Each is placed by the footer, so the
    *  caller hands over the pieces and not the layout. */
   footerCounter?: React.ReactNode;
-  /** Focus Mode, Wide: the longest line the writing lines set. The ruling and the
-   *  text sit in a column this wide, centred; the card and its footer keep the
-   *  full width. */
-  readingMeasure?: string;
   footerProgress?: React.ReactNode;
   footerAction?: React.ReactNode;
   /** The wait laid over the writing area while a request is in flight (see
@@ -377,7 +373,6 @@ const Editor = forwardRef<
       codeMode = false,
       onCodeModeChange,
       footerCounter,
-      readingMeasure,
       footerProgress,
       footerAction,
       blockPaste = false,
@@ -1363,12 +1358,11 @@ const Editor = forwardRef<
                   definite height needed, and never shrinking below the text keeps
                   a long draft scrolling. */}
               <div
-                className={`editor-ruling grid w-full relative z-10 flex-auto shrink-0 ${readingMeasure ? 'mx-auto' : ''}`}
+                className="editor-ruling grid w-full relative z-10 flex-auto shrink-0"
                 style={
                   {
                     '--editor-fs': `${internalFontSize}px`,
                     '--editor-margin': getBandHex(1),
-                    ...(readingMeasure ? { maxWidth: readingMeasure } : {}),
                   } as React.CSSProperties
                 }
               >

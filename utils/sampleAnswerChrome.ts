@@ -33,8 +33,11 @@ export {
  *  beside it, all pushed to the right. It is the Marking Guide's curator row in the
  *  same slim form, so the two bodies open with the same line. It wraps, so on a
  *  narrow panel the AI actions drop under the reading size rather than off the
- *  edge. Painted on the panel body, which is the page's tone. */
-export const SAMPLE_TOOLS = 'flex flex-wrap items-center justify-end gap-1 sm:gap-2';
+ *  edge. `ml-auto` keeps a wrapped line on the right too: a shrink-wrapped flex item
+ *  is otherwise placed at the start of its own line, which left the zoom buttons under
+ *  the caption's left edge on a phone. Painted on the panel body, which is the page's
+ *  tone. */
+export const SAMPLE_TOOLS = 'ml-auto flex flex-wrap items-center justify-end gap-1 sm:gap-2';
 
 /** The reading-size group: the two zoom buttons with the size between them, in one
  *  small well from `sm`. On a phone it is the two buttons alone, with no well and no

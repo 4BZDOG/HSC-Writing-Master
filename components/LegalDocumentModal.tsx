@@ -63,7 +63,7 @@ const LegalDocumentModal: React.FC<LegalDocumentModalProps> = ({
           <button
             onClick={onClose}
             aria-label="Close"
-            className="ml-auto p-2 rounded-xl text-[rgb(var(--color-text-muted))] hover:bg-white/10 light:hover:bg-surface-inset hover:text-[rgb(var(--color-text-primary))] transition-colors"
+            className="ml-auto shrink-0 flex items-center justify-center min-h-11 min-w-11 rounded-xl text-[rgb(var(--color-text-muted))] hover:bg-white/10 light:hover:bg-surface-inset hover:text-[rgb(var(--color-text-primary))] transition-colors"
           >
             <X className="w-4 h-4" />
           </button>
