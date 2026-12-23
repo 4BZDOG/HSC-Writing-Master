@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { AlertTriangle, CreditCard, Loader2, X } from 'lucide-react';
+import { AlertTriangle, CreditCard, X } from 'lucide-react';
 import { createPortalUrl, fetchMySchoolSeats, type MySchoolSeats } from '../services/entitlements';
 import { LIVE_LICENCE_STATUSES } from '../services/quotaService';
 import type { User } from '../types';
+import BandSpinner from './BandSpinner';
 
 const DISMISS_KEY = 'writing-studio:seat-overage-dismissed';
 
@@ -118,7 +119,7 @@ const SeatOverageNotice: React.FC<{ user: User }> = ({ user }) => {
           className="min-h-11 sm:min-h-0 t-label flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500 text-slate-900 shadow-sm hover:brightness-105 active:scale-[0.98] transition-all disabled:opacity-60"
         >
           {isOpeningPortal ? (
-            <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+            <BandSpinner size="sm" />
           ) : (
             <CreditCard className="w-3.5 h-3.5" aria-hidden="true" />
           )}

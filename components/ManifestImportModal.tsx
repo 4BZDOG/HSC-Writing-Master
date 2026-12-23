@@ -13,16 +13,8 @@ import { useCourseUnlockGate } from '../hooks/useCourseUnlocks';
 import { useCourseUnlockPrice } from '../hooks/useLivePrices';
 import { summariseAvailability } from '../utils/courseAvailability';
 import { CourseStatusChip } from './CourseStatusChip';
-import {
-  ChevronDown,
-  Download,
-  Loader2,
-  AlertCircle,
-  Lock,
-  Search,
-  X,
-  Library,
-} from 'lucide-react';
+import { ChevronDown, Download, AlertCircle, Lock, Search, X, Library } from 'lucide-react';
+import BandSpinner from './BandSpinner';
 
 interface ManifestImportModalProps {
   isOpen: boolean;
@@ -613,7 +605,7 @@ const ManifestImportModal: React.FC<ManifestImportModalProps> = ({
           >
             {isImporting ? (
               <>
-                <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
+                <BandSpinner size="md" />
                 Adding…
               </>
             ) : (

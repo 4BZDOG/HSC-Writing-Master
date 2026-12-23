@@ -22,18 +22,10 @@ import ValidationSummary from './ValidationSummary';
 import SelectionTree from '../SelectionTree';
 import { useSelectionTree } from '../../hooks/useSelectionTree';
 import Combobox from '../Combobox';
-import {
-  Award,
-  FileJson,
-  GitMerge,
-  ArrowRight,
-  CheckCircle,
-  Sparkles,
-  Wrench,
-  Loader2,
-} from 'lucide-react';
+import { Award, FileJson, GitMerge, ArrowRight, CheckCircle, Sparkles, Wrench } from 'lucide-react';
 import { parseJsonWithRepair } from '../../utils/jsonRepair';
 import { isSameCourseName } from '../../utils/courseNames';
+import BandSpinner from '../BandSpinner';
 
 interface ImportFlowProps {
   existingCourses: Course[];
@@ -366,7 +358,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                 role="status"
                 className="flex items-center gap-2 justify-center text-sky-400 light:text-sky-700 bg-sky-500/10 py-2 px-4 rounded-lg border border-sky-500/20"
               >
-                <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+                <BandSpinner size="sm" />
                 <span className="text-sm font-medium">Analysing {fileName ?? 'file'}…</span>
               </div>
             ) : (

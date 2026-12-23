@@ -1,5 +1,5 @@
 import React, { useId, useState } from 'react';
-import { RefreshCw } from 'lucide-react';
+
 import {
   isMissingSchemaError,
   resolveBillingIncident,
@@ -7,6 +7,7 @@ import {
   type BillingIncidentRow,
   type IncidentSummary,
 } from '../../services/billingOverviewService';
+import BandSpinner from '../BandSpinner';
 
 /**
  * The open billing incidents on the Billing overview (schema §13, §29). The webhook writes
@@ -134,7 +135,7 @@ const IncidentCard: React.FC<CardProps> = ({ row, nowMs, onResolved }) => {
             />
           </div>
           <button type="button" onClick={resolve} disabled={busy} className={BUTTON}>
-            {busy && <RefreshCw className="w-4 h-4 motion-safe:animate-spin" aria-hidden="true" />}
+            {busy && <BandSpinner size="sm" />}
             Mark resolved
           </button>
         </div>

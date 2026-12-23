@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import type { ToastType } from '../hooks/useToast';
 import { useFocusTrap } from '../hooks/useFocusTrap';
-import { BookPlus, X, Check, Loader2, Users } from 'lucide-react';
+import { BookPlus, X, Check, Users } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useScrollLock } from '../hooks/useScrollLock';
 import { requestCourse, type CourseRequestResult } from '../services/courseDemandService';
@@ -20,6 +20,7 @@ import {
   CREATOR_FIELD_LABEL,
   CREATOR_INPUT,
 } from '../utils/creatorChrome';
+import BandSpinner from './BandSpinner';
 
 /**
  * "The course I teach isn't here" — the one route out of the dead end that
@@ -237,7 +238,7 @@ const CourseRequestModal: React.FC<CourseRequestModalProps> = ({
                 disabled={!name.trim() || isSending}
                 className={CREATOR_PRIMARY_BUTTON}
               >
-                {isSending && <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />}
+                {isSending && <BandSpinner size="sm" />}
                 {isSending ? 'Sending…' : 'Send request'}
               </button>
             </div>

@@ -45,6 +45,7 @@ import { useScrollLock } from '../../hooks/useScrollLock';
 import { InvoiceRequestsGroup } from './InvoiceRequests';
 import BillingIncidents from './BillingIncidents';
 import SeatEconomics from './SeatEconomics';
+import BandSpinner from '../BandSpinner';
 
 interface BillingOverviewProps {
   isOpen: boolean;
@@ -576,7 +577,7 @@ const BillingOverviewDialog: React.FC<BillingOverviewProps> = ({ isOpen, onClose
         role="status"
         className="h-48 flex items-center justify-center gap-3 text-sm text-[rgb(var(--color-text-secondary))] light:text-slate-700"
       >
-        <RefreshCw className="w-4 h-4 animate-spin" aria-hidden="true" />
+        <BandSpinner size="sm" />
         Loading billing data…
       </div>
     );
@@ -668,10 +669,14 @@ const BillingOverviewDialog: React.FC<BillingOverviewProps> = ({ isOpen, onClose
               }
               className="w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-200 hover:bg-white/10 light:hover:bg-slate-300 transition-all flex items-center justify-center disabled:opacity-50"
             >
-              <RefreshCw
-                className={`w-4 h-4 text-[rgb(var(--color-text-muted))] ${loading ? 'animate-spin' : ''}`}
-                aria-hidden="true"
-              />
+              {loading ? (
+                <BandSpinner size="sm" />
+              ) : (
+                <RefreshCw
+                  className="w-4 h-4 text-[rgb(var(--color-text-muted))]"
+                  aria-hidden="true"
+                />
+              )}
             </button>
             <button
               onClick={onClose}

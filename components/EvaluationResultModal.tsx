@@ -5,7 +5,7 @@ import EvaluationDisplay from './EvaluationDisplay';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
-import { X, FileCheck, ArrowUpCircle, Check, RotateCw, Loader2, RotateCcw } from 'lucide-react';
+import { X, FileCheck, ArrowUpCircle, Check, RotateCw, RotateCcw } from 'lucide-react';
 import { isFeatureLocked, isFeedbackLocked } from '../services/entitlements';
 import type { ResultAttempts } from '../hooks/useGemini';
 import type { JournalAttempt } from '../services/attemptJournal';
@@ -29,6 +29,7 @@ import {
 } from './feedback/feedbackChrome';
 import LevelKey from './feedback/LevelKey';
 import { levelFrameVars, resultLevels } from '../utils/reportLevels';
+import BandSpinner from './BandSpinner';
 
 interface EvaluationResultModalProps {
   isOpen: boolean;
@@ -101,7 +102,8 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
         local: 'Saved on device',
       }[state]
     : 'Open your answers';
-  const StatusIcon = retry ? RotateCw : state === 'saving' ? Loader2 : state ? Check : FileCheck;
+  // 'saving' shows the BandSpinner instead of an icon, so it never reaches here.
+  const StatusIcon = retry ? RotateCw : state ? Check : FileCheck;
   const [mounted, setMounted] = useState(false);
   // The footer's note on what "Use this version" does, named by the button it
   // describes. It must be called before the early return below.
@@ -244,10 +246,11 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
                 }
                 className="t-label flex items-center gap-2 p-2.5 rounded-xl bg-black/25 text-white border border-white/60 focus-visible:ring-2 focus-visible:ring-white"
               >
-                <StatusIcon
-                  aria-hidden="true"
-                  className={'w-4 h-4 ' + (state === 'saving' ? 'animate-spin' : '')}
-                />
+                {state === 'saving' ? (
+                  <BandSpinner size="sm" />
+                ) : (
+                  <StatusIcon aria-hidden="true" className="w-4 h-4" />
+                )}
                 <span role="status" className="max-md:sr-only whitespace-nowrap">
                   {statusText}
                 </span>

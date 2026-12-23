@@ -34,6 +34,7 @@ import {
   TERM_PILL_SUPPORT_OPEN,
   TERM_PILL_SUPPORT_USED,
 } from '../utils/termChrome';
+import BandSpinner from './BandSpinner';
 
 interface KeywordEditorProps {
   prompt: Prompt;
@@ -302,10 +303,11 @@ const KeywordEditor: React.FC<KeywordEditorProps> = ({
                 title={regenerateTitle}
                 className={toolIconClass(studioLocked)}
               >
-                <RefreshCw
-                  className={`w-4 h-4 ${isRegenerating ? 'animate-spin' : ''}`}
-                  aria-hidden="true"
-                />
+                {isRegenerating ? (
+                  <BandSpinner size="sm" />
+                ) : (
+                  <RefreshCw className="w-4 h-4" aria-hidden="true" />
+                )}
               </button>
             </div>
           )}

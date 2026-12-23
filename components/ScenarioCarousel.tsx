@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { Loader2, Quote } from 'lucide-react';
+import { Quote } from 'lucide-react';
 import { PromptVerb, ScenarioImageRef } from '../types';
 import { renderFormattedText } from '../utils/renderUtils';
 import { useScenarioImage } from '../hooks/useScenarioImage';
+import BandSpinner from './BandSpinner';
 
 interface ScenarioCarouselProps {
   scenarioText?: string;
@@ -63,7 +64,7 @@ const ScenarioCarousel: React.FC<ScenarioCarouselProps> = ({
     <div key="image" className="animate-fade-in flex items-center justify-center min-h-[8rem]">
       {isLoadingImage ? (
         <div className="flex flex-col items-center gap-3 text-indigo-500 dark:text-indigo-400 py-6">
-          <Loader2 className="w-8 h-8 animate-spin" aria-hidden="true" />
+          <BandSpinner size="lg" />
           <span className="t-label">Loading image…</span>
         </div>
       ) : imageDataUrl ? (

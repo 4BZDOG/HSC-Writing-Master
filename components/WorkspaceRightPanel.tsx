@@ -10,7 +10,7 @@ import TryAgainBrief from './TryAgainBrief';
 import AttemptHistoryModal from './AttemptHistoryModal';
 import { markDraftAdoptedAi } from '../utils/attemptProgress';
 import EvaluationProgressBar from './EvaluationProgressBar';
-import { Loader2, AlertTriangle, LogIn, Sparkles } from 'lucide-react';
+import { AlertTriangle, LogIn, Sparkles } from 'lucide-react';
 import { SECONDARY_ACTION } from './feedback/feedbackChrome';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
 import { useWritingMetrics } from '../hooks/useWritingMetrics';
@@ -30,6 +30,7 @@ import type { WorkspaceSyllabusHandlers } from '../hooks/useSyllabusData';
 import type { AppGeminiHandlers } from '../hooks/appHandlerTypes';
 import { MARKING_TOAST_SLOT, type ShowToast } from '../hooks/useToast';
 import { expectsCodeAnswer, promptInvolvesCode } from '../utils/codeAnswer';
+import BandSpinner from './BandSpinner';
 
 /** Apple keyboards say ⌘; everything else says Ctrl. Read once — it cannot
  *  change while the page is open. */
@@ -592,7 +593,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
       >
         {isEvaluating ? (
           <>
-            <Loader2 className="w-4 h-4 animate-spin text-white/60" aria-hidden="true" />
+            <BandSpinner size="sm" tone="current" />
             <span className="text-slate-400">Evaluating</span>
           </>
         ) : (

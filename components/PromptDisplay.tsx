@@ -33,7 +33,6 @@ import {
   FileQuestion,
   ZoomIn,
   ZoomOut,
-  Loader2,
   Target,
   Flag,
   Landmark,
@@ -82,6 +81,7 @@ import { readPdfPreferences } from '../utils/pdfExportPreferences';
 import { reservePdfExport } from '../services/pdfExportQuota';
 import { splitQuestionStem } from '../utils/questionStem';
 import { capOutcomeLinks } from '../utils/outcomeCodes';
+import BandSpinner from './BandSpinner';
 
 interface PromptDisplayProps {
   prompt: Prompt;
@@ -959,7 +959,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                       className="t-label inline-flex items-center gap-1 leading-none bg-black/20 border border-white/20 rounded-full px-1.5 py-0.5 animate-fade-in"
                       title="Fetching this question's scenario and syllabus terms in the background — you can start writing now."
                     >
-                      <Loader2 className="w-2.5 h-2.5 animate-spin" aria-hidden="true" />
+                      <BandSpinner size="xs" />
                       <span className="hidden 2xl:inline">Enhancing</span>
                     </span>
                   )}
@@ -1073,7 +1073,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                     className={CARD_HEADER_ZOOM_BUTTON}
                   >
                     {isPrinting ? (
-                      <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+                      <BandSpinner size="sm" />
                     ) : (
                       <Printer className="w-3.5 h-3.5" aria-hidden="true" />
                     )}
@@ -1397,10 +1397,11 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                           aria-busy={isGeneratingScenario || undefined}
                           title={studioTitle('Regenerate Scenario')}
                         >
-                          <RefreshCw
-                            className={`w-3.5 h-3.5 ${isGeneratingScenario ? 'animate-spin' : ''}`}
-                            aria-hidden="true"
-                          />
+                          {isGeneratingScenario ? (
+                            <BandSpinner size="sm" />
+                          ) : (
+                            <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
+                          )}
                         </button>
                       )}
                       <button
@@ -1782,10 +1783,11 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   } ${isSuggestingOutcomes ? 'animate-pulse' : ''}`}
                   title={studioTitle('Auto-link Outcomes with AI')}
                 >
-                  <Wand2
-                    className={`w-3.5 h-3.5 ${isSuggestingOutcomes ? 'animate-spin' : ''}`}
-                    aria-hidden="true"
-                  />
+                  {isSuggestingOutcomes ? (
+                    <BandSpinner size="sm" />
+                  ) : (
+                    <Wand2 className="w-3.5 h-3.5" aria-hidden="true" />
+                  )}
                 </button>
               )}
               <button

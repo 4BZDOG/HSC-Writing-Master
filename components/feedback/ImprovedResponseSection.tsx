@@ -10,6 +10,7 @@ import AiBusyOverlay from '../AiBusyOverlay';
 import { FEEDBACK_CARD, NEXT_GROUND, PRIMARY_ACTION, SECONDARY_ACTION } from './feedbackChrome';
 import { nextVars, ruleVars, youVars } from '../../utils/reportLevels';
 import { SectionHeading } from './FeedbackPieces';
+import BandSpinner from '../BandSpinner';
 
 interface ImprovedResponseSectionProps {
   /** The rewrite as this client may present it; empty when there is none to show. */
@@ -211,10 +212,11 @@ const ImprovedResponseSection: React.FC<ImprovedResponseSectionProps> = ({
                     disabled={isImproving}
                     className={`${SECONDARY_ACTION} sm:ml-auto`}
                   >
-                    <RefreshCw
-                      className={`w-4 h-4 ${isImproving ? 'animate-spin' : ''}`}
-                      aria-hidden="true"
-                    />
+                    {isImproving ? (
+                      <BandSpinner size="sm" />
+                    ) : (
+                      <RefreshCw className="w-4 h-4" aria-hidden="true" />
+                    )}
                     {isImproving ? 'Regenerating…' : 'Regenerate'}
                   </button>
                 )}

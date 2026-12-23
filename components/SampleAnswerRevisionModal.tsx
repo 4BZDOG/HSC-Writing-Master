@@ -19,6 +19,7 @@ import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
 import { marksLabel } from '../utils/marksLabel';
+import BandSpinner from './BandSpinner';
 
 interface SampleAnswerRevisionModalProps {
   isOpen: boolean;
@@ -336,7 +337,7 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
                 flex items-center gap-2
               `}
             >
-              {isLoading && <RefreshCw className="w-4 h-4 animate-spin" aria-hidden="true" />}
+              {isLoading && <BandSpinner size="sm" />}
               <span>Revise with AI</span>
             </button>
           </div>

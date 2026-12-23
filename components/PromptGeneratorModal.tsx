@@ -29,7 +29,6 @@ import {
   Trophy,
   Info,
   ListFilter,
-  Loader2,
   TrendingUp,
   TrendingDown,
   CircleCheck,
@@ -60,6 +59,7 @@ import {
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
 } from '../utils/creatorChrome';
+import BandSpinner from './BandSpinner';
 
 interface PromptGeneratorModalProps {
   isOpen: boolean;
@@ -803,7 +803,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
             >
               {isLoading ? (
                 <>
-                  <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+                  <BandSpinner size="sm" />
                   <span>Generating…</span>
                 </>
               ) : (

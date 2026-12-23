@@ -14,7 +14,6 @@ import {
   Plus,
   Target,
   Award,
-  Loader2,
   CopyCheck,
   Trash2,
   PenLine,
@@ -38,6 +37,7 @@ import {
   CREATOR_PRIMARY_BUTTON,
 } from '../utils/creatorChrome';
 import { marksLabel } from '../utils/marksLabel';
+import BandSpinner from './BandSpinner';
 
 interface SampleAnswerGeneratorModalProps {
   isOpen: boolean;
@@ -668,7 +668,7 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
           >
             {isLoading ? (
               <>
-                <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+                <BandSpinner size="sm" />
                 <span>
                   {progress && progress.total > 1
                     ? `Writing ${progress.done + 1} of ${progress.total} · ${progress.mark}/${prompt.totalMarks}…`
