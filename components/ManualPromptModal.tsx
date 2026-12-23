@@ -105,12 +105,12 @@ const Toggle: React.FC<{
   onLabel: string;
   offLabel: string;
   title: string;
-  accent?: 'blue' | 'amber';
-}> = ({ checked, onChange, onLabel, offLabel, title, accent = 'blue' }) => {
+  accent?: 'indigo' | 'amber';
+}> = ({ checked, onChange, onLabel, offLabel, title, accent = 'indigo' }) => {
   const on =
     accent === 'amber'
       ? 'bg-amber-500/10 border-amber-500/30 text-amber-300 light:text-amber-700'
-      : 'bg-blue-500/10 border-blue-500/30 text-blue-300 light:text-blue-700';
+      : 'bg-indigo-500/10 border-indigo-500/30 text-indigo-300 light:text-indigo-700';
   return (
     <button
       type="button"
@@ -127,7 +127,7 @@ const Toggle: React.FC<{
       <span className="t-label">{checked ? onLabel : offLabel}</span>
       <span
         className={`relative w-9 h-5 rounded-full transition-colors ${
-          checked ? (accent === 'amber' ? 'bg-amber-500' : 'bg-blue-500') : 'bg-slate-600'
+          checked ? (accent === 'amber' ? 'bg-amber-500' : 'bg-indigo-500') : 'bg-slate-600'
         }`}
       >
         <span
@@ -666,7 +666,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   <Section
                     icon={Briefcase}
-                    iconClass="text-blue-400 light:text-blue-700"
+                    iconClass="text-indigo-400 light:text-indigo-700"
                     eyebrow="Framing"
                     title="Context scenario"
                     action={
