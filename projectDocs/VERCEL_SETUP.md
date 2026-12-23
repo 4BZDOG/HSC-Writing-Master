@@ -308,8 +308,10 @@ for CI/CD — pick **one**, not both (running both causes double deploys):
 
 ### Option A: Vercel's built-in Git integration (simplest)
 
-Already active after import — every push to `main` deploys to production, and
-every PR gets a preview deployment. Nothing else to configure.
+Already active after import — every push to `main` deploys to production. Preview
+deployments for pull requests are off for this project (since 23 Dec 2026, when the Hobby
+storage limit filled up); `projectDocs/GO-LIVE.md` says how to turn them back on. Nothing
+else to configure.
 
 ### Option B: GitHub Actions (already in the repo)
 
