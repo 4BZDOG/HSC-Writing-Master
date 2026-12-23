@@ -188,6 +188,19 @@ export const freeCardMaxHeight = `min(${MAX_CARD_HEIGHT}px, max(${FREE_CARD_FLOO
 export const freeCardMinHeight = `max(${FREE_CARD_FLOOR}px, min(${MIN_CARD_HEIGHT}px, 100vh - ${FREE_CARD_RESERVE}px))`;
 
 /**
+ * The two free-card limits above, in pixels, for a given page height. Used while
+ * an on-screen keyboard holds the height the page had before it came up (see
+ * hooks/useSoftKeyboard.ts): the CSS strings use `100vh`, which a keyboard
+ * shrinks in browsers that resize the layout viewport, and the card would
+ * shrink with it. Same arithmetic as the strings, so the two agree.
+ */
+export const freeCardMinHeightAt = (pageHeight: number): number =>
+  Math.max(FREE_CARD_FLOOR, Math.min(MIN_CARD_HEIGHT, pageHeight - FREE_CARD_RESERVE));
+
+export const freeCardMaxHeightAt = (pageHeight: number): number =>
+  Math.min(MAX_CARD_HEIGHT, Math.max(FREE_CARD_FLOOR, pageHeight - FREE_CARD_RESERVE));
+
+/**
  * Natural (content-driven) height of the prompt card — the single value the
  * writing area is sized from.
  *
