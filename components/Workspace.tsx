@@ -60,7 +60,6 @@ import {
   writeFocusSidePercent,
   FOCUS_PROMPT_MAX_CSS,
   FOCUS_PROMPT_MIN,
-  FOCUS_READING_MEASURE,
   focusWritingCardMinHeight,
   maxFocusPromptHeight,
   focusEntryNeedsScroll,
@@ -1051,7 +1050,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               fontSize={promptFontSize}
               onFontSizeChange={setPromptFontSize}
               condensed
-              readingMeasure={focusFills ? FOCUS_READING_MEASURE : undefined}
+              alignedInset={focusFills}
               scenarioAlwaysOpen={focusSide}
               focusFrame={
                 focusSide
@@ -1138,7 +1137,6 @@ const Workspace: React.FC<WorkspaceProps> = ({
           onHeaderResize={syncChrome ? setEditorHeaderHeight : undefined}
           minHeaderHeight={syncedHeader}
           minEditorHeight={cardTotal}
-          readingMeasure={focusFills ? FOCUS_READING_MEASURE : undefined}
           onFooterResize={setEditorFooterHeight}
           minFooterHeight={syncedFooter}
           writingMode={writingMode}
