@@ -9,10 +9,12 @@ import { getBandHex } from '../utils/renderUtils';
  * the next. This replaces them with one mark on one scale.
  *
  * The mark is the band scale, turned into a ring: six dots, one per band, in the
- * colours students meet everywhere else (`getBandHex`). A bright dot travels
- * round the ring, dimming behind itself, so the colours pass in band order: red,
- * orange, yellow, green, blue, purple. A wait looks like the scale being walked,
- * which is the same idea as the marking caret, and nothing like the stock ring.
+ * colours students meet everywhere else (`getBandHex`). The ring ticks round one
+ * band at a time, the way a clock's second hand steps, so a wait looks like the
+ * scale being walked. Each tick lands with a small overshoot and settles, and the
+ * band that arrives at twelve o'clock pops once. The bands therefore read in
+ * order, red, orange, yellow, green, blue, purple, and the whole cycle is 1.2s:
+ * one full walk, as before.
  *
  * Under reduced motion the rule that ends every animation leaves the base style,
  * so the ring stands still with all six bands lit. That is the finished picture,
@@ -34,6 +36,21 @@ export const BAND_SPINNER_PX: Record<BandSpinnerSize, number> = {
 };
 
 const BANDS = [1, 2, 3, 4, 5, 6] as const;
+
+/**
+ * The ring's beat, in milliseconds, and where in the beat it has settled. These
+ * match the `band-spinner-tick` keyframes in index.css, which hold a 1.2s cycle
+ * of six beats: 200ms each, settled 140ms in.
+ */
+const BEAT_MS = 200;
+const SETTLE_MS = 140;
+
+/**
+ * When the dot at index `i` pops. Band 2 (index 1) is at twelve o'clock after the
+ * first beat, so it pops at the first settle; band 1 is there at the start and
+ * comes back after the sixth beat, so it pops last.
+ */
+const popDelayMs = (i: number): number => ((i + 5) % 6) * BEAT_MS + SETTLE_MS;
 
 interface BandSpinnerProps {
   size?: BandSpinnerSize;
@@ -68,28 +85,28 @@ const BandSpinner: React.FC<BandSpinnerProps> = ({
       className={`band-spinner relative inline-block shrink-0 align-middle ${className}`}
       style={{ width: px, height: px }}
     >
-      {BANDS.map((band, i) => {
-        // Band 1 at twelve o'clock, then clockwise: the order of the scale.
-        const angle = ((-90 + i * 60) * Math.PI) / 180;
-        const x = centre + radius * Math.cos(angle) - dot / 2;
-        const y = centre + radius * Math.sin(angle) - dot / 2;
-        return (
-          <span
-            key={band}
-            className="band-spinner-dot absolute rounded-full"
-            style={{
-              left: x,
-              top: y,
-              width: dot,
-              height: dot,
-              backgroundColor: tone === 'current' ? 'currentColor' : getBandHex(band),
-              // Each dot runs the same cycle a sixth of a turn behind the last,
-              // so the bright one appears to travel round.
-              animationDelay: `${-(i * 0.2).toFixed(2)}s`,
-            }}
-          />
-        );
-      })}
+      <span className="band-spinner-ring">
+        {BANDS.map((band, i) => {
+          // Band 1 at twelve o'clock, then clockwise: the order of the scale.
+          const angle = ((-90 + i * 60) * Math.PI) / 180;
+          const x = centre + radius * Math.cos(angle) - dot / 2;
+          const y = centre + radius * Math.sin(angle) - dot / 2;
+          return (
+            <span
+              key={band}
+              className="band-spinner-dot absolute rounded-full"
+              style={{
+                left: x,
+                top: y,
+                width: dot,
+                height: dot,
+                backgroundColor: tone === 'current' ? 'currentColor' : getBandHex(band),
+                animationDelay: `${popDelayMs(i)}ms`,
+              }}
+            />
+          );
+        })}
+      </span>
     </span>
   );
 };

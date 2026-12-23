@@ -49,6 +49,13 @@ const TOP_BAND = 6;
 const LADDER_HOP_MS = 260;
 
 /**
+ * How far apart the rungs rise when an animated mark first mounts (`ladder-build`
+ * in index.css): Band 1 first, then each band a beat after the one before, so the
+ * scale is set down like a staircase rather than appearing at once.
+ */
+const BUILD_STEP_MS = 70;
+
+/**
  * Every measure for each size, in CSS pixels. These are numbers rather than
  * Tailwind classes because the caret's climb is computed from them: the step
  * from one rung to the next is `ladderStep`, and the keyframes in index.css
@@ -89,7 +96,9 @@ interface BandLadderMarkProps {
    *  Everywhere else the caret is the page's own ink. */
   onInk?: boolean;
   /** The waiting cue. The caret climbs the scale from Band 1 to Band 6, hopping
-   *  at each rung, rests on 6, and starts again. Infinite, so it is only for a
+   *  at each rung, rests on 6, returns to 1 in one arc, and starts again. Each
+   *  rung lights as the caret lands on it, and the rungs build up once as the
+   *  mark mounts. Infinite, so it is only for a
    *  wait: the boot splash while a saved session is restored, and DataLoading
    *  while a local read runs. Under reduced motion the global rule ends it at
    *  once, on its final frame, which is the caret on rung 6: the still picture
@@ -125,15 +134,20 @@ const BandLadderMark: React.FC<BandLadderMarkProps> = ({
   const caretMotion = animated ? 'ladder-climb' : entrance ? 'ladder-drop' : '';
 
   // The scale answers the caret. Each rung gives one small lift at the moment the
-  // caret lands on it, so the mark reads as a scale being marked, not a dot hopping
-  // over a row. A rung's cycle starts at its landing time, which is its delay.
-  const rungMotion = (band: number): React.CSSProperties =>
-    animated
-      ? ({
-          animationDelay: `${(band - 1) * LADDER_HOP_MS}ms`,
-          '--ladder-hop': `${layout.hop}px`,
-        } as React.CSSProperties)
-      : {};
+  // caret lands on it, and a band of light crosses it at the same moment, so the
+  // mark reads as a scale being marked, not a dot hopping over a row. A rung's lift
+  // starts at its landing time, which is its delay; its build starts at its place
+  // in the staircase. The two animations take their delays in that order.
+  const rungMotion = (band: number): React.CSSProperties => {
+    if (!animated) return {};
+    const landMs = (band - 1) * LADDER_HOP_MS;
+    const buildMs = (band - 1) * BUILD_STEP_MS;
+    return {
+      animationDelay: `${buildMs}ms, ${landMs}ms`,
+      '--ladder-hop': `${layout.hop}px`,
+      '--ladder-land': `${landMs}ms`,
+    } as React.CSSProperties;
+  };
 
   return (
     <div
@@ -158,7 +172,7 @@ const BandLadderMark: React.FC<BandLadderMarkProps> = ({
                 width={caret.w}
                 height={caret.h}
                 focusable="false"
-                className={`block shrink-0 overflow-visible ${onInk ? 'text-white' : 'text-white light:text-slate-900'} ${caretMotion}`}
+                className={`ladder-caret block shrink-0 overflow-visible ${onInk ? 'text-white' : 'text-white light:text-slate-900'} ${caretMotion}`}
                 style={caretStyle}
               >
                 <path d="M7 16 L1 5 A6 6 0 1 1 13 5 Z" fill="currentColor" />
