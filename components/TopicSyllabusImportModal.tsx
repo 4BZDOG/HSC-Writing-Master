@@ -37,6 +37,7 @@ import {
   CREATOR_PRIMARY_BUTTON,
   CREATOR_FIELD_LABEL,
   CREATOR_INPUT,
+  CREATOR_SELECT,
 } from '../utils/creatorChrome';
 
 /** One parsed sub-topic ready for preview/pruning before import. */
@@ -350,7 +351,7 @@ const TopicSyllabusImportModal: React.FC<TopicSyllabusImportModalProps> = ({
                       id="topic-import-target"
                       value={targetTopicId}
                       onChange={(e) => setTargetTopicId(e.target.value)}
-                      className={CREATOR_INPUT}
+                      className={CREATOR_SELECT}
                     >
                       <option value="__new__">New topic…</option>
                       {topics.length > 0 && (

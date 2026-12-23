@@ -57,6 +57,7 @@ import {
   CREATOR_FOOTER,
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
+  CREATOR_SELECT,
 } from '../utils/creatorChrome';
 
 type PreviewNode = SyllabusPreviewNode;
@@ -798,7 +799,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                     onChange={(e) =>
                       handleChangeTargetCourse(e.target.value === '__new__' ? null : e.target.value)
                     }
-                    className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2.5 px-4 min-h-11 sm:min-h-0 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]"
+                    className={CREATOR_SELECT}
                   >
                     <option value="__new__">New course…</option>
                     {courses.length > 0 && (
@@ -820,7 +821,7 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
                           onChange={(e) =>
                             setTargetTopicId(e.target.value === '__auto__' ? null : e.target.value)
                           }
-                          className="w-full bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-slate-300 dark:border-white/15 rounded-lg py-2 px-4 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]"
+                          className={CREATOR_SELECT}
                         >
                           <option value="__auto__">
                             Auto — match topic names / add new topics
