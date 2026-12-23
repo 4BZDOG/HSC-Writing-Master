@@ -3,7 +3,8 @@ import { ArrowRight, Columns2, RefreshCw, Zap } from 'lucide-react';
 import { BandConfig, getBandHex, renderFormattedText } from '../../utils/renderUtils';
 import { Prompt } from '../../types';
 import { describeAccess, planLabelForFeature, requestUpgrade } from '../../services/entitlements';
-import { PlusLockChip } from '../UpgradeModal';
+import { PlusLockChip, soonChip } from '../UpgradeModal';
+import { isPlusOnSale } from '../../utils/plusSale';
 import LoadingIndicator from '../LoadingIndicator';
 import AiBusyOverlay from '../AiBusyOverlay';
 
@@ -233,12 +234,20 @@ const ImprovedResponseSection: React.FC<ImprovedResponseSectionProps> = ({
               structure and voice, and marks every edit so you can see exactly what the extra mark
               was for.
             </p>
-            <button
-              onClick={() => requestUpgrade('answerUpgrades')}
-              className={`${PRIMARY_ACTION} ${NEXT_GROUND} mt-1`}
-            >
-              {describeAccess('answerUpgrades').ctaLabel}
-            </button>
+            {/* Plus is not on sale, so there is nothing to buy: the same grey tag the locked
+                panels use, not a filled button that reads as a purchase. */}
+            {isPlusOnSale() ? (
+              <button
+                onClick={() => requestUpgrade('answerUpgrades')}
+                className={`${PRIMARY_ACTION} ${NEXT_GROUND} mt-1`}
+              >
+                {describeAccess('answerUpgrades').ctaLabel}
+              </button>
+            ) : (
+              <span className={soonChip('mt-1 px-3 py-1.5 text-xs')}>
+                {describeAccess('answerUpgrades').ctaLabel}
+              </span>
+            )}
           </div>
         )}
       </div>
