@@ -114,7 +114,7 @@ interface PromptDisplayProps {
   /** Focus Mode only: the card's height bounds, set by the splitter. Ignored
    *  unless `condensed`, where the card is a flex item of the focus column. */
   focusFrame?: { height?: string; maxHeight: string };
-  /** Focus Mode, Wide: the question, the scenario and the footer sit on the writing
+  /** Focus Mode, Wide and Stacked: the question, the scenario and the footer sit on the writing
    *  lines' inset, so every line of text in the card starts on one left edge. */
   alignedInset?: boolean;
   /** Focus Mode, side by side: the card has the height of the window, so the
@@ -1203,7 +1203,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
             // Below `sm` the sides come in to the header's 16px gutter, so the question
             // and the scenario line up with the icon, and the scenario has the width
             // to read at (see the scenario's own classes). In Focus Mode's Wide
-            // arrangement the sides take the writing lines' inset instead (px-5 /
+            // and Stacked arrangements the sides take the writing lines' inset instead (px-5 /
             // sm:px-7), so the question, the scenario and the writing start on one edge.
             className={`${
               alignedInset

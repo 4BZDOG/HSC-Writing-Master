@@ -37,6 +37,15 @@ export const FOCUS_CHROME_RESERVE = 130;
  */
 export const FOCUS_FILL_MIN_WIDTH = 640;
 
+/**
+ * The Stacked arrangement's column: the two cards, the splitter and the reference
+ * panels under them. Three quarters of the window, so it grows with a widescreen
+ * monitor (1440px at 1920) instead of leaving nearly half of it empty, and stays
+ * visibly narrower than Wide. Never under 1024px, its width on a laptop, and never
+ * over 1440px, where a line of writing already runs to about 150 characters.
+ */
+export const FOCUS_STACKED_COLUMN = 'max-w-[clamp(64rem,75vw,90rem)] mx-auto w-full';
+
 /** A keyboard step on the splitter, in CSS pixels. */
 export const FOCUS_SPLIT_STEP = 24;
 

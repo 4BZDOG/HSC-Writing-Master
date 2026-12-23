@@ -404,9 +404,11 @@ the strip is below the fold there.
 Focus Mode's Wide arrangement sets the question, its scenario and the writing lines across the
 full width of the card, with normal padding, as §4 "Measure" asks. There is no narrow centred
 column. The question, the scenario and the writing text share one left edge: the writing text's
-inset (`px-5 sm:px-7`), which the prompt body takes in Wide only. At 1920 wide a line runs about
-250 characters at the reading size. Stacked is the arrangement for shorter lines: it keeps its
-own 1024px column.
+inset (`px-5 sm:px-7`), which the prompt body takes in Wide and Stacked. At 1920 wide a line runs
+about 200 characters at the reading size. Stacked is the arrangement for shorter lines, and its
+column grows with the window too (`FOCUS_STACKED_COLUMN` in `utils/focusLayout.ts`): three
+quarters of it, from 1024px up to 1440px, or about 155 characters at 1920. The draft check and
+the reference panels under the writing card take the same width as the cards.
 
 ### Radius
 

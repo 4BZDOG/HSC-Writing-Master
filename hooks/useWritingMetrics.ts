@@ -17,6 +17,7 @@ import {
 } from '../utils/writingAnalysis';
 import { computeDraftReadiness, ReadinessResult } from '../utils/draftReadiness';
 import { splitSyllabusTerms, type SyllabusPlacement } from '../utils/syllabusTermSource';
+import { isOverLength } from '../utils/draftChecklist';
 
 export interface WritingMetrics {
   wordCount: number;
@@ -171,39 +172,6 @@ export const useWritingMetrics = (
 
   const analysis = useMemo(() => analyzeText(userAnswer), [userAnswer]);
 
-  // A single provisional readiness signal, computed from values the hook has
-  // already derived, so every surface reads the same object. Purely mechanical
-  // — never a predicted band (see utils/draftReadiness.ts).
-  const readiness = useMemo(
-    () =>
-      computeDraftReadiness({
-        analysis,
-        wordCount,
-        targetWordCount: progressInfo.targetCount,
-        targetWordCountMax: progressInfo.targetCountMax,
-        keywordsTotal: prompt.keywords?.length || 0,
-        keywordsUsed: keywordStats.used.length,
-        mustUseTotal: keywordStats.mustUseTotal,
-        mustUseUsed: keywordStats.mustUseUsed,
-        tier: commandTermInfo.tier,
-        maxBand,
-        expectedTerms,
-      }),
-    [
-      analysis,
-      wordCount,
-      progressInfo.targetCount,
-      progressInfo.targetCountMax,
-      prompt.keywords,
-      keywordStats.used.length,
-      keywordStats.mustUseTotal,
-      keywordStats.mustUseUsed,
-      commandTermInfo.tier,
-      maxBand,
-      expectedTerms,
-    ]
-  );
-
   const insights = useMemo(
     () =>
       buildWritingInsights({
@@ -235,6 +203,44 @@ export const useWritingMetrics = (
       expectedCharRange,
       commandTermInfo,
       charCount,
+    ]
+  );
+
+  // A single provisional readiness signal, computed from values the hook has
+  // already derived, so every surface reads the same object. Purely mechanical
+  // — never a predicted band (see utils/draftReadiness.ts). It reads the draft
+  // check's own Length verdict, so a draft past the usual length cannot read as
+  // nearly ready beside a Length row that says to do.
+  const lengthOverLong = useMemo(() => isOverLength(insights), [insights]);
+  const readiness = useMemo(
+    () =>
+      computeDraftReadiness({
+        analysis,
+        wordCount,
+        targetWordCount: progressInfo.targetCount,
+        targetWordCountMax: progressInfo.targetCountMax,
+        keywordsTotal: prompt.keywords?.length || 0,
+        keywordsUsed: keywordStats.used.length,
+        mustUseTotal: keywordStats.mustUseTotal,
+        mustUseUsed: keywordStats.mustUseUsed,
+        tier: commandTermInfo.tier,
+        maxBand,
+        expectedTerms,
+        lengthOverLong,
+      }),
+    [
+      analysis,
+      wordCount,
+      progressInfo.targetCount,
+      progressInfo.targetCountMax,
+      prompt.keywords,
+      keywordStats.used.length,
+      keywordStats.mustUseTotal,
+      keywordStats.mustUseUsed,
+      commandTermInfo.tier,
+      maxBand,
+      expectedTerms,
+      lengthOverLong,
     ]
   );
 

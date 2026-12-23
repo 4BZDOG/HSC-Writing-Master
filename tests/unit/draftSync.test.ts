@@ -184,6 +184,25 @@ describe('applyDraftAdoptions', () => {
   });
 });
 
+describe('a draft that is missing from this library', () => {
+  it('is taken back from the account, not sent as an empty response', () => {
+    const p = plan(null, base(2, 'An hour of work', 60), account(2, 'An hour of work', 60));
+    expect(p.pushes.size).toBe(0);
+    expect(p.adopt.get('q1')?.text).toBe('An hour of work');
+  });
+
+  it('is not a conflict when the account has moved on', () => {
+    const p = plan(null, base(2, 'Old'), account(3, 'Newer'));
+    expect(p.conflicts.size).toBe(0);
+    expect(p.adopt.get('q1')?.text).toBe('Newer');
+  });
+
+  it('is told apart from a response the student cleared', () => {
+    const p = plan(local(''), base(2, 'Old'), account(2, 'Old'));
+    expect(p.pushes.get('q1')).toEqual({ text: '', elapsed: 0, baseRev: 2 });
+  });
+});
+
 describe('collectLocalDrafts', () => {
   it('lists questions with a draft or with time, and skips the rest', () => {
     const courses = [
@@ -219,7 +238,7 @@ describe('collectLocalDrafts', () => {
 
     const drafts = collectLocalDrafts(courses);
     expect([...drafts.keys()].sort()).toEqual(['timed', 'typed']);
-    expect(drafts.get('timed')).toEqual({ text: '', elapsed: 30 });
+    expect(drafts.get('timed')).toEqual({ text: '', elapsed: 30, missing: true });
   });
 });
 

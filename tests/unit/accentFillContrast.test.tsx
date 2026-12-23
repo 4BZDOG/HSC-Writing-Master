@@ -126,14 +126,17 @@ describe('the upgrade lock chip reads on its own ground', () => {
   });
 
   it('renders the chip on those opaque grounds, not on a wash of whatever is beneath', () => {
+    // Plus is not on sale in the unit build, so the chip is the grey "Coming soon" tag,
+    // which is opaque for the same reason the amber lock chip was.
     const { container } = render(<PlusLockChip feature="sampleAnswers" />);
     const chip = container.firstElementChild as HTMLElement;
-    expect(chip.className).toContain('bg-amber-100');
-    expect(chip.className).toContain('text-amber-800');
-    expect(chip.className).toContain('dark:bg-amber-950');
-    expect(chip.className).toContain('dark:text-amber-200');
+    expect(chip.textContent).toContain('Coming soon');
+    expect(chip.className).toContain('bg-slate-100');
+    expect(chip.className).toContain('text-slate-700');
+    expect(chip.className).toContain('dark:bg-slate-800');
+    expect(chip.className).toContain('dark:text-slate-200');
     // The translucent tint it replaced took the red band's colour with it.
-    expect(chip.className).not.toContain('bg-amber-400/15');
+    expect(chip.className).not.toMatch(/bg-[a-z]+-\d+\/\d+/);
   });
 });
 

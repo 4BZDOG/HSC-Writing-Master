@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, afterEach, beforeEach } from 'vitest';
 import { act, renderHook, waitFor } from '@testing-library/react';
+import { useImmer } from 'use-immer';
 import type { Course } from '../../types';
 import { useDraftSync } from '../../hooks/useDraftSync';
 
@@ -258,5 +259,121 @@ describe('useDraftSync', () => {
     expect(hook.result.current.status).toBe('off');
     expect(mocks.fetchResponseDrafts).not.toHaveBeenCalled();
     expect(mocks.saveResponseDraft).not.toHaveBeenCalled();
+  });
+});
+
+/** Mounts the hook over a real immer library, with the words on screen beside it. */
+const mountLive = (initial: Course[], open?: { promptId: string; text: string }) =>
+  renderHook(
+    (props: { open?: { promptId: string; text: string } }) => {
+      const [courses, updateCourses] = useImmer(initial);
+      const sync = useDraftSync({
+        enabled: true,
+        scope: 'account-1',
+        ready: true,
+        courses,
+        openDraft: props.open,
+        updateCourses,
+        announceDraftChanges: () => {},
+      });
+      const type = (text: string) =>
+        updateCourses((draft) => {
+          draft[0].topics[0].subTopics[0].dotPoints[0].prompts[0].userDraft = text;
+        });
+      return { courses, sync, type };
+    },
+    { initialProps: { open } }
+  );
+
+const syncNow = () => act(async () => void window.dispatchEvent(new Event('focus')));
+
+const accountHolds = (rev: number, text: string) => ({
+  drafts: new Map([['q1', accountDraft(rev, text)]]),
+  copies: [],
+});
+
+describe('useDraftSync, timing', () => {
+  it('sends words typed straight after a draft arrives, rather than calling them a conflict', async () => {
+    mocks.fetchResponseDrafts.mockResolvedValue(accountHolds(2, 'From the phone'));
+    mocks.saveResponseDraft.mockResolvedValue({ status: 'saved', rev: 3, elapsed: 0 });
+    const { result } = mountLive(libraryWith(undefined));
+    await waitFor(() => expect(textOf(result.current.courses)).toBe('From the phone'));
+
+    act(() => result.current.type('From the phone, and more'));
+    await syncNow();
+
+    await waitFor(() =>
+      expect(mocks.saveResponseDraft).toHaveBeenCalledWith(
+        expect.objectContaining({ text: 'From the phone, and more', baseRev: 2 })
+      )
+    );
+    expect(result.current.sync.conflicts.size).toBe(0);
+  });
+
+  it('does not replace the library under words that are still only on screen', async () => {
+    mocks.readDraftSyncBase.mockResolvedValue({ q1: { rev: 1, text: 'Start', elapsed: 0 } });
+    mocks.fetchResponseDrafts.mockResolvedValue(accountHolds(2, 'From the phone'));
+    const { result } = mountLive(libraryWith('Start'), { promptId: 'q1', text: 'Start, typing' });
+    await waitFor(() => expect(result.current.sync.status).toBe('idle'));
+    expect(textOf(result.current.courses)).toBe('Start');
+
+    act(() => result.current.type('Start, typing'));
+    await syncNow();
+    await waitFor(() => expect(result.current.sync.conflicts.has('q1')).toBe(true));
+    expect(mocks.saveResponseDraft).not.toHaveBeenCalled();
+  });
+
+  it('sends nothing for an account that left while its drafts were being read', async () => {
+    let answer: (value: unknown) => void = () => {};
+    mocks.fetchResponseDrafts.mockReturnValue(new Promise((resolve) => (answer = resolve)));
+    mocks.saveResponseDraft.mockResolvedValue({ status: 'saved', rev: 1, elapsed: 0 });
+    const { unmount } = mountLive(libraryWith('The first student'));
+    await waitFor(() => expect(mocks.fetchResponseDrafts).toHaveBeenCalled());
+
+    unmount();
+    await act(async () => answer({ drafts: new Map(), copies: [] }));
+    expect(mocks.saveResponseDraft).not.toHaveBeenCalled();
+  });
+
+  it('does not undo a choice with an account read that began before it', async () => {
+    mocks.readDraftSyncBase.mockResolvedValue({ q1: { rev: 2, text: 'Old', elapsed: 0 } });
+    mocks.fetchResponseDrafts.mockResolvedValue(accountHolds(3, 'Phone words'));
+    const { result } = mountLive(libraryWith('Laptop words'));
+    await waitFor(() => expect(result.current.sync.conflicts.has('q1')).toBe(true));
+
+    let answer: (value: unknown) => void = () => {};
+    mocks.fetchResponseDrafts.mockReturnValueOnce(new Promise((resolve) => (answer = resolve)));
+    mocks.saveResponseDraft.mockResolvedValue({ status: 'saved', rev: 4, elapsed: 0 });
+    await syncNow();
+    let choice: Promise<void> = Promise.resolve();
+    await act(async () => {
+      choice = result.current.sync.keepThisVersion('q1');
+    });
+    await act(async () => {
+      answer(accountHolds(3, 'Phone words'));
+      await choice;
+    });
+
+    expect(textOf(result.current.courses)).toBe('Laptop words');
+    expect(result.current.sync.conflicts.size).toBe(0);
+  });
+
+  it('knows its own save when the answer was lost', async () => {
+    mocks.saveResponseDraft.mockRejectedValueOnce(new Error('Failed to fetch'));
+    const { result } = mountLive(libraryWith('First'));
+    // Online, so the failure is not blamed on the student's connection.
+    await waitFor(() => expect(result.current.sync.status).toBe('error'));
+
+    mocks.fetchResponseDrafts.mockResolvedValue(accountHolds(1, 'First'));
+    mocks.saveResponseDraft.mockResolvedValue({ status: 'saved', rev: 2, elapsed: 0 });
+    act(() => result.current.type('First, second'));
+    await syncNow();
+
+    await waitFor(() =>
+      expect(mocks.saveResponseDraft).toHaveBeenLastCalledWith(
+        expect.objectContaining({ text: 'First, second', baseRev: 1 })
+      )
+    );
+    expect(result.current.sync.conflicts.size).toBe(0);
   });
 });

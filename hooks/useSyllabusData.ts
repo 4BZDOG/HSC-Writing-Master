@@ -36,6 +36,11 @@ import {
 import { AICache } from '../services/aiCache';
 import { fetchRemoteCourses, isCurriculumRemote } from '../services/curriculumService';
 import {
+  fetchCurriculumRevision,
+  savedCopyKey,
+  withDeferredSamples,
+} from '../services/curriculumRevision';
+import {
   saveSampleAnswerContribution,
   saveTopicContribution,
   saveSubTopicContribution,
@@ -516,6 +521,31 @@ export const useSyllabusData = ({
       // fall through to the local cache / seed discovery on any failure.
       if (isCurriculumRemote()) {
         try {
+          // The server's curriculum revision is read before anything is downloaded. A saved
+          // copy built at that revision (schema.sql §38, services/curriculumRevision.ts) is
+          // used as it is, so repeat loads skip the download and the rewrite. Only the
+          // deferred-sample load does this; a curator's copy holds the sample answers.
+          const revision = deferSamples ? await fetchCurriculumRevision() : null;
+          const copyKey = revision === null ? null : savedCopyKey(revision, DATA_VERSION);
+          const copyKeyStorage = `${STORAGE_KEYS.CURRICULUM_COPY}:${cacheScope ?? 'anon'}`;
+          if (copyKey !== null && safeGetItem<string | null>(copyKeyStorage, null) === copyKey) {
+            const revAtLoad = await readCoursesRev(cacheScope);
+            const saved = await loadCoursesFromDB(cacheScope);
+            if (saved && saved.data.length > 0) {
+              const current = withDeferredSamples(saved.data);
+              knownRevRef.current = revAtLoad;
+              // Written as the cache holds it: the cleared samples are not a change to save.
+              lastPersistedRef.current = current;
+              rememberSavedDrafts(saved.data);
+              updateCourses(() => restorePendingDraft(current, saved.data, cacheScope));
+              remoteLibraryLoaded.current = true;
+              setStorageStatus('Supabase');
+              setIsDiscoveryInProgress(false);
+              setIsReady(true);
+              fetchLibrary().then(setLibraryItems).catch(console.error);
+              return;
+            }
+          }
           const remoteCourses = await fetchRemoteCourses(deferSamples);
           if (remoteCourses.length > 0) {
             const recalibrated = hideDuplicates(recalculateSampleAnswerBands(remoteCourses));
@@ -526,6 +556,10 @@ export const useSyllabusData = ({
               base: new Map(),
               scope: cacheScope,
             });
+            // The copy is marked only once it is saved, so a failed save is downloaded again.
+            if (cached.status !== 'Error' && copyKey !== null) {
+              safeSetItem(copyKeyStorage, copyKey);
+            }
             knownRevRef.current = cached.rev;
             lastPersistedRef.current = cached.status === 'Error' ? null : cached.merged;
             if (cached.status !== 'Error') rememberSavedDrafts(cached.merged);

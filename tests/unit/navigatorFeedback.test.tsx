@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeAll, afterEach } from 'vitest';
 import React, { useState } from 'react';
-import { render, screen, cleanup, fireEvent, within } from '@testing-library/react';
+import { act, render, screen, cleanup, fireEvent, within } from '@testing-library/react';
 import Combobox from '../../components/Combobox';
 import PromptSelector from '../../components/PromptSelector';
 import Breadcrumb from '../../components/Breadcrumb';
@@ -487,6 +487,29 @@ describe('the course picker while the course list is still arriving', () => {
     const trigger = screen.getByRole('button', { name: /Loading courses/ });
     expect((trigger as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByText(/Request it/)).toBeNull();
+  });
+
+  it('shows the climbing mark and a status line while the list arrives', () => {
+    render(<PromptSelector {...loadingProps} isLoading />);
+
+    const status = screen.getByText('Fetching your syllabus…').closest('[role="status"]');
+    expect(status).not.toBeNull();
+  });
+
+  it('says why it may be slow once the wait runs on, then goes when the list lands', () => {
+    vi.useFakeTimers();
+    try {
+      const { rerender } = render(<PromptSelector {...loadingProps} isLoading />);
+      act(() => {
+        vi.advanceTimersByTime(3000);
+      });
+      expect(screen.getByText(/Large courses take a little longer/)).toBeTruthy();
+
+      rerender(<PromptSelector {...loadingProps} />);
+      expect(screen.queryByText(/Fetching your syllabus|Large courses take/)).toBeNull();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it('goes back to offering the request route once the list has landed', () => {
