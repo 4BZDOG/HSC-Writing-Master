@@ -413,7 +413,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
           className="min-h-0 overflow-y-auto custom-scrollbar grid md:grid-cols-2 gap-5 sm:gap-6 px-4 sm:px-7 py-5 sm:py-6"
         >
           <div className={`min-w-0 space-y-5 ${!verb || !totalMarks ? 'md:col-span-2' : ''}`}>
-            <div className="rounded-2xl border border-slate-300 dark:border-white/10 bg-[rgb(var(--color-bg-surface-inset))] p-4 sm:p-5">
+            <div className="rounded-2xl border border-slate-500 dark:border-white/40 bg-[rgb(var(--color-bg-surface-inset))] p-4 sm:p-5">
               <h3 className={`${headingClass} mb-2`}>Your question</h3>
               {breadcrumb && breadcrumb.length > 0 && (
                 <div className="flex items-center gap-1 mb-2 flex-wrap">
@@ -482,7 +482,9 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
           </div>
           {verb && totalMarks ? (
             <section
-              className={`${sectionClass} md:border-l md:border-slate-300 md:dark:border-white/15 md:pl-6`}
+              // Its heading starts level with "Your question" in the other column: that
+              // heading sits inside a card, 1px border and 20px padding down (md+).
+              className={`${sectionClass} md:border-l md:border-slate-300 md:dark:border-white/15 md:pl-6 md:pt-[21px]`}
               aria-labelledby="outcome-marker-heading"
             >
               <h3 id="outcome-marker-heading" className={headingClass}>
