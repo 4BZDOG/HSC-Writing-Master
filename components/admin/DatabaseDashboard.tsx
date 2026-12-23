@@ -55,6 +55,7 @@ import {
   toolIconTile,
 } from '../../utils/adminChrome';
 import { CREATOR_PRIMARY_BUTTON } from '../../utils/creatorChrome';
+import BandSpinner from '../BandSpinner';
 
 interface BackupSummary {
   key: string;
@@ -742,10 +743,11 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
                               aria-busy={isRestoring || undefined}
                               title="Restore this version"
                             >
-                              <RotateCcw
-                                className={`w-4 h-4 ${isRestoring ? 'animate-spin' : ''}`}
-                                aria-hidden="true"
-                              />
+                              {isRestoring ? (
+                                <BandSpinner size="sm" />
+                              ) : (
+                                <RotateCcw className="w-4 h-4" aria-hidden="true" />
+                              )}
                             </button>
                             <div className="w-px h-4 bg-white/10 light:bg-slate-300 mx-1"></div>
                             <button
@@ -854,10 +856,11 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
                 disabled={isSyncing}
                 className={`${CREATOR_PRIMARY_BUTTON} ${isSyncing ? 'opacity-50 cursor-not-allowed' : ''}`}
               >
-                <RefreshCw
-                  className={`w-4 h-4 ${isSyncing ? 'animate-spin' : ''}`}
-                  aria-hidden="true"
-                />
+                {isSyncing ? (
+                  <BandSpinner size="sm" />
+                ) : (
+                  <RefreshCw className="w-4 h-4" aria-hidden="true" />
+                )}
                 {isSyncing ? 'Syncing…' : 'Force sync'}
               </button>
             )}

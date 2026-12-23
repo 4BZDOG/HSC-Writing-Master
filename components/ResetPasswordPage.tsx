@@ -7,7 +7,7 @@ import {
   MIN_PASSWORD_LENGTH,
   type SignupFieldErrors,
 } from '../services/signupPolicy';
-import { Lock, AlertCircle, Loader2, KeyRound } from 'lucide-react';
+import { Lock, AlertCircle, KeyRound } from 'lucide-react';
 import AuthBackdrop from './AuthBackdrop';
 import AuthBrand from './AuthBrand';
 import AuthField from './AuthField';
@@ -19,6 +19,7 @@ import {
   AUTH_PRIMARY_BUTTON,
   AUTH_TEXT_LINK,
 } from '../utils/authChrome';
+import BandSpinner from './BandSpinner';
 
 interface ResetPasswordPageProps {
   /** Called with the signed-in user once the new password is set. */
@@ -148,7 +149,7 @@ const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onComplete, onCan
                 >
                   {isLoading ? (
                     <>
-                      <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
+                      <BandSpinner size="md" />
                       Setting password…
                     </>
                   ) : (

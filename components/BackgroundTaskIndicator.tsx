@@ -1,6 +1,7 @@
 import React from 'react';
 import { BackgroundTask } from '../types';
-import { Loader2, CheckCircle2, AlertCircle } from 'lucide-react';
+import { CheckCircle2, AlertCircle } from 'lucide-react';
+import BandSpinner from './BandSpinner';
 
 interface BackgroundTaskIndicatorProps {
   task: BackgroundTask | null;
@@ -15,12 +16,7 @@ const BackgroundTaskIndicator: React.FC<BackgroundTaskIndicatorProps> = ({ task 
     switch (task.status) {
       case 'running':
         return {
-          icon: (
-            <Loader2
-              className="w-4 h-4 text-[rgb(var(--color-accent))] animate-spin"
-              aria-hidden="true"
-            />
-          ),
+          icon: <BandSpinner size="sm" />,
           borderColor: 'border-[rgb(var(--color-accent))]/30',
           progressBar: 'bg-[rgb(var(--color-primary))]',
           textColor: 'text-[rgb(var(--color-text-primary))]',

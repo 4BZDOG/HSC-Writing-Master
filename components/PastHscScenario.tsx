@@ -1,9 +1,10 @@
 import React from 'react';
-import { CheckCircle2, Info, Loader2 } from 'lucide-react';
+import { CheckCircle2, Info } from 'lucide-react';
 import type { PromptVerb, ScenarioImageRef } from '../types';
 import type { PastHscScenarioParts } from '../utils/pastHscScenario';
 import { renderFormattedText } from '../utils/renderUtils';
 import { useScenarioImage } from '../hooks/useScenarioImage';
+import BandSpinner from './BandSpinner';
 
 /**
  * A past HSC question's scenario, drawn as the paper sets it out: instructions
@@ -78,7 +79,7 @@ const PastHscScenario: React.FC<{
         <figure data-testid="past-hsc-figure" className="space-y-2">
           {loading ? (
             <div className="flex items-center justify-center gap-2 py-6 text-muted">
-              <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
+              <BandSpinner size="md" />
               <span className="t-label">Loading stimulus…</span>
             </div>
           ) : url ? (

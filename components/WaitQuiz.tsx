@@ -156,8 +156,10 @@ const WaitQuiz: React.FC<WaitQuizProps> = ({ verb, accent, className }) => {
   const right = answered && picked === question.answerIndex;
   // The layout follows the words, not the question's shape: short choices (every
   // one 16 characters or fewer) sit in three columns, and any longer choice gives
-  // the whole set as a list.
-  const grid = question.choices.every((c) => c.length <= 16);
+  // the whole set as a list. Once answered, the card is a list either way: the one
+  // choice left is then a single tile in one column, and that read as a stray
+  // box beside empty space rather than as the answer.
+  const grid = !answered && question.choices.every((c) => c.length <= 16);
   const correct = question.choices[question.answerIndex];
   // A short right answer is quoted in the wrong-answer line. A long one is already
   // shown, highlighted, in the choices, so the line says only that it was not right.
@@ -199,6 +201,9 @@ const WaitQuiz: React.FC<WaitQuizProps> = ({ verb, accent, className }) => {
     <section
       ref={rootRef}
       aria-labelledby={headingId}
+      // Read by the stylesheet: an answered quiz on a short box gives up the drawing
+      // above it (see index.css, "ai-wait-quiz" answered tier).
+      data-answered={answered ? 'true' : 'false'}
       className={`cursor-auto rounded-xl bg-surface-inset px-4 py-3.5 text-left ${className ?? ''}`}
       style={{
         boxShadow: `inset 2px 0 0 color-mix(in srgb, ${accent} 55%, transparent)`,

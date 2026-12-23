@@ -75,6 +75,7 @@ import { useFocusTrap } from '../../hooks/useFocusTrap';
 import { useScrollLock } from '../../hooks/useScrollLock';
 import DataLoading from '../DataLoading';
 import SignupLimitsSection from './SignupLimitsSection';
+import BandSpinner from '../BandSpinner';
 
 interface UsageDashboardProps {
   isOpen: boolean;
@@ -738,10 +739,14 @@ const UsageDashboard: React.FC<UsageDashboardProps> = ({ isOpen, onClose, showTo
               aria-label="Refresh"
               className="w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-200 hover:bg-white/10 light:hover:bg-slate-300 transition-all flex items-center justify-center disabled:opacity-50"
             >
-              <RefreshCw
-                className={`w-4 h-4 text-[rgb(var(--color-text-muted))] ${isLoading ? 'animate-spin' : ''}`}
-                aria-hidden="true"
-              />
+              {isLoading ? (
+                <BandSpinner size="sm" />
+              ) : (
+                <RefreshCw
+                  className="w-4 h-4 text-[rgb(var(--color-text-muted))]"
+                  aria-hidden="true"
+                />
+              )}
             </button>
             <button onClick={onClose} aria-label="Close" className={TOOL_CLOSE}>
               <X className="w-4 h-4 text-[rgb(var(--color-text-muted))]" />

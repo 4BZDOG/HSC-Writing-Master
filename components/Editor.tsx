@@ -29,7 +29,6 @@ import {
   Compass,
   GraduationCap,
   X,
-  Loader2,
   CodeXml,
 } from 'lucide-react';
 import { PromptVerb, WritingMode } from '../types';
@@ -68,6 +67,7 @@ import {
   HandwritingUploadDialog,
   HandwritingWellPrompt,
 } from './HandwritingUploadButton';
+import BandSpinner from './BandSpinner';
 
 interface EditorProps {
   value: string;
@@ -1519,10 +1519,7 @@ const Editor = forwardRef<
                         {draftSaved ? (
                           <Check className="w-3.5 h-3.5" />
                         ) : (
-                          <Loader2
-                            className="w-3.5 h-3.5 animate-spin opacity-50"
-                            aria-hidden="true"
-                          />
+                          <BandSpinner size="sm" className="opacity-50" />
                         )}
                         {draftSaved ? 'Saved' : 'Saving'}
                       </span>

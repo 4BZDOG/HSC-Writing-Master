@@ -26,7 +26,6 @@ import {
   AlertCircle,
   BookOpen,
   GraduationCap,
-  Loader2,
   Lock,
   Mail,
   MailCheck,
@@ -45,6 +44,7 @@ import {
   AUTH_SECONDARY_BUTTON,
   AUTH_TEXT_LINK,
 } from '../utils/authChrome';
+import BandSpinner from './BandSpinner';
 
 interface LoginPageProps {
   onLogin: (user: User) => void;
@@ -460,11 +460,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
             aria-busy={oauthLoading === id || undefined}
             className={`${AUTH_SECONDARY_BUTTON} min-w-0 !gap-2 max-sm:flex-col max-sm:text-xs sm:!py-3.5`}
           >
-            {oauthLoading === id ? (
-              <Loader2 className="w-[18px] h-[18px] animate-spin" aria-hidden="true" />
-            ) : (
-              <Icon />
-            )}
+            {oauthLoading === id ? <BandSpinner size="sm" /> : <Icon />}
             <span>
               <span className="sr-only">Continue with </span>
               {label}
@@ -830,7 +826,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                           worked, so the words it is working on show beside it. */}
                       {pending === 'submit' ? (
                         <>
-                          <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
+                          <BandSpinner size="md" />
                           {mode === 'signup'
                             ? 'Creating account…'
                             : mode === 'reset'
@@ -917,7 +913,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                   className={AUTH_SECONDARY_BUTTON}
                 >
                   {pending === 'guest' ? (
-                    <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+                    <BandSpinner size="sm" />
                   ) : (
                     <BookOpen className="w-4 h-4" aria-hidden="true" />
                   )}

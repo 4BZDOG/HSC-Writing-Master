@@ -21,7 +21,6 @@ import {
   FileText,
   AlertTriangle,
   Wrench,
-  Loader2,
 } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
@@ -41,6 +40,7 @@ import {
   CREATOR_SELECT,
   CREATOR_SELECT_COMPACT,
 } from '../utils/creatorChrome';
+import BandSpinner from './BandSpinner';
 
 interface TopicImportModalProps {
   isOpen: boolean;
@@ -404,7 +404,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                   role="status"
                   className="flex items-center justify-center gap-2 text-sm text-muted mt-2"
                 >
-                  <Loader2 className="w-4 h-4 animate-spin" />
+                  <BandSpinner size="sm" />
                   Analysing {fileName ?? 'file'}…
                 </p>
               ) : (

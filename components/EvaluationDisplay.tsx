@@ -6,7 +6,6 @@ import { expectsCodeAnswer } from '../utils/codeAnswer';
 import { splitQuestionStem } from '../utils/questionStem';
 import {
   Settings2,
-  Loader2,
   Save,
   AlertCircle,
   ChevronRight,
@@ -51,6 +50,7 @@ import {
   FOOTNOTE,
   SECONDARY_ACTION,
 } from './feedback/feedbackChrome';
+import BandSpinner from './BandSpinner';
 
 interface EvaluationDisplayProps {
   result: EvaluationResult;
@@ -215,7 +215,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
         >
           {isExporting ? (
             <>
-              <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+              <BandSpinner size="sm" />
               {/* The stage text updates several times during a multi-second
                   export (engine → fonts → page N of M). aria-busy on the
                   button says "working", but without a live region none of

@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import type { ToastType } from '../hooks/useToast';
-import { ImagePlus, Loader2, Trash2, UploadCloud } from 'lucide-react';
+import { ImagePlus, Trash2, UploadCloud } from 'lucide-react';
 import { ScenarioImageRef } from '../types';
 import {
   deleteScenarioImage,
@@ -9,6 +9,7 @@ import {
 } from '../utils/scenarioImageStorage';
 import { isImageMimeType, prepareScenarioImage } from '../utils/scenarioImageCodec';
 import { deleteScenarioImageFromStorage } from '../services/scenarioImageSyncService';
+import BandSpinner from './BandSpinner';
 
 type ToastFn = (message: string, type: ToastType) => void;
 
@@ -162,10 +163,7 @@ const ScenarioImageUploader: React.FC<ScenarioImageUploaderProps> = ({
         className="relative flex flex-col items-center justify-center gap-2 px-4 py-6 rounded-xl border border-dashed border-slate-500/40 light:border-slate-300 text-center focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]/40 transition-colors"
       >
         {isBusy ? (
-          <Loader2
-            className="w-5 h-5 text-[rgb(var(--color-accent))] animate-spin"
-            aria-hidden="true"
-          />
+          <BandSpinner size="md" />
         ) : (
           <>
             <p className="text-xs text-slate-600 dark:text-slate-400 font-medium">

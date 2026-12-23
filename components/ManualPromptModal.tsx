@@ -24,7 +24,6 @@ import {
   Save,
   Wand2,
   Target,
-  Loader2,
   AlertTriangle,
   Brain,
   Briefcase,
@@ -59,6 +58,7 @@ import {
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
 } from '../utils/creatorChrome';
+import BandSpinner from './BandSpinner';
 
 interface ManualPromptModalProps {
   isOpen: boolean;
@@ -1011,7 +1011,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
               >
                 {isRefining ? (
                   <>
-                    <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> Polishing…
+                    <BandSpinner size="sm" /> Polishing…
                   </>
                 ) : (
                   <>

@@ -67,7 +67,6 @@ import {
   PenTool,
   Lock,
   UploadCloud,
-  Loader2,
   Link2,
   Landmark,
   History,
@@ -115,6 +114,7 @@ import {
 import { isCourseDemandAvailable } from '../services/courseDemandService';
 import { PlusLockChip } from './UpgradeModal';
 import { parseSyllabusStructure } from '../services/geminiService';
+import BandSpinner from './BandSpinner';
 
 interface PromptSelectorProps {
   courses: Course[];
@@ -2149,7 +2149,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                     >
                       {inlineParsing ? (
                         <>
-                          <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+                          <BandSpinner size="sm" />
                           Parsing…
                         </>
                       ) : (

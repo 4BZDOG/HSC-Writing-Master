@@ -1771,6 +1771,19 @@ a:focus-visible,
     font-size: 0.875rem;
   }
 }
+/* Once the reader has answered, the feedback and "Next question" are the part that
+   matters, and on a short box they are what pushed the drawing out of view: the card
+   scrolls to show the answer, and its top with the drawing went with it. On a box
+   under 40rem the drawing becomes a short strip after an answer, so the answer fits
+   without the card scrolling. */
+@container ai-wait (max-height: 40rem) {
+  .ai-wait-has-quiz:has(.ai-wait-quiz[data-answered='true']) .ai-wait-glyph {
+    height: 72px;
+  }
+  .ai-wait-has-quiz:has(.ai-wait-quiz[data-answered='true']) .ai-wait-glyph-scale {
+    transform: scale(0.8);
+  }
+}
 @container ai-wait (max-height: 26rem) {
   .ai-wait-steps {
     display: none;
@@ -2758,5 +2771,42 @@ a:focus-visible,
   }
   .review-window .review-banner p {
     display: none;
+  }
+}
+
+/*
+ * The inline spinner (components/BandSpinner.tsx): six band-coloured dots on a
+ * ring, a bright one travelling round. Each dot runs a 1.2s cycle, a sixth of a
+ * turn behind the last, so the lit dot moves clockwise in band order.
+ *
+ * The dots rest at full size and colour. The animation starts them dimmed and
+ * small, so under reduced motion (the global rule above ends every animation at
+ * once) the base style is what remains: the ring, all six bands lit. The
+ * explicit rule below keeps that true even where the global rule is removed.
+ */
+.band-spinner-dot {
+  transform-origin: center;
+  animation: band-spinner-pulse 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes band-spinner-pulse {
+  0%,
+  100% {
+    transform: scale(0.5);
+    opacity: 0.3;
+  }
+  16% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(0.7);
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .band-spinner-dot {
+    animation: none;
   }
 }

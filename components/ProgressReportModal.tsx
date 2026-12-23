@@ -1,6 +1,6 @@
 import React, { useEffect, useId, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { Check, FileDown, Loader2, RefreshCw, X } from 'lucide-react';
+import { Check, FileDown, RefreshCw, X } from 'lucide-react';
 import type { Course, User } from '../types';
 import type { ProgressReport, ReportAudience, ReportSections } from '../pdf/reportModel';
 import { exportProgressReportPdf, progressReportFilename } from '../pdf/exportProgressReport';
@@ -48,6 +48,7 @@ import {
   type RosterState,
 } from '../hooks/useProgressReportData';
 import { PlusLockChip } from './UpgradeModal';
+import BandSpinner from './BandSpinner';
 
 /**
  * The progress report's options and download, opened from the profile's Stats tab.
@@ -668,12 +669,7 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
                 aria-live="polite"
                 className="text-sm text-primary break-words text-balance flex items-start gap-2"
               >
-                {view.kind === 'loading' && (
-                  <Loader2
-                    className="w-4 h-4 mt-0.5 shrink-0 animate-spin text-muted motion-reduce:animate-none"
-                    aria-hidden="true"
-                  />
-                )}
+                {view.kind === 'loading' && <BandSpinner size="sm" />}
                 <span className={view.kind === 'ready' ? 'font-medium' : 'text-secondary'}>
                   {statusText}
                 </span>
@@ -705,10 +701,7 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
             >
               {exporting ? (
                 <>
-                  <Loader2
-                    className="w-4 h-4 animate-spin motion-reduce:animate-none"
-                    aria-hidden="true"
-                  />
+                  <BandSpinner size="sm" />
                   <span role="status" aria-live="polite">
                     {exportLabel || 'Exporting…'}
                   </span>

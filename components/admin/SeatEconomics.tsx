@@ -4,7 +4,6 @@ import {
   CircleCheck,
   CircleX,
   Info,
-  RefreshCw,
   TriangleAlert,
   type LucideIcon,
 } from 'lucide-react';
@@ -24,6 +23,7 @@ import {
   type SeatUsageMeasures,
   type SeatVerdict,
 } from '../../utils/seatEconomics';
+import BandSpinner from '../BandSpinner';
 
 /**
  * "Seat economics" in the Billing overview: how many AI calls each paid School seat
@@ -340,7 +340,7 @@ const SeatEconomics: React.FC = () => {
             role="status"
             className="h-24 flex items-center justify-center gap-3 text-sm text-[rgb(var(--color-text-secondary))] light:text-slate-700"
           >
-            <RefreshCw className="w-4 h-4 animate-spin" aria-hidden="true" />
+            <BandSpinner size="sm" />
             Loading seat usage…
           </div>
         )}

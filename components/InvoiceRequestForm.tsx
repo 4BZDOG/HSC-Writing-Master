@@ -5,7 +5,6 @@ import {
   ChevronDown,
   Clock,
   FileText,
-  Loader2,
   XCircle,
   type LucideIcon,
 } from 'lucide-react';
@@ -35,6 +34,7 @@ import {
   seatsPhrase,
   selectInvoiceView,
 } from '../utils/invoiceRequestState';
+import BandSpinner from './BandSpinner';
 
 /**
  * Pay by invoice or purchase order, for a school that cannot pay by card.
@@ -564,7 +564,7 @@ const InvoiceRequestForm: React.FC<InvoiceRequestFormProps> = ({ seats, classNam
           disabled={submitting}
           className="min-h-11 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg active:scale-[0.98] transition-all disabled:opacity-60"
         >
-          {submitting && <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />}
+          {submitting && <BandSpinner size="sm" />}
           {submitting ? 'Sending request…' : `Request an invoice for ${seatsPhrase(seats)}`}
         </button>
       </div>
@@ -597,7 +597,7 @@ const InvoiceRequestForm: React.FC<InvoiceRequestFormProps> = ({ seats, classNam
           role="status"
           className="flex items-center gap-2 text-xs font-medium text-[rgb(var(--color-text-muted))]"
         >
-          <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+          <BandSpinner size="sm" />
           Checking for a request your school has already sent…
         </p>
       );

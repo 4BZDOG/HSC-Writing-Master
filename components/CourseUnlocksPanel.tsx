@@ -39,6 +39,7 @@ import {
 } from '../services/courseUnlockAdminService';
 import { formatAudAmount } from '../services/livePrices';
 import { SECTION_TITLE, TOOL_CLOSE, TOOL_HEAD, toolIconTile } from '../utils/adminChrome';
+import BandSpinner from './BandSpinner';
 
 /**
  * Course unlocks, for testing and for running them (projectDocs/course-unlocks.md).
@@ -406,7 +407,7 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                 aria-label="Refresh"
                 className={TOOL_CLOSE}
               >
-                <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
+                {loading ? <BandSpinner size="sm" /> : <RefreshCw className="w-4 h-4" />}
               </button>
             )}
             <button type="button" onClick={onClose} aria-label="Close" className={TOOL_CLOSE}>

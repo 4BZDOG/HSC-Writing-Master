@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { AlertCircle, Check, Library, Loader2, Plus, RotateCcw, Search, X } from 'lucide-react';
+import { AlertCircle, Check, Library, Plus, RotateCcw, Search, X } from 'lucide-react';
 import type { Course, User } from '../types';
 import { useCourseUnlockGate } from '../hooks/useCourseUnlocks';
 import { useCourseUnlockPrice } from '../hooks/useLivePrices';
@@ -34,6 +34,7 @@ import {
   CREATOR_SHELL,
   CREATOR_TITLE,
 } from '../utils/creatorChrome';
+import BandSpinner from './BandSpinner';
 
 /**
  * The course library: every course the app ships that this library does not
@@ -195,7 +196,7 @@ const CourseLibraryModal: React.FC<CourseLibraryModalProps> = ({
               role="status"
               className="flex items-center justify-center gap-3 py-12 text-sm text-secondary"
             >
-              <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
+              <BandSpinner size="md" />
               Reading the course library…
             </div>
           )}

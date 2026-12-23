@@ -1,12 +1,5 @@
 import React, { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
-import {
-  CircleCheck,
-  CircleX,
-  ExternalLink,
-  Receipt,
-  RefreshCw,
-  TriangleAlert,
-} from 'lucide-react';
+import { CircleCheck, CircleX, ExternalLink, Receipt, TriangleAlert } from 'lucide-react';
 import {
   INVOICE_WAIT_WORKING_DAYS,
   type InvoiceRequestSummary,
@@ -21,6 +14,7 @@ import {
   type DecisionOutcome,
   type InvoiceDecision,
 } from '../../services/invoiceDecisionService';
+import BandSpinner from '../BandSpinner';
 
 /**
  * The purchase-order queue on the Billing overview. Each request is a card with
@@ -76,8 +70,6 @@ const TONE_BUTTON = {
 /** Every button here is 44px tall on a phone, as the other overview controls are. */
 const BUTTON_BASE =
   'min-h-[44px] sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg border text-sm font-bold transition-all disabled:opacity-60 disabled:cursor-not-allowed inline-flex items-center justify-center gap-2';
-
-const SPINNER = <RefreshCw className="w-4 h-4 motion-safe:animate-spin" aria-hidden="true" />;
 
 interface CardProps {
   request: InvoiceRequestSummary;
@@ -391,7 +383,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
               >
                 {calling ? (
                   <>
-                    {SPINNER}
+                    <BandSpinner size="sm" />
                     Sending invoice…
                   </>
                 ) : (
@@ -465,7 +457,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
             >
               {calling ? (
                 <>
-                  {SPINNER}
+                  <BandSpinner size="sm" />
                   Declining…
                 </>
               ) : (

@@ -5,7 +5,6 @@ import {
   BadgeCheck,
   Clock,
   GraduationCap,
-  Loader2,
   School,
   X,
   type LucideIcon,
@@ -39,6 +38,7 @@ import {
   creatorChoice,
 } from '../utils/creatorChrome';
 import SchoolLicencePanel, { hasSchoolRoute } from './SchoolLicencePanel';
+import BandSpinner from './BandSpinner';
 
 interface StaffRegistrationModalProps {
   user: User & { accountId: string };
@@ -204,7 +204,7 @@ const StaffRegistrationModal = ({
     </button>
   ) : showForm ? (
     <button type="submit" form={formId} className={CREATOR_PRIMARY_BUTTON} disabled={working}>
-      {working && <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />}
+      {working && <BandSpinner size="sm" />}
       {working ? 'Sending request…' : school ? 'Request school setup' : 'Request teacher access'}
     </button>
   ) : null;
@@ -256,7 +256,7 @@ const StaffRegistrationModal = ({
           )}
           {!loaded && !error && (
             <p role="status" className="flex items-center gap-2.5">
-              <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+              <BandSpinner size="sm" />
               Checking your registration…
             </p>
           )}

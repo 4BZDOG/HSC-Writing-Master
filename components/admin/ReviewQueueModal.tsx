@@ -30,6 +30,7 @@ import { useScrollLock } from '../../hooks/useScrollLock';
 import ConfirmationModal from '../ConfirmationModal';
 import DataLoading from '../DataLoading';
 import { TOOL_CLOSE, TOOL_HEAD, toolIconTile } from '../../utils/adminChrome';
+import BandSpinner from '../BandSpinner';
 
 type KindFilter = 'all' | 'prompt' | 'sample_answer' | 'structure';
 
@@ -268,10 +269,14 @@ const ReviewQueueModal: React.FC<ReviewQueueModalProps> = ({ isOpen, onClose, sh
               aria-label="Refresh"
               className="w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-200 hover:bg-white/10 light:hover:bg-slate-300 transition-all flex items-center justify-center"
             >
-              <RefreshCw
-                className={`w-4 h-4 text-[rgb(var(--color-text-muted))] ${isLoading ? 'animate-spin' : ''}`}
-                aria-hidden="true"
-              />
+              {isLoading ? (
+                <BandSpinner size="sm" />
+              ) : (
+                <RefreshCw
+                  className="w-4 h-4 text-[rgb(var(--color-text-muted))]"
+                  aria-hidden="true"
+                />
+              )}
             </button>
             <button
               onClick={requestClose}

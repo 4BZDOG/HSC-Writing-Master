@@ -6,7 +6,7 @@ import { canCurateContent, canUseAiGeneration } from '../utils/permissions';
 import { renderFormattedText, getBandConfig } from '../utils/renderUtils';
 import { getBandForMark, getCommandTermInfo, getPromptTermInfo } from '../data/commandTerms';
 import { promptBandForMark } from '../utils/guideBands';
-import { AlertCircle, BookOpen, Edit3, Save, X, Sparkles, Loader2, ListChecks } from 'lucide-react';
+import { AlertCircle, BookOpen, Edit3, Save, X, Sparkles, ListChecks } from 'lucide-react';
 import { generateRubricForPrompt } from '../services/geminiService';
 import {
   describeAccess,
@@ -42,6 +42,7 @@ import {
   useOpenCriterionRequest,
 } from '../utils/ladderLink';
 import { PANEL_NAME } from './PanelDisclosure';
+import BandSpinner from './BandSpinner';
 
 /**
  * A row's criterion as NESA prints it: one bullet per point, and "OR" on a line of
@@ -229,7 +230,7 @@ const MarkingCriteriaManager: React.FC<MarkingCriteriaAccordionProps> = ({
               className={studioLocked ? LADDER_TOOL_LOCKED : LADDER_TOOL}
             >
               {isGenerating ? (
-                <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+                <BandSpinner size="sm" />
               ) : (
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
               )}

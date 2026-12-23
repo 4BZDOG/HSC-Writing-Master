@@ -4,7 +4,7 @@ import { Prompt, SampleAnswer } from '../types';
 import { ORIGIN_LABEL, originOf } from '../utils/sampleAuthorship';
 import { promptBandForMark } from '../utils/guideBands';
 import { getBandConfig } from '../utils/renderUtils';
-import { Scale, X, AlertTriangle, Loader2, Check } from 'lucide-react';
+import { Scale, X, AlertTriangle, Check } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
@@ -22,6 +22,7 @@ import {
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
 } from '../utils/creatorChrome';
+import BandSpinner from './BandSpinner';
 
 interface RecalibrateSamplesModalProps {
   isOpen: boolean;
@@ -310,7 +311,7 @@ const RecalibrateSamplesModal: React.FC<RecalibrateSamplesModalProps> = ({
           >
             {isRunning ? (
               <>
-                <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> Recalibrating…
+                <BandSpinner size="sm" /> Recalibrating…
               </>
             ) : (
               <>

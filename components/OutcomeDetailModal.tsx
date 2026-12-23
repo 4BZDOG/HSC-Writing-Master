@@ -6,7 +6,7 @@ import { CourseOutcome } from '../types';
 import { explainOutcomeInContext } from '../services/geminiService';
 import { AICache } from '../services/aiCache';
 import { renderBriefingText, getBandConfig } from '../utils/renderUtils';
-import { AlertCircle, PenLine, Target, X, Loader2, ChevronRight, RefreshCw } from 'lucide-react';
+import { AlertCircle, PenLine, Target, X, ChevronRight, RefreshCw } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useScrollLock } from '../hooks/useScrollLock';
 import { getCommandTermInfo, getTargetBand } from '../data/commandTerms';
@@ -31,6 +31,7 @@ import {
   tabStripEdges,
   type TabStripEdges,
 } from '../utils/tabStrip';
+import BandSpinner from './BandSpinner';
 
 interface OutcomeDetailModalProps {
   isOpen: boolean;
@@ -383,7 +384,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
                   >
                     {outcome.code}
                     {outcomeState?.status === 'loading' && (
-                      <Loader2 className="w-3 h-3 animate-spin opacity-70" aria-hidden="true" />
+                      <BandSpinner size="xs" className="opacity-70" />
                     )}
                     {outcomeState?.status === 'ready' && !isActive && (
                       <span
@@ -546,10 +547,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
                       beside it used to `animate-pulse`, which animates opacity
                       on a reading — the fault DesignSpec §2 rule 3 exists to
                       keep out. */}
-                  <Loader2
-                    className={`w-6 h-6 animate-spin ${bandConfig.text}`}
-                    aria-hidden="true"
-                  />
+                  <BandSpinner size="md" />
                   <p className="t-label text-[rgb(var(--color-text-muted))]">
                     Reading this outcome against your question
                   </p>

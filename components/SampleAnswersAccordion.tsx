@@ -140,6 +140,7 @@ import {
 import { PlusLockChip } from './UpgradeModal';
 import type { SyllabusKeywordContext } from '../services/geminiService';
 import { marksLabel } from '../utils/marksLabel';
+import BandSpinner from './BandSpinner';
 
 /** Words in an exemplar, counted the way the live word guide counts a draft. */
 const countWords = (text: string | undefined): number =>
@@ -1212,10 +1213,11 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
                   aria-busy={isRecalibrating || undefined}
                   title="Recalibrate samples with AI — choose which ones"
                 >
-                  <RefreshCw
-                    className={`w-3.5 h-3.5 ${isRecalibrating ? 'animate-spin' : ''}`}
-                    aria-hidden="true"
-                  />
+                  {isRecalibrating ? (
+                    <BandSpinner size="sm" />
+                  ) : (
+                    <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
+                  )}
                 </button>
               )}
               <button
