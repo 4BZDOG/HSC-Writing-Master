@@ -313,7 +313,7 @@ const SeatEconomics: React.FC = () => {
               onClick={() => setDays(window)}
               className={`min-h-[44px] px-4 py-2 rounded-lg text-sm font-bold transition-all ${
                 days === window
-                  ? 'bg-[rgb(var(--color-text-primary))] text-[rgb(var(--color-bg-surface))] light:bg-slate-900 light:text-white'
+                  ? 'bg-white/[0.12] text-[rgb(var(--color-text-primary))] light:bg-white light:text-slate-900 light:shadow-sm'
                   : 'bg-[rgb(var(--color-bg-surface-inset))] light:bg-slate-200 text-[rgb(var(--color-text-primary))] light:text-slate-900 hover:bg-white/10 light:hover:bg-slate-300'
               }`}
             >

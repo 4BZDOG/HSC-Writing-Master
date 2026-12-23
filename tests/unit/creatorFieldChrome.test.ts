@@ -47,3 +47,16 @@ describe('admin tool primary actions', () => {
     expect(tag).not.toMatch(/bg-blue-600/);
   });
 });
+
+describe('admin segmented controls', () => {
+  // The selected segment is a neutral raised tile: white/12 in the dark theme,
+  // white in the light. Filling it with the text colour inverted it, so the dark
+  // theme drew a solid white segment on a dark dialog.
+  it('SeatEconomics does not invert the selected window in the dark theme', () => {
+    const source = read('admin', 'SeatEconomics.tsx');
+    expect(source).not.toMatch(
+      /bg-\[rgb\(var\(--color-text-primary\)\)\] text-\[rgb\(var\(--color-bg-surface\)\)\]/
+    );
+    expect(source).toMatch(/bg-white\/\[0\.12\]/);
+  });
+});
