@@ -391,9 +391,11 @@ export const RIBBON_INK_DEFINITION =
  *  cells, which is why each cell is a flat fill and not a wash: the lines cost no
  *  elements and cannot misalign with the cells they divide. Two columns below
  *  `sm` — all four stats fit a phone this way, where the old tray hid "Terms"
- *  to make room — and four from there. */
+ *  to make room — and four from there, except from `lg` to 1279px, where the
+ *  stage's right column is too narrow for four figures with their units: two
+ *  across there, so each figure keeps its cell. */
 export const RIBBON_INK_SCOREBOARD =
-  'grid grid-cols-2 sm:grid-cols-4 gap-px overflow-hidden rounded-2xl border border-[rgb(var(--band-rgb)/0.8)] outline outline-1 -outline-offset-1 outline-[rgb(var(--band-rgb)/0.8)] bg-[rgb(var(--stage-line)/var(--line-soft))]';
+  'grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 min-[1280px]:grid-cols-4 gap-px overflow-hidden rounded-2xl border border-[rgb(var(--band-rgb)/0.8)] outline outline-1 -outline-offset-1 outline-[rgb(var(--band-rgb)/0.8)] bg-[rgb(var(--stage-line)/var(--line-soft))]';
 
 /** One scoreboard cell. A flat fill, a step lighter than the stage, so the
  *  hairlines between cells show. Painted on the stage. */
@@ -408,9 +410,16 @@ export const RIBBON_INK_STAT_LABEL = 't-label mb-1.5 text-[rgb(var(--stage-ink-3
  *  to "marks, token counts, and system logs", and marks are the first example in
  *  that sentence. `tabular-nums` because a two-digit mark range must not shove
  *  its neighbours along as the verb changes. Large type, so the tier hue's
- *  4.65–10:1 on this ground clears the 3:1 that big text asks for with room. */
+ *  4.65–10:1 on this ground clears the 3:1 that big text asks for with room.
+ *
+ *  From `lg` to 1439px the stage's right column is narrow. At 1024px a cell has
+ *  about 60px inside its padding, and "5–11 min" at `text-3xl` (about 103px) ran
+ *  past it into the next cell. The figure steps down to `text-2xl` there, and
+ *  the scoreboard is two cells across from `lg` to 1279px (see
+ *  `RIBBON_INK_SCOREBOARD`). Below `lg` the scoreboard is full width and keeps
+ *  `text-3xl`. */
 export const RIBBON_INK_STAT_VALUE =
-  'whitespace-nowrap font-mono text-2xl sm:text-3xl font-black tabular-nums leading-none text-[rgb(var(--band-text))]';
+  'whitespace-nowrap font-mono text-2xl sm:text-3xl lg:text-2xl min-[1440px]:text-3xl font-black tabular-nums leading-none text-[rgb(var(--band-text))]';
 
 /** The sentence that says what the staircase means: the verb's ceiling, in
  *  words. It is the staircase's headline — the one line of the whole ribbon that
@@ -537,7 +546,15 @@ export const RIBBON_INK_SCALE_RAIL =
  *  7:1 on the light one — held by the palette test). Not `aria-hidden`,
  *  for the reason on `RIBBON_INK_STAIR_NUMERAL`. Painted on the stage. */
 export const RIBBON_INK_SCALE_SPAN =
-  't-label inline-flex items-center whitespace-nowrap text-[rgb(var(--stage-ink-3))]';
+  't-label inline-flex items-center leading-snug text-[rgb(var(--stage-ink-3))]';
+
+/** The width a side caption may take: the half of the rail on its own side,
+ *  less the chip's half-width and a gap. The chip is centred on the 50% line and
+ *  is about 150px wide. At 1024px the staircase column is about 430px, and "Show
+ *  what you know" ran into "Deep Learning Threshold" with no gap. Capped, the
+ *  caption wraps onto a second line there instead; at 1280px and wider it is
+ *  one line. */
+export const RIBBON_INK_SCALE_SIDE = 'max-w-[calc(50%-5.5rem)]';
 
 /** The "Deep Learning Threshold" marker on the rail. Painted on the stage, in a
  *  pill that is the stage's own lighter fill, so it sits on the dashed rule

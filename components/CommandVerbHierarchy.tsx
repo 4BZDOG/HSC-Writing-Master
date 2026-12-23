@@ -34,6 +34,7 @@ import {
   RIBBON_INK_DEFINITION,
   RIBBON_INK_HERO,
   RIBBON_INK_SCALE_RAIL,
+  RIBBON_INK_SCALE_SIDE,
   RIBBON_INK_SCALE_SPAN,
   RIBBON_INK_SCOREBOARD,
   RIBBON_INK_STAIR,
@@ -963,14 +964,14 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
                     out of the audit. A zero-size bordered box holds no text node,
                     so it hides on its own. */}
                   <div className={RIBBON_INK_SCALE_RAIL}>
-                    <span className={RIBBON_INK_SCALE_SPAN}>
+                    <span className={`${RIBBON_INK_SCALE_SPAN} ${RIBBON_INK_SCALE_SIDE}`}>
                       <span aria-hidden="true" className="scale-arrow scale-arrow-left" />
                       <span className="ml-1.5">{THRESHOLD_SIDE_BELOW}</span>
                     </span>
 
                     <span className={RIBBON_INK_THRESHOLD_CHIP}>{THRESHOLD_LABEL}</span>
 
-                    <span className={RIBBON_INK_SCALE_SPAN}>
+                    <span className={`${RIBBON_INK_SCALE_SPAN} ${RIBBON_INK_SCALE_SIDE}`}>
                       <span className="mr-1.5">{THRESHOLD_SIDE_ABOVE}</span>
                       <span aria-hidden="true" className="scale-arrow scale-arrow-right" />
                     </span>
