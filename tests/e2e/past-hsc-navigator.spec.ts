@@ -187,6 +187,41 @@ test.describe('past HSC navigator filter', () => {
     ).toHaveAttribute('aria-pressed', 'false');
   });
 
+  test('is a bare chip while off, and a framed panel once switched on', async ({ page }) => {
+    await page.addInitScript(
+      ([key, value]) => window.localStorage.setItem(key, value),
+      [`hsc.pastHscNavigator.${COURSE_ID}`, JSON.stringify({ on: false, years: [] })]
+    );
+    await openBusinessStudies(page);
+
+    const course = page.locator('button[aria-haspopup="listbox"]').first();
+    const chip = pastHscSwitch(page);
+    const panel = page.locator('div.mt-3.mb-4').filter({ has: chip });
+    await expect(chip).toHaveAttribute('aria-pressed', 'false', { timeout: 30_000 });
+    await expect(panel).toHaveCount(1);
+
+    // Off: no frame, and the chip is no wider than itself, starting at the pickers' left edge.
+    const offBorder = await panel.evaluate((el) => getComputedStyle(el).borderTopWidth);
+    expect(offBorder).toBe('0px');
+    const courseBox = await course.boundingBox();
+    const chipBox = await chip.boundingBox();
+    const offBox = await panel.boundingBox();
+    expect(courseBox && chipBox && offBox).toBeTruthy();
+    expect(Math.abs(chipBox!.x - courseBox!.x)).toBeLessThan(1);
+    expect(Math.abs(offBox!.width - chipBox!.width)).toBeLessThan(1);
+
+    // On: the frame returns and runs the full width of the picker column.
+    await chip.click();
+    await expect(chip).toHaveAttribute('aria-pressed', 'true');
+    await expect(yearGroup(page)).toBeVisible();
+    const onBorder = await panel.evaluate((el) => getComputedStyle(el).borderTopWidth);
+    expect(onBorder).toBe('1px');
+    const onBox = await panel.boundingBox();
+    expect(onBox).toBeTruthy();
+    expect(Math.abs(onBox!.x - courseBox!.x)).toBeLessThan(1);
+    expect(onBox!.width).toBeGreaterThan(chipBox!.width * 3);
+  });
+
   test('says all years are shown when no saved year is in this course', async ({ page }) => {
     await seedNavigator(page, [2014]);
     await openBusinessStudies(page);
