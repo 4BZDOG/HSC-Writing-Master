@@ -2,7 +2,18 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 import { subscribeMilestones, type Milestone } from '../utils/achievements';
-import { bandVars } from './ProfileCharts';
+import { getBandInkRgb, getBandRgb } from '../utils/renderUtils';
+
+/**
+ * The band custom properties a band-coloured element reads. It is written here,
+ * not imported from ProfileCharts: that module belongs to the lazy profile chunk,
+ * and this card is part of the first load, which must not wait for it.
+ */
+const bandStyle = (tier: number): React.CSSProperties =>
+  ({
+    '--band-rgb': getBandRgb(tier),
+    '--band-ink': getBandInkRgb(tier),
+  }) as React.CSSProperties;
 
 /**
  * The moment a marked answer earns a level or an achievement.
@@ -58,7 +69,7 @@ const MilestoneCard: React.FC<{ entry: Entry; onDismiss: () => void }> = ({ entr
     <div
       role="status"
       aria-live="polite"
-      style={bandVars(tier)}
+      style={bandStyle(tier)}
       className="milestone-card pointer-events-auto relative w-full sm:w-[360px] overflow-hidden rounded-panel border border-slate-300 bg-surface shadow-lg dark:border-white/10"
     >
       <div className="flex items-center gap-5 p-5 pr-14">
