@@ -47,6 +47,10 @@ const isPdf = (file: File) => handwritingMimeFor(file) === 'application/pdf';
 
 const callsWord = (count: number): string => (count === 1 ? 'call' : 'calls');
 
+/** The marker the transcription writes for a word it could not read. */
+const UNCLEAR = '[illegible]';
+const countUnclear = (text: string): number => text.split(UNCLEAR).length - 1;
+
 /** The page cap, in the server's own words: the same line the proxy sends. A function, so the limit is read at call time. */
 const tooManyPagesMessage = (): string =>
   `You can send up to ${HANDWRITING_MAX_PAGES} pages at once. Split a longer answer into two uploads.`;
@@ -116,6 +120,11 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
   const [draft, setDraft] = useState('');
   // Pages in the chosen files, counted before anything is sent (null while a PDF is read).
   const [pages, setPages] = useState<number | null>(null);
+  // The page shown large beside the transcription, so the words can be checked against it.
+  const [viewPage, setViewPage] = useState(0);
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+  // Where the last "go to next unclear word" search stopped in the text.
+  const unclearCursor = useRef(0);
 
   useEscapeKey(true, onClose);
   const dialogRef = useFocusTrap<HTMLDivElement>(true);
@@ -200,9 +209,29 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
     onClose();
   };
 
+  // Selects the next [illegible] in the text, wrapping to the first, so the
+  // student can go straight to each word they have to replace.
+  const findNextUnclear = () => {
+    const field = textareaRef.current;
+    if (!field) return;
+    let at = draft.indexOf(UNCLEAR, unclearCursor.current);
+    if (at < 0) at = draft.indexOf(UNCLEAR);
+    if (at < 0) return;
+    unclearCursor.current = at + UNCLEAR.length;
+    field.focus();
+    field.setSelectionRange(at, at + UNCLEAR.length);
+  };
+
   const hasResponse = value.trim().length > 0;
   const hasText = draft.trim().length > 0;
   const illegible = transcription?.illegibleCount ?? 0;
+  // Photos only: a PDF has no picture to show beside the text.
+  const photoPages = files
+    .map((_, index) => ({ index, url: previews[index] ?? '' }))
+    .filter((pic) => pic.url);
+  const shownPage = photoPages.find((pic) => pic.index === viewPage) ?? photoPages[0];
+  // Counted from the text as it stands, so the find control stops once they are all replaced.
+  const unclearLeft = countUnclear(draft);
 
   const pageCount = pages ?? files.length;
   const units = handwritingUnits(pageCount);
@@ -400,12 +429,61 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
 
           {step === 'review' && transcription && (
             <div className="space-y-3">
-              {illegible > 0 && (
-                <p className="text-sm text-amber-600 dark:text-amber-400">
-                  {illegible === 1
-                    ? 'One word could not be read. It is marked [illegible]: replace it with what you wrote.'
-                    : `${illegible} words could not be read. They are marked [illegible]: replace each one with what you wrote.`}
-                </p>
+              {shownPage && (
+                <div className="space-y-2">
+                  {photoPages.length > 1 && (
+                    <div
+                      role="group"
+                      aria-label="Your pages"
+                      className="flex gap-2 overflow-x-auto pb-0.5"
+                    >
+                      {photoPages.map((pic) => {
+                        const selected = pic.index === shownPage.index;
+                        return (
+                          <button
+                            key={pic.index}
+                            type="button"
+                            onClick={() => setViewPage(pic.index)}
+                            aria-label={`Show page ${pic.index + 1}`}
+                            aria-pressed={selected}
+                            className={`shrink-0 rounded-lg overflow-hidden border-2 transition-colors ${
+                              selected
+                                ? 'border-[rgb(var(--color-accent))]'
+                                : 'border-edge hover:border-[rgb(var(--color-text-muted))]'
+                            }`}
+                          >
+                            <img src={pic.url} alt="" className="block h-14 w-10 object-cover" />
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                  <img
+                    src={shownPage.url}
+                    alt={`Page ${shownPage.index + 1}, as you wrote it`}
+                    className="w-full max-h-[28vh] sm:max-h-[32vh] object-contain rounded-lg border border-edge bg-[rgb(var(--color-bg-surface-light))]"
+                  />
+                </div>
+              )}
+              {(illegible > 0 || unclearLeft > 0) && (
+                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  {illegible > 0 && (
+                    <p className="flex-1 min-w-[12rem] text-sm text-amber-600 dark:text-amber-400">
+                      {illegible === 1
+                        ? 'One word could not be read. It is marked [illegible]: replace it with what you wrote.'
+                        : `${illegible} words could not be read. They are marked [illegible]: replace each one with what you wrote.`}
+                    </p>
+                  )}
+                  {unclearLeft > 0 && (
+                    <button
+                      type="button"
+                      onClick={findNextUnclear}
+                      className="shrink-0 text-sm font-semibold text-[rgb(var(--color-accent))] hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    >
+                      Go to next unclear word
+                    </button>
+                  )}
+                </div>
               )}
               {transcription.notes.length > 0 && (
                 <ul className="text-xs text-[rgb(var(--color-text-muted))] list-disc pl-5 space-y-0.5">
@@ -416,6 +494,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
               )}
               {hasText ? (
                 <textarea
+                  ref={textareaRef}
                   value={draft}
                   onChange={(e) => setDraft(e.target.value)}
                   aria-label="Transcribed text"
@@ -436,7 +515,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
           {step === 'choose' && (
             <>
               {files.length > 0 && (
-                <p className="mr-auto text-xs text-[rgb(var(--color-text-muted))]">
+                <p className="basis-full sm:basis-auto sm:mr-auto text-xs text-[rgb(var(--color-text-muted))]">
                   {`Uses ${units} of your daily AI ${callsWord(units)}`}
                 </p>
               )}
@@ -471,7 +550,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
               <button
                 type="button"
                 onClick={() => setStep('choose')}
-                className="py-2.5 px-4 rounded-lg text-sm font-semibold text-[rgb(var(--color-text-muted))] hover:text-[rgb(var(--color-text-primary))] transition"
+                className="py-2.5 px-4 rounded-lg text-sm font-semibold text-[rgb(var(--color-text-muted))] hover:text-[rgb(var(--color-text-primary))] transition max-sm:order-last max-sm:basis-full max-sm:text-center"
               >
                 Back
               </button>
@@ -481,14 +560,14 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                     <button
                       type="button"
                       onClick={() => apply('append')}
-                      className="py-2.5 px-4 rounded-lg text-sm font-semibold bg-[rgb(var(--color-bg-surface-light))] text-[rgb(var(--color-text-primary))] border border-edge hover:bg-white/10 transition"
+                      className="py-2.5 px-4 rounded-lg text-sm font-semibold bg-[rgb(var(--color-bg-surface-light))] text-[rgb(var(--color-text-primary))] border border-edge hover:bg-white/10 transition max-sm:basis-full"
                     >
                       Add to the end
                     </button>
                     <button
                       type="button"
                       onClick={() => apply('replace')}
-                      className="py-2.5 px-5 rounded-lg text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition"
+                      className="py-2.5 px-5 rounded-lg text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition max-sm:basis-full"
                     >
                       Replace my response
                     </button>

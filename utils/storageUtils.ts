@@ -212,6 +212,9 @@ export const STORAGE_KEYS = {
   COURSES: 'hsc-ai-evaluator-courses', // Legacy key for migration check
   STATE_PATH: 'hsc-ai-evaluator-path',
   DATA_VERSION: 'hsc-ai-evaluator-version',
+  // The curriculum revision and data version a saved library was built at, per
+  // account (services/curriculumRevision.ts). Read before the curriculum is downloaded.
+  CURRICULUM_COPY: 'hsc-ai-evaluator-curriculum-copy',
   // Every shipped course id this browser has been offered, so the sync adds only
   // courses that are new, never one the user unticked in the picker or deleted.
   OFFERED_SHIPPED: 'hsc-ai-evaluator-offered-shipped',

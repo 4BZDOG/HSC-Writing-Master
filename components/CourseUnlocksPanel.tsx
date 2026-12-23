@@ -180,7 +180,9 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
   const [snapshot, setSnapshot] = useState<UnlockAdminSnapshot | null>(null);
   const [loading, setLoading] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [grantAccount, setGrantAccount] = useState('user');
+  // 'user' is a demo login. A live site has no such account by default, so the
+  // grant form starts empty there rather than offering a real account by mistake.
+  const [grantAccount, setGrantAccount] = useState(() => (demo ? 'user' : ''));
   const [grantCourse, setGrantCourse] = useState('');
   const [grantDays, setGrantDays] = useState<number | null>(null);
   const [priceDraft, setPriceDraft] = useState<string | null>(null);
@@ -365,7 +367,7 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
       onClick={onClose}
     >
       <div
-        className="bg-[rgb(var(--color-bg-surface))] rounded-surface shadow-lg w-full max-w-5xl border border-slate-300 dark:border-white/10 clip-stable animate-fade-in-up overflow-hidden flex flex-col max-h-[90vh]"
+        className="bg-[rgb(var(--color-bg-surface))] rounded-surface shadow-lg w-full max-w-6xl border border-slate-300 dark:border-white/10 clip-stable animate-fade-in-up overflow-hidden flex flex-col max-h-[90vh]"
         onClick={(e) => e.stopPropagation()}
         data-testid="course-unlocks-panel"
       >

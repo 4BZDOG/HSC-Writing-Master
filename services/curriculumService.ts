@@ -10,7 +10,13 @@
  * source of truth when configured and falls back to the cache on failure.
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { isSupabaseConfigured, fetchAllRows, fetchAllRowsById } from './supabaseConfig';
+import {
+  isSupabaseConfigured,
+  fetchAllRows,
+  fetchAllRowsById,
+  PAGE_SIZE,
+  type PageableQuery,
+} from './supabaseConfig';
 import { getSupabase } from './supabaseClient';
 import {
   Course,
@@ -399,6 +405,12 @@ export const fetchRemoteSampleAnswers = (promptId: string): Promise<SampleAnswer
   );
 
 /**
+ * Pages of each curriculum table read at once. The prompts table (about 8,500 rows)
+ * is nine pages: three round trips at four a time, where one page at a time took nine.
+ */
+const CURRICULUM_READ_CONCURRENCY = 4;
+
+/**
  * Loads the full visible curriculum from Supabase and assembles it into
  * `Course[]`. Fetches each table in parallel (paged past PostgREST's row cap)
  * and joins in memory rather than using deep PostgREST embeds, so ordering and
@@ -437,33 +449,44 @@ export const fetchRemoteCourses = async (deferSamples = false): Promise<Course[]
    * RPC.
    */
   const withYear = <T>(table: string, columns: string, label: string): Promise<T[]> =>
-    fetchAllRows<T>(() => client.from(table).select(`${columns}, year`), label).catch(() =>
-      fetchAllRows<T>(() => client.from(table).select(columns), label)
+    fetchAllRows<T>(
+      () => client.from(table).select(`${columns}, year`),
+      label,
+      PAGE_SIZE,
+      CURRICULUM_READ_CONCURRENCY
+    ).catch(() =>
+      fetchAllRows<T>(
+        () => client.from(table).select(columns),
+        label,
+        PAGE_SIZE,
+        CURRICULUM_READ_CONCURRENCY
+      )
     );
+
+  // Every curriculum table is read in pages, four at a time (see fetchAllRows).
+  const pageRead = <T>(build: () => PageableQuery, label: string): Promise<T[]> =>
+    fetchAllRows<T>(build, label, PAGE_SIZE, CURRICULUM_READ_CONCURRENCY);
 
   const label = 'Curriculum load failed';
   const [courses, outcomes, topics, subTopics, dotPoints, prompts, sampleAnswers, withheld] =
     await Promise.all([
-      fetchAllRows<CourseRow>(
-        () => visible('courses', 'id, legacy_id, name, subject, status'),
-        label
-      ),
+      pageRead<CourseRow>(() => visible('courses', 'id, legacy_id, name, subject, status'), label),
       withYear<OutcomeRow>('course_outcomes', 'course_id, code, description, position', label),
       withYear<TopicRow>(
         'topics',
         'id, course_id, legacy_id, name, position, band_descriptors',
         label
       ),
-      fetchAllRows<SubTopicRow>(
+      pageRead<SubTopicRow>(
         () => client.from('sub_topics').select('id, topic_id, legacy_id, name, position'),
         label
       ),
-      fetchAllRows<DotPointRow>(
+      pageRead<DotPointRow>(
         () =>
           client.from('dot_points').select('id, sub_topic_id, legacy_id, description, position'),
         label
       ),
-      fetchAllRows<PromptRow>(() => visible('prompts', '*'), label),
+      pageRead<PromptRow>(() => visible('prompts', '*'), label),
       deferSamples
         ? []
         : fetchAllRowsById<SampleAnswerRow>(() => visible('sample_answers', '*'), label),

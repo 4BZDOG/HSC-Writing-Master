@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-24 (Handwritten answers: check the reading against the page)
+
+- **Changed.** The review step shows the first photographed page large beside the transcription, with a thumbnail for each page to switch between, so a student can check the words against their page without losing their place. PDFs have no picture and get none (`components/HandwritingUploadModal.tsx`).
+- **Added.** "Go to next unclear word" selects each `[illegible]` in turn, wrapping to the first, and goes once none are left. On a phone the cost line takes its own row above Cancel and Transcribe, and the replace and add buttons stack full width with Back below them.
+
 ## [Unreleased] - 2026-12-23 (Focus and Exam Mode: hand-in and corner notices)
 
 - **Changed (Exam Mode).** Handing in ends the sitting. Submitting an Exam Mode response for marking returns the workspace to Coach, so the aids the placard put away come back, as the placard already promised ("until you submit your response for marking"). The exam clock stops at the time it had reached. It used to keep running through the marking, the comparison and the feedback.
@@ -7,6 +12,7 @@
 
 - **Changed (Exam Mode, follow-up).** With the reference material put away, the question and the writing card fill the window down to the conditions row, so the writing area is about 520px at 1920 x 1080 where it was about 300px. The conditions row is one line of explanation with its way back, and the timer strip sits level with it. The strip's second line says what the clock does ("Runs until hand-in or Coach") in place of a repeat of "Exam conditions". The clock in the writing card's footer steps aside where the strip is on the same screen (1280px wide and 800px tall or more).
 - **Changed (Focus Mode, Wide).** The question, its scenario and the writing lines span the card again, with normal padding, instead of sitting in a 40rem column in the middle. The 40rem column from the earlier round is removed. The question, the scenario and the writing text now share one left edge, where they were up to 12px apart at 1200 wide.
+- **Changed (Focus Mode, Stacked).** The column grows with the window: 1440px at 1920 wide, where it was 1024px with nearly half the screen empty. The cards, the draft check, Syllabus terms, Marking guide and Sample answers all take the new width. At about 1365px wide and below nothing changes.
 
 ## [Unreleased] - 2026-12-20 (Studies of Religion II: 2026 HSC paper)
 

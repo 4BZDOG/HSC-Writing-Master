@@ -37,7 +37,8 @@ export interface PageableQuery {
   ): PromiseLike<{ data: unknown[] | null; error: { message: string; code?: string } | null }>;
 }
 
-const PAGE_SIZE = 1000;
+/** PostgREST's default response cap (Supabase's "Max rows" setting). */
+export const PAGE_SIZE = 1000;
 
 /**
  * Fetch every row of a query, paging past PostgREST's response cap (Supabase's
@@ -45,23 +46,37 @@ const PAGE_SIZE = 1000;
  * beyond the cap is silently truncated. `buildQuery` must return a FRESH query
  * on each call (ranges are stateful on the builder); rows are ordered by `id`
  * so pages are stable — unordered paging can skip or repeat rows.
+ *
+ * `concurrency` reads that many pages at once. Pages are still joined in order,
+ * and the first short page ends the table, so the result is the same as reading
+ * one page after another. It only saves round trips: the curriculum's prompts
+ * table is about nine pages, which read one at a time cost nine round trips
+ * before the course list can be built.
  */
 export const fetchAllRows = async <T>(
   buildQuery: () => PageableQuery,
   label: string,
-  pageSize: number = PAGE_SIZE
+  pageSize: number = PAGE_SIZE,
+  concurrency: number = 1
 ): Promise<T[]> => {
-  const rows: T[] = [];
-  for (let from = 0; ; from += pageSize) {
+  const readPage = async (from: number): Promise<T[]> => {
     const { data, error } = await buildQuery()
       .order('id')
       .range(from, from + pageSize - 1);
     if (error) throw new Error(`${label}: ${error.message}`);
-    const page = (data ?? []) as T[];
-    rows.push(...page);
-    if (page.length < pageSize) break;
+    return (data ?? []) as T[];
+  };
+  const rows: T[] = [];
+  for (let from = 0; ; from += pageSize * concurrency) {
+    const pages = await Promise.all(
+      Array.from({ length: concurrency }, (_, i) => readPage(from + i * pageSize))
+    );
+    // A page after the short one is empty, so the batch's tail is dropped without a read.
+    for (const page of pages) {
+      rows.push(...page);
+      if (page.length < pageSize) return rows;
+    }
   }
-  return rows;
 };
 
 /** Pages through UUID-keyed rows without making Postgres rescan the earlier pages. */

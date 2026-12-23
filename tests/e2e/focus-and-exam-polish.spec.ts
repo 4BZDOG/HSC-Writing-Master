@@ -147,4 +147,37 @@ test.describe('Exam Mode uses the window, and Focus Wide fills it', () => {
     expect(Math.abs((m.question ?? 0) - m.writing)).toBeLessThanOrEqual(2);
     expect(Math.abs((m.scenario ?? 0) - m.writing)).toBeLessThanOrEqual(2);
   });
+
+  test('Focus Stacked grows with the window, and the reference panels grow with it', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1920, height: 1080 });
+    await signIn(page, 'teacher');
+    await clearOnboarding(page);
+    await openFirstQuestion(page);
+
+    await page.getByRole('button', { name: 'Focus mode' }).first().click();
+    await page.getByRole('radio', { name: 'Stacked' }).click();
+
+    const cardWidth = () =>
+      page
+        .locator('textarea')
+        .first()
+        .evaluate(
+          (ta) => ta.closest('[class*="rounded-surface"]')?.getBoundingClientRect().width ?? 0
+        );
+    await expect.poll(cardWidth).toBeGreaterThanOrEqual(1400);
+
+    // The panels under the card are as wide as it is, give or take their borders.
+    const width = await cardWidth();
+    for (const name of [/syllabus terms/i, /marking guide/i, /sample answers/i]) {
+      const toggle = page.locator('button[aria-expanded]').filter({ hasText: name }).last();
+      const box = await toggle.boundingBox();
+      expect(box?.width ?? 0, `${name} spans the column`).toBeGreaterThanOrEqual(width * 0.9);
+    }
+
+    // A laptop keeps the column it had.
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await expect.poll(cardWidth).toBeLessThanOrEqual(1024);
+  });
 });

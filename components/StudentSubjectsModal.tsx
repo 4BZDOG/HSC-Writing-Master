@@ -19,7 +19,6 @@ import {
   CREATOR_SECONDARY_BUTTON,
   CREATOR_SELECT,
   CREATOR_SHELL,
-  CREATOR_TITLE,
   creatorChoice,
 } from '../utils/creatorChrome';
 
@@ -186,7 +185,12 @@ const StudentSubjectsModal = ({
             <BookOpen className="w-5 h-5" aria-hidden="true" />
           </div>
           <div className="min-w-0 flex-1">
-            <h2 id="student-subjects-title" className={CREATOR_TITLE}>
+            {/* Sentence case, like the agreement and the quick start that follow it: a
+                new student meets all three in a row, so they share one title voice. */}
+            <h2
+              id="student-subjects-title"
+              className="text-xl sm:text-2xl font-black tracking-tighter leading-tight text-[rgb(var(--color-text-primary))]"
+            >
               {selection ? 'My subjects' : 'Choose your HSC subjects'}
             </h2>
             <p className="mt-2 text-sm text-[rgb(var(--color-text-secondary))]">
