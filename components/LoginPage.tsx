@@ -826,7 +826,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                           worked, so the words it is working on show beside it. */}
                       {pending === 'submit' ? (
                         <>
-                          <BandSpinner size="md" />
+                          <BandSpinner size="sm" tone="current" />
                           {mode === 'signup'
                             ? 'Creating account…'
                             : mode === 'reset'

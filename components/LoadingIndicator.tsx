@@ -503,7 +503,13 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
                 reader hears with its "Step N of M" prefix. The rotating note is
                 outside the region so it is never announced on its own schedule, and
                 so is the clock, which would otherwise be read out on every tick. */}
-            <div role="status" aria-live="polite" aria-atomic="true" className="min-w-0 text-left">
+            {/* A failure is announced at once, as an alert; a wait is polite. */}
+            <div
+              role={isError ? 'alert' : 'status'}
+              aria-live={isError ? undefined : 'polite'}
+              aria-atomic="true"
+              className="min-w-0 text-left"
+            >
               <h3
                 className={`ai-wait-title text-xl font-semibold tracking-tight ${
                   isError ? 'text-red-700 dark:text-red-300' : 'text-slate-900 dark:text-slate-100'

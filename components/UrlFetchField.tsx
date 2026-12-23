@@ -115,7 +115,7 @@ const UrlFetchField: React.FC<UrlFetchFieldProps> = ({
           disabled={disabled || !value.trim()}
           className="min-h-11 sm:min-h-0 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 shadow-sm text-white text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 flex-shrink-0"
         >
-          {isFetching ? <BandSpinner size="sm" /> : <Globe className="w-4 h-4" />}
+          {isFetching ? <BandSpinner size="sm" tone="current" /> : <Globe className="w-4 h-4" />}
           {isFetching ? 'Reading…' : 'Fetch'}
         </button>
       </div>

@@ -2,10 +2,9 @@ import React from 'react';
 import { Wifi, AlertTriangle } from 'lucide-react';
 import { useApiStatus } from '../hooks/useApiStatus';
 import { isProxyConfigured } from '../services/aiCore';
-import { ERROR_THRESHOLD } from '../services/geminiService';
 
 const ApiHealthIndicator: React.FC = () => {
-  const { state, errorCount } = useApiStatus();
+  const { state } = useApiStatus();
 
   const config = {
     HEALTHY: {
@@ -14,8 +13,7 @@ const ApiHealthIndicator: React.FC = () => {
       bgColor: 'bg-emerald-500/5',
       borderColor: 'border-emerald-500/20',
       shadow: 'shadow-[0_0_15px_rgba(16,185,129,0.05)]',
-      title: 'API Connection: Healthy',
-      content: null,
+      title: 'The AI service is working.',
       // Not on a phone. A green "all is well" dot is nothing to act on, and
       // at 390px it sat permanently over the answer being written — the left
       // edge of every card is text there. The degraded state below, which is
@@ -30,8 +28,9 @@ const ApiHealthIndicator: React.FC = () => {
       bgColor: 'bg-amber-500/5',
       borderColor: 'border-amber-500/20',
       shadow: 'shadow-[0_0_15px_rgba(245,158,11,0.05)]',
-      title: `API Connection: Unstable. ${errorCount}/${ERROR_THRESHOLD} recent errors.`,
-      content: <span className="text-[9px] font-bold text-amber-950">{errorCount}</span>,
+      // Plain words for a student. The breaker's counts stay in the console:
+      // "2 of 15 errors" told a reader nothing they could act on.
+      title: 'The AI service is slow to reply. Marking may take longer.',
       animation: 'animate-pulse',
     },
     // The BLOCKED state is deliberately absent: the guard sets `state: 'BLOCKED'`
@@ -60,19 +59,8 @@ const ApiHealthIndicator: React.FC = () => {
     >
       {/* On a phone the dot tucks half off the left edge, into the page's gutter, with
           the glyph in its visible half: whole, it sat over the icon of whichever card
-          was beneath it. The count badge, on its right, stays in view. */}
+          was beneath it. */}
       <config.Icon className={`w-4 h-4 max-sm:translate-x-2 ${config.color}`} />
-
-      {config.content && (
-        <div
-          className="
-            absolute -top-1 -right-1 flex items-center justify-center w-3.5 h-3.5 rounded-full shadow-sm border border-white/10
-            bg-amber-500
-        "
-        >
-          {config.content}
-        </div>
-      )}
     </div>
   );
 };
