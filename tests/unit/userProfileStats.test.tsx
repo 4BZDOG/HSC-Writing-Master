@@ -188,7 +188,7 @@ describe('the achievements tab', () => {
   it('shows progress as a bar and names the unlocked ones, not as rings', async () => {
     history.attempts = sampleAttempts;
     const { container } = renderProfile();
-    fireEvent.click(screen.getByRole('button', { name: /^Achievements/ }));
+    fireEvent.click(screen.getByRole('tab', { name: /^Achievements/ }));
 
     // 39 answers, 2,000 words and a 5-day streak unlock four of the eight; the
     // Centurion is 39 of 100 and reads as a bar, not a ring.

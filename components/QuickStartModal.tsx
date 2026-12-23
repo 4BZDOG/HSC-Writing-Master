@@ -334,17 +334,19 @@ const QuickStartModal: React.FC<QuickStartModalProps> = ({
           </div>
         </div>
 
-        <div className="px-6 sm:px-8 py-4 border-t border-white/5 light:border-slate-200 shrink-0 flex items-center justify-between gap-4">
+        {/* On a phone the note takes its own line above the buttons. Beside them it
+            wrapped to three lines, and "More below" broke across two. */}
+        <div className="px-6 sm:px-8 py-4 border-t border-white/5 light:border-slate-200 shrink-0 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
           <span className="t-label text-[rgb(var(--color-text-muted))]">
             Re-open any time from your profile
           </span>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center justify-end gap-3">
             {/* The cue that more steps follow. It sits in the footer, beside the
                 button, so it never covers the text of the step above it. */}
             {!atEnd && (
               <span
                 aria-hidden="true"
-                className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold text-[rgb(var(--color-text-secondary))] bg-[rgb(var(--color-bg-surface-elevated))] border border-white/10 light:border-slate-400 shadow-sm"
+                className="inline-flex shrink-0 whitespace-nowrap items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold text-[rgb(var(--color-text-secondary))] bg-[rgb(var(--color-bg-surface-elevated))] border border-white/10 light:border-slate-400 shadow-sm"
               >
                 <ChevronDown className="w-3.5 h-3.5" /> More below
               </span>
