@@ -233,6 +233,12 @@ body.focus-mode .focus-ambient {
   opacity: 1;
 }
 
+/* The healthy connection dot (ApiHealthIndicator) is bottom-left, where Focus Mode's
+   writing card runs into the corner. It says nothing to act on, so it steps aside. */
+body.focus-mode .focus-hides-healthy-dot {
+  display: none;
+}
+
 [data-theme='light'] .focus-ambient {
   background:
     radial-gradient(ellipse 90% 55% at 50% -10%, rgba(99, 102, 241, 0.12), transparent 60%),

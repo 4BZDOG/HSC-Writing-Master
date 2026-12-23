@@ -385,6 +385,14 @@ Exam Mode also puts the aids away. The command verb reference bar is not rendere
 set plain: no verb or syllabus-term highlights, no colour and no click target on a
 term. The writing surface already turns its highlights off in Exam Mode.
 
+Handing in ends the sitting. Evaluate in Exam Mode switches the workspace back to Coach as
+the response goes for marking, so the aids come back and the exam clock stops at the time
+it had reached (Coach waits for writing). The placard says exactly that.
+
+Focus Mode also leaves out the corner notices that its writing card would sit over: the
+healthy connection dot (`focus-hides-healthy-dot` in `index.css`; a degraded connection
+still shows) and the admin API usage counter.
+
 ### Radius
 
 Radius is chosen by ROLE, from `theme.extend.borderRadius` in

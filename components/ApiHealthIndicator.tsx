@@ -20,7 +20,9 @@ const ApiHealthIndicator: React.FC = () => {
       // at 390px it sat permanently over the answer being written — the left
       // edge of every card is text there. The degraded state below, which is
       // worth seeing, still shows at every width.
-      animation: 'hover:scale-105 max-sm:hidden',
+      // Also left out in Focus Mode (index.css): there the card fills the corner it
+      // sits in, and over the prompt's footer it read as a fault. Degraded still shows.
+      animation: 'hover:scale-105 max-sm:hidden focus-hides-healthy-dot',
     },
     DEGRADED: {
       Icon: AlertTriangle,

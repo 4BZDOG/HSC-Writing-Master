@@ -1010,6 +1010,11 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       requestUpgrade('fullFeedback', 'dailyLimit');
       return;
     }
+    // Handing in ends the sitting. Exam Mode puts the aids away and runs the clock
+    // until the response is submitted for marking, and the placard promises the aids
+    // come back then. So the workspace goes back to Coach as it goes for marking:
+    // the clock keeps the time it had reached, because Coach waits for writing.
+    if (writingMode === 'exam') setWritingMode('coach');
     evaluate(userAnswer, currentPrompt);
   }, [
     currentPrompt,
@@ -1022,6 +1027,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     aiRequiresSignIn,
     sampleAnswersFailed,
     retrySampleAnswers,
+    writingMode,
   ]);
 
   // The course turned out to be included after all (the server's 409 course_included):
@@ -1889,7 +1895,9 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
         />
         <GlobalLoadingOverlay message={globalLoadingMessage} error={quotaError} />
         <BackgroundTaskIndicator task={activeBackgroundTask} />
-        {isSystemAdmin(user.role) && (
+        {/* Not in Focus Mode: its counter sat over the Evaluate button in the corner
+            the writing card fills there. Focus Mode already drops the other notices. */}
+        {isSystemAdmin(user.role) && !isFocusMode && (
           <Suspense fallback={null}>
             <ApiMonitorDisplay />
           </Suspense>
