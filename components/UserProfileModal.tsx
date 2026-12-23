@@ -324,7 +324,7 @@ const PlanCard: React.FC<{ user: User; onDismiss: () => void }> = ({ user, onDis
           <button
             onClick={handleManageBilling}
             disabled={portalLoading}
-            className="mt-4 t-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl bg-surface-elevated dark:bg-white/5 text-secondary border border-slate-400 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/10 transition-colors flex items-center gap-2 disabled:cursor-wait disabled:text-muted"
+            className="mt-4 t-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl bg-surface-elevated dark:bg-white/5 text-secondary border border-slate-500 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/10 transition-colors flex items-center gap-2 disabled:cursor-wait disabled:text-muted"
           >
             <ExternalLink className="w-3 h-3" aria-hidden="true" />
             {portalLoading ? 'Opening…' : 'Manage subscription'}
@@ -1419,7 +1419,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                       <button
                         onClick={handleExportData}
                         disabled={isExportingData}
-                        className={`t-label px-4 py-2.5 rounded-xl bg-surface-elevated dark:bg-white/5 text-secondary border border-slate-400 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/10 transition-colors flex items-center gap-2 disabled:cursor-wait disabled:text-muted ${touchable}`}
+                        className={`t-label px-4 py-2.5 rounded-xl bg-surface-elevated dark:bg-white/5 text-secondary border border-slate-500 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/10 transition-colors flex items-center gap-2 disabled:cursor-wait disabled:text-muted ${touchable}`}
                       >
                         <Download className="w-3.5 h-3.5" aria-hidden="true" />
                         {isExportingData ? 'Preparing…' : 'Download my data'}
@@ -1496,7 +1496,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                                 setIsConfirmingDelete(false);
                                 setDeleteConfirmText('');
                               }}
-                              className={`t-label px-4 py-2.5 rounded-xl bg-surface-elevated dark:bg-white/5 text-secondary border border-slate-400 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/10 transition-colors ${touchable}`}
+                              className={`t-label px-4 py-2.5 rounded-xl bg-surface-elevated dark:bg-white/5 text-secondary border border-slate-500 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/10 transition-colors ${touchable}`}
                             >
                               Cancel
                             </button>
@@ -1552,7 +1552,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
           </button>
           <button
             onClick={onClose}
-            className={`t-label px-6 sm:px-8 py-2.5 rounded-xl text-primary bg-surface dark:bg-white/10 border border-slate-400 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/20 active:scale-[0.98] transition-[background-color,transform] ${touchable}`}
+            className={`t-label px-6 sm:px-8 py-2.5 rounded-xl text-primary bg-surface dark:bg-white/10 border border-slate-500 dark:border-white/10 shadow-sm can-hover:hover:bg-surface-inset dark:can-hover:hover:bg-white/20 active:scale-[0.98] transition-[background-color,transform] ${touchable}`}
           >
             Close
           </button>
