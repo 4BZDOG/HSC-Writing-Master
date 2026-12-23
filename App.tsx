@@ -1041,41 +1041,6 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   // `evaluationResult`: that object is replaced when the user rates the
   // feedback, and the effect charged them a second evaluation for it.
 
-  useEffect(() => {
-    const isLight = user.preferences.theme === 'light';
-    const html = document.documentElement;
-
-    if (isLight) {
-      html.setAttribute('data-theme', 'light');
-      html.classList.remove('dark');
-    } else {
-      html.removeAttribute('data-theme');
-      html.classList.add('dark');
-    }
-    // Remembered for the signed-out screens, which have no user to ask. A
-    // light-theme user used to be greeted by a dark sign-in page on every
-    // fresh load. Plain `localStorage` in a try: a blocked store only costs
-    // the preload, never the theme itself.
-    try {
-      localStorage.setItem(STORAGE_KEYS.THEME, isLight ? 'light' : 'dark');
-    } catch {
-      /* storage unavailable — the sign-in page falls back to dark */
-    }
-  }, [user.preferences.theme]);
-
-  // High Contrast, from the profile's Settings. The switch was there, saved and
-  // read by nothing, so a student who turned it on saw no change at all. Most
-  // of the app colours its text with fixed Tailwind shades rather than the
-  // theme tokens, so re-pointing tokens would reach a fraction of it; the
-  // filter on the root element reaches everything, including portalled
-  // dialogs, and on the ROOT it creates no containing block, so fixed and
-  // sticky chrome stays where it is. See index.css, `data-contrast`.
-  useEffect(() => {
-    const html = document.documentElement;
-    if (user.preferences.highContrast) html.setAttribute('data-contrast', 'high');
-    else html.removeAttribute('data-contrast');
-  }, [user.preferences.highContrast]);
-
   // Default Focus Mode, from the same Settings: every question opens in Focus
   // Mode. Keyed on the question, not the preference — turning the setting on
   // should not throw the student out of the view they are in, and leaving
@@ -2005,6 +1970,49 @@ const App: React.FC = () => {
   // The quick-start guide opened from the parent dashboard. The workspace has its own
   // modal manager; the dashboard is outside it, so it keeps this one flag.
   const [isGuardianQuickStartOpen, setIsGuardianQuickStartOpen] = useState(false);
+
+  // The theme and High Contrast are applied here, on the root, rather than in the workspace.
+  // The agreement gate and the parent's dashboard render without the workspace, so a
+  // light-theme student's first sign-in showed the agreement in the dark theme until the
+  // workspace mounted. Signed out, these keep whatever the device last showed.
+  const profileTheme = user?.preferences.theme;
+  useEffect(() => {
+    if (profileTheme === undefined) return;
+    const isLight = profileTheme === 'light';
+    const html = document.documentElement;
+
+    if (isLight) {
+      html.setAttribute('data-theme', 'light');
+      html.classList.remove('dark');
+    } else {
+      html.removeAttribute('data-theme');
+      html.classList.add('dark');
+    }
+    // Remembered for the signed-out screens, which have no user to ask. A
+    // light-theme user used to be greeted by a dark sign-in page on every
+    // fresh load. Plain `localStorage` in a try: a blocked store only costs
+    // the preload, never the theme itself.
+    try {
+      localStorage.setItem(STORAGE_KEYS.THEME, isLight ? 'light' : 'dark');
+    } catch {
+      /* storage unavailable — the sign-in page falls back to dark */
+    }
+  }, [profileTheme]);
+
+  // High Contrast, from the profile's Settings. The switch was there, saved and
+  // read by nothing, so a student who turned it on saw no change at all. Most
+  // of the app colours its text with fixed Tailwind shades rather than the
+  // theme tokens, so re-pointing tokens would reach a fraction of it; the
+  // filter on the root element reaches everything, including portalled
+  // dialogs, and on the ROOT it creates no containing block, so fixed and
+  // sticky chrome stays where it is. See index.css, `data-contrast`.
+  const profileHighContrast = user?.preferences.highContrast;
+  useEffect(() => {
+    if (profileHighContrast === undefined) return;
+    const html = document.documentElement;
+    if (profileHighContrast) html.setAttribute('data-contrast', 'high');
+    else html.removeAttribute('data-contrast');
+  }, [profileHighContrast]);
 
   const handleAcceptAgreement = useCallback(async () => {
     if (!user) return;
