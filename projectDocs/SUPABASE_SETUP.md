@@ -323,9 +323,24 @@ http://localhost:3000/?mode=reset
 > The marker exists because a recovery link and an SSO sign-in come back looking
 > identical — both a bare `?code=`. It is what lets the app tell them apart.
 
-**Email templates.** The shipped defaults work. If you customise the "Confirm
-signup" or "Reset password" templates, keep `{{ .ConfirmationURL }}` — that is
-what carries the code, and a template without it sends a link that cannot work.
+**Email templates.** The repository holds the two emails a student or teacher gets,
+styled to match the app: `supabase/email-templates/confirm-signup.html` and
+`supabase/email-templates/reset-password.html`. To use them, in the dashboard go to
+**Authentication → Emails → Templates**:
+
+1. Select **Confirm signup**. Set the subject to `Confirm your Band 6 email`, paste the
+   whole of `confirm-signup.html` into the message body, and save.
+2. Select **Reset password**. Set the subject to `Reset your Band 6 password`, paste the
+   whole of `reset-password.html`, and save.
+
+Keep `{{ .ConfirmationURL }}` in both. It carries the link, and a template without it
+sends a button that goes nowhere. `{{ .Email }}` is filled in by Supabase with the address
+the email was sent to. Changing a template does not change how sign-up or reset works. The
+built-in sender still sends only a few emails an hour, so set up custom SMTP first.
+
+The templates are checked by `tests/unit/supabaseEmailTemplates.test.ts`, which pins the
+placeholders and the subject lines. They have been rendered locally, not sent through a live
+project, because no sender is set up there yet.
 
 ### Disable email confirmation for testing
 
