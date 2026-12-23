@@ -23,6 +23,7 @@ import { useFocusTrap } from '../../hooks/useFocusTrap';
 import { useScrollLock } from '../../hooks/useScrollLock';
 import AiEngineSelector from './AiEngineSelector';
 import { TOOL_CLOSE, TOOL_HEAD, toolIconTile } from '../../utils/adminChrome';
+import { CREATOR_PRIMARY_BUTTON } from '../../utils/creatorChrome';
 
 interface RuntimeKeyModalProps {
   isOpen: boolean;
@@ -327,10 +328,7 @@ const RuntimeKeyModal: React.FC<RuntimeKeyModalProps> = ({ isOpen, onClose, show
             <Trash2 className="w-3.5 h-3.5" />
             Clear
           </button>
-          <button
-            onClick={handleSave}
-            className="t-label flex items-center gap-2 px-5 py-2 min-h-11 sm:min-h-0 rounded-lg bg-[rgb(var(--color-accent))]/15 light:bg-[rgb(var(--color-accent))]/20 text-[rgb(var(--color-accent))] light:text-[rgb(var(--color-accent-dark))] border border-[rgb(var(--color-accent))]/30 hover:bg-[rgb(var(--color-accent))]/25 transition-all"
-          >
+          <button onClick={handleSave} className={CREATOR_PRIMARY_BUTTON}>
             <Check className="w-3.5 h-3.5" />
             Save Keys
           </button>
