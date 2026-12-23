@@ -54,6 +54,7 @@ import {
   TOOL_RAIL,
   toolIconTile,
 } from '../../utils/adminChrome';
+import { CREATOR_PRIMARY_BUTTON } from '../../utils/creatorChrome';
 
 interface BackupSummary {
   key: string;
@@ -851,7 +852,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
               <button
                 onClick={handleForceSync}
                 disabled={isSyncing}
-                className={`px-4 py-2 min-h-11 sm:min-h-0 rounded-lg text-sm font-bold text-white bg-blue-600 hover:bg-blue-500 transition flex items-center gap-2 ${isSyncing ? 'opacity-50 cursor-not-allowed' : ''}`}
+                className={`${CREATOR_PRIMARY_BUTTON} ${isSyncing ? 'opacity-50 cursor-not-allowed' : ''}`}
               >
                 <RefreshCw
                   className={`w-4 h-4 ${isSyncing ? 'animate-spin' : ''}`}

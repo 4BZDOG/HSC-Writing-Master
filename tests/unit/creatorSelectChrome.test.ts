@@ -27,8 +27,23 @@ describe('creator dialog drop-downs', () => {
       for (const at of selects) {
         // The select's own attributes run up to its first child (an <option>).
         const tag = source.slice(at, source.indexOf('<', at + 7));
-        expect(tag).toMatch(/className=\{CREATOR_SELECT\}/);
+        // A full-size drop-down takes CREATOR_SELECT, or CREATOR_SELECT_COMPACT
+        // where it sits inside a list row (checked below).
+        expect(tag).toMatch(/className=\{CREATOR_SELECT(_COMPACT)?\}/);
       }
     });
   }
+
+  // The sub-topic merge drop-down sits inside a row of the topic preview. At full
+  // size it was 46px tall and read as a form field, so it takes the compact style.
+  it('TopicImportModal gives sub-topic merge drop-downs the compact style', () => {
+    const source = readFileSync(join(COMPONENTS, 'TopicImportModal.tsx'), 'utf8');
+    const rowSelects = [...source.matchAll(/<select\b/g)]
+      .map((m) => m.index ?? 0)
+      // The tag runs up to its first child, as in the test above; an arrow's `>` would stop it early.
+      .map((at) => source.slice(at, source.indexOf('<', at + 7)))
+      .filter((tag) => tag.includes('Merge sub-topic'));
+    expect(rowSelects.length).toBe(1);
+    expect(rowSelects[0]).toMatch(/className=\{CREATOR_SELECT_COMPACT\}/);
+  });
 });

@@ -39,6 +39,7 @@ import {
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
   CREATOR_SELECT,
+  CREATOR_SELECT_COMPACT,
 } from '../utils/creatorChrome';
 
 interface TopicImportModalProps {
@@ -648,7 +649,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                                 aria-label={`Merge sub-topic "${st.name}" into`}
                                 value={subTopicTargets[stIdx] ?? ''}
                                 onChange={(e) => setSubTopicTarget(stIdx, e.target.value)}
-                                className={CREATOR_SELECT}
+                                className={CREATOR_SELECT_COMPACT}
                               >
                                 <option value="">New sub-topic (auto)</option>
                                 {resolvedTargetTopic.subTopics.map((s) => (
