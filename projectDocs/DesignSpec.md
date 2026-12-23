@@ -852,9 +852,11 @@ the same voice as the marking report's panel headings ("Band N goal").
 
 The marking feedback's own section headings ("Improved response", "Marker's
 commentary", via `SectionHeading` and `FEEDBACK_SECTION_HEADING` in
-`components/feedback/feedbackChrome.ts`) wear the display voice at 14–15px: they
-divide the report into named parts under its all-caps hero title, so the feedback
-reads with the same two-level hierarchy as the workspace cards.
+`components/feedback/feedbackChrome.ts`) wear the panel voice, the same as the
+workspace's panel names and the report's card titles ("Band 1 goal"): sentence
+case, bold, 16px. The capitals belong to the window's title and the workspace's two
+card titles only, so the report has one voice for its parts. Before this review they
+were italic capitals, which made the report read as a second title per section.
 
 One level of heading wears the voice; the caption inside it never does. That is
 the whole rule, and it decides the cases that used to need a judgement call each
