@@ -217,9 +217,14 @@ test.describe('past HSC navigator filter', () => {
     const onBorder = await panel.evaluate((el) => getComputedStyle(el).borderTopWidth);
     expect(onBorder).toBe('1px');
     const onBox = await panel.boundingBox();
-    expect(onBox).toBeTruthy();
+    const yearsBox = await yearGroup(page).boundingBox();
+    expect(onBox && yearsBox).toBeTruthy();
     expect(Math.abs(onBox!.x - courseBox!.x)).toBeLessThan(1);
-    expect(onBox!.width).toBeGreaterThan(chipBox!.width * 3);
+    // The year chips sit inside the frame. On a phone they wrap, so the frame
+    // is narrower than the column, but still holds more than the switch alone.
+    expect(onBox!.width).toBeGreaterThan(chipBox!.width + 60);
+    expect(yearsBox!.x).toBeGreaterThanOrEqual(onBox!.x);
+    expect(yearsBox!.x + yearsBox!.width).toBeLessThanOrEqual(onBox!.x + onBox!.width + 1);
   });
 
   test('says all years are shown when no saved year is in this course', async ({ page }) => {
