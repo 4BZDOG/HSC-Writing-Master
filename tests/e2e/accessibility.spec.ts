@@ -270,8 +270,11 @@ test.describe('brand-coloured text meets its contrast floor', () => {
       const { readings } = await measureContrast(page);
       const brand = readings.filter((r) => !r.neutralBackground);
       // A run that measured no brand chrome at all would pass having proved
-      // nothing — most likely because the workspace never opened.
-      expect(brand.length, `${theme}: no brand-coloured text was measured`).toBeGreaterThan(5);
+      // nothing — most likely because the workspace never opened. The floor is
+      // 4, not 5: while Plus is not on sale its "Coming soon" tags are grey, not
+      // amber, so they no longer count as brand text. The light theme now
+      // measures 5 with the verb ribbon open (dark measures 9).
+      expect(brand.length, `${theme}: no brand-coloured text was measured`).toBeGreaterThan(4);
 
       const failures = brand.filter((r) => r.ratio < r.floor);
       expect(
