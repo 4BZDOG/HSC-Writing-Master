@@ -102,7 +102,7 @@ const ShareRow: React.FC<{ row: PerformanceRow }> = ({ row }) => {
       </div>
       <div className="mt-1.5 h-2.5 rounded-full overflow-hidden bg-slate-200 dark:bg-white/10">
         <div
-          className={`h-full rounded-full ${weak ? 'bg-amber-600 dark:bg-amber-400' : 'bg-emerald-700 dark:bg-emerald-400'}`}
+          className={`grow-x h-full rounded-full ${weak ? 'bg-amber-600 dark:bg-amber-400' : 'bg-emerald-700 dark:bg-emerald-400'}`}
           style={{ width: `${Math.max(2, Math.round(row.share * 100))}%` }}
         />
       </div>
@@ -188,15 +188,26 @@ const TrendLine: React.FC<{ points: TrendPoint[] }> = ({ points }) => {
           className="stroke-slate-300 dark:stroke-white/15"
           strokeDasharray="4 4"
         />
+        {/* The line draws itself in from the left, and each point lights as the
+            line reaches it. Under reduced motion the line is drawn at once. */}
         <path
           d={path}
           fill="none"
           stroke="currentColor"
           strokeWidth={2.5}
-          vectorEffect="non-scaling-stroke"
+          pathLength={1}
+          className="dashboard-trend-path"
         />
         {points.map((p, i) => (
-          <circle key={p.day} cx={x(i)} cy={y(p.share)} r={3} fill="currentColor" />
+          <circle
+            key={p.day}
+            cx={x(i)}
+            cy={y(p.share)}
+            r={3}
+            fill="currentColor"
+            className="dashboard-trend-dot"
+            style={{ '--i': i } as React.CSSProperties}
+          />
         ))}
       </svg>
       <figcaption className="mt-2 text-xs leading-relaxed text-secondary">

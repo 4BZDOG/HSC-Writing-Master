@@ -79,6 +79,40 @@ export const averageMarkPercent = (stats: UserStats): number | null =>
     ? Math.round(stats.markShareMean! * 100)
     : null;
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** The local calendar day a timestamp falls on, as a count of days since the epoch. */
+const localDayNumber = (at: number): number => {
+  const d = new Date(at);
+  return Math.round(new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() / DAY_MS);
+};
+
+/**
+ * The day streak once a marked answer lands at `at`.
+ *
+ * A streak is counted in calendar days, in the student's own time zone. Marking
+ * on a day after the last active one extends it; marking on the same day leaves
+ * it; a gap of a day or more starts it again at one.
+ *
+ * It used to be kept only by the sign-in refresh in mock mode. A Supabase account
+ * never went through that path, so its "Day streak" stayed at zero and the
+ * Persistent and Marathon achievements could never be earned by a real student.
+ */
+export const streakAfterActivity = (
+  stats: Pick<UserStats, 'streakDays' | 'lastActive'>,
+  at: number
+): { streakDays: number; lastActive: number } => {
+  const current = Math.max(0, Math.trunc(stats.streakDays) || 0);
+  const hasBeenActive = Number.isFinite(stats.lastActive) && stats.lastActive > 0;
+  if (!hasBeenActive) return { streakDays: 1, lastActive: at };
+  const gap = localDayNumber(at) - localDayNumber(stats.lastActive);
+  if (gap === 0) return { streakDays: Math.max(1, current), lastActive: at };
+  if (gap === 1) return { streakDays: Math.max(1, current) + 1, lastActive: at };
+  // A gap of more than a day breaks the streak. A negative gap (the clock moved
+  // back) keeps what there is rather than punishing the student for it.
+  return { streakDays: gap > 1 ? 1 : Math.max(1, current), lastActive: at };
+};
+
 /**
  * Fold one marked answer into a student's running stats.
  *
@@ -90,7 +124,7 @@ export const averageMarkPercent = (stats: UserStats): number | null =>
  */
 export const applyEvaluation = (
   stats: UserStats,
-  result: { band: number; wordCount: number; mark?: number; totalMarks?: number }
+  result: { band: number; wordCount: number; mark?: number; totalMarks?: number; at?: number }
 ): UserStats => {
   const band = Number.isFinite(result.band) ? Math.max(0, result.band) : 0;
   const words = Number.isFinite(result.wordCount) ? Math.max(0, Math.trunc(result.wordCount)) : 0;
@@ -107,9 +141,13 @@ export const applyEvaluation = (
   const shareMean = Number.isFinite(stats.markShareMean) ? stats.markShareMean! : 0;
   const share = hasShare ? Math.min(1, Math.max(0, result.mark! / result.totalMarks!)) : 0;
 
+  const { streakDays, lastActive } = streakAfterActivity(stats, result.at ?? Date.now());
+
   return {
     ...stats,
     questionsAnswered: answered,
+    streakDays,
+    lastActive,
     totalWordsWritten: Math.max(0, stats.totalWordsWritten) + words,
     // Rounded to two places for storage; the UI shows one.
     averageBand: Number(((previousMean * (answered - 1) + band) / answered).toFixed(2)),

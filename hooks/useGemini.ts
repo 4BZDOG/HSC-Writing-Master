@@ -31,6 +31,7 @@ import { useResultSave } from './useResultSave';
 import { saveResponseFeedback } from '../services/responseService';
 import { authService } from '../services/authService';
 import { applyEvaluation } from '../utils/progression';
+import { announceMilestones, milestonesEarned } from '../utils/achievements';
 import { findAndUpdateItem, findSelectionContext } from '../utils/stateUtils';
 import { getFocusAreas } from '../utils/dataManagerUtils';
 import { getCommandTermInfo, getPromptTermInfo } from '../data/commandTerms';
@@ -591,16 +592,17 @@ export const useGemini = ({
         // daily allowance and fires before the provider answers, so a failed
         // marking would still have awarded the XP for one.
         if (user && onUpdateUser) {
-          const updated: User = {
-            ...user,
-            stats: applyEvaluation(user.stats, {
-              band: result.overallBand,
-              wordCount: attempt.wordCount,
-              mark: result.overallMark,
-              totalMarks: prompt.totalMarks,
-            }),
-          };
+          const stats = applyEvaluation(user.stats, {
+            band: result.overallBand,
+            wordCount: attempt.wordCount,
+            mark: result.overallMark,
+            totalMarks: prompt.totalMarks,
+          });
+          const updated: User = { ...user, stats };
           onUpdateUser(updated);
+          // A level or an achievement this answer has just earned is celebrated
+          // where the student is looking, rather than found later on the profile.
+          announceMilestones(milestonesEarned(user.stats, stats));
           // Persist through the same path the profile's own Save uses; it is
           // best-effort and swallows its own failures in mock mode.
           void authService.updateUser(updated);

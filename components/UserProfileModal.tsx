@@ -14,10 +14,8 @@ import {
   Moon,
   Zap,
   MousePointer2,
-  Lock,
   Crown,
   ExternalLink,
-  Star,
   Compass,
   GraduationCap,
   School,
@@ -32,6 +30,7 @@ import { downloadMyData, deleteMyAccount } from '../services/dataRightsService';
 import { getBandConfig } from '../utils/renderUtils';
 import { canUseAiGeneration, roleLabel } from '../utils/permissions';
 import { averageMarkPercent, levelProgress } from '../utils/progression';
+import { buildAchievements, nextAchievementOf } from '../utils/achievements';
 import { withStatDefaults } from '../utils/profileHistory';
 import { reportAudienceFor } from '../utils/progressReportOptions';
 import { useEscapeKey } from '../hooks/useEscapeKey';
@@ -71,6 +70,7 @@ import {
 import { HERO_HEAD_WASH } from '../utils/ladderChrome';
 import StudentGuardianSection, { showGuardianSection } from './guardian/StudentGuardianSection';
 import StudentDashboard, { useJournalAttempts } from './StudentDashboard';
+import AchievementsPanel from './AchievementsPanel';
 import { PlusLockChip } from './UpgradeModal';
 import { LOCAL_OWNER } from '../services/attemptJournal';
 
@@ -473,82 +473,8 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
   const levelTier = Math.min(6, Math.ceil(stats.level / 5));
   const bandConfig = getBandConfig(levelTier);
 
-  const achievements = useMemo(() => {
-    return [
-      {
-        id: 'first-steps',
-        title: 'First Steps',
-        description: 'Complete your first evaluation.',
-        icon: '🚀',
-        unlocked: stats.questionsAnswered >= 1,
-        progress: Math.min(1, stats.questionsAnswered),
-        total: 1,
-      },
-      {
-        id: 'dedicated',
-        title: 'Scholar',
-        description: 'Complete 10 evaluations.',
-        icon: '🎓',
-        unlocked: stats.questionsAnswered >= 10,
-        progress: Math.min(10, stats.questionsAnswered),
-        total: 10,
-      },
-      {
-        id: 'centurion',
-        title: 'Centurion',
-        description: 'Complete 100 evaluations.',
-        icon: '💯',
-        unlocked: stats.questionsAnswered >= 100,
-        progress: Math.min(100, stats.questionsAnswered),
-        total: 100,
-      },
-      {
-        id: 'wordsmith',
-        title: 'Eloquent',
-        description: 'Write 1,000 words total.',
-        icon: '✒️',
-        unlocked: stats.totalWordsWritten >= 1000,
-        progress: Math.min(1000, stats.totalWordsWritten),
-        total: 1000,
-      },
-      {
-        id: 'novelist',
-        title: 'Novelist',
-        description: 'Write 10,000 words total.',
-        icon: '📖',
-        unlocked: stats.totalWordsWritten >= 10000,
-        progress: Math.min(10000, stats.totalWordsWritten),
-        total: 10000,
-      },
-      {
-        id: 'streaker',
-        title: 'Persistent',
-        description: 'Reach a 3-day streak.',
-        icon: '🔥',
-        unlocked: stats.streakDays >= 3,
-        progress: Math.min(3, stats.streakDays),
-        total: 3,
-      },
-      {
-        id: 'marathon',
-        title: 'Marathon',
-        description: 'Reach a 7-day streak.',
-        icon: '⚡',
-        unlocked: stats.streakDays >= 7,
-        progress: Math.min(7, stats.streakDays),
-        total: 7,
-      },
-      {
-        id: 'high-achiever',
-        title: 'High Achiever',
-        description: 'Reach Band 5 average.',
-        icon: '🏆',
-        unlocked: stats.averageBand >= 5,
-        progress: Math.min(5, stats.averageBand),
-        total: 5,
-      },
-    ];
-  }, [stats]);
+  // The achievements, and what each one counts, from the one list the celebration reads too.
+  const achievements = useMemo(() => buildAchievements(stats), [stats]);
 
   const unlockedCount = achievements.filter((a) => a.unlocked).length;
 
@@ -557,13 +483,7 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
    * "4/8" cannot tell anyone. Ordered by proportion complete so a student two
    * answers off Scholar is pointed at Scholar rather than at Novelist.
    */
-  const nextAchievement = useMemo(
-    () =>
-      achievements
-        .filter((a) => !a.unlocked)
-        .sort((a, b) => b.progress / b.total - a.progress / a.total)[0],
-    [achievements]
-  );
+  const nextAchievement = useMemo(() => nextAchievementOf(achievements), [achievements]);
 
   const performanceSummary = useMemo(() => {
     const { questionsAnswered, averageBand, totalWordsWritten, streakDays } = stats;
@@ -1109,76 +1029,12 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
             )}
 
             {activeTab === 'achievements' && (
-              <div className="space-y-5 animate-fade-in">
-                {/* The count is in the tab label. What is left here is the
-                  sentence the count could not say: what to do next. */}
-                {nextAchievement && (
-                  <div className="flex items-start gap-4 p-4 sm:p-5 rounded-panel border border-amber-400 dark:border-amber-400/20 bg-amber-50 dark:bg-amber-400/5 shadow-sm dark:shadow-none">
-                    <Star
-                      className="w-4 h-4 mt-0.5 shrink-0 text-amber-700 dark:text-amber-400"
-                      aria-hidden="true"
-                    />
-                    <p className="text-sm leading-relaxed text-secondary">
-                      Closest to unlocking:{' '}
-                      <span className="font-bold text-primary">{nextAchievement.title}</span> —{' '}
-                      {nextAchievement.description.replace(/\.$/, '')}. You&apos;re at{' '}
-                      <span className="font-bold tabular-nums">
-                        {nextAchievement.progress} of {nextAchievement.total}
-                      </span>
-                      .
-                    </p>
-                  </div>
-                )}
-
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  {achievements.map((ach) => {
-                    const pct = (ach.progress / ach.total) * 100;
-                    return (
-                      <li
-                        key={ach.id}
-                        className={`${PROFILE_CARD} p-4 sm:p-5 flex items-start gap-4`}
-                      >
-                        <div className="shrink-0 w-11 h-11 rounded-tile flex items-center justify-center text-2xl bg-surface-inset dark:bg-white/5">
-                          {ach.unlocked ? (
-                            <span aria-hidden="true">{ach.icon}</span>
-                          ) : (
-                            <Lock className="w-4 h-4 text-muted" aria-hidden="true" />
-                          )}
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <div className="flex items-baseline justify-between gap-3">
-                            <h4 className="text-sm font-bold text-primary">{ach.title}</h4>
-                            <span
-                              className={`t-label tabular-nums whitespace-nowrap ${
-                                ach.unlocked
-                                  ? 'text-emerald-700 dark:text-emerald-400'
-                                  : 'text-muted'
-                              }`}
-                            >
-                              {ach.unlocked ? 'Unlocked' : `${ach.progress}/${ach.total}`}
-                            </span>
-                          </div>
-                          <p className="mt-0.5 text-xs leading-relaxed text-secondary">
-                            {ach.description}
-                          </p>
-                          <div
-                            className="mt-3 h-1.5 rounded-full overflow-hidden bg-slate-200 dark:bg-white/10"
-                            aria-hidden="true"
-                          >
-                            <div
-                              className={`h-full rounded-full transition-[width] duration-500 ${
-                                ach.unlocked
-                                  ? 'bg-emerald-600 dark:bg-emerald-400'
-                                  : 'bg-[rgb(var(--color-accent))]'
-                              }`}
-                              style={{ width: `${pct}%` }}
-                            />
-                          </div>
-                        </div>
-                      </li>
-                    );
-                  })}
-                </ul>
+              <div className="animate-fade-in">
+                <AchievementsPanel
+                  achievements={achievements}
+                  nextAchievement={nextAchievement}
+                  tier={levelTier}
+                />
               </div>
             )}
 
