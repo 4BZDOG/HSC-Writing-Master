@@ -76,6 +76,10 @@ test.describe('Focus Mode leaves out the corner notices', () => {
 
 test.describe('Exam Mode uses the window, and Focus Wide keeps a reading measure', () => {
   test.describe.configure({ timeout: 120_000 });
+  // These measure the two-column and Wide layouts at desktop widths. A phone
+  // project is not the place for them, and its emulated viewport is not the one
+  // they set.
+  test.skip(({ isMobile }) => isMobile, 'Desktop layouts only');
 
   test('the writing area takes the window, and one clock shows on screen', async ({ page }) => {
     await page.setViewportSize({ width: 1920, height: 1080 });
