@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ClipboardList, Copy, Plus, Trash2 } from 'lucide-react';
 import type { Course } from '../../types';
 import {
@@ -14,7 +14,15 @@ import {
   type StudentCompletion,
 } from '../../utils/assignments';
 import { formatVerbLabel } from '../../utils/profileHistory';
-import { HUB_BUTTON, HUB_CARD, HUB_INPUT, HUB_PRIMARY, HUB_SELECT, HubCard } from './hubUi';
+import {
+  HUB_BUTTON,
+  HUB_CARD,
+  HUB_DANGER,
+  HUB_INPUT,
+  HUB_PRIMARY,
+  HUB_SELECT,
+  HubCard,
+} from './hubUi';
 
 /**
  * Assignments: set a group of questions with a due date, and see who has done
@@ -195,6 +203,21 @@ const AssignmentCard: React.FC<{
   const { assignment, rows } = progress;
   const [open, setOpen] = useState(false);
   const [confirming, setConfirming] = useState(false);
+  // Delete and Keep it swap places in the same spot. Without moving focus, a
+  // keyboard user who pressed Delete lost their place: the button they pressed
+  // was removed and focus fell back to the top of the page. Keep it takes focus
+  // when the question opens (the safe answer), and Delete takes it back on cancel.
+  const deleteButton = useRef<HTMLButtonElement>(null);
+  const keepButton = useRef<HTMLButtonElement>(null);
+  const returnFocusToDelete = useRef(false);
+  useEffect(() => {
+    if (confirming) {
+      keepButton.current?.focus();
+    } else if (returnFocusToDelete.current) {
+      returnFocusToDelete.current = false;
+      deleteButton.current?.focus();
+    }
+  }, [confirming]);
   const total = assignment.promptIds.length;
   const roll = rows.length;
   const pct = roll ? Math.round((progress.complete / roll) * 100) : 0;
@@ -218,15 +241,24 @@ const AssignmentCard: React.FC<{
           </button>
           {confirming ? (
             <>
-              <button type="button" className={HUB_BUTTON} onClick={onDelete}>
+              <button type="button" className={HUB_DANGER} onClick={onDelete}>
                 Confirm delete
               </button>
-              <button type="button" className={HUB_BUTTON} onClick={() => setConfirming(false)}>
+              <button
+                ref={keepButton}
+                type="button"
+                className={HUB_BUTTON}
+                onClick={() => {
+                  returnFocusToDelete.current = true;
+                  setConfirming(false);
+                }}
+              >
                 Keep it
               </button>
             </>
           ) : (
             <button
+              ref={deleteButton}
               type="button"
               className={HUB_BUTTON}
               onClick={() => setConfirming(true)}

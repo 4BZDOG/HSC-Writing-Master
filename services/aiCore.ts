@@ -665,7 +665,7 @@ const callGeminiWithRetry = async <T>(
         errorMsg.includes('PERMISSION_DENIED')
       ) {
         throw new ApiKeyError(
-          'Access Denied: Your API Key is invalid, expired, or lacks permission. Please check your settings.'
+          'The AI service would not accept this request. Try again later, or tell your teacher if it keeps happening.'
         );
       }
 
@@ -675,9 +675,10 @@ const callGeminiWithRetry = async <T>(
       }
 
       if (status === 404 || errorMsg.includes('NOT_FOUND')) {
+        // Shown to students in the marking panel, so it says what they can do.
+        // The engine's name and the provider's reason are in the console.
         throw new Error(
-          'The selected AI model is unavailable or has been deprecated by the provider. ' +
-            'Pick a different engine in the AI Engine selector (admin toolbar).'
+          'This AI model is unavailable right now. Try again later, or tell your teacher if it keeps happening.'
         );
       }
 
@@ -686,9 +687,10 @@ const callGeminiWithRetry = async <T>(
           throw new QuotaExceededError(errorMsg);
         }
         if (isFreeTierZeroQuota(errorMsg)) {
+          // The fallback reroutes to another engine before a student sees this, so
+          // it reads only when no engine can take the request.
           throw new QuotaExceededError(
-            'The selected AI model has no quota on the free Gemini tier (the provider returned limit: 0). ' +
-              'Use Gemini 3 Flash for this role in the AI Engine selector, or add billing to your Google AI key.',
+            'This marker has used up its free allowance for now. Try again later.',
             true
           );
         }
@@ -715,11 +717,9 @@ const callGeminiWithRetry = async <T>(
           console.error(
             `[API Fail] Timed out after ${elapsed}s total (${timeoutRetries} timeout retries).`
           );
-          throw new ModelOverloadedError(
-            `The AI evaluation timed out after ${elapsed} seconds. ` +
-              'This can happen with complex questions or slower AI models. ' +
-              'Try switching to Gemini Flash in the AI Engine selector, or try again shortly.'
-          );
+          // The marking panel adds the advice for a timeout (shorten the answer,
+          // try again), so this line only says what happened.
+          throw new ModelOverloadedError(`The marker timed out after ${elapsed} seconds.`);
         }
       }
 
@@ -734,11 +734,16 @@ const callGeminiWithRetry = async <T>(
           `[API Retry] ${reason} (${errorMsg}). Retrying in ${Math.round(delay)}ms... (Attempt ${attempt}/${effectiveMaxRetries})`
         );
 
+        // Students see this under "Marking your response", so it says what is
+        // happening in plain words. The reason code above stays in the console.
+        const plainReason = isTimeout
+          ? 'The marker is slow to reply.'
+          : isQuotaError
+            ? 'The marker is busy.'
+            : 'The marker hit a problem.';
         emitEvalProgress({
           phase: 'retrying',
-          message: isTimeout
-            ? `Request timed out — retrying (${attempt}/${effectiveMaxRetries})...`
-            : `${reason} — retrying (${attempt}/${effectiveMaxRetries})...`,
+          message: `${plainReason} Trying again (${attempt} of ${effectiveMaxRetries}).`,
           attempt: attempt + 1,
           maxAttempts: effectiveMaxRetries + 1,
           elapsedMs: Date.now() - callStart,
@@ -749,8 +754,9 @@ const callGeminiWithRetry = async <T>(
       }
 
       if (isQuotaError) {
+        // App.tsx keys its quota overlay on the "Usage Limit Reached" prefix.
         throw new QuotaExceededError(
-          'Usage Limit Reached: You have exceeded the API quota. Please check your Google AI Studio billing or try again later.'
+          'Usage Limit Reached: The marker has used its allowance for now. Please try again later.'
         );
       }
 
@@ -759,7 +765,9 @@ const callGeminiWithRetry = async <T>(
         `[API Fail] AI call failed after ${attempt} retries (${elapsed}s total).`,
         error
       );
-      const finalMessage = `AI Service Unavailable after ${elapsed}s: ${unwrapProviderMessage(errorMsg).split('\n')[0].slice(0, 200)}`;
+      // This path serves marking and generation alike, so the wording names
+      // neither. The provider's own text stays in the console above.
+      const finalMessage = `The AI is unavailable after ${elapsed} seconds. Try again in a moment.`;
       if (isModelOverloadError(error)) {
         throw new ModelOverloadedError(finalMessage);
       }
@@ -840,8 +848,7 @@ export const generateContentWithRetry = async (
         const deadLabel = getModelByProviderModel(request.model)?.label ?? request.model;
         const fallbackLabel = getModelByProviderModel(fallback.model)?.label ?? fallback.model;
         notifyAiNotice(
-          `${deadLabel} has no quota on your Gemini key (free tier) — using ${fallbackLabel} instead for this session. ` +
-            'Change the engine permanently in the AI Engine selector, or add billing to your Google AI key.'
+          `${deadLabel} has no quota on the free plan right now, so ${fallbackLabel} is being used for this session.`
         );
       }
       console.warn(
@@ -873,9 +880,9 @@ export const generateContentWithRetry = async (
           const busyLabel = getModelByProviderModel(request.model)?.label ?? request.model;
           const fallbackLabel =
             getModelByProviderModel(overloadFallback.model)?.label ?? overloadFallback.model;
+          // "High demand" is the provider's own term, and the wording tests pin it.
           notifyAiNotice(
-            `${busyLabel} is experiencing high demand right now — using ${fallbackLabel} instead for this request. ` +
-              'Change the engine in the AI Engine selector if this keeps happening.'
+            `${busyLabel} is under high demand right now, so ${fallbackLabel} is being used instead.`
           );
         }
         console.warn(

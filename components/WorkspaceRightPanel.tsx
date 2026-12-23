@@ -1,4 +1,4 @@
-import React, { useRef, useMemo, useState, useId, useSyncExternalStore } from 'react';
+import React, { useEffect, useRef, useMemo, useState, useId, useSyncExternalStore } from 'react';
 import { Prompt, EvaluationResult, HierarchyContext, WritingMode, StatePath } from '../types';
 import Editor from './Editor';
 import DraftCheck from './DraftCheck';
@@ -474,6 +474,18 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   // `max-md:ml-auto`: on the wrapped layout it sits at the right of its row, above
   // Evaluate, rather than trailing the status text.
   const checkTrigger = useRef<HTMLButtonElement>(null);
+  const evaluationErrorRef = useRef<HTMLDivElement>(null);
+  // The failure is announced by its role, but on a screen this tall it sits
+  // below the fold, under the writing card. Bring it into view so a sighted
+  // student who has been waiting sees what happened without hunting for it.
+  useEffect(() => {
+    if (!evaluationError) return;
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    evaluationErrorRef.current?.scrollIntoView?.({
+      block: 'nearest',
+      behavior: reduce ? 'auto' : 'smooth',
+    });
+  }, [evaluationError]);
   // Not for a guest who has to sign in first: a count of markings they cannot use
   // contradicts the notice beside it.
   const footerCounter = onSignInForMarking ? null : (
@@ -708,7 +720,11 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
           at the foot of the column it landed ~1000px below the Evaluate
           control — a student waited fifteen seconds and saw nothing happen. */}
       {evaluationError && (
-        <div className="bg-red-500/10 light:bg-red-50 border border-red-500/20 light:border-red-200 text-red-400 light:text-red-700 p-8 rounded-panel animate-fade-in flex items-start gap-5 shadow-lg shadow-red-900/10 backdrop-blur-xl">
+        <div
+          ref={evaluationErrorRef}
+          role="alert"
+          className="bg-red-500/10 light:bg-red-50 border border-red-500/20 light:border-red-200 text-red-400 light:text-red-700 p-8 rounded-panel animate-fade-in flex items-start gap-5 shadow-lg shadow-red-900/10 backdrop-blur-xl"
+        >
           <div className="p-3 rounded-2xl bg-red-500/20">
             <AlertTriangle className="w-6 h-6 shrink-0" />
           </div>
@@ -717,23 +733,25 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
               {/timed? ?out/i.test(evaluationError)
                 ? 'Evaluation Timed Out'
                 : /quota|limit|429/i.test(evaluationError)
-                  ? 'AI Quota Reached'
+                  ? 'Marking limit reached'
                   : /key|denied|permission/i.test(evaluationError)
-                    ? 'API Key Issue'
+                    ? 'Marking unavailable'
                     : 'Evaluation Failed'}
             </h4>
             <p className="text-sm leading-relaxed">{evaluationError}</p>
-            {/timed? ?out/i.test(evaluationError) && (
+            {/timed? ?out/i.test(evaluationError) ? (
               <p className="text-xs mt-2 opacity-70">
                 Tip: long answers on a busy connection can time out. Try again in a moment, or
                 shorten your response and re-submit.
               </p>
+            ) : (
+              <p className="text-xs mt-2 opacity-70">What you wrote is still here.</p>
             )}
             <button
               onClick={onEvaluate}
               className="t-label mt-3 px-4 py-2 rounded-xl bg-red-500/20 hover:bg-red-500/30 transition-colors"
             >
-              Try Again
+              Try again
             </button>
           </div>
         </div>

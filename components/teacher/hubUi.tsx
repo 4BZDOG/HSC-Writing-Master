@@ -25,6 +25,11 @@ export const HUB_BUTTON =
 export const HUB_PRIMARY =
   'inline-flex items-center justify-center gap-1.5 min-h-11 sm:min-h-9 px-3 rounded-lg text-xs font-bold text-white bg-indigo-600 shadow-sm can-hover:hover:bg-indigo-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--color-accent))] disabled:opacity-50 disabled:cursor-not-allowed';
 
+/** The one action that removes something for good. The same fill as the
+ *  destructive confirmation dialog (ConfirmationModal), so "delete" reads alike wherever it is. */
+export const HUB_DANGER =
+  'inline-flex items-center justify-center gap-1.5 min-h-11 sm:min-h-9 px-3 rounded-lg text-xs font-bold text-white bg-red-600 shadow-sm can-hover:hover:bg-red-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--color-accent))] disabled:opacity-50 disabled:cursor-not-allowed';
+
 export const HUB_INPUT =
   'min-h-11 sm:min-h-9 rounded-lg border border-edge bg-surface-inset px-3 text-sm text-primary outline-none focus:border-[rgb(var(--color-accent))] focus:ring-2 focus:ring-[rgb(var(--color-accent))]/30';
 

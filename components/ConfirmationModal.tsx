@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useId } from 'react';
 import { createPortal } from 'react-dom';
 import { AlertTriangle } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
@@ -27,6 +27,10 @@ const ConfirmationModal: React.FC<ConfirmationModalProps> = ({
   useEscapeKey(isOpen, onClose);
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
   useScrollLock(isOpen);
+  // A screen reader announces a dialog by its name. It was the fixed word
+  // "Confirm" for every confirmation in the app, so "Delete this class?" was
+  // never heard. The name now comes from the visible title.
+  const titleId = useId();
 
   if (!isOpen) {
     return null;
@@ -63,7 +67,7 @@ const ConfirmationModal: React.FC<ConfirmationModalProps> = ({
       tabIndex={-1}
       role="dialog"
       aria-modal="true"
-      aria-label="Confirm"
+      aria-labelledby={titleId}
       // z-critical (2200): this dialog is opened globally (e.g. DataManagerModal's
       // "Clear All Data" / "Reset to Default" trigger it from inside their
       // own z-modal-data (500) overlay), so it must out-rank every other modal/overlay
@@ -91,7 +95,10 @@ const ConfirmationModal: React.FC<ConfirmationModalProps> = ({
               <AlertTriangle className="w-5 h-5" style={{ color: iconColor }} />
             </div>
             <div>
-              <h2 className="text-xl font-bold text-[rgb(var(--color-text-primary))] light:text-slate-900 mb-2">
+              <h2
+                id={titleId}
+                className="text-xl font-bold text-[rgb(var(--color-text-primary))] light:text-slate-900 mb-2"
+              >
                 {title}
               </h2>
               <p className="text-[rgb(var(--color-text-secondary))] light:text-slate-600 text-sm leading-relaxed">
