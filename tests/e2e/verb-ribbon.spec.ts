@@ -262,3 +262,81 @@ test.describe('the verb ribbon’s tier cards', () => {
     );
   });
 });
+
+/**
+ * The staircase at laptop and tablet widths. Four cells of telemetry and a rail of two
+ * captions and a chip share a column that is about 430px at 1024px. Below 1280px the
+ * captions met the "Deep Learning Threshold" chip with no gap, and "5–11 min" ran past its
+ * cell into the next one. Both are measured here, from the layout rather than the screen,
+ * at the widths a student is likely to have: an iPad in landscape, a 13-inch laptop, a
+ * 1440px screen and a full HD monitor.
+ */
+test.describe('the staircase at laptop and tablet widths', () => {
+  test.describe.configure({ timeout: 120_000 });
+  test.skip(({ isMobile }) => !!isMobile, 'the staircase is measured at desk and tablet width');
+
+  for (const width of [1024, 1280, 1440, 1920]) {
+    test(`keeps the scale captions clear of the threshold chip, and every figure inside its cell, at ${width}px`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await openWorkspace(page);
+      await openVerbRibbon(page);
+      await page
+        .getByRole('button', { name: /^EXPLAIN$/ })
+        .first()
+        .click();
+
+      const layout = await page.evaluate(() => {
+        const rect = (el: Element | null) => (el ? el.getBoundingClientRect() : null);
+        const textSpan = (text: string) =>
+          Array.from(document.querySelectorAll('.ribbon-stage-hue span')).find(
+            (s) => s.children.length === 0 && s.textContent?.trim() === text
+          ) ?? null;
+        const captions = ['Show what you know', 'Use what you know'].map((t) => ({
+          text: t,
+          r: rect(textSpan(t)),
+        }));
+        const chip = {
+          text: 'Deep Learning Threshold',
+          r: rect(textSpan('Deep Learning Threshold')),
+        };
+        const cells = ['Marks', 'Band Cap', 'Time', 'Terms'].map((label) => {
+          const labelEl = Array.from(document.querySelectorAll('.ribbon-stage-hue span')).find(
+            (s) => s.textContent?.trim() === label && s.children.length === 0
+          );
+          const cell = labelEl?.parentElement ?? null;
+          const value = cell?.lastElementChild ?? null;
+          // The figure's text, not its box: a span that is as wide as its cell still
+          // lets "min" run past the cell's edge, and only the text shows that.
+          const text = value ? document.createRange() : null;
+          if (text && value) text.selectNodeContents(value);
+          return { label, cell: rect(cell), value: text ? text.getBoundingClientRect() : null };
+        });
+        return { captions, chip, cells };
+      });
+
+      expect(layout.chip.r, 'the threshold chip is not on the page').not.toBeNull();
+      for (const c of layout.captions) {
+        expect(c.r, `"${c.text}" is not on the page`).not.toBeNull();
+        const gap = c.text.startsWith('Show')
+          ? layout.chip.r!.left - c.r!.right
+          : c.r!.left - layout.chip.r!.right;
+        expect(
+          gap,
+          `"${c.text}" is ${Math.round(gap)}px from the threshold chip at ${width}px`
+        ).toBeGreaterThanOrEqual(6);
+      }
+
+      for (const cell of layout.cells) {
+        expect(cell.cell, `${cell.label} cell is not on the page`).not.toBeNull();
+        expect(cell.value, `${cell.label} figure is not on the page`).not.toBeNull();
+        const overBy = cell.value!.right - cell.cell!.right;
+        expect(
+          overBy,
+          `the ${cell.label} figure runs ${Math.round(overBy)}px past its cell at ${width}px`
+        ).toBeLessThanOrEqual(0);
+      }
+    });
+  }
+});
