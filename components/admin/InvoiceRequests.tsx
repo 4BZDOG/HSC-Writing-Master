@@ -71,8 +71,6 @@ const TONE_BUTTON = {
 const BUTTON_BASE =
   'min-h-[44px] sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg border text-sm font-bold transition-all disabled:opacity-60 disabled:cursor-not-allowed inline-flex items-center justify-center gap-2';
 
-const SPINNER = <BandSpinner size="sm" />;
-
 interface CardProps {
   request: InvoiceRequestSummary;
   outcome: DecisionOutcome | null;
@@ -385,7 +383,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
               >
                 {calling ? (
                   <>
-                    {SPINNER}
+                    <BandSpinner size="sm" />
                     Sending invoice…
                   </>
                 ) : (
@@ -459,7 +457,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
             >
               {calling ? (
                 <>
-                  {SPINNER}
+                  <BandSpinner size="sm" />
                   Declining…
                 </>
               ) : (
