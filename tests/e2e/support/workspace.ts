@@ -77,16 +77,29 @@ export const clearOnboarding = async (page: Page, appearWithin = 20_000): Promis
     await agree.click({ timeout: 30_000 });
     await agree.waitFor({ state: 'hidden', timeout: 15_000 }).catch(() => {});
   }
+  // First run offers the subject picker before the guide, so take it first. Its
+  // "Add N syllabuses" button saves the subjects and closes the picker, and only
+  // then does the guide open.
+  // "Add N syllabuses" — the button used to read "Import N Items", which named
+  // a database operation on a count of records rather than the thing a teacher
+  // is actually doing.
+  const importButton = page.getByRole('button', { name: /add \d+ syllabus(es)?/i });
+  await importButton.waitFor({ state: 'visible', timeout: appearWithin }).catch(() => {});
+  if (await importButton.count()) {
+    await importButton.first().click();
+    await importButton.waitFor({ state: 'hidden', timeout: 20_000 }).catch(() => {});
+  }
+
   // Dismiss the quick-start guide by firing ITS OWN button's handler, and
   // check that it actually went.
   //
   // This used to be a bare `page.keyboard.press('Escape')` whose follow-up
   // wait swallowed its own timeout. Two things defeat that. The guide animates
   // in after the mock login's deliberate delay, so under load the keystroke
-  // can arrive before the modal is listening; and at a phone width the guide
-  // and the curriculum-import prompt are open AT THE SAME TIME, so a single
-  // Escape is arbitrated by `useEscapeKey`'s stack to whichever registered
-  // last and the guide stays put.
+  // can arrive before the modal is listening; and when the guide and the
+  // curriculum-import prompt were open at once, a single Escape was arbitrated
+  // by `useEscapeKey`'s stack to whichever registered last and the guide stayed
+  // put. The picker is now taken first, so the two are no longer open together.
   //
   // Replacing it with a real `.click()` swapped one swallowed failure for
   // another. On Mobile Safari — iPhone 12, so a 390px viewport at a device
@@ -122,18 +135,6 @@ export const clearOnboarding = async (page: Page, appearWithin = 20_000): Promis
     // Loud, and at the point of the problem. A swallowed failure here reports
     // itself two minutes later as an unrelated click on an unrelated spec.
     await expect(guideDialog).toHaveCount(0, { timeout: 20_000 });
-  }
-
-  // First run offers the bundled curriculum; take it so there is something to
-  // answer. It opens behind the guide, so it only appears once that is gone.
-  // "Add N syllabuses" — the button used to read "Import N Items", which named
-  // a database operation on a count of records rather than the thing a teacher
-  // is actually doing.
-  const importButton = page.getByRole('button', { name: /add \d+ syllabus(es)?/i });
-  await importButton.waitFor({ state: 'visible', timeout: appearWithin }).catch(() => {});
-  if (await importButton.count()) {
-    await importButton.first().click();
-    await importButton.waitFor({ state: 'hidden', timeout: 20_000 }).catch(() => {});
   }
 };
 

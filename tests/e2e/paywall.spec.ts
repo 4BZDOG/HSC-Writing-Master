@@ -144,19 +144,15 @@ test.describe('a modal can be closed by its close button', () => {
       await gate.getByRole('checkbox').first().check();
       await agree.click();
     }
+    // First run offers the subject picker before the guide, so take it first. Its
+    // "Add N syllabuses" button closes the picker, and only then does the guide open.
+    const picker = page.getByRole('button', { name: /add \d+ syllabus(es)?/i });
+    await picker.first().waitFor({ state: 'visible', timeout: 30_000 });
+    await picker.first().click();
     const guide = page
       .getByRole('dialog')
       .filter({ has: page.getByRole('button', { name: /getting started/i }) });
     await guide.waitFor({ state: 'visible', timeout: 20_000 });
-    // Let first run finish before measuring the X. The guide opens at the
-    // busiest moment the app has — the bundled curriculum is being discovered
-    // behind it — and the prompt offering that curriculum is the signal that
-    // the work is done. Clicking into the middle of it was measuring the
-    // runner, not the button.
-    await page
-      .getByRole('button', { name: /add \d+ syllabus(es)?/i })
-      .waitFor({ state: 'attached', timeout: 30_000 })
-      .catch(() => {});
     await guide.getByRole('button', { name: /^close$/i }).click();
     await expect(guide).toHaveCount(0);
   });

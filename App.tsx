@@ -578,28 +578,6 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     openModal,
   ]);
 
-  // First run: open the quick-start guide once — for a genuinely new account,
-  // or after the guide is re-versioned. It is marked as seen on OPEN rather
-  // than on close, so someone who dismisses it immediately is not greeted by
-  // it again on the next render.
-  const quickStartShownRef = useRef(false);
-  useEffect(() => {
-    if (
-      staffRegistration ||
-      isTeacherHubOpen ||
-      quickStartShownRef.current ||
-      !needsQuickStart(user)
-    )
-      return;
-    quickStartShownRef.current = true;
-    openModal('quickStart');
-    markQuickStartSeen(user)
-      .then(onUpdateUser)
-      .catch(() => {
-        /* Non-critical — the guide simply greets them once more. */
-      });
-  }, [user, openModal, onUpdateUser, staffRegistration, isTeacherHubOpen]);
-
   const aiRequiresSignIn = user.role === 'guest' && isSupabaseConfigured && isProxyConfigured();
 
   const {
@@ -799,6 +777,70 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     staffRegistration,
     user.accountId,
     user.role,
+  ]);
+
+  // First run: open the quick-start guide once — for a genuinely new account,
+  // or after the guide is re-versioned. It is marked as seen on OPEN rather
+  // than on close, so someone who dismisses it immediately is not greeted by
+  // it again on the next render.
+  //
+  // A new student meets the subject picker first. The guide's first step is the
+  // navigator, which is empty until subjects are chosen, so the guide waits while
+  // the picker is pending or open, and opens once the picker is closed, saved or
+  // skipped. This effect sits after the subject offer above so the two read the
+  // same state.
+  const quickStartShownRef = useRef(false);
+  // The local first run offers the curriculum import the same way: it opens from its
+  // own effect above, so the guide holds while that import is due, open, or has not
+  // yet been shown. It opens once the import has been shown and closed.
+  const manifestOpen = activeModals.has('manifestImport');
+  const [manifestShown, setManifestShown] = useState(false);
+  useEffect(() => {
+    if (manifestOpen) setManifestShown(true);
+  }, [manifestOpen]);
+  const manifestHold =
+    !staffRegistration &&
+    !isTeacherHubOpen &&
+    (isDiscoveryInProgress ||
+      (courses.length === 0 && discoveredDocs.length > 0 && (manifestOpen || !manifestShown)));
+  const subjectPickerPending =
+    !offeredOnboarding.current &&
+    user.role === 'user' &&
+    (Boolean(user.accountId) || courseUnlocksTestSite()) &&
+    !hasIncomingWork &&
+    !staffRegistration &&
+    (!isReady || !subjectsLoaded || (!mySubjects && navigatorCourses.length > 0));
+  useEffect(() => {
+    // Not before the app is ready: until then the account that decides whether
+    // the picker comes first is not known yet.
+    if (
+      !isReady ||
+      staffRegistration ||
+      isTeacherHubOpen ||
+      quickStartShownRef.current ||
+      !needsQuickStart(user) ||
+      subjectsOpen ||
+      subjectPickerPending ||
+      manifestHold
+    )
+      return;
+    quickStartShownRef.current = true;
+    openModal('quickStart');
+    markQuickStartSeen(user)
+      .then(onUpdateUser)
+      .catch(() => {
+        /* Non-critical — the guide simply greets them once more. */
+      });
+  }, [
+    user,
+    openModal,
+    onUpdateUser,
+    isReady,
+    staffRegistration,
+    isTeacherHubOpen,
+    subjectsOpen,
+    subjectPickerPending,
+    manifestHold,
   ]);
 
   useEffect(() => {
