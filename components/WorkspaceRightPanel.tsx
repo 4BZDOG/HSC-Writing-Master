@@ -54,8 +54,6 @@ interface WorkspaceRightPanelProps {
   /** Focus Mode on a wide window: the writing card's floor, so it takes the
    *  height the question leaves (see `focusWritingCardMinHeight`). */
   focusMinHeight?: string;
-  /** The longest line the writing lines set in Focus Mode's Wide arrangement. */
-  readingMeasure?: string;
   /** Focus Mode: the column's width classes. The reading-width column unless the
    *  student has chosen a wider arrangement (see utils/focusLayout). */
   focusColumnClass?: string;
@@ -118,7 +116,6 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   courseLockNotice,
   isFocusMode,
   focusMinHeight,
-  readingMeasure,
   focusColumnClass = 'max-w-5xl mx-auto w-full',
   columnRef,
   userAnswer,
@@ -661,7 +658,6 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             placeholder={`Write your ${commandTermInfo.term} answer here.`}
             className="flex-grow"
             focusMinHeight={focusMinHeight}
-            readingMeasure={readingMeasure}
             keywords={currentPrompt.keywords}
             verb={currentPrompt.verb}
             bandCeiling={currentPrompt.bandCeiling}
