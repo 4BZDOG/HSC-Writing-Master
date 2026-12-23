@@ -570,9 +570,11 @@ export const WritingMetricsDashboard: React.FC<WritingMetricsDashboardProps> = R
                 <Figure>{wordCount}</Figure> words of about{' '}
                 <Figure>{progressInfo.targetCount}</Figure>
               </SupportStat>
+              {/* Exam Mode: the placard above names the conditions, so this line says
+                  what the clock does, since there is no Pause or Reset to explain it. */}
               {isExamMode ? (
-                <SupportStat title="No highlighting, no draft checks, no exemplars">
-                  Exam conditions
+                <SupportStat title="The clock does not pause in Exam Mode. It stops when you hand in, or when you go back to Coach mode.">
+                  Runs until hand-in or Coach
                 </SupportStat>
               ) : (prompt.keywords?.length || 0) > 0 ? (
                 <SupportStat

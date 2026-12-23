@@ -5,6 +5,9 @@
 - **Changed (Exam Mode).** Handing in ends the sitting. Submitting an Exam Mode response for marking returns the workspace to Coach, so the aids the placard put away come back, as the placard already promised ("until you submit your response for marking"). The exam clock stops at the time it had reached. It used to keep running through the marking, the comparison and the feedback.
 - **Changed (Focus Mode).** The healthy connection dot is left out in Focus Mode, where the writing card fills the bottom-left corner it sits in. A degraded connection still shows. The admin API usage counter is left out in Focus Mode too, because it sat over the Evaluate button. Focus Mode already drops the other corner notices.
 
+- **Changed (Exam Mode, follow-up).** With the reference material put away, the question and the writing card fill the window down to the conditions row, so the writing area is about 520px at 1920 x 1080 where it was about 300px. The conditions row is one line of explanation with its way back, and the timer strip sits level with it. The strip's second line says what the clock does ("Runs until hand-in or Coach") in place of a repeat of "Exam conditions". The clock in the writing card's footer steps aside where the strip is on the same screen (1280px wide and 800px tall or more).
+- **Changed (Focus Mode, Wide).** The question, its footer and the writing lines sit in a 40rem column, centred, so a typed paragraph runs about 85 characters a line instead of about 250. The cards keep the full window width.
+
 ## [Unreleased] - 2026-12-20 (Studies of Religion II: 2026 HSC paper)
 
 - **Added.** Studies of Religion II's first past HSC questions: 21 from the 2026 paper (`prompt-sr2-hsc-2026-…`, DATA_VERSION 2.96.0). Section I Question 11, every Section II part for the five traditions, all five Section III essays and the Section IV Religion and Peace essay (Question 33), each on its Year 12 dot point with NESA's marking guidelines as the ladder.

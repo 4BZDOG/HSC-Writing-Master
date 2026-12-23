@@ -239,6 +239,17 @@ body.focus-mode .focus-hides-healthy-dot {
   display: none;
 }
 
+/* Exam Mode, side by side, on a window tall enough to show the pair: the cards fill
+   to the foot of the window and the timer strip sits under the writing card, on
+   screen. The clock in the writing card's footer is then a second copy of it, so it
+   steps aside. Shorter windows and single columns keep the footer copy, because the
+   strip is below the fold there. Focus Mode has no strip, so it keeps the footer. */
+@media (min-width: 1280px) and (min-height: 800px) {
+  body:not(.focus-mode) .exam-footer-clock > * {
+    display: none;
+  }
+}
+
 [data-theme='light'] .focus-ambient {
   background:
     radial-gradient(ellipse 90% 55% at 50% -10%, rgba(99, 102, 241, 0.12), transparent 60%),

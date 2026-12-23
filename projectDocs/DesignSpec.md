@@ -393,6 +393,19 @@ Focus Mode also leaves out the corner notices that its writing card would sit ov
 healthy connection dot (`focus-hides-healthy-dot` in `index.css`; a degraded connection
 still shows) and the admin API usage counter.
 
+Exam Mode, side by side, fills the window. With nothing put away beside the writing card
+but the conditions row, the question and the writing card take the height down to that row
+(`EXAM_CARD_FIXED_RESERVE` in `utils/layoutConstants.ts`), so the writing area is the height
+of the screen. The conditions row is one line of explanation with its way back, and the timer
+strip sits level with it. The clock in the writing card's footer steps aside where the strip
+is on the same screen (1280px wide and 800px tall or more); shorter windows keep it, because
+the strip is below the fold there.
+
+Focus Mode's Wide arrangement keeps the cards at the full width of the window, but sets the
+question, its footer and the writing lines in a column 40rem wide (`FOCUS_READING_MEASURE` in
+`utils/focusLayout.ts`), about 85 characters a line at the reading size. Across the whole
+window the writing ran to about 250. Stacked keeps its own 1024px column.
+
 ### Radius
 
 Radius is chosen by ROLE, from `theme.extend.borderRadius` in
