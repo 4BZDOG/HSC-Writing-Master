@@ -857,7 +857,7 @@ const DatabaseDashboard: React.FC<DatabaseDashboardProps> = ({
                 className={`${CREATOR_PRIMARY_BUTTON} ${isSyncing ? 'opacity-50 cursor-not-allowed' : ''}`}
               >
                 {isSyncing ? (
-                  <BandSpinner size="sm" />
+                  <BandSpinner size="sm" tone="current" />
                 ) : (
                   <RefreshCw className="w-4 h-4" aria-hidden="true" />
                 )}

@@ -149,7 +149,7 @@ const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onComplete, onCan
                 >
                   {isLoading ? (
                     <>
-                      <BandSpinner size="md" />
+                      <BandSpinner size="sm" tone="current" />
                       Setting password…
                     </>
                   ) : (

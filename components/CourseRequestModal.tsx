@@ -238,7 +238,7 @@ const CourseRequestModal: React.FC<CourseRequestModalProps> = ({
                 disabled={!name.trim() || isSending}
                 className={CREATOR_PRIMARY_BUTTON}
               >
-                {isSending && <BandSpinner size="sm" />}
+                {isSending && <BandSpinner size="sm" tone="current" />}
                 {isSending ? 'Sending…' : 'Send request'}
               </button>
             </div>

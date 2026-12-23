@@ -803,7 +803,7 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
             >
               {isLoading ? (
                 <>
-                  <BandSpinner size="sm" />
+                  <BandSpinner size="sm" tone="current" />
                   <span>Generating…</span>
                 </>
               ) : (

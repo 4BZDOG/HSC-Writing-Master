@@ -204,7 +204,7 @@ const StaffRegistrationModal = ({
     </button>
   ) : showForm ? (
     <button type="submit" form={formId} className={CREATOR_PRIMARY_BUTTON} disabled={working}>
-      {working && <BandSpinner size="sm" />}
+      {working && <BandSpinner size="sm" tone="current" />}
       {working ? 'Sending request…' : school ? 'Request school setup' : 'Request teacher access'}
     </button>
   ) : null;

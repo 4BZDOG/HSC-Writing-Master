@@ -383,7 +383,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
               >
                 {calling ? (
                   <>
-                    <BandSpinner size="sm" />
+                    <BandSpinner size="sm" tone="current" />
                     Sending invoice…
                   </>
                 ) : (
@@ -457,7 +457,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
             >
               {calling ? (
                 <>
-                  <BandSpinner size="sm" />
+                  <BandSpinner size="sm" tone="current" />
                   Declining…
                 </>
               ) : (
