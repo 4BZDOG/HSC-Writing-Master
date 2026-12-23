@@ -2628,6 +2628,21 @@ check:build` now runs them locally, and `test:all` runs it.
   empty account. `edgeToken.test.ts` now holds the border; the rest wants a picture of
   the dark theme with data in it.
 
+### 93. The post-marking windows broke the header rule — FIXED
+
+- **Wrong.** The improvement review laid a slate overlay over its You band header. In both
+  themes that made it a navy strip, while the marking feedback beside it used the band, and
+  DesignSpec's levels say the window's header takes the You band. At 390px the footer's
+  "Use this version" wrapped its name over three lines, because its icon took the room the
+  name needed.
+- **Fixed.** The review's header is the feedback header's band wash (`cardHeaderWash`), with
+  no overlay. On a phone the icon is hidden, and the label stays on one line.
+  `evaluationResultFooter.test.tsx` holds the label to one line.
+- **Left open.** The report's section headings (Marker's commentary, Improved response, the
+  review's two columns) are all-caps italic display type, while the workspace's panel names
+  are sentence-case bold. DesignSpec §4 chose the caps on purpose. Whether they stay is a
+  product decision, not a fix.
+
 ### What the guards say now
 
 - **`npm run check:build`** would have caught 82 locally. It is in `test:all`.

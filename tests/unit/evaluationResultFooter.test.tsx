@@ -173,6 +173,9 @@ describe('the feedback footer', () => {
       // primary action into a narrow column that wraps its name a word at a time.
       expect(use.className).toContain('flex-1');
       expect(use.className).toContain('min-w-0');
+      // Its name stays on one line too. Without this the label wrapped "Use this / version /
+      // Replaces your draft." at 390px, because the icon took the room the name needed.
+      expect(use.className).toContain('whitespace-nowrap');
       expect(back.className).toContain('max-sm:shrink-0');
       expect(back.className).toContain('whitespace-nowrap');
     });
