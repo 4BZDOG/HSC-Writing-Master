@@ -58,7 +58,7 @@ test.describe('Focus Mode leaves out the corner notices', () => {
     await clearOnboarding(page);
     await openFirstQuestion(page);
 
-    const dot = page.getByRole('status', { name: 'API Connection: Healthy' });
+    const dot = page.getByRole('status', { name: 'The AI service is working.' });
     const counter = page.getByRole('button', { name: /Show API usage details/ });
     await expect(dot).toBeVisible({ timeout: 20_000 });
     await expect(counter).toBeVisible({ timeout: 20_000 });
