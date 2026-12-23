@@ -229,6 +229,38 @@ describe('class reports', () => {
     expect(html).not.toContain('<Lee>');
   });
 
+  it('prints for A4 with the privacy line and page count on every page', () => {
+    const overview = buildClassOverview(record, attempts, [course], NOW);
+    const html = classReportHtml(record, overview, attempts, 'Ms Lee', NOW);
+    expect(html).toContain('size: A4;');
+    expect(html).toContain(
+      "Contains student names. Handle in line with your school's privacy policy."
+    );
+    expect(html).toContain('counter(page) " of " counter(pages)');
+    // Print keeps the colours that carry the table heads, the strip and the demo note.
+    expect(html).toContain('print-color-adjust: exact');
+  });
+
+  it('puts figures on the right and the six band colours under the letterhead', () => {
+    const overview = buildClassOverview(record, attempts, [course], NOW);
+    const html = classReportHtml(record, overview, attempts, 'Ms Lee', NOW);
+    expect(html).toMatch(/<th class="num">Answers<\/th>/);
+    expect(html).toMatch(/<td class="num">\d+<\/td>/);
+    expect(html).toContain('<table class="names">');
+    expect(html).toContain('<dl class="stats">');
+    expect(html).toContain('<div class="strip"');
+    for (const hex of ['#ef4444', '#f97316', '#eab308', '#22c55e', '#3b82f6', '#a855f7']) {
+      expect(html).toContain(`background:${hex}`);
+    }
+  });
+
+  it('keeps the mark inline so a saved report still shows it', () => {
+    const overview = buildClassOverview(record, attempts, [course], NOW);
+    const html = classReportHtml(record, overview, attempts, 'Ms Lee', NOW);
+    expect(html).toContain('<svg class="mark"');
+    expect(html).not.toMatch(/<img\b/i);
+  });
+
   it('names report files safely', () => {
     expect(reportFileName(record, 'results', 'csv', new Date(NOW))).toBe(
       '12-se-results-2026-12-10.csv'

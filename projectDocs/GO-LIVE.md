@@ -98,9 +98,14 @@ checkout.)
 
 Then **Deploy**. Note the production address, e.g. `https://hsc-writing-master.vercel.app`.
 
-Vercel's Git integration now deploys every push to `main` and makes a preview for every pull
-request. Leave the `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID` secrets unset, or
-`vercel-deploy.yml` deploys a second time.
+Vercel's Git integration deploys every push to `main`. Preview deployments are **off** for this
+project: on 23 Dec 2026 the Hobby plan's 10 GB of deployment storage filled up with a preview
+for every branch and pull request. So pull requests get no preview URL, and production is
+unaffected. To turn previews back on, set `previewDeploymentsDisabled` to `false` on the
+project (Vercel project settings, or the API), and check that the storage limit has room.
+Previews are kept for a short time under the project's Deployment Retention Policy (Settings,
+Build and Deployment). Leave the `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID` secrets
+unset, or `vercel-deploy.yml` deploys a second time.
 
 The Hobby plan is for non-commercial use. Test-mode payments are fine on it; move to Pro
 before taking real money.
@@ -116,7 +121,9 @@ Without these, the confirmation email and password reset links fail.
 
 Leave **email confirmation** on. Supabase's built-in email sender only sends a few emails an
 hour, which is fine for testing; set up your own SMTP (Authentication → Emails) before a
-whole class signs up.
+whole class signs up. Then paste the two branded templates from `supabase/email-templates/`
+into **Authentication → Emails → Templates** (steps in `projectDocs/SUPABASE_SETUP.md`, under
+Email templates).
 
 ### 4. GitHub: three secrets for the setup workflow
 

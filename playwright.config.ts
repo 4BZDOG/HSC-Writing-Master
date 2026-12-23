@@ -34,7 +34,7 @@ const FAST_PROJECTS = new Set([
 
 /** Specs that need the stubbed Supabase server (port 3100); only the supabase-chromium project runs them. */
 const SUPABASE_STUB_SPECS =
-  /contribution-loop|class-analytics-ranking|signed-in-subjects|account-draft-sync/;
+  /contribution-loop|class-analytics-ranking|signed-in-subjects|account-draft-sync|admin-dashboards-data/;
 
 /**
  * Specs that need the test-site build (port 3200): no Supabase, with the course

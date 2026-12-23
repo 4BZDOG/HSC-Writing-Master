@@ -1986,7 +1986,14 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
           match nothing is worse than no control. */}
       {isCourseSelected && pastHscAvailable && (
         <div
-          className={`mt-3 mb-4 mx-6 rounded-xl border border-white/10 light:border-slate-400 bg-[rgb(var(--color-bg-surface-inset))]/40 light:bg-slate-50 px-3 py-2.5 ${pastHscPanelRightInset(canCurate, canCreateTree)}`}
+          className={`mt-3 mb-4 mx-6 ${
+            pastHscNavOn
+              ? `rounded-xl border border-white/10 light:border-slate-400 bg-[rgb(var(--color-bg-surface-inset))]/40 light:bg-slate-50 px-3 py-2.5 ${pastHscPanelRightInset(canCurate, canCreateTree)}`
+              : // Off, the switch is the whole panel: a bare chip at the
+                // pickers' left edge, not a frame as wide as the column with
+                // one chip in it.
+                'self-start'
+          }`}
         >
           <PastHscNavigator
             on={pastHscNavOn}
