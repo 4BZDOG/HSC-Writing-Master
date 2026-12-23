@@ -479,13 +479,6 @@ export interface ContentBlock {
    */
   icon?: IconName;
   /**
-   * Set the block's text as a DISPLAY heading — uppercase, bold, sheared into
-   * an oblique — the way the app sets its card titles. Reserved for the
-   * report's own section headings, so a reader can tell the report's voice from
-   * the marker's at a glance.
-   */
-  display?: boolean;
-  /**
    * Draw a bounding box behind and around the block: a hairline border, a
    * radius, and a fill mixed from `panelAccent` towards paper white. The block's
    * measured padding already includes the panel's inset, so a panelled block

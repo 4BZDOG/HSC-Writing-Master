@@ -67,7 +67,6 @@ const heading = (id: string, label: string, icon: IconName): ContentBlock => ({
   fullWidth: true,
   runs: [run(label, 9, { style: 'bold', color: COLORS.ink })],
   icon,
-  display: true,
   accent: COLORS.slate,
   basePadTop: 4.6,
   basePadBottom: 2,

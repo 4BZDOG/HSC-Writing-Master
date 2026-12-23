@@ -582,19 +582,23 @@ const drawHeading = (
   let x = xLeft;
 
   if (block.icon) {
-    // Centred on the CAP HEIGHT of the heading, not on its line box. Uppercase
-    // type has no descenders and its optical centre sits well above the middle
-    // of the line, so a box-centred icon reads as sitting low beside it.
+    // Centred on the CAP HEIGHT of the heading, not on its line box. Its optical
+    // centre sits above the middle of the line, so a box-centred icon reads as
+    // sitting low beside it.
     const size = HEADING.iconBaseMm * pScale;
     const capHeight = pt * MM_PER_PT * 0.72;
     drawIcon(doc, block.icon, x, baseline - capHeight / 2 - size / 2, size, accent);
     x += size + HEADING.iconGapBaseMm * pScale;
   }
-  drawDisplayLine(doc, r.text, {
+  // The panel voice, as on screen: sentence case, bold, upright. The display voice
+  // (capitals, sheared) is kept for the window's title only, so the report's
+  // parts do not read as a second title each.
+  drawText(doc, r.text, {
     ...ctx,
     x,
     y: baseline,
     fontPt: pt,
+    style: 'bold',
     color: r.color ?? COLORS.ink,
   });
 
