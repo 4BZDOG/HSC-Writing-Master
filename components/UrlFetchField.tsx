@@ -106,7 +106,7 @@ const UrlFetchField: React.FC<UrlFetchFieldProps> = ({
           }}
           placeholder={placeholder}
           disabled={disabled && !isFetching}
-          className="flex-grow min-w-0 min-h-11 sm:min-h-0 bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-[rgb(var(--color-border-secondary))] light:border-slate-300 rounded-xl py-2 sm:py-2.5 px-4 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))] disabled:opacity-60"
+          className="flex-grow min-w-0 min-h-11 sm:min-h-0 bg-[rgb(var(--color-bg-surface-light))] light:bg-white border border-edge light:border-slate-300 rounded-xl py-2 sm:py-2.5 px-4 text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))] disabled:opacity-60"
         />
         <button
           type="button"

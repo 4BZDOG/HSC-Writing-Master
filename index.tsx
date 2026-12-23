@@ -57,6 +57,15 @@ window.addEventListener('vite:preloadError', (event) => {
   }
 });
 
+/**
+ * `dark:` styles key on this class. The workspace sets it from the signed-in user's
+ * preference, but the screens outside the workspace (sign-in, the agreement, a parent's
+ * dashboard) never reach that code, so in the dark theme they drew their light borders
+ * and chips on a dark page. `data-theme` is set in index.html before the first paint.
+ */
+const html = document.documentElement;
+html.classList.toggle('dark', html.getAttribute('data-theme') !== 'light');
+
 const rootElement = document.getElementById('root');
 
 /** Tells the boot watchdog in index.html that React really did render. */

@@ -19,6 +19,9 @@ import {
   ExternalLink,
   Star,
   Compass,
+  GraduationCap,
+  School,
+  type LucideIcon,
   Scale,
   Database,
   Download,
@@ -748,6 +751,32 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
   // are separated by hairlines, which need the edge to read as dividers at all.
   const settingsCard =
     'rounded-panel border border-slate-300 bg-surface shadow-sm dark:border-white/10 dark:bg-white/[0.03] dark:shadow-none overflow-hidden';
+  // A row that opens something else: the shape of every link list in Settings.
+  const settingsLink = (
+    entry: { id: string; icon: LucideIcon; label: string; desc: string; action: () => void },
+    index: number,
+    all: readonly unknown[]
+  ) => (
+    <button
+      key={entry.id}
+      type="button"
+      onClick={entry.action}
+      className={`w-full flex items-center justify-between gap-4 px-5 sm:px-8 py-4 sm:py-5 text-left touch-manipulation can-hover:hover:bg-slate-50 dark:can-hover:hover:bg-white/[0.02] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[rgb(var(--color-accent))] ${
+        index !== all.length - 1 ? 'border-b border-slate-200 dark:border-white/5' : ''
+      }`}
+    >
+      <div className="flex items-center gap-4 min-w-0">
+        <div className="w-10 h-10 shrink-0 rounded-2xl bg-surface-inset dark:bg-white/5 flex items-center justify-center text-secondary">
+          <entry.icon className="w-5 h-5" aria-hidden="true" />
+        </div>
+        <div className="min-w-0">
+          <h4 className="text-sm font-bold text-primary">{entry.label}</h4>
+          <p className="text-xs leading-relaxed text-secondary mt-0.5">{entry.desc}</p>
+        </div>
+      </div>
+      <ExternalLink className="w-4 h-4 text-muted shrink-0" aria-hidden="true" />
+    </button>
+  );
   // The 44px touch target for a control whose visible ink is smaller. From `sm`
   // the control returns to its own size.
   const touchable = 'min-h-11 sm:min-h-0';
@@ -1290,43 +1319,8 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                           action: onOpenLegal,
                         },
                       ]
-                        .filter(Boolean)
-                        .map((item, index, all) => {
-                          const entry = item as {
-                            id: string;
-                            icon: typeof Compass;
-                            label: string;
-                            desc: string;
-                            action: () => void;
-                          };
-                          return (
-                            <button
-                              key={entry.id}
-                              onClick={entry.action}
-                              className={`w-full flex items-center justify-between gap-4 px-5 sm:px-8 py-4 sm:py-5 text-left touch-manipulation can-hover:hover:bg-slate-50 dark:can-hover:hover:bg-white/[0.02] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[rgb(var(--color-accent))] ${
-                                index !== all.length - 1
-                                  ? 'border-b border-slate-200 dark:border-white/5'
-                                  : ''
-                              }`}
-                            >
-                              <div className="flex items-center gap-4 min-w-0">
-                                <div className="w-10 h-10 shrink-0 rounded-2xl bg-surface-inset dark:bg-white/5 flex items-center justify-center text-secondary">
-                                  <entry.icon className="w-5 h-5" aria-hidden="true" />
-                                </div>
-                                <div className="min-w-0">
-                                  <h4 className="text-sm font-bold text-primary">{entry.label}</h4>
-                                  <p className="text-xs leading-relaxed text-secondary mt-0.5">
-                                    {entry.desc}
-                                  </p>
-                                </div>
-                              </div>
-                              <ExternalLink
-                                className="w-4 h-4 text-muted shrink-0"
-                                aria-hidden="true"
-                              />
-                            </button>
-                          );
-                        })}
+                        .filter((item) => !!item)
+                        .map(settingsLink)}
                     </div>
                   </section>
                 )}
@@ -1336,21 +1330,23 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                     <h3 id="profile-registration-heading" className={PROFILE_SECTION_TITLE}>
                       Teacher and school access
                     </h3>
-                    <div className={`${settingsCard} flex flex-wrap gap-x-5 gap-y-2 p-5`}>
-                      <button
-                        type="button"
-                        className="min-h-11 text-sm font-semibold text-accent underline underline-offset-4"
-                        onClick={() => onOpenStaffRegistration('teacher')}
-                      >
-                        Teacher access
-                      </button>
-                      <button
-                        type="button"
-                        className="min-h-11 text-sm font-semibold text-accent underline underline-offset-4"
-                        onClick={() => onOpenStaffRegistration('school')}
-                      >
-                        School setup
-                      </button>
+                    <div className={settingsCard}>
+                      {[
+                        {
+                          id: 'teacher',
+                          icon: GraduationCap,
+                          label: 'Teacher access',
+                          desc: 'Request it, or check where your request is up to.',
+                          action: () => onOpenStaffRegistration('teacher'),
+                        },
+                        {
+                          id: 'school',
+                          icon: School,
+                          label: 'School setup',
+                          desc: 'Set up your school, or join one that is already here.',
+                          action: () => onOpenStaffRegistration('school'),
+                        },
+                      ].map(settingsLink)}
                     </div>
                   </section>
                 )}

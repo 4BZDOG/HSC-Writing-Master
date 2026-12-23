@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { AlertTriangle, GraduationCap, RefreshCw, School, UserCheck } from 'lucide-react';
 import {
   listPendingStaffRegistrations,
   reviewStaffRegistration,
@@ -6,9 +7,13 @@ import {
 } from '../../services/staffRegistrationService';
 import type { SchoolRow } from '../../services/quotaService';
 import {
+  CREATOR_ALERT,
+  CREATOR_FIELD_LABEL,
+  CREATOR_ICON_TILE,
   CREATOR_INPUT,
   CREATOR_PRIMARY_BUTTON,
   CREATOR_SECONDARY_BUTTON,
+  CREATOR_SELECT,
 } from '../../utils/creatorChrome';
 
 const NEW_SCHOOL = 'new';
@@ -47,25 +52,54 @@ const ReviewRequest = ({
     }
   };
 
+  const Icon = isSchool ? School : GraduationCap;
+  const facts = [
+    ['Email', request.contact_email],
+    ...(isSchool
+      ? [
+          ['School', request.school_name],
+          ['Suburb or postcode', request.locality],
+          ['Role', request.representative_role],
+        ]
+      : []),
+    ['Sent', new Date(request.requested_at).toLocaleDateString('en-AU', { dateStyle: 'medium' })],
+  ];
+
   return (
-    <li className="space-y-3 rounded-xl border border-slate-300 dark:border-white/15 p-4">
-      <div>
-        <p className="font-semibold">
-          {isSchool ? 'School setup' : 'Teacher access'} · {request.contact_name}
-        </p>
-        <p className="text-sm break-all">{request.contact_email}</p>
-      </div>
-      {isSchool && (
-        <div className="space-y-2">
-          <p className="text-sm">
-            {request.school_intent === 'join' ? 'Join' : 'Set up'} {request.school_name} ·{' '}
-            {request.locality}
+    <li className="rounded-panel border border-slate-300 bg-surface-elevated p-4 dark:border-white/10 dark:bg-white/[0.03] sm:p-5">
+      <div className="flex items-start gap-4">
+        <span className={CREATOR_ICON_TILE}>
+          <Icon className="w-5 h-5" aria-hidden="true" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="font-semibold text-[rgb(var(--color-text-primary))]">
+            {request.contact_name}
           </p>
-          <p className="text-sm">Representative’s role · {request.representative_role}</p>
-          <label className="block text-sm font-semibold">
-            Verified school
+          <p className="text-sm text-[rgb(var(--color-text-secondary))]">
+            {!isSchool
+              ? 'Wants teacher access'
+              : request.school_intent === 'join'
+                ? 'Wants to join an existing school'
+                : 'Wants to set up a new school'}
+          </p>
+        </div>
+      </div>
+      <dl className="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+        {facts.map(([term, value]) => (
+          <div key={term} className="min-w-0">
+            <dt className="t-label text-[rgb(var(--color-text-muted))]">{term}</dt>
+            <dd className="mt-0.5 break-words text-sm text-[rgb(var(--color-text-primary))]">
+              {value || 'Not given'}
+            </dd>
+          </div>
+        ))}
+      </dl>
+      {isSchool && (
+        <div className="mt-4 grid gap-4 border-t border-slate-200 pt-4 dark:border-white/10 sm:grid-cols-2">
+          <label className="block">
+            <span className={CREATOR_FIELD_LABEL}>Verified school</span>
             <select
-              className={`${CREATOR_INPUT} mt-1`}
+              className={CREATOR_SELECT}
               disabled={working || !schools}
               value={selection}
               onChange={(e) => setSelection(e.target.value)}
@@ -82,10 +116,10 @@ const ReviewRequest = ({
             </select>
           </label>
           {selection === NEW_SCHOOL && (
-            <label className="block text-sm font-semibold">
-              Verified school name
+            <label className="block">
+              <span className={CREATOR_FIELD_LABEL}>Verified school name</span>
               <input
-                className={`${CREATOR_INPUT} mt-1`}
+                className={CREATOR_INPUT}
                 maxLength={160}
                 value={newSchool}
                 disabled={working}
@@ -96,11 +130,12 @@ const ReviewRequest = ({
         </div>
       )}
       {error && (
-        <p role="alert" className="text-sm text-red-700 dark:text-red-300">
-          {error}
+        <p role="alert" className={`${CREATOR_ALERT} mt-4`}>
+          <AlertTriangle className="mt-0.5 w-4 h-4 shrink-0" aria-hidden="true" />
+          <span>{error}</span>
         </p>
       )}
-      <div className="flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap justify-end gap-2">
         <button
           type="button"
           className={CREATOR_SECONDARY_BUTTON}
@@ -158,24 +193,39 @@ const StaffRegistrationQueue = ({
   };
 
   return (
-    <section aria-labelledby="staff-queue-heading" className="space-y-3">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 id="staff-queue-heading" className="text-base font-semibold">
-          Teacher and school requests
+    <section aria-labelledby="staff-queue-heading">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <h3
+          id="staff-queue-heading"
+          className="t-section !normal-case !tracking-normal !text-sm text-[rgb(var(--color-text-muted))] light:text-slate-600 flex items-center gap-2"
+        >
+          <UserCheck className="w-3.5 h-3.5" aria-hidden="true" /> Teacher and school requests
         </h3>
-        <button type="button" className={CREATOR_SECONDARY_BUTTON} onClick={() => void load()}>
+        <button
+          type="button"
+          className="t-label inline-flex min-h-11 items-center gap-2 rounded-lg px-3 text-[rgb(var(--color-text-secondary))] transition-colors hover:bg-surface-light hover:text-[rgb(var(--color-text-primary))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:min-h-8"
+          onClick={() => void load()}
+        >
+          <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
           Refresh requests
         </button>
       </div>
-      <p className="text-sm">
+      <p className="text-[11px] text-[rgb(var(--color-text-dim))] light:text-slate-600 mb-3 max-w-xl">
         Verify the applicant’s staff role and school before approving access.
       </p>
       {error ? (
-        <p role="alert">{error}</p>
+        <p role="alert" className={CREATOR_ALERT}>
+          <AlertTriangle className="mt-0.5 w-4 h-4 shrink-0" aria-hidden="true" />
+          <span>{error}</span>
+        </p>
       ) : !requests ? (
-        <p role="status">Loading requests…</p>
+        <p role="status" className="text-sm text-[rgb(var(--color-text-secondary))]">
+          Loading requests…
+        </p>
       ) : requests.length === 0 ? (
-        <p className="text-sm">No pending requests.</p>
+        <p className="rounded-panel border border-dashed border-slate-300 px-4 py-5 text-center text-sm text-[rgb(var(--color-text-secondary))] dark:border-white/15">
+          No pending requests.
+        </p>
       ) : (
         <ul className="space-y-3">
           {requests.map((request) => (

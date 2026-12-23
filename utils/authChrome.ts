@@ -8,8 +8,8 @@
  * their error link for screen readers. One file means one screen, twice.
  *
  * These surfaces are written `light:`-override (dark base), like the rest of
- * the auth screens: they render before any user preference exists, and the
- * `.dark` class that `dark:` keys on is only set once someone is signed in.
+ * the auth screens. `dark:` works here too: index.tsx sets the `.dark` class it
+ * keys on before the first render.
  */
 
 /** The page. `my-auto` on `AUTH_COLUMN`, not `justify-center` here: centring

@@ -235,7 +235,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
         aria-modal="true"
         aria-labelledby={titleId}
         aria-describedby={noteId}
-        className="bg-[rgb(var(--color-bg-surface))] rounded-2xl shadow-lg w-full max-w-lg max-h-[90vh] flex flex-col border border-[rgb(var(--color-border-secondary))] clip-stable animate-fade-in-up overflow-hidden"
+        className="bg-[rgb(var(--color-bg-surface))] rounded-2xl shadow-lg w-full max-w-lg max-h-[90vh] flex flex-col border border-edge clip-stable animate-fade-in-up overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start gap-3 px-6 pt-6 pb-4">
@@ -283,7 +283,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                 className={`rounded-xl border-2 border-dashed p-5 text-center transition-colors ${
                   dragging
                     ? 'border-[rgb(var(--color-accent))] bg-[rgb(var(--color-accent))]/10'
-                    : 'border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface-inset))]'
+                    : 'border-edge bg-[rgb(var(--color-bg-surface-inset))]'
                 }`}
               >
                 <Upload className="w-6 h-6 mx-auto mb-2 text-[rgb(var(--color-text-muted))]" />
@@ -294,7 +294,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                   type="button"
                   onClick={() => inputRef.current?.click()}
                   disabled={files.length >= HANDWRITING_MAX_FILES}
-                  className="mt-3 py-2 px-4 rounded-lg text-sm font-semibold bg-[rgb(var(--color-bg-surface-light))] text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] hover:bg-white/10 disabled:opacity-40 transition"
+                  className="mt-3 py-2 px-4 rounded-lg text-sm font-semibold bg-[rgb(var(--color-bg-surface-light))] text-[rgb(var(--color-text-primary))] border border-edge hover:bg-white/10 disabled:opacity-40 transition"
                 >
                   Choose files
                 </button>
@@ -326,7 +326,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                   {files.map((file, index) => (
                     <li
                       key={`${file.name}-${index}`}
-                      className="flex items-center gap-3 rounded-lg bg-[rgb(var(--color-bg-surface-inset))] border border-[rgb(var(--color-border-secondary))] p-2"
+                      className="flex items-center gap-3 rounded-lg bg-[rgb(var(--color-bg-surface-inset))] border border-edge p-2"
                     >
                       {previews[index] ? (
                         <img
@@ -421,7 +421,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                   aria-label="Transcribed text"
                   rows={12}
                   spellCheck={false}
-                  className={`w-full rounded-xl bg-[rgb(var(--color-bg-surface-inset))] border border-[rgb(var(--color-border-secondary))] p-4 text-[rgb(var(--color-text-primary))] font-serif leading-relaxed focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]/40 resize-y ${codeMode ? 'font-mono whitespace-pre' : 'whitespace-pre-wrap'}`}
+                  className={`w-full rounded-xl bg-[rgb(var(--color-bg-surface-inset))] border border-edge p-4 text-[rgb(var(--color-text-primary))] font-serif leading-relaxed focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]/40 resize-y ${codeMode ? 'font-mono whitespace-pre' : 'whitespace-pre-wrap'}`}
                 />
               ) : (
                 <p className="text-sm text-[rgb(var(--color-text-secondary))] py-6 text-center">
@@ -432,7 +432,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
           )}
         </div>
 
-        <div className="px-6 py-4 bg-[rgb(var(--color-bg-surface-inset))]/50 border-t border-[rgb(var(--color-border-secondary))] flex flex-wrap items-center justify-end gap-2">
+        <div className="px-6 py-4 bg-[rgb(var(--color-bg-surface-inset))]/50 border-t border-edge flex flex-wrap items-center justify-end gap-2">
           {step === 'choose' && (
             <>
               {files.length > 0 && (
@@ -481,7 +481,7 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
                     <button
                       type="button"
                       onClick={() => apply('append')}
-                      className="py-2.5 px-4 rounded-lg text-sm font-semibold bg-[rgb(var(--color-bg-surface-light))] text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] hover:bg-white/10 transition"
+                      className="py-2.5 px-4 rounded-lg text-sm font-semibold bg-[rgb(var(--color-bg-surface-light))] text-[rgb(var(--color-text-primary))] border border-edge hover:bg-white/10 transition"
                     >
                       Add to the end
                     </button>

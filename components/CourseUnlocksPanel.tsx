@@ -142,9 +142,9 @@ const CELL = 'px-3 py-2 align-top text-sm text-[rgb(var(--color-text-primary))]'
 const HEAD_CELL =
   'px-3 py-2 text-left t-label text-[rgb(var(--color-text-muted))] border-b border-slate-200 dark:border-white/10';
 const SMALL_BUTTON =
-  'min-h-9 px-3 py-1.5 rounded-lg text-xs font-bold border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors disabled:opacity-50';
+  'min-h-9 px-3 py-1.5 rounded-lg text-xs font-bold border border-edge text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors disabled:opacity-50';
 const FIELD =
-  'min-h-10 px-3 py-2 rounded-lg text-sm bg-[rgb(var(--color-bg-surface-inset))] border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-primary))]';
+  'min-h-10 px-3 py-2 rounded-lg text-sm bg-[rgb(var(--color-bg-surface-inset))] border border-edge text-[rgb(var(--color-text-primary))]';
 
 const noopSubscribe = () => () => {};
 const readDemo = (): DemoState | null => (courseUnlocksDemoMode() ? getDemoState() : null);
@@ -418,7 +418,7 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
         <div
           role="tablist"
           aria-label="Course unlocks sections"
-          className="flex gap-1 px-4 sm:px-6 pt-3 border-b border-slate-200 dark:border-white/10 overflow-x-auto"
+          className="flex shrink-0 gap-1 px-4 sm:px-6 pt-3 border-b border-slate-200 dark:border-white/10 overflow-x-auto"
         >
           {tabs.map((t, i) => (
             <button
@@ -700,7 +700,7 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                     {snapshot.rows.map((r) => (
                       <li
                         key={r.id}
-                        className="rounded-xl border border-[rgb(var(--color-border-secondary))] p-3"
+                        className="rounded-xl border border-edge p-3"
                         data-testid="unlock-card"
                       >
                         <div className="flex items-start justify-between gap-3">

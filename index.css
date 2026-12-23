@@ -41,6 +41,10 @@ html {
   /* Added for component support */
   --color-bg-surface-inset: 13 18 29;
   --color-border-secondary: 255 255 255;
+  /* A finished border colour, alpha included: what `border-edge`, `divide-edge`
+     and `bg-edge` paint. `--color-border-secondary` above is pure white in this
+     theme and is only an alpha carrier, so used bare it drew stark white boxes. */
+  --color-edge: rgb(255 255 255 / 0.15);
 
   --color-text-primary: 243 244 246;
   --color-text-secondary: 209 213 219;
@@ -140,6 +144,9 @@ html {
   --color-bg-surface-elevated: 248 250 252;
   --color-bg-surface-inset: 231 237 244;
   --color-border-secondary: 100 116 139;
+  /* The carrier's own tone at full strength, which is what a bare border already
+     painted here: slate-500 clears 3:1 as a control's edge on paper. */
+  --color-edge: rgb(100 116 139);
 
   --color-text-primary: 15 23 42;
   --color-text-secondary: 51 65 85;
@@ -649,6 +656,30 @@ body.ai-busy .aurora {
   .animate-stair-rise {
     animation-delay: 0ms !important;
   }
+}
+
+/* A drop-down's arrow, drawn inside its padding rather than hard against the border
+   where the browser puts it. slate-500 clears 3:1 on both themes' field grounds. */
+.select-chevron {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.875rem center;
+  background-size: 1rem;
+}
+
+/* Tick boxes, radio buttons and drop-down lists are drawn by the browser, which
+   paints them for a light page unless told otherwise: an unticked box was a solid
+   white square on the dark theme. */
+input[type='checkbox'],
+input[type='radio'],
+select {
+  color-scheme: dark;
+}
+[data-theme='light'] input[type='checkbox'],
+[data-theme='light'] input[type='radio'],
+[data-theme='light'] select {
+  color-scheme: light;
 }
 
 /* Suppress the default outline for pointer interaction only. Keyboard

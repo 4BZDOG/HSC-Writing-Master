@@ -88,3 +88,22 @@ export const CREATOR_FIELD_LABEL =
  *  Safari zoom on focus. */
 export const CREATOR_INPUT =
   'block w-full rounded-xl border border-slate-300 dark:border-white/15 bg-white dark:bg-[rgb(var(--color-bg-surface-inset))] py-3 px-4 text-base sm:text-sm text-[rgb(var(--color-text-primary))] placeholder:text-[rgb(var(--color-text-dim))] focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))]';
+
+/** A `<select>` beside those inputs. The browser's own arrow sits hard against the
+ *  right border, so `select-chevron` (index.css) draws one inside the padding. */
+export const CREATOR_SELECT =
+  'select-chevron block w-full min-h-11 rounded-xl border border-slate-300 dark:border-white/15 bg-white dark:bg-[rgb(var(--color-bg-surface-inset))] py-3 pl-4 pr-11 text-base sm:text-sm text-[rgb(var(--color-text-primary))] disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))]';
+
+/** A row or card the reader picks from a set: a subject, an assignment mode, a kind of
+ *  school request. The chosen one is told by its edge AND its fill, never by hue
+ *  alone, and the caller still draws the control that says so to a screen reader. */
+export const creatorChoice = (chosen: boolean): string =>
+  `rounded-xl border transition-colors ${
+    chosen
+      ? 'border-indigo-500 bg-indigo-50 dark:border-indigo-400/60 dark:bg-indigo-500/15'
+      : 'border-slate-300 bg-surface-elevated can-hover:hover:border-slate-400 dark:border-white/10 dark:bg-white/[0.03] dark:can-hover:hover:border-white/25'
+  }`;
+
+/** What went wrong, above the fields it is about. */
+export const CREATOR_ALERT =
+  'flex items-start gap-2.5 rounded-xl border border-red-300 bg-red-50 text-red-800 dark:border-red-500/30 dark:bg-red-500/10 dark:text-red-200 px-4 py-3 text-sm leading-relaxed';

@@ -914,6 +914,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
           <Breadcrumb items={crumbs} />
         </div>
       )}
+      {/* Focus Mode has no row across both cards, so there it stays over the writing card. */}
+      {!isFocusMode && courseLockNotice}
 
       {/* Two explicit rows on lg so the right panel spans beside both the
           prompt (row 1) and the reference material (row 2). On mobile the DOM
@@ -1066,7 +1068,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
         )}
 
         <WorkspaceRightPanel
-          courseLockNotice={courseLockNotice}
+          courseLockNotice={isFocusMode ? courseLockNotice : undefined}
           onOpenProgressReport={() => modalHandlers.openModal('progressReport')}
           isFocusMode={isFocusMode}
           focusMinHeight={

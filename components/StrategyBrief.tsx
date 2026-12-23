@@ -130,8 +130,8 @@ const PALETTES = {
     secondary: 'text-[rgb(var(--color-text-secondary))]',
     primary: 'text-[rgb(var(--color-text-primary))]',
     muted: 'text-[rgb(var(--color-text-muted))]',
-    rule: 'border-[rgb(var(--color-border-secondary))]',
-    divider: 'bg-[rgb(var(--color-border-secondary))]',
+    rule: 'border-edge',
+    divider: 'bg-edge',
     // The sizes it has always had: this surface sits in a panel beside prose
     // set at the same 12–13px, and is read at a glance.
     lead: 'text-[13px]',

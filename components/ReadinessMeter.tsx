@@ -47,23 +47,28 @@ const ReadinessMeter: React.FC<ReadinessMeterProps> = React.memo(
           // Each label is kept whole. In the 1280px two-column layout the meter is
           // narrow, and "Draft readiness" and "Start writing" each broke onto two
           // lines. Now the word drops under the name when there is no room beside it.
-          <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 w-full max-w-[22rem] whitespace-nowrap text-[rgb(var(--color-text-secondary))]">
-            {onOpenChecks ? (
-              <button
-                type="button"
-                onClick={onOpenChecks}
-                aria-label="Draft readiness, open writing checks"
-                title="Check length, syllabus terms and structure"
-                className="t-label -my-2 py-2 inline-flex items-center gap-1 hover:underline underline-offset-4"
-              >
-                Draft readiness <ChevronDown aria-hidden="true" className="h-3.5 w-3.5" />
-              </button>
-            ) : (
-              <span className="t-label">Draft readiness</span>
-            )}
-            <span className="t-label text-[rgb(var(--color-text-muted))] light:text-slate-600">
-              {label}
-            </span>
+          // The labels take the whole row, so the track is always under them. Capped at
+          // the row itself, a meter wider than the cap (anyone with no markings count
+          // beside it) had room for a stub of track after the word.
+          <div className="w-full">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 max-w-[22rem] whitespace-nowrap text-[rgb(var(--color-text-secondary))]">
+              {onOpenChecks ? (
+                <button
+                  type="button"
+                  onClick={onOpenChecks}
+                  aria-label="Draft readiness, open writing checks"
+                  title="Check length, syllabus terms and structure"
+                  className="t-label -my-2 py-2 inline-flex items-center gap-1 hover:underline underline-offset-4"
+                >
+                  Draft readiness <ChevronDown aria-hidden="true" className="h-3.5 w-3.5" />
+                </button>
+              ) : (
+                <span className="t-label">Draft readiness</span>
+              )}
+              <span className="t-label text-[rgb(var(--color-text-muted))] light:text-slate-600">
+                {label}
+              </span>
+            </div>
           </div>
         )}
         <div

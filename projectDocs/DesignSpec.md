@@ -197,7 +197,7 @@ valid and existing components are **not** being migrated, because `App.tsx`
 maintains both the `.dark` class and `[data-theme='light']`. Expect to meet
 both idioms; write the new one.
 
-**4. Three guards cover what rules 0–3 cannot see.** Each was added after a
+**4. Four guards cover what rules 0–3 cannot see.** Each was added after a
 round-1 defect that no committed test could have caught:
 
 - **`npm run check:build`** (in `test:all`) runs `vite build` and the two chunk
@@ -214,6 +214,17 @@ round-1 defect that no committed test could have caught:
   shadow and no 1.1:1 step, is a defect: the white slab on the white page that
   rule 0 describes. It walks computed styles and hit-tests, not pixels, so it is
   deterministic and names the element.
+- **A border carries its own alpha** (`edgeToken.test.ts`).
+  `--color-border-secondary` is pure white in the dark theme, because it is only
+  ever meant to be thinned (`…]/20`). Written bare it is a solid white box in
+  dark and looks right in light, which is how 99 of them reached 31 files. Reach
+  for `border-edge`, `divide-edge` or `bg-edge`: finished in both themes.
+
+The browser draws tick boxes, radio buttons and drop-down lists itself, and
+paints them for a light page unless told otherwise. `index.css` sets their
+`color-scheme` once per theme, so a call site adds only an `accent-*`. A
+drop-down in a dialog takes `CREATOR_SELECT`, whose arrow sits inside the
+padding instead of against the border.
 
 ## 3. Component Patterns
 
@@ -328,6 +339,16 @@ verb guide, and is not repeated by either.
 - **Header toolbar buttons are 32px from `sm`,** and 44px below, which is the touch size.
   The mode labels "Coach", "Exam" and "Focus" are spelt out from 1600px wide; below that they
   are icons, so the tray stays on one line and the header keeps its height.
+
+### A notice on the writing card is one line
+
+The card has a fixed height, so whatever is added above the writing area is taken
+from it. Draft sync listed the versions it had kept there in full, and a response
+with two of them had nowhere left to write. A notice says what happened in one
+line, with one button; what there is to read or choose opens in a dialog
+(`DraftSyncPanel` and `DraftVersionsModal`). A notice about the question rather
+than the draft, such as `CourseLockNotice`, goes across both cards, or the writing
+card starts lower than the question beside it.
 
 ### Focus Mode and Exam Mode on desktop
 

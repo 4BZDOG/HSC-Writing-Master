@@ -312,7 +312,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
         {/* The head stays put while the body scrolls. Its tabs sit on its bottom
             edge, so the selected one opens onto the body beneath it. */}
         <header
-          className={`${HERO_HEAD_WASH} flex-shrink-0 px-5 sm:px-7 pt-4 ${hasTabs ? 'pb-0' : 'pb-4'} border-b border-[rgb(var(--color-border-secondary))]`}
+          className={`${HERO_HEAD_WASH} flex-shrink-0 px-5 sm:px-7 pt-4 ${hasTabs ? 'pb-0' : 'pb-4'} border-b border-edge`}
         >
           <div className="flex items-start gap-4">
             <div aria-hidden="true" className={`${HERO_TILE} ${LADDER_SOLID}`}>
@@ -373,7 +373,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
                     onClick={() => setActiveCode(outcome.code)}
                     className={`min-h-11 px-4 rounded-t-xl text-sm font-bold whitespace-nowrap inline-flex items-center gap-1.5 border border-b-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent ${
                       isActive
-                        ? 'bg-[rgb(var(--color-bg-surface))] border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-primary))]'
+                        ? 'bg-[rgb(var(--color-bg-surface))] border-edge text-[rgb(var(--color-text-primary))]'
                         : 'border-transparent text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))]/60'
                     }`}
                   >
@@ -590,7 +590,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
 
         {/* The explicit writing action moves focus to the draft. Dismissal returns to the opener. */}
         {(hasTabs || onWrite) && (
-          <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex flex-wrap items-center justify-end gap-2 rounded-b-surface flex-shrink-0">
+          <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-edge flex flex-wrap items-center justify-end gap-2 rounded-b-surface flex-shrink-0">
             {hasTabs && (
               <>
                 <button

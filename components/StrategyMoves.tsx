@@ -100,8 +100,8 @@ const StrategyMoves: React.FC<StrategyMovesProps> = ({
   // The rules between the parts. Light uses the border token, which is slate-500
   // there, the card's own edge. Dark's token is pure white, brighter than the
   // card's white/40 edge, so the rules step down to white/20.
-  const divider = 'divide-[rgb(var(--color-border-secondary))] dark:divide-white/20';
-  const edge = 'border-[rgb(var(--color-border-secondary))] dark:border-white/20';
+  const divider = 'divide-edge dark:divide-white/20';
+  const edge = 'border-edge dark:border-white/20';
 
   const methodSection = method.length > 0 && (
     <section key="method" className={sectionClass}>
@@ -131,7 +131,7 @@ const StrategyMoves: React.FC<StrategyMovesProps> = ({
                   {!isLast && (
                     <span
                       aria-hidden="true"
-                      className="my-1 w-px flex-1 bg-[rgb(var(--color-border-secondary))] dark:bg-white/20"
+                      className="my-1 w-px flex-1 bg-edge dark:bg-white/20"
                     />
                   )}
                 </div>

@@ -95,7 +95,7 @@ const SyllabusNavBar: React.FC<SyllabusNavBarProps> = ({
           </span>
           <div className="t-label hidden xl:flex items-center gap-2.5 text-[rgb(var(--color-text-muted))]">
             <span className="band-chip rounded-lg px-2 py-0.5">{marks}</span>
-            <span className="w-px h-3.5 bg-[rgb(var(--color-border-secondary))]" />
+            <span className="w-px h-3.5 bg-edge" />
             <span
               className={`band-chip flex items-center gap-1.5 rounded-lg px-2 py-0.5 ${band.text}`}
             >

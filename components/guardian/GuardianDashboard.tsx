@@ -35,7 +35,7 @@ const CARD =
   'min-w-0 rounded-panel border border-slate-300 bg-surface shadow-sm dark:border-white/10 dark:bg-white/[0.03] dark:shadow-none p-5 sm:p-6';
 
 const BUTTON_QUIET =
-  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl border border-secondary bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation select-none transition-colors disabled:cursor-wait disabled:text-muted';
+  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl border border-edge bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation select-none transition-colors disabled:cursor-wait disabled:text-muted';
 
 const BUTTON_PLUS =
   't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl bg-amber-700 text-white shadow-sm dark:bg-amber-600 dark:text-slate-950 can-hover:hover:bg-amber-800 dark:can-hover:hover:bg-amber-500 active:scale-[0.98] transition-colors touch-manipulation select-none disabled:cursor-wait disabled:bg-surface-light disabled:text-muted';
@@ -155,14 +155,14 @@ const ChildCard: React.FC<ChildCardProps> = ({ student, prices, onRemove }) => {
           <span
             className={`t-label px-2.5 py-1 rounded-full border ${
               student.plan === 'free'
-                ? 'border-secondary bg-surface-inset text-secondary'
+                ? 'border-edge bg-surface-inset text-secondary'
                 : 'border-amber-500/40 bg-amber-100 text-amber-800 dark:bg-amber-400/15 dark:text-amber-400'
             }`}
           >
             {planChipLabel(student.plan)}
           </span>
           {student.paidByMe && (
-            <span className="t-label px-2.5 py-1 rounded-full border border-secondary bg-surface-elevated text-primary">
+            <span className="t-label px-2.5 py-1 rounded-full border border-edge bg-surface-elevated text-primary">
               Paid by you
             </span>
           )}
@@ -172,7 +172,7 @@ const ChildCard: React.FC<ChildCardProps> = ({ student, prices, onRemove }) => {
       <p className="text-sm leading-relaxed text-secondary">{planSentence(student)}</p>
 
       {offersPurchase && (
-        <div className="space-y-3 rounded-xl border border-secondary bg-surface-inset p-4">
+        <div className="space-y-3 rounded-xl border border-edge bg-surface-inset p-4">
           {options.length > 1 && (
             <div
               role="group"
@@ -190,7 +190,7 @@ const ChildCard: React.FC<ChildCardProps> = ({ student, prices, onRemove }) => {
                     className={`text-left rounded-xl border px-3 py-2 touch-manipulation select-none transition-colors min-h-11 ${
                       selected
                         ? 'border-accent bg-surface text-primary'
-                        : 'border-secondary bg-surface text-secondary can-hover:hover:bg-surface-elevated'
+                        : 'border-edge bg-surface text-secondary can-hover:hover:bg-surface-elevated'
                     }`}
                   >
                     <span className="block text-sm font-semibold">
@@ -244,7 +244,7 @@ const ChildCard: React.FC<ChildCardProps> = ({ student, prices, onRemove }) => {
 
       <GuardianChildProgress studentId={student.studentId} name={student.displayName} />
 
-      <footer className="flex justify-end border-t border-secondary pt-4">
+      <footer className="flex justify-end border-t border-edge pt-4">
         <button
           type="button"
           onClick={() => onRemove(student)}
@@ -510,7 +510,7 @@ const GuardianDashboard: React.FC<GuardianDashboardProps> = ({
                     placeholder="XXXX-XXXX"
                     aria-describedby="guardian-link-code-hint"
                     aria-invalid={linkError ? true : undefined}
-                    className="min-h-11 flex-1 min-w-0 rounded-xl border border-secondary bg-surface-inset px-3 py-2 font-mono text-base tracking-wider text-primary"
+                    className="min-h-11 flex-1 min-w-0 rounded-xl border border-edge bg-surface-inset px-3 py-2 font-mono text-base tracking-wider text-primary"
                   />
                   <button
                     type="submit"

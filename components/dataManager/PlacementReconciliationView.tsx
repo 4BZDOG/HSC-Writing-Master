@@ -164,12 +164,12 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
   const getStatusStyle = (p: GroupPlacement) => {
     if (p.skipped) return 'border-amber-500/30 bg-amber-500/5';
     if (p.topicId && p.subTopicId && p.dotPointId) return 'border-emerald-500/30 bg-emerald-500/5';
-    return 'border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface))]/50';
+    return 'border-edge bg-[rgb(var(--color-bg-surface))]/50';
   };
 
   return (
     <div className="flex flex-col h-full">
-      <div className="px-6 md:px-8 py-5 md:py-6 border-b border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface-inset))]/30 flex-shrink-0">
+      <div className="px-6 md:px-8 py-5 md:py-6 border-b border-edge bg-[rgb(var(--color-bg-surface-inset))]/30 flex-shrink-0">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h3 className="text-lg font-bold text-[rgb(var(--color-text-primary))] flex items-center gap-2">
@@ -252,7 +252,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                   id="bulk-topic"
                   value={bulkPlacement.topicId || ''}
                   onChange={(e) => setBulkPlacement({ topicId: e.target.value || undefined })}
-                  className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors"
+                  className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors"
                 >
                   <option value="">Select topic…</option>
                   {bulkCourse.topics.map((t) => (
@@ -279,7 +279,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                     }))
                   }
                   disabled={!bulkPlacement.topicId}
-                  className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors disabled:opacity-40"
+                  className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors disabled:opacity-40"
                 >
                   <option value="">
                     {bulkPlacement.topicId ? 'Select sub-topic…' : 'Choose a topic first'}
@@ -311,7 +311,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                     }))
                   }
                   disabled={!bulkPlacement.subTopicId}
-                  className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors disabled:opacity-40"
+                  className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors disabled:opacity-40"
                 >
                   <option value="">
                     {bulkPlacement.subTopicId ? 'Select dot point…' : 'Choose a sub-topic first'}
@@ -470,7 +470,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                             onChange={(e) =>
                               updatePlacement(group.id, { topicId: e.target.value || undefined })
                             }
-                            className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))] transition-colors"
+                            className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))] transition-colors"
                           >
                             <option value="">Select topic…</option>
                             {topics.map((t) => (
@@ -497,7 +497,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                               })
                             }
                             disabled={!placement.topicId}
-                            className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))] transition-colors disabled:opacity-40"
+                            className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))] transition-colors disabled:opacity-40"
                           >
                             <option value="">
                               {placement.topicId ? 'Select sub-topic…' : 'Choose a topic first'}
@@ -526,7 +526,7 @@ const PlacementReconciliationView: React.FC<PlacementReconciliationViewProps> = 
                               })
                             }
                             disabled={!placement.subTopicId}
-                            className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))] transition-colors disabled:opacity-40"
+                            className="w-full bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-2.5 sm:p-2 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))] transition-colors disabled:opacity-40"
                           >
                             <option value="">
                               {placement.subTopicId

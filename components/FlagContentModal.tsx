@@ -115,7 +115,7 @@ const FlagContentModal: React.FC<FlagContentModalProps> = ({
       >
         {/* The head stays put while a long report scrolls beneath it. Amber is the
             app's colour for "needs a look", the same as the Flagged chip. */}
-        <header className="flex-shrink-0 flex items-start gap-4 px-5 sm:px-6 pt-5 pb-4 border-b border-[rgb(var(--color-border-secondary))] bg-amber-100 dark:bg-amber-500/10">
+        <header className="flex-shrink-0 flex items-start gap-4 px-5 sm:px-6 pt-5 pb-4 border-b border-edge bg-amber-100 dark:bg-amber-500/10">
           <div
             aria-hidden="true"
             className="w-10 h-10 rounded-tile flex items-center justify-center shrink-0 bg-amber-200 border border-amber-500/50 text-amber-800 dark:bg-amber-500/20 dark:border-amber-500/40 dark:text-amber-400"
@@ -208,7 +208,7 @@ const FlagContentModal: React.FC<FlagContentModalProps> = ({
           )}
         </div>
 
-        <div className="flex-shrink-0 px-5 sm:px-6 py-3 sm:py-4 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-[rgb(var(--color-border-secondary))] flex justify-end gap-3 rounded-b-surface">
+        <div className="flex-shrink-0 px-5 sm:px-6 py-3 sm:py-4 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-edge flex justify-end gap-3 rounded-b-surface">
           <button
             type="button"
             onClick={onClose}

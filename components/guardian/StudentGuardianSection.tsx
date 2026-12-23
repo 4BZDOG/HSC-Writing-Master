@@ -53,7 +53,7 @@ export const showGuardianSection = (user: User): boolean =>
   guardianAvailable() && user.role === 'user';
 
 const BUTTON_QUIET =
-  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl border border-secondary bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation select-none transition-colors disabled:cursor-wait disabled:text-muted';
+  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl border border-edge bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation select-none transition-colors disabled:cursor-wait disabled:text-muted';
 
 const BUTTON_PLUS =
   't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl bg-amber-700 text-white shadow-sm dark:bg-amber-600 dark:text-slate-950 can-hover:hover:bg-amber-800 dark:can-hover:hover:bg-amber-500 active:scale-[0.98] transition-colors touch-manipulation select-none disabled:cursor-wait disabled:bg-surface-light disabled:text-muted';
@@ -153,7 +153,7 @@ const StudentGuardianSection: React.FC = () => {
           </button>
 
           {invite && (
-            <div className="space-y-2 rounded-xl border border-secondary bg-surface-inset p-4">
+            <div className="space-y-2 rounded-xl border border-edge bg-surface-inset p-4">
               <p className="font-mono text-2xl font-bold tracking-widest tabular-nums text-primary select-all break-all">
                 {invite.code}
               </p>
@@ -173,7 +173,7 @@ const StudentGuardianSection: React.FC = () => {
           )}
         </div>
 
-        <div className="space-y-3 border-t border-secondary pt-5">
+        <div className="space-y-3 border-t border-edge pt-5">
           <h4 className="text-sm font-semibold text-primary">Linked parents and guardians</h4>
 
           {guardians === null && !listError && (
@@ -207,7 +207,7 @@ const StudentGuardianSection: React.FC = () => {
                 return (
                   <li
                     key={guardian.guardianId}
-                    className="flex flex-col gap-3 rounded-xl border border-secondary bg-surface-inset p-4"
+                    className="flex flex-col gap-3 rounded-xl border border-edge bg-surface-inset p-4"
                   >
                     <div className="min-w-0">
                       <p className="font-semibold text-primary break-words">
