@@ -30,7 +30,7 @@ const Row: React.FC<{
   return (
     <label
       htmlFor={id}
-      className="flex items-start gap-3 px-3 py-2.5 min-h-11 rounded-xl hover:bg-slate-100 dark:hover:bg-white/5 cursor-pointer transition-colors"
+      className="flex items-start gap-3 px-3 py-2.5 min-h-11 rounded-xl hover:bg-surface-inset cursor-pointer transition-colors"
     >
       <input
         id={id}
@@ -43,17 +43,15 @@ const Row: React.FC<{
         className={`mt-0.5 w-4 h-4 shrink-0 rounded-lg border flex items-center justify-center transition-all peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 ${
           checked
             ? 'bg-indigo-600 border-indigo-600 text-white'
-            : 'border-slate-500 dark:border-white/30'
+            : 'border-slate-500 dark:border-white/40'
         }`}
         aria-hidden="true"
       >
         {checked && <Check className="w-3 h-3" strokeWidth={3} />}
       </span>
       <span className="min-w-0">
-        <span className="block text-xs font-bold text-slate-800 dark:text-slate-100">{label}</span>
-        <span className="block text-xs leading-snug text-slate-600 dark:text-slate-400 mt-0.5">
-          {hint}
-        </span>
+        <span className="block text-xs font-bold text-primary">{label}</span>
+        <span className="block text-xs leading-snug text-secondary mt-0.5">{hint}</span>
       </span>
     </label>
   );
@@ -218,26 +216,26 @@ const PdfExportOptions: React.FC<PdfExportOptionsProps> = ({
       role="dialog"
       aria-label="PDF export options"
       style={{ left: anchor.left, top: anchor.top, width: PANEL_WIDTH }}
-      className="fixed z-popover max-w-[calc(100vw-2rem)] p-2 rounded-2xl bg-surface-elevated border border-slate-200 dark:border-white/10 shadow-lg animate-fade-in text-left"
+      className="fixed z-popover max-w-[calc(100vw-2rem)] p-2 rounded-panel bg-surface-elevated border border-edge shadow-lg animate-fade-in text-left"
     >
       <div className="flex items-center gap-2 px-3 py-2">
-        <Settings2 className="w-3.5 h-3.5 text-slate-600 dark:text-slate-400" aria-hidden="true" />
-        <span className="t-label text-slate-600 dark:text-slate-400">Export options</span>
+        <Settings2 className="w-3.5 h-3.5 text-secondary" aria-hidden="true" />
+        <span className="t-label text-secondary">Export options</span>
         <button
           onClick={onClose}
           aria-label="Close export options"
-          className="ml-auto inline-flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 sm:p-1 rounded-lg text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/10 transition-colors"
+          className="ml-auto inline-flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 sm:p-1 rounded-lg text-secondary hover:text-primary hover:bg-surface-inset transition-colors"
         >
           <X className="w-3.5 h-3.5" />
         </button>
       </div>
 
       <div className="px-3 py-2">
-        <span className="t-label block text-slate-600 dark:text-slate-400 mb-1.5">Paper</span>
+        <span className="t-label block text-secondary mb-1.5">Paper</span>
         <div
           role="group"
           aria-label="Page size"
-          className="flex gap-1 p-1 rounded-xl bg-slate-100 dark:bg-black/30"
+          className="flex gap-1 p-1 rounded-xl bg-surface-inset"
         >
           {(
             [
@@ -253,8 +251,8 @@ const PdfExportOptions: React.FC<PdfExportOptionsProps> = ({
               title={dims}
               className={`flex-1 min-h-11 sm:min-h-0 px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
                 value.pageSize === size
-                  ? 'bg-white dark:bg-white/15 text-slate-900 dark:text-white shadow-sm'
-                  : 'text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white'
+                  ? 'bg-surface-elevated text-primary shadow-sm'
+                  : 'text-secondary hover:text-primary'
               }`}
             >
               {label}
@@ -282,18 +280,12 @@ const PdfExportOptions: React.FC<PdfExportOptionsProps> = ({
         onChange={(v) => set('showFields', v)}
       />
 
-      <div className="flex items-center gap-3 px-3 py-2.5 border-t border-slate-200 dark:border-white/10 mt-1">
-        <FileText
-          className="w-3.5 h-3.5 text-slate-600 dark:text-slate-400 shrink-0"
-          aria-hidden="true"
-        />
-        <label
-          htmlFor="pdf-copies"
-          className="text-xs font-bold text-slate-800 dark:text-slate-100"
-        >
+      <div className="flex items-center gap-3 px-3 py-2.5 border-t border-slate-300 dark:border-white/15 mt-1">
+        <FileText className="w-3.5 h-3.5 text-secondary shrink-0" aria-hidden="true" />
+        <label htmlFor="pdf-copies" className="text-xs font-bold text-primary">
           Copies
         </label>
-        <span className="text-xs text-slate-600 dark:text-slate-400">for a class set</span>
+        <span className="text-xs text-secondary">for a class set</span>
         <input
           id="pdf-copies"
           type="number"
@@ -306,7 +298,7 @@ const PdfExportOptions: React.FC<PdfExportOptionsProps> = ({
           onKeyDown={(e) => {
             if (e.key === 'Enter') e.currentTarget.blur();
           }}
-          className="ml-auto w-16 min-h-11 sm:min-h-0 px-2 py-1 rounded-lg text-base sm:text-xs font-bold text-right tabular-nums bg-slate-100 dark:bg-black/30 border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+          className="ml-auto w-16 min-h-11 sm:min-h-0 px-2 py-1 rounded-lg text-base sm:text-xs font-bold text-right tabular-nums bg-surface-inset border border-slate-500 dark:border-white/40 text-primary focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
         />
       </div>
     </div>,

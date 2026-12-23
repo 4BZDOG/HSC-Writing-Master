@@ -43,7 +43,6 @@ const heading = (id: string): ContentBlock => ({
   fullWidth: true,
   runs: [{ text: id, baseFontPt: 9, style: 'bold' }],
   icon: 'trend',
-  display: true,
   basePadTop: 4.6,
   basePadBottom: 2,
 });

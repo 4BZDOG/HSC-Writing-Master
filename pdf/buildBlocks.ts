@@ -241,7 +241,6 @@ const heading = (
   id: nid('h'),
   runs: [run(label, 9, { style: 'bold', color: COLORS.ink })],
   icon,
-  display: true,
   accent,
   basePadTop: 3.4,
   basePadBottom: 2,
@@ -446,7 +445,7 @@ export const buildEvaluationBlocks = (
   // Boxed, and boxed the same way the rewrite below is, because the whole point
   // of carrying both is that a reader can hold them against each other.
   if (data.studentAnswer && data.studentAnswer.trim()) {
-    blocks.push({ ...heading('Your Response', 'pen'), fullWidth: true });
+    blocks.push({ ...heading('Your response', 'pen'), fullWidth: true });
     blocks.push({
       kind: 'paragraph',
       id: nid('ans'),
@@ -533,7 +532,7 @@ export const buildEvaluationBlocks = (
 
   // 4. Coach's tip ----------------------------------------------------------
   if (data.quickTip && data.quickTip.trim()) {
-    blocks.push(heading("Coach's Tip", 'bulb'));
+    blocks.push(heading("Coach's tip", 'bulb'));
     blocks.push({
       kind: 'paragraph',
       id: nid('tip'),
@@ -553,7 +552,7 @@ export const buildEvaluationBlocks = (
 
   // 5. Marker's commentary --------------------------------------------------
   if (data.overallFeedback && data.overallFeedback.trim()) {
-    blocks.push(heading("Marker's Commentary", 'speech'));
+    blocks.push(heading("Marker's commentary", 'speech'));
     blocks.push({
       kind: 'paragraph',
       id: nid('comm'),
@@ -567,7 +566,7 @@ export const buildEvaluationBlocks = (
 
   // 6. Strengths ------------------------------------------------------------
   if (data.strengths?.length) {
-    blocks.push(heading('Strong Evidence', 'check'));
+    blocks.push(heading('Strong evidence', 'check'));
     data.strengths.forEach((str) =>
       blocks.push({
         kind: 'listItem',
@@ -590,7 +589,7 @@ export const buildEvaluationBlocks = (
   // from a printed report they read once — the same words, doing more.
   if (data.improvements?.length) {
     // The screen's own heading. "Next Steps" names the action; this names the list.
-    blocks.push(heading('Areas for Growth', 'arrow'));
+    blocks.push(heading('Areas for growth', 'arrow'));
     data.improvements.forEach((im) =>
       blocks.push({
         kind: 'listItem',
@@ -606,7 +605,7 @@ export const buildEvaluationBlocks = (
 
   // 8. Criteria breakdown (continuous numbering) ----------------------------
   if (data.criteria?.length) {
-    blocks.push(heading('Criteria Breakdown', 'bars'));
+    blocks.push(heading('Criteria breakdown', 'bars'));
     data.criteria.forEach((c, i) =>
       blocks.push({
         kind: 'criterion',
@@ -660,13 +659,13 @@ export const buildEvaluationBlocks = (
     blocks.push(spacer(2));
     blocks.push({
       ...heading(
-        `Improved Response — ${exMark}/${data.totalMarks} · Band ${exBand} ${getBandName(exBand)}`,
+        `Improved response — ${exMark}/${data.totalMarks} · Band ${exBand} ${getBandName(exBand)}`,
         'sparkle',
         exemplarAccent
       ),
       fullWidth: true,
     });
-    // Framed exactly as "Your Response" is, in the band's colour rather than
+    // Framed exactly as "Your response" is, in the band's colour rather than
     // slate: the pair is the comparison the whole report is building towards.
     blocks.push({
       kind: 'paragraph',
@@ -910,7 +909,7 @@ export const buildEvaluationBlocks = (
   // AI cannot, on the same sheet, so the two do not drift apart in a folder.
   if (data.markerNotes) {
     blocks.push(spacer(2));
-    blocks.push({ ...heading("Marker's Notes", 'notes'), fullWidth: true });
+    blocks.push({ ...heading("Marker's notes", 'notes'), fullWidth: true });
     blocks.push({
       kind: 'paragraph',
       id: nid('notes'),
