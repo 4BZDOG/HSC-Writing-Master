@@ -1540,14 +1540,21 @@ a:focus-visible,
   container-type: inline-size;
 }
 /* The prompt and response share a footer baseline. Leave room for the
-   code buttons and flag when the two cards share the screen. */
+   code buttons and flag when the two cards share the screen, so the caption
+   is hidden in that band (25rem to 29rem, or to 37rem for two codes). Below
+   25rem the chips wrap onto a line of their own with room to spare, so the
+   caption stays and a lone code is not left unexplained on a phone. */
 @container (max-width: 29rem) {
-  .outcome-caption,
   .brief-hint {
     display: none;
   }
 }
-@container (max-width: 37rem) {
+@container (min-width: 25rem) and (max-width: 29rem) {
+  .outcome-caption {
+    display: none;
+  }
+}
+@container (min-width: 25rem) and (max-width: 37rem) {
   .outcome-footer-chips[data-count='2'] .outcome-caption {
     display: none;
   }

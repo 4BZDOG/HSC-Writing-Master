@@ -1754,9 +1754,9 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                   className="outcome-footer-chips flex flex-wrap gap-2"
                 >
                   {/* Said once for the group, not before each code: the codes say which
-                      outcomes apply. On a phone it stays for screen readers only, because
-                      the footer has no room for it. */}
-                  <span className="outcome-caption t-label self-center text-[rgb(var(--color-text-muted))] max-sm:sr-only">
+                      outcomes apply. Shown wherever the chips have room for it; hidden
+                      only in the narrow two-column band (`.outcome-caption` in index.css). */}
+                  <span className="outcome-caption t-label self-center text-[rgb(var(--color-text-muted))]">
                     {linkedOutcomes.length === 1 ? 'Syllabus outcome' : 'Syllabus outcomes'}
                   </span>
                   {linkedOutcomes.map((outcome) => (

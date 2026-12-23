@@ -287,7 +287,11 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
   const year = activeOutcome.year ? yearShortLabel(activeOutcome.year) : null;
   const caption = [
     'Read before you write',
-    hasTabs ? `Outcome ${activeIndex + 1} of ${outcomes.length}` : 'Syllabus outcome',
+    // Non-breaking spaces keep "Outcome 1 of 2" on one line when the caption wraps
+    // on a phone, instead of splitting it as "Outcome 1 / of 2".
+    hasTabs
+      ? `Outcome\u00A0${activeIndex + 1}\u00A0of\u00A0${outcomes.length}`
+      : 'Syllabus outcome',
     year,
   ]
     .filter(Boolean)
@@ -588,37 +592,20 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
           </section>
         </div>
 
-        {/* The explicit writing action moves focus to the draft. Dismissal returns to the opener. */}
-        {(hasTabs || onWrite) && (
+        {/* The explicit writing action moves focus to the draft. Dismissal returns to the opener.
+            Moving between outcomes is the tab row above (click, arrow keys, Home and End):
+            it always fits, because a question links two outcomes at most, so a pager
+            here said the same thing twice and wrapped onto its own row on a phone. */}
+        {onWrite && (
           <div className="px-5 sm:px-6 py-2 sm:py-3 bg-[rgb(var(--color-bg-surface-elevated))] border-t border-edge flex flex-wrap items-center justify-end gap-2 rounded-b-surface flex-shrink-0">
-            {hasTabs && (
-              <>
-                <button
-                  type="button"
-                  onClick={() => focusTab(activeIndex - 1)}
-                  className="min-h-11 sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
-                >
-                  Previous outcome
-                </button>
-                <button
-                  type="button"
-                  onClick={() => focusTab(activeIndex + 1)}
-                  className="min-h-11 sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
-                >
-                  Next outcome
-                </button>
-              </>
-            )}
-            {onWrite && (
-              <button
-                type="button"
-                onClick={onWrite}
-                className={`${LADDER_SOLID} ml-auto flex items-center gap-2 min-h-11 px-4 py-2 rounded-xl font-bold text-sm`}
-              >
-                <PenLine className="w-4 h-4" aria-hidden="true" />
-                Go to my response
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={onWrite}
+              className={`${LADDER_SOLID} ml-auto flex items-center gap-2 min-h-11 px-4 py-2 rounded-xl font-bold text-sm`}
+            >
+              <PenLine className="w-4 h-4" aria-hidden="true" />
+              Go to my response
+            </button>
           </div>
         )}
       </div>
