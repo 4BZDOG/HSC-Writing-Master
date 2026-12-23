@@ -78,7 +78,7 @@ export interface ProgressReportModalProps {
  * shorter one is hard to hit.
  */
 const SELECT_CLASS =
-  'w-full min-w-0 min-h-11 sm:min-h-0 px-3 py-2.5 rounded-xl bg-surface-inset border border-slate-500 dark:border-primary text-base sm:text-sm text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:opacity-50 disabled:cursor-not-allowed aria-disabled:opacity-50 aria-disabled:cursor-not-allowed';
+  'select-chevron w-full min-w-0 min-h-11 sm:min-h-0 pl-3 pr-9 py-2.5 rounded-xl bg-surface-inset border border-slate-500 dark:border-white/40 text-base sm:text-sm text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:opacity-50 disabled:cursor-not-allowed aria-disabled:opacity-50 aria-disabled:cursor-not-allowed';
 
 const FOCUS_RING =
   'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent motion-reduce:transition-none';
@@ -116,8 +116,8 @@ const ReportCheck: React.FC<{
       aria-hidden="true"
       className={`mt-0.5 w-4 h-4 shrink-0 rounded-lg border flex items-center justify-center transition-colors motion-reduce:transition-none peer-focus-visible:ring-2 peer-focus-visible:ring-accent ${
         checked
-          ? 'bg-accent border-accent text-white dark:text-slate-950'
-          : 'bg-surface-inset border-slate-500 dark:border-primary'
+          ? 'bg-indigo-600 border-indigo-600 text-white'
+          : 'bg-surface-inset border-slate-500 dark:border-white/40'
       }`}
     >
       {checked && <Check className="w-3 h-3" strokeWidth={3} />}
@@ -701,7 +701,7 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
               disabled={downloadDisabled}
               aria-busy={exporting}
               aria-describedby={statusId}
-              className={`shrink-0 ${TOUCH} px-5 py-2.5 rounded-xl text-sm font-bold flex items-center justify-center gap-2 bg-[rgb(var(--color-accent))] text-white dark:text-slate-950 shadow-sm transition-colors can-hover:hover:bg-[rgb(var(--color-accent-dark))] dark:can-hover:hover:bg-[rgb(var(--color-accent-glow))] disabled:opacity-50 disabled:cursor-not-allowed ${FOCUS_RING}`}
+              className={`shrink-0 ${TOUCH} px-5 py-2.5 rounded-xl text-sm font-bold flex items-center justify-center gap-2 bg-indigo-600 text-white shadow-sm transition-colors can-hover:hover:bg-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed ${FOCUS_RING}`}
             >
               {exporting ? (
                 <>

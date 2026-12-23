@@ -38,6 +38,7 @@ import {
   CREATOR_FOOTER,
   CREATOR_SECONDARY_BUTTON,
   CREATOR_PRIMARY_BUTTON,
+  CREATOR_SELECT,
 } from '../utils/creatorChrome';
 
 interface TopicImportModalProps {
@@ -501,7 +502,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                     id="topic-merge-target"
                     value={topicTargetId}
                     onChange={(e) => handleTopicTargetChange(e.target.value)}
-                    className="flex-1 min-w-0 min-h-11 sm:min-h-0 bg-white dark:bg-[rgb(var(--color-bg-surface-light))] border border-slate-300 dark:border-white/15 rounded-lg px-3 py-1.5 text-sm text-[rgb(var(--color-text-primary))] focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:border-[rgb(var(--color-accent))]"
+                    className={CREATOR_SELECT}
                   >
                     <option value="auto">Auto-detect by name (default)</option>
                     {existingTopics.map((t) => (
@@ -647,7 +648,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                                 aria-label={`Merge sub-topic "${st.name}" into`}
                                 value={subTopicTargets[stIdx] ?? ''}
                                 onChange={(e) => setSubTopicTarget(stIdx, e.target.value)}
-                                className="flex-1 min-w-0 min-h-11 sm:min-h-0 bg-white dark:bg-[rgb(var(--color-bg-surface-light))] border border-slate-300 dark:border-white/15 rounded-lg px-2 py-1 text-xs text-[rgb(var(--color-text-primary))] focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))]"
+                                className={CREATOR_SELECT}
                               >
                                 <option value="">New sub-topic (auto)</option>
                                 {resolvedTargetTopic.subTopics.map((s) => (
