@@ -24,7 +24,8 @@ interface Layout {
   bodyTop: number;
   bodyBottom: number;
   bodyScrollTop: number;
-  cardMaxHeight: string;
+  /** The card's max height in px. Engines round it differently (WebKit gives 747.99994). */
+  cardMaxHeight: number;
 }
 
 const layout = (page: Page): Promise<Layout> =>
@@ -40,7 +41,7 @@ const layout = (page: Page): Promise<Layout> =>
       bodyTop: Math.round(b?.top ?? 0),
       bodyBottom: Math.round(b?.bottom ?? 0),
       bodyScrollTop: Math.round(body?.scrollTop ?? 0),
-      cardMaxHeight: card ? getComputedStyle(card).maxHeight : '',
+      cardMaxHeight: card ? parseFloat(getComputedStyle(card).maxHeight) : NaN,
     };
   });
 
@@ -92,19 +93,19 @@ test.describe('phone writing with the keyboard up', () => {
     await editor.fill(LONG);
 
     const before = await layout(page);
-    expect(before.cardMaxHeight).toBe('748px');
+    expect(before.cardMaxHeight).toBeCloseTo(748, 0);
 
     // The card holds the height the page had, so the keyboard does not shrink it.
     await page.setViewportSize({ width: 390, height: 844 - KEYBOARD_HEIGHT });
     await expect
       .poll(async () => visibleWritingHeight(await layout(page)), { timeout: 5_000 })
       .toBeGreaterThanOrEqual(300);
-    expect((await layout(page)).cardMaxHeight).toBe(before.cardMaxHeight);
+    expect((await layout(page)).cardMaxHeight).toBeCloseTo(before.cardMaxHeight, 0);
 
     await page.setViewportSize({ width: 390, height: 844 });
     await expect
       .poll(async () => (await layout(page)).cardMaxHeight, { timeout: 5_000 })
-      .toBe(before.cardMaxHeight);
+      .toBeCloseTo(before.cardMaxHeight, 0);
   });
 });
 
@@ -140,6 +141,6 @@ test.describe('desktop window', () => {
     // Stops at the window less the header: max(300, 500 - 96) = 404.
     await expect
       .poll(async () => (await layout(page)).cardMaxHeight, { timeout: 5_000 })
-      .toBe('404px');
+      .toBeCloseTo(404, 0);
   });
 });
