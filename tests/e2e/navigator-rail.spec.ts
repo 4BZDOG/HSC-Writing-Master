@@ -120,3 +120,62 @@ test.describe('the syllabus navigator rail', () => {
     });
   }
 });
+
+/**
+ * The admin's course row at tablet and narrow laptop widths. The action buttons sat
+ * beside the course picker from 1024px, which left the course name about 282px: "Enterp…",
+ * with its Ready badge and caption cut off. From 1280px the buttons stay beside it. From
+ * 1024 to 1279px they now sit under the picker, flush-left with it, so the name is whole.
+ */
+test.describe('the admin course row’s buttons at tablet and laptop widths', () => {
+  test.describe.configure({ timeout: 120_000 });
+
+  for (const width of [1024, 1280]) {
+    test(`keeps the course name whole and places the buttons ${
+      width < 1280 ? 'under' : 'beside'
+    } the picker at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await signIn(page, 'admin');
+      await clearOnboarding(page);
+      await expect(page.locator('button[aria-haspopup="listbox"]').first()).toBeVisible({
+        timeout: 30_000,
+      });
+      await pickFirst(page, 'Select course…');
+
+      const m = await page.evaluate(() => {
+        const course = document.querySelector('button[aria-haspopup="listbox"]') as HTMLElement;
+        const add = document.querySelector('button[title="Add course"]') as HTMLElement | null;
+        const r = course.getBoundingClientRect();
+        const leaves = Array.from(course.querySelectorAll('span')).filter(
+          (s) => s.children.length === 0 && s.textContent?.trim()
+        ) as HTMLElement[];
+        const clipped = leaves
+          .filter((s) => s.scrollWidth > s.clientWidth + 1)
+          .map((s) => s.textContent?.trim());
+        const a = add ? add.getBoundingClientRect() : null;
+        return {
+          clipped,
+          courseTop: r.top,
+          courseBottom: r.bottom,
+          courseLeft: r.left,
+          addTop: a ? a.top : null,
+          addLeft: a ? a.left : null,
+        };
+      });
+
+      expect(m.clipped, `course row text cut off at ${width}px`).toEqual([]);
+      expect(m.addTop, 'the add button is not on the page').not.toBeNull();
+      if (width < 1280) {
+        // Under the picker, and flush with its left edge.
+        expect(m.addTop!, 'the buttons sit beside the picker').toBeGreaterThanOrEqual(
+          m.courseBottom - 1
+        );
+        expect(Math.abs(m.addLeft! - m.courseLeft)).toBeLessThanOrEqual(2);
+      } else {
+        // Beside the picker, on its line, from 1280px.
+        expect(m.addTop!, 'the buttons dropped below the picker').toBeLessThan(m.courseBottom);
+        expect(m.addLeft!, 'the buttons overlap the picker').toBeGreaterThan(m.courseLeft);
+      }
+    });
+  }
+});

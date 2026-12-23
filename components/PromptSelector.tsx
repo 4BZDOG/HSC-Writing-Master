@@ -187,13 +187,15 @@ interface PromptSelectorProps {
 }
 
 /**
- * The width every curation group takes from `lg`, where a row is horizontal.
+ * The width every curation group takes from `xl`, where a row is horizontal.
  * Each level's pickers end where its group begins, so they share one right edge
  * instead of ending wherever the group's own width leaves them. The buttons sit
  * flush-left against that edge, so each row's actions start on the same line
  * beside its picker. A sparser row then leaves its spare width at the far right
- * of the navigator, not as a gap between the picker and its buttons. Below `lg`
- * the row sits under the picker and stays right-aligned.
+ * of the navigator, not as a gap between the picker and its buttons. From `lg`
+ * to `xl` (1024 to 1279px) the row sits under the picker, still flush-left, so
+ * the admin's course name is not cut off beside it. Below `lg` it stays
+ * right-aligned under the picker.
  *
  * Sized per role, to the widest group THAT role sees. One width for everyone was
  * the admin's course row (seven buttons, four of them labelled), and it left a
@@ -203,22 +205,22 @@ interface PromptSelectorProps {
  */
 const curationGroupWidth = (canCreateTree: boolean): string =>
   canCreateTree
-    ? 'lg:w-[20rem] 2xl:w-[33rem] lg:shrink-0'
-    : 'lg:w-[11rem] 2xl:w-[19rem] lg:shrink-0';
+    ? 'xl:w-[20rem] 2xl:w-[33rem] xl:shrink-0'
+    : 'xl:w-[11rem] 2xl:w-[19rem] xl:shrink-0';
 
 /**
  * How far in from the navigator's right edge the Past HSC panel stops, so its
  * edge lands where every picker's edge lands. A picker ends 24px in (the step's
- * own side inset) and, from `lg`, one gap (16px) short of its action rail. So
- * the panel insets 40px more than the rail is wide. Below `lg` the rows stack,
+ * own side inset) and, from `xl`, one gap (16px) short of its action rail. So
+ * the panel insets 40px more than the rail is wide. Below `xl` the rows stack,
  * and only the 24px inset applies (the `mx-6` on the panel). Written out in
  * full so Tailwind can see each class.
  */
 const pastHscPanelRightInset = (canCurate: boolean, canCreateTree: boolean): string => {
   if (!canCurate) return '';
   return canCreateTree
-    ? 'lg:mr-[calc(20rem_+_2.5rem)] 2xl:mr-[calc(33rem_+_2.5rem)]'
-    : 'lg:mr-[calc(11rem_+_2.5rem)] 2xl:mr-[calc(19rem_+_2.5rem)]';
+    ? 'xl:mr-[calc(20rem_+_2.5rem)] 2xl:mr-[calc(33rem_+_2.5rem)]'
+    : 'xl:mr-[calc(11rem_+_2.5rem)] 2xl:mr-[calc(19rem_+_2.5rem)]';
 };
 
 // Static lookup map for Tailwind classes to ensure they are not purged.
@@ -1770,7 +1772,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
           {!isCourseSelected && (
             <StepHeader icon={BookOpen} label="Course" colorKey={LEVEL_HUE.course} />
           )}
-          <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center">
+          <div className="flex flex-col xl:flex-row gap-4 items-stretch xl:items-center">
             {/* Course and year share one column, so the year is the picker that
                 ends at the curation group's edge, as every other row's does. */}
             <div className="flex-1 w-full min-w-0 flex flex-col lg:flex-row gap-4 lg:items-center">
@@ -1991,7 +1993,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                   : 'Ask a teacher or admin to add content for this course.'}
               </p>
             )}
-            <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center">
+            <div className="flex flex-col xl:flex-row gap-4 items-stretch xl:items-center">
               <div className="flex-1 w-full">
                 <Combobox
                   label={null}
@@ -2201,7 +2203,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                 )}
               </p>
             )}
-            <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center">
+            <div className="flex flex-col xl:flex-row gap-4 items-stretch xl:items-center">
               <div className="flex-1 w-full">
                 <Combobox
                   label={null}
@@ -2293,7 +2295,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
               </p>
             )}
 
-            <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-start">
+            <div className="flex flex-col xl:flex-row gap-4 items-stretch xl:items-start">
               {/* Main Dot Point Selector - Grows to take most space */}
               <div className="flex-[3] w-full min-w-0">
                 <Combobox
@@ -2320,7 +2322,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
 
               {/* Syllabus Focus Selector - Rendered side-by-side if dot point selected and has sub-items */}
               {selectedDotPoint && hasSubItems && (
-                <div className="flex-1 w-full lg:min-w-[240px] animate-fade-in">
+                <div className="flex-1 w-full xl:min-w-[240px] animate-fade-in">
                   <Combobox
                     label="Focus"
                     options={subItemOptions}
@@ -2349,7 +2351,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
               {/* Admin Actions */}
               {canCurate && (
                 <div
-                  className={`${curationRowVisibility} items-center gap-2 pt-2 lg:pt-0 flex-wrap justify-end lg:justify-start lg:self-center ${CURATION_GROUP_WIDTH}`}
+                  className={`${curationRowVisibility} items-center gap-2 pt-2 xl:pt-0 flex-wrap justify-end lg:justify-start xl:self-center ${CURATION_GROUP_WIDTH}`}
                 >
                   {selectedDotPoint ? (
                     <>
@@ -2518,7 +2520,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                 pastHscPinned={pastHscNavOn}
               />
             )}
-            <div className="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center">
+            <div className="flex flex-col xl:flex-row gap-4 items-stretch xl:items-center">
               <div className="flex-1 w-full">
                 <Combobox
                   label={null}
