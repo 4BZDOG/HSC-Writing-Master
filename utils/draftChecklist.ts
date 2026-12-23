@@ -29,6 +29,14 @@ export interface DraftChecklistInput {
   missingTerms: string[];
 }
 
+/**
+ * Whether the Length row is open because the draft runs past the usual length,
+ * in words or in the verb's own units. The readiness word reads this too, so the
+ * two cannot disagree about a draft that is too long.
+ */
+export const isOverLength = (insights: WritingInsight[]): boolean =>
+  insights.some((insight) => insight.id === 'length-long' || insight.id === 'chars-over');
+
 /** How many missing terms a row offers. More than this is a list, not a nudge. */
 export const MAX_CHECKLIST_TERMS = 5;
 /** Below this there are too few words for a sentence check to mean anything. */

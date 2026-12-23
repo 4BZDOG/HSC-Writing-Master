@@ -150,7 +150,7 @@ export const buildWritingInsights = (input: InsightInput): WritingInsight[] => {
       warnings.push({
         id: 'length-long',
         tone: 'warning',
-        message: `At ${wordCount} words this runs past the usual full-mark length (about ${upper}) — make sure every sentence earns marks.`,
+        message: `At ${wordCount} words this runs past the usual full-mark length (about ${upper}). Trim any sentence that doesn't earn marks.`,
       });
     } else {
       positives.push({
@@ -171,7 +171,7 @@ export const buildWritingInsights = (input: InsightInput): WritingInsight[] => {
       warnings.push({
         id: 'chars-over',
         tone: 'warning',
-        message: `Longer than this verb usually needs — tighten your expression.`,
+        message: `Your wording is longer than this verb usually needs. Tighten a few phrases.`,
       });
     }
   }
