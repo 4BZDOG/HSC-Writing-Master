@@ -1011,7 +1011,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
               >
                 {isRefining ? (
                   <>
-                    <BandSpinner size="sm" /> Polishing…
+                    <BandSpinner size="sm" tone="current" /> Polishing…
                   </>
                 ) : (
                   <>

@@ -547,7 +547,7 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
                       beside it used to `animate-pulse`, which animates opacity
                       on a reading — the fault DesignSpec §2 rule 3 exists to
                       keep out. */}
-                  <BandSpinner size="md" />
+                  <BandSpinner size="sm" />
                   <p className="t-label text-[rgb(var(--color-text-muted))]">
                     Reading this outcome against your question
                   </p>

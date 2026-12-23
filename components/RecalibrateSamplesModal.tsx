@@ -311,7 +311,7 @@ const RecalibrateSamplesModal: React.FC<RecalibrateSamplesModalProps> = ({
           >
             {isRunning ? (
               <>
-                <BandSpinner size="sm" /> Recalibrating…
+                <BandSpinner size="sm" tone="current" /> Recalibrating…
               </>
             ) : (
               <>

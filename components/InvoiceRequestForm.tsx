@@ -564,7 +564,7 @@ const InvoiceRequestForm: React.FC<InvoiceRequestFormProps> = ({ seats, classNam
           disabled={submitting}
           className="min-h-11 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg active:scale-[0.98] transition-all disabled:opacity-60"
         >
-          {submitting && <BandSpinner size="sm" />}
+          {submitting && <BandSpinner size="sm" tone="current" />}
           {submitting ? 'Sending request…' : `Request an invoice for ${seatsPhrase(seats)}`}
         </button>
       </div>

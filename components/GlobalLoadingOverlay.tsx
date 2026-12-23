@@ -1,8 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 import LoadingIndicator from './LoadingIndicator';
 import { useScrollLock } from '../hooks/useScrollLock';
+import { useEscapeKey } from '../hooks/useEscapeKey';
 
 interface GlobalLoadingOverlayProps {
   message: string | null;
@@ -18,19 +19,23 @@ const GlobalLoadingOverlay: React.FC<GlobalLoadingOverlayProps> = ({ message, er
     return () => setMounted(false);
   }, []);
 
-  // Auto-show/hide error state
+  // The error stays until the reader closes it. It used to hide itself after five
+  // seconds, which is shorter than it takes to read a usage-limit message, and a
+  // student who looked away lost the only explanation for a stalled marking. A new
+  // error shows again; the same one does not come back once it is closed.
+  const closeRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    if (error) {
-      setShowError(true);
-      const timer = setTimeout(() => setShowError(false), 5000); // 5s for reading
-      return () => clearTimeout(timer);
-    } else {
-      setShowError(false);
-    }
+    setShowError(!!error);
   }, [error]);
 
   const isErrorState = !!(error && showError);
   const shouldShow = message || isErrorState;
+
+  // Keyboard users land on the close button, and Escape closes the error too.
+  useEffect(() => {
+    if (isErrorState) closeRef.current?.focus();
+  }, [isErrorState]);
+  useEscapeKey(isErrorState, () => setShowError(false));
 
   // Nothing behind a blocking wait should move — least of all a page the
   // student can no longer interact with.
@@ -47,6 +52,8 @@ const GlobalLoadingOverlay: React.FC<GlobalLoadingOverlayProps> = ({ message, er
         {/* Close button for error state */}
         {isErrorState && (
           <button
+            ref={closeRef}
+            type="button"
             onClick={() => setShowError(false)}
             /* z-20 is preventive, not a fix: this button already paints above
                the `absolute inset-0` glow behind it, because it comes later
@@ -56,7 +63,7 @@ const GlobalLoadingOverlay: React.FC<GlobalLoadingOverlayProps> = ({ message, er
                left to DOM order. Enforced by
                tests/unit/modalCloseButtonStacking.test.ts. */
             className="absolute top-3 right-3 z-20 p-1.5 rounded-full hover:bg-slate-900/5 dark:hover:bg-white/10 transition-colors text-[rgb(var(--color-text-muted))]"
-            aria-label="Close"
+            aria-label="Close this message"
           >
             <X className="w-4 h-4" />
           </button>

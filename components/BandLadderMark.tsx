@@ -42,6 +42,13 @@ const BAND_RUNGS = [1, 2, 3, 4, 5, 6];
 const TOP_BAND = 6;
 
 /**
+ * The waiting cue's timing, matched to the `ladder-climb` keyframes in index.css:
+ * the caret lands on each rung 260ms after the last, so rung `band` is answered at
+ * (band - 1) x 260ms into the 2700ms cycle.
+ */
+const LADDER_HOP_MS = 260;
+
+/**
  * Every measure for each size, in CSS pixels. These are numbers rather than
  * Tailwind classes because the caret's climb is computed from them: the step
  * from one rung to the next is `ladderStep`, and the keyframes in index.css
@@ -117,6 +124,17 @@ const BandLadderMark: React.FC<BandLadderMarkProps> = ({
   } as React.CSSProperties;
   const caretMotion = animated ? 'ladder-climb' : entrance ? 'ladder-drop' : '';
 
+  // The scale answers the caret. Each rung gives one small lift at the moment the
+  // caret lands on it, so the mark reads as a scale being marked, not a dot hopping
+  // over a row. A rung's cycle starts at its landing time, which is its delay.
+  const rungMotion = (band: number): React.CSSProperties =>
+    animated
+      ? ({
+          animationDelay: `${(band - 1) * LADDER_HOP_MS}ms`,
+          '--ladder-hop': `${layout.hop}px`,
+        } as React.CSSProperties)
+      : {};
+
   return (
     <div
       role={decorative ? undefined : 'img'}
@@ -158,10 +176,11 @@ const BandLadderMark: React.FC<BandLadderMarkProps> = ({
           <span
             key={band}
             data-band={band}
-            className="block flex-1"
+            className={`block flex-1${animated ? ' ladder-rung' : ''}`}
             style={{
               height: band === TOP_BAND ? layout.tall : layout.rung,
               backgroundColor: getBandHex(band),
+              ...rungMotion(band),
             }}
           />
         ))}

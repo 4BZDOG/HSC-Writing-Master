@@ -170,6 +170,8 @@ describe('BandLadderMark', () => {
       css.match(/@media \(prefers-reduced-motion: reduce\)\s*\{[\s\S]*?\n\}\n/g) ?? [];
     const reduced = blocks.find((block) => block.includes('.ladder-drop'));
     expect(reduced, 'no reduced-motion block names .ladder-drop').toBeTruthy();
-    expect(reduced).toMatch(/\.ladder-drop\s*\{\s*animation-delay: 0ms !important;/);
+    expect(reduced).toMatch(/\.ladder-drop[\s\S]*?animation-delay: 0ms !important;/);
+    // The rung lifts start at their landing times, so they wait too, unless the reader asked for no motion.
+    expect(reduced).toMatch(/\.ladder-rung[\s\S]*?animation-delay: 0ms !important;/);
   });
 });

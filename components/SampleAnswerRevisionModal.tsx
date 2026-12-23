@@ -337,7 +337,7 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
                 flex items-center gap-2
               `}
             >
-              {isLoading && <BandSpinner size="sm" />}
+              {isLoading && <BandSpinner size="sm" tone="current" />}
               <span>Revise with AI</span>
             </button>
           </div>

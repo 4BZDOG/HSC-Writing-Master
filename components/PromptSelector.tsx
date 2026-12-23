@@ -2149,7 +2149,7 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
                     >
                       {inlineParsing ? (
                         <>
-                          <BandSpinner size="sm" />
+                          <BandSpinner size="sm" tone="current" />
                           Parsing…
                         </>
                       ) : (

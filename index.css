@@ -643,7 +643,8 @@ body.ai-busy .aurora {
 @media (prefers-reduced-motion: reduce) {
   .editor-hint-word,
   .editor-hint-word-nib,
-  .ladder-drop {
+  .ladder-drop,
+  .ladder-rung {
     animation-delay: 0ms !important;
   }
 }
@@ -2047,6 +2048,30 @@ a:focus-visible,
 }
 .ladder-climb {
   animation: ladder-climb 2700ms ease-in-out infinite;
+}
+
+/*
+ * `ladder-rung` is the scale answering the caret. Each rung gives one small lift at
+ * the moment the caret lands on it, and settles in under 200ms. BandLadderMark sets
+ * each rung's delay to its landing time, so the lift falls on the frame the caret
+ * touches down. Transform only, and the lift is a fraction of the caret's own hop.
+ */
+@keyframes ladder-rung {
+  0% {
+    transform: translateY(0);
+  }
+  2.5% {
+    transform: translateY(calc(var(--ladder-hop) * -0.6));
+  }
+  7% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.ladder-rung {
+  animation: ladder-rung 2700ms ease-out infinite;
 }
 
 /*

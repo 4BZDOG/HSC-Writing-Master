@@ -19,10 +19,6 @@ vi.mock('../../hooks/useApiStatus', () => ({
   useApiStatus: () => mockStatus(),
 }));
 
-vi.mock('../../services/geminiService', () => ({
-  ERROR_THRESHOLD: 5,
-}));
-
 import ApiHealthIndicator from '../../components/ApiHealthIndicator';
 
 const status = (over: Partial<ApiStatus>): ApiStatus => ({
@@ -48,17 +44,22 @@ describe('ApiHealthIndicator', () => {
     mockStatus.mockReturnValue(status({ state: 'HEALTHY' }));
     render(<ApiHealthIndicator />);
     const dot = screen.getByRole('status');
-    expect(dot.getAttribute('aria-label')).toBe('API Connection: Healthy');
+    expect(dot.getAttribute('aria-label')).toBe('The AI service is working.');
     // Nothing to act on, so not on a phone, where it sat over the answer.
     expect(dot.className).toMatch(/max-sm:hidden/);
   });
 
-  it('announces the recent error count when degraded (not tooltip-only)', () => {
+  it('says in plain words when degraded, and keeps the breaker counts out of view', () => {
     mockStatus.mockReturnValue(status({ state: 'DEGRADED', errorCount: 3 }));
     render(<ApiHealthIndicator />);
     const dot = screen.getByRole('status');
-    // The count is in an accessible name, reachable without hover/pointer.
-    expect(dot.getAttribute('aria-label')).toContain('3/5 recent errors');
+    // Reachable without hover, and in words a student can act on.
+    expect(dot.getAttribute('aria-label')).toBe(
+      'The AI service is slow to reply. Marking may take longer.'
+    );
+    // The technical counts, and the word "Unstable", stay out of the name.
+    expect(dot.getAttribute('aria-label')).not.toMatch(/Unstable|errors|\d\/\d/);
+    expect(dot.textContent).toBe('');
     // A warning is worth the space at every width.
     expect(dot.className).not.toMatch(/max-sm:hidden/);
   });

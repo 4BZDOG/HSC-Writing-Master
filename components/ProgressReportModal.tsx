@@ -701,7 +701,7 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
             >
               {exporting ? (
                 <>
-                  <BandSpinner size="sm" />
+                  <BandSpinner size="sm" tone="current" />
                   <span role="status" aria-live="polite">
                     {exportLabel || 'Exporting…'}
                   </span>

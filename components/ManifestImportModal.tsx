@@ -605,7 +605,7 @@ const ManifestImportModal: React.FC<ManifestImportModalProps> = ({
           >
             {isImporting ? (
               <>
-                <BandSpinner size="md" />
+                <BandSpinner size="sm" tone="current" />
                 Adding…
               </>
             ) : (

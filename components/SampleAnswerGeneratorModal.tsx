@@ -668,7 +668,7 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
           >
             {isLoading ? (
               <>
-                <BandSpinner size="sm" />
+                <BandSpinner size="sm" tone="current" />
                 <span>
                   {progress && progress.total > 1
                     ? `Writing ${progress.done + 1} of ${progress.total} · ${progress.mark}/${prompt.totalMarks}…`
