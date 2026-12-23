@@ -103,7 +103,7 @@ const fetchMock = vi.fn();
 
 /** The profile keeps Compare Plans under its Settings tab, as a person finds it. */
 const openComparePlans = async () => {
-  fireEvent.click(screen.getByRole('button', { name: 'Settings' }));
+  fireEvent.click(screen.getByRole('tab', { name: 'Settings' }));
   fireEvent.click(await screen.findByRole('button', { name: /Compare Plans/ }));
 };
 

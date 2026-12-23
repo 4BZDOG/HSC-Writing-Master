@@ -58,7 +58,7 @@ const HeaderPlanControl: React.FC<{ user: User }> = ({ user }) => {
       className={HEADER_PLAN}
     >
       <Crown className="w-4 h-4 shrink-0" aria-hidden="true" />
-      <span className="hidden sm:inline">{label}</span>
+      <span className="hidden lg:inline">{label}</span>
     </button>
   );
 };

@@ -67,7 +67,7 @@ const renderModal = (props: Partial<React.ComponentProps<typeof UserProfileModal
   return { ...view, onUpdateUser };
 };
 
-const openSettings = () => fireEvent.click(screen.getByRole('button', { name: /^Settings$/ }));
+const openSettings = () => fireEvent.click(screen.getByRole('tab', { name: /^Settings$/ }));
 
 beforeEach(() => updateUserMock.mockReset());
 afterEach(cleanup);
@@ -322,5 +322,90 @@ describe('a student with nothing marked yet', () => {
     expect(screen.getByText(/Nothing has been marked yet/)).toBeTruthy();
     expect(screen.getByText(/Your progress charts start here/)).toBeTruthy();
     expect(screen.queryByText(/Band history is kept/)).toBeNull();
+  });
+});
+
+describe('the profile while it is being renamed', () => {
+  it('keeps a typed name when a preference changes under it', () => {
+    // A switch hands back a new `user` object. The name field used to re-read the
+    // account on every new object, so the rename it was in the middle of vanished.
+    const { rerender } = renderModal();
+    fireEvent.click(screen.getByRole('button', { name: /rename yourself/i }));
+    fireEvent.change(screen.getByLabelText(/your display name/i), {
+      target: { value: 'Grace' },
+    });
+    const base = makeUser();
+    rerender(
+      <UserProfileModal
+        isOpen
+        onClose={() => {}}
+        user={makeUser({ preferences: { ...base.preferences, highContrast: true } }) as User}
+        onUpdateUser={() => {}}
+        onLogout={() => {}}
+      />
+    );
+    expect((screen.getByLabelText(/your display name/i) as HTMLInputElement).value).toBe('Grace');
+  });
+
+  it('still takes a new name from the account when the name itself changes', () => {
+    const { rerender } = renderModal();
+    rerender(
+      <UserProfileModal
+        isOpen
+        onClose={() => {}}
+        user={makeUser({ displayName: 'Grace Hopper' }) as User}
+        onUpdateUser={() => {}}
+        onLogout={() => {}}
+      />
+    );
+    fireEvent.click(screen.getByRole('button', { name: /rename yourself/i }));
+    expect((screen.getByLabelText(/your display name/i) as HTMLInputElement).value).toBe(
+      'Grace Hopper'
+    );
+  });
+});
+
+describe('achievement progress', () => {
+  it('reads a fractional band to one decimal, rounded down, and never as reached', () => {
+    // 4.96 must read 4.9 of 5, not 5.0, and it must not count as unlocked.
+    const base = makeUser();
+    renderModal({
+      user: { ...base, stats: { ...base.stats, averageBand: 4.96 } } as User,
+    });
+    fireEvent.click(screen.getByRole('tab', { name: /^Achievements/ }));
+    expect(screen.getByText('4.9/5')).toBeTruthy();
+    // Four of the eight unlock on these figures; High Achiever is not one of them.
+    expect(screen.getAllByText('Unlocked')).toHaveLength(4);
+    expect(screen.queryByText(/5\.0\/5/)).toBeNull();
+  });
+});
+
+describe('the profile tabs', () => {
+  it('are tabs, with the selected one named by aria-selected', () => {
+    renderModal();
+    const stats = screen.getByRole('tab', { name: /^Stats$/ });
+    expect(stats.getAttribute('aria-selected')).toBe('true');
+    openSettings();
+    expect(screen.getByRole('tab', { name: /^Settings$/ }).getAttribute('aria-selected')).toBe(
+      'true'
+    );
+    expect(stats.getAttribute('aria-selected')).toBe('false');
+    expect(screen.getByRole('tabpanel').getAttribute('aria-labelledby')).toBe(
+      'profile-tab-settings'
+    );
+  });
+});
+
+describe('the delete button while it is disabled', () => {
+  it('does not take the hover colour, so it never looks armed before DELETE is typed', () => {
+    // The hover colour was not gated on the button being enabled, so with the
+    // pointer over it the disabled button turned red and read as ready to fire.
+    renderModal();
+    openSettings();
+    fireEvent.click(screen.getByRole('button', { name: /delete my account/i }));
+    const remove = screen.getByRole('button', { name: /delete permanently/i });
+    expect((remove as HTMLButtonElement).disabled).toBe(true);
+    expect(remove.className).toContain('enabled:hover:bg-red-600');
+    expect(remove.className).not.toMatch(/(^|\s)can-hover:hover:bg-red-600(\s|$)/);
   });
 });

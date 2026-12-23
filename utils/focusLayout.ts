@@ -38,14 +38,13 @@ export const FOCUS_CHROME_RESERVE = 130;
 export const FOCUS_FILL_MIN_WIDTH = 640;
 
 /**
- * The longest line of text Focus Mode's Wide arrangement sets. The cards keep
- * the full window width, but the question, its scenario and the writing lines
- * sit in a column this wide, centred. Measured with a typed paragraph at 1920:
- * across the whole card the writing ran to about 250 characters a line, which
- * is past the point the eye can carry from one line to the next. At 18px this
- * width gives about 85 characters, inside the usual 60 to 90 for running text.
+ * The Stacked arrangement's column: the two cards, the splitter and the reference
+ * panels under them. Three quarters of the window, so it grows with a widescreen
+ * monitor (1440px at 1920) instead of leaving nearly half of it empty, and stays
+ * visibly narrower than Wide. Never under 1024px, its width on a laptop, and never
+ * over 1440px, where a line of writing already runs to about 150 characters.
  */
-export const FOCUS_READING_MEASURE = '40rem';
+export const FOCUS_STACKED_COLUMN = 'max-w-[clamp(64rem,75vw,90rem)] mx-auto w-full';
 
 /** A keyboard step on the splitter, in CSS pixels. */
 export const FOCUS_SPLIT_STEP = 24;

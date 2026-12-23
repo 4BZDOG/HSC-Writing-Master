@@ -74,7 +74,7 @@ test.describe('Focus Mode leaves out the corner notices', () => {
   });
 });
 
-test.describe('Exam Mode uses the window, and Focus Wide keeps a reading measure', () => {
+test.describe('Exam Mode uses the window, and Focus Wide fills it', () => {
   test.describe.configure({ timeout: 120_000 });
   // These measure the two-column and Wide layouts at desktop widths. A phone
   // project is not the place for them, and its emulated viewport is not the one
@@ -102,7 +102,9 @@ test.describe('Exam Mode uses the window, and Focus Wide keeps a reading measure
     await expect(page.locator('.exam-footer-clock > *').first()).toBeHidden();
   });
 
-  test('Focus Wide sets the writing lines in a column, not across the window', async ({ page }) => {
+  test('Focus Wide runs the question, the scenario and the writing lines across the card, on one left edge', async ({
+    page,
+  }) => {
     await page.setViewportSize({ width: 1920, height: 1080 });
     await signIn(page, 'teacher');
     await clearOnboarding(page);
@@ -112,12 +114,70 @@ test.describe('Exam Mode uses the window, and Focus Wide keeps a reading measure
     await page.getByRole('radio', { name: 'Wide' }).click();
     await page.locator('textarea').first().fill(ANSWER);
 
-    // About 85 characters a line at the reading size: 640px, not the card's 1880px.
-    const textarea = page.locator('textarea').first();
-    await expect
-      .poll(async () => (await textarea.boundingBox())?.width ?? 0)
-      .toBeLessThanOrEqual(680);
-    const width = (await textarea.boundingBox())?.width ?? 0;
-    expect(width).toBeGreaterThanOrEqual(560);
+    // Read the card, the writing text and the prompt's own text in one evaluate, so
+    // the three left edges are measured at the same moment.
+    const m = await page
+      .locator('textarea')
+      .first()
+      .evaluate((ta) => {
+        const card = ta.closest<HTMLElement>('[class*="rounded-surface"]');
+        const heading = Array.from(
+          document.querySelectorAll<HTMLElement>('h2, [role="heading"][aria-level="2"]')
+        ).find((h) => h.closest('.z-10.flex.flex-col')?.textContent?.includes('Context scenario'));
+        const body = heading?.closest<HTMLElement>('.z-10.flex.flex-col');
+        const scenario = body
+          ? (Array.from(body.children).find((c) => /Context scenario/.test(c.textContent ?? '')) as
+              | HTMLElement
+              | undefined)
+          : undefined;
+        return {
+          cardWidth: card?.getBoundingClientRect().width ?? 0,
+          textareaWidth: ta.getBoundingClientRect().width,
+          question: heading?.getBoundingClientRect().left ?? null,
+          scenario: scenario?.getBoundingClientRect().left ?? null,
+          writing: ta.getBoundingClientRect().left + parseFloat(getComputedStyle(ta).paddingLeft),
+        };
+      });
+
+    // The writing lines fill the card (at 640px they filled a third of it).
+    expect(m.textareaWidth).toBeGreaterThanOrEqual(m.cardWidth * 0.9);
+    // The question, the scenario row and the writing text start on one edge.
+    expect(m.question).not.toBeNull();
+    expect(m.scenario).not.toBeNull();
+    expect(Math.abs((m.question ?? 0) - m.writing)).toBeLessThanOrEqual(2);
+    expect(Math.abs((m.scenario ?? 0) - m.writing)).toBeLessThanOrEqual(2);
+  });
+
+  test('Focus Stacked grows with the window, and the reference panels grow with it', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1920, height: 1080 });
+    await signIn(page, 'teacher');
+    await clearOnboarding(page);
+    await openFirstQuestion(page);
+
+    await page.getByRole('button', { name: 'Focus mode' }).first().click();
+    await page.getByRole('radio', { name: 'Stacked' }).click();
+
+    const cardWidth = () =>
+      page
+        .locator('textarea')
+        .first()
+        .evaluate(
+          (ta) => ta.closest('[class*="rounded-surface"]')?.getBoundingClientRect().width ?? 0
+        );
+    await expect.poll(cardWidth).toBeGreaterThanOrEqual(1400);
+
+    // The panels under the card are as wide as it is, give or take their borders.
+    const width = await cardWidth();
+    for (const name of [/syllabus terms/i, /marking guide/i, /sample answers/i]) {
+      const toggle = page.locator('button[aria-expanded]').filter({ hasText: name }).last();
+      const box = await toggle.boundingBox();
+      expect(box?.width ?? 0, `${name} spans the column`).toBeGreaterThanOrEqual(width * 0.9);
+    }
+
+    // A laptop keeps the column it had.
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await expect.poll(cardWidth).toBeLessThanOrEqual(1024);
   });
 });

@@ -110,7 +110,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
           </div>
           <span className={HEADER_SUBLABEL}>HSC Writing Coach</span>
         </div>
-        <div className="flex items-center justify-end gap-2 sm:gap-4 ml-auto shrink-0">
+        <div className="flex items-center justify-end gap-1 min-[390px]:gap-2 sm:gap-4 ml-auto shrink-0">
           {/* Only when storage has actually failed, and then at every width.
               `role="status"` so it is announced when it appears rather than only
               when someone happens to look at the top of the screen. Below `lg`

@@ -60,7 +60,7 @@ import {
   writeFocusSidePercent,
   FOCUS_PROMPT_MAX_CSS,
   FOCUS_PROMPT_MIN,
-  FOCUS_READING_MEASURE,
+  FOCUS_STACKED_COLUMN,
   focusWritingCardMinHeight,
   maxFocusPromptHeight,
   focusEntryNeedsScroll,
@@ -334,8 +334,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   const [chosenArrangement] = useFocusArrangement();
   const focusArrangement = effectiveFocusArrangement(chosenArrangement, windowWidth);
   const focusSide = isFocusMode && focusArrangement === 'side';
-  const focusColumnClass =
-    focusArrangement === 'stacked' ? 'max-w-5xl mx-auto w-full' : 'w-full min-w-0';
+  const focusColumnClass = focusArrangement === 'stacked' ? FOCUS_STACKED_COLUMN : 'w-full min-w-0';
   // The question column's share of the row, side by side. Remembered per browser.
   const [focusSidePercent, setFocusSidePercent] = useState(() => readFocusSidePercent());
   useEffect(() => {
@@ -1051,7 +1050,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               fontSize={promptFontSize}
               onFontSizeChange={setPromptFontSize}
               condensed
-              readingMeasure={focusFills ? FOCUS_READING_MEASURE : undefined}
+              alignedInset={focusFills}
               scenarioAlwaysOpen={focusSide}
               focusFrame={
                 focusSide
@@ -1138,7 +1137,6 @@ const Workspace: React.FC<WorkspaceProps> = ({
           onHeaderResize={syncChrome ? setEditorHeaderHeight : undefined}
           minHeaderHeight={syncedHeader}
           minEditorHeight={cardTotal}
-          readingMeasure={focusFills ? FOCUS_READING_MEASURE : undefined}
           onFooterResize={setEditorFooterHeight}
           minFooterHeight={syncedFooter}
           writingMode={writingMode}

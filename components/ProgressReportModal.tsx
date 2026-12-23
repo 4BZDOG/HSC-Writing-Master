@@ -522,7 +522,7 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Close"
-            className={`ml-auto shrink-0 flex items-center justify-center min-w-11 sm:min-w-0 p-2 rounded-xl text-muted can-hover:hover:text-primary can-hover:hover:bg-surface-inset transition-colors ${TOUCH} ${FOCUS_RING}`}
+            className={`ml-auto shrink-0 flex items-center justify-center min-h-11 min-w-11 rounded-xl text-muted can-hover:hover:text-primary can-hover:hover:bg-surface-inset transition-colors ${FOCUS_RING}`}
           >
             <X className="w-4 h-4" />
           </button>

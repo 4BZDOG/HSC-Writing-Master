@@ -109,7 +109,7 @@ describe('what a School licence adds, said to the staff it is for', () => {
 describe('Compare plans, for a parent', () => {
   it('describes what Plus gives their child, not a plan the parent does not hold', () => {
     renderCard(asUser({ role: 'parent' }));
-    fireEvent.click(screen.getByRole('button', { name: /Settings/ }));
+    fireEvent.click(screen.getByRole('tab', { name: /Settings/ }));
     expect(screen.getByText('What Band 6 Plus gives your child, and what it costs.')).toBeTruthy();
     expect(screen.queryByText(/You are on Free/)).toBeNull();
   });

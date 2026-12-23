@@ -25,11 +25,12 @@ describe('subject picker title', () => {
 describe('quick start footer', () => {
   // Beside the buttons, the "Re-open any time" hint wrapped to three lines at 390px and
   // "More below" to two. The hint now takes its own line on a phone.
-  it('lets the hint wrap onto its own line, and keeps "More below" on one line', () => {
+  it('stacks the hint above the buttons on a phone, and keeps "More below" on one line', () => {
     const source = read('components/QuickStartModal.tsx');
     const hint = source.indexOf('Re-open any time from your profile');
     const footerStart = source.lastIndexOf('<div className="', hint);
-    expect(source.slice(footerStart, hint)).toMatch(/flex-wrap/);
+    expect(source.slice(footerStart, hint)).toMatch(/flex-col/);
+    expect(source.slice(footerStart, hint)).toMatch(/sm:flex-row/);
 
     // The label itself, not the same words in the comment above it.
     const cue = source.indexOf('/> More below');

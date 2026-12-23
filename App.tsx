@@ -212,17 +212,6 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     deferSamples: !canCurateContent(user.role),
   });
 
-  // Unsubmitted responses on the account, so a second device can pick one up (#619). Only a
-  // signed-in account on the shared library syncs; guests and local libraries never do.
-  const draftSync = useDraftSync({
-    enabled: !!user.accountId && user.role !== 'guest' && isCurriculumRemote(),
-    scope: user.accountId,
-    ready: isReady,
-    courses,
-    updateCourses,
-    announceDraftChanges,
-  });
-
   // Every user-facing surface — the navigator (PromptSelector, Workspace) AND
   // the current-selection resolution below — only ever sees published
   // courses; draft courses stay visible to admins alone (for whom this list
@@ -707,6 +696,18 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const openResponse = useRef<{ promptId: string; text: string } | undefined>(undefined);
   openResponse.current = currentPrompt && { promptId: currentPrompt.id, text: userAnswer };
   const signInFromGuest = useCallback(() => onGuestSignIn(openResponse.current), [onGuestSignIn]);
+
+  // Unsubmitted responses on the account, so a second device can pick one up (#619). Only a
+  // signed-in account on the shared library syncs; guests and local libraries never do.
+  const draftSync = useDraftSync({
+    enabled: !!user.accountId && user.role !== 'guest' && isCurriculumRemote(),
+    scope: user.accountId,
+    ready: isReady,
+    courses,
+    openDraft: openResponse.current,
+    updateCourses,
+    announceDraftChanges,
+  });
 
   // Another tab wrote a newer draft to the question open here: show it, unless this question's text
   // has been typed in since (then the student's own words stand, and the next save keeps them).

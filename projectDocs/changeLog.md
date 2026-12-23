@@ -6,7 +6,8 @@
 - **Changed (Focus Mode).** The healthy connection dot is left out in Focus Mode, where the writing card fills the bottom-left corner it sits in. A degraded connection still shows. The admin API usage counter is left out in Focus Mode too, because it sat over the Evaluate button. Focus Mode already drops the other corner notices.
 
 - **Changed (Exam Mode, follow-up).** With the reference material put away, the question and the writing card fill the window down to the conditions row, so the writing area is about 520px at 1920 x 1080 where it was about 300px. The conditions row is one line of explanation with its way back, and the timer strip sits level with it. The strip's second line says what the clock does ("Runs until hand-in or Coach") in place of a repeat of "Exam conditions". The clock in the writing card's footer steps aside where the strip is on the same screen (1280px wide and 800px tall or more).
-- **Changed (Focus Mode, Wide).** The question, its footer and the writing lines sit in a 40rem column, centred, so a typed paragraph runs about 85 characters a line instead of about 250. The cards keep the full window width.
+- **Changed (Focus Mode, Wide).** The question, its scenario and the writing lines span the card again, with normal padding, instead of sitting in a 40rem column in the middle. The 40rem column from the earlier round is removed. The question, the scenario and the writing text now share one left edge, where they were up to 12px apart at 1200 wide.
+- **Changed (Focus Mode, Stacked).** The column grows with the window: 1440px at 1920 wide, where it was 1024px with nearly half the screen empty. The cards, the draft check, Syllabus terms, Marking guide and Sample answers all take the new width. At about 1365px wide and below nothing changes.
 
 ## [Unreleased] - 2026-12-20 (Studies of Religion II: 2026 HSC paper)
 

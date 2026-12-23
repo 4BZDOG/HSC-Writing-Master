@@ -50,7 +50,7 @@ export const HEADER_BAR =
  *  `items-center` on the fixed-height box, so there is no padding to tune. */
 export const HEADER_INNER =
   'relative z-10 px-4 sm:px-6 lg:px-8 h-full w-full max-w-[1600px] min-[1880px]:max-w-[1920px] mx-auto ' +
-  'flex flex-nowrap items-center justify-between gap-x-3';
+  'flex flex-nowrap items-center justify-between gap-x-3 max-[359px]:gap-x-2';
 
 /** The brand block at the rail's left: the scale-and-wordmark stack, then the
  *  sub-label set against its foot. `items-end` so the sub-label sits on the
@@ -141,9 +141,14 @@ export const HEADER_SUBLABEL =
  *  thumb is the only input there. From `sm` up the pointer is precise and 40px
  *  stays, so the rail is no taller or wider on a laptop than it was. The bar is
  *  a fixed 64px, so the 44px square fits with ten pixels either side and does
- *  not change the header's height at any width. */
+ *  not change the header's height at any width.
+ *
+ *  Below 360px it is 40px again. A free student's rail has five controls, and at
+ *  320px five 44px squares left the lockup 16px, so the 56px scale ran under the
+ *  plan crown. Forty-pixel squares, the profile without its padding and a 4px
+ *  gap give the scale its 56px back. */
 export const HEADER_ACTION =
-  'w-11 h-11 sm:w-10 sm:h-10 flex items-center justify-center rounded-xl transition-colors ' +
+  'w-11 h-11 sm:w-10 sm:h-10 max-[359px]:w-10 max-[359px]:h-10 flex items-center justify-center rounded-xl transition-colors ' +
   'text-slate-500 hover:text-slate-900 hover:bg-slate-100 ' +
   'dark:text-slate-400 dark:hover:text-white dark:hover:bg-white/10';
 
@@ -163,17 +168,20 @@ export const HEADER_ACTION_LABELLED =
  *  is not a utility. A tint rather than a solid amber fill, because a solid
  *  button would out-shout the work below it on every screen a student opens.
  *
- *  Square below `sm`, like `HEADER_ACTION`: the crown alone, 44px for a thumb,
+ *  Square below `lg`, like `HEADER_ACTION`: the crown alone, 44px for a thumb,
  *  with the label kept as the accessible name. Measured at 320px with a
  *  student's controls, a labelled chip pushed the profile control off the bar,
- *  and the square fits. From `sm` the label shows, at the storage chip's 36px
- *  height, so the rail's controls still share one line.
+ *  and the square fits. From `lg` the label shows, the same breakpoint as the
+ *  other rail labels. It was `sm`, and at 640px the 94px label pushed the
+ *  wordmark's box down to 56px, so "BAND 6" was cut to "BA…" for every free
+ *  student from 360px to about 700px, and the sub-label to "HSC Writin…". The
+ *  crown alone at `sm` to `lg` keeps both whole.
  *
  *  Light is `amber-800` on `amber-50` (6.8:1, 6.4:1 on hover); dark is `amber-300` over a 10%
  *  amber wash on the near-black rail. */
 export const HEADER_PLAN =
   't-label shrink-0 flex items-center justify-center gap-1.5 rounded-xl border transition-colors ' +
-  'w-11 h-11 sm:w-auto sm:h-10 sm:px-3 ' +
+  'w-11 h-11 sm:w-10 sm:h-10 max-[359px]:w-10 max-[359px]:h-10 lg:w-auto lg:px-3 ' +
   'bg-amber-50 text-amber-800 border-amber-600 hover:bg-amber-100 ' +
   'dark:bg-amber-400/10 dark:text-amber-300 dark:border-amber-400/30 dark:hover:bg-amber-400/20';
 
@@ -192,6 +200,7 @@ export const HEADER_ACTION_OPEN = 'bg-slate-100 text-slate-900 dark:bg-white/10 
  *  step, `shadow-lg`, which is what says it floats. */
 export const HEADER_MENU_PANEL =
   'fixed z-popover w-64 p-1.5 rounded-2xl shadow-lg animate-fade-in text-left ' +
+  'overflow-y-auto overscroll-contain ' +
   'bg-surface-elevated border border-slate-500 ' +
   'dark:border-white/10';
 
@@ -275,6 +284,6 @@ export const HEADER_MENU_GROUP_LABEL =
  *  The chip's own `bg-indigo-500` is brand-solid by intent and is not part of
  *  this constant. */
 export const HEADER_PROFILE =
-  'flex items-center gap-3 pl-3 pr-1.5 h-11 sm:h-10 rounded-xl transition-colors ' +
+  'flex items-center gap-3 pl-3 pr-1.5 h-11 sm:h-10 max-[359px]:pl-1 max-[359px]:pr-1 max-[359px]:h-10 rounded-xl transition-colors ' +
   'border border-slate-500 hover:bg-slate-100 ' +
   'dark:border-white/10 dark:hover:bg-white/10';

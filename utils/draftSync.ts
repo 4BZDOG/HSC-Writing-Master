@@ -39,6 +39,11 @@ export type SyncBase = Map<string, SyncedDraft>;
 export interface LocalDraft {
   text: string;
   elapsed: number;
+  /**
+   * The library holds no draft at all, which is not the same as one the student cleared. A
+   * question can lose its draft without anyone typing: it left the library and came back.
+   */
+  missing?: boolean;
 }
 
 /** The account's current draft for a question. */
@@ -72,7 +77,7 @@ export interface DraftSyncPlan {
   conflicts: Map<string, AccountDraft>;
 }
 
-const NOTHING: LocalDraft = { text: '', elapsed: 0 };
+const NOTHING: LocalDraft = { text: '', elapsed: 0, missing: true };
 const NEVER_SYNCED: SyncedDraft = { rev: 0, text: '', elapsed: 0 };
 
 const forEachPrompt = (
@@ -94,6 +99,7 @@ export const collectLocalDrafts = (courses: Course[]): Map<string, LocalDraft> =
     drafts.set(prompt.id, {
       text: prompt.userDraft ?? '',
       elapsed: prompt.draftElapsedSeconds ?? 0,
+      ...(prompt.userDraft === undefined ? { missing: true } : {}),
     });
   });
   return drafts;
@@ -125,11 +131,18 @@ export const planDraftSync = (
       continue;
     }
 
-    const typedHere = here.text !== known.text;
+    // A draft that is missing here was not cleared by the student, so it never empties the account.
+    const typedHere = !here.missing && here.text !== known.text;
 
     // The account has not moved since this device last saw it.
     if (there.rev === known.rev) {
-      if (typedHere || here.elapsed > known.elapsed) {
+      if (here.missing && there.text !== '') {
+        plan.adopt.set(id, {
+          text: there.text,
+          elapsed: Math.max(here.elapsed, there.elapsed),
+          expect: here.text,
+        });
+      } else if (typedHere || here.elapsed > known.elapsed) {
         plan.pushes.set(id, { text: here.text, elapsed: here.elapsed, baseRev: known.rev });
       } else if (there.elapsed > here.elapsed) {
         plan.adopt.set(id, { text: here.text, elapsed: there.elapsed, expect: here.text });
