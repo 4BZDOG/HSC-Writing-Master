@@ -119,6 +119,8 @@ export default {
           light: 'rgb(var(--color-bg-surface-light) / <alpha-value>)',
         },
         accent: 'rgb(var(--color-accent) / <alpha-value>)',
+        // A 1px rule drawn as a filled box. See `borderColor.edge`.
+        edge: 'var(--color-edge)',
       },
       /*
        * The same surface tokens again, for GRADIENT STOPS.
@@ -149,6 +151,10 @@ export default {
         primary: 'rgb(var(--color-border-primary) / <alpha-value>)',
         secondary: 'rgb(var(--color-border-secondary) / <alpha-value>)',
         accent: 'rgb(var(--color-border-accent) / <alpha-value>)',
+        // The border to reach for. It carries its own alpha, so it is right as
+        // written in both themes. `secondary` is an alpha carrier: bare, it is
+        // pure white in the dark theme (tests/unit/edgeToken.test.ts).
+        edge: 'var(--color-edge)',
       },
       /*
        * Radius by ROLE, not by eye. See DesignSpec §3, "Radius & Elevation".

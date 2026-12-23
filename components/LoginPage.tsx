@@ -20,7 +20,19 @@ import type { Provider } from '@supabase/auth-js';
 import AuthBackdrop from './AuthBackdrop';
 import AuthBrand from './AuthBrand';
 import MeshOverlay from './MeshOverlay';
-import { Lock, User as UserIcon, BookOpen, AlertCircle, Loader2, MailCheck } from 'lucide-react';
+import {
+  AlertCircle,
+  BookOpen,
+  GraduationCap,
+  Loader2,
+  Lock,
+  Mail,
+  MailCheck,
+  PenLine,
+  School,
+  User as UserIcon,
+  Users,
+} from 'lucide-react';
 import LegalDocumentModal from './LegalDocumentModal';
 import AuthField from './AuthField';
 import AuthHowItWorks from './AuthHowItWorks';
@@ -51,24 +63,28 @@ const DEMO_ACCOUNTS = [
 const ACCOUNT_TYPE_OPTIONS = [
   {
     value: 'student',
+    icon: PenLine,
     label: 'Student',
     description: 'Practise HSC responses and get feedback on your writing.',
     action: 'Create student account',
   },
   {
     value: 'parent',
+    icon: Users,
     label: 'Parent or guardian',
     description: 'Link to your child’s account to follow their progress.',
     action: 'Create parent or guardian account',
   },
   {
     value: 'teacher',
+    icon: GraduationCap,
     label: 'Teacher',
     description: 'Share HSC questions in Coach or Exam mode and use sample answers in class.',
     action: 'Create teacher account',
   },
   {
     value: 'school',
+    icon: School,
     label: 'School',
     description: 'Set up access for teachers and students at your school.',
     action: 'Request school setup',
@@ -388,12 +404,12 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     mode !== 'signup'
       ? 'or continue with'
       : accountType === 'parent'
-        ? 'Signing up as a parent or guardian'
+        ? 'Sign up as a parent or guardian with'
         : staffPath === 'teacher'
-          ? 'Continue to teacher registration'
+          ? 'Sign up as a teacher with'
           : staffPath === 'school'
-            ? 'Continue to school setup'
-            : 'or sign up with';
+            ? 'Start school setup with'
+            : 'Sign up with';
 
   const handleOAuthLogin = async (provider: Provider) => {
     setError(null);
@@ -414,14 +430,22 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     }
   };
 
+  /** A labelled rule between the ways to get in. */
+  const divider = (label: string) => (
+    <div className="flex items-center gap-4">
+      <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
+      <span className="t-label text-slate-400 light:text-slate-600">{label}</span>
+      <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
+    </div>
+  );
+
   const providerButtons = isSupabaseConfigured && OAUTH_PROVIDERS.length > 0 && (
-    <div className={mode === 'signup' ? '' : 'mt-7'}>
-      <div className="flex items-center gap-4 mb-5">
-        <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
-        <span className="t-label text-slate-500 light:text-slate-600">{oauthHeading}</span>
-        <div className="flex-1 h-px bg-white/10 light:bg-slate-300" />
-      </div>
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(11rem,1fr))] gap-3">
+    <div className={`space-y-4 ${mode === 'signup' ? '' : 'mt-7'}`}>
+      {divider(oauthHeading)}
+      {/* Equal columns for however many providers this deployment offers, so three never
+          leave one on a row of its own. The rule above says what they do, so each shows
+          only its name. A phone stacks the logo over it. */}
+      <div className="grid grid-flow-col auto-cols-fr gap-3">
         {OAUTH_PROVIDERS.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
@@ -429,14 +453,17 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
             onClick={() => handleOAuthLogin(id)}
             disabled={pending !== null || oauthLoading !== null}
             aria-busy={oauthLoading === id || undefined}
-            className="flex-1 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 light:text-slate-700 bg-white/5 light:bg-surface-inset border-2 border-white/10 light:border-slate-500 hover:bg-white/10 light:hover:bg-surface-light active:scale-[0.98] transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--color-bg-surface))] light:focus-visible:ring-indigo-600"
+            className={`${AUTH_SECONDARY_BUTTON} min-w-0 !gap-2 max-sm:flex-col max-sm:text-xs sm:!py-3.5`}
           >
             {oauthLoading === id ? (
-              <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+              <Loader2 className="w-[18px] h-[18px] animate-spin" aria-hidden="true" />
             ) : (
               <Icon />
             )}
-            <span>Continue with {label}</span>
+            <span>
+              <span className="sr-only">Continue with </span>
+              {label}
+            </span>
           </button>
         ))}
       </div>
@@ -610,7 +637,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                             return (
                               <label
                                 key={option.value}
-                                className={`flex cursor-pointer flex-col gap-1 rounded-2xl border-2 p-4 transition-colors focus-within:ring-2 focus-within:ring-indigo-400 ${
+                                className={`flex cursor-pointer items-start gap-3 rounded-2xl border-2 p-3.5 transition-colors focus-within:ring-2 focus-within:ring-indigo-400 ${
                                   checked
                                     ? 'border-indigo-400 bg-white/10 light:border-indigo-500 light:bg-indigo-50'
                                     : 'border-white/10 bg-white/5 hover:bg-white/10 light:border-slate-300 light:bg-surface-inset light:hover:bg-surface-light'
@@ -628,11 +655,22 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                                   }}
                                   className="sr-only"
                                 />
-                                <span className="text-sm font-bold text-white light:text-slate-900">
-                                  {option.label}
+                                <span
+                                  className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-tile transition-colors ${
+                                    checked
+                                      ? 'bg-indigo-600 text-white'
+                                      : 'bg-white/10 text-slate-300 light:bg-white light:text-slate-600'
+                                  }`}
+                                >
+                                  <option.icon className="w-4 h-4" aria-hidden="true" />
                                 </span>
-                                <span className="text-xs leading-relaxed text-slate-400 light:text-slate-600">
-                                  {option.description}
+                                <span className="min-w-0">
+                                  <span className="block text-sm font-bold text-white light:text-slate-900">
+                                    {option.label}
+                                  </span>
+                                  <span className="mt-0.5 block text-xs leading-relaxed text-slate-400 light:text-slate-600">
+                                    {option.description}
+                                  </span>
                                 </span>
                               </label>
                             );
@@ -643,13 +681,13 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
 
                     {mode === 'signup' && providerButtons}
                     {mode === 'signup' && providerButtons && (
-                      <p className="text-center text-sm text-slate-400 light:text-slate-600">
-                        Or use email and password
-                      </p>
+                      <div className="pt-1">{divider('or use email and password')}</div>
                     )}
                     <div
                       className={
-                        mode === 'signup' ? 'grid grid-cols-1 gap-4 sm:grid-cols-2' : 'space-y-7'
+                        mode === 'signup'
+                          ? 'grid grid-cols-1 gap-x-3 gap-y-4 sm:grid-cols-2'
+                          : 'space-y-7'
                       }
                     >
                       {mode === 'signup' && (
@@ -686,7 +724,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                           handleCredentialsEdit();
                         }}
                         type={isSupabaseConfigured ? 'email' : 'text'}
-                        icon={UserIcon}
+                        icon={isSupabaseConfigured ? Mail : UserIcon}
                         autoFocus={mode === 'signin' && !staffPath}
                         autoComplete={isSupabaseConfigured ? 'email' : 'username'}
                         error={fieldErrors.email}

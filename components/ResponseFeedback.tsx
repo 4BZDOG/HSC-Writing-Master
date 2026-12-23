@@ -124,7 +124,7 @@ const ResponseFeedback: React.FC<ResponseFeedbackProps> = ({
                   ? 'What did the AI do well?'
                   : 'How could this response be improved?'
               }
-              className="w-full bg-[rgb(var(--color-bg-surface-inset))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-3 text-base sm:text-sm text-[rgb(var(--color-text-primary))] focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]/50 placeholder:text-[rgb(var(--color-text-dim))] resize-none min-h-[80px]"
+              className="w-full bg-[rgb(var(--color-bg-surface-inset))] border border-edge rounded-lg p-3 text-base sm:text-sm text-[rgb(var(--color-text-primary))] focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]/50 placeholder:text-[rgb(var(--color-text-dim))] resize-none min-h-[80px]"
             />
             <div className="flex justify-end">
               {/* White on the accent gradient measured 2.8:1 (4.0:1 at its darkest). A

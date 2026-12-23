@@ -141,7 +141,7 @@ const CommandTermGuideModal: React.FC<CommandTermGuideModalProps> = ({
       >
         {/* The head stays put while the body scrolls. */}
         <header
-          className={`${HERO_HEAD_WASH} flex-shrink-0 px-5 sm:px-6 pt-5 pb-5 border-b border-[rgb(var(--color-border-secondary))]`}
+          className={`${HERO_HEAD_WASH} flex-shrink-0 px-5 sm:px-6 pt-5 pb-5 border-b border-edge`}
         >
           <div className="flex items-start gap-4">
             <div
@@ -217,7 +217,7 @@ const CommandTermGuideModal: React.FC<CommandTermGuideModalProps> = ({
               <h3 className={headingClass}>
                 How to answer {withIndefiniteArticle(termInfo.term)} question
               </h3>
-              <div className="mt-2.5 rounded-panel border border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface-elevated))] p-4 sm:p-5 divide-y divide-[rgb(var(--color-border-secondary))]">
+              <div className="mt-2.5 rounded-panel border border-edge bg-[rgb(var(--color-bg-surface-elevated))] p-4 sm:p-5 divide-y divide-edge">
                 <StrategyMoves
                   method={method}
                   terms={words}

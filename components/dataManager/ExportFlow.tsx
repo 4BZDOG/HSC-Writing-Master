@@ -73,7 +73,7 @@ const ExportFlow: React.FC<ExportFlowProps> = ({ courses, onClose, showToast }) 
 
   return (
     <div className="flex flex-col h-full">
-      <div className="px-8 py-6 border-b border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface-inset))]/30 flex-shrink-0">
+      <div className="px-8 py-6 border-b border-edge bg-[rgb(var(--color-bg-surface-inset))]/30 flex-shrink-0">
         <h3 className="text-lg font-bold text-[rgb(var(--color-text-primary))]">Export Content</h3>
         <p className="text-sm text-[rgb(var(--color-text-secondary))]">
           Select data to export to a JSON file. Each export carries the authoring rules with it, so
@@ -83,7 +83,7 @@ const ExportFlow: React.FC<ExportFlowProps> = ({ courses, onClose, showToast }) 
       </div>
 
       <div className="flex-1 overflow-hidden flex flex-col p-6">
-        <div className="px-4 py-3 bg-[rgb(var(--color-bg-surface-elevated))]/50 border border-[rgb(var(--color-border-secondary))] rounded-t-xl flex items-center justify-between flex-shrink-0">
+        <div className="px-4 py-3 bg-[rgb(var(--color-bg-surface-elevated))]/50 border border-edge rounded-t-xl flex items-center justify-between flex-shrink-0">
           <span className="t-label text-[rgb(var(--color-text-muted))]">
             {selectedIds.size} items selected
           </span>
@@ -95,10 +95,7 @@ const ExportFlow: React.FC<ExportFlowProps> = ({ courses, onClose, showToast }) 
               All
             </button>
             {/* A rule, not a glyph: a "|" in the border ink reads under 4.5:1 on the light well. */}
-            <span
-              aria-hidden="true"
-              className="w-px h-3 self-center bg-[rgb(var(--color-border-secondary))]"
-            />
+            <span aria-hidden="true" className="w-px h-3 self-center bg-edge" />
             <button
               onClick={deselectAll}
               className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 px-1 text-[10px] font-bold text-[rgb(var(--color-text-muted))] hover:text-[rgb(var(--color-text-secondary))]"
@@ -108,7 +105,7 @@ const ExportFlow: React.FC<ExportFlowProps> = ({ courses, onClose, showToast }) 
           </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto border-x border-b border-[rgb(var(--color-border-secondary))] rounded-b-xl bg-[rgb(var(--color-bg-surface))]/30 p-4 custom-scrollbar">
+        <div className="flex-1 overflow-y-auto border-x border-b border-edge rounded-b-xl bg-[rgb(var(--color-bg-surface))]/30 p-4 custom-scrollbar">
           {treeData.length === 0 ? (
             // An empty library used to leave this box blank, which reads as a broken list.
             <p className="text-xs text-[rgb(var(--color-text-muted))] light:text-slate-600 text-center py-6">

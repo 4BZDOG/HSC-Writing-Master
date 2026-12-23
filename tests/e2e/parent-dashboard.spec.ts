@@ -49,6 +49,10 @@ test.describe('parent dashboard', () => {
     await expectOnTop(page.getByRole('button', { name: 'Browse questions' }));
     await expectOnTop(page.getByRole('region', { name: 'Parent accounts need an online account' }));
 
+    // A parent may never open the workspace, which used to be the only code that set
+    // the class `dark:` styles key on: the dashboard drew light borders and chips here.
+    await expect(page.locator('html')).toHaveClass(/\bdark\b/);
+
     // Browse questions leaves the dashboard for the question bank.
     // On a cold dev server the first click can land before the lazy question bank
     // has loaded and be lost, so the click is retried until the bank opens.

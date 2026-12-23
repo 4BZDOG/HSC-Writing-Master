@@ -61,7 +61,7 @@ describe('staff registration', () => {
     launch('school');
 
     const submit = await screen.findByRole('button', { name: 'Request school setup' });
-    await input.selectOptions(screen.getByLabelText('What would you like to do?'), 'join');
+    await input.click(screen.getByRole('radio', { name: /join an existing school/i }));
     await input.type(screen.getByLabelText('School name'), 'Example High School');
     await input.type(screen.getByLabelText('Suburb or postcode'), '2042');
     await input.type(screen.getByLabelText('Your role at the school'), 'Principal');

@@ -384,9 +384,9 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
               </div>
             )}
 
-            <div className="border-t border-[rgb(var(--color-border-secondary))] my-8" />
+            <div className="border-t border-edge my-8" />
 
-            <div className="bg-[rgb(var(--color-bg-surface))]/50 border border-[rgb(var(--color-border-secondary))] rounded-xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="bg-[rgb(var(--color-bg-surface))]/50 border border-edge rounded-xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="text-center sm:text-left">
                 <h4 className="text-sm font-bold text-[rgb(var(--color-text-primary))] flex items-center justify-center sm:justify-start gap-2">
                   <Sparkles className="w-4 h-4 text-purple-400 light:text-purple-700" /> AI
@@ -398,7 +398,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
               </div>
               <button
                 onClick={handleDownloadTemplate}
-                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[rgb(var(--color-bg-surface-elevated))] hover:bg-white/10 light:hover:bg-slate-200 border border-[rgb(var(--color-border-secondary))] text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] transition-all hover-scale whitespace-nowrap"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[rgb(var(--color-bg-surface-elevated))] hover:bg-white/10 light:hover:bg-slate-200 border border-edge text-xs font-bold text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] transition-all hover-scale whitespace-nowrap"
               >
                 <FileJson className="w-4 h-4" /> Download Template
               </button>
@@ -413,8 +413,8 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
               Desktop (md+): two fixed-height columns, each with its own scroll. */}
           <div className="flex-1 overflow-y-auto md:overflow-hidden grid grid-cols-1 md:grid-cols-2 custom-scrollbar">
             {/* Left Column: Selection Tree */}
-            <div className="flex flex-col md:h-full border-b md:border-b-0 md:border-r border-[rgb(var(--color-border-secondary))]">
-              <div className="px-4 py-3 bg-[rgb(var(--color-bg-surface-elevated))]/50 border-b border-[rgb(var(--color-border-secondary))] flex items-center justify-between">
+            <div className="flex flex-col md:h-full border-b md:border-b-0 md:border-r border-edge">
+              <div className="px-4 py-3 bg-[rgb(var(--color-bg-surface-elevated))]/50 border-b border-edge flex items-center justify-between">
                 <h4 className="t-section !normal-case !tracking-normal !text-sm text-[rgb(var(--color-text-muted))]">
                   Select Content
                 </h4>
@@ -447,7 +447,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
 
             {/* Right Column: Settings */}
             <div className="flex flex-col md:h-full md:overflow-y-auto custom-scrollbar bg-[rgb(var(--color-bg-surface))]/30">
-              <div className="px-4 py-3 bg-[rgb(var(--color-bg-surface-elevated))]/50 border-b border-[rgb(var(--color-border-secondary))]">
+              <div className="px-4 py-3 bg-[rgb(var(--color-bg-surface-elevated))]/50 border-b border-edge">
                 <h4 className="t-section !normal-case !tracking-normal !text-sm text-[rgb(var(--color-text-muted))]">
                   Configuration
                 </h4>
@@ -476,7 +476,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                       return (
                         <div
                           key={course.id}
-                          className="p-3 rounded-lg bg-[rgb(var(--color-bg-surface))] border border-[rgb(var(--color-border-secondary))]"
+                          className="p-3 rounded-lg bg-[rgb(var(--color-bg-surface))] border border-edge"
                         >
                           <div
                             className="text-xs font-medium text-[rgb(var(--color-text-secondary))] mb-2 truncate"
@@ -489,7 +489,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                             <select
                               value={currentTarget || 'create_new'}
                               onChange={(e) => handleCourseMappingChange(course.id, e.target.value)}
-                              className="flex-1 bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-[rgb(var(--color-border-secondary))] rounded-lg p-1.5 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))]"
+                              className="flex-1 bg-[rgb(var(--color-bg-surface-inset))] text-xs text-[rgb(var(--color-text-primary))] border border-edge rounded-lg p-1.5 focus:outline-none focus:ring-1 focus:ring-[rgb(var(--color-accent))]"
                             >
                               <option value="create_new">Create New Course</option>
                               {existingCourses.length > 0 && (
@@ -514,7 +514,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                     <Award className="w-4 h-4 text-amber-400 light:text-amber-700" /> Bulk
                     Attributes
                   </h5>
-                  <label className="flex items-center justify-between cursor-pointer p-3 rounded-lg bg-[rgb(var(--color-bg-surface))] border border-[rgb(var(--color-border-secondary))] hover:border-[rgb(var(--color-accent))]/50 transition-colors">
+                  <label className="flex items-center justify-between cursor-pointer p-3 rounded-lg bg-[rgb(var(--color-bg-surface))] border border-edge hover:border-[rgb(var(--color-accent))]/50 transition-colors">
                     <span className="text-xs font-medium text-[rgb(var(--color-text-secondary))]">
                       Mark as Past HSC
                     </span>
@@ -526,7 +526,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                     />
                   </label>
                   {markAsPastHSC && (
-                    <div className="flex items-center gap-3 p-3 rounded-lg bg-[rgb(var(--color-bg-surface))] border border-[rgb(var(--color-border-secondary))] animate-fade-in">
+                    <div className="flex items-center gap-3 p-3 rounded-lg bg-[rgb(var(--color-bg-surface))] border border-edge animate-fade-in">
                       <span className="text-xs text-[rgb(var(--color-text-muted))]">Year:</span>
                       <input
                         type="number"
@@ -535,7 +535,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                         value={bulkYear}
                         onChange={(e) => setBulkYear(e.target.value)}
                         placeholder="e.g. 2023"
-                        className="w-full bg-transparent border-b border-[rgb(var(--color-border-secondary))] py-1 text-xs text-[rgb(var(--color-text-primary))] focus:outline-none focus:border-[rgb(var(--color-accent))]"
+                        className="w-full bg-transparent border-b border-edge py-1 text-xs text-[rgb(var(--color-text-primary))] focus:outline-none focus:border-[rgb(var(--color-accent))]"
                       />
                     </div>
                   )}
@@ -576,7 +576,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
               placeholder="Select a course…"
             />
 
-            <div className="bg-[rgb(var(--color-bg-surface))] p-4 rounded-xl border border-[rgb(var(--color-border-secondary))]">
+            <div className="bg-[rgb(var(--color-bg-surface))] p-4 rounded-xl border border-edge">
               <label className="flex items-center justify-between cursor-pointer mb-4">
                 <div className="flex items-center gap-2 text-sm font-bold text-[rgb(var(--color-text-primary))]">
                   <Award className="w-4 h-4 text-amber-400 light:text-amber-700" />
@@ -599,7 +599,7 @@ const ImportFlow: React.FC<ImportFlowProps> = ({
                     value={bulkYear}
                     onChange={(e) => setBulkYear(e.target.value)}
                     placeholder="e.g. 2023"
-                    className="w-24 bg-[rgb(var(--color-bg-surface-inset))] border border-[rgb(var(--color-border-secondary))] rounded-lg px-2 py-1 text-sm focus:outline-none focus:border-[rgb(var(--color-accent))]"
+                    className="w-24 bg-[rgb(var(--color-bg-surface-inset))] border border-edge rounded-lg px-2 py-1 text-sm focus:outline-none focus:border-[rgb(var(--color-accent))]"
                   />
                 </div>
               )}

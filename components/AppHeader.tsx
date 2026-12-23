@@ -7,6 +7,7 @@ import AppHeaderToolsMenu from './AppHeaderToolsMenu';
 import HeaderPlanControl from './HeaderPlanControl';
 import {
   HEADER_ACTION,
+  HEADER_ACTION_LABELLED,
   HEADER_BAR,
   HEADER_INNER,
   HEADER_LOCKUP,
@@ -136,12 +137,12 @@ const AppHeader: React.FC<AppHeaderProps> = ({
             <button
               type="button"
               onClick={onOpenMySubjects}
-              className={HEADER_ACTION}
+              className={`${HEADER_ACTION} ${HEADER_ACTION_LABELLED}`}
               aria-label="My subjects"
               aria-haspopup="dialog"
               title="My subjects"
             >
-              <BookOpen className="size-4" aria-hidden="true" />
+              <BookOpen className="w-5 h-5" aria-hidden="true" />
               <span className="hidden lg:inline">My subjects</span>
             </button>
           )}

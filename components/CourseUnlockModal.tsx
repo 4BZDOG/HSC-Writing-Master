@@ -190,7 +190,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
                 saved in this browser only.
               </span>
             </p>
-            <div className="mt-4 rounded-xl border border-[rgb(var(--color-border-secondary))] p-4">
+            <div className="mt-4 rounded-xl border border-edge p-4">
               <div className="flex items-center justify-between gap-3 text-sm">
                 <span className="text-[rgb(var(--color-text-primary))]">
                   Course unlock: {courseName}
@@ -207,7 +207,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
               <button
                 type="button"
                 onClick={cancelTestPurchase}
-                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
+                className="t-label min-h-11 px-4 py-2 rounded-xl border border-edge text-[rgb(var(--color-text-secondary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
               >
                 Cancel checkout
               </button>
@@ -241,8 +241,8 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
                     : 'A small one-off fee, paid once.'}
                 </p>
                 <p className="text-xs text-[rgb(var(--color-text-muted))] leading-relaxed mt-3">
-                  Your plan still sets your daily limits on marking.
-                  {lengthText ? ` ${lengthText}` : ''}
+                  {lengthText ? `${lengthText} ` : ''}Your plan still sets your daily limits on
+                  marking.
                 </p>
               </>
             )}
@@ -251,7 +251,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
               <button
                 type="button"
                 onClick={close}
-                className="t-label min-h-11 px-4 py-2 rounded-xl border border-[rgb(var(--color-border-secondary))] text-[rgb(var(--color-text-secondary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
+                className="t-label min-h-11 px-4 py-2 rounded-xl border border-edge text-[rgb(var(--color-text-secondary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors"
               >
                 Not now
               </button>

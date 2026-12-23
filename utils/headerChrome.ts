@@ -147,6 +147,14 @@ export const HEADER_ACTION =
   'text-slate-500 hover:text-slate-900 hover:bg-slate-100 ' +
   'dark:text-slate-400 dark:hover:text-white dark:hover:bg-white/10';
 
+/** Appended to `HEADER_ACTION` when the control also says its name. On the rail.
+ *
+ *  The square is a fixed 40px, so a label put inside it wrapped to two lines and
+ *  pushed the icon out of the button. From `lg`, where the label shows, the width
+ *  is the label's own; below it the icon stands alone in the square. */
+export const HEADER_ACTION_LABELLED =
+  't-label shrink-0 whitespace-nowrap lg:w-auto lg:gap-2 lg:px-3';
+
 /** The one route to Plus on the rail, for a free student or a guest. On the rail.
  *
  *  It is the rail's only colour, and on purpose: amber is the colour Plus wears

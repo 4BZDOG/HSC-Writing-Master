@@ -316,7 +316,7 @@ const ApiMonitorDisplay: React.FC = () => {
             <Zap className="w-3.5 h-3.5" aria-hidden="true" />
             <span className="font-mono max-sm:hidden">{sessionCalls}</span>
           </div>
-          <div className="max-sm:hidden w-px h-3 bg-[rgb(var(--color-border-secondary))] light:bg-slate-300" />
+          <div className="max-sm:hidden w-px h-3 bg-edge light:bg-slate-300" />
           <div className="max-sm:hidden flex items-center gap-1.5 text-xs font-bold">
             <Hash className="w-3.5 h-3.5" aria-hidden="true" />
             <span className="font-mono">{formatTokens(sessionTokens)}</span>

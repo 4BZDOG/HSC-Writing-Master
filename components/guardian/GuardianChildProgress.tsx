@@ -186,7 +186,7 @@ const GuardianChildProgress: React.FC<GuardianChildProgressProps> = ({ studentId
             className={`t-label min-h-11 sm:min-h-0 px-3 py-1.5 rounded-xl border touch-manipulation select-none transition-colors ${
               selected
                 ? 'border-accent bg-surface-elevated text-primary'
-                : 'border-secondary bg-surface text-secondary can-hover:hover:bg-surface-inset'
+                : 'border-edge bg-surface text-secondary can-hover:hover:bg-surface-inset'
             }`}
           >
             {option} days
@@ -226,7 +226,7 @@ const GuardianChildProgress: React.FC<GuardianChildProgressProps> = ({ studentId
           <button
             type="button"
             onClick={() => setAttempt((n) => n + 1)}
-            className="t-label min-h-11 sm:min-h-0 px-3 py-1.5 rounded-xl border border-secondary bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation"
+            className="t-label min-h-11 sm:min-h-0 px-3 py-1.5 rounded-xl border border-edge bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation"
           >
             Try again
           </button>
@@ -278,7 +278,7 @@ const GuardianChildProgress: React.FC<GuardianChildProgressProps> = ({ studentId
 
           {highlights && highlights.weakest && (
             <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div className="rounded-xl border border-secondary bg-surface-inset p-3">
+              <div className="rounded-xl border border-edge bg-surface-inset p-3">
                 <dt className="t-label text-muted">Weakest command verb</dt>
                 <dd className="mt-1 flex items-baseline justify-between gap-2">
                   <span
@@ -296,7 +296,7 @@ const GuardianChildProgress: React.FC<GuardianChildProgressProps> = ({ studentId
                 </dd>
               </div>
               {highlights.strongest ? (
-                <div className="rounded-xl border border-secondary bg-surface-inset p-3">
+                <div className="rounded-xl border border-edge bg-surface-inset p-3">
                   <dt className="t-label text-muted">Strongest command verb</dt>
                   <dd className="mt-1 flex items-baseline justify-between gap-2">
                     <span

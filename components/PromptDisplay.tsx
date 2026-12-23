@@ -296,7 +296,7 @@ const OutcomeChip: React.FC<{
           <div
             role="tooltip"
             id={tipId}
-            className={`fixed z-tooltip w-72 -translate-x-1/2 ${anchor.below ? '' : '-translate-y-full'} p-4 text-xs text-left font-medium leading-relaxed text-white light:text-slate-800 bg-[rgb(var(--color-bg-surface-elevated))]/95 light:bg-white border border-[rgb(var(--color-border-secondary))] light:border-slate-200 rounded-2xl shadow-lg pointer-events-none backdrop-blur-xl animate-fade-in`}
+            className={`fixed z-tooltip w-72 -translate-x-1/2 ${anchor.below ? '' : '-translate-y-full'} p-4 text-xs text-left font-medium leading-relaxed text-white light:text-slate-800 bg-[rgb(var(--color-bg-surface-elevated))]/95 light:bg-white border border-edge light:border-slate-200 rounded-2xl shadow-lg pointer-events-none backdrop-blur-xl animate-fade-in`}
             style={{ left: anchor.left, top: anchor.below ? anchor.top + 12 : anchor.top - 12 }}
           >
             {outcome.description}

@@ -1,6 +1,5 @@
 import { test, expect, type BrowserContext, type Page } from '@playwright/test';
 import { randomUUID } from 'node:crypto';
-import { mkdirSync } from 'node:fs';
 // Imported from data/agreementVersion.ts, not the content files (see contribution-loop.spec.ts).
 import { AGREEMENT_VERSION, QUICK_START_VERSION } from '../../data/agreementVersion';
 
@@ -358,7 +357,6 @@ test.describe('Account draft sync (stubbed Supabase)', () => {
   test('a draft follows the student to a second device, and a conflict keeps both versions', async ({
     browser,
   }) => {
-    mkdirSync('/mnt/project-files/draft-sync', { recursive: true });
     const stores = new Map<string, AccountStore>();
     const laptop: Device = { persona: STUDENT, online: true, stores };
     const phone: Device = { persona: STUDENT, online: true, stores };
@@ -391,16 +389,15 @@ test.describe('Account draft sync (stubbed Supabase)', () => {
     phone.online = true;
     await b.page.evaluate(() => window.dispatchEvent(new Event('online')));
     await expect(conflictPanel(b.page)).toBeVisible({ timeout: 45_000 });
-    await expect(conflictPanel(b.page)).toContainText('This device has');
-    await conflictPanel(b.page).screenshot({
-      path: '/mnt/project-files/draft-sync/conflict-panel-1440.png',
-    });
-    await b.page.screenshot({
-      path: '/mnt/project-files/draft-sync/conflict-writing-card-1440.png',
-    });
+    // The notice is one line: the words the student is writing stay on show under it.
+    await expect(answerBox(b.page)).toBeInViewport();
+    await b.page.getByRole('button', { name: 'Compare versions' }).click();
+    const versions = b.page.getByRole('dialog', { name: 'Choose a version' });
+    await expect(versions).toContainText('Offline words on the train.');
+    await expect(versions).toContainText('Revised on the laptop.');
 
     // Keeping this device's words sets the laptop's revision aside as a copy.
-    await b.page.getByRole('button', { name: "Keep this device's version" }).click();
+    await versions.getByRole('button', { name: "Keep this device's version" }).click();
     await expect
       .poll(() => storeFor(phone).copies.map((copy) => copy.draft), { timeout: 30_000 })
       .toEqual(['Revised on the laptop.']);

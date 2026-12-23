@@ -2608,6 +2608,26 @@ check:build` now runs them locally, and `test:all` runs it.
 - **Why nothing caught it.** The tests checked that the tile was ink and the rungs
   were band colours, both true. What a mark reads as only shows in a picture.
 
+### 92. The December screens skipped the system — FIXED
+
+- **Wrong.** Draft sync, My subjects, the assignment link, Teacher and School setup,
+  the approval queue and the four-way sign-up each arrived with their own chrome. Kept
+  draft copies were listed in full on the writing card, which has a fixed height, so
+  two of them left nowhere to write, and one click deleted a copy for good. The My
+  subjects button broke its label over two lines and pushed its icon out of the header.
+- **Measured.** `--color-border-secondary` was written bare 99 times in 31 files. It is
+  pure white in the dark theme, so each was a solid white line there. The `.dark` class
+  was set only by the workspace, so a parent, who may never open it, saw light borders,
+  a cream Plus chip and red-700 text on the dark page. Browser-drawn tick boxes were
+  white squares in dark.
+- **Fixed.** `border-edge` carries its own alpha, the class is set before the first
+  render, and `color-scheme` is set for native controls. The dialogs take the
+  `CREATOR_*` chrome. Draft versions open in a dialog behind a one-line notice, and
+  deleting one asks first.
+- **Why nothing caught it.** Every one of these is right in the light theme or on an
+  empty account. `edgeToken.test.ts` now holds the border; the rest wants a picture of
+  the dark theme with data in it.
+
 ### What the guards say now
 
 - **`npm run check:build`** would have caught 82 locally. It is in `test:all`.

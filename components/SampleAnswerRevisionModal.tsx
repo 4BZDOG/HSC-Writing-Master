@@ -233,7 +233,7 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
                 aria-labelledby={originalLabelId}
                 tabIndex={0}
                 className="
-                flex-1 bg-[rgb(var(--color-bg-surface-inset))]/50 p-4 rounded-lg border border-[rgb(var(--color-border-secondary))]
+                flex-1 bg-[rgb(var(--color-bg-surface-inset))]/50 p-4 rounded-lg border border-edge
                 overflow-y-auto text-sm text-[rgb(var(--color-text-secondary))] font-serif
                 transition-all duration-200 min-h-[12rem]
               "
@@ -255,7 +255,7 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
                 value={targetMark}
                 onChange={(e) => setTargetMark(Number(e.target.value))}
                 className="
-                  w-full bg-[rgb(var(--color-bg-surface-light))] border border-[rgb(var(--color-border-secondary))]
+                  w-full bg-[rgb(var(--color-bg-surface-light))] border border-edge
                   rounded-lg py-3 px-4 min-h-11 text-base sm:text-sm text-[rgb(var(--color-text-primary))]
                   focus:outline-none focus:ring-2 focus:ring-[rgb(var(--color-accent))]/50
                   transition-all duration-200 mb-3
@@ -307,7 +307,7 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
         </div>
 
         {/* Footer */}
-        <div className="px-6 py-5 border-t border-[rgb(var(--color-border-secondary))] light:border-slate-200 bg-[rgb(var(--color-bg-surface-inset))]/30 light:bg-slate-50 flex flex-col sm:flex-row sm:items-center justify-between gap-3 flex-shrink-0">
+        <div className="px-6 py-5 border-t border-edge light:border-slate-200 bg-[rgb(var(--color-bg-surface-inset))]/30 light:bg-slate-50 flex flex-col sm:flex-row sm:items-center justify-between gap-3 flex-shrink-0">
           <div className="flex items-center gap-2 text-xs text-[rgb(var(--color-text-muted))]">
             <Info className="w-3.5 h-3.5" />
             <span>Revision typically takes 8-20 seconds</span>

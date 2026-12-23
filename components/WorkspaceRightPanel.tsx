@@ -10,7 +10,7 @@ import TryAgainBrief from './TryAgainBrief';
 import AttemptHistoryModal from './AttemptHistoryModal';
 import { markDraftAdoptedAi } from '../utils/attemptProgress';
 import EvaluationProgressBar from './EvaluationProgressBar';
-import { Loader2, AlertTriangle, Sparkles } from 'lucide-react';
+import { Loader2, AlertTriangle, Lock, Sparkles } from 'lucide-react';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
 import { useWritingMetrics } from '../hooks/useWritingMetrics';
 import type { SyllabusPlacement } from '../utils/syllabusTermSource';
@@ -104,7 +104,8 @@ interface WorkspaceRightPanelProps {
   showToast?: ShowToast;
   /** Opens the progress report, where the student's answers are listed. */
   onOpenProgressReport?: () => void;
-  /** Says above the writing card that marking this course needs an unlock. */
+  /** Says above the writing card that marking this course needs an unlock. Focus Mode
+   *  only: with both cards on show the Workspace draws it across the pair. */
   courseLockNotice?: React.ReactNode;
 }
 
@@ -471,7 +472,11 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   // `max-md:ml-auto`: on the wrapped layout it sits at the right of its row, above
   // Evaluate, rather than trailing the status text.
   const checkTrigger = useRef<HTMLButtonElement>(null);
-  const footerCounter = <FreeEvalCounter className="order-1 max-md:ml-auto" />;
+  // Not for a guest who has to sign in first: a count of markings they cannot use
+  // contradicts the notice beside it.
+  const footerCounter = evaluationRequiresSignIn ? null : (
+    <FreeEvalCounter className="order-1 max-md:ml-auto" />
+  );
 
   // The draft-readiness meter, which the button's accent is read against. Hidden
   // in Exam Mode exactly as Live Insights is, so nothing hints at scoring there.
@@ -506,8 +511,9 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   const emptyHintId = useId();
 
   const evaluateButton = evaluationRequiresSignIn ? (
-    <p className="ml-auto px-3 py-2 text-xs font-semibold text-[rgb(var(--color-text-secondary))] sm:text-sm">
-      Sign in for AI marking
+    <p className="t-label ml-auto inline-flex min-h-11 shrink-0 items-center gap-2 rounded-xl border border-slate-300 dark:border-white/10 bg-surface-elevated px-4 text-[rgb(var(--color-text-secondary))]">
+      <Lock className="w-4 h-4 shrink-0" aria-hidden="true" />
+      <span>Sign in for AI marking</span>
     </p>
   ) : (
     <>

@@ -127,15 +127,15 @@ describe('LoginPage sign-up: the provider buttons follow the picker', () => {
     expect(loginWithOAuthMock.mock.calls[0]).toEqual(['google', 'parent']);
   });
 
-  it('says so under the buttons when the parent choice is made', async () => {
+  it('says so above the buttons when the parent choice is made', async () => {
     const user = userEvent.setup();
     render(<LoginPage onLogin={onLogin} />);
     await openSignUp(user);
 
-    expect(screen.getByText('or sign up with')).toBeTruthy();
+    expect(screen.getByText('Sign up with')).toBeTruthy();
     await user.click(screen.getByRole('radio', { name: /parent or guardian/i }));
-    expect(screen.getByText('Signing up as a parent or guardian')).toBeTruthy();
-    expect(screen.queryByText('or sign up with')).toBeNull();
+    expect(screen.getByText('Sign up as a parent or guardian with')).toBeTruthy();
+    expect(screen.queryByText('Sign up with')).toBeNull();
   });
 
   it('passes a student sign-up through as no choice', async () => {

@@ -50,10 +50,10 @@ const FileDropzone: React.FC<FileDropzoneProps> = ({ onFileDrop, disabled = fals
         border-2 border-dashed
         ${
           disabled
-            ? 'border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface-inset))]/30 cursor-not-allowed opacity-50'
+            ? 'border-edge bg-[rgb(var(--color-bg-surface-inset))]/30 cursor-not-allowed opacity-50'
             : isDragActive
               ? 'border-[rgb(var(--color-accent))] bg-[rgb(var(--color-accent))]/10 scale-[1.02]'
-              : 'border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface))] hover:border-[rgb(var(--color-accent))]/50 hover:bg-[rgb(var(--color-bg-surface-light))]'
+              : 'border-edge bg-[rgb(var(--color-bg-surface))] hover:border-[rgb(var(--color-accent))]/50 hover:bg-[rgb(var(--color-bg-surface-light))]'
         }
       `}
     >

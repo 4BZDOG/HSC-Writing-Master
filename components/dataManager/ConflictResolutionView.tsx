@@ -24,7 +24,7 @@ const ConflictResolutionView = ({ conflicts, onResolve, onBack }: ConflictResolu
 
   return (
     <div className="flex flex-col h-full">
-      <div className="px-6 md:px-8 py-5 md:py-6 border-b border-[rgb(var(--color-border-secondary))] bg-[rgb(var(--color-bg-surface-inset))]/30 flex-shrink-0 flex items-center justify-between gap-3">
+      <div className="px-6 md:px-8 py-5 md:py-6 border-b border-edge bg-[rgb(var(--color-bg-surface-inset))]/30 flex-shrink-0 flex items-center justify-between gap-3">
         <div>
           <h3 className="text-lg font-bold text-[rgb(var(--color-text-primary))] flex items-center gap-2">
             <AlertTriangle className="w-5 h-5 text-amber-500 light:text-amber-700" /> Conflict
@@ -88,7 +88,7 @@ const ConflictResolutionView = ({ conflicts, onResolve, onBack }: ConflictResolu
                       })()}
                     </p>
                   </div>
-                  <div className="flex items-center bg-[rgb(var(--color-bg-surface))] rounded-lg p-1 border border-[rgb(var(--color-border-secondary))] self-stretch sm:self-auto shrink-0">
+                  <div className="flex items-center bg-[rgb(var(--color-bg-surface))] rounded-lg p-1 border border-edge self-stretch sm:self-auto shrink-0">
                     <button
                       onClick={() => handleResolutionChange(course.id, 'merge')}
                       aria-pressed={action === 'merge'}

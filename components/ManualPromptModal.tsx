@@ -84,7 +84,7 @@ const Section: React.FC<{
   action?: React.ReactNode;
   children: React.ReactNode;
 }> = ({ icon: Icon, iconClass, eyebrow, title, action, children }) => (
-  <section className="p-6 rounded-panel bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-50 border border-[rgb(var(--color-border-secondary))] light:border-slate-200">
+  <section className="p-6 rounded-panel bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-50 border border-edge light:border-slate-200">
     <div className="flex flex-wrap justify-between items-center gap-3 mb-5">
       <div className="flex flex-col gap-1 min-w-0">
         <span className="t-label text-muted">{eyebrow}</span>
@@ -495,7 +495,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
                     value={draftQuestion}
                     onChange={(e) => setDraftQuestion(e.target.value)}
                     placeholder="e.g. Ask the student about how caching works in a CPU and why it’s faster…"
-                    className="w-full h-32 bg-[rgb(var(--color-bg-surface-inset))] light:bg-slate-50 border border-[rgb(var(--color-border-secondary))] light:border-slate-300 rounded-2xl p-6 text-lg font-medium text-white light:text-slate-900 placeholder:text-dim focus:outline-none focus:ring-2 focus:ring-indigo-500/50 resize-none transition-shadow shadow-inner"
+                    className="w-full h-32 bg-[rgb(var(--color-bg-surface-inset))] light:bg-slate-50 border border-edge light:border-slate-300 rounded-2xl p-6 text-lg font-medium text-white light:text-slate-900 placeholder:text-dim focus:outline-none focus:ring-2 focus:ring-indigo-500/50 resize-none transition-shadow shadow-inner"
                   />
                   {dotPoint && (
                     <p className="t-label mt-2 text-muted flex items-start gap-2">
@@ -914,7 +914,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
                           value={editedScenario}
                           onChange={(e) => setEditedScenario(e.target.value)}
                           rows={6}
-                          className="w-full p-5 rounded-2xl bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-50 border border-[rgb(var(--color-border-secondary))] light:border-slate-300 text-sm text-slate-300 light:text-slate-700 leading-relaxed font-serif italic focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-none"
+                          className="w-full p-5 rounded-2xl bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-50 border border-edge light:border-slate-300 text-sm text-slate-300 light:text-slate-700 leading-relaxed font-serif italic focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-none"
                         />
                       </>
                     ) : (
@@ -938,7 +938,7 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
                       value={editedCriteria}
                       onChange={(e) => setEditedCriteria(e.target.value)}
                       rows={6}
-                      className="w-full p-5 rounded-2xl bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-50 border border-[rgb(var(--color-border-secondary))] light:border-slate-300 text-xs text-slate-400 light:text-muted font-mono whitespace-pre-wrap leading-relaxed focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-none"
+                      className="w-full p-5 rounded-2xl bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-50 border border-edge light:border-slate-300 text-xs text-slate-400 light:text-muted font-mono whitespace-pre-wrap leading-relaxed focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-none"
                     />
                   </div>
                 </div>

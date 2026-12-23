@@ -1635,9 +1635,10 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             draftSyncNotice={
               currentPrompt && draftSync.status !== 'off' ? (
                 <DraftSyncPanel
+                  key={currentPrompt.id}
                   status={draftSync.status}
                   conflict={draftSync.conflicts.get(currentPrompt.id)}
-                  localWords={userAnswer.trim().split(/\s+/).filter(Boolean).length}
+                  localText={userAnswer}
                   copies={draftSync.copies.get(currentPrompt.id) ?? []}
                   error={draftSync.actionError}
                   onKeepThisVersion={() => void draftSync.keepThisVersion(currentPrompt.id)}
