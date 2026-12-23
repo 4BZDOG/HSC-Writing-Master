@@ -548,11 +548,14 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
       )}
       <button
         onClick={() => {
-          if (draftEmpty) return;
+          // Refused while marking, as well as for an empty draft. It is aria-disabled
+          // rather than `disabled` for the marking too: a disabled button drops focus
+          // to the body the moment marking starts, so when the feedback closes there
+          // is no control left to hand focus back to (WCAG 2.4.3).
+          if (draftEmpty || isEvaluating) return;
           onEvaluate();
         }}
-        disabled={isEvaluating}
-        aria-disabled={!isEvaluating && draftEmpty ? true : undefined}
+        aria-disabled={isEvaluating || draftEmpty ? true : undefined}
         aria-describedby={!isEvaluating && draftEmpty ? emptyHintId : undefined}
         // The accent hue is honest only when the readiness label + percentage
         // ride with it. When the button is coloured (substance to mark, coach

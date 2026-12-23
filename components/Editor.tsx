@@ -697,13 +697,12 @@ const Editor = forwardRef<
       const textarea = textareaRef.current;
       if (!textarea) return;
 
-      // Plain Tab writes two spaces, which is what prose wants. Shift+Tab is never
-      // taken: it is the keyboard's way out of the writing area (WCAG 2.1.2), so
-      // focus moves back as it does everywhere else.
-      if (e.key === 'Tab' && !e.shiftKey) {
+      // In prose a plain Tab moves focus, as it does in every other field, so a
+      // keyboard user is never held in the writing box (WCAG 2.1.2). Code mode
+      // keeps Tab as its indent: a code block is laid out with it.
+      if (e.key === 'Tab' && codeMode && !e.shiftKey) {
         e.preventDefault();
-        if (codeMode) insertVerbatim(CODE_INDENT);
-        else insertText('  ');
+        insertVerbatim(CODE_INDENT);
         return;
       }
 

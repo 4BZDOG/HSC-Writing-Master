@@ -133,7 +133,7 @@ describe('the ribbon wears the shared vocabulary', () => {
   it('dresses the verb, the hero and the scoreboard', () => {
     const { container } = render(<CommandVerbHierarchy currentVerb={'DESCRIBE' as PromptVerb} />);
 
-    const term = screen.getAllByText('DESCRIBE').find((el) => el.tagName === 'H4') as HTMLElement;
+    const term = screen.getAllByText('DESCRIBE').find((el) => el.tagName === 'H3') as HTMLElement;
     expect(term.className).toContain(RIBBON_INK_VERB);
     expect(term.closest(`[class="${RIBBON_INK_HERO}"]`)).toBeTruthy();
     // The cell's parent is the scoreboard, which is what holds the hairlines.
@@ -554,7 +554,7 @@ describe('the verb is set at poster scale, sized to the word', () => {
     expect(RIBBON_INK_VERB_GLOW).not.toContain('transparent');
 
     render(<CommandVerbHierarchy currentVerb={'DESCRIBE' as PromptVerb} />);
-    const term = screen.getAllByText('DESCRIBE').find((el) => el.tagName === 'H4') as HTMLElement;
+    const term = screen.getAllByText('DESCRIBE').find((el) => el.tagName === 'H3') as HTMLElement;
     const stage = term.parentElement as HTMLElement;
     expect(stage.className).toBe(RIBBON_INK_VERB_STAGE);
     const glow = stage.querySelector(`[class="${RIBBON_INK_VERB_GLOW}"]`) as HTMLElement;
@@ -617,7 +617,7 @@ describe('the verb is set at poster scale, sized to the word', () => {
 
     const term = screen
       .getAllByText('DIFFERENTIATE')
-      .find((el) => el.tagName === 'H4') as HTMLElement;
+      .find((el) => el.tagName === 'H3') as HTMLElement;
     expect(term.className).toContain(RIBBON_INK_VERB);
     expect(term.className).toContain(ribbonVerbSize('DIFFERENTIATE'));
   });
@@ -635,9 +635,9 @@ describe('the verb is set at poster scale, sized to the word', () => {
 
     // The block is keyed on the verb, so choosing another remounts the heading
     // and its rule — which is what replays the one-shot.
-    const heading = screen.getAllByText('DESCRIBE').find((el) => el.tagName === 'H4');
+    const heading = screen.getAllByText('DESCRIBE').find((el) => el.tagName === 'H3');
     fireEvent.click(screen.getByRole('button', { name: 'CLARIFY' }));
-    expect(screen.getAllByText('CLARIFY').find((el) => el.tagName === 'H4')).toBeTruthy();
+    expect(screen.getAllByText('CLARIFY').find((el) => el.tagName === 'H3')).toBeTruthy();
     expect(heading!.isConnected).toBe(false);
   });
 
@@ -908,7 +908,7 @@ describe('the staircase lights one geometry from one palette', () => {
     const ceilingOf = (container: HTMLElement) =>
       container.querySelector(`[class="${RIBBON_INK_CEILING}"]`) as HTMLElement;
     const headingOf = (verb: string) =>
-      screen.getAllByText(verb).find((el) => el.tagName === 'H4') as HTMLElement;
+      screen.getAllByText(verb).find((el) => el.tagName === 'H3') as HTMLElement;
 
     it('remounts the staircase, the ceiling and the verb on opening', () => {
       const { container } = render(
@@ -1256,7 +1256,7 @@ describe('the tier strip is legible and reachable', () => {
 
     // By query rather than by text: the timeline footer says "Explain &
     // Compare" as well, and that one is not on a tier fill.
-    const title = header.querySelector('h4') as HTMLElement;
+    const title = header.querySelector('span[class*="row-start-2"]') as HTMLElement;
     expect(title.textContent).toBe('Explain & Compare');
     // `text-sm` is the size, which is the title's own; any other `text-*` would
     // be a colour, and the header's ink is the one it inherits.
@@ -2226,7 +2226,7 @@ describe('the banner is a filled band: the tier’s solid band in the dark, its 
         const chip = header.querySelector(`[class*="${RIBBON_TIER_BAND}"]`) as HTMLElement;
         expect(chip.className).toContain('row-start-1');
         expect(chip.className).toContain('col-start-2');
-        const title = header.querySelector('h4') as HTMLElement;
+        const title = header.querySelector('span[class*="row-start-2"]') as HTMLElement;
         expect(title.className).toContain('row-start-2');
         expect(title.className).toContain('col-span-2');
         // Two lines reserved on a phone, where the card is narrow enough for a long

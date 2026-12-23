@@ -471,8 +471,11 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     </div>
   );
 
+  // A `main` landmark, as the signed-in workspace has. Without one, a screen
+  // reader user cannot jump to the sign-in form by landmark, and axe reports
+  // the page as having no main region.
   return (
-    <div className={AUTH_PAGE}>
+    <main className={AUTH_PAGE}>
       <AuthBackdrop />
 
       {/* From 1024px this is two columns: the brand, and how it works, on the
@@ -981,7 +984,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
 
         <AuthHowItWorks className="lg:col-start-1 lg:row-start-2 lg:self-start" />
       </div>
-    </div>
+    </main>
   );
 };
 

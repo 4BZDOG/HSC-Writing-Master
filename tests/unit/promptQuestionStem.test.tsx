@@ -68,12 +68,24 @@ beforeEach(() => {
 
 afterEach(cleanup);
 
+/**
+ * The question's own heading. The "Writing Prompt" card title is a level-two
+ * heading too, so a bare `level: 2` query finds two: the card's title sits above
+ * the stem in the outline, the stem is the heading under it.
+ */
+const stemHeading = () =>
+  screen
+    .getAllByRole('heading', { level: 2 })
+    .find((h) => h.textContent !== 'Writing Prompt') as HTMLElement;
+const stemHeadings = () =>
+  screen.getAllByRole('heading', { level: 2 }).filter((h) => h.textContent !== 'Writing Prompt');
+
 describe('the question stem', () => {
   it('draws a one-line stem as a single heading with all of its text', () => {
     const question = 'Assess the impact of emerging technologies on software development.';
     render(<PromptDisplay {...propsFor(makePrompt(question))} />);
 
-    const heading = screen.getByRole('heading', { level: 2 });
+    const heading = stemHeading();
     expect(heading.textContent).toBe(question);
     expect(heading.style.fontSize).toBe(`${FONT_SIZE * 1.2}px`);
     expect(heading.className).toContain('font-medium');
@@ -84,7 +96,7 @@ describe('the question stem', () => {
   it('draws only the first line of a multi-line stem in the heading', () => {
     render(<PromptDisplay {...propsFor(makePrompt(SE_STEM))} />);
 
-    const heading = screen.getByRole('heading', { level: 2 });
+    const heading = stemHeading();
     expect(heading.textContent).toBe('Write the Python program that does the following.');
     expect(heading.textContent).not.toContain('SUCCESS');
   });
@@ -92,7 +104,7 @@ describe('the question stem', () => {
   it('draws the rest of a multi-line stem as body text in a sibling element after the heading', () => {
     render(<PromptDisplay {...propsFor(makePrompt(SE_STEM))} />);
 
-    const heading = screen.getByRole('heading', { level: 2 });
+    const heading = stemHeading();
     const body = heading.nextElementSibling as HTMLElement | null;
     expect(body).not.toBeNull();
     expect(body!.tagName).toBe('DIV');
@@ -106,7 +118,7 @@ describe('the question stem', () => {
   it('draws the body at body size and weight, not heading size', () => {
     render(<PromptDisplay {...propsFor(makePrompt(SE_STEM))} />);
 
-    const heading = screen.getByRole('heading', { level: 2 });
+    const heading = stemHeading();
     const body = heading.nextElementSibling as HTMLElement;
     expect(body.style.fontSize).toBe(`${FONT_SIZE}px`);
     expect(body.className).toContain('font-normal');
@@ -118,7 +130,7 @@ describe('the question stem', () => {
 
   it('keeps the heading as the only level-two heading in a multi-line stem', () => {
     render(<PromptDisplay {...propsFor(makePrompt(SE_STEM))} />);
-    expect(screen.getAllByRole('heading', { level: 2 })).toHaveLength(1);
+    expect(stemHeadings()).toHaveLength(1);
   });
 
   it('keeps a stem that opens with a code fence whole, in the heading role', () => {
@@ -127,7 +139,7 @@ describe('the question stem', () => {
     );
     render(<PromptDisplay {...propsFor(makePrompt(question))} />);
 
-    const heading = screen.getByRole('heading', { level: 2 });
+    const heading = stemHeading();
     expect(heading.textContent).toContain('import random');
     expect(heading.textContent).toContain('Write the program that uses it.');
   });
@@ -136,7 +148,7 @@ describe('the question stem', () => {
     const question = 'A cell in WasteUnits is empty.\nDescribe an error that could occur.';
     render(<PromptDisplay {...propsFor(makePrompt(question))} />);
 
-    const heading = screen.getByRole('heading', { level: 2 });
+    const heading = stemHeading();
     expect(heading.textContent).toContain('A cell in WasteUnits is empty.');
     expect(heading.textContent).toContain('Describe an error that could occur.');
     expect(heading.style.fontSize).toBe(`${FONT_SIZE * 1.2}px`);
@@ -151,7 +163,7 @@ describe('the question stem', () => {
       />
     );
 
-    const body = screen.getByRole('heading', { level: 2 }).nextElementSibling as HTMLElement;
+    const body = stemHeading().nextElementSibling as HTMLElement;
     const verbInBody = Array.from(body.querySelectorAll('button, [role="button"], span, a')).find(
       (el) => el.textContent === 'WRITE' || el.textContent === 'Write'
     ) as HTMLElement | undefined;

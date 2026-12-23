@@ -126,14 +126,22 @@ describe('Evaluate on an empty draft', () => {
     expect(onEvaluate).not.toHaveBeenCalled();
   });
 
-  it('is still a real disabled button while a marking is in flight', () => {
+  it('stays focusable while a marking is in flight, and ignores a second press', () => {
+    const onEvaluate = vi.fn();
     render(
-      <WorkspaceRightPanel {...panelProps({ userAnswer: SUBSTANTIAL_DRAFT, isEvaluating: true })} />
+      <WorkspaceRightPanel
+        {...panelProps({ userAnswer: SUBSTANTIAL_DRAFT, isEvaluating: true, onEvaluate })}
+      />
     );
 
+    // Not `disabled`: a disabled button drops focus to the body the moment marking
+    // starts, and the feedback then has no control to hand focus back to.
     const button = screen.getByRole('button', { name: /evaluating/i }) as HTMLButtonElement;
-    expect(button.disabled).toBe(true);
-    expect(button.getAttribute('aria-disabled')).toBeNull();
+    expect(button.disabled).toBe(false);
+    expect(button.getAttribute('aria-disabled')).toBe('true');
+
+    fireEvent.click(button);
+    expect(onEvaluate).not.toHaveBeenCalled();
   });
 
   it('is an ordinary enabled button for a written draft', () => {

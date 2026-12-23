@@ -66,7 +66,9 @@ afterEach(cleanup);
 describe('Focus Mode scenario', () => {
   it('starts folded to a one-line preview, with the question still visible', () => {
     render(<PromptDisplay {...props} prompt={makePrompt(SCENARIO)} condensed />);
-    expect(screen.getByRole('heading', { level: 2 }).textContent).toMatch(/terms of the Treaty/);
+    expect(
+      screen.getByRole('heading', { level: 2, name: /terms of the Treaty/ }).textContent
+    ).toMatch(/terms of the Treaty/);
     expect(toggle().getAttribute('aria-expanded')).toBe('false');
     expect(toggle().textContent).toMatch(/Show/);
     // The preview carries the start of the scenario; the box does not render.
@@ -94,7 +96,9 @@ describe('Focus Mode scenario', () => {
     render(<PromptDisplay {...props} prompt={makePrompt(SCENARIO)} condensed />);
     expect(toggle().getAttribute('aria-expanded')).toBe('false');
     expect(document.getElementById(toggle().getAttribute('aria-controls') ?? '')).toBeNull();
-    expect(screen.getByRole('heading', { level: 2 }).textContent).toMatch(/terms of the Treaty/);
+    expect(
+      screen.getByRole('heading', { level: 2, name: /terms of the Treaty/ }).textContent
+    ).toMatch(/terms of the Treaty/);
   });
 
   it('never writes the scenario choice to storage', () => {

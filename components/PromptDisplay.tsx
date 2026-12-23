@@ -902,11 +902,11 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
               <div
                 className={`${CARD_HEADER_TITLE_BLOCK} ${condensed ? FOCUS_SHORT_CLASSES.titleBlock : ''}`}
               >
-                <h3
+                <h2
                   className={`${CARD_HEADER_TITLE} ${condensed ? FOCUS_SHORT_CLASSES.title : ''}`}
                 >
                   Writing Prompt
-                </h3>
+                </h2>
                 {/* The meta line, mirroring the writing card's: a chip, then
                   whatever this card has to say about itself. There it is the
                   band being worked towards and how far the response has come;

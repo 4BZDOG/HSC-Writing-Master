@@ -11,7 +11,7 @@ import { clearOnboarding, openFirstQuestion, openWorkspace, signIn } from './sup
 const cards = (page: Page) =>
   page.evaluate(() => {
     const box = (text: string) => {
-      const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+      const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
         h.textContent?.includes(text)
       );
       const card = h3?.closest('[class*="rounded-surface"]');
@@ -98,14 +98,18 @@ test.describe('Focus Mode arrangement', () => {
  */
 const promptGeometry = (page: Page) =>
   page.evaluate(() => {
-    const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+    const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
       h.textContent?.includes('Writing Prompt')
     );
     const card = h3?.closest('[class*="rounded-surface"]') as HTMLElement | null;
     const body = Array.from(card?.querySelectorAll('div') ?? []).find((d) =>
       d.className.includes('overflow-y-auto')
     );
-    const h2 = card?.querySelector('h2');
+    // The question's own heading. The card's title, "Writing Prompt", is an h2 too,
+    // and it sits above the body, so the first h2 is not the question.
+    const h2 = Array.from(card?.querySelectorAll('h2') ?? []).find(
+      (h) => h.textContent?.trim() !== 'Writing Prompt'
+    );
     if (!card || !body || !h2) return null;
     const c = card.getBoundingClientRect();
     const b = body.getBoundingClientRect();
