@@ -167,6 +167,44 @@ describe('HandwritingUploadModal', () => {
     expect(screen.getByText('Page 2 is cut off.')).toBeTruthy();
   });
 
+  it('shows the page beside the transcription, so the words can be checked against it', async () => {
+    transcribeHandwriting.mockResolvedValue({ text: 'Plain words.', illegibleCount: 0, notes: [] });
+    renderModal({ initialFiles: [page('one.png')] });
+
+    await transcribe();
+
+    expect(screen.getByRole('img', { name: 'Page 1, as you wrote it' })).toBeTruthy();
+  });
+
+  it('goes to each [illegible] in turn, wrapping back to the first, and stops once none are left', async () => {
+    transcribeHandwriting.mockResolvedValue({
+      text: 'First [illegible] then [illegible].',
+      illegibleCount: 2,
+      notes: [],
+    });
+    renderModal({ value: '' });
+
+    await transcribe();
+    const field = screen.getByLabelText('Transcribed text') as HTMLTextAreaElement;
+    const find = () =>
+      fireEvent.click(screen.getByRole('button', { name: 'Go to next unclear word' }));
+    const selected = () => field.value.slice(field.selectionStart, field.selectionEnd);
+    const first = field.value.indexOf('[illegible]');
+    const second = field.value.indexOf('[illegible]', first + 1);
+
+    find();
+    expect(field.selectionStart).toBe(first);
+    expect(selected()).toBe('[illegible]');
+    find();
+    expect(field.selectionStart).toBe(second);
+    find();
+    expect(field.selectionStart).toBe(first);
+
+    // Once the student has replaced them, there is nothing left to go to.
+    fireEvent.change(field, { target: { value: 'First word then word.' } });
+    expect(screen.queryByRole('button', { name: 'Go to next unclear word' })).toBeNull();
+  });
+
   it('passes the codeMode flag and the pages to the service', async () => {
     transcribeHandwriting.mockResolvedValue({ text: 'x', illegibleCount: 0, notes: [] });
     renderModal({ codeMode: true });
