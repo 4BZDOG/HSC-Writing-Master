@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import React from 'react';
-import { render, screen, cleanup } from '@testing-library/react';
+import { fireEvent, render, screen, cleanup } from '@testing-library/react';
 import WorkspaceRightPanel from '../../components/WorkspaceRightPanel';
 import { Prompt, PromptVerb, StatePath, WritingMode } from '../../types';
 
@@ -106,10 +106,14 @@ const renderPanel = (over: Partial<React.ComponentProps<typeof WorkspaceRightPan
 };
 
 describe('the Evaluate button + readiness meter (step 4)', () => {
-  it('explains the sign-in requirement while leaving the guest draft editable', () => {
-    renderPanel({ userAnswer: SUBSTANTIAL_DRAFT, evaluationRequiresSignIn: true });
+  it('takes a guest to sign in, while leaving the guest draft editable', () => {
+    const onSignInForMarking = vi.fn();
+    const onEvaluate = vi.fn();
+    renderPanel({ userAnswer: SUBSTANTIAL_DRAFT, onSignInForMarking, onEvaluate });
 
-    expect(screen.getByText('Sign in for AI marking')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Sign in for AI marking' }));
+    expect(onSignInForMarking).toHaveBeenCalledTimes(1);
+    expect(onEvaluate).not.toHaveBeenCalled();
     expect(screen.queryByRole('button', { name: /^evaluate/i })).toBeNull();
     expect(screen.getByRole('textbox', { name: 'Your response' })).toHaveProperty(
       'disabled',

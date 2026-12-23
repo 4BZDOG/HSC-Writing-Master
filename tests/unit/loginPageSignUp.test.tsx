@@ -33,16 +33,35 @@ vi.mock('../../services/authService', () => ({
 }));
 
 import LoginPage from '../../components/LoginPage';
+import { keepGuestDraft } from '../../utils/guestDraft';
 
 const onLogin = vi.fn();
 
 beforeEach(() => {
   vi.clearAllMocks();
+  window.sessionStorage.clear();
 });
 
 const openSignUp = async (user: ReturnType<typeof userEvent.setup>) => {
   await user.click(screen.getByRole('button', { name: /create one/i }));
 };
+
+describe('LoginPage from a guest response', () => {
+  it('says the response is kept, on sign-in and on sign-up, without showing it', async () => {
+    keepGuestDraft({ promptId: 'q1', text: 'Private guest words.' });
+    const user = userEvent.setup();
+    render(<LoginPage onLogin={onLogin} />);
+    expect(screen.getByTestId('guest-draft-waiting').textContent).toContain('(3 words) is kept');
+    await openSignUp(user);
+    expect(screen.getByTestId('guest-draft-waiting')).toBeTruthy();
+    expect(screen.queryByText(/Private guest words/)).toBeNull();
+  });
+
+  it('says nothing when no guest response is waiting', () => {
+    render(<LoginPage onLogin={onLogin} />);
+    expect(screen.queryByTestId('guest-draft-waiting')).toBeNull();
+  });
+});
 
 describe('LoginPage sign-up', () => {
   it('offers a way to create an account', () => {

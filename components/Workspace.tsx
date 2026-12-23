@@ -175,7 +175,7 @@ interface WorkspaceProps {
   improveAnswerError: string | null;
   evaluatedAnswer: string;
   handleEvaluate: () => void;
-  evaluationRequiresSignIn?: boolean;
+  onSignInForMarking?: () => void;
   sampleAnswersFailed?: boolean;
   onRetrySampleAnswers?: () => void;
   /** Says above the writing card that marking this course needs an unlock. */
@@ -200,7 +200,7 @@ interface WorkspaceProps {
    *  typed is reaching the device. The footer must say so, not say "Saved". */
   draftSaved?: boolean;
   /** The account's draft sync panel for this question (#619), shown above the writing surface. */
-  draftSyncNotice?: React.ReactNode;
+  draftNotices?: React.ReactNode;
   draftSaveFailed?: boolean;
 }
 
@@ -240,7 +240,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   improveAnswerError,
   evaluatedAnswer,
   handleEvaluate,
-  evaluationRequiresSignIn,
+  onSignInForMarking,
   sampleAnswersFailed,
   onRetrySampleAnswers,
   courseLockNotice,
@@ -257,7 +257,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   showToast,
   draftSaved,
   draftSaveFailed,
-  draftSyncNotice,
+  draftNotices,
 }) => {
   const { currentCourse, currentTopic, currentSubTopic, currentDotPoint, currentPrompt } =
     currentSelection;
@@ -1090,7 +1090,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           resultSave={resultSave}
           evaluationResult={evaluationResult}
           evaluationError={evaluationError}
-          evaluationRequiresSignIn={evaluationRequiresSignIn}
+          onSignInForMarking={onSignInForMarking}
           onEvaluate={onInternalEvaluate}
           onSaveDraft={handleSaveDraft}
           isImproving={isImproving}
@@ -1119,7 +1119,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
           blockPaste={isExamMode || !canCurateContent(userRole)}
           draftSaved={draftSaved}
           draftSaveFailed={draftSaveFailed}
-          draftSyncNotice={draftSyncNotice}
+          draftNotices={draftNotices}
           draftElapsedSeconds={currentPrompt.draftElapsedSeconds}
           onElapsedChange={handleElapsedChange}
         />

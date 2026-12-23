@@ -100,6 +100,8 @@ interface AppModalsProps {
   user: User | null;
   onUpdateUser: (user: User) => void;
   onLogout: () => void;
+  /** Takes a guest to sign in, with the response they have open. */
+  onGuestSignIn: () => void;
   onOpenStaffRegistration?: (kind: StaffRegistrationKind) => void;
   /** Carries on with the marking that asked for a course the server found already included. */
   onCourseIncluded?: () => void;
@@ -121,6 +123,7 @@ const AppModals: React.FC<AppModalsProps> = ({
   user,
   onUpdateUser,
   onLogout,
+  onGuestSignIn,
   onOpenStaffRegistration,
   onCourseIncluded,
 }) => {
@@ -730,7 +733,7 @@ const AppModals: React.FC<AppModalsProps> = ({
                 closeModal('courseUnlock');
                 modalHandlers.openModal('courseUnlocksPanel');
               }}
-              onSignIn={user.role === 'guest' ? onLogout : undefined}
+              onSignIn={user.role === 'guest' ? onGuestSignIn : undefined}
             />
           )}
         </Suspense>

@@ -10,7 +10,8 @@ import TryAgainBrief from './TryAgainBrief';
 import AttemptHistoryModal from './AttemptHistoryModal';
 import { markDraftAdoptedAi } from '../utils/attemptProgress';
 import EvaluationProgressBar from './EvaluationProgressBar';
-import { Loader2, AlertTriangle, Lock, Sparkles } from 'lucide-react';
+import { Loader2, AlertTriangle, LogIn, Sparkles } from 'lucide-react';
+import { SECONDARY_ACTION } from './feedback/feedbackChrome';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
 import { useWritingMetrics } from '../hooks/useWritingMetrics';
 import type { SyllabusPlacement } from '../utils/syllabusTermSource';
@@ -68,7 +69,8 @@ interface WorkspaceRightPanelProps {
   resultSave?: import('../hooks/useResultSave').ResultSave;
   evaluationResult: EvaluationResult | null;
   evaluationError: string | null;
-  evaluationRequiresSignIn?: boolean;
+  /** Set for a guest, who has to sign in before a response can be marked. */
+  onSignInForMarking?: () => void;
   onEvaluate: () => void;
   onSaveDraft: () => void;
   isImproving: boolean;
@@ -94,7 +96,7 @@ interface WorkspaceRightPanelProps {
   blockPaste?: boolean;
   /** Whether everything typed has reached storage. */
   draftSaved?: boolean;
-  draftSyncNotice?: React.ReactNode;
+  draftNotices?: React.ReactNode;
   /** The storage layer has failed; the footer must not say "Saved". */
   draftSaveFailed?: boolean;
   /** Time already spent on this question's draft, and where to report it. */
@@ -124,7 +126,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   resultSave,
   evaluationResult,
   evaluationError,
-  evaluationRequiresSignIn,
+  onSignInForMarking,
   onEvaluate,
   onSaveDraft,
   isImproving,
@@ -146,7 +148,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   referenceSlot,
   blockPaste,
   draftSaved,
-  draftSyncNotice,
+  draftNotices,
   draftSaveFailed,
   draftElapsedSeconds,
   onElapsedChange,
@@ -474,7 +476,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   const checkTrigger = useRef<HTMLButtonElement>(null);
   // Not for a guest who has to sign in first: a count of markings they cannot use
   // contradicts the notice beside it.
-  const footerCounter = evaluationRequiresSignIn ? null : (
+  const footerCounter = onSignInForMarking ? null : (
     <FreeEvalCounter className="order-1 max-md:ml-auto" />
   );
 
@@ -510,11 +512,15 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
   const draftEmpty = !userAnswer.trim();
   const emptyHintId = useId();
 
-  const evaluateButton = evaluationRequiresSignIn ? (
-    <p className="t-label ml-auto inline-flex min-h-11 shrink-0 items-center gap-2 rounded-xl border border-slate-300 dark:border-white/10 bg-surface-elevated px-4 text-[rgb(var(--color-text-secondary))]">
-      <Lock className="w-4 h-4 shrink-0" aria-hidden="true" />
-      <span>Sign in for AI marking</span>
-    </p>
+  const evaluateButton = onSignInForMarking ? (
+    <button
+      type="button"
+      onClick={onSignInForMarking}
+      className={`${SECONDARY_ACTION} ml-auto shrink-0`}
+    >
+      <LogIn className="w-4 h-4 shrink-0" aria-hidden="true" />
+      Sign in for AI marking
+    </button>
   ) : (
     <>
       {/* The reason the button is muted, for a screen reader and for the
@@ -692,7 +698,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             blockPaste={blockPaste}
             questionText={currentPrompt.question}
             draftSaved={draftSaved}
-            draftSyncNotice={draftSyncNotice}
+            draftNotices={draftNotices}
             draftSaveFailed={draftSaveFailed}
           />
         </div>

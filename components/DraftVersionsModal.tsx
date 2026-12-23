@@ -16,6 +16,8 @@ import {
   CREATOR_SHELL,
   CREATOR_TITLE,
 } from '../utils/creatorChrome';
+import { wordCountLabel } from '../utils/wordCount';
+import DraftWords from './DraftWords';
 import { SECONDARY_ACTION } from './feedback/feedbackChrome';
 
 interface DraftVersionsModalProps {
@@ -29,34 +31,8 @@ interface DraftVersionsModalProps {
   onClose: () => void;
 }
 
-const wordCount = (text: string): string => {
-  const words = text.trim().split(/\s+/).filter(Boolean).length;
-  return `${words} ${words === 1 ? 'word' : 'words'}`;
-};
-
 const whenSaved = (iso: string): string =>
   new Date(iso).toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short' });
-
-/** A version's words, whole and in the reading face, on the ground they were written on. */
-const Words: React.FC<{ text: string; label: string; className: string }> = ({
-  text,
-  label,
-  className,
-}) => (
-  // Focusable, so a keyboard user can scroll a long response.
-  <div
-    role="group"
-    aria-label={label}
-    tabIndex={0}
-    className={`overflow-y-auto custom-scrollbar whitespace-pre-wrap break-words bg-surface-inset px-4 py-3 font-serif text-base leading-relaxed text-[rgb(var(--color-text-primary))] ${className}`}
-  >
-    {text.trim() ? (
-      text
-    ) : (
-      <span className="font-sans text-sm text-[rgb(var(--color-text-muted))]">Nothing written</span>
-    )}
-  </div>
-);
 
 const CARD =
   'flex min-w-0 flex-col overflow-hidden rounded-panel border border-slate-300 dark:border-white/10';
@@ -93,7 +69,7 @@ const DraftVersionsModal: React.FC<DraftVersionsModalProps> = ({
         {
           id: 'this',
           name: 'This device',
-          detail: wordCount(localText),
+          detail: wordCountLabel(localText),
           text: localText,
           action: "Keep this device's version",
           onChoose: onKeepThisVersion,
@@ -101,7 +77,7 @@ const DraftVersionsModal: React.FC<DraftVersionsModalProps> = ({
         {
           id: 'other',
           name: 'Other device',
-          detail: `${wordCount(conflict.text)}, saved ${whenSaved(conflict.updatedAt)}`,
+          detail: `${wordCountLabel(conflict.text)}, saved ${whenSaved(conflict.updatedAt)}`,
           text: conflict.text,
           action: "Use the other device's version",
           onChoose: onUseOtherVersion,
@@ -154,7 +130,7 @@ const DraftVersionsModal: React.FC<DraftVersionsModalProps> = ({
                     {version.detail}
                   </p>
                 </div>
-                <Words
+                <DraftWords
                   text={version.text}
                   label={`${version.name}: response`}
                   className="flex-1 min-h-[8rem] max-h-[28dvh] md:max-h-[46dvh]"
@@ -178,7 +154,7 @@ const DraftVersionsModal: React.FC<DraftVersionsModalProps> = ({
                 <div className="flex flex-wrap items-center gap-2 py-2 pl-4 pr-2">
                   <p className="min-w-0 flex-1 basis-40 text-xs text-[rgb(var(--color-text-secondary))]">
                     <span className="font-semibold text-[rgb(var(--color-text-primary))]">
-                      {wordCount(copy.text)}
+                      {wordCountLabel(copy.text)}
                     </span>
                     , kept {whenSaved(copy.keptAt)}
                   </p>
@@ -226,7 +202,7 @@ const DraftVersionsModal: React.FC<DraftVersionsModalProps> = ({
                     </>
                   )}
                 </div>
-                <Words text={copy.text} label="Kept response" className="max-h-52" />
+                <DraftWords text={copy.text} label="Kept response" className="max-h-52" />
               </li>
             ))}
           </ul>
