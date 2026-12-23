@@ -51,9 +51,7 @@ const Row: React.FC<{
       </span>
       <span className="min-w-0">
         <span className="block text-xs font-bold text-primary">{label}</span>
-        <span className="block text-xs leading-snug text-secondary mt-0.5">
-          {hint}
-        </span>
+        <span className="block text-xs leading-snug text-secondary mt-0.5">{hint}</span>
       </span>
     </label>
   );
@@ -283,14 +281,8 @@ const PdfExportOptions: React.FC<PdfExportOptionsProps> = ({
       />
 
       <div className="flex items-center gap-3 px-3 py-2.5 border-t border-slate-300 dark:border-white/15 mt-1">
-        <FileText
-          className="w-3.5 h-3.5 text-secondary shrink-0"
-          aria-hidden="true"
-        />
-        <label
-          htmlFor="pdf-copies"
-          className="text-xs font-bold text-primary"
-        >
+        <FileText className="w-3.5 h-3.5 text-secondary shrink-0" aria-hidden="true" />
+        <label htmlFor="pdf-copies" className="text-xs font-bold text-primary">
           Copies
         </label>
         <span className="text-xs text-secondary">for a class set</span>
