@@ -93,12 +93,12 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
       aria-label="Your attempts at this question"
       className="fixed inset-0 z-modal bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
     >
-      <div className="w-full max-w-6xl max-h-[92vh] flex flex-col bg-surface rounded-surface border border-slate-500 dark:border-white/30 overflow-hidden animate-fade-in-up">
-        <div className="shrink-0 flex items-center gap-3 px-5 sm:px-6 py-4 border-b border-slate-500 dark:border-white/30 bg-surface-elevated">
-          <History className="w-5 h-5 text-slate-700 dark:text-slate-300" aria-hidden="true" />
+      <div className="w-full max-w-6xl max-h-[92vh] flex flex-col bg-surface rounded-surface border border-slate-500 dark:border-white/40 overflow-hidden animate-fade-in-up">
+        <div className="shrink-0 flex items-center gap-3 px-5 sm:px-6 py-4 border-b border-slate-300 dark:border-white/15 bg-surface-elevated">
+          <History className="w-5 h-5 text-secondary" aria-hidden="true" />
           <div className="min-w-0 flex-1">
-            <h2 className="font-bold text-lg text-slate-900 dark:text-white">Your attempts</h2>
-            <p className="text-xs text-slate-700 dark:text-slate-300 truncate">
+            <h2 className="font-bold text-lg text-primary">Your attempts</h2>
+            <p className="text-xs text-secondary truncate">
               {prompt.verb} · {marksLabel(prompt.totalMarks)}
               {first && best && attempts.length > 1 && (
                 <>
@@ -112,14 +112,14 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Close attempt history"
-            className="min-h-11 min-w-11 flex items-center justify-center rounded-xl text-slate-700 dark:text-slate-200 hover:bg-surface-inset focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900/40 dark:focus-visible:ring-white/60"
+            className="min-h-11 min-w-11 flex items-center justify-center rounded-xl text-secondary hover:bg-surface-inset focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900/40 dark:focus-visible:ring-white/60"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
         {attempts.length === 0 ? (
-          <p className="p-8 text-sm text-slate-700 dark:text-slate-300">
+          <p className="p-8 text-sm text-secondary">
             No attempts at this question have been marked on this device yet.
           </p>
         ) : (
@@ -127,7 +127,7 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
             {/* The progression. A list of buttons, newest first, each its mark. */}
             <nav
               aria-label="Attempts"
-              className="shrink-0 md:w-64 max-md:max-h-48 overflow-y-auto border-b md:border-b-0 md:border-r border-slate-500 dark:border-white/30 p-3"
+              className="shrink-0 md:w-64 max-md:max-h-48 overflow-y-auto border-b md:border-b-0 md:border-r border-slate-300 dark:border-white/15 p-3"
             >
               <ul className="flex md:flex-col gap-2 max-md:overflow-x-auto">
                 {newestFirst.map((a) => {
@@ -142,7 +142,7 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
                         className={`w-full text-left rounded-xl border px-3 py-2.5 flex items-center gap-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900/40 dark:focus-visible:ring-white/60 ${
                           active
                             ? `${config.border} ${config.bg}`
-                            : 'border-slate-400 dark:border-white/20 hover:bg-surface-inset'
+                            : 'border-slate-500 dark:border-white/40 hover:bg-surface-inset'
                         }`}
                       >
                         <span
@@ -151,10 +151,10 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
                           {a.result.overallMark}/{a.totalMarks}
                         </span>
                         <span className="min-w-0">
-                          <span className="block text-sm font-semibold text-slate-900 dark:text-slate-100">
+                          <span className="block text-sm font-semibold text-primary">
                             Attempt {a.attemptNumber}
                           </span>
-                          <span className="block text-xs text-slate-700 dark:text-slate-300">
+                          <span className="block text-xs text-secondary">
                             {formatWhen(a.at)}
                             {a.assisted ? ' · AI-assisted' : ''}
                           </span>
@@ -169,7 +169,7 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
             {selected && (
               <div className="flex-1 min-h-0 overflow-y-auto p-5 sm:p-6 flex flex-col gap-6">
                 <div className="flex flex-wrap items-center gap-3">
-                  <h3 className="font-bold text-base text-slate-900 dark:text-white">
+                  <h3 className="font-bold text-base text-primary">
                     Attempt {selected.attemptNumber}: {selected.result.overallMark}/
                     {selected.totalMarks}, Band {selected.result.overallBand}
                   </h3>
@@ -180,7 +180,7 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
                     </span>
                   )}
                   {comparison && (
-                    <span className="text-sm text-slate-700 dark:text-slate-300">
+                    <span className="text-sm text-secondary">
                       {comparison.markDelta === 0
                         ? `Same mark as attempt ${before?.attemptNumber}`
                         : `${comparison.markDelta > 0 ? '+' : '−'}${marksLabel(
@@ -195,19 +195,17 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
                 </div>
 
                 <section>
-                  <h4 className="t-label text-slate-800 dark:text-slate-200 mb-2">
+                  <h4 className="t-label text-primary mb-2">
                     Your response, as submitted · {selected.wordCount} words
                   </h4>
-                  <div className="rounded-xl border border-slate-400 dark:border-white/20 bg-surface-inset p-4 font-serif leading-relaxed whitespace-pre-line text-slate-800 dark:text-slate-200">
+                  <div className="rounded-xl border border-slate-500 dark:border-white/40 bg-surface-inset p-4 font-serif leading-relaxed whitespace-pre-line text-primary">
                     {selected.draft}
                   </div>
                 </section>
 
                 <section>
-                  <h4 className="t-label text-slate-800 dark:text-slate-200 mb-2">
-                    Marker&rsquo;s commentary
-                  </h4>
-                  <div className="font-serif leading-relaxed text-slate-800 dark:text-slate-200">
+                  <h4 className="t-label text-primary mb-2">Marker&rsquo;s commentary</h4>
+                  <div className="font-serif leading-relaxed text-primary">
                     {renderFormattedText(
                       selected.result.overallFeedback,
                       prompt.keywords,
@@ -218,20 +216,18 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
 
                 {selected.result.criteria?.length > 0 && (
                   <section>
-                    <h4 className="t-label text-slate-800 dark:text-slate-200 mb-2">Criteria</h4>
+                    <h4 className="t-label text-primary mb-2">Criteria</h4>
                     <ul className="flex flex-col gap-3">
                       {selected.result.criteria.map((c, i) => {
                         const change = comparison?.criteria[i];
                         return (
                           <li
                             key={i}
-                            className="rounded-xl border border-slate-400 dark:border-white/20 p-4"
+                            className="rounded-xl border border-slate-500 dark:border-white/40 p-4"
                           >
                             <div className="flex items-start justify-between gap-3">
-                              <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                                {c.criterion}
-                              </p>
-                              <span className="font-mono text-sm tabular-nums text-slate-800 dark:text-slate-200 whitespace-nowrap">
+                              <p className="text-sm font-semibold text-primary">{c.criterion}</p>
+                              <span className="font-mono text-sm tabular-nums text-primary whitespace-nowrap">
                                 {change &&
                                 change.previousMark !== null &&
                                 change.previousMark !== c.mark
@@ -244,7 +240,7 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
                               <CriterionMeter mark={c.mark} maxMark={c.maxMark} />
                             </div>
                             {!feedbackLocked && c.feedback && (
-                              <p className="mt-2 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300">
+                              <p className="mt-2 text-[13px] leading-relaxed text-secondary">
                                 {renderFormattedText(c.feedback, prompt.keywords, prompt.verb)}
                               </p>
                             )}
@@ -257,10 +253,8 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
 
                 {!feedbackLocked && selected.result.improvements?.length > 0 && (
                   <section>
-                    <h4 className="t-label text-slate-800 dark:text-slate-200 mb-2">
-                      What the marker asked for
-                    </h4>
-                    <ul className="list-disc pl-5 flex flex-col gap-1.5 text-sm text-slate-800 dark:text-slate-200">
+                    <h4 className="t-label text-primary mb-2">What the marker asked for</h4>
+                    <ul className="list-disc pl-5 flex flex-col gap-1.5 text-sm text-primary">
                       {selected.result.improvements.map((item, i) => (
                         <li key={i}>{renderFormattedText(item, prompt.keywords, prompt.verb)}</li>
                       ))}
@@ -272,10 +266,8 @@ const AttemptHistoryModal: React.FC<AttemptHistoryModalProps> = ({
           </div>
         )}
 
-        <div className="shrink-0 flex flex-wrap items-center justify-end gap-2 px-5 sm:px-6 py-3 border-t border-slate-500 dark:border-white/30 bg-surface-elevated">
-          <p className="t-label mr-auto text-slate-700 dark:text-slate-300 max-sm:hidden">
-            Kept on this device.
-          </p>
+        <div className="shrink-0 flex flex-wrap items-center justify-end gap-2 px-5 sm:px-6 py-3 border-t border-slate-300 dark:border-white/15 bg-surface-elevated">
+          <p className="t-label mr-auto text-secondary max-sm:hidden">Kept on this device.</p>
           <button type="button" onClick={onClose} className={SECONDARY_ACTION}>
             Close
           </button>
