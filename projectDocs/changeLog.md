@@ -1,5 +1,15 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
+
+- **Added (question standard).** What a question must do is written once (`utils/questionStandard.ts`) and goes into every AI prompt that writes, checks or rewords one. The rules were in four documents and no prompt had them, so the quality check scored a bare question on the model's own taste. It now sees the question's course, dot point, outcomes, scenario and marks, and its score has a stated scale: under 75 breaks at least one rule.
+- **Added (studio).** Click a question to read it whole in a panel, with what is wrong with it in words. "Fix This Question" shows the new wording beside the old, and Accept or Keep Original decides. It can be edited by hand there too, which the studio could not do before.
+- **Changed (studio).** "Fix" replaces "Fix All Gaps" and seven buttons for single repairs, which are in More. It works out what each question needs and asks for all of it in one AI call (`repairQuestion`), where it could take four. Filling a gap is saved straight away. A change to words already there (question, scenario, verb tag, marking guide) waits for approval. Capital verbs and term lists are mended with no AI, and a run works on three questions at once.
+- **Changed (studio).** The rail lists only the checks that found something. "Question Wording" is new: a verb in capitals, a second task above the tagged verb, a dot point repeated as a question, a source that is not printed, and similar. "Syllabus Terms" joins the two term checks, and "Below Standard" replaces "Low Quality".
+- **Changed (studio).** A run of more than 100 AI calls asks first. A question whose wording was kept is not listed, or paid for, again until it is edited.
+- **Fixed (studio).** Past HSC questions are left out of quality checks and term repairs as well as rewording. The studio could change the terms of 2,358 of them.
+- **Fixed (questions, DATA_VERSION 2.97.0).** 55 questions had their command verb in capitals ("Using the scenario, DESCRIBE…"), 48 of them in Earth and Environmental Science. NESA prints it in sentence case. A test now holds this for every shipped question.
+
 ## [Unreleased] - 2026-12-24 (Shorter AI answers)
 
 - **Changed (marking).** The feedback has a length: 2 to 4 sentences overall, up to three strengths and three improvements, and one or two sentences a criterion. Most of it was open-ended, and every extra sentence is a longer wait. The rules that decide the mark are unchanged.

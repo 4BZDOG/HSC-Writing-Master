@@ -32,7 +32,7 @@ _Last updated: 2026-07-05 · reflects v2.3.12._
 
 ### 🛠️ Admin & Data Tools
 
-- **Content Audit Studio**: batch-generate/repair questions, rubrics, samples, and outcome links across a whole selection with a selectable AI engine, "Fix All Gaps", inline data-quality badges, and "Sync to Library" (repairs flow through the review queue).
+- **Content Audit Studio**: finds what is missing or below the question standard across the library, and mends it. **Fix** fills gaps straight away (questions, marking guides, terms, outcomes, sample answers) and proposes changes to words already there, shown beside what they replace to accept or keep. **Check Quality** scores questions against the standard. A side panel reads, fixes, checks or edits one question. "Sync to Library" sends the changes through the review queue.
 - **Data Vault**: backups (Time Machine) + full JSON Import/Export with conflict resolution.
 - **Database Manager**: internal storage health, force-sync, restore, data browser.
 - **AI Usage Dashboard**: monitor spend (calls today, active users, 7-day trend, per-user meters), an **estimated daily cost** (exact once per-engine attribution exists, otherwise bounded by the active engines' per-call prices), a **per-engine spend breakdown**, one-click **CSV export** of the usage report, and inline adjustment of per-user + per-group daily quotas (Supabase mode).

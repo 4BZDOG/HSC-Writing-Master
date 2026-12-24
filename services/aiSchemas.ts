@@ -108,6 +108,27 @@ export const SampleAnswerResponseSchema = z
   })
   .passthrough();
 
+/** Only the parts a repair asked for come back, so every field may be missing. */
+export const QuestionRepairResponseSchema = z
+  .object({
+    question: z.string().optional().catch(undefined),
+    scenario: z.string().optional().catch(undefined),
+    markingCriteria: z.string().optional().catch(undefined),
+    keywords: z
+      .array(z.string())
+      .catch(() => [])
+      .default([]),
+    linkedOutcomes: z
+      .array(z.string())
+      .catch(() => [])
+      .default([]),
+    reasons: z
+      .array(z.string())
+      .catch(() => [])
+      .default([]),
+  })
+  .passthrough();
+
 export const QualityCheckResponseSchema = z
   .object({
     // An unexpected status downgrades to WARN rather than failing the check —

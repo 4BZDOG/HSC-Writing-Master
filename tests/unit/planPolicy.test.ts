@@ -137,7 +137,7 @@ describe('paid AI calls carry their feature tag', () => {
       'splitSyllabusIntoTopics',
       'generateDotPointsForSubTopic',
       'generateRubricForPrompt',
-      'reviseRubricForPrompt',
+      'repairQuestion',
     ]) {
       expect(bodyOf(fn), `${fn} should be tagged`).toContain("__feature: 'aiContentStudio'");
     }

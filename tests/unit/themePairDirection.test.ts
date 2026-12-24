@@ -46,29 +46,11 @@ const EXTS = ['.ts', '.tsx'];
 const HUE = '(?:slate|gray|zinc|neutral|stone)';
 
 /**
- * Pairs that are correct despite pointing the "wrong" way.
- *
- * WCAG 1.4.3 exempts text that is part of a disabled control, and this is one:
- * the audit studio's tone filters render `disabled` when their count is zero,
- * and the pale tone IS the statement that there is nothing to filter by.
+ * Pairs that are correct despite pointing the "wrong" way, each with its reason. Empty now that
+ * the audit studio has no disabled filters and no coverage ring. A disabled control's own text
+ * (WCAG 1.4.3) and a track drawn in `currentColor` are the two kinds it has held.
  */
-const EXEMPT = new Map<string, string>([
-  [
-    'components/admin/contentAudit/AuditPieces.tsx:text-slate-600 light:text-slate-500',
-    'the `empty` branch of a filter button that is `disabled` in the same expression — WCAG 1.4.3',
-  ],
-  [
-    'components/admin/contentAudit/AuditPieces.tsx:light:text-slate-500',
-    'the same element, seen by the pale-ink check rather than the pair check',
-  ],
-  [
-    'components/admin/ContentAuditModal.tsx:light:text-slate-300',
-    'the unfilled TRACK of the coverage ring, drawn as an SVG stroke in ' +
-      '`currentColor` — a surface rather than ink. The filled arc and the ' +
-      'percentage at its centre carry the value, and this is the tone the verb ' +
-      "ribbon's timeline track takes in light for the same reason.",
-  ],
-]);
+const EXEMPT = new Map<string, string>([]);
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((entry) => {

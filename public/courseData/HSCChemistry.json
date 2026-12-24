@@ -4071,7 +4071,7 @@
                   },
                   {
                     "id": "prompt-chem-11-working-scientifically-7-4-n0-n1",
-                    "question": "Assess how well the newsletter uses evidence and scientific language for its audience and purpose, and JUSTIFY one change that would improve it.",
+                    "question": "Assess how well the newsletter uses evidence and scientific language for its audience and purpose, and justify one change that would improve it.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student's Year 7 newsletter explains why marble fizzes faster when crushed. It says: 'Crushing the marble makes the fizzing quicker because there is more stuff touching the acid. Hotter acid would be even quicker still.' The class results showed that powdered marble produced gas faster than the lumps.",

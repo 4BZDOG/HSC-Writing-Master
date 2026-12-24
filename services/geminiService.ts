@@ -50,6 +50,12 @@ import { guideLadderProblem } from '../utils/markingGuideLadder';
 import { nextLevelOnGuide, promptBandForMark } from '../utils/guideBands';
 import { capOutcomeLinks, OUTCOME_LINK_RULE } from '../utils/outcomeCodes';
 import {
+  buildQuestionStandard,
+  lowerShoutedVerbs,
+  questionProblems,
+  verbForRepair,
+} from '../utils/questionStandard';
+import {
   buildGuideCalibrationBrief,
   buildQuestionCalibrationBrief,
   buildSampleCalibrationBrief,
@@ -71,6 +77,7 @@ import {
   ImprovedAnswerResponseSchema,
   SampleAnswerResponseSchema,
   QualityCheckResponseSchema,
+  QuestionRepairResponseSchema,
   validateAiResponse,
 } from './aiSchemas';
 
@@ -804,6 +811,22 @@ ${
 }`;
 
 /**
+ * The outcomes a question may be linked to, with what each one says. Two prompts used to send
+ * the bare codes, which left the model to link "EC-12-07" without knowing what it was.
+ */
+const outcomeBrief = (outcomes: CourseOutcome[]): string =>
+  `Syllabus outcomes to choose from (return codes only). ${OUTCOME_LINK_RULE}\n` +
+  outcomes.map((o) => `- ${o.code}: ${o.description}`).join('\n');
+
+/** The codes a model returned that the course really has, held to the limit. */
+const realOutcomes = (codes: unknown, outcomes: CourseOutcome[]): string[] => {
+  const known = new Set(outcomes.map((o) => o.code));
+  return Array.isArray(codes)
+    ? capOutcomeLinks(codes.filter((c): c is string => typeof c === 'string' && known.has(c)))
+    : [];
+};
+
+/**
  * Merges the syllabus's own named examples (from the dot point) to the FRONT of
  * an AI-generated keyword list, then sanitises. Guarantees the terminology the
  * syllabus explicitly names is always present and prioritised, regardless of
@@ -846,8 +869,7 @@ export const enrichPromptDetails = async (
 Course: ${context.name}
 Question: "${prompt.question}"
 Command verb: ${termInfo.term} (${prompt.totalMarks} ${prompt.totalMarks === 1 ? 'mark' : 'marks'}, targets Band ${targetBand})
-Available Outcomes: ${JSON.stringify(context.outcomes.map((o) => o.code))}
-Outcomes: ${OUTCOME_LINK_RULE}
+${outcomeBrief(context.outcomes)}
 ${contextBlock}
 ${keywordInstruction(targetBand, !!contextBlock)}
 
@@ -866,17 +888,10 @@ Return JSON: { "scenario": string, "keywords": string[], "linkedOutcomes": strin
   const response = await generateContentWithRetry(request);
   const data = safeJsonParse<any>(response.text || '');
   if (!data) return { scenario: '', keywords: [], linkedOutcomes: [] };
-  const validCodes = new Set(context.outcomes.map((o) => o.code));
   return {
     scenario: typeof data.scenario === 'string' ? data.scenario : '',
     keywords: groundKeywords(data.keywords || [], context.syllabus, termInfo.term),
-    linkedOutcomes: Array.isArray(data.linkedOutcomes)
-      ? capOutcomeLinks(
-          data.linkedOutcomes.filter(
-            (c: unknown): c is string => typeof c === 'string' && validCodes.has(c)
-          )
-        )
-      : [],
+    linkedOutcomes: realOutcomes(data.linkedOutcomes, context.outcomes),
   };
 };
 
@@ -1084,8 +1099,8 @@ export const isSyllabusTerm = (term: string, verb?: string, context?: string): b
 
 /**
  * A keyword list with everything that is not a syllabus term taken out, and
- * nothing else changed — no cap, no reordering. What the audit studio's
- * "Tidy Terms" writes back.
+ * nothing else changed — no cap, no reordering. What a term repair in the audit studio
+ * saves, with no AI.
  *
  * `context` is the question, scenario and dot point text, as `isSyllabusTerm`
  * takes it; without it a phrase past six words the text uses is dropped.
@@ -1153,10 +1168,11 @@ export const suggestOutcomesForPrompt = async (
     contents: {
       parts: [
         {
-          text: `Select the outcome codes this question assesses: "${question}".
-                       ${OUTCOME_LINK_RULE}
-                       Outcomes: ${JSON.stringify(outcomes)}.
-                       Return a JSON string array of one or two codes, the most directly assessed first.`,
+          text: `Select the outcome codes this ${marks}-mark question assesses: "${question}".
+
+${outcomeBrief(outcomes)}
+
+Return a JSON string array of one or two codes, the most directly assessed first.`,
         },
       ],
     },
@@ -1166,14 +1182,7 @@ export const suggestOutcomesForPrompt = async (
     },
   };
   const response = await generateContentWithRetry(request);
-  const parsed = safeJsonParse<unknown>(response.text || '');
-  if (!Array.isArray(parsed)) return [];
-  // Only return codes that exist in the course — the model occasionally
-  // invents plausible-looking outcome codes.
-  const validCodes = new Set(outcomes.map((o) => o.code));
-  return capOutcomeLinks(
-    parsed.filter((c): c is string => typeof c === 'string' && validCodes.has(c))
-  );
+  return realOutcomes(safeJsonParse<unknown>(response.text || ''), outcomes);
 };
 
 /**
@@ -1499,6 +1508,38 @@ Return JSON: { "answer": string, "feedback": string }`,
   };
 };
 
+/** A question and where it sits: what a prompt that judges or mends one has to be told. */
+export interface QuestionInCourse {
+  prompt: Prompt;
+  courseName: string;
+  syllabus: SyllabusKeywordContext;
+}
+
+const questionOnFile = ({ prompt, courseName, syllabus }: QuestionInCourse): string =>
+  [
+    'THE QUESTION',
+    `Course: ${courseName}`,
+    `Command verb: ${prompt.verb}`,
+    `Marks: ${prompt.totalMarks}`,
+    `Question: """${prompt.question}"""`,
+    prompt.scenario?.trim() ? `Scenario: """${prompt.scenario}"""` : 'Scenario: none',
+    ...(prompt.scenarioImage
+      ? ['The student also sees an image, which the scenario describes.']
+      : []),
+  ].join('\n') + buildSyllabusContextBlock(syllabus);
+
+/**
+ * How a score is reached. The check used to ask for "a score out of 100" and give no scale, so
+ * the number was the model's taste. The steps are the app's own: under 50 is listed as low
+ * quality, and 75 and over is shown green.
+ */
+const QUESTION_SCORE_SCALE = `Score how well the question meets that standard, and nothing else:
+- 90 to 100: it meets every rule.
+- 75 to 89: only its wording could be a little better.
+- 50 to 74: it breaks one rule in a way a student or a marker would notice.
+- 0 to 49: a student could not answer it fairly as it stands, or it does not test its dot point.
+Do not look for faults that are not there: a question that meets every rule scores 90 or more.`;
+
 /**
  * @param options.studio Whether this run belongs to the AI Content Studio, and
  *   should therefore be metered against the plan that sells it. True for every
@@ -1508,28 +1549,58 @@ Return JSON: { "answer": string, "feedback": string }`,
  *   is now server-side and does not come through here at all.
  * @param options.scoreOnly Asks for the score and summary alone. The batch screen keeps nothing
  *   else, so a list of issues and a corrected copy were written for nobody.
+ * @param options.question The question in its course, so it is judged against the project's
+ *   standard. Without it (code, a sample answer, a question not in the library yet) the content
+ *   is all the model sees.
+ * @param options.watched False for a batch, so it never moves the card of a check someone is
+ *   waiting for.
  */
 export const performQualityCheck = async (
   content: string,
   type: 'question' | 'code' | 'sample answer',
-  options: { studio?: boolean; scoreOnly?: boolean } = {}
+  options: {
+    studio?: boolean;
+    scoreOnly?: boolean;
+    question?: QuestionInCourse;
+    watched?: boolean;
+  } = {}
 ): Promise<QualityCheckResult> => {
-  const { studio = true, scoreOnly = false } = options;
+  const { studio = true, scoreOnly = false, question, watched = true } = options;
+  const subject = question
+    ? `Check one question from an NSW HSC question library against the library's own standard.
+
+${questionOnFile({ ...question, prompt: { ...question.prompt, question: content } })}
+
+${buildQuestionStandard(question.courseName)}
+
+${QUESTION_SCORE_SCALE}`
+    : type === 'question'
+      ? `Check this NSW HSC exam question against the standard below.
+"${content}"
+
+${buildQuestionStandard('')}
+
+${QUESTION_SCORE_SCALE}`
+      : `Analyse the quality of this ${type}:
+"${content}"`;
   const request = {
     ...aiTarget('reasoning'),
     ...(studio ? { __feature: 'aiContentStudio' } : {}),
     contents: {
       parts: [
         {
-          text: `Analyse the quality of this ${type}:
-"${content}"
+          text: `${subject}
 
 ${BRITISH_ENGLISH}
 
 Return JSON:
 {
   "score": number (0-100),
-  "summary": string (1 or 2 sentences, at most 40 words)${
+  "summary": string (1 or 2 sentences, at most 40 words${
+    type === 'question'
+      ? ': the rule it breaks and what to change, or that it meets the standard'
+      : ''
+  })${
     scoreOnly
       ? ''
       : `,
@@ -1547,7 +1618,7 @@ Return JSON:
     },
   };
 
-  const response = await generateContentWithRetry(request, { wait: 'quality' });
+  const response = await generateContentWithRetry(request, watched ? { wait: 'quality' } : {});
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!parsed) throw new Error('Quality check failed: no parseable response from the AI.');
   return validateAiResponse(
@@ -1570,15 +1641,194 @@ Return JSON:
  * reached only from the studio, so it is metered like the rest of it.
  */
 export const screenContentQuality = async (
-  content: string,
-  type: 'question' | 'code' | 'sample answer' = 'question'
+  question: QuestionInCourse,
+  { watched = false }: { watched?: boolean } = {}
 ): Promise<{ score: number; notes: string } | undefined> => {
   try {
-    const result = await performQualityCheck(content, type, { scoreOnly: true });
+    const result = await performQualityCheck(question.prompt.question, 'question', {
+      scoreOnly: true,
+      question,
+      watched,
+    });
     return { score: result.score, notes: result.summary };
   } catch {
     return undefined;
   }
+};
+
+/** What a repair may write. The caller names only the parts that are missing or at fault. */
+export type RepairPart = 'wording' | 'guide' | 'terms' | 'outcomes';
+
+/** What came back: only the parts asked for, and of the wording only what really changed. */
+export interface QuestionRepair {
+  question?: string;
+  scenario?: string;
+  verb?: PromptVerb;
+  markingCriteria?: string;
+  keywords?: string[];
+  linkedOutcomes?: string[];
+  /** Why the wording changed, for the curator who approves it. */
+  reasons: string[];
+}
+
+const sameText = (a: string, b: string): boolean =>
+  a.replace(/\s+/g, ' ').trim() === b.replace(/\s+/g, ' ').trim();
+
+/**
+ * Mends one question in a single call: its wording, its marking guide, its syllabus terms and
+ * its outcome links, whichever of them are at fault.
+ *
+ * The audit studio used to make a separate call for each, up to four for one question, each
+ * told a different part of the story, and none of them could touch the question itself. One
+ * call sees everything it is changing, so a guide is written for the wording it is saved with.
+ *
+ * A rewording keeps the task. The guide and the sample answers are written for what the student
+ * has to do, so the model is held to the same content and marks, and the one verb change it can
+ * make is the one the wording already asks for (`verbForRepair`). A past HSC question keeps
+ * NESA's wording and terms whatever the caller asks.
+ */
+export const repairQuestion = async (
+  where: QuestionInCourse,
+  wanted: Iterable<RepairPart>,
+  faults: string[],
+  outcomes: CourseOutcome[],
+  { watched = false }: { watched?: boolean } = {}
+): Promise<QuestionRepair> => {
+  const { prompt, courseName, syllabus } = where;
+  const parts = new Set(wanted);
+  if (prompt.isPastHSC) {
+    parts.delete('wording');
+    parts.delete('terms');
+  }
+  if (outcomes.length === 0) parts.delete('outcomes');
+  if (parts.size === 0) return { reasons: [] };
+
+  const verb = parts.has('wording') ? verbForRepair(prompt) : prompt.verb;
+  const ceiling = courseBandCeiling(courseName, verb, prompt.totalMarks);
+  const { tier } = getPromptTermInfo({ ...prompt, verb, bandCeiling: ceiling ?? undefined });
+  const guideOnFile = prompt.markingCriteria?.trim() ?? '';
+  // A new verb can need a different set of rows, and then the old guide no longer fits.
+  if (verb !== prompt.verb && guideLadderProblem(guideOnFile, prompt.totalMarks, tier))
+    parts.add('guide');
+
+  const wording = parts.has('wording');
+  const sections = [
+    `Mend one question in an NSW HSC question library. Change only what is listed as wrong; everything else comes back word for word.`,
+    questionOnFile(where),
+    guideOnFile ? `Marking guide on file:\n${guideOnFile}` : '',
+    faults.length ? `WHAT IS WRONG\n${faults.map((f) => `- ${f}`).join('\n')}` : '',
+    wording
+      ? `${buildQuestionStandard(courseName)}
+
+THE NEW WORDING
+- Keep the ${prompt.totalMarks} marks, what the student has to do, and every fact, figure and name. The marking guide and the sample answers are written for them.
+- ${
+          verb === prompt.verb
+            ? `Keep the command verb ${verb}.`
+            : `Fold its two tasks into one led by ${verb} that covers the same content, such as "Define X and explain Y" becoming "Explain what X is and why Y".`
+        }
+- Return the scenario unchanged unless it is at fault. If you have to write one, follow these conventions.
+${buildScenarioRules(courseName)}`
+      : '',
+    parts.has('guide')
+      ? `THE MARKING GUIDE
+${guideOnFile ? 'Keep what the guide on file rewards; put it into this form.\n' : ''}${buildMarkingCriteriaInstruction(prompt.totalMarks, tier, verb)}
+What separates the bands for ${verb}: ${getCommandTermInfo(verb).bandDiscrimination}
+${buildGuideCalibrationBrief(
+  selectCalibrationExamples({
+    courseName,
+    topicName: syllabus.topicName,
+    dotPoint: syllabus.dotPoint,
+    marks: prompt.totalMarks,
+    excludePromptId: prompt.id,
+  })
+)}`
+      : '',
+    parts.has('terms')
+      ? `THE SYLLABUS TERMS\n${keywordInstruction(getTargetBand(prompt.totalMarks, tier), true)}`
+      : '',
+    parts.has('outcomes') ? `THE OUTCOMES\n${outcomeBrief(outcomes)}` : '',
+    BRITISH_ENGLISH,
+    MATHS_NOTATION,
+  ].filter(Boolean);
+
+  const text = { type: Type.STRING };
+  const list = { type: Type.ARRAY, items: text };
+  const properties = {
+    ...(wording ? { question: text, scenario: text, reasons: list } : {}),
+    ...(parts.has('guide') ? { markingCriteria: text } : {}),
+    ...(parts.has('terms') ? { keywords: list } : {}),
+    ...(parts.has('outcomes') ? { linkedOutcomes: list } : {}),
+  };
+  sections.push(
+    `Return JSON with ${Object.keys(properties).join(', ')}.` +
+      (wording
+        ? ' "reasons" says what you changed and why, for the teacher who approves it: at most 3, each under 20 words.'
+        : '')
+  );
+
+  const ask = async (extra: string) => {
+    const request = {
+      // Outcomes, terms and a short guide are light work. Wording and a banded guide are not.
+      ...aiTarget(wording || (parts.has('guide') && prompt.totalMarks > 6) ? 'reasoning' : 'basic'),
+      __feature: 'aiContentStudio',
+      contents: { parts: [{ text: sections.join('\n\n') + extra }] },
+      config: {
+        thinkingConfig: WRITING_THINKING,
+        responseMimeType: 'application/json',
+        responseSchema: { type: Type.OBJECT, properties, required: Object.keys(properties) },
+      },
+    };
+    const response = await generateContentWithRetry(request, watched ? { wait: 'refine' } : {});
+    const parsed = safeJsonParse<unknown>(response.text || '');
+    if (!parsed) throw new Error('The AI sent back nothing that could be read. Try again.');
+    const data = validateAiResponse(QuestionRepairResponseSchema, parsed, 'question repair');
+    const question = lowerShoutedVerbs(data.question?.trim() || prompt.question);
+    const scenario = data.scenario?.trim() || (prompt.scenario ?? '');
+    return { data, question, scenario, guide: formatMarkingCriteria(data.markingCriteria ?? '') };
+  };
+  // What still breaks a rule the app can check itself.
+  const stillWrong = ({ question, scenario, guide }: Awaited<ReturnType<typeof ask>>) => ({
+    guide: parts.has('guide') ? guideLadderProblem(guide, prompt.totalMarks, tier) : null,
+    wording: wording
+      ? questionProblems({ ...prompt, question, scenario, verb }, syllabus.dotPoint)
+      : [],
+  });
+
+  let answer = await ask('');
+  let left = stillWrong(answer);
+  if (left.guide || left.wording.length) {
+    answer = await ask(
+      `\n\nYOUR PREVIOUS ANSWER WAS NOT ACCEPTED:\n` +
+        [
+          ...(left.guide ? [`- The marking guide: ${left.guide}.`] : []),
+          ...left.wording.map((p) => `- The question: ${p.detail}`),
+        ].join('\n')
+    );
+    left = stillWrong(answer);
+  }
+  // A wrong ladder would mark every later answer. Wording goes to a person to approve, who is
+  // shown whatever is still wrong with it.
+  if (left.guide)
+    throw new Error(
+      `The marking guide the AI wrote did not follow the ${prompt.totalMarks}-mark ladder (${left.guide}). Nothing was saved. Try again.`
+    );
+
+  const { data, question, scenario, guide } = answer;
+  const repair: QuestionRepair = { reasons: [] };
+  if (wording) {
+    if (!sameText(question, prompt.question)) repair.question = question;
+    if (!sameText(scenario, prompt.scenario ?? '')) repair.scenario = scenario;
+    if (verb !== prompt.verb) repair.verb = verb;
+    repair.reasons = data.reasons
+      .map((r) => r.trim())
+      .filter(Boolean)
+      .slice(0, 3);
+  }
+  if (parts.has('guide')) repair.markingCriteria = guide;
+  if (parts.has('terms')) repair.keywords = groundKeywords(data.keywords, syllabus, verb);
+  if (parts.has('outcomes')) repair.linkedOutcomes = realOutcomes(data.linkedOutcomes, outcomes);
+  return repair;
 };
 
 /**
@@ -1617,29 +1867,36 @@ export const refineManualPrompt = async (
   // rubric's cognitive demand, so it is stated as a rule and re-enforced on the
   // way out. Left unpinned, the model still gets the mark-band heuristic.
   const verbInstruction = pinnedVerbInfo
-    ? `1. **Command Verb (FIXED)**: The question MUST be built on the verb '${pinnedVerbInfo.term}' ` +
+    ? `COMMAND VERB (fixed by the teacher): The question MUST be built on the verb '${pinnedVerbInfo.term}' ` +
       `(${pinnedVerbInfo.definition}). Do NOT substitute another verb. The verb field MUST be "${pinnedVerbInfo.term}".`
-    : `1. **Select Verb**: You MUST select a NESA Command Verb that is appropriate for a ${targetMarks}-mark question.
-                       - 1-3 marks: Identify, Outline, Describe, Define, Calculate.
-                       - 4-6 marks: Explain, Compare, Contrast, Analyse, Distinguish.
-                       - 7+ marks: Evaluate, Assess, Justify, Discuss, Critically Analyse.`;
+    : // The app's own list for this many marks. A second, hand-written one used to stand here, and
+      // the two disagreed about which verbs suit 3 marks and 7.
+      `COMMAND VERB: choose the one that suits the task from: ${getCommandTermsForMarks(targetMarks)
+        .terms.map((t) => t.term)
+        .join(', ')}.`;
 
   const scenarioInstruction = includeScenario
-    ? `3. **Create a Scenario**: Write a short, realistic scenario that gives the question its context, following the scenario conventions below.\n${buildScenarioRules(courseName)}`
-    : `3. **No Scenario**: This is a direct question with no case-study framing. The stem must stand on its own. Return scenario as an empty string.`;
+    ? `SCENARIO: write one that the answer has to use.\n${buildScenarioRules(courseName)}`
+    : `NO SCENARIO: this is a direct question with no case study. The stem must stand on its own. Return scenario as an empty string.`;
 
   const availableOutcomes = pinnedOutcomes.length
     ? outcomes.filter((o) => pinnedOutcomes.includes(o.code))
     : outcomes;
 
   const outcomeInstruction = pinnedOutcomes.length
-    ? `4. **Outcomes (FIXED)**: The teacher has already chosen the outcomes this question assesses: ${pinnedOutcomes.join(', ')}. ` +
-      `Return exactly these codes, and make sure the question genuinely assesses them.`
-    : `4. **Select Outcomes**: From the provided list. ${OUTCOME_LINK_RULE}`;
+    ? `OUTCOMES (fixed by the teacher): return exactly these codes, and make sure the question genuinely assesses them.\n` +
+      availableOutcomes.map((o) => `- ${o.code}: ${o.description}`).join('\n')
+    : outcomeBrief(availableOutcomes);
 
   const dotPointBlock = dotPoint
-    ? `Syllabus Dot Point: "${dotPoint}" — the question must sit within this content, not beside it.`
+    ? `Syllabus dot point: "${dotPoint}" (the question must sit within this content, not beside it).`
     : '';
+
+  // What the marking guide and the terms are pitched at: the course's ceiling where it sets one.
+  const guideTier =
+    (pinnedVerbInfo && courseBandCeiling(courseName, pinnedVerbInfo.term, targetMarks)) ??
+    pinnedVerbInfo?.tier ??
+    (targetMarks >= 7 ? 5 : 4);
 
   const calibrationBrief = buildQuestionCalibrationBrief(
     selectCalibrationExamples({ courseName, topicName, dotPoint, marks: targetMarks })
@@ -1651,42 +1908,30 @@ export const refineManualPrompt = async (
     contents: {
       parts: [
         {
-          text: `
-                    You are an expert NESA Exam Writer.
-                    A teacher has provided a rough draft or concept for a question.
-                    Your task is to refine it into a Gold Standard HSC Question worth exactly ${targetMarks} marks.
+          text: `You write exam questions for the NSW HSC. A teacher has given you a rough draft or an idea. Turn it into one question worth exactly ${targetMarks} marks.
 
-                    **LANGUAGE SETTING:**
-                    STRICTLY USE BRITISH/AUSTRALIAN ENGLISH SPELLING AND TERMINOLOGY (e.g. 'analyse', 'colour', 'programme', 'behaviour').
+Course: ${courseName}
+Topic: ${topicName}
+${dotPointBlock}
+The teacher's draft: "${rawInput}"
 
-                    **CONTEXT:**
-                    Course: ${courseName}
-                    Topic: ${topicName}
-                    ${dotPointBlock}
-                    Raw Input: "${rawInput}"
-                    Target Marks: ${targetMarks}
-                    Available Outcomes: ${JSON.stringify(availableOutcomes.map((o) => ({ code: o.code, desc: o.description })))}
+${buildQuestionStandard(courseName)}
 
-                    **REQUIREMENTS:**
-                    ${verbInstruction}
-                    2. **Refine the Question**: Rewrite the raw input to use formal academic language and your selected verb.
-                    ${scenarioInstruction}
-                    ${outcomeInstruction}
-                    5. **Marking Criteria**: ${buildMarkingCriteriaInstruction(
-                      targetMarks,
-                      (pinnedVerbInfo &&
-                        courseBandCeiling(courseName, pinnedVerbInfo.term, targetMarks)) ??
-                        pinnedVerbInfo?.tier ??
-                        (targetMarks >= 7 ? 5 : 4),
-                      pinnedVerbInfo?.term
-                    )}
-                    6. **Keywords**: Extract 5-10 key technical terms.
+${verbInstruction}
+${scenarioInstruction}
 
-                    ${calibrationBrief}
+${outcomeInstruction}
 
-                    **OUTPUT:**
-                    Return valid JSON matching the schema.
-                `,
+MARKING CRITERIA: ${buildMarkingCriteriaInstruction(targetMarks, guideTier, pinnedVerbInfo?.term)}
+
+${keywordInstruction(getTargetBand(targetMarks, guideTier), !!dotPoint)}
+
+${BRITISH_ENGLISH}
+${MATHS_NOTATION}
+
+${calibrationBrief}
+
+Return JSON matching the schema.`,
         },
       ],
     },
@@ -1739,10 +1984,12 @@ export const refineManualPrompt = async (
     // into an editable textarea, so a rubric that came back as one run-on line
     // (or a table, or with escaped newlines) is what the teacher sees and saves.
     markingCriteria: formatMarkingCriteria(data.markingCriteria),
-    keywords: data.keywords || [],
+    // The same rule every other list is held to. These two generators skipped it, so the app
+    // wrote terms its own audit then flagged.
+    keywords: sanitiseKeywords(data.keywords || [], pinnedVerbInfo?.term ?? verb),
     linkedOutcomes: pinnedOutcomes.length
       ? pinnedOutcomes
-      : capOutcomeLinks(data.linkedOutcomes || []),
+      : realOutcomes(data.linkedOutcomes, outcomes),
     sampleAnswers: [],
     isPastHSC: false,
   };
@@ -1804,12 +2051,11 @@ export const generateNewPrompt = async (
   // a specific verb); several means any of them is acceptable (batch repair
   // passes the whole mark-appropriate set). The instruction and the output
   // enforcement below both follow that distinction.
-  const verbInstruction =
-    verbs.length === 1 && primaryVerb
-      ? `Command Verb: ${primaryVerb} — the question MUST be built on exactly this verb. ` +
-        `Use '${primaryVerb}' as the question's directive and satisfy its cognitive demand ` +
-        `(${verbs[0].definition}).`
-      : `Allowed Verbs: ${verbList}`;
+  const singleVerb = verbs.length === 1 ? primaryVerb : undefined;
+  const verbInstruction = singleVerb
+    ? `Command verb: ${singleVerb} (${verbs[0].definition}). The question MUST be built on exactly ` +
+      `this verb, even if the dot point uses a different one.`
+    : `Allowed Verbs: ${verbList}`;
 
   // Focus items are specific sub-components of the dot point the teacher has
   // narrowed the question to (the navigator's "Focus" selection). Passed as a
@@ -1850,33 +2096,45 @@ export const generateNewPrompt = async (
     contents: {
       parts: [
         {
-          text: `
-                    Create a high-quality HSC exam question for ${courseName} - ${topicName}.
-                    Syllabus Dot Point: "${dotPoint}"
-                    Target Marks: ${marks}
-                    ${verbInstruction}
-                    ${focusBlock}
-                    ${scenarioTypeLine}
-                    ${skillFocus ? `Skill Focus: ${skillFocus}` : ''}
-                    ${targetBand ? `Target Band Difficulty: ${targetBand}` : ''}
-                    ${includeScenario ? '' : 'This is a scenario-free question: the stem must stand on its own without any case study, business, or narrative framing.'}
+          text: `Write one NSW HSC exam question worth ${marks} marks.
 
-                    ${verbs.length === 1 && primaryVerb ? `CRITICAL VERB RULE: The question text MUST use the command verb "${primaryVerb}" as its directive. The question stem should begin with or be built around this verb. Do NOT substitute a different verb, even if the syllabus dot point uses a different one. The verb field in the JSON MUST be "${primaryVerb}".` : ''}
-                    The marking criteria MUST reflect the cognitive demand of the chosen command verb — the depth of analysis, evaluation, or reasoning expected must match the verb's tier.
-                    Use British/Australian English throughout (e.g. analyse, organise, colour, behaviour, programme, centre, defence, judgement).
+Course: ${courseName}
+Topic: ${topicName}
+Syllabus dot point: "${dotPoint}"
+${[
+  verbInstruction,
+  focusBlock,
+  scenarioTypeLine,
+  skillFocus ? `Skill focus: ${skillFocus}` : '',
+  targetBand ? `Target band difficulty: ${targetBand}` : '',
+]
+  .filter(Boolean)
+  .join('\n')}
 
-                    ${includeScenario ? buildScenarioRules(courseName) : ''}
+${buildQuestionStandard(courseName)}
 
-                    ${calibrationBrief}
+${
+  includeScenario
+    ? buildScenarioRules(courseName)
+    : 'This is a scenario-free question: the stem must stand on its own without any case study, business or narrative framing.'
+}
 
-                    Generate a JSON object with:
-                    - question (The exam question text${verbs.length === 1 && primaryVerb ? ` — MUST use the command verb ${primaryVerb}` : ''})
-                    - verb (${verbs.length === 1 && primaryVerb ? `Must be exactly "${primaryVerb}"` : 'One of the allowed verbs'})
-                    ${scenarioLine}
-                    - markingCriteria (${buildMarkingCriteriaInstruction(marks, primaryTier, primaryVerb)})
-                    - keywords (List of 5-10 technical terms)
-                    - linkedOutcomes (Array of outcome codes from: ${JSON.stringify(outcomes.map((o) => o.code))}. ${OUTCOME_LINK_RULE})
-                `,
+${calibrationBrief}
+
+${outcomeBrief(outcomes)}
+
+${keywordInstruction(targetBand ?? getTargetBand(marks, primaryTier), true)}
+
+${BRITISH_ENGLISH}
+${MATHS_NOTATION}
+
+Return a JSON object with:
+- question
+- verb (${singleVerb ? `Must be exactly "${singleVerb}"` : 'One of the allowed verbs'})
+${scenarioLine}
+- markingCriteria (${buildMarkingCriteriaInstruction(marks, primaryTier, primaryVerb)})
+- keywords
+- linkedOutcomes`,
         },
       ],
     },
@@ -1923,8 +2181,8 @@ export const generateNewPrompt = async (
     // Respect the caller's choice even if the model returns a stray scenario.
     scenario: includeScenario ? data.scenario : '',
     markingCriteria: formatMarkingCriteria(data.markingCriteria),
-    keywords: data.keywords || [],
-    linkedOutcomes: capOutcomeLinks(data.linkedOutcomes || []),
+    keywords: groundKeywords(data.keywords || [], { focusAreas: focusItems }, verb),
+    linkedOutcomes: realOutcomes(data.linkedOutcomes, outcomes),
     sampleAnswers: [],
     isPastHSC: false,
   });
@@ -2636,53 +2894,6 @@ const enforceGuideLadder = async (
     );
   }
   return second;
-};
-
-/**
- * Revises a non-standard marking guide into the correct descending-from-full-marks
- * format while preserving its pedagogical substance. Used by the Content Audit
- * Studio's "Revise Rubrics" bulk action for rubrics that exist but have the
- * wrong structure (ascending order, missing mark values, wrong format).
- */
-export const reviseRubricForPrompt = async (
-  prompt: Prompt,
-  existingRubric: string
-): Promise<string> => {
-  const termInfo = getPromptTermInfo(prompt);
-  const request = {
-    ...aiTarget(prompt.totalMarks > 6 ? 'reasoning' : 'basic'),
-    __feature: 'aiContentStudio',
-    contents: {
-      parts: [
-        {
-          text: `Revise this marking rubric so it is in the CORRECT descending format (full marks first, descending to 1 mark).
-
-EXISTING RUBRIC (non-standard format):
-${existingRubric}
-
-QUESTION: "${prompt.question}" (${prompt.totalMarks} marks)
-${prompt.scenario ? `SCENARIO: "${prompt.scenario}"` : ''}
-VERB: ${prompt.verb} (Cognitive Tier: ${termInfo.tier})
-
-**Instructions:**
-- Preserve the pedagogical content and discriminators from the existing rubric.
-- ${buildMarkingCriteriaInstruction(prompt.totalMarks, termInfo.tier, prompt.verb)}
-- Use British/Australian English spelling (e.g. 'analyse', 'colour', 'behaviour').
-- For full marks, criteria MUST demand the full cognitive depth of '${prompt.verb}'.
-- Lower marks should reflect a progressive drop in cognitive skill.
-- Do NOT use bullet points, headings, or paragraphs — only "N marks: description" lines.`,
-        },
-      ],
-    },
-    config: { thinkingConfig: WRITING_THINKING },
-  };
-  const response = await generateContentWithRetry(request);
-  return enforceGuideLadder(
-    request,
-    formatMarkingCriteria(response.text || ''),
-    prompt,
-    termInfo.tier
-  );
 };
 
 /**

@@ -8,8 +8,8 @@ import {
 import type { Prompt } from '../../types';
 
 /**
- * "Broaden Terms" in the Content Audit studio: the Syllabus Terms generator run
- * across a selection of questions whose lists are thin. It appends; nothing a
+ * Thin term lists in the Content Audit Studio: a repair asks the AI for more terms
+ * where a question has fewer than six. It appends; nothing a
  * teacher already has is removed, moved or rewritten.
  */
 const node = (keywords: string[]): TreeNode =>
@@ -22,7 +22,7 @@ const node = (keywords: string[]): TreeNode =>
     path: {},
   }) as unknown as TreeNode;
 
-describe('Broaden Terms', () => {
+describe('broadening a thin list of terms', () => {
   it('targets a question with fewer than six terms, and no other', () => {
     expect(THIN_TERMS_BELOW).toBe(6);
     expect(hasThinTerms(node(['a', 'b', 'c', 'd', 'e']))).toBe(true);

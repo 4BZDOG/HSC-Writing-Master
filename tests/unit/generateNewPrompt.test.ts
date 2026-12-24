@@ -181,7 +181,7 @@ describe('generateNewPrompt focus areas', () => {
     expect(sent).toContain('Focus Areas');
     expect(sent).toContain('star topology');
     expect(sent).toContain('mesh topology');
-    expect(sent).toContain('Syllabus Dot Point: \\"describe network topologies\\"');
+    expect(sent).toContain('Syllabus dot point: \\"describe network topologies\\"');
   });
 
   it('omits the focus block when no focus items are given', async () => {

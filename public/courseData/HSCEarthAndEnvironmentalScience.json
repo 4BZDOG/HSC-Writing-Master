@@ -114,7 +114,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-working-scientifically-1-1-n0",
-                    "question": "Using the observations in the scenario, PREDICT the most likely cause of the change in the creek and write one testable hypothesis to test that cause.",
+                    "question": "Using the observations in the scenario, predict the most likely cause of the change in the creek and write one testable hypothesis to test that cause.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 student notices that after heavy rain the creek below a sheep paddock is brown and cloudy, and that there is more green algae on the rocks downstream of the paddock than upstream. The student knows that soil particles washed into water make it cloudy and that nutrients from fertiliser can increase algae growth. The student can also access the local council's past water test records for the creek.",
@@ -168,7 +168,7 @@
                   },
                   {
                     "id": "prompt-ees-11-working-scientifically-1-1-n0-n1",
-                    "question": "Using the scenario, CONSTRUCT two investigable questions about the beach, each with a testable hypothesis: one that uses the students' primary data and one that uses the secondary data in the report.",
+                    "question": "Using the scenario, construct two investigable questions about the beach, each with a testable hypothesis: one that uses the students' primary data and one that uses the secondary data in the report.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A Year 11 class is studying a sandy beach where the local council reports that the beach has lost sand over the past decade. The students have photographed the same spot on the beach every week this term, and they have a published report on the number of severe storms in the region over the same decade. Students know that waves move sand along the shore and that strong storm waves can carry sand away from a beach.",
@@ -9710,7 +9710,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-6-n0",
-                    "question": "Using the scenario, OUTLINE two reasons why the company should consult the Local Aboriginal Land Council before it chooses the site.",
+                    "question": "Using the scenario, outline two reasons why the company should consult the Local Aboriginal Land Council before it chooses the site.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A company plans to build a large solar farm on grazing land beside a river in western New South Wales. A Local Aboriginal Land Council has asked to be consulted before any site is chosen. It says the area contains places of cultural significance and that Aboriginal people hold long-term knowledge of the land and the river.",
@@ -9762,7 +9762,7 @@
                   },
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-6-n0-n1",
-                    "question": "The project manager argues that consulting Aboriginal and Torres Strait Islander Peoples only slows the project and adds cost. Using the scenario, ASSESS this claim.",
+                    "question": "The project manager argues that consulting Aboriginal and Torres Strait Islander Peoples only slows the project and adds cost. Using the scenario, assess this claim.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A project manager tells the board that talks with the Local Aboriginal Land Council about the proposed solar farm will slow the approvals process and add cost. The Land Council wants to share its knowledge of the land and river and to identify places of cultural significance before any site is confirmed.",
@@ -9821,7 +9821,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-7-n0",
-                    "question": "Using the scenario, EXPLAIN why the solar farm and the wind farm together still need energy storage to supply the town.",
+                    "question": "Using the scenario, explain why the solar farm and the wind farm together still need energy storage to supply the town.",
                     "verb": "EXPLAIN",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A town in western New South Wales plans to connect a solar farm and a wind farm to its local electricity supply. Residents use most of their electricity in the evening, after dark. The solar farm produces power only while the sun shines, and the wind farm produces little power on calm days.",
@@ -9874,7 +9874,7 @@
                   },
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-7-n0-n1",
-                    "question": "Using the scenario, RECOMMEND one energy storage option for the town's solar and wind farms and give reasons for your choice.",
+                    "question": "Using the scenario, recommend one energy storage option for the town's solar and wind farms and give reasons for your choice.",
                     "verb": "RECOMMEND",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A regional council must choose one storage option for the town's new solar and wind farms. The first option is a large battery system built beside the solar farm. The second is a pumped hydro scheme, which would need two water storages at different heights and a large construction project. The council has limited funds and wants a reliable supply overnight.",
@@ -9933,7 +9933,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-8-n0",
-                    "question": "Using the scenario, CLASSIFY each of the four main uses of energy as household, industrial, transport or services use.",
+                    "question": "Using the scenario, classify each of the four main uses of energy as household, industrial, transport or services use.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 11 student summarises a secondary source, a state energy report, for a regional city. The report lists four main uses of energy: driving cars, trucks and buses; heating, cooling and running appliances in homes; operating factories and mines; and running schools, hospitals and offices.",
@@ -9985,7 +9985,7 @@
                   },
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-8-n0-n1",
-                    "question": "Using the scenario, DISCUSS how the main uses of energy in Australian society affect the choice between fossil fuels and renewable electricity.",
+                    "question": "Using the scenario, discuss how the main uses of energy in Australian society affect the choice between fossil fuels and renewable electricity.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The same state energy report notes that transport relies mostly on liquid fuels, while households and services rely mainly on electricity and gas. It also notes that factories and mines use large amounts of energy for heating and processing, and that the state government wants to shift more of its electricity supply to renewable sources.",
@@ -10045,7 +10045,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-9-n0",
-                    "question": "Using the scenario, DESCRIBE one advantage and one disadvantage of using coal to generate the town's electricity.",
+                    "question": "Using the scenario, describe one advantage and one disadvantage of using coal to generate the town's electricity.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A town council is considering whether to keep buying electricity from a coal-fired power station, which burns coal from a nearby mine. Coal is a non-renewable resource. Residents want a supply that is reliable and that produces low carbon dioxide emissions.",
@@ -10098,7 +10098,7 @@
                   },
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-9-n0-n1",
-                    "question": "Using the scenario, JUSTIFY which generator the council should choose for the town's electricity supply, based on reliability, emissions and fuel supply.",
+                    "question": "Using the scenario, justify which generator the council should choose for the town's electricity supply, based on reliability, emissions and fuel supply.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A regional town has been offered two new generators. The first is a coal-fired power station that would run continuously on coal from a nearby mine, a non-renewable fuel. The second is a wind farm on the ridgeline above the town, which produces power only when the wind blows. The council must choose one generator and must consider reliability, carbon dioxide emissions and fuel supply.",
@@ -10157,7 +10157,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-10-n0",
-                    "question": "Using the scenario, PREDICT what would happen to the town's electricity supply on the still, hot afternoon, and give a reason for your prediction.",
+                    "question": "Using the scenario, predict what would happen to the town's electricity supply on the still, hot afternoon, and give a reason for your prediction.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A town relies on a single wind farm for most of its electricity. On a still, hot afternoon, the wind farm produces little power while many households switch on air-conditioners, so the town's electricity demand is at its highest. The only other generator in the town is a small gas unit that is not running at that time.",
@@ -10209,7 +10209,7 @@
                   },
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-10-n0-n1",
-                    "question": "Using the scenario, DISCUSS how the pattern of supply and demand in the town supports the need for a mix of sources.",
+                    "question": "Using the scenario, discuss how the pattern of supply and demand in the town supports the need for a mix of sources.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A town's electricity comes from three sources: a solar farm, a wind farm and a gas-fired generator. Demand is highest in the evening and on hot days, when air-conditioning is used, and lowest overnight. The solar farm produces power only during daylight hours, the wind farm varies with wind speed, and the gas-fired generator can be started quickly to add power when supply falls short.",
@@ -10281,7 +10281,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-1-n0",
-                    "question": "Using the scenario, CLASSIFY each of the four water stores as being in the atmosphere, geosphere, hydrosphere or biosphere.",
+                    "question": "Using the scenario, classify each of the four water stores as being in the atmosphere, geosphere, hydrosphere or biosphere.",
                     "verb": "CLASSIFY",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A Year 11 class walks through a forest after rain and records four stores of water: water vapour rising above the tree canopy, groundwater held in fractured rock beneath the forest, a creek flowing across the forest floor, and water held inside the leaves and roots of the eucalyptus trees.",
@@ -10334,7 +10334,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-1-n0-n1",
-                    "question": "Using the scenario, DISTINGUISH between the water reservoirs that hold most of Earth's water and those that hold only a small share.",
+                    "question": "Using the scenario, distinguish between the water reservoirs that hold most of Earth's water and those that hold only a small share.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A class lists the major water reservoirs in a short report: the oceans, which cover most of the planet; the ice caps and glaciers; the groundwater in aquifers; the lakes and rivers; the atmosphere; and the water held by living organisms in the biosphere.",
@@ -10393,7 +10393,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-2-n0",
-                    "question": "Using the scenario, DEMONSTRATE how rain that falls on the forest moves into the groundwater, by naming each process in order.",
+                    "question": "Using the scenario, demonstrate how rain that falls on the forest moves into the groundwater, by naming each process in order.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: After a storm, a student observes rain falling on a forest. Some water runs off the slope into a creek, some soaks into the soil and moves down to an aquifer, and some is taken up by tree roots and released from the leaves into the air.",
@@ -10446,7 +10446,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-2-n0-n1",
-                    "question": "Using the scenario, CONSTRUCT a numbered, labelled sequence that shows how water moves from the storm over the hills to the sea and back to the atmosphere.",
+                    "question": "Using the scenario, construct a numbered, labelled sequence that shows how water moves from the storm over the hills to the sea and back to the atmosphere.",
                     "verb": "CONSTRUCT",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student is asked to represent water movement in a coastal catchment. A storm drops rain on the forested hills, the rain flows through a river to the coast, and water is lost from the land by evaporation and from trees by transpiration.",
@@ -10505,7 +10505,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-3-n0",
-                    "question": "Using the summary in the scenario, CLASSIFY each freshwater store as available or not available to terrestrial organisms.",
+                    "question": "Using the summary in the scenario, classify each freshwater store as available or not available to terrestrial organisms.",
                     "verb": "CLASSIFY",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A class is given a summary of where Earth's freshwater is stored. The summary lists three freshwater stores: ice caps and glaciers, which hold the largest share of freshwater; groundwater, which holds a large share; and lakes, rivers and soil moisture, which hold a small share.",
@@ -10557,7 +10557,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-3-n0-n1",
-                    "question": "Using the summary in the scenario, ANALYSE the relative amount of freshwater available to terrestrial organisms and what this means for water supply in a dry region.",
+                    "question": "Using the summary in the scenario, analyse the relative amount of freshwater available to terrestrial organisms and what this means for water supply in a dry region.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A class is given the same summary of freshwater stores, which shows that ice caps and glaciers hold the largest share, groundwater holds a large share, and lakes, rivers and soil moisture hold a small share. A farming town in a dry region depends on a river and on groundwater from wells for its water.",
@@ -10616,7 +10616,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-4-n0",
-                    "question": "Using the scenario, DESCRIBE two ways that cultural water flows support the community's relationship with the river as Country.",
+                    "question": "Using the scenario, describe two ways that cultural water flows support the community's relationship with the river as Country.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: An Aboriginal community on the bank of a large inland river has asked the water authority for a cultural water flow each spring. The community says the flow would keep wetlands and riverbank plants healthy, allow community members to visit culturally important sites, and maintain its relationship with the river as Country.",
@@ -10668,7 +10668,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-4-n0-n1",
-                    "question": "Using the scenario, ASSESS the case for maintaining cultural water flows before water is allocated to irrigation.",
+                    "question": "Using the scenario, assess the case for maintaining cultural water flows before water is allocated to irrigation.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A water authority is deciding whether to allocate river water to a new irrigation scheme for farmers. Elders of the local Aboriginal community say that the river's flow sustains their water Country, cultural sites and knowledge. They warn that low flows would harm these relationships, although the farmers need water and the scheme would support local jobs.",
@@ -10727,7 +10727,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-5-n0",
-                    "question": "Using the scenario, OUTLINE the three flows that carry water from the ocean, over the hills and back to the ocean.",
+                    "question": "Using the scenario, outline the three flows that carry water from the ocean, over the hills and back to the ocean.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student's diagram of a coastal catchment shows water leaving the ocean as vapour, falling as rain on the hills, running into a river and flowing back to the ocean. The student has been asked to describe each flow between the reservoirs.",
@@ -10780,7 +10780,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-5-n0-n1",
-                    "question": "Using the scenario, ANALYSE how a fall in evaporation from the ocean would affect the other reservoirs and flows in the global water cycle.",
+                    "question": "Using the scenario, analyse how a fall in evaporation from the ocean would affect the other reservoirs and flows in the global water cycle.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A climate report describes a long-term fall in evaporation from the ocean surface, while the area of land and vegetation stays the same. The report asks students to consider the effect on the atmosphere, on the rain that falls on the land and on the rivers that flow back to the ocean.",
@@ -10840,7 +10840,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-6-n0",
-                    "question": "Using the scenario, DESCRIBE how water's ability to act as a solvent helps the fish and algae in the lake.",
+                    "question": "Using the scenario, describe how water's ability to act as a solvent helps the fish and algae in the lake.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: In a freshwater lake, fish and algae depend on oxygen and nutrients that are carried through the water. Oxygen from the air dissolves into the surface water, and minerals from the lake bed and surrounding soils are dissolved and taken up by algae.",
@@ -10893,7 +10893,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-6-n0-n1",
-                    "question": "Using the scenario, ANALYSE how water's density and thermal capacity together affect the temperature layers of the lake and the organisms that live in each layer.",
+                    "question": "Using the scenario, analyse how water's density and thermal capacity together affect the temperature layers of the lake and the organisms that live in each layer.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: In summer, a deep lake in a national park is warm at the surface and cold near the bottom, with a sharp boundary between the layers. The surface warms slowly during the day because water takes in a large amount of heat before its temperature rises. Fish that prefer cold water stay near the bottom, while algae grow near the sunlit surface.",
@@ -10952,7 +10952,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-7-n0",
-                    "question": "Using the scenario, PREDICT what would happen to the egg's position if more salt were added, and give a reason based on density.",
+                    "question": "Using the scenario, predict what would happen to the egg's position if more salt were added, and give a reason based on density.",
                     "verb": "PREDICT",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student places a raw egg in a glass of tap water, where it sinks to the bottom. The student then adds salt to the water in steps, stirring after each addition, and the egg rises higher in the glass until it floats near the surface.",
@@ -11004,7 +11004,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-7-n0-n1",
-                    "question": "Using the scenario, INTERPRET the students' results to explain the relationship between salt concentration and density.",
+                    "question": "Using the scenario, interpret the students' results to explain the relationship between salt concentration and density.",
                     "verb": "INTERPRET",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A class repeats the egg experiment. At each salt concentration, they record how high the egg floats, using a scale marked on the glass. The results show the egg sinks in tap water, sits near the middle after the first addition, and floats near the surface at the highest concentration. The class completed three repeat trials, and the same pattern appeared in each.",
@@ -11063,7 +11063,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-8-n0",
-                    "question": "Using the scenario, DESCRIBE the layers that formed in the tank and say which layer sat on top.",
+                    "question": "Using the scenario, describe the layers that formed in the tank and say which layer sat on top.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student fills a clear tank with cold water, then slowly adds warm water tinted with food dye along one side. Both liquids are well above freezing. After an hour, with the tank left still, two distinct layers can be seen: a coloured layer on top and clear water beneath it.",
@@ -11115,7 +11115,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-8-n0-n1",
-                    "question": "Using the scenario, ANALYSE why the warm and cold layers stayed separate in the first tank but not in the second, linking your answer to density and temperature.",
+                    "question": "Using the scenario, analyse why the warm and cold layers stayed separate in the first tank but not in the second, linking your answer to density and temperature.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student repeats the investigation with two tanks of water. In the first tank, the warm water is added gently to the top of the cold water. In the second tank, the student stirs the water vigorously before leaving it to settle. After an hour, the first tank shows clear layers, while the second is uniform in colour with no separation.",
@@ -11174,7 +11174,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-9-n0",
-                    "question": "Using the scenario, OUTLINE how temperature and salinity make the surface water sink at the start of the ocean conveyor belt.",
+                    "question": "Using the scenario, outline how temperature and salinity make the surface water sink at the start of the ocean conveyor belt.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A textbook diagram shows a current that starts at the surface of the North Atlantic, where the water is cold and salty. The diagram shows this water sinking to the deep ocean, flowing slowly south, then through the Indian and Pacific Oceans before rising back to the surface.",
@@ -11228,7 +11228,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-9-n0-n1",
-                    "question": "Using the scenario, ASSESS how the conveyor belt could be affected if melting ice added large amounts of freshwater to the North Atlantic surface.",
+                    "question": "Using the scenario, assess how the conveyor belt could be affected if melting ice added large amounts of freshwater to the North Atlantic surface.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Scientists warn that melting ice could add large amounts of freshwater to the North Atlantic surface. The freshwater would lower the salinity of the surface water, while its temperature stays the same. In a simple model used in the scenario, the lower-salinity surface water is predicted to sink less readily, slowing the conveyor belt.",
@@ -11287,7 +11287,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-10-n0",
-                    "question": "Using the scenario, OUTLINE the change in trade winds and warm surface water that happens during an El Niño event.",
+                    "question": "Using the scenario, outline the change in trade winds and warm surface water that happens during an El Niño event.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student's notes describe normal conditions in the tropical Pacific, where trade winds blow from east to west and warm surface water builds up near Australia and Indonesia. The notes also describe an El Niño event, when the trade winds weaken and the warm water shifts towards the central and eastern Pacific.",
@@ -11339,7 +11339,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-10-n0-n1",
-                    "question": "Using the scenario, ANALYSE how changes in ocean currents and atmospheric pressure interact to produce an El Niño event.",
+                    "question": "Using the scenario, analyse how changes in ocean currents and atmospheric pressure interact to produce an El Niño event.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A science report describes how, in an El Niño event, warm water moves east across the Pacific and the air pressure over Darwin rises while the pressure over Tahiti falls. The report says that weaker trade winds and reduced upwelling of cold water along the South American coast are linked to these changes.",
@@ -11398,7 +11398,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-11-n0",
-                    "question": "Using the secondary source in the scenario, DESCRIBE two effects of an El Niño event on water availability in eastern Australia.",
+                    "question": "Using the secondary source in the scenario, describe two effects of an El Niño event on water availability in eastern Australia.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student reads a secondary source, a summary of water records for a catchment in eastern Australia. The summary states that during El Niño years, rainfall in the catchment was lower, river flows were reduced and dam storage levels fell, while La Niña years had higher rainfall and fuller dams.",
@@ -11451,7 +11451,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-11-n0-n1",
-                    "question": "Using the secondary source in the scenario, ANALYSE how the ENSO pattern explains the changes in water availability for farmers in eastern Australia.",
+                    "question": "Using the secondary source in the scenario, analyse how the ENSO pattern explains the changes in water availability for farmers in eastern Australia.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A secondary source reports that, over several decades, the catchment's water availability has changed with the ENSO pattern. In El Niño years, the source records drier conditions and lower dam levels, while in La Niña years it records wetter conditions and rising dam levels. Farmers in the catchment must decide each season between planting drought-tolerant crops and paying for irrigation water.",
@@ -11510,7 +11510,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-12-n0",
-                    "question": "Using the scenario, OUTLINE one way the ENSO pattern has changed over time, and one human activity that could be affected.",
+                    "question": "Using the scenario, outline one way the ENSO pattern has changed over time, and one human activity that could be affected.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A student's report summarises long-term records of ENSO events, noting that the timing and strength of El Niño and La Niña events have varied from decade to decade. Scientists are uncertain whether ENSO events will become more frequent, but some projections suggest larger rainfall extremes in Australia.",
@@ -11562,7 +11562,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-12-n0-n1",
-                    "question": "Using the scenario, DISCUSS the potential impact of changes in the ENSO pattern on human activity in Australia, including farming, water supply and bushfire management.",
+                    "question": "Using the scenario, discuss the potential impact of changes in the ENSO pattern on human activity in Australia, including farming, water supply and bushfire management.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A council report considers that El Niño events may become more intense in some projections, with longer dry periods in eastern Australia. The report notes that these changes could affect irrigated farming, the reliability of town water supplies and the risk of bushfire in spring. The council must plan for these risks over the next twenty years.",
@@ -11749,7 +11749,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-13-n0",
-                    "question": "Using the scenario, DESCRIBE two environmental effects of the overextraction of groundwater from the aquifer beneath the wetland.",
+                    "question": "Using the scenario, describe two environmental effects of the overextraction of groundwater from the aquifer beneath the wetland.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A farming district pumps groundwater from an aquifer that feeds a nearby wetland. Over several dry years, the pumping rate has exceeded the rate at which the aquifer recharges, the wetland's water level has dropped, and the local creek has started to dry out in summer.",
@@ -11803,7 +11803,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-13-n0-n1",
-                    "question": "Using the scenario, JUSTIFY the limit on groundwater extraction that the water authority should set for the aquifer.",
+                    "question": "Using the scenario, justify the limit on groundwater extraction that the water authority should set for the aquifer.",
                     "verb": "JUSTIFY",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A water authority must set a limit on how much groundwater the farming district can pump each year. Farmers argue that they need the water to keep their crops alive in dry years. Scientists report that the aquifer recharges slowly and that continued overextraction has lowered the water table and dried part of the wetland.",
@@ -11862,7 +11862,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-14-n0",
-                    "question": "Using the scenario, OUTLINE the main process used in each of the primary, secondary and tertiary stages of sewage treatment.",
+                    "question": "Using the scenario, outline the main process used in each of the primary, secondary and tertiary stages of sewage treatment.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A regional town's sewage plant has three treatment stages, which the council describes as primary, secondary and tertiary. The council wants to use the treated water to irrigate its parks, but it must first meet the quality needed for that end use.",
@@ -11916,7 +11916,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-14-n0-n1",
-                    "question": "Using the scenario, ANALYSE how the water quality needed for each end use determines which treatment stages the plant must use.",
+                    "question": "Using the scenario, analyse how the water quality needed for each end use determines which treatment stages the plant must use.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: The council's plant can send treated water to three end uses: irrigating a sports field where people may come into contact with the water, cooling water for a factory, and release into a river that is used for swimming downstream. The council must decide how much treatment each end use needs before the water is used or released.",
@@ -11975,7 +11975,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-15-n0",
-                    "question": "Using the scenario, OUTLINE two effects that the extra nitrogen and phosphorus have on the river.",
+                    "question": "Using the scenario, outline two effects that the extra nitrogen and phosphorus have on the river.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A river flows past a regional town's sewage outfall and then through farmland before reaching a lake. After rain, the river is green with algae near the outfall and below the farms, and the water is low in oxygen in some places. Fish are seen gasping at the surface on warm mornings.",
@@ -12028,7 +12028,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-15-n0-n1",
-                    "question": "Using the scenario, ASSESS whether sewage release or agricultural run-off is the greater cause of the algal blooms in the river.",
+                    "question": "Using the scenario, assess whether sewage release or agricultural run-off is the greater cause of the algal blooms in the river.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Monitoring data show that nitrogen and phosphorus readings are highest just downstream of the sewage outfall during dry weather, when there is no run-off. After heavy rain, readings rise sharply below the farmland, and algal blooms appear at both sites. The sewage is treated to a basic standard before release.",
@@ -12087,7 +12087,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-16-n0",
-                    "question": "Using the monitoring data in the scenario, OUTLINE two possible sources of contamination and the data that suggest each one.",
+                    "question": "Using the monitoring data in the scenario, outline two possible sources of contamination and the data that suggest each one.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A council's monitoring of a creek downstream of a town shows that E. coli counts are highest in the reach just below the town's stormwater outlets after rain. Nitrate levels are also high at the same site, while dissolved oxygen is low. Upstream of the town the readings are much lower, and no chemical spill has been reported.",
@@ -12140,7 +12140,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-16-n0-n1",
-                    "question": "Using the monitoring data in the scenario, DEDUCE the most likely source of the contamination below the town, using at least three data patterns.",
+                    "question": "Using the monitoring data in the scenario, deduce the most likely source of the contamination below the town, using at least three data patterns.",
                     "verb": "DEDUCE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A second monitoring report for the same creek records that E. coli counts are high below the stormwater outlets only after rain, nitrate is high at the same site in both wet and dry weather, phosphate is raised, and dissolved oxygen falls overnight at that site. Heavy metals and industrial chemicals are within guidelines at all sites.",
@@ -12199,7 +12199,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-1-17-n0",
-                    "question": "Using the scenario, DESCRIBE how a council uses water quality guideline values to decide whether a river is safe for swimming.",
+                    "question": "Using the scenario, describe how a council uses water quality guideline values to decide whether a river is safe for swimming.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A council compares its river monitoring results against the water quality guidelines for recreation. The guidelines give target values for bacteria, nutrients and dissolved oxygen, which are set to protect people who swim and the plants and animals in the river. A result above a guideline value triggers further investigation before the river is reopened.",
@@ -12252,7 +12252,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-1-17-n0-n1",
-                    "question": "Using the scenario, ASSESS how effective the water quality guidelines are in maintaining human health and environmental health.",
+                    "question": "Using the scenario, assess how effective the water quality guidelines are in maintaining human health and environmental health.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A state agency reviews its river water quality guidelines. The guidelines set maximum levels for bacteria and nutrients, based on the best available evidence for swimmers and aquatic life. The review finds that the guidelines are met at most monitoring sites, but that some rivers still show algal blooms and fish deaths, and that the guidelines do not address the combined effects of several pollutants.",
@@ -12317,7 +12317,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-human-impacts-2-1-n0",
-                    "question": "Using the scenario, OUTLINE two factors that have shaped the soil profile on the hillside.",
+                    "question": "Using the scenario, outline two factors that have shaped the soil profile on the hillside.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A Year 11 class digs a soil pit on a steep hillside formed from granite, in a cool, wet area of the Great Dividing Range. The pit shows a thin, dark topsoil over a pale layer, with plant roots and worm activity visible in the upper layers.",
@@ -12371,7 +12371,7 @@
                   },
                   {
                     "id": "prompt-ees-11-human-impacts-2-1-n0-n1",
-                    "question": "Using the scenario, ANALYSE how climate and topography together have produced the horizons of the soil profile on the hillside.",
+                    "question": "Using the scenario, analyse how climate and topography together have produced the horizons of the soil profile on the hillside.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A soil scientist's report on the same hillside describes three horizons: a dark topsoil rich in organic matter at the surface, a pale layer below it from which clay and iron have been washed out, and a weathered, coarse layer above the unbroken parent rock. The slope is steep and rainfall is high in winter.",

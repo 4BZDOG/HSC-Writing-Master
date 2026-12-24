@@ -4,12 +4,13 @@ import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import ContentAuditModal from '../../components/admin/ContentAuditModal';
 import { AI_MODELS } from '../../services/aiModels';
 import type { Course } from '../../types';
+import { fixButton, moreItem } from './support/auditStudio';
 
 /**
  * The audit studio's job is: make data-quality gaps visible while browsing,
- * and make the batch buttons say exactly what a click will do for the current
+ * and make the buttons say exactly what a click will do for the current
  * selection. These tests pin the gap badges, the selection-aware target
- * counts (including the combined Fix All Gaps), and the batch-engine picker.
+ * counts, what Fix says it will do, and the engine picker.
  */
 
 // One course, one topic, one sub-topic, two dot points:
@@ -91,34 +92,38 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     expect(badge('No Outcomes')).toBeTruthy();
   });
 
-  it('annotates every action button with its true target count for the selection', () => {
+  it('says what Fix will do for the selection, and counts each repair on its own', () => {
     renderStudio();
     selectWholeCourse(); // cascades to all descendants
 
-    expect(screen.getByText('Write Questions (1)')).toBeTruthy(); // 1 empty dot point
-    expect(screen.getByText('Write Marking Guides (1)')).toBeTruthy();
-    expect(screen.getByText('Draft Samples (1)')).toBeTruthy();
-    expect(screen.getByText('Link Outcomes (1)')).toBeTruthy();
-    expect(screen.getByText('Fix All Gaps (4)')).toBeTruthy(); // 1+1+1+1
+    // Two rows need something: the empty dot point, and the question with three gaps. That
+    // question's guide, terms and outcomes go in one call, and its sample answer is a second.
+    expect(fixButton().textContent).toContain('Fix (2)');
+    expect(
+      screen.getByText(
+        'Fix: 1 new question, 1 marking guide, 1 term list, 1 outcome link and 1 sample answer: about 3 AI calls'
+      )
+    ).toBeTruthy();
 
-    // No stored samples anywhere → a re-mark has nothing to do and says so.
-    const recal = screen.getByText('Re-mark Samples (0)').closest('button')!;
-    expect((recal as HTMLButtonElement).disabled).toBe(true);
+    expect(moreItem('Write Questions', 1).disabled).toBe(false);
+    expect(moreItem('Marking Guides', 1).disabled).toBe(false);
+    expect(moreItem('Draft Samples', 1).disabled).toBe(false);
+    expect(moreItem('Link Outcomes', 1).disabled).toBe(false);
+    // No stored samples anywhere, so a re-mark has nothing to do and says so.
+    expect(moreItem('Re-mark Samples', 0).disabled).toBe(true);
   });
 
   it('disables all actions when nothing is selected', () => {
     renderStudio();
-    expect(
-      (screen.getByText('Fix All Gaps (0)').closest('button') as HTMLButtonElement).disabled
-    ).toBe(true);
-    expect(
-      (screen.getByText('Write Questions (0)').closest('button') as HTMLButtonElement).disabled
-    ).toBe(true);
+    expect(fixButton().textContent).toContain('Fix (0)');
+    expect(fixButton().disabled).toBe(true);
+    expect(moreItem('Write Questions', 0).disabled).toBe(true);
   });
 
   it('offers every registered AI engine plus the app default for batch runs', () => {
     renderStudio();
-    const select = screen.getByLabelText(/batch engine/i) as HTMLSelectElement;
+    moreItem('Write Questions');
+    const select = screen.getByLabelText(/ai for these runs/i) as HTMLSelectElement;
     const values = Array.from(select.options).map((o) => o.value);
     expect(values).toEqual(['default', ...AI_MODELS.map((m) => m.id)]);
     // Advanced users can switch it freely before a run.
@@ -143,10 +148,10 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
   it('clears the selection from the toolbar', () => {
     renderStudio();
     selectWholeCourse();
-    expect(screen.getByText('Fix All Gaps (4)')).toBeTruthy();
+    expect(fixButton().textContent).toContain('Fix (2)');
 
     fireEvent.click(screen.getByRole('button', { name: /clear selection/i }));
-    expect(screen.getByText('Fix All Gaps (0)')).toBeTruthy();
+    expect(fixButton().textContent).toContain('Fix (0)');
     // Button disappears once there is nothing to clear.
     expect(screen.queryByRole('button', { name: /clear selection/i })).toBeNull();
   });
@@ -171,8 +176,8 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
       // Selecting the whole course cascades to every descendant — still one
       // exportable root, so the button stays enabled.
       selectWholeCourse();
-      const exportButton = screen.getByRole('button', { name: /export json/i });
-      expect((exportButton as HTMLButtonElement).disabled).toBe(false);
+      const exportButton = moreItem('Export JSON');
+      expect(exportButton.disabled).toBe(false);
 
       fireEvent.click(exportButton);
       expect(createObjectURL).toHaveBeenCalledTimes(1);
@@ -190,8 +195,8 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     // Selecting the whole course resolves to exactly one importable target —
     // the course itself — same as Export JSON's single-root rule.
     selectWholeCourse();
-    const importButton = screen.getByRole('button', { name: /import json/i });
-    expect((importButton as HTMLButtonElement).disabled).toBe(false);
+    const importButton = moreItem('Import JSON…');
+    expect(importButton.disabled).toBe(false);
 
     fireEvent.click(importButton);
 
@@ -207,8 +212,7 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     fireEvent.click(screen.getByLabelText('Expand Fixture SubTopic'));
 
     fireEvent.click(screen.getByLabelText('Select describe an untouched dot point'));
-    const importButton = screen.getByRole('button', { name: /import json/i });
-    expect((importButton as HTMLButtonElement).disabled).toBe(true);
+    expect(moreItem('Import JSON…').disabled).toBe(true);
   });
 
   it('disables Export JSON once the selection no longer resolves to one topic/course', () => {
@@ -220,22 +224,20 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     // button once something is selected, but it can't resolve an export
     // target, so it stays disabled.
     fireEvent.click(screen.getByLabelText('Select describe an untouched dot point'));
-    const exportButton = screen.getByRole('button', { name: /export json/i });
-    expect((exportButton as HTMLButtonElement).disabled).toBe(true);
+    expect(moreItem('Export JSON').disabled).toBe(true);
   });
 
   it('Clear Questions is present but disabled with nothing selected', () => {
     renderStudio();
-    const btn = screen.getByRole('button', { name: /clear questions \(0\)/i });
-    expect((btn as HTMLButtonElement).disabled).toBe(true);
+    expect(moreItem('Clear Questions').disabled).toBe(true);
   });
 
   it('Clear Questions opens a destructive confirmation naming the scope and live question count', () => {
     renderStudio();
     selectWholeCourse(); // cascades to the whole course → 1 question in the fixture
 
-    const btn = screen.getByRole('button', { name: /clear questions \(1\)/i });
-    expect((btn as HTMLButtonElement).disabled).toBe(false);
+    const btn = moreItem('Clear Questions', 1);
+    expect(btn.disabled).toBe(false);
     fireEvent.click(btn);
 
     expect(screen.getByText('Clear questions?')).toBeTruthy();
@@ -261,7 +263,7 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     );
 
     selectWholeCourse();
-    fireEvent.click(screen.getByRole('button', { name: /clear questions \(1\)/i }));
+    fireEvent.click(moreItem('Clear Questions', 1));
     fireEvent.click(screen.getByRole('button', { name: /^clear questions$/i }));
 
     expect(updateCourses).toHaveBeenCalledTimes(1);
@@ -300,7 +302,7 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     );
 
     selectWholeCourse();
-    fireEvent.click(screen.getByRole('button', { name: /clear questions \(1\)/i }));
+    fireEvent.click(moreItem('Clear Questions', 1));
     expect(screen.getByText('Clear questions?')).toBeTruthy();
 
     fireEvent.click(screen.getByRole('button', { name: /cancel/i }));

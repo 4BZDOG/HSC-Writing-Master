@@ -21075,7 +21075,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-3-n0-n1",
-                    "question": "A student claims that a ball moving in a horizontal circle at constant speed has constant velocity, so it cannot be accelerating. ANALYSE the claim using a vector diagram, explaining the links between change in velocity, centripetal acceleration and net force.",
+                    "question": "A student claims that a ball moving in a horizontal circle at constant speed has constant velocity, so it cannot be accelerating. Analyse the claim using a vector diagram, explaining the links between change in velocity, centripetal acceleration and net force.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: a ball on a string moves in a horizontal circle at constant speed around a fixed centre, on a frictionless surface.",
@@ -21191,7 +21191,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-4-n0-n1",
-                    "question": "A student states that increasing the speed of a ball on a string will increase both its period and its frequency. ANALYSE this statement, explaining the relationship between period and frequency for uniform circular motion at a fixed radius.",
+                    "question": "A student states that increasing the speed of a ball on a string will increase both its period and its frequency. Analyse this statement, explaining the relationship between period and frequency for uniform circular motion at a fixed radius.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: a ball on a string is swung in a horizontal circle of fixed radius, and its speed is increased gradually.",
@@ -23181,7 +23181,7 @@
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-3-4-n0-n1",
-                    "question": "A student claims that a planet's gravitational field is uniform everywhere around the planet and at all heights. JUSTIFY whether this claim is correct, referring to the radial gravitational field and the conditions for the uniform field approximation.",
+                    "question": "A student claims that a planet's gravitational field is uniform everywhere around the planet and at all heights. Justify whether this claim is correct, referring to the radial gravitational field and the conditions for the uniform field approximation.",
                     "verb": "JUSTIFY",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: the claim is assessed for a large planet, using field values at the surface and at a height of several hundred kilometres above it.",

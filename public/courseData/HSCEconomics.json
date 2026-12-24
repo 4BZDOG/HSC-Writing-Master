@@ -2366,7 +2366,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-3-4-n0-n1",
-                    "question": "Using the production possibilities schedule, ANALYSE why the opportunity cost of each additional consumer good rises as Lenmere moves from point A to point E.",
+                    "question": "Using the production possibilities schedule, analyse why the opportunity cost of each additional consumer good rises as Lenmere moves from point A to point E.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: Lenmere's production possibilities schedule, shown as points A to E, has these combinations of consumer goods and capital goods: A, 0 and 12; B, 10 and 11; C, 18 and 9; D, 24 and 5; E, 28 and 0. Each point is a combination the economy can produce with its current resources.",
@@ -3055,7 +3055,7 @@
                   },
                   {
                     "id": "prompt-eco-11-introduction-to-economics-4-4-n0-n1",
-                    "question": "Using the formula S + T + M = I + G + X, DEDUCE the position of Calera's economy and the direction in which its national income is likely to move.",
+                    "question": "Using the formula S + T + M = I + G + X, deduce the position of Calera's economy and the direction in which its national income is likely to move.",
                     "verb": "DEDUCE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: For one year, the economy of Calera reports these flows in $ billion: household savings 45, taxation 30, imports 25, business investment 50, government spending 40 and exports 30. The government wants to know whether its spending needs to change to keep the economy balanced.",

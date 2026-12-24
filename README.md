@@ -44,7 +44,7 @@ held to the same standard as the questions NESA set last year.
 
 - **Curriculum Navigator**: Deep hierarchical browsing (Course > Topic > Sub-Topic > Dot Point).
 - **Prompt Generator**: Synthesizes exam-style questions with valid marking rubrics and scenarios based on syllabus outcomes.
-- **Content Audit**: A bulk-processing dashboard that scans entire courses for gaps, automatically generating questions and samples for empty syllabus points.
+- **Content Audit**: Finds what is missing or below standard across whole courses, fills the gaps, and proposes better wording for a curator to accept or keep as it was.
 
 ### 3. Data Integrity & Persistence
 

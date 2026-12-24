@@ -6,9 +6,9 @@ import * as geminiService from '../../services/geminiService';
 import type { Course } from '../../types';
 
 /**
- * "Low quality" detection: structural gaps are caught by the badges, but
- * content that EXISTS and is weak needs the AI pre-screen. These tests pin:
- * the Screen Quality batch action scores selected questions and stores the
+ * Below standard: structural gaps are caught by the badges, but a question that
+ * EXISTS and is weak needs the AI to read it. These tests pin: Check Quality
+ * scores the selected questions against the question standard and stores the
  * result, and already-scored content is flagged (badge + filter chip) while
  * browsing.
  */
@@ -83,15 +83,20 @@ describe('Content Audit Studio — AI quality screening', () => {
     const updateCourses = renderStudio(makeFixture());
 
     fireEvent.click(screen.getByLabelText('Select Screen Course'));
-    const btn = screen.getByRole('button', { name: /score quality \(1\)/i });
+    const btn = screen.getByRole('button', { name: /check quality \(1\)/i });
     expect((btn as HTMLButtonElement).disabled).toBe(false);
     fireEvent.click(btn);
 
     await waitFor(
       () =>
         expect(geminiService.screenContentQuality).toHaveBeenCalledWith(
-          'Explain the screening concept.',
-          'question'
+          expect.objectContaining({
+            prompt: expect.objectContaining({ question: 'Explain the screening concept.' }),
+            courseName: 'Screen Course',
+            // What the question is meant to test. A bare question was all the AI used to see.
+            syllabus: expect.objectContaining({ dotPoint: 'explain a covered dot point' }),
+          }),
+          { watched: false }
         ),
       { timeout: 8000 }
     );
@@ -101,39 +106,37 @@ describe('Content Audit Studio — AI quality screening', () => {
 
   it('is disabled when the selection contains no questions', () => {
     renderStudio(makeFixture());
-    const btn = screen.getByRole('button', { name: /score quality \(0\)/i });
+    const btn = screen.getByRole('button', { name: /check quality \(0\)/i });
     expect((btn as HTMLButtonElement).disabled).toBe(true);
   });
 
-  it('flags already-scored low-quality content with a badge and filter chip', () => {
+  it('flags already-scored content below the standard with a badge and filter chip', () => {
     renderStudio(makeFixture(32, 'Question is too vague to mark.'));
 
     // Filter chip counts it…
-    expect(screen.getByRole('button', { name: /^Low Quality/ }).textContent).toContain('1');
+    expect(screen.getByRole('button', { name: /^Below Standard/ }).textContent).toContain('1');
 
     // …and the inline badge appears once the tree is expanded to the prompt.
     fireEvent.click(screen.getByRole('button', { name: /expand all/i }));
-    const badge = screen.getByText('AI 32');
+    const badge = screen.getByText('Score 32');
     expect(badge).toBeTruthy();
     expect(badge.getAttribute('title')).toBe('Question is too vague to mark.');
   });
 
-  it('high-scoring content shows its badge but is NOT counted as low quality', () => {
+  it('high-scoring content shows its badge but is NOT counted as below standard', () => {
     renderStudio(makeFixture(88, 'Strong question.'));
-    // A chip reading 0 stays on the rail, so it can still say "nothing here" —
-    // but it is disabled, because clicking it only ever produced an empty tree.
-    const chip = screen.getByRole('button', { name: /^Low Quality/ }) as HTMLButtonElement;
-    expect(chip.textContent).toContain('0');
-    expect(chip.disabled).toBe(true);
+    // Nothing to click: the check is named among those that found nothing.
+    expect(screen.queryByRole('button', { name: /^Below Standard/ })).toBeNull();
+    expect(screen.getByText(/^Nothing found for .*Below Standard/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /expand all/i }));
-    expect(screen.getByText('AI 88')).toBeTruthy();
+    expect(screen.getByText('Score 88')).toBeTruthy();
   });
 
-  it('"Select All Filtered" targets low-quality content via the filter', () => {
+  it('"Select All Filtered" targets content below the standard via the filter', () => {
     renderStudio(makeFixture(20));
-    fireEvent.click(screen.getByRole('button', { name: /^Low Quality/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^Below Standard/ }));
     fireEvent.click(screen.getByRole('button', { name: /select all filtered/i }));
     // One prompt selected → screening/regeneration actions light up for it.
-    expect(screen.getByText('Score Quality (1)')).toBeTruthy();
+    expect(screen.getByText('Check Quality (1)')).toBeTruthy();
   });
 });
