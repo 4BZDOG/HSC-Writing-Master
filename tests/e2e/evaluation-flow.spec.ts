@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion, EVALUATE_BUTTON } from './support/workspace';
+import { EVALUATE_BUTTON, openWorkspace } from './support/workspace';
 
 /**
  * The evaluation flow, as a student actually meets it.
@@ -49,13 +49,8 @@ test.describe('Evaluation flow', () => {
   // Two animated dialogs plus the mock login's deliberate 800ms delay.
   test.describe.configure({ timeout: 90_000 });
 
-  test.beforeEach(async ({ page }) => {
-    await signIn(page);
-    await clearOnboarding(page);
-  });
-
   test('a student writes a response and the card keeps count of it', async ({ page }) => {
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     // Nothing written yet: evaluating is refused rather than sent empty.
     const evaluate = page.getByRole('button', { name: EVALUATE_BUTTON });
@@ -74,7 +69,7 @@ test.describe('Evaluation flow', () => {
 
   test('marking a response shows the mark, the band and the feedback', async ({ page }) => {
     await stubAi(page, (route) => route.fulfill(proxyReply(MARKED_RESPONSE)));
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     await writingSurface(page).fill(
       'DNA replication begins when the double helix unwinds. Each strand then acts as a ' +
@@ -93,7 +88,7 @@ test.describe('Evaluation flow', () => {
     await stubAi(page, (route) =>
       route.fulfill({ status: 500, contentType: 'application/json', body: '{"error":"boom"}' })
     );
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     const answer = 'A short response that will not be marked because the proxy is down.';
     await writingSurface(page).fill(answer);
@@ -116,9 +111,7 @@ test.describe('Workspace accessibility', () => {
   test.describe.configure({ timeout: 90_000 });
 
   test('the writing surface is reachable and labelled', async ({ page }) => {
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     const textarea = writingSurface(page);
     await textarea.focus();
@@ -172,9 +165,7 @@ test.describe('Comparison before feedback', () => {
         })
       )
     );
-    await signIn(page, 'admin');
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page, 'admin');
 
     await writingSurface(page).fill(
       'DNA replication begins when the double helix unwinds. Each strand then acts as a ' +

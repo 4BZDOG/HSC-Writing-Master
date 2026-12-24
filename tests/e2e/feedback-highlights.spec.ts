@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion, EVALUATE_BUTTON } from './support/workspace';
+import { EVALUATE_BUTTON, openWorkspace } from './support/workspace';
 import { stubMarking, MARKED_ANSWER } from './support/markingStub';
 import { freezeAnimations, measureContrast, ContrastReading } from './support/contrast';
 
@@ -40,9 +40,7 @@ test.describe('Highlights in marking feedback', () => {
     test(`every highlighted run meets AA in the ${theme} theme`, async ({ page }) => {
       await page.setViewportSize({ width: 1440, height: 900 });
       await stubMarking(page);
-      await signIn(page, 'admin');
-      await clearOnboarding(page);
-      await openFirstQuestion(page);
+      await openWorkspace(page, 'admin');
       await setTheme(page, theme);
       await writingSurface(page).fill(MARKED_ANSWER);
       await page.getByRole('button', { name: EVALUATE_BUTTON }).click();

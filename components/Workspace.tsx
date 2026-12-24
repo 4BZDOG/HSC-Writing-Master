@@ -1,4 +1,12 @@
-import React, { useCallback, useMemo, useRef, useState, useEffect, useId } from 'react';
+import React, {
+  useCallback,
+  useMemo,
+  useRef,
+  useState,
+  useEffect,
+  useLayoutEffect,
+  useId,
+} from 'react';
 import type { ShowToast } from '../hooks/useToast';
 import {
   Course,
@@ -619,7 +627,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   /**
    * Which question the text in the writing surface belongs to.
    *
-   * Switching questions replaces `userAnswer` in an effect, so for a moment the
+   * Switching questions replaces `userAnswer` in an effect, so for one render the
    * new question is selected while the previous question's words are still in
    * state. Autosaving in that window would write one student's answer onto
    * another question, so every autosave checks this first.
@@ -655,8 +663,9 @@ const Workspace: React.FC<WorkspaceProps> = ({
   // The clock belongs to the question it was counting. Without this, switching
   // question carries the previous question's total into the next flush — the
   // same mistake as filing an answer under the wrong question, which is what
-  // `answerBelongsTo` below exists to stop.
-  useEffect(() => {
+  // `answerBelongsTo` below exists to stop. A layout effect, like the load of the
+  // answer itself, so the two always change question together.
+  useLayoutEffect(() => {
     elapsedSeconds.current = currentPrompt?.draftElapsedSeconds ?? 0;
   }, [currentPrompt?.id, currentPrompt?.draftElapsedSeconds]);
 
@@ -860,7 +869,12 @@ const Workspace: React.FC<WorkspaceProps> = ({
     [showQualityCheck, updateQuestion]
   );
 
-  useEffect(() => {
+  // Layout effects, both of these: the new question and its own text reach the screen
+  // together, before the browser can deliver a keystroke. As ordinary effects they left
+  // a gap. A key pressed in it replaced the text being loaded, so the box never matched
+  // the stored draft, the words never belonged to the question, and nothing written
+  // there was saved until the student moved on, which lost it.
+  useLayoutEffect(() => {
     // The selection has moved: nothing in the writing surface belongs to it
     // until the load below has actually landed.
     answerBelongsTo.current = undefined;
@@ -870,7 +884,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
   // …and it has landed once what is on screen is what was stored. From then on
   // the student's own edits keep the ownership, which is what makes autosaving
   // them safe.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!currentPrompt) return;
     if (userAnswer === (currentPrompt.userDraft ?? '')) {
       answerBelongsTo.current = currentPrompt.id;

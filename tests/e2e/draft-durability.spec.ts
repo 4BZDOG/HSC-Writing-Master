@@ -2,7 +2,7 @@ import { test, expect, Page, BrowserContext } from '@playwright/test';
 import { clearOnboarding, openFirstQuestion, openWorkspace, signIn } from './support/workspace';
 
 /**
- * A student's draft is the one thing this app must never lose. Three ways it
+ * A student's draft is the one thing this app must never lose. Four ways it
  * was lost, each pinned here against a real browser rather than a mock:
  *
  *  1. Two tabs on the same question clobbered each other: the older tab wrote
@@ -10,6 +10,9 @@ import { clearOnboarding, openFirstQuestion, openWorkspace, signIn } from './sup
  *  2. The last couple of seconds of typing were lost when the tab closed,
  *     because the write waited on a one-second timer the unload could beat.
  *  3. The footer said "Saved" while storage was refusing every write.
+ *  4. Words typed the instant a question opened were never saved, and nor was
+ *     anything typed after them, because the app was still waiting to see the
+ *     new question's own text in the box.
  */
 
 const RESPONSE = (page: Page) => page.getByLabel('Your response');
@@ -155,6 +158,47 @@ test.describe('draft durability', () => {
     await expect(RESPONSE(c)).toHaveValue('alpha draft');
     await openQuestionAt(c, 1);
     await expect(RESPONSE(c)).toHaveValue('beta draft');
+  });
+
+  test('words typed the instant a question opens are saved', async ({ page }) => {
+    test.setTimeout(240_000);
+    await signIn(page);
+    await clearOnboarding(page);
+    await openFirstQuestion(page, 2);
+    await settle(page);
+
+    // The first question holds words of its own, so its text is what the box has to let go of.
+    await RESPONSE(page).fill('alpha draft');
+    await expect(page.getByText(SAVED)).toBeVisible({ timeout: SLOW });
+
+    await page.getByRole('button', { name: 'Change question' }).click();
+    await page.getByRole('button', { name: /^Question: / }).click();
+    const second = page.getByRole('option', { disabled: false }).nth(1);
+    await second.waitFor({ state: 'visible', timeout: 20_000 });
+
+    // Switched and typed into without giving the browser a turn in between, as can happen for
+    // real on a slow machine.
+    await second.evaluate(async (option: HTMLElement) => {
+      const shown = () => document.querySelector('button[aria-label^="Question: "]')?.ariaLabel;
+      const first = shown();
+      option.click();
+      for (let i = 0; i < 1000 && shown() === first; i++) await Promise.resolve();
+      if (shown() === first) throw new Error('the question did not change');
+      const box = document.querySelector<HTMLTextAreaElement>(
+        'textarea[aria-label="Your response"]'
+      );
+      const setValue = Object.getOwnPropertyDescriptor(
+        HTMLTextAreaElement.prototype,
+        'value'
+      )!.set!;
+      setValue.call(box, 'beta draft');
+      box!.dispatchEvent(new InputEvent('input', { bubbles: true }));
+    });
+
+    await expect(RESPONSE(page)).toHaveValue('beta draft');
+    await expect(page.getByText(SAVED)).toBeVisible({ timeout: SLOW });
+    await expect.poll(() => storeHolds(page, 'beta draft'), { timeout: SLOW }).toBe(true);
+    expect(await storeHolds(page, 'alpha draft')).toBe(true);
   });
 
   test('what is typed just before the tab closes is kept', async ({ context }) => {

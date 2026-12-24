@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion } from './support/workspace';
+import { openWorkspace } from './support/workspace';
 
 /**
  * The page holds still behind a modal.
@@ -24,9 +24,7 @@ test.describe('modal scrolling', () => {
 
   test('the wheel never moves the page behind an open dialog', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 1400, height: 900 });
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     // Scrolled programmatically, not with the wheel: WebKit's driver does not
     // deliver synthetic wheel events to the page, and this step is only setup.
@@ -50,9 +48,11 @@ test.describe('modal scrolling', () => {
     await page.getByRole('dialog').first().waitFor({ state: 'visible', timeout: 15_000 });
     await page.waitForTimeout(400);
 
-    // Locked, and pinned at the offset the student was reading from.
+    // Locked, and pinned at the offset the student was reading from. To a tenth of a pixel, as
+    // a number: Firefox scrolls to fractions of one (170.76666) and CSS keeps three decimals.
+    const pinnedAt = () => page.evaluate(() => -parseFloat(document.body.style.top));
     expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe('hidden');
-    expect(await page.evaluate(() => document.body.style.top)).toBe(`-${before}px`);
+    expect(await pinnedAt()).toBeCloseTo(before, 1);
 
     // A wheel over the dialog's chrome — not one of its scrollable regions.
     // This is the gesture the bug was reported for, and the only part of the
@@ -63,13 +63,13 @@ test.describe('modal scrolling', () => {
       await page.mouse.move(700, 120);
       await page.mouse.wheel(0, 600);
       await page.waitForTimeout(400);
-      expect(await page.evaluate(() => document.body.style.top)).toBe(`-${before}px`);
+      expect(await pinnedAt()).toBeCloseTo(before, 1);
     }
 
     // Closing restores the page, at the place it was left.
     await page.keyboard.press('Escape');
     await page.waitForTimeout(600);
     expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe('');
-    expect(await page.evaluate(() => window.scrollY)).toBe(before);
+    expect(await page.evaluate(() => window.scrollY)).toBeCloseTo(before, 1);
   });
 });

@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion, EVALUATE_BUTTON } from './support/workspace';
+import { EVALUATE_BUTTON, openWorkspace } from './support/workspace';
 import { findClippedText, describeClipped } from './support/clipping';
 
 /**
@@ -82,9 +82,7 @@ test.describe('marking report column', () => {
     );
 
     await page.setViewportSize({ width: 1440, height: 950 });
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     await page
       .locator('textarea')
       .first()

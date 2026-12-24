@@ -3,7 +3,7 @@ import { test, expect, Page } from '@playwright/test';
 // reach services/entitlements → supabaseClient → import.meta.env, which the
 // Playwright runner (plain Node) cannot load.
 import { AGREEMENT_VERSION, QUICK_START_VERSION } from '../../data/agreementVersion';
-import { clearOnboarding, openHeaderTool } from './support/workspace';
+import { clearFirstRun, openHeaderTool } from './support/workspace';
 
 /**
  * Contribution-loop e2e — runs ONLY in the `supabase-chromium` project, which
@@ -332,7 +332,9 @@ test.describe('Shared-library contribution loop (stubbed Supabase)', () => {
     });
     await page.goto('/');
     await page.getByRole('button', { name: 'Try it as a guest' }).click();
-    await clearOnboarding(page, 10_000);
+    // A guest has no charter to sign, only this button to press.
+    await page.getByRole('button', { name: /let me look around/i }).click();
+    await clearFirstRun(page);
 
     const answer = page.getByRole('textbox', { name: 'Your response', exact: true });
     await answer.fill('My saved guest draft.');

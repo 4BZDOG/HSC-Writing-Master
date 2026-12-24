@@ -98,8 +98,8 @@ Supabase-configured server for that reason.
 - `class-analytics-ranking.spec.ts` — cohort weakness ranked on marks
 - `agreement-gate.spec.ts` — the user agreement blocks use until accepted
 - `modal-scroll.spec.ts`, `workspace-chrome.spec.ts` — UI regressions
-- `draft-durability.spec.ts` — a student's draft across tabs and closes. Four tests: a second tab does not revert a
-  draft written in the first; text typed just before the tab closes survives a real navigation; the footer says
+- `draft-durability.spec.ts` — a student's draft across tabs and closes. Five tests: a second tab does not revert a
+  draft written in the first; words typed the instant a question opens are saved; text typed just before the tab closes survives a real navigation; the footer says
   "Not saved", never "Saved", while storage refuses writes; a stashed draft is discarded once the stored draft has
   moved on. Pages opened in one browser context share IndexedDB, which is how the two-tab cases are tested.
 
@@ -109,8 +109,17 @@ Supabase-configured server for that reason.
   course cost each test about six seconds on Chromium and more on WebKit. A spec that needs a particular course, or
   several, passes `{ courses: 'all' }`: `past-hsc-navigator`, `audit-studio`,
   `student-subject-onboarding` and the band headers in `light-theme` do.
-- `signIn` also holds the drifting background still (`stillBackground`). It redraws the whole page on every frame,
-  and a CI runner has no graphics card. A spec with its own sign-in calls `stillBackground` before its first `goto`.
+- `signIn` also holds the drifting background still. It redraws the whole page on every frame, and a CI runner has no
+  graphics card. A spec that opens the app itself calls `prepareApp` before its first `goto`, for both of these.
+- To start from an open question, call `openWorkspace(page, account)`. The first test in a worker walks the real
+  screens; the rest start from a copy of what the browser had stored, which takes 1.8 seconds on Chromium instead of
+  7.8. Only the account, the open question and IndexedDB are copied, so a setting made by one test never reaches
+  another. Call `signIn`, `clearOnboarding` and `openFirstQuestion` only where the walk is the subject, or where the
+  test needs something in place before the app first starts.
+- Do not wait for a screen that may not come and carry on regardless. A `waitFor(...).catch(() => {})` costs its whole
+  timeout on every run, and hides the day the screen is renamed: `no-clipped-text` looked for two panels that no
+  longer existed, for ten seconds at each of six stops, and checked less than it said. Wait for whichever of the
+  possible screens comes first, as `clearFirstRun` does.
 - Use the `context` fixture for a test with several tabs. A context made with `browser.newContext()` stays open, with
   the app running in it, until the worker ends, and slows every test after it. Where a test needs a second one, close
   it in a `finally`.
