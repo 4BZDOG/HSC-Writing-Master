@@ -17,11 +17,16 @@
  * `tests/unit/e2eMatrix.test.ts` pins that the two agree.
  *
  * A project's shard count is a cost/benefit call. Each extra shard buys back
- * test time but pays a leg's fixed set-up again (checkout, `npm ci`, the browser
- * cache), and the hosted-runner pool is finite. WebKit is the slowest engine on
- * these specs, so its two projects are split; the rest run as one leg. Move the
- * numbers when the per-leg times in a run's log say a leg has become the long
- * pole.
+ * test time but pays a leg's fixed set-up again (checkout, the dependency
+ * restore, the browser image), and the hosted-runner pool is finite, so a push to
+ * main should keep its legs well under the concurrency cap. Measured on 24 Dec
+ * 2026 (one worker per WebKit and Mobile Safari leg, two per Chromium leg):
+ * desktop WebKit took 34 minutes for 59 of its 118 tests, Mobile Safari 18
+ * minutes for 59, and Chromium 19 minutes for all 118. Split as below, those
+ * come to roughly 17, 12 and 10 minutes a leg, so the browser tests stop being
+ * the longest wait on a pull request or a push to main.
+ * Move the numbers when the per-leg times in a run's log say a leg has become
+ * the long pole again.
  */
 
 /** @typedef {{ project: string, engine: 'chromium'|'webkit'|'firefox', servers: 'default'|'supabase'|'test-site', shards: number, fast: boolean }} E2eProject */
@@ -34,8 +39,8 @@
  * @type {E2eProject[]}
  */
 export const E2E_PROJECTS = [
-  { project: 'chromium', engine: 'chromium', servers: 'default', shards: 1, fast: true },
-  { project: 'Mobile Safari', engine: 'webkit', servers: 'default', shards: 2, fast: true },
+  { project: 'chromium', engine: 'chromium', servers: 'default', shards: 2, fast: true },
+  { project: 'Mobile Safari', engine: 'webkit', servers: 'default', shards: 3, fast: true },
   { project: 'supabase-chromium', engine: 'chromium', servers: 'supabase', shards: 1, fast: true },
   {
     project: 'test-site-chromium',
@@ -45,7 +50,7 @@ export const E2E_PROJECTS = [
     fast: true,
   },
   { project: 'firefox', engine: 'firefox', servers: 'default', shards: 1, fast: false },
-  { project: 'webkit', engine: 'webkit', servers: 'default', shards: 2, fast: false },
+  { project: 'webkit', engine: 'webkit', servers: 'default', shards: 4, fast: false },
   { project: 'Mobile Chrome', engine: 'chromium', servers: 'default', shards: 1, fast: false },
 ];
 
