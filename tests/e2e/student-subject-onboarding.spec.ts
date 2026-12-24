@@ -22,7 +22,8 @@ test('a demo student chooses subjects and unlocks another one on a later sign-in
     if (message.type() === 'error') console.error(message.text());
   });
   page.setDefaultTimeout(12_000);
-  await signIn(page);
+  // Every course, because this test picks two subjects and unlocks a third.
+  await signIn(page, 'user', { courses: 'all' });
   await clearOnboarding(page);
   const first = page.getByRole('dialog', { name: 'Choose your HSC subjects' });
   await first.getByRole('checkbox', { name: /enterprise computing/i }).check();
@@ -40,7 +41,7 @@ test('a demo student chooses subjects and unlocks another one on a later sign-in
   // Drop this tab's authentication while keeping its existing subjects and curriculum.
   await page.getByRole('button', { name: 'Open your profile' }).click();
   await page.getByRole('button', { name: /^log out$/i }).click();
-  await signIn(page);
+  await signIn(page, 'user', { courses: 'all' });
   await dismissQuickStart(page);
   await expect(page.getByRole('dialog', { name: 'Choose your HSC subjects' })).toHaveCount(0);
 

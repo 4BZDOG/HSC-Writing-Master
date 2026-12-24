@@ -184,12 +184,17 @@ test.describe('draft durability', () => {
     test.setTimeout(360_000);
     await openWorkspace(page);
 
+    // Both stores refuse. When IndexedDB will not take the library the app falls back to
+    // localStorage, where a small library fits, and "Saved" would then be the truth.
     await page.evaluate(() => {
-      const w = window as unknown as { __realPut?: unknown };
-      w.__realPut = IDBObjectStore.prototype.put;
-      IDBObjectStore.prototype.put = function () {
+      const w = window as unknown as { __realPut?: unknown; __realSetItem?: unknown };
+      const refuse = () => {
         throw new DOMException('The quota has been exceeded.', 'QuotaExceededError');
       };
+      w.__realPut = IDBObjectStore.prototype.put;
+      w.__realSetItem = Storage.prototype.setItem;
+      IDBObjectStore.prototype.put = refuse;
+      Storage.prototype.setItem = refuse;
     });
 
     try {
@@ -202,8 +207,12 @@ test.describe('draft durability', () => {
       }
     } finally {
       await page.evaluate(() => {
-        const w = window as unknown as { __realPut?: typeof IDBObjectStore.prototype.put };
+        const w = window as unknown as {
+          __realPut?: typeof IDBObjectStore.prototype.put;
+          __realSetItem?: typeof Storage.prototype.setItem;
+        };
         if (w.__realPut) IDBObjectStore.prototype.put = w.__realPut;
+        if (w.__realSetItem) Storage.prototype.setItem = w.__realSetItem;
       });
     }
 

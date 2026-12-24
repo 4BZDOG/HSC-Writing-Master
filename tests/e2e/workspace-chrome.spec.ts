@@ -333,10 +333,17 @@ test.describe('workspace card chrome', () => {
 
     // Past the breakpoint the cards stack, and the pair stops being a pair:
     // the writing card sits below the question rather than beside it.
+    // Polled, because WebKit on a loaded runner can take longer than a fixed wait to restack.
     await page.setViewportSize({ width: 1150, height: 1000 });
-    await page.waitForTimeout(700);
-    const stacked = await chrome(page);
-    expect(stacked.response!.headingTop).toBeGreaterThan(stacked.prompt!.headingTop + 100);
+    await expect
+      .poll(
+        async () => {
+          const { prompt, response } = await chrome(page);
+          return prompt && response ? response.headingTop - prompt.headingTop : 0;
+        },
+        { timeout: 15_000 }
+      )
+      .toBeGreaterThan(100);
   });
 
   /**

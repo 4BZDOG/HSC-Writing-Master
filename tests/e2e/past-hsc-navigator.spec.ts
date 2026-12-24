@@ -58,7 +58,7 @@ const seedNavigator = async (page: Page, years: number[]): Promise<void> => {
 
 /** Signs in, clears onboarding and selects Business Studies, leaving the navigator as seeded. */
 const openBusinessStudies = async (page: Page): Promise<void> => {
-  await signIn(page, 'user');
+  await signIn(page, 'user', { courses: 'all' });
   await clearOnboarding(page);
   await openPicker(page, page.locator('button[aria-haspopup="listbox"]').first());
   await page.getByRole('option', { name: COURSE, exact: true }).click({ timeout: 30_000 });
@@ -68,7 +68,7 @@ test.describe('past HSC navigator filter', () => {
   test.describe.configure({ timeout: 180_000 });
 
   test('narrows the syllabus to one year and holds every question to it', async ({ page }) => {
-    await signIn(page, 'user');
+    await signIn(page, 'user', { courses: 'all' });
     await clearOnboarding(page);
 
     // Business Studies. The course picker is the first picker in the navigator.
