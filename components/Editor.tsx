@@ -34,7 +34,15 @@ import {
 import { PromptVerb, WritingMode } from '../types';
 import { getReadinessChroma, type ReadinessResult } from '../utils/draftReadiness';
 import { isFeatureLocked, requestUpgrade } from '../services/entitlements';
-import { cappedCardHeight, freeCardMaxHeight, freeCardMinHeight } from '../utils/layoutConstants';
+import {
+  cappedCardHeight,
+  freeCardMaxHeight,
+  freeCardMaxHeightAt,
+  freeCardMinHeight,
+  freeCardMinHeightAt,
+} from '../utils/layoutConstants';
+import { keyboardAlignDelta } from '../utils/softKeyboard';
+import { useSoftKeyboard } from '../hooks/useSoftKeyboard';
 import { useChromeHeightReporter } from '../hooks/useChromeHeightReporter';
 import { PlusLockChip } from './UpgradeModal';
 
@@ -542,6 +550,25 @@ const Editor = forwardRef<
     useChromeHeightReporter(headerRef, headerContentRef, onHeaderResize);
     useChromeHeightReporter(footerRef, footerContentRef, onFooterResize);
 
+    // A touch keyboard covers the bottom of the screen. While it is up the card
+    // keeps the height the page had without it (so the writing area does not
+    // shrink to the strip above the keyboard), and the window is moved so the
+    // writing area starts just under the app's header: everything above the
+    // keyboard is then writing, not the question. Desktop never reports one.
+    const keyboard = useSoftKeyboard();
+    useEffect(() => {
+      if (!keyboard.open) return;
+      const el = textareaRef.current;
+      const body = bodyRef.current;
+      if (!el || !body || document.activeElement !== el) return;
+      const header = document.querySelector<HTMLElement>('[data-app-header]');
+      const delta = keyboardAlignDelta(
+        body.getBoundingClientRect().top,
+        header?.getBoundingClientRect().bottom ?? 0
+      );
+      if (delta !== 0) window.scrollBy({ top: delta });
+    }, [keyboard.open, keyboard.visualHeight]);
+
     const insertText = (textToInsert: string) => {
       const textarea = textareaRef.current;
       if (!textarea) return;
@@ -924,8 +951,16 @@ const Editor = forwardRef<
           ...(focusMinHeight
             ? { minHeight: focusMinHeight, maxHeight: focusMinHeight }
             : {
-                minHeight: minTotalHeight ? cappedCardHeight(minTotalHeight) : freeCardMinHeight,
-                maxHeight: minTotalHeight ? cappedCardHeight(minTotalHeight) : freeCardMaxHeight,
+                minHeight: minTotalHeight
+                  ? cappedCardHeight(minTotalHeight)
+                  : keyboard.heldHeight !== null
+                    ? `${freeCardMinHeightAt(keyboard.heldHeight)}px`
+                    : freeCardMinHeight,
+                maxHeight: minTotalHeight
+                  ? cappedCardHeight(minTotalHeight)
+                  : keyboard.heldHeight !== null
+                    ? `${freeCardMaxHeightAt(keyboard.heldHeight)}px`
+                    : freeCardMaxHeight,
               }),
           ...({ '--band-rgb': getBandRgb(verbTier) } as React.CSSProperties),
         }}

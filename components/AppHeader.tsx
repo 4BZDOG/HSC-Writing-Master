@@ -82,7 +82,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
   onOpenRuntimeKeys,
 }) => {
   return (
-    <header className={HEADER_BAR}>
+    <header className={HEADER_BAR} data-app-header="">
       {/* Texture, below the content row's `z-10`.
           The mesh is a dark-theme flourish only. A second pass in slate was
           tried on the light rail and measured at one luminance step in 255 —
