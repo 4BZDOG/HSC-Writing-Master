@@ -111,6 +111,9 @@ Supabase-configured server for that reason.
   `student-subject-onboarding` and the band headers in `light-theme` do.
 - `signIn` also holds the drifting background still (`stillBackground`). It redraws the whole page on every frame,
   and a CI runner has no graphics card. A spec with its own sign-in calls `stillBackground` before its first `goto`.
+- Use the `context` fixture for a test with several tabs. A context made with `browser.newContext()` stays open, with
+  the app running in it, until the worker ends, and slows every test after it. Where a test needs a second one, close
+  it in a `finally`.
 - A library of one course fits in localStorage, so the app's fallback takes it when IndexedDB refuses a write, and
   "Saved" is then correct. A test of a refused save has to refuse both stores.
 - A scroll-driven animation (`animation-timeline: view()`) never finishes on its own, so `document.getAnimations()`

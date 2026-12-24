@@ -132,11 +132,13 @@ const openAnotherTab = async (context: BrowserContext): Promise<Page> => {
   return page;
 };
 
+// Tabs open in the `context` fixture, which Playwright closes after each test. These tests
+// used to make their own with `browser.newContext()` and never close it, so five copies of the
+// app ran on behind every later test in the worker and slowed each one two or three times.
 test.describe('draft durability', () => {
-  test('a second tab does not revert a draft written in the first', async ({ browser }) => {
+  test('a second tab does not revert a draft written in the first', async ({ context }) => {
     // Three tabs are opened on a shared, loaded app, so this takes a while on a busy runner.
     test.setTimeout(480_000);
-    const context = await browser.newContext();
 
     // Both tabs load the same question while it is still empty.
     // Some syllabus points have only one free question. Both tabs need the same pair.
@@ -164,9 +166,8 @@ test.describe('draft durability', () => {
     await expect(RESPONSE(c)).toHaveValue('beta draft');
   });
 
-  test('what is typed just before the tab closes is kept', async ({ browser }) => {
+  test('what is typed just before the tab closes is kept', async ({ context }) => {
     test.setTimeout(360_000);
-    const context = await browser.newContext();
     const page = await openFirstTab(context);
 
     const sentence = 'A sentence typed in the instant before the tab is closed.';
@@ -221,9 +222,8 @@ test.describe('draft durability', () => {
     await expect(page.getByText(NOT_SAVED)).toHaveCount(0);
   });
 
-  test('a stashed draft does not overwrite a newer stored draft', async ({ browser }) => {
+  test('a stashed draft does not overwrite a newer stored draft', async ({ context }) => {
     test.setTimeout(360_000);
-    const context = await browser.newContext();
     const page = await openFirstTab(context);
 
     await RESPONSE(page).fill('stored draft');
