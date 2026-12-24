@@ -55,7 +55,7 @@ const lockLabelFor = (feature?: PremiumFeatureKey): string =>
  * keeps its contrast on a band-coloured header; grey and dashed, so it does not look like
  * the amber lock that opens a purchase.
  */
-const soonChip = (className = ''): string =>
+export const soonChip = (className = ''): string =>
   `t-label inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg border border-dashed border-slate-500 bg-slate-100 text-slate-700 dark:border-slate-400 dark:bg-slate-800 dark:text-slate-200 ${className}`;
 
 /**

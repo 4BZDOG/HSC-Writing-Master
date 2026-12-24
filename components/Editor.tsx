@@ -1054,7 +1054,7 @@ const Editor = forwardRef<
                           copy is the one with something to explain, and it sits
                           where the decision is made, beside Evaluate. */}
                       <span
-                        className={`t-label leading-none whitespace-nowrap bg-black/20 px-2 py-1 rounded-lg border border-white/15 shadow-sm backdrop-blur-sm ${isFocusMode ? FOCUS_SHORT_CLASSES.metaHidden : ''}`}
+                        className={`t-label leading-none whitespace-nowrap bg-black/20 px-2 py-1 rounded-lg border border-white/15 light:border-white/60 shadow-sm backdrop-blur-sm ${isFocusMode ? FOCUS_SHORT_CLASSES.metaHidden : ''}`}
                       >
                         Band {chroma.targetBand}
                       </span>

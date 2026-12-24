@@ -29,7 +29,7 @@ export interface AttemptStatus {
 
 /** The chip's shape, matching the band chip beside it. The colours differ by state. */
 const CHIP_BASE =
-  'inline-flex items-center gap-1.5 t-label leading-none whitespace-nowrap px-2 py-1 rounded-lg border border-white/15 shadow-sm backdrop-blur-sm transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/90';
+  'inline-flex items-center gap-1.5 t-label leading-none whitespace-nowrap px-2 py-1 rounded-lg border border-white/15 light:border-white/60 shadow-sm backdrop-blur-sm transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/90';
 
 const CHIP_IDLE = `${CHIP_BASE} bg-black/20 text-white hover:bg-black/30`;
 
