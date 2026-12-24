@@ -282,6 +282,32 @@ describe('GuardianDashboard: linking a child', () => {
     expect(guardian.listMyStudents).toHaveBeenCalledTimes(2);
   });
 
+  it('keeps focus on the link button while the link is made, and ignores a second submit', async () => {
+    const user = userEvent.setup();
+    let finish: (value: unknown) => void = () => {};
+    guardian.redeemGuardianInvite.mockReturnValue(
+      new Promise((resolve) => {
+        finish = resolve;
+      })
+    );
+    renderDashboard();
+    await screen.findByRole('heading', { name: 'Sam' });
+
+    await user.type(screen.getByLabelText('Link code'), 'K7QM-4PXR');
+    await user.click(screen.getByRole('button', { name: 'Link child' }));
+
+    const busy = screen.getByRole('button', { name: 'Linking…' }) as HTMLButtonElement;
+    // Not `disabled`: a disabled button drops focus to the page while the link is made.
+    expect(busy.disabled).toBe(false);
+    expect(busy.getAttribute('aria-disabled')).toBe('true');
+    expect(document.activeElement).toBe(busy);
+
+    await user.click(busy);
+    expect(guardian.redeemGuardianInvite).toHaveBeenCalledTimes(1);
+
+    await act(async () => finish({ studentId: 'child-1', displayName: 'Sam' }));
+  });
+
   it('asks for a code before calling the server', async () => {
     const user = userEvent.setup();
     renderDashboard();

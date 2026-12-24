@@ -189,6 +189,11 @@ test.describe('the handwritten-answer upload, on a Plus account', () => {
     // Review: the transcription, spelling left as the student wrote it.
     const transcribed = dialog.getByRole('textbox', { name: 'Transcribed text' });
     await expect(transcribed).toHaveValue(TRANSCRIPTION);
+    // Focus stays in the dialog. The Transcribe button is replaced while the page is
+    // read, and focus used to fall to the page behind the modal.
+    await expect
+      .poll(() => page.evaluate(() => !!document.activeElement?.closest('[role="dialog"]')))
+      .toBe(true);
 
     // The request the browser sent: Gemini, the feature key, and the page as inline data.
     expect(sent).toHaveLength(1);
