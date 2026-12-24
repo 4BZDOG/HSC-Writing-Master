@@ -654,6 +654,13 @@ const callGeminiWithRetry = async <T>(
         continue;
       }
 
+      // The server could not read the daily allowance and this caller is over the small
+      // one that applies meanwhile (api/_lib/quota.ts). That clears in minutes, not
+      // seconds, so retrying only spends it, and another model would be refused the same
+      // way. Neither the model nor the provider is at fault, so the circuit breaker and
+      // the "high demand" reroute stay out of it. The server's sentence says what to do.
+      if (error?.code === 'quota_unavailable') throw error;
+
       apiGuard.recordError(error);
 
       const errorMsg = error instanceof Error ? error.message : String(error);
