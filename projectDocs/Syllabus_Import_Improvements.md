@@ -37,6 +37,8 @@ for both new and existing courses, plus a review of the navigation selectors.
 - **Auto-split into topics.** A single pasted (or URL-fetched) blob can be split
   by AI into one editable tab per topic — via the "Auto-split topics" button on
   the editor, and automatically after a URL fetch (`splitSyllabusIntoTopics`).
+  The AI says where each topic starts and the text is cut in the browser
+  (`utils/splitAtHeadings.ts`), so the wording is always the pasted wording.
   Falls back to a single tab when it can't confidently split.
 - **Editable preview.** Before importing, users can prune anything the AI got
   wrong — remove a topic, sub-topic, or individual dot point (hover a row for the
