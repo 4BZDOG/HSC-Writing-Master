@@ -6,8 +6,10 @@ import {
   openFirstQuestion,
   openPanel,
   openVerbRibbon,
+  EVALUATE_BUTTON,
 } from './support/workspace';
 import { freezeAnimations, measureContrast, describeReadings } from './support/contrast';
+import { stubMarking } from './support/markingStub';
 
 /**
  * WCAG 2.1 AA, by machine, on the two surfaces every user passes through.
@@ -431,5 +433,98 @@ test.describe('accessibility (axe, WCAG 2.1 AA)', () => {
         await page.waitForTimeout(500);
       }
     }
+  });
+});
+
+/**
+ * The outline a screen reader user walks: landmarks and headings.
+ *
+ * axe's WCAG rules say nothing about this, so the sweep above could not see
+ * either fault. The sign-in page had no `main` landmark, so a screen reader
+ * user could not jump to the form by landmark and axe reported every element
+ * outside a region. The workspace's card titles were h3s above the question's
+ * h2, so the outline went from the app's h1 straight to h3 and back.
+ */
+test.describe('outline: landmarks and headings a screen reader walks', () => {
+  test.describe.configure({ timeout: 120_000 });
+  test.skip(({ browserName }) => browserName !== 'chromium', 'axe rules do not vary by engine');
+  test.skip(({ isMobile }) => !!isMobile, 'measured once, at desktop width');
+
+  const OUTLINE_RULES = ['landmark-one-main', 'region', 'heading-order', 'page-has-heading-one'];
+
+  test('the sign-in page has one main landmark, with everything inside it', async ({ page }) => {
+    await page.goto('/');
+    await page.waitForSelector('#username', { timeout: 20_000 });
+    await freezeAnimations(page);
+    await page.waitForTimeout(400);
+
+    const { violations } = await new AxeBuilder({ page }).withRules(OUTLINE_RULES).analyze();
+    expect(violations, `sign-in outline:${describeViolations(violations)}`).toEqual([]);
+  });
+
+  test('the workspace headings never skip a level', async ({ page }) => {
+    await signIn(page);
+    await clearOnboarding(page);
+    await openFirstQuestion(page);
+    await freezeAnimations(page);
+    await page.waitForTimeout(600);
+
+    const { violations } = await new AxeBuilder({ page }).withRules(OUTLINE_RULES).analyze();
+    expect(violations, `workspace outline:${describeViolations(violations)}`).toEqual([]);
+  });
+});
+
+/**
+ * Focus through marking, with the keyboard alone.
+ *
+ * The Evaluate button used to be `disabled` while marking. A disabled button
+ * drops focus to `<body>`, so when the feedback closed the dialog had nothing
+ * to hand focus back to, and a keyboard user was returned to the top of the
+ * page. The button now stays focusable (`aria-disabled`) until marking ends.
+ */
+test.describe('focus through marking, from the keyboard', () => {
+  test.describe.configure({ timeout: 120_000 });
+  test.skip(({ browserName }) => browserName !== 'chromium', 'focus, not engine, is the subject');
+  test.skip(({ isMobile }) => !!isMobile, 'measured once, at desktop width');
+
+  const focusedDialogName = (page: import('@playwright/test').Page) =>
+    page.evaluate(
+      () => document.activeElement?.closest('[role="dialog"]')?.getAttribute('aria-label') ?? null
+    );
+
+  test('focus moves into the marking result, and back to Evaluate when it closes', async ({
+    page,
+  }) => {
+    await signIn(page);
+    await clearOnboarding(page);
+    await openFirstQuestion(page);
+    await stubMarking(page);
+    await page
+      .locator('textarea')
+      .first()
+      .fill(
+        'DNA replication begins when the double helix unwinds. Each strand then acts as a template for a new complementary strand.'
+      );
+
+    const evaluate = page.getByRole('button', { name: EVALUATE_BUTTON }).first();
+    await evaluate.focus();
+    await page.keyboard.press('Enter');
+
+    // Still focusable while marking: a disabled button would have lost focus here.
+    await expect
+      .poll(() => page.evaluate(() => document.activeElement?.tagName), { timeout: 5_000 })
+      .toBe('BUTTON');
+
+    await expect.poll(() => focusedDialogName(page), { timeout: 30_000 }).toBe('Marking result');
+
+    await page.keyboard.press('Escape');
+    await expect(page.getByRole('dialog', { name: 'Marking result' })).toHaveCount(0, {
+      timeout: 10_000,
+    });
+    await expect
+      .poll(() => page.evaluate(() => document.activeElement?.getAttribute('title') ?? ''), {
+        timeout: 5_000,
+      })
+      .toMatch(/^Evaluate/);
   });
 });

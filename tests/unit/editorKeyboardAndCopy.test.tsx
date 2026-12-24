@@ -29,7 +29,7 @@ afterEach(() => {
 const surface = () => document.querySelector('textarea') as HTMLTextAreaElement;
 
 describe('Tab in the writing surface', () => {
-  it('writes two spaces for a plain Tab', () => {
+  it('lets a plain Tab move focus on, and writes nothing into the prose', () => {
     const onChange = vi.fn();
     render(
       <Editor value="" onChange={onChange} verb={'DESCRIBE' as PromptVerb} writingMode="coach" />
@@ -37,8 +37,8 @@ describe('Tab in the writing surface', () => {
 
     const notCancelled = fireEvent.keyDown(surface(), { key: 'Tab' });
 
-    expect(notCancelled).toBe(false); // the default (focus move) was prevented
-    expect(onChange).toHaveBeenLastCalledWith('  ');
+    expect(notCancelled).toBe(true); // not prevented: the browser moves focus
+    expect(onChange).not.toHaveBeenCalled();
   });
 
   it('never takes Shift+Tab, so focus can move back out of the writing area', () => {

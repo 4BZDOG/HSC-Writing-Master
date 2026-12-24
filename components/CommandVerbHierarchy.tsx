@@ -772,7 +772,7 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
             <div className="text-left min-w-0">
               {/* Truncates rather than wraps: an ellipsis on a title the reader
                 already knows costs nothing, a second line costs the lock. */}
-              <h3 className={RIBBON_HEADER_TITLE}>HSC Command Verb Hierarchy</h3>
+              <h2 className={RIBBON_HEADER_TITLE}>HSC Command Verb Hierarchy</h2>
               {/* "Bands" counted TIER_GROUPS and called them bands. The two are
                 1:1 — every tier's maxBand is its own number, and
                 bandColors.test.ts pins that — so it was not false, only the
@@ -865,9 +865,9 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
                     </div>
                     <div className={RIBBON_INK_VERB_STAGE}>
                       <span className={RIBBON_INK_VERB_GLOW} aria-hidden="true" />
-                      <h4 className={`${RIBBON_INK_VERB} ${ribbonVerbSize(activeTermInfo.term)}`}>
+                      <h3 className={`${RIBBON_INK_VERB} ${ribbonVerbSize(activeTermInfo.term)}`}>
                         {activeTermInfo.term}
-                      </h4>
+                      </h3>
                     </div>
                     <div className={RIBBON_INK_VERB_RULE} aria-hidden="true" />
                     <p className={`${RIBBON_INK_DEFINITION} ${PROSE_BLOCK}`}>
@@ -891,9 +891,9 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
                   // gap — and claim nothing about a verb nobody chose, which is
                   // also the state an unrecognised verb lands in.
                   <div>
-                    <h4 className={`${RIBBON_INK_VERB} text-4xl sm:text-5xl xl:text-6xl`}>
+                    <h3 className={`${RIBBON_INK_VERB} text-4xl sm:text-5xl xl:text-6xl`}>
                       Choose a verb
-                    </h4>
+                    </h3>
                     <p className={`${RIBBON_INK_DEFINITION} ${PROSE_BLOCK}`}>
                       Each command verb sets how far a response can go. Pick one below to see what
                       it asks for.
@@ -1265,11 +1265,14 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
                             {/* The NAME, which is what the button says first. It is in row two,
                             across the header, and the header's floor reserves its lines so the
                             six names sit on one baseline whatever their length. */}
-                            <h4
+                            {/* A span, not a heading: the button is the control, and a heading
+                            inside a button is not valid content, so the outline would list
+                            each tier twice. The name is still read first. */}
+                            <span
                               className={`${RIBBON_TIER_HEADER_TITLE} ${isCurrentTier ? '' : tierConfig.text}`}
                             >
                               {group.title}
-                            </h4>
+                            </span>
                             {/* The ceiling, as a chip in row one at the right. The visible form is
                             "≤ B2", which is the compact form of "Up to Band 2"; the words themselves
                             are for a screen reader, and they are what the button's name reads as

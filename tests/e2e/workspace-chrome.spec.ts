@@ -22,7 +22,7 @@ import { openWorkspace, openQuestionWithOutcomes, EVALUATE_BUTTON } from './supp
 const chrome = (page: Page) =>
   page.evaluate(() => {
     const heading = (text: string) =>
-      Array.from(document.querySelectorAll('h3')).find((h) => h.textContent?.includes(text));
+      Array.from(document.querySelectorAll('h2, h3')).find((h) => h.textContent?.includes(text));
     const round = (n: number) => Math.round(n);
 
     const read = (text: string) => {
@@ -366,7 +366,7 @@ test.describe('workspace card chrome', () => {
       await settleTransitions(page);
 
       const m = await page.evaluate(() => {
-        const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+        const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
           h.textContent?.includes('Writing Prompt')
         ) as HTMLElement;
         const card = h3.closest('[class*="rounded-surface"]') as HTMLElement;
@@ -511,7 +511,7 @@ test.describe('workspace card chrome', () => {
           const r = el.getBoundingClientRect();
           return { left: r.left, right: r.right, top: r.top, bottom: r.bottom, w: r.width };
         };
-        const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+        const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
           h.textContent?.includes('Writing Prompt')
         ) as HTMLElement;
         const header = h3.closest('[class*="rounded-t-"]') as HTMLElement;
@@ -563,7 +563,7 @@ test.describe('workspace card chrome', () => {
     await page.waitForTimeout(900);
 
     const card = await page.evaluate(() => {
-      const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+      const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
         h.textContent?.includes('Written Response')
       );
       // The card shell's radius token (DesignSpec §3). It was written here as
@@ -600,7 +600,7 @@ test.describe('workspace card chrome', () => {
     const heights = () =>
       page.evaluate(async () => {
         const card = (text: string) => {
-          const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+          const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
             h.textContent?.includes(text)
           );
           const box = h3?.closest('[class*="rounded-surface"]') as HTMLElement | null;
@@ -659,7 +659,7 @@ test.describe('workspace card chrome', () => {
 
     const bottoms = await page.evaluate(() =>
       ['Writing Prompt', 'Written Response'].map((text) => {
-        const h3 = Array.from(document.querySelectorAll('h3')).find((h) =>
+        const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
           h.textContent?.includes(text)
         );
         const box = h3?.closest('[class*="rounded-surface"]') as HTMLElement | null;
@@ -694,7 +694,7 @@ test.describe('workspace card chrome', () => {
     // Installed before the first keystroke so the frames before the body
     // starts to scroll are sampled too.
     const installed = await page.evaluate(() => {
-      const card = Array.from(document.querySelectorAll('h3'))
+      const card = Array.from(document.querySelectorAll('h2, h3'))
         .find((h) => h.textContent?.includes('Written Response'))
         ?.closest('[class*="rounded-surface"]') as HTMLElement | null;
       const body = card?.querySelector('[class*="overflow-y-auto"]') as HTMLElement | null;

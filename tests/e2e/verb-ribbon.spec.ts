@@ -32,7 +32,7 @@ const tierHeaders = (page: import('@playwright/test').Page) =>
       .filter((b) => /Band \d/.test(b.textContent || ''))
       .map((b) => {
         const button = b as HTMLElement;
-        const name = b.querySelector('h4') as HTMLElement;
+        const name = b.querySelector('span.t-display') as HTMLElement;
         const chip = b.querySelector('[class*="rounded-full"]') as HTMLElement | null;
         const subtitle = b.closest('.ribbon-tier-card')?.querySelector('p') as HTMLElement | null;
         const lineHeight = parseFloat(getComputedStyle(name).lineHeight);
@@ -172,11 +172,11 @@ test.describe('the verb ribbon’s tier cards', () => {
           'button[aria-label*="command verb hierarchy" i][aria-controls]'
         ) as HTMLElement;
         const root = toggle.closest('.isolate') as HTMLElement;
-        const title = Array.from(toggle.querySelectorAll('h3')).find((h) =>
+        const title = Array.from(toggle.querySelectorAll('h2, h3')).find((h) =>
           /Command Verb Hierarchy/i.test(h.textContent || '')
         ) as HTMLElement;
         const sublabel = title.nextElementSibling as HTMLElement;
-        const verb = Array.from(root.querySelectorAll('h4')).find((h) =>
+        const verb = Array.from(root.querySelectorAll('h3')).find((h) =>
           h.className.includes('t-display')
         ) as HTMLElement;
         const stat = Array.from(root.querySelectorAll('span')).find((el) =>

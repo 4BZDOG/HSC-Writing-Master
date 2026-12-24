@@ -63,7 +63,9 @@ describe('the question editor across questions', () => {
     rerender(<PromptDisplay {...propsFor(q2)} />);
 
     expect(questionEditor()).toBeNull();
-    expect(screen.getByRole('heading', { level: 2 }).textContent).toContain('Second question?');
+    expect(
+      screen.getByRole('heading', { level: 2, name: /Second question\?/ }).textContent
+    ).toContain('Second question?');
   });
 
   it('opens the next question’s editor with that question’s own text', () => {
