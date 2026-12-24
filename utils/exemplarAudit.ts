@@ -161,14 +161,18 @@ export const auditSampleAnswer = (
   //    Revising eight such exemplars to pass the check, in November 2026, made
   //    their narrators remark on their own writing.
   if (band >= 5 && keywords.length >= 2 && prompt.verb !== 'COMPOSE') {
-    const named = classifySyllabusTerms(keywords, {
-      question: prompt.question,
-      scenario: prompt.scenario,
-      dotPointText,
-    });
-    const missing = keywords.filter(
-      (kw) => named.has(kw) && !textContainsKeyword(sample.answer, kw)
-    );
+    // What the answer leaves out first: most answers leave out nothing, and which terms the
+    // question names is the slower thing to work out.
+    const unused = keywords.filter((kw) => !textContainsKeyword(sample.answer, kw));
+    const named =
+      unused.length >= 2
+        ? classifySyllabusTerms(unused, {
+            question: prompt.question,
+            scenario: prompt.scenario,
+            dotPointText,
+          })
+        : null;
+    const missing = named ? unused.filter((kw) => named.has(kw)) : [];
     if (missing.length >= 2) {
       flags.push({
         sampleId: sample.id,

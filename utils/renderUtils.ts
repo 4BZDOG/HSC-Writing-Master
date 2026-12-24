@@ -952,6 +952,28 @@ export const createVerbRegex = (verb: string | null | undefined): RegExp | null 
 };
 
 /**
+ * Is the term in the text exactly as listed, but for case, with the same word edges the matcher
+ * asks for? Its own spelling is always one of a term's variants, so a yes here is a yes from the
+ * matcher too. Most terms that are there are there like this, and finding them this way costs a
+ * hundredth of building the matcher.
+ */
+const containsAsWritten = (text: string, keyword: string): boolean => {
+  const term = keyword.trim().toLowerCase();
+  if (!term) return false;
+  const within = text.toLowerCase();
+  const isWord = (c: string | undefined) => c !== undefined && /\w/.test(c);
+  for (let at = within.indexOf(term); at !== -1; at = within.indexOf(term, at + 1)) {
+    const end = at + term.length;
+    if (
+      !(isWord(term[0]) && isWord(within[at - 1])) &&
+      !(isWord(term[term.length - 1]) && isWord(within[end]))
+    )
+      return true;
+  }
+  return false;
+};
+
+/**
  * Does this text use the keyword (in any recognised variant)? The SAME
  * matcher that drives highlighting, exported so coverage meters (right-panel
  * progress, metrics dashboard, keyword chips) can never disagree with what
@@ -959,6 +981,7 @@ export const createVerbRegex = (verb: string | null | undefined): RegExp | null 
  */
 export const textContainsKeyword = (text: string, keyword: string): boolean => {
   if (!text || !keyword) return false;
+  if (containsAsWritten(text, keyword)) return true;
   const regex = createKeywordRegex([keyword]);
   return regex ? regex.test(text) : false;
 };

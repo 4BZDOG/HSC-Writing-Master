@@ -170,6 +170,22 @@ describe('coordination ellipsis (shared head nouns)', () => {
 });
 
 describe('textContainsKeyword (shared matcher for coverage meters)', () => {
+  // A term written just as it is listed is found without building the matcher. That answer has to
+  // be the matcher's own, above all at a word's edges.
+  it.each([
+    ['The art of the poem', 'art', true],
+    ['A part of the poem', 'art', false],
+    ['An artful poem, then a part of it', 'art', false],
+    ['A part, and the ART itself', 'art', true],
+    ['Written in C++.', 'C++', true],
+    ['Written in C++20', 'C++', true],
+    ['The snake_case name', 'case', false],
+    ['  ', 'art', false],
+  ])('agrees with the matcher: %s / %s', (text, keyword, expected) => {
+    expect(textContainsKeyword(text, keyword)).toBe(expected);
+    expect(createKeywordRegex([keyword])!.test(text)).toBe(expected);
+  });
+
   it('agrees with the highlighter for every variant form', () => {
     const cases: [string, string][] = [
       ['We are testing the module.', 'test'],

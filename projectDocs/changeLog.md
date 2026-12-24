@@ -8,6 +8,7 @@
 - **Changed (studio).** The rail lists only the checks that found something. "Question Wording" is new: a verb in capitals, a second task above the tagged verb, a dot point repeated as a question, a source that is not printed, and similar. "Syllabus Terms" joins the two term checks, and "Below Standard" replaces "Low Quality".
 - **Changed (studio).** A run of more than 100 AI calls asks first. A question whose wording was kept is not listed, or paid for, again until it is edited.
 - **Fixed (studio).** Past HSC questions are left out of quality checks and term repairs as well as rewording. The studio could change the terms of 2,358 of them.
+- **Fixed (studio).** Opening it with every course took about ten seconds longer than it had to. The sample-answer check looked for the terms each question names before it knew whether the answer left any out. It takes 1.4 seconds where it took 11.7, with the same findings.
 - **Fixed (questions, DATA_VERSION 2.97.0).** 55 questions had their command verb in capitals ("Using the scenario, DESCRIBE…"), 48 of them in Earth and Environmental Science. NESA prints it in sentence case. A test now holds this for every shipped question.
 
 ## [Unreleased] - 2026-12-24 (Shorter AI answers)
