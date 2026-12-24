@@ -819,22 +819,33 @@ test.describe('workspace card chrome', () => {
       await page.waitForTimeout(500);
       return (await places()).map((at, i) => at - before[i]);
     };
+    // Polled, all three. A pause or a start takes hold at the browser's next frame, and WebKit
+    // on a CI runner can take longer than the half second to draw one.
+    const isMoving = () =>
+      expect.poll(async () => Math.min(...(await drift())), { timeout: 20_000 }).toBeGreaterThan(0);
+    const isHeld = () =>
+      expect
+        .poll(async () => Math.max(...(await drift()).map(Math.abs)), { timeout: 20_000 })
+        .toBe(0);
 
     expect((await places()).length).toBeGreaterThanOrEqual(4);
-    expect(Math.min(...(await drift()))).toBeGreaterThan(200);
+    await isMoving();
 
     const area = page.locator('textarea[data-writing-response]');
     await area.focus();
     await page.keyboard.type('Words');
+    await isHeld();
     const held = await places();
-    expect(Math.max(...(await drift()))).toBe(0);
+    await isHeld();
 
+    const stopped = Date.now();
     await area.blur();
-    expect(Math.min(...(await drift()))).toBeGreaterThan(200);
-    // On from where it was held, not from where it would have been.
+    await isMoving();
+    // On from where it was held, not from where it would have been: no further than the time
+    // since writing stopped. It was held for longer than the tenth of a second allowed here.
     const moved = (await places()).map((at, i) => at - held[i]);
     expect(Math.min(...moved)).toBeGreaterThan(0);
-    expect(Math.max(...moved)).toBeLessThan(5000);
+    expect(Math.max(...moved)).toBeLessThanOrEqual(Date.now() - stopped + 100);
   });
 
   /**

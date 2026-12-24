@@ -32,10 +32,16 @@ test.describe('modal scrolling', () => {
     // carries `overflow-x: clip` (index.css) precisely so it does, and this is
     // the assertion that would catch that going wrong in an engine where
     // `clip` behaves differently.
-    await page.evaluate(() => window.scrollTo(0, 400));
+    //
+    // To a whole pixel short of the end. The end itself can fall on a fraction of one, and
+    // Firefox scrolls back to whole pixels only.
+    const before = 100;
+    await page.evaluate((top) => window.scrollTo(0, top), before);
     await page.waitForTimeout(400);
-    const before = await page.evaluate(() => window.scrollY);
-    expect(before, 'the page must scroll before we can test that it stops').toBeGreaterThan(0);
+    expect(
+      await page.evaluate(() => window.scrollY),
+      'the page must scroll before we can test that it stops'
+    ).toBe(before);
 
     // Clicked through the DOM rather than with the pointer: an actionability
     // click scrolls its target into view first, which would move the page
@@ -48,11 +54,9 @@ test.describe('modal scrolling', () => {
     await page.getByRole('dialog').first().waitFor({ state: 'visible', timeout: 15_000 });
     await page.waitForTimeout(400);
 
-    // Locked, and pinned at the offset the student was reading from. To a tenth of a pixel, as
-    // a number: Firefox scrolls to fractions of one (170.76666) and CSS keeps three decimals.
-    const pinnedAt = () => page.evaluate(() => -parseFloat(document.body.style.top));
+    // Locked, and pinned at the offset the student was reading from.
     expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe('hidden');
-    expect(await pinnedAt()).toBeCloseTo(before, 1);
+    expect(await page.evaluate(() => document.body.style.top)).toBe(`-${before}px`);
 
     // A wheel over the dialog's chrome — not one of its scrollable regions.
     // This is the gesture the bug was reported for, and the only part of the
@@ -63,13 +67,13 @@ test.describe('modal scrolling', () => {
       await page.mouse.move(700, 120);
       await page.mouse.wheel(0, 600);
       await page.waitForTimeout(400);
-      expect(await pinnedAt()).toBeCloseTo(before, 1);
+      expect(await page.evaluate(() => document.body.style.top)).toBe(`-${before}px`);
     }
 
     // Closing restores the page, at the place it was left.
     await page.keyboard.press('Escape');
     await page.waitForTimeout(600);
     expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe('');
-    expect(await page.evaluate(() => window.scrollY)).toBeCloseTo(before, 1);
+    expect(await page.evaluate(() => window.scrollY)).toBe(before);
   });
 });
