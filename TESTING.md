@@ -107,7 +107,8 @@ Supabase-configured server for that reason.
 
 - `signIn` from `tests/e2e/support/workspace.ts` offers the app one shipped course, not all of them. Loading every
   course cost each test about six seconds on Chromium and more on WebKit. A spec that needs a particular course, or
-  several, passes `{ courses: 'all' }`: `past-hsc-navigator`, `audit-studio` and the band headers in `light-theme` do.
+  several, passes `{ courses: 'all' }`: `past-hsc-navigator`, `audit-studio`,
+  `student-subject-onboarding` and the band headers in `light-theme` do.
 - A library of one course fits in localStorage, so the app's fallback takes it when IndexedDB refuses a write, and
   "Saved" is then correct. A test of a refused save has to refuse both stores.
 - A scroll-driven animation (`animation-timeline: view()`) never finishes on its own, so `document.getAnimations()`
