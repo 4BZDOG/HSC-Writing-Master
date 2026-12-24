@@ -244,7 +244,12 @@ To finish the change:
     differ noticeably.
 - **Consider a lower thinking budget for marking.** Thinking is over half the cost of a marking (2,500 of about
   3,500 output tokens). Halving the budget would cut a marking by about a third, but it is a marking-quality
-  decision, to test the same way. It is also the largest part of what is left of a student's wait.
+  decision. It is also the largest part of what is left of a student's wait.
+  - **How:** run the "Compare marking" workflow (`npm run compare:marking`, `tests/ai/compareMarking.test.ts`). It
+    marks the same answers with today's request and with one thing changed at a time, and prints the marks, waits and
+    cost side by side. Half of the answers are NESA's own full-mark samples. It needs a `GEMINI_API_KEY` repository
+    secret and costs about A$10 for 24 answers marked six ways.
+  - **When to change it:** when a way agrees with today's marks about as often as today's agrees with itself.
 - **Watch the January 2027 change.** Gemini 3.8 Flash doubles in price on 1 January 2027. It is only the overload
   fallback here, so the effect is small. Re-check Gemini 3.1 Pro and 3 Flash at the same time.
 
