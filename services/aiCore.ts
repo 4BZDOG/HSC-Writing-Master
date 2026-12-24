@@ -681,9 +681,14 @@ const callGeminiWithRetry = async <T>(
         throw error;
       }
 
-      if (status === 404 || errorMsg.includes('NOT_FOUND')) {
+      // A server with no key for this engine says so with a 500, which reads as a passing
+      // fault. It is not: three retries only made the student wait 15 seconds to be told.
+      const noServerKey = /server is missing \w+_api_key/i.test(errorMsg);
+
+      if (status === 404 || errorMsg.includes('NOT_FOUND') || noServerKey) {
         // Shown to students in the marking panel, so it says what they can do.
         // The engine's name and the provider's reason are in the console.
+        console.error(`[API Fatal] Engine unavailable: ${errorMsg}`);
         throw new Error(
           'This AI model is unavailable right now. Try again later, or tell your teacher if it keeps happening.'
         );
