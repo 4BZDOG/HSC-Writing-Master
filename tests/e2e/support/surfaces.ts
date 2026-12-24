@@ -1,11 +1,9 @@
 import { expect, Locator, Page } from '@playwright/test';
 import {
   EVALUATE_BUTTON,
-  clearOnboarding,
-  openFirstQuestion,
   openQuestionWithOutcomes,
+  openWorkspace,
   settleVerbRibbon,
-  signIn,
 } from './workspace';
 import { stubMarking, MARKED_ANSWER } from './markingStub';
 import type { StatePath } from '../../../types';
@@ -124,7 +122,7 @@ export const openFeedbackAfterMarking = async (page: Page): Promise<Locator> => 
  * that links outcomes. Once per spec, so the many states that follow share one
  * session instead of paying for a sign-in each.
  *
- * `openFirstQuestion` and the outcome walk click pickers, so a stuck picker can
+ * `openWorkspace` and the outcome walk click pickers, so a stuck picker can
  * hang without a message. The page's default timeout bounds those clicks for
  * the duration of this call, and one fresh attempt follows a failure. CI
  * retries failed tests as well.
@@ -138,9 +136,7 @@ export const openWorkspaceQuestion = async (
   for (let attempt = 1; attempt <= 2; attempt++) {
     page.setDefaultTimeout(30_000);
     try {
-      await signIn(page, account);
-      await clearOnboarding(page);
-      await openFirstQuestion(page);
+      await openWorkspace(page, account);
       if (outcomes) await openQuestionWithOutcomes(page);
       return;
     } catch (error) {

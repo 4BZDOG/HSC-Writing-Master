@@ -32,7 +32,10 @@ import { Page } from '@playwright/test';
  * is exempt when a `title` or `aria-label` on IT OR ON AN ANCESTOR carries the
  * full text, which is the same bargain the app already makes wherever it
  * truncates on purpose; the attribute usually sits on the button, not on the
- * span inside it. Anything cut off with no way back to the words is a defect.
+ * span inside it. A shut disclosure is the other way back: the first lines of a
+ * sample answer sit on the row that opens it. That counts only when the panel the
+ * row controls (`aria-controls`) holds those very words. Anything cut off with no
+ * way back to the words is a defect.
  *
  * Visually-hidden text is skipped, because being clipped to nothing is the
  * whole mechanism: `sr-only` is a 1px box with `overflow: hidden`, so the six
@@ -57,6 +60,8 @@ export const findClippedText = (page: Page, scope = 'body'): Promise<ClippedText
     const out: ClippedText[] = [];
 
     const cuts = (value: string) => value === 'hidden' || value === 'clip';
+    /** Text with its spacing evened out, so the same words match however they are laid out. */
+    const words = (text?: string | null) => (text || '').replace(/\s+/g, ' ').trim();
 
     const path = (el: Element) => {
       const parts: string[] = [];
@@ -106,6 +111,10 @@ export const findClippedText = (page: Page, scope = 'body'): Promise<ClippedText
       for (let a: HTMLElement | null = el; a && !recoverable; a = a.parentElement) {
         const spare = `${a.getAttribute('title') || ''} ${a.getAttribute('aria-label') || ''}`;
         recoverable = full.length > 0 && spare.includes(full);
+        if (!recoverable && a.getAttribute('aria-expanded') === 'false') {
+          const panel = document.getElementById(a.getAttribute('aria-controls') || '');
+          recoverable = full.length > 0 && words(panel?.textContent).includes(words(full));
+        }
       }
       if (recoverable) continue;
 

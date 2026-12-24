@@ -39,10 +39,17 @@ test.describe('nothing is clipped without recourse', () => {
         await page.setViewportSize({ width, height: 1100 });
         await page.waitForTimeout(500);
 
-        // Everything foldable, open: a panel that is shut cannot clip.
-        await openVerbRibbon(page).catch(() => {});
-        for (const name of [/grade standards/i, /marking guide/i, /syllabus terms/i, /strategy/i]) {
-          await openPanel(page, name).catch(() => {});
+        // Everything foldable, open: a panel that is shut cannot clip. A name that no longer
+        // matches fails here. These used to be caught and ignored, and for a while two of the
+        // four panels named had gone, so the test waited ten seconds a width and checked less.
+        await openVerbRibbon(page);
+        for (const name of [
+          /how to answer/i,
+          /sample answers/i,
+          /syllabus terms/i,
+          /marking guide/i,
+        ]) {
+          await openPanel(page, name);
         }
         await page.waitForTimeout(400);
 
