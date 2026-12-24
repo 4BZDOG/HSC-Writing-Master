@@ -130,4 +130,24 @@ describe('marking submit ids on the client', () => {
     // The first request, then 30 waits: the wait is bounded, and the charge is not repeated.
     expect(fetchMock).toHaveBeenCalledTimes(31);
   });
+
+  it('does not retry, reroute or count a fault when the daily allowance cannot be read', async () => {
+    // The fallback allowance clears in minutes, so retries would only spend it, and a
+    // sibling model would be refused the same way (api/_lib/quota.ts).
+    fetchMock.mockResolvedValue({
+      ok: false,
+      status: 503,
+      json: async () => ({
+        error: 'The AI service is busy right now. Try again in a minute or two.',
+        code: 'quota_unavailable',
+      }),
+    } as unknown as Response);
+
+    const outcome = evaluateAnswer('The answer.', basePrompt).catch((e: Error) => e);
+    await vi.runAllTimersAsync();
+
+    expect(((await outcome) as Error).message).toMatch(/try again in a minute or two/i);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(apiGuard.getStatus().errorCount).toBe(0);
+  });
 });

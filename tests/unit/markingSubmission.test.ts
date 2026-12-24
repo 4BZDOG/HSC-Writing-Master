@@ -156,14 +156,21 @@ const markingResult = {
   revisedAnswer: 'A band 6 rewrite…',
 };
 
-const providerOk = () => ({
-  status: 200,
-  body: { candidates: [{ content: { parts: [{ text: JSON.stringify(markingResult) }] } }] },
-});
+/** A provider's answer as every adapter sends it: in `candidates`, and again as `text`. */
+const providerOk = () => {
+  const text = JSON.stringify(markingResult);
+  return { status: 200, body: { candidates: [{ content: { parts: [{ text }] } }], text } };
+};
 
-const markingTextFrom = (body: unknown): string =>
-  (body as { candidates: Array<{ content: { parts: Array<{ text: string }> } }> }).candidates[0]
-    .content.parts[0].text;
+/** The marking the caller was sent. The app reads `text`, so both copies must agree. */
+const markingTextFrom = (body: unknown): string => {
+  const sent = body as {
+    text: string;
+    candidates: Array<{ content: { parts: Array<{ text: string }> } }>;
+  };
+  expect(sent.candidates[0].content.parts[0].text).toBe(sent.text);
+  return sent.text;
+};
 
 const FREE_VERDICT = { allowed: true, used: 1, limit: 5, unlimited: false };
 
@@ -311,6 +318,28 @@ describe('one charge per marking submit', () => {
     expect(later.statusCode).toBe(200);
     expect(h.consumeEvaluationMock).toHaveBeenCalledTimes(2);
     expect(h.runAiProxyMock).toHaveBeenCalledTimes(1);
+  });
+
+  it('releases the claim when the quota cannot be read, so a retry is not told to wait', async () => {
+    // Left held, the claim answered every retry of this submit 409 "still being marked"
+    // for the length of its lease, when nothing was being marked.
+    h.consumeAiQuotaMock.mockResolvedValueOnce({
+      allowed: false,
+      used: 0,
+      limit: 0,
+      scope: 'user',
+      outage: true,
+    });
+    const refused = makeRes();
+    await handler(post(submit(K1)), refused);
+    expect(refused.statusCode).toBe(503);
+    expect(refused.body).toMatchObject({ code: 'quota_unavailable' });
+    expect(h.refundEvaluationMock).toHaveBeenCalledTimes(1);
+    expect(h.rows.size).toBe(0);
+
+    const retry = makeRes();
+    await handler(post(submit(K1)), retry);
+    expect(retry.statusCode).toBe(200);
   });
 
   it('keeps a completed answer for an hour only', async () => {

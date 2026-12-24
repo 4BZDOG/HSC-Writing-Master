@@ -25,72 +25,60 @@ const NOT_SAVED = /Not saved/;
 const SLOW = 60_000;
 
 /**
- * What is actually in IndexedDB for `text`, read from the page's own origin.
- * The footer's "Saved" only says the on-screen state matches the library in
- * memory, so the durability checks read the store itself.
+ * Every draft the stored library holds, by question id, read from IndexedDB at the page's own
+ * origin. The footer's "Saved" only says the on-screen state matches the library in memory, so
+ * the durability checks read the store itself. It is two records: the library, and the courses
+ * changed since it was last written in full, which count while they are at the library's revision
+ * (utils/courseChanges.ts).
  */
-const storeHolds = (page: Page, text: string): Promise<boolean> =>
+const storedDrafts = (page: Page): Promise<Record<string, string>> =>
   page.evaluate(
-    (wanted) =>
-      new Promise<boolean>((resolve) => {
-        const open = indexedDB.open('hsc-ai-evaluator-db');
-        open.onerror = () => resolve(false);
-        open.onsuccess = () => {
-          const db = open.result;
-          const read = db
-            .transaction('main_store', 'readonly')
-            .objectStore('main_store')
-            .get('courses_data');
-          read.onerror = () => resolve(false);
-          read.onsuccess = () => {
-            const courses = (read.result ?? []) as Array<{
-              topics?: Array<{
-                subTopics?: Array<{
-                  dotPoints?: Array<{ prompts?: Array<{ userDraft?: string }> }>;
-                }>;
-              }>;
+    () =>
+      new Promise<Record<string, string>>((resolve) => {
+        type Tree = {
+          topics?: Array<{
+            subTopics?: Array<{
+              dotPoints?: Array<{ prompts?: Array<{ id: string; userDraft?: string }> }>;
             }>;
-            const found = JSON.stringify(courses).includes(wanted);
-            db.close();
-            resolve(found);
-          };
+          }>;
         };
-      }),
-    text
-  );
-
-/** The id of the question whose stored draft is `text`, read from IndexedDB. */
-const draftPromptId = (page: Page, text: string): Promise<string | null> =>
-  page.evaluate(
-    (wanted) =>
-      new Promise<string | null>((resolve) => {
         const open = indexedDB.open('hsc-ai-evaluator-db');
-        open.onerror = () => resolve(null);
+        open.onerror = () => resolve({});
         open.onsuccess = () => {
           const db = open.result;
-          const read = db
-            .transaction('main_store', 'readonly')
-            .objectStore('main_store')
-            .get('courses_data');
-          read.onerror = () => resolve(null);
-          read.onsuccess = () => {
-            type P = { id: string; userDraft?: string };
-            type Tree = {
-              topics?: Array<{ subTopics?: Array<{ dotPoints?: Array<{ prompts?: P[] }> }> }>;
-            };
-            let found: string | null = null;
-            for (const course of (read.result ?? []) as Tree[])
+          const tx = db.transaction('main_store', 'readonly');
+          const store = tx.objectStore('main_store');
+          const full = store.get('courses_data');
+          const changes = store.get('courses_changed');
+          const rev = store.get('courses_rev');
+          tx.onabort = () => resolve({});
+          tx.oncomplete = () => {
+            const courses = [...((full.result ?? []) as Tree[])];
+            const small = changes.result as
+              | { rev: number; changed: Array<{ at: number; course: Tree }> }
+              | undefined;
+            if (small?.rev === rev.result)
+              for (const { at, course } of small?.changed ?? []) courses[at] = course;
+            const drafts: Record<string, string> = {};
+            for (const course of courses)
               for (const topic of course.topics ?? [])
                 for (const sub of topic.subTopics ?? [])
                   for (const dp of sub.dotPoints ?? [])
-                    for (const p of dp.prompts ?? []) if (p.userDraft === wanted) found = p.id;
+                    for (const p of dp.prompts ?? []) if (p.userDraft) drafts[p.id] = p.userDraft;
             db.close();
-            resolve(found);
+            resolve(drafts);
           };
         };
-      }),
-    text
+      })
   );
+
+/** Whether the store holds `text` as a draft. */
+const storeHolds = async (page: Page, text: string): Promise<boolean> =>
+  Object.values(await storedDrafts(page)).includes(text);
+
+/** The id of the question whose stored draft is `text`. */
+const draftPromptId = async (page: Page, text: string): Promise<string | null> =>
+  Object.entries(await storedDrafts(page)).find(([, draft]) => draft === text)?.[0] ?? null;
 
 /** Opens the question at `index` in the current dot point's question list. */
 const openQuestionAt = async (page: Page, index: number): Promise<void> => {
@@ -112,10 +100,13 @@ const switchToSecondQuestion = (page: Page): Promise<void> => openQuestionAt(pag
  */
 const settle = (page: Page): Promise<void> => page.waitForTimeout(1500);
 
-/** The first tab of a browser: signs in, goes through onboarding and opens a question. */
+/**
+ * The first tab of a browser: signs in, goes through onboarding and opens a question. The library
+ * is two courses, because a library of one is always written whole (utils/courseChanges.ts).
+ */
 const openFirstTab = async (context: BrowserContext, minimumQuestions = 1): Promise<Page> => {
   const page = await context.newPage();
-  await signIn(page);
+  await signIn(page, 'user', { courses: 'two' });
   await clearOnboarding(page);
   await openFirstQuestion(page, minimumQuestions);
   await settle(page);
@@ -185,8 +176,8 @@ test.describe('draft durability', () => {
     const second = page.getByRole('option', { disabled: false }).nth(1);
     await second.waitFor({ state: 'visible', timeout: 20_000 });
 
-    // Switched and typed into without giving the browser a turn in between. A slow machine
-    // leaves the same gap for real: this is what made the two-tab test above miss its save.
+    // Switched and typed into without giving the browser a turn in between, as can happen for
+    // real on a slow machine.
     await second.evaluate(async (option: HTMLElement) => {
       const shown = () => document.querySelector('button[aria-label^="Question: "]')?.ariaLabel;
       const first = shown();

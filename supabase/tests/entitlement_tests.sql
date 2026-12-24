@@ -242,9 +242,7 @@ begin;
 update public.schools set plan_status = 'canceled'
  where id = '00000000-0000-0000-0000-0000000000f1';
 
-set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000e4","role":"authenticated"}';
-set local role authenticated;
-
+-- Asked as the owner, as the functions that use it do: no browser may call it (§39).
 do $$
 begin
   if public.has_unlimited_evaluations('00000000-0000-0000-0000-0000000000e4') then

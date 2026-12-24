@@ -51,13 +51,17 @@ A draft goes from the keyboard to IndexedDB in three steps, and each step has it
 
 1. **In memory, at once.** Typing sets the prompt's `userDraft` in the library state. The writing card flushes it one second after typing stops, and again on the way out (`pagehide`, the tab becoming hidden, unmount).
 2. **To IndexedDB, in one transaction.** `saveCoursesMerged` (`utils/storageUtils.ts`) writes `courses_data` and `courses_rev` together. `courses_rev` is a counter that every write of the library bumps. When the stored revision is the one this tab last saw, nothing else has written, and the library is written without being read back. Otherwise the stored library is read in the same transaction and merged (`utils/draftMerge.ts`): another tab's draft replaces this tab's only where this tab has not changed that draft since its last read or write (its draft base). `draftElapsedSeconds` takes the larger total, so time is never handed back.
+
+   **What is written** is only the courses that changed (`utils/courseChanges.ts`). The library is one value of up to 38 MB, and copying it froze a slow laptop for 0.6 s on every pause in typing. So `courses_data` is the library as last written in full, and `courses_changed` holds the courses changed since, stamped with the revision it was written at. It counts only while that is still the library's revision. The full record is written instead when a course is added, removed or moved, when more than four courses or half the library have changed, and when another tab has written. Leaving the tab folds the two together (`foldCourseChanges`), so an older version of the app, which reads only `courses_data`, finds the latest text.
+
 3. **Brought up to date when the tab is seen again.** On window focus, or when the tab becomes visible, `pullForeignDrafts` (`hooks/useSyllabusData.ts`) takes the drafts another tab has written, unless a save is in flight.
 
 **The closing-tab stash.** An IndexedDB write started on the way out is aborted when the page goes, so the words are also written synchronously to localStorage under `hsc.pendingDraft` as `{ promptId, text, elapsed, prev, at }`. `prev` is the draft this tab last knew was stored. On the next load the stash is applied only if the stored draft still equals `prev` and the text differs (`decidePendingDraft`, `utils/pendingDraft.ts`); otherwise it is discarded. It is cleared once a save holds its text. Text over 200,000 characters is not stashed.
 
 | Key                      | Where                                         | Holds                                                                      |
 | ------------------------ | --------------------------------------------- | -------------------------------------------------------------------------- |
-| `courses_data`           | IndexedDB `hsc-ai-evaluator-db`, `main_store` | The library                                                                |
+| `courses_data`           | IndexedDB `hsc-ai-evaluator-db`, `main_store` | The library, as last written in full                                       |
+| `courses_changed`        | same                                          | The courses changed since `courses_data` was written, `{ rev, changed }`   |
 | `courses_rev`            | same                                          | The library's revision, bumped by every write                              |
 | `hsc.pendingDraft`       | localStorage                                  | The closing-tab stash                                                      |
 | `hsc.focus.promptHeight` | localStorage                                  | The question card's height in Focus Mode, clamped on read                  |
@@ -68,6 +72,8 @@ Rules for changing it:
 
 - A personal per-prompt field (the student's words or time, not an edit to the course) must be listed in `PERSONAL_PROMPT_FIELDS` (`utils/shippedCourseStamp.ts`). Otherwise a shipped-course refresh overwrites it. If two tabs must share it, it also belongs in `DraftFields` and the merge in `utils/draftMerge.ts`.
 - These changes needed no `DATA_VERSION` bump, because the shape of the library did not change. A library saved before `courses_rev` existed reads its revision as unknown, so its first save takes the merge path.
+- Read the library through `utils/storageUtils.ts`, never from `courses_data` alone: the latest draft may be in `courses_changed`.
+- Change the library only through its immer state. A course edited in place keeps its reference, and the save cannot see that it changed.
 
 Known limits:
 

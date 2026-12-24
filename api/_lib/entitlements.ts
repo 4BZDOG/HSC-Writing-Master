@@ -65,8 +65,13 @@ export const isEvaluationRequest = (body: unknown): boolean => {
   return false;
 };
 
-/** Placeholder left in place of feedback the caller hasn't paid for. */
-export const LOCKED_FEEDBACK_PLACEHOLDER = 'Upgrade to see this feedback.';
+/**
+ * Placeholder left in place of feedback the caller hasn't paid for. It is saved with the
+ * result, so it has to read true after an upgrade as well: see utils/withheldFeedback.ts,
+ * which it must match (pinned by tests/unit/entitlementConstants.test.ts).
+ */
+export const LOCKED_FEEDBACK_PLACEHOLDER =
+  'This detail was not included when this answer was marked.';
 
 interface EvaluationPayload {
   overallMark?: unknown;
@@ -76,6 +81,9 @@ interface EvaluationPayload {
   revisedAnswer?: unknown;
   [key: string]: unknown;
 }
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  !!value && typeof value === 'object' && !Array.isArray(value);
 
 /** Which paid parts of a marking result to withhold. */
 export interface RedactionScope {
@@ -115,19 +123,23 @@ export const redactPaidFeedback = (
   const { feedbackDetail = true, rewrite = true } = scope;
   const redacted: EvaluationPayload = { ...payload };
 
-  if (feedbackDetail && Array.isArray(payload.criteria)) {
-    redacted.criteria = payload.criteria.map((criterion) => ({
-      ...criterion,
-      feedback: LOCKED_FEEDBACK_PLACEHOLDER,
-      // The passages a criterion rests on, what it lacks and how to earn its next
-      // mark are the same paid detail as its feedback, so they go with it. Only
-      // fields that arrived are blanked, so the shape stays what was sent.
-      ...('evidence' in criterion ? { evidence: [] } : {}),
-      ...('missing' in criterion ? { missing: '' } : {}),
-      ...('nextStep' in criterion ? { nextStep: '' } : {}),
-    }));
+  if (feedbackDetail && 'criteria' in payload) {
+    // A provider that ignores the response schema can send another shape here. It is
+    // dropped rather than passed on, because there is no safe way to trim it.
+    redacted.criteria = Array.isArray(payload.criteria)
+      ? payload.criteria.filter(isRecord).map((criterion) => ({
+          ...criterion,
+          feedback: LOCKED_FEEDBACK_PLACEHOLDER,
+          // The passages a criterion rests on, what it lacks and how to earn its next
+          // mark are the same paid detail as its feedback, so they go with it. Only
+          // fields that arrived are blanked, so the shape stays what was sent.
+          ...('evidence' in criterion ? { evidence: [] } : {}),
+          ...('missing' in criterion ? { missing: '' } : {}),
+          ...('nextStep' in criterion ? { nextStep: '' } : {}),
+        }))
+      : [];
   }
-  if (feedbackDetail && Array.isArray(payload.improvements)) {
+  if (feedbackDetail && payload.improvements) {
     redacted.improvements = [LOCKED_FEEDBACK_PLACEHOLDER];
   }
   if (!rewrite) return redacted;
@@ -152,29 +164,17 @@ export const redactPaidFeedback = (
   return redacted;
 };
 
-/** Looks like the JSON body of a marking result (as opposed to any other AI output). */
+/**
+ * Looks like the JSON body of a marking result (as opposed to any other AI output). The
+ * mark alone decides it: the client accepts a result with no criteria list, so this must.
+ */
 const isEvaluationPayload = (value: unknown): value is EvaluationPayload =>
-  !!value &&
-  typeof value === 'object' &&
-  !Array.isArray(value) &&
-  'overallMark' in (value as Record<string, unknown>) &&
-  'criteria' in (value as Record<string, unknown>);
+  isRecord(value) && 'overallMark' in value;
 
 /**
- * Locate the first balanced JSON object in a string, so a payload wrapped in
- * code fences or stray prose is still found.
- *
- * This has to be at least as tolerant as the CLIENT's parser
- * (`safeJsonParse` in services/aiCore.ts, which extracts balanced JSON from
- * surrounding text). If the server were stricter, a model that fenced its
- * output would slip past the redaction and the client would happily parse and
- * display the unredacted result — the paywall would leak precisely when the
- * model chose to add ```json.
+ * The end of the balanced JSON object that opens at `start`, or -1 when it never closes.
  */
-const findJsonSpan = (text: string): { start: number; end: number; value: unknown } | null => {
-  const start = text.indexOf('{');
-  if (start === -1) return null;
-
+const balancedEnd = (text: string, start: number): number => {
   let depth = 0;
   let inString = false;
   let escape = false;
@@ -197,35 +197,77 @@ const findJsonSpan = (text: string): { start: number; end: number; value: unknow
     if (char === '{') depth++;
     else if (char === '}') {
       depth--;
-      if (depth === 0) {
-        const candidate = text.slice(start, i + 1);
-        try {
-          return { start, end: i + 1, value: JSON.parse(candidate) };
-        } catch {
-          return null;
-        }
+      if (depth === 0) return i + 1;
+    }
+  }
+  return -1;
+};
+
+/** How many opening braces are tried, so a pathological answer cannot hold the request. */
+const MAX_JSON_STARTS = 50;
+
+/**
+ * The marking result inside an answer, ignoring code fences and stray prose around it,
+ * or null when there is none that can be read.
+ *
+ * The CLIENT's parser (`safeJsonParse` in services/aiCore.ts) also looks past prose, so
+ * an earlier `{` that is not the marking must not end the search here either.
+ */
+const findEvaluationPayload = (text: string): EvaluationPayload | null => {
+  let start = text.indexOf('{');
+  for (let tries = 0; start !== -1 && tries < MAX_JSON_STARTS; tries++) {
+    const end = balancedEnd(text, start);
+    if (end !== -1) {
+      try {
+        const value: unknown = JSON.parse(text.slice(start, end));
+        if (isEvaluationPayload(value)) return value;
+      } catch {
+        /* not JSON from here: try the next brace */
       }
     }
+    start = text.indexOf('{', start + 1);
   }
   return null;
 };
 
-/** Redact the marking payload inside one text part, preserving any wrapper. */
-const redactTextPart = (text: string, scope: RedactionScope): string | null => {
-  const span = findJsonSpan(text);
-  if (!span || !isEvaluationPayload(span.value)) return null;
-  const redacted = JSON.stringify(redactPaidFeedback(span.value, scope));
-  return `${text.slice(0, span.start)}${redacted}${text.slice(span.end)}`;
+/**
+ * What a caller who has not paid for all of a marking may be sent of one answer: the
+ * trimmed marking and nothing else, or '' when no marking can be read out of it.
+ *
+ * Nothing around the marking is kept. The client only reads the JSON, and prose beside
+ * it is a place for the withheld feedback to survive. An answer with no readable marking
+ * is withheld whole for the same reason; the client already treats an empty answer as
+ * "could not be read, try again", which is what it would have said of the garbled one.
+ */
+const redactAnswerText = (text: string, scope: RedactionScope): string => {
+  const payload = findEvaluationPayload(text);
+  return payload ? JSON.stringify(redactPaidFeedback(payload, scope)) : '';
 };
 
+interface AnswerPart {
+  text?: unknown;
+  thought?: unknown;
+}
+
+/** The answer a candidate's parts spell out, leaving out the model's thinking. */
+const candidateText = (parts: AnswerPart[]): string =>
+  parts
+    .filter((part) => part && typeof part.text === 'string' && part.thought !== true)
+    .map((part) => part.text as string)
+    .join('');
+
 /**
- * Walk a provider response, find the JSON text part holding the marking
- * result, and redact it in place.
+ * Redact a marking response for a caller who has not paid for all of it.
  *
- * Every provider adapter normalises to the Gemini shape
- * (`candidates[].content.parts[].text`), so one traversal covers them all.
- * Anything unrecognised is returned untouched: a redaction bug must not be
- * able to break marking for paying users.
+ * Every provider adapter answers in the Gemini shape and carries the SAME answer twice:
+ * in `candidates[].content.parts[].text`, and again in a top-level `text`, which is the
+ * copy the app reads (services/geminiService.ts). Both are redacted. For a while only
+ * the first was, so the full feedback still reached every free account.
+ *
+ * Each candidate is rebuilt from its redacted answer rather than patched, so nothing
+ * else it might carry (thinking parts, token logs, an answer split across parts) can
+ * hold a second copy. Call this only when something has to be withheld: a caller who is
+ * entitled to the whole marking is sent the provider's response as it came.
  */
 export const redactEvaluationResponse = (
   responseBody: unknown,
@@ -236,29 +278,29 @@ export const redactEvaluationResponse = (
   }
 
   const body = responseBody as {
-    candidates?: Array<{ content?: { parts?: Array<{ text?: unknown }> } }>;
+    text?: unknown;
+    candidates?: Array<{ finishReason?: unknown; content?: { role?: unknown; parts?: unknown } }>;
   };
-  const candidates = body.candidates;
-  if (!Array.isArray(candidates)) return responseBody;
+  const redacted: Record<string, unknown> = { ...body };
 
-  let anyChanged = false;
-  const nextCandidates = candidates.map((candidate) => {
-    const parts = candidate?.content?.parts;
-    if (!Array.isArray(parts)) return candidate;
+  if (typeof body.text === 'string') redacted.text = redactAnswerText(body.text, scope);
+  else delete redacted.text;
 
-    let candidateChanged = false;
-    const nextParts = parts.map((part) => {
-      if (!part || typeof part.text !== 'string') return part;
-      const redacted = redactTextPart(part.text, scope);
-      if (redacted === null) return part; // not a marking payload — leave alone
-      candidateChanged = true;
-      return { ...part, text: redacted };
+  if (Array.isArray(body.candidates)) {
+    redacted.candidates = body.candidates.map((candidate) => {
+      const parts = candidate?.content?.parts;
+      const text = Array.isArray(parts) ? candidateText(parts as AnswerPart[]) : '';
+      return {
+        ...(candidate?.finishReason !== undefined ? { finishReason: candidate.finishReason } : {}),
+        content: {
+          ...(candidate?.content?.role !== undefined ? { role: candidate.content.role } : {}),
+          parts: [{ text: redactAnswerText(text, scope) }],
+        },
+      };
     });
+  } else {
+    delete redacted.candidates;
+  }
 
-    if (!candidateChanged) return candidate;
-    anyChanged = true;
-    return { ...candidate, content: { ...candidate.content, parts: nextParts } };
-  });
-
-  return anyChanged ? { ...body, candidates: nextCandidates } : responseBody;
+  return redacted;
 };

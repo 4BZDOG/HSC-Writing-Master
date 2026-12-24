@@ -9,7 +9,11 @@ import {
   SCHOOL_SEAT_LIMITS,
 } from '../../services/entitlements';
 import { PDF_EXPORT_MONTHLY_LIMITS } from '../../services/planLimits';
-import { SCHOOL_SEAT_LIMITS as SERVER_SEAT_LIMITS } from '../../api/_lib/entitlements';
+import {
+  LOCKED_FEEDBACK_PLACEHOLDER,
+  SCHOOL_SEAT_LIMITS as SERVER_SEAT_LIMITS,
+} from '../../api/_lib/entitlements';
+import { WITHHELD_FEEDBACK } from '../../utils/withheldFeedback';
 
 /**
  * The paywall's numbers live in three places by necessity: the client (which
@@ -131,6 +135,12 @@ describe('entitlement constants stay in sync', () => {
     // or the picker opens on a value the checkout endpoint would clamp.
     expect(SCHOOL_SEAT_LIMITS.default).toBeGreaterThanOrEqual(SCHOOL_SEAT_LIMITS.min);
     expect(SCHOOL_SEAT_LIMITS.default).toBeLessThanOrEqual(SCHOOL_SEAT_LIMITS.max);
+  });
+
+  it('the client recognises the text the server leaves in place of withheld feedback', () => {
+    expect(WITHHELD_FEEDBACK).toBe(LOCKED_FEEDBACK_PLACEHOLDER);
+    // Saved with the result, so a student who has since upgraded reads it with no lock.
+    expect(WITHHELD_FEEDBACK).not.toMatch(/upgrade/i);
   });
 
   it('grants the paid AI allowance on a school licence, not just a personal plan', () => {
