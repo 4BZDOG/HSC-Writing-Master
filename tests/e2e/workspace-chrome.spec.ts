@@ -664,19 +664,24 @@ test.describe('workspace card chrome', () => {
     await page.waitForTimeout(900);
     await page.evaluate(() => window.scrollTo(0, 0));
 
-    const bottoms = await page.evaluate(() =>
-      ['Writing Prompt', 'Written Response'].map((text) => {
-        const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
-          h.textContent?.includes(text)
-        );
-        const box = h3?.closest('[class*="rounded-surface"]') as HTMLElement | null;
-        return box ? Math.round(box.getBoundingClientRect().bottom) : null;
+    const bottoms = () =>
+      page.evaluate(() =>
+        ['Writing Prompt', 'Written Response'].map((text) => {
+          const h3 = Array.from(document.querySelectorAll('h2, h3')).find((h) =>
+            h.textContent?.includes(text)
+          );
+          const box = h3?.closest('[class*="rounded-surface"]') as HTMLElement | null;
+          return box ? Math.round(box.getBoundingClientRect().bottom) : null;
+        })
+      );
+    for (const bottom of await bottoms()) expect(bottom).not.toBeNull();
+    // Polled: on a slow runner the cards can still be a few pixels short of where they settle.
+    await expect
+      .poll(async () => Math.max(...(await bottoms()).map((bottom) => bottom ?? Infinity)), {
+        message: 'the cards end inside the window',
+        timeout: 15_000,
       })
-    );
-    for (const bottom of bottoms) {
-      expect(bottom).not.toBeNull();
-      expect(bottom!, 'the card ends inside the window').toBeLessThanOrEqual(760);
-    }
+      .toBeLessThanOrEqual(760);
   });
 
   /**
