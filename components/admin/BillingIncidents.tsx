@@ -7,6 +7,7 @@ import {
   type BillingIncidentRow,
   type IncidentSummary,
 } from '../../services/billingOverviewService';
+import { localDayNumber } from '../../utils/progression';
 import BandSpinner from '../BandSpinner';
 
 /**
@@ -37,12 +38,11 @@ const LABEL: Record<BillingIncidentKind, string> = {
   refund: 'Full refund',
 };
 
-const DAY_MS = 86_400_000;
-const rtf = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' });
+const rtf = new Intl.RelativeTimeFormat('en-AU', { numeric: 'auto' });
 
-/** "Detected 3 days ago", or "Detected today". Whole days, so the wording never claims precision it lacks. */
+/** "Detected 3 days ago", or "Detected today". Counted in calendar days, so last night is "yesterday". */
 const detectedLabel = (iso: string, nowMs: number): string => {
-  const days = Math.max(0, Math.floor((nowMs - Date.parse(iso)) / DAY_MS));
+  const days = Math.max(0, localDayNumber(nowMs) - localDayNumber(Date.parse(iso)));
   return `Detected ${rtf.format(-days, 'day')}`;
 };
 
@@ -56,7 +56,7 @@ const TONE = {
 } as const;
 
 const INPUT =
-  'w-full min-h-[44px] sm:min-h-0 sm:py-1.5 px-3 rounded-lg border text-sm border-white/10 light:border-slate-300 bg-[rgb(var(--color-bg-surface-light))] light:bg-white text-[rgb(var(--color-text-primary))] light:text-slate-900 disabled:opacity-60';
+  'w-full min-h-[44px] sm:min-h-0 sm:py-1.5 px-3 rounded-lg border border-edge text-base sm:text-sm bg-[rgb(var(--color-bg-surface-inset))] light:bg-white text-[rgb(var(--color-text-primary))] light:text-slate-900 disabled:opacity-60';
 
 const BUTTON =
   'min-h-[44px] sm:min-h-0 px-4 py-2 sm:py-1.5 rounded-lg border text-sm font-bold transition-all disabled:opacity-60 disabled:cursor-not-allowed inline-flex items-center justify-center gap-2 border-emerald-500/30 bg-emerald-500/10 text-emerald-500 light:text-emerald-800 hover:bg-emerald-500/20';
@@ -181,7 +181,7 @@ const BillingIncidents: React.FC<BillingIncidentsProps> = ({ summary, error, onR
       >
         Open billing incidents ({rows.length})
       </h4>
-      <ul className="space-y-2">
+      <ul className={`grid gap-2 ${rows.length > 1 ? 'lg:grid-cols-2' : ''}`}>
         {rows.map((row) => (
           <IncidentCard key={row.id} row={row} nowMs={nowMs} onResolved={remove} />
         ))}

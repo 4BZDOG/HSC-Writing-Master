@@ -62,12 +62,38 @@ describe('SignupLimitsSection', () => {
 
   it('keeps Save off until something changes', async () => {
     await renderOpen();
-    const save = screen.getByRole('button', { name: 'Save Sign-up Limits' }) as HTMLButtonElement;
-    expect(save.disabled).toBe(true);
+    const save = screen.getByRole('button', { name: 'Save sign-up limits' }) as HTMLButtonElement;
+    // aria-disabled, so a save does not drop keyboard focus out of the window.
+    expect(save.getAttribute('aria-disabled')).toBe('true');
+    fireEvent.click(save);
+    expect(signupSettingsService.saveSignupSettings).not.toHaveBeenCalled();
     fireEvent.change(screen.getByLabelText('Max new accounts per day'), {
       target: { value: '150' },
     });
-    expect(save.disabled).toBe(false);
+    expect(save.getAttribute('aria-disabled')).toBeNull();
+  });
+
+  it('re-reads when the dashboard is refreshed, but never over an unsaved edit', async () => {
+    const { rerender } = render(
+      <SignupLimitsSection isOpen={true} refreshKey={0} showToast={showToast} />
+    );
+    const cap = async () =>
+      (await screen.findByLabelText('Max new accounts per day')) as HTMLInputElement;
+    expect((await cap()).value).toBe('200');
+
+    vi.mocked(signupSettingsService.fetchSignupSettings).mockResolvedValue({
+      ...current,
+      dailySignupCap: 80,
+    });
+    rerender(<SignupLimitsSection isOpen={true} refreshKey={1} showToast={showToast} />);
+    // The form stays on the page while it is re-read.
+    expect(screen.getByLabelText('Max new accounts per day')).toBeTruthy();
+    await waitFor(async () => expect((await cap()).value).toBe('80'));
+
+    fireEvent.change(await cap(), { target: { value: '10' } });
+    rerender(<SignupLimitsSection isOpen={true} refreshKey={2} showToast={showToast} />);
+    await waitFor(() => expect(signupSettingsService.fetchSignupSettings).toHaveBeenCalledTimes(3));
+    expect((await cap()).value).toBe('10');
   });
 
   it('saves normalised domains and a blank cap as no cap, then reports success', async () => {
@@ -76,7 +102,7 @@ describe('SignupLimitsSection', () => {
       target: { value: '@Det.NSW.edu.au, education.nsw.gov.au' },
     });
     fireEvent.change(screen.getByLabelText('Max new accounts per day'), { target: { value: '' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Save Sign-up Limits' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save sign-up limits' }));
 
     await waitFor(() =>
       expect(signupSettingsService.saveSignupSettings).toHaveBeenCalledWith({
@@ -96,7 +122,7 @@ describe('SignupLimitsSection', () => {
   it('turns sign-ups off when the toggle is cleared', async () => {
     await renderOpen();
     fireEvent.click(screen.getByRole('checkbox'));
-    fireEvent.click(screen.getByRole('button', { name: 'Save Sign-up Limits' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save sign-up limits' }));
     await waitFor(() =>
       expect(signupSettingsService.saveSignupSettings).toHaveBeenCalledWith(
         expect.objectContaining({ signupsEnabled: false })
@@ -109,7 +135,7 @@ describe('SignupLimitsSection', () => {
     fireEvent.change(screen.getByLabelText('Max new accounts per day'), {
       target: { value: '-5' },
     });
-    fireEvent.click(screen.getByRole('button', { name: 'Save Sign-up Limits' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save sign-up limits' }));
     expect(await screen.findByRole('alert')).toBeTruthy();
     expect(signupSettingsService.saveSignupSettings).not.toHaveBeenCalled();
     expect(showToast).toHaveBeenCalledWith(expect.stringMatching(/whole number/), 'error');
@@ -123,7 +149,7 @@ describe('SignupLimitsSection', () => {
     fireEvent.change(screen.getByLabelText('Max new accounts per day'), {
       target: { value: '10' },
     });
-    fireEvent.click(screen.getByRole('button', { name: 'Save Sign-up Limits' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save sign-up limits' }));
     expect(await screen.findByRole('alert')).toHaveProperty(
       'textContent',
       'Could not save the sign-up limits: Only admins can change sign-up settings'

@@ -7,12 +7,7 @@
  * reused. The dashboard component owns the actual download side-effect.
  */
 import type { UsageReportRow } from '../services/quotaService';
-
-/** RFC-4180-ish field escaping: quote when the value could break a cell. */
-const csvField = (value: string | number): string => {
-  const s = String(value);
-  return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-};
+import { csvCell } from './csv';
 
 const CSV_HEADER = ['Day', 'Username', 'Role', 'Calls', 'Limit', 'Override'] as const;
 
@@ -28,7 +23,7 @@ export const usageReportToCsv = (rows: UsageReportRow[]): string => {
   const lines = [
     CSV_HEADER.join(','),
     ...sorted.map((r) =>
-      [r.day, r.username, r.role, r.calls, r.limit, r.override ?? ''].map(csvField).join(',')
+      [r.day, r.username, r.role, r.calls, r.limit, r.override ?? ''].map(csvCell).join(',')
     ),
   ];
   return lines.join('\r\n');
@@ -65,7 +60,10 @@ export const formatUsd = (amount: number): string => {
   if (!Number.isFinite(amount) || amount <= 0) return '$0.00';
   if (amount < 0.01) return `$${amount.toFixed(4)}`;
   if (amount < 1) return `$${amount.toFixed(3)}`;
-  return `$${amount.toFixed(2)}`;
+  return `$${amount.toLocaleString('en-AU', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  })}`;
 };
 
 /** "$0.01–$0.09" for a range, or a single "$0.05" when the bounds coincide. */

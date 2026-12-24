@@ -24,6 +24,7 @@ import { fetchAllRows } from './supabaseConfig';
 import { getSupabase } from './supabaseClient';
 import { fetchSchools, LIVE_LICENCE_STATUSES, type SchoolRow } from './quotaService';
 import { STRIPE_PRICE_IDS } from './entitlements';
+import { localDayNumber } from '../utils/progression';
 
 const DAY_MS = 86_400_000;
 
@@ -114,6 +115,7 @@ export interface UpcomingRenewal {
   /** When the current period ends (ISO). */
   endsAt: string;
   /** Whole days until it ends; 0 is today. */
+  /** In calendar days on the reader's clock, so 1 is tomorrow even when it is hours away. */
   daysUntil: number;
   /** True when the subscription is set to cancel: the licence lapses rather than renews. */
   willEnd: boolean;
@@ -303,7 +305,7 @@ export const summariseSubscriptions = (
             plan: row.plan,
             seats: row.seats,
             endsAt: new Date(endMs).toISOString(),
-            daysUntil: wholeDays(nowMs, endMs),
+            daysUntil: localDayNumber(endMs) - localDayNumber(nowMs),
             willEnd: row.cancel_at_period_end,
           });
           const kind = row.cancel_at_period_end ? 'ends' : 'renews';

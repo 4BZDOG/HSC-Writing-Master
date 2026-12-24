@@ -1,5 +1,13 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-24 (Admin dashboards: a second pass with data)
+
+- **Fixed (AI usage).** Existing limits show as values in their boxes, not as grey placeholder text. A save or a refresh re-reads behind the page, so the scroll position, the focus and any unsaved edits stay. A failed read says so and offers "Try again", where some sections used to vanish. "canceled" reads "cancelled", and a renewal date in the past reads "was due".
+- **Changed (AI usage).** The per-user table lists the ten busiest people, with a filter and "Show all". Enter saves a limit. On a phone the tables become cards, so nothing scrolls sideways.
+- **Fixed (Billing overview).** Days to a renewal count calendar days. A renewal tomorrow morning used to read "today". The 30 and 90 day switch in Seat economics sits in a track, so the chosen period shows in the light theme, where it looked reversed.
+- **Changed (Course unlocks).** More than ten unlocks bring a filter box, and a username sits beside each display name. A failed refresh keeps the rows and says they are old.
+- **Changed (exports).** CSV cells that start like a formula are quoted as text (`utils/csv.ts`), in the usage export as well as the class report.
+
 ## [Unreleased] - 2026-12-24 (Handwritten answers: check the reading against the page)
 
 - **Changed.** The review step shows the first photographed page large beside the transcription, with a thumbnail for each page to switch between, so a student can check the words against their page without losing their place. PDFs have no picture and get none (`components/HandwritingUploadModal.tsx`).

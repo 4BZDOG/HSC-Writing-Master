@@ -50,7 +50,7 @@ const waitedLabel = (days: number): string => {
 };
 
 const receivedLabel = (iso: string): string =>
-  new Date(iso).toLocaleString(undefined, {
+  new Date(iso).toLocaleString('en-AU', {
     weekday: 'short',
     day: 'numeric',
     month: 'short',
@@ -167,7 +167,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
         </span>
       </div>
 
-      <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 mt-3 text-xs">
+      <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-x-6 gap-y-2 mt-3 text-xs">
         <div className="min-w-0">
           <dt className="font-semibold text-[rgb(var(--color-text-muted))] light:text-slate-600">
             Billing address
@@ -360,7 +360,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
                 value={daysUntilDue}
                 disabled={busy || hasSubscription}
                 onChange={(e) => setDaysUntilDue(Number(e.target.value))}
-                className="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 py-2 rounded-lg border border-white/10 light:border-slate-300 bg-[rgb(var(--color-bg-surface-inset))] text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 disabled:opacity-60"
+                className="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 py-2 rounded-lg border border-edge bg-[rgb(var(--color-bg-surface-inset))] text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 disabled:opacity-60"
               >
                 {DUE_DAY_CHOICES.map((days) => (
                   <option key={days} value={days}>
@@ -437,7 +437,7 @@ const InvoiceRequestCard: React.FC<CardProps> = ({ request, outcome, deciding, o
               disabled={busy}
               aria-describedby={ids.noteHint}
               onChange={(e) => setNote(e.target.value)}
-              className="w-full px-3 py-2 rounded-lg border border-white/10 light:border-slate-300 bg-[rgb(var(--color-bg-surface-inset))] text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 disabled:opacity-60"
+              className="w-full px-3 py-2 rounded-lg border border-edge bg-[rgb(var(--color-bg-surface-inset))] text-base sm:text-sm text-[rgb(var(--color-text-primary))] light:text-slate-900 disabled:opacity-60"
             />
             <p
               id={ids.noteHint}

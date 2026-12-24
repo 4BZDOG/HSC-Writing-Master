@@ -292,7 +292,7 @@ describe('summariseSubscriptions: coming up', () => {
   it('lists soonest first, with whole days until each', () => {
     const summary = summariseSubscriptions(
       [
-        sub({ id: 'sub_later', current_period_end: at(12.6) }),
+        sub({ id: 'sub_later', current_period_end: at(12.1) }),
         sub({ id: 'sub_sooner', current_period_end: at(2.2), plan: 'school', seats: 30 }),
       ],
       NOW
@@ -302,6 +302,19 @@ describe('summariseSubscriptions: coming up', () => {
       { plan: 'school', seats: 30, daysUntil: 2, willEnd: false },
       { plan: 'plus', daysUntil: 12, willEnd: false },
     ]);
+  });
+
+  it('counts calendar days, so a renewal tomorrow morning is not called today', () => {
+    // Local times on purpose: the row beside this figure shows the local date.
+    const afternoon = new Date(2026, 9, 14, 15, 0);
+    const summary = summariseSubscriptions(
+      [
+        sub({ id: 'sub_tonight', current_period_end: new Date(2026, 9, 14, 23, 0).toISOString() }),
+        sub({ id: 'sub_morning', current_period_end: new Date(2026, 9, 15, 9, 0).toISOString() }),
+      ],
+      afternoon
+    );
+    expect(summary.upcoming.list.map((u) => u.daysUntil)).toEqual([0, 1]);
   });
 
   it('leaves out past periods (those are attention, not coming up) and non-live rows', () => {

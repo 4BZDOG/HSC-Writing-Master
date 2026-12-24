@@ -48,6 +48,11 @@ describe('usageReportToCsv', () => {
     ]);
   });
 
+  it('stops a username from being read as a spreadsheet formula', () => {
+    const csv = usageReportToCsv([row({ username: '=HYPERLINK("x")' })]);
+    expect(csv.split('\r\n')[1]).toBe('2026-07-04,"\'=HYPERLINK(""x"")",student,3,60,');
+  });
+
   it('escapes fields that contain commas or quotes', () => {
     const csv = usageReportToCsv([row({ username: 'a,b "x"' })]);
     expect(csv.split('\r\n')[1]).toBe('2026-07-04,"a,b ""x""",student,3,60,');
@@ -86,6 +91,10 @@ describe('formatUsd', () => {
     expect(formatUsd(0.0008)).toBe('$0.0008');
     expect(formatUsd(0.05)).toBe('$0.050');
     expect(formatUsd(12.3)).toBe('$12.30');
+  });
+
+  it('separates thousands', () => {
+    expect(formatUsd(1234.5)).toBe('$1,234.50');
   });
 });
 
