@@ -5,6 +5,7 @@ import {
   averageMarkPercent,
   levelForXp,
   levelProgress,
+  streakAfterActivity,
   xpForEvaluation,
 } from '../../utils/progression';
 import type { UserStats } from '../../types';
@@ -102,9 +103,15 @@ describe('folding one marked answer into a profile', () => {
     expect(stats.level).toBe(2);
   });
 
-  it('leaves the streak alone — that is the auth service’s to keep', () => {
-    const after = applyEvaluation({ ...blank, streakDays: 4 }, { band: 5, wordCount: 10 });
-    expect(after.streakDays).toBe(4);
+  it('extends the streak when the answer lands on the day after the last one', () => {
+    const yesterday = new Date(2026, 11, 22, 16, 0).getTime();
+    const today = new Date(2026, 11, 23, 9, 30).getTime();
+    const after = applyEvaluation(
+      { ...blank, streakDays: 4, lastActive: yesterday },
+      { band: 5, wordCount: 10, at: today }
+    );
+    expect(after.streakDays).toBe(5);
+    expect(after.lastActive).toBe(today);
   });
 
   it('survives a result with nothing usable in it', () => {
@@ -147,5 +154,61 @@ describe('the share of the marks on offer', () => {
   it('leaves the share alone when the marks are not known', () => {
     const after = applyEvaluation(blank, { band: 3, wordCount: 100 });
     expect(averageMarkPercent(after)).toBeNull();
+  });
+});
+
+/**
+ * The day streak counts calendar days in the student's own time zone. It used to
+ * move only in mock-mode sign-in, so a real account's "Day streak" stayed at zero
+ * and the Persistent and Marathon achievements could never be earned.
+ */
+describe('the day streak', () => {
+  const at = (y: number, m: number, d: number, h = 12, min = 0) =>
+    new Date(y, m - 1, d, h, min).getTime();
+
+  it('starts at one for a student who has never been active', () => {
+    expect(streakAfterActivity({ streakDays: 0, lastActive: 0 }, at(2026, 12, 23))).toMatchObject({
+      streakDays: 1,
+    });
+  });
+
+  it('holds steady for a second answer on the same day', () => {
+    const after = streakAfterActivity(
+      { streakDays: 3, lastActive: at(2026, 12, 23, 9) },
+      at(2026, 12, 23, 18)
+    );
+    expect(after.streakDays).toBe(3);
+  });
+
+  it('extends across midnight, even when the answers are only hours apart', () => {
+    const after = streakAfterActivity(
+      { streakDays: 3, lastActive: at(2026, 12, 22, 23) },
+      at(2026, 12, 23, 0, 30)
+    );
+    expect(after.streakDays).toBe(4);
+  });
+
+  it('starts again after a missed day', () => {
+    const after = streakAfterActivity(
+      { streakDays: 6, lastActive: at(2026, 12, 20) },
+      at(2026, 12, 23)
+    );
+    expect(after.streakDays).toBe(1);
+  });
+
+  it('does not punish a clock that has moved backwards', () => {
+    const after = streakAfterActivity(
+      { streakDays: 5, lastActive: at(2026, 12, 24) },
+      at(2026, 12, 23)
+    );
+    expect(after.streakDays).toBe(5);
+  });
+
+  it('lets a real account earn the streak achievements through marking alone', () => {
+    let stats: UserStats = { ...blank };
+    for (let day = 1; day <= 7; day++) {
+      stats = applyEvaluation(stats, { band: 3, wordCount: 50, at: at(2026, 12, day) });
+    }
+    expect(stats.streakDays).toBe(7);
   });
 });

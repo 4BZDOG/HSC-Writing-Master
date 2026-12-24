@@ -2998,3 +2998,205 @@ a:focus-visible,
     animation: none;
   }
 }
+
+/*
+ * Achievements and milestones (components/AchievementsPanel.tsx,
+ * components/MilestoneCelebration.tsx) and the student dashboard's drawn parts.
+ *
+ * Every animation here ends on the page's own resting style, and `backwards`
+ * fill is used where it does, so the finished card keeps its hover and focus
+ * styles. Under reduced motion the global rule shortens each run to 0.01ms, and
+ * the block at the foot names each class to drop its delay, so a reader who asked
+ * for no motion sees the finished state at once.
+ */
+
+/* The achievement tiles rise in one after another, a tile every 60ms. */
+.achievement-card {
+  animation: achievement-rise 480ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+@keyframes achievement-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/*
+ * A bar growing from its left end: the achievement bars, the summary rail and the
+ * dashboard's share bars. `--i` staggers a run of them; without it they start together.
+ */
+.grow-x {
+  transform-origin: left center;
+  animation: grow-x 700ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* A sheen crosses an unlocked medal on hover. Hover-capable pointers only. */
+.achievement-medal {
+  /* Not `position: relative`: the medal is positioned by its tile's utility classes,
+     and this rule would override them. It is already positioned for its sheen. */
+  overflow: hidden;
+}
+
+.achievement-medal::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    rgb(255 255 255 / 0) 35%,
+    rgb(255 255 255 / 0.55) 50%,
+    rgb(255 255 255 / 0) 65%
+  );
+  transform: translateX(-120%);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .achievement-card:hover .achievement-medal::after {
+    transform: translateX(120%);
+    transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/*
+ * The milestone card. It drops in, its medal pops with a small overshoot, a ring
+ * bursts from the medal, and twelve dots fly out of it and fade. The burst is
+ * decoration only: it is hidden under reduced motion, and the card and its text
+ * do not depend on it.
+ */
+.milestone-card {
+  animation: milestone-card-in 520ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes milestone-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.milestone-medal {
+  animation: milestone-medal-pop 640ms cubic-bezier(0.34, 1.56, 0.64, 1) 140ms backwards;
+}
+
+@keyframes milestone-medal-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-14deg);
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.milestone-ring {
+  animation: milestone-ring-out 900ms cubic-bezier(0.16, 1, 0.3, 1) 140ms backwards;
+}
+
+@keyframes milestone-ring-out {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+.milestone-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 9999px;
+  background: var(--dot, rgb(var(--band-rgb)));
+  animation: milestone-dot-out 900ms cubic-bezier(0.16, 1, 0.3, 1) 140ms backwards;
+}
+
+@keyframes milestone-dot-out {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(0) scale(0.6);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(-46px) scale(0.9);
+  }
+}
+
+/* Student dashboard: the standing line draws itself in, and the share bars grow. */
+.dashboard-trend-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: dashboard-trend-draw 1100ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes dashboard-trend-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.dashboard-trend-dot {
+  animation: dashboard-trend-dot-in 360ms ease-out backwards;
+  animation-delay: calc(var(--i, 0) * 120ms + 700ms);
+}
+
+@keyframes dashboard-trend-dot-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievement-card,
+  .grow-x,
+  .milestone-card,
+  .milestone-medal,
+  .milestone-ring,
+  .milestone-dot,
+  .dashboard-trend-dot {
+    animation-delay: 0ms !important;
+  }
+
+  .milestone-ring,
+  .milestone-dot {
+    display: none;
+  }
+}

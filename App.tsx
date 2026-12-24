@@ -5,6 +5,7 @@ import Workspace from './components/Workspace';
 import AppHeader from './components/AppHeader';
 import MeshOverlay from './components/MeshOverlay';
 import Toast from './components/Toast';
+import MilestoneCelebration from './components/MilestoneCelebration';
 import BootSplash from './components/BootSplash';
 import ApiHealthIndicator from './components/ApiHealthIndicator';
 import AmbientAurora from './components/AmbientAurora';
@@ -2341,6 +2342,7 @@ const App: React.FC = () => {
           portalled to <body> at z-100 and up, and no toast could ever be seen
           over one. A failed PDF export and the Undo after a rewrite replaced
           the draft all landed under the dialog the student was looking at. */}
+      <MilestoneCelebration />
       {toast &&
         createPortal(
           // On a phone it drops in at the TOP. Full-width at the foot of the
