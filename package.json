@@ -31,6 +31,7 @@
     "check:build": "(vite build && npm run check:bundle && npm run check:eager-chunks); s=$?; rm -rf dist; exit $s",
     "measure:similarity": "node scripts/measureAnswerSimilarity.mjs",
     "check:eager-reads": "node scripts/findModuleInitReads.mjs",
+    "compare:marking": "vitest run --config vitest.ai.config.ts",
     "check:dead-code": "node scripts/findOrphanModules.mjs",
     "check:deploy": "node scripts/checkDeployment.mjs",
     "content:canonicalise": "npx tsx scripts/canonicaliseCourseData.mts",
