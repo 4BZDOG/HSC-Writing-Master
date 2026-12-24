@@ -852,8 +852,15 @@ export const useGemini = ({
     setEnrichError(null);
   }, [currentPrompt?.id]);
 
+  // Fills in what a question is missing, once, when it is opened. The result belongs to the
+  // question it was asked for, so nothing that happens on the screen in the meantime discards it:
+  // the draft autosaving (which hands this effect a new course object a second after typing stops)
+  // or the student opening another question. It used to be thrown away by both, after the call had
+  // been paid for, and the question was not asked about again that session.
   useEffect(() => {
     const promptId = currentPrompt?.id;
+    // The "filling in" notice speaks for the question on screen, not for one left behind.
+    setIsEnriching(promptId !== undefined && enrichingRef.current.has(promptId));
     if (
       !currentPrompt ||
       !currentCourse ||
@@ -885,8 +892,6 @@ export const useGemini = ({
       return;
     }
 
-    let aborted = false;
-
     const enrich = async () => {
       enrichingRef.current.add(promptId);
       setIsEnriching(true);
@@ -899,7 +904,7 @@ export const useGemini = ({
           syllabus: buildSyllabusContext(),
         });
 
-        if (result && !aborted && isMounted.current) {
+        if (result && isMounted.current) {
           updateCourses((draft) => {
             findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
               if (p.id === promptId && !p.isPastHSC) {
@@ -914,23 +919,17 @@ export const useGemini = ({
         }
       } catch (error) {
         const message = handleApiError(error);
-        if (!aborted && isMounted.current && currentPrompt?.id === promptId) {
+        if (isMounted.current && activePromptIdRef.current === promptId) {
           setEnrichError(message);
         }
       } finally {
         enrichingRef.current.delete(promptId);
         enrichmentAttempted.current.add(promptId);
 
-        if (enrichingRef.current.size === 0 && !aborted) {
-          setIsEnriching(false);
-        }
+        if (isMounted.current && activePromptIdRef.current === promptId) setIsEnriching(false);
       }
     };
     enrich();
-
-    return () => {
-      aborted = true;
-    };
   }, [
     currentPrompt?.id,
     currentPrompt?.isPastHSC,
