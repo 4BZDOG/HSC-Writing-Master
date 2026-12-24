@@ -1,5 +1,5 @@
 import { test, expect, Page, BrowserContext } from '@playwright/test';
-import { clearOnboarding, openFirstQuestion, openWorkspace } from './support/workspace';
+import { clearOnboarding, openFirstQuestion, openWorkspace, signIn } from './support/workspace';
 
 /**
  * A student's draft is the one thing this app must never lose. Three ways it
@@ -15,6 +15,11 @@ import { clearOnboarding, openFirstQuestion, openWorkspace } from './support/wor
 const RESPONSE = (page: Page) => page.getByLabel('Your response');
 const SAVED = /^Saved$/;
 const NOT_SAVED = /Not saved/;
+
+// Every wait below is sized for Mobile Safari on a shared CI runner, where one boot of the app
+// with the full library takes the better part of a minute and this spec boots it up to three
+// times a test. The first WebKit runs timed out on budgets that Chromium met with room to spare.
+const SLOW = 60_000;
 
 /**
  * What is actually in IndexedDB for `text`, read from the page's own origin.
@@ -99,47 +104,33 @@ const openQuestionAt = async (page: Page, index: number): Promise<void> => {
 const switchToSecondQuestion = (page: Page): Promise<void> => openQuestionAt(page, 1);
 
 /**
- * A further tab on the same browser. The session is shared, so it is usually already signed
- * in and has no login form; the first tab's sign-in is what it needs.
+ * The first-run import and the curriculum settle a moment after the writing surface appears; a
+ * question typed into before they finish can be reset by the reload they cause.
  */
-const openIn = async (context: BrowserContext, minimumQuestions = 1): Promise<Page> => {
+const settle = (page: Page): Promise<void> => page.waitForTimeout(1500);
+
+/** The first tab of a browser: signs in, goes through onboarding and opens a question. */
+const openFirstTab = async (context: BrowserContext, minimumQuestions = 1): Promise<Page> => {
   const page = await context.newPage();
-  await page.goto('/');
-  const loginForm = page.locator('#username');
-  // A cold Vite start may take longer than five seconds to show either surface.
-  await loginForm.or(page.locator('main')).first().waitFor({ state: 'visible', timeout: 60_000 });
-  const signedInHere = await loginForm.waitFor({ state: 'visible', timeout: 5_000 }).then(
-    () => true,
-    () => false
-  );
-  if (signedInHere) {
-    await page.fill('#username', 'user');
-    await page.fill('#password', 'user');
-    await page.click('button[type=submit]');
-  }
-  // A tab that arrived already signed in has been through onboarding in the first
-  // tab, so it is given a short look for the gate and the guide, not a minute.
-  await clearOnboarding(page, signedInHere ? undefined : 6_000);
-  // The session restores the question it was on, so usually the writing surface is already here.
-  const surface = RESPONSE(page);
-  if (
-    !(await surface.waitFor({ state: 'visible', timeout: 15_000 }).then(
-      () => true,
-      () => false
-    ))
-  ) {
-    await openFirstQuestion(page, minimumQuestions);
-  }
-  // The first-run import and the curriculum settle a moment after the surface appears; a
-  // question typed into before they finish can be reset by the reload they cause.
-  await page.waitForTimeout(1500);
+  await signIn(page);
+  await clearOnboarding(page);
+  await openFirstQuestion(page, minimumQuestions);
+  await settle(page);
   return page;
 };
 
-// Every wait below is sized for Mobile Safari on a shared CI runner, where one boot of the app
-// with the full library takes the better part of a minute and this spec boots it up to three
-// times a test. The first WebKit runs timed out on budgets that Chromium met with room to spare.
-const SLOW = 60_000;
+/**
+ * A further tab on the same browser. It shares the first tab's session and the question it was
+ * on, so it goes straight to the writing surface: no sign-in, no gate and no guide. Waiting for
+ * the surface itself, and not for each of those to fail to appear, saves up to 40 seconds a tab.
+ */
+const openAnotherTab = async (context: BrowserContext): Promise<Page> => {
+  const page = await context.newPage();
+  await page.goto('/');
+  await expect(RESPONSE(page)).toBeVisible({ timeout: SLOW });
+  await settle(page);
+  return page;
+};
 
 test.describe('draft durability', () => {
   test('a second tab does not revert a draft written in the first', async ({ browser }) => {
@@ -149,8 +140,8 @@ test.describe('draft durability', () => {
 
     // Both tabs load the same question while it is still empty.
     // Some syllabus points have only one free question. Both tabs need the same pair.
-    const a = await openIn(context, 2);
-    const b = await openIn(context, 2);
+    const a = await openFirstTab(context, 2);
+    const b = await openAnotherTab(context);
 
     await RESPONSE(a).fill('alpha draft');
     await expect(a.getByText(SAVED)).toBeVisible({ timeout: SLOW });
@@ -166,7 +157,7 @@ test.describe('draft durability', () => {
     expect(await storeHolds(b, 'alpha draft')).toBe(true);
 
     // A new tab opens on the question this browser last showed (Q2), so both are checked by choice.
-    const c = await openIn(context, 2);
+    const c = await openAnotherTab(context);
     await openQuestionAt(c, 0);
     await expect(RESPONSE(c)).toHaveValue('alpha draft');
     await openQuestionAt(c, 1);
@@ -176,7 +167,7 @@ test.describe('draft durability', () => {
   test('what is typed just before the tab closes is kept', async ({ browser }) => {
     test.setTimeout(360_000);
     const context = await browser.newContext();
-    const page = await openIn(context);
+    const page = await openFirstTab(context);
 
     const sentence = 'A sentence typed in the instant before the tab is closed.';
     await RESPONSE(page).fill(sentence);
@@ -185,7 +176,7 @@ test.describe('draft durability', () => {
     // A real unload: the document is replaced, so pagehide and unload fire.
     await page.goto('about:blank');
 
-    const again = await openIn(context);
+    const again = await openAnotherTab(context);
     await expect(RESPONSE(again)).toHaveValue(sentence, { timeout: SLOW });
   });
 
@@ -224,7 +215,7 @@ test.describe('draft durability', () => {
   test('a stashed draft does not overwrite a newer stored draft', async ({ browser }) => {
     test.setTimeout(360_000);
     const context = await browser.newContext();
-    const page = await openIn(context);
+    const page = await openFirstTab(context);
 
     await RESPONSE(page).fill('stored draft');
     await expect.poll(() => storeHolds(page, 'stored draft'), { timeout: SLOW }).toBe(true);
