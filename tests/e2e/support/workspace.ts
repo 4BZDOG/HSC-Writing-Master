@@ -10,9 +10,14 @@ import { expect, Locator, Page } from '@playwright/test';
 
 /** The one syllabus a test gets unless it asks for them all: a real shipped file, and a small one. */
 const TEST_COURSE_FILE = 'HSCEnterpriseComputing09122025.json';
+/**
+ * The one beside it, for a test about a library of more than one. It has to come after the first
+ * in the course list, where `openFirstQuestion` takes the top one.
+ */
+const SECOND_COURSE_FILE = 'HSCSoftwareEngineering09122025.json';
 
 /**
- * Offer the app one shipped syllabus instead of every one.
+ * Offer the app one or two shipped syllabuses instead of every one.
  *
  * The first-run picker downloads every file in the manifest, about 50 MB, and
  * its "Add N syllabuses" button then saves 38 MB of it to IndexedDB twice over,
@@ -21,15 +26,17 @@ const TEST_COURSE_FILE = 'HSCEnterpriseComputing09122025.json';
  * 14 seconds on Chromium against 8 with one course, and a reload 3.8 seconds
  * against 0.7. Hardly any test is about how many courses there are.
  *
- * Only the manifest is cut. The course itself is the file that ships.
+ * Only the manifest is cut. The courses themselves are the files that ship.
  */
-const offerOneCourse = async (page: Page): Promise<void> => {
+const offerOnly = async (page: Page, files: string[]): Promise<void> => {
   await page.route('**/courseData/manifest.json', async (route) => {
     const response = await route.fetch();
     const manifest = (await response.json()) as { entries: { file: string }[] };
-    const entries = manifest.entries.filter((entry) => entry.file === TEST_COURSE_FILE);
-    if (entries.length !== 1) {
-      throw new Error(`${TEST_COURSE_FILE} is not in the manifest, so name another course here`);
+    const entries = manifest.entries
+      .filter((entry) => files.includes(entry.file))
+      .map((entry) => ({ ...entry, selected: true }));
+    if (entries.length !== files.length) {
+      throw new Error(`${files.join(' or ')} is not in the manifest, so name another course here`);
     }
     await route.fulfill({ response, json: { ...manifest, entries } });
   });
@@ -65,6 +72,7 @@ export const stillBackground = (page: Page): Promise<void> =>
  * subscription of its own — the case the paywall's routing has to answer
  * without ever showing it a lock.
  *
+ * `courses: 'two'` is for a spec about how a library of several is saved.
  * `courses: 'all'` offers every shipped syllabus, for a spec that needs a
  * particular one or walks across several. It costs about six seconds a test on
  * Chromium and more on WebKit, so ask for it only then.
@@ -72,10 +80,11 @@ export const stillBackground = (page: Page): Promise<void> =>
 export const signIn = async (
   page: Page,
   account: 'user' | 'teacher' | 'admin' = 'user',
-  { courses = 'one' }: { courses?: 'one' | 'all' } = {}
+  { courses = 'one' }: { courses?: 'one' | 'two' | 'all' } = {}
 ): Promise<void> => {
   await stillBackground(page);
-  if (courses === 'one') await offerOneCourse(page);
+  if (courses === 'one') await offerOnly(page, [TEST_COURSE_FILE]);
+  if (courses === 'two') await offerOnly(page, [TEST_COURSE_FILE, SECOND_COURSE_FILE]);
   await page.goto('/');
   await page.fill('#username', account);
   await page.fill('#password', account);

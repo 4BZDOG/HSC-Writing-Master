@@ -4,6 +4,7 @@ import { generateId } from './idUtils';
 import { normaliseGuideRows } from './markingGuideLadder';
 import { isUnedited } from './shippedCourseStamp';
 import { mergeForeignDrafts, type DraftBase, type DraftFields } from './draftMerge';
+import { changedCourses, withCourseChanges, type CourseChanges } from './courseChanges';
 import {
   migrateAnalyseVerb,
   formatMarkingCriteria,
@@ -252,6 +253,8 @@ const KEY_COURSES = 'courses_data';
 // still N, so its save can skip reading the library back. Absent on libraries saved before it
 // existed, which reads as "unknown", so the first save after an upgrade takes the merge path.
 const KEY_COURSES_REV = 'courses_rev';
+// The courses that differ from KEY_COURSES (utils/courseChanges.ts). Read the two together.
+const KEY_COURSES_CHANGED = 'courses_changed';
 // Where the daily backup was last written (its day key and time), kept in the main store so that
 // checking it does not read the backup itself, which holds the whole library.
 const KEY_BACKUP_STAMP = 'backup_stamp';
@@ -544,6 +547,35 @@ const nextRev = (previous: unknown): number => {
 /** The fallback when IndexedDB refuses a write: the library goes to LocalStorage, or nowhere. */
 const scopedCourseKey = (key: string, scope?: string): string => (scope ? `${key}:${scope}` : key);
 
+/**
+ * What this page knows the full record holds: the course objects it was written from or read as,
+ * and the revision the library was at when that was last known to be true. A save may write only
+ * its changes when the stored revision is still that one.
+ */
+interface FullRecord {
+  rev: number;
+  courses: Course[];
+  /** The positions of the courses KEY_COURSES_CHANGED holds. Empty when there is nothing in it. */
+  changedAt: readonly number[];
+}
+const fullRecords = new Map<string, FullRecord>();
+
+/** The library as the open transaction sees it, or undefined when none is stored. */
+const readLibrary = async (
+  store: { get: (key: string) => Promise<any> },
+  rev: unknown,
+  scope?: string
+): Promise<{ full: Course[]; courses: Course[]; changedAt: number[] } | undefined> => {
+  const full = (await store.get(scopedCourseKey(KEY_COURSES, scope))) as Course[] | undefined;
+  if (!Array.isArray(full)) return undefined;
+  const changes = (await store.get(scopedCourseKey(KEY_COURSES_CHANGED, scope))) as
+    | CourseChanges
+    | undefined;
+  const courses = withCourseChanges(full, changes, rev);
+  const changedAt = courses === full ? [] : (changes?.changed ?? []).map(({ at }) => at);
+  return { full, courses, changedAt };
+};
+
 const readLocalCourses = (scope?: string): Course[] | undefined => {
   if (typeof window === 'undefined') return undefined;
   try {
@@ -584,6 +616,7 @@ export const saveCoursesToDB = async (
     const revisionKey = scopedCourseKey(KEY_COURSES_REV, scope);
     const rev = nextRev(await tx.store.get(revisionKey));
     await tx.store.put(courses, scopedCourseKey(KEY_COURSES, scope));
+    await tx.store.delete(scopedCourseKey(KEY_COURSES_CHANGED, scope));
     await tx.store.put(rev, revisionKey);
     await tx.done;
     return 'IndexedDB';
@@ -613,6 +646,9 @@ export interface MergedSave {
  * any other case (another tab wrote, or the revision is unknown) the stored library is read in
  * the same transaction, its drafts merged in, and the result written.
  *
+ * "Written" is the courses that changed when that is all that is needed, and the full record
+ * otherwise (utils/courseChanges.ts).
+ *
  * The transaction is opened straight away, after at most the one microtask that awaiting an
  * already-open database takes, so a caller on the way out (pagehide) can start a write that
  * the page's teardown does not cut short before it starts.
@@ -625,6 +661,7 @@ export const saveCoursesMerged = async (
 ): Promise<MergedSave> => {
   const revisionKey = scopedCourseKey(KEY_COURSES_REV, opts.scope);
   const coursesKey = scopedCourseKey(KEY_COURSES, opts.scope);
+  const changedKey = scopedCourseKey(KEY_COURSES_CHANGED, opts.scope);
   let result = { merged: courses, adopted: new Map<string, DraftFields>() };
   let readCache = false;
   try {
@@ -633,15 +670,31 @@ export const saveCoursesMerged = async (
     const storedRev = await tx.store.get(revisionKey);
     const fastPath = opts.knownRev !== null && storedRev === opts.knownRev;
     if (!fastPath) {
-      const stored = (await tx.store.get(coursesKey)) as Course[] | undefined;
+      const stored = (await readLibrary(tx.store, storedRev, opts.scope))?.courses;
       const cached = stored ?? (opts.scope ? readLocalCourses(opts.scope) : undefined);
       if (cached) result = mergeForeignDrafts(courses, cached, opts.base);
       readCache = true;
     }
     const rev = nextRev(storedRev);
-    await tx.store.put(result.merged, coursesKey);
+    const known = fullRecords.get(coursesKey);
+    const changed =
+      fastPath && known?.rev === storedRev
+        ? changedCourses(known.courses, result.merged, known.changedAt)
+        : null;
+    if (changed) {
+      const changes: CourseChanges = { rev, changed };
+      await tx.store.put(changes, changedKey);
+    } else {
+      await tx.store.put(result.merged, coursesKey);
+      await tx.store.delete(changedKey);
+    }
     await tx.store.put(rev, revisionKey);
     await tx.done;
+    fullRecords.set(coursesKey, {
+      rev,
+      courses: changed && known ? known.courses : result.merged,
+      changedAt: (changed ?? []).map(({ at }) => at),
+    });
     return { status: 'IndexedDB', rev, ...result };
   } catch (error) {
     console.error('Failed to save to IDB, falling back to LocalStorage:', error);
@@ -653,6 +706,44 @@ export const saveCoursesMerged = async (
       ...result,
     };
   }
+};
+
+/**
+ * Folds the changed courses back into the full record, once the student has left the tab and a
+ * slow write holds nobody up. Until then a tab still running a version of the app from before
+ * KEY_COURSES_CHANGED, which reads only the full record, would find the older text there.
+ *
+ * The library does not change, so neither does its revision. A failure loses nothing: both
+ * records stay as they were.
+ */
+export const foldCourseChanges = async (scope?: string): Promise<void> => {
+  const coursesKey = scopedCourseKey(KEY_COURSES, scope);
+  const changedKey = scopedCourseKey(KEY_COURSES_CHANGED, scope);
+  if (!fullRecords.get(coursesKey)?.changedAt.length) return;
+  try {
+    const db = await getDB();
+    const tx = db.transaction(STORE_MAIN, 'readwrite');
+    const rev = await tx.store.get(scopedCourseKey(KEY_COURSES_REV, scope));
+    const known = fullRecords.get(coursesKey);
+    const changes = (await tx.store.get(changedKey)) as CourseChanges | undefined;
+    // Another tab has written since: its write was a full one, and there is nothing to fold.
+    if (known?.rev !== rev || changes?.rev !== rev) return;
+    const courses = withCourseChanges(known.courses, changes, rev);
+    await tx.store.put(courses, coursesKey);
+    await tx.store.delete(changedKey);
+    await tx.done;
+    fullRecords.set(coursesKey, { rev: known.rev, courses, changedAt: [] });
+  } catch (error) {
+    console.warn('Could not fold the changed courses into the library:', error);
+  }
+};
+
+/**
+ * Makes the next save write the full record. For a caller about to change the courses it loaded
+ * by some other route than the library's immer state, whose references say what has changed.
+ */
+export const forgetFullRecord = (scope?: string): void => {
+  fullRecords.delete(scopedCourseKey(KEY_COURSES, scope));
 };
 
 /** The stored revision, or null when there is none (or IndexedDB cannot be read). */
@@ -681,11 +772,11 @@ export const readStoredCourses = async (
     const db = await getDB();
     const tx = db.transaction(STORE_MAIN, 'readonly');
     const rev = await tx.store.get(scopedCourseKey(KEY_COURSES_REV, scope));
-    const courses = await tx.store.get(scopedCourseKey(KEY_COURSES, scope));
+    const library = await readLibrary(tx.store, rev, scope);
     await tx.done;
     return {
       rev: typeof rev === 'number' ? rev : null,
-      courses: Array.isArray(courses) ? (courses as Course[]) : null,
+      courses: library?.courses ?? null,
     };
   } catch (error) {
     console.warn('Could not read the stored library:', error);
@@ -701,10 +792,20 @@ export const loadCoursesFromDB = async (
 } | null> => {
   try {
     const db = await getDB();
-    const courses = await db.get(STORE_MAIN, scopedCourseKey(KEY_COURSES, scope));
+    const tx = db.transaction(STORE_MAIN, 'readonly');
+    const rev = await tx.store.get(scopedCourseKey(KEY_COURSES_REV, scope));
+    const library = await readLibrary(tx.store, rev, scope);
+    await tx.done;
 
-    if (courses) {
-      return { data: courses as Course[], source: 'IndexedDB' };
+    if (library) {
+      if (typeof rev === 'number') {
+        fullRecords.set(scopedCourseKey(KEY_COURSES, scope), {
+          rev,
+          courses: library.full,
+          changedAt: library.changedAt,
+        });
+      }
+      return { data: library.courses, source: 'IndexedDB' };
     }
 
     const fallback = readLocalCourses(scope);
@@ -759,11 +860,13 @@ export const writeDraftSyncBase = async (scope: string, record: unknown): Promis
 
 /** Removes the device's hosted catalogue cache and backups for an erased account. */
 export const discardCourseCache = async (scope: string): Promise<void> => {
+  forgetFullRecord(scope);
   try {
     const db = await getDB();
     const keys = await backupKeys(db, scope);
     await Promise.all([
       db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES, scope)),
+      db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES_CHANGED, scope)),
       db.delete(STORE_MAIN, scopedCourseKey(KEY_COURSES_REV, scope)),
       db.delete(STORE_MAIN, scopedCourseKey(KEY_BACKUP_STAMP, scope)),
       db.delete(STORE_MAIN, scopedCourseKey(KEY_DRAFT_SYNC_BASE, scope)),
