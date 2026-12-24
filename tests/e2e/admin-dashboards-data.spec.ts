@@ -17,6 +17,9 @@ import { openHeaderTool } from './support/workspace';
  *  - On a live site the grant form starts empty. It used to start with `user`,
  *    a demo login, so a click on Grant could hit whichever real account had it.
  *  - Course unlock rows name the course, not its id.
+ *  - Saving one limit leaves the AI usage page where it was, with whatever is typed
+ *    elsewhere still in it. Each save used to swap the page for a loader and scroll to the top.
+ *  - No AI usage table has to be scrolled sideways on a phone.
  */
 
 const ADMIN_ID = 'bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb';
@@ -388,6 +391,32 @@ test.describe('Admin dashboards with data (stubbed Supabase)', () => {
       expect((await card.boundingBox())?.width ?? 0).toBeGreaterThan(1000);
     });
 
+    test('AI usage keeps its place and unsaved edits when one limit is saved', async ({ page }) => {
+      await installStub(page);
+      await login(page);
+      await openHeaderTool(page, /ai usage dashboard/i);
+
+      const pool = page.getByLabel('Pooled daily limit for Demo Hills High School');
+      await expect(pool).toBeVisible({ timeout: 20_000 });
+      await page.getByLabel('Students daily limit').fill('75');
+      await pool.fill('900');
+      await pool.scrollIntoViewIfNeeded();
+      const before = await pool.boundingBox();
+
+      const reread = page.waitForResponse(/rpc\/get_ai_usage_report/);
+      const save = page.getByLabel('Set pooled limit for Demo Hills High School');
+      await save.click();
+      await reread;
+      await expect(page.getByRole('button', { name: 'Refresh', exact: true })).not.toHaveAttribute(
+        'aria-busy',
+        'true'
+      );
+
+      expect(Math.abs((await pool.boundingBox())!.y - before!.y)).toBeLessThan(4);
+      await expect(save).toBeFocused();
+      await expect(page.getByLabel('Students daily limit')).toHaveValue('75');
+    });
+
     test('Course unlocks name the course and start the grant form empty on a live site', async ({
       page,
     }) => {
@@ -407,6 +436,36 @@ test.describe('Admin dashboards with data (stubbed Supabase)', () => {
         timeout: 20_000,
       });
       await expect(page.getByRole('cell', { name: COURSE_EC })).toHaveCount(0);
+    });
+  });
+
+  test.describe('on a phone', () => {
+    test.use({ viewport: { width: 390, height: 844 } });
+
+    test('AI usage fits the screen, with nothing to scroll sideways', async ({ page }) => {
+      await installStub(page);
+      await login(page);
+      await openHeaderTool(page, /ai usage dashboard/i);
+      await expect(page.getByLabel('Pooled daily limit for Demo Hills High School')).toBeVisible({
+        timeout: 20_000,
+      });
+
+      const card = page.locator('div.clip-stable').first();
+      const tooWide = await card.evaluate((root) => {
+        const edge = root.getBoundingClientRect().right;
+        return [...root.querySelectorAll('table, input, select, button')]
+          .filter((el) => el.getClientRects().length > 0)
+          .filter((el) => el.getBoundingClientRect().right > edge)
+          .map((el) => el.getAttribute('aria-label') ?? el.textContent?.slice(0, 40));
+      });
+      expect(tooWide).toEqual([]);
+      const scrollers = await card.evaluate((root) =>
+        [...root.querySelectorAll('table')]
+          .map((table) => table.parentElement!)
+          .filter((box) => box.scrollWidth > box.clientWidth + 1)
+          .map((box) => box.textContent?.slice(0, 40))
+      );
+      expect(scrollers).toEqual([]);
     });
   });
 });

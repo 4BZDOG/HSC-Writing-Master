@@ -1,4 +1,11 @@
-import React, { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
+import React, {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from 'react';
 import { createPortal } from 'react-dom';
 import { FlaskConical, KeyRound, RefreshCw, RotateCcw, X } from 'lucide-react';
 import { useEscapeKey } from '../hooks/useEscapeKey';
@@ -88,7 +95,7 @@ const lengthLabel = (days: number | null): string =>
 
 const dateText = (iso: string | null): string =>
   iso
-    ? new Date(iso).toLocaleDateString(undefined, {
+    ? new Date(iso).toLocaleDateString('en-AU', {
         day: 'numeric',
         month: 'short',
         year: 'numeric',
@@ -139,13 +146,16 @@ const STATUS_TONE: Record<UnlockRowView['status'], string> = {
     'bg-rose-100 text-rose-800 border-rose-300 dark:bg-rose-500/15 dark:text-rose-300 dark:border-rose-500/30',
 };
 
-const CELL = 'px-3 py-2 align-top text-sm text-[rgb(var(--color-text-primary))]';
+const CELL = 'px-3 py-2 align-middle text-sm text-[rgb(var(--color-text-primary))]';
 const HEAD_CELL =
   'px-3 py-2 text-left t-label text-[rgb(var(--color-text-muted))] border-b border-slate-200 dark:border-white/10';
 const SMALL_BUTTON =
-  'min-h-9 px-3 py-1.5 rounded-lg text-xs font-bold border border-edge text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors disabled:opacity-50';
+  'min-h-11 sm:min-h-9 px-3 py-1.5 rounded-lg text-xs font-bold border border-edge text-[rgb(var(--color-text-secondary))] hover:text-[rgb(var(--color-text-primary))] hover:bg-[rgb(var(--color-bg-surface-inset))] transition-colors disabled:opacity-50';
 const FIELD =
-  'min-h-10 px-3 py-2 rounded-lg text-sm bg-[rgb(var(--color-bg-surface-inset))] border border-edge text-[rgb(var(--color-text-primary))]';
+  'min-h-11 sm:min-h-10 px-3 py-2 rounded-lg text-base sm:text-sm bg-[rgb(var(--color-bg-surface-inset))] border border-edge text-[rgb(var(--color-text-primary))]';
+
+/** A list longer than this gets a filter box. */
+const FILTER_FROM = 10;
 
 const noopSubscribe = () => () => {};
 const readDemo = (): DemoState | null => (courseUnlocksDemoMode() ? getDemoState() : null);
@@ -177,6 +187,7 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
     DEMO_ACCOUNTS.some((a) => a.username === user.username) ? user.username : 'user'
   );
   const [query, setQuery] = useState('');
+  const [unlockQuery, setUnlockQuery] = useState('');
   const [snapshot, setSnapshot] = useState<UnlockAdminSnapshot | null>(null);
   const [loading, setLoading] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -188,9 +199,21 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
   const [priceDraft, setPriceDraft] = useState<string | null>(null);
   const [confirmRevoke, setConfirmRevoke] = useState<string | null>(null);
 
+  // Each read takes a number and only the newest may write, so a slow first read
+  // cannot land after the re-read that follows a change.
+  const requestRef = useRef(0);
   const load = useCallback(async () => {
+    const id = ++requestRef.current;
     setLoading(true);
-    setSnapshot(await loadUnlockAdminSnapshot());
+    const next = await loadUnlockAdminSnapshot();
+    if (id !== requestRef.current) return;
+    // A failed re-read keeps the lists that were there. Emptied, they would say
+    // that nobody holds an unlock.
+    setSnapshot((prev) =>
+      next.error && prev && prev.rows.length > 0
+        ? { ...prev, error: `${next.error} The lists here are from before the last refresh.` }
+        : next
+    );
     setLoading(false);
   }, []);
 
@@ -212,6 +235,18 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
     const q = query.trim().toLowerCase();
     return q ? sortedCourses.filter((c) => c.name.toLowerCase().includes(q)) : sortedCourses;
   }, [sortedCourses, query]);
+
+  const unlockRows = snapshot?.rows;
+  const shownUnlocks = useMemo(() => {
+    const rows = unlockRows ?? [];
+    const q = unlockQuery.trim().toLowerCase();
+    if (!q) return rows;
+    return rows.filter((r) =>
+      [r.accountLabel, r.accountUsername ?? '', courseName(r.courseId), STATUS_TEXT[r.status]].some(
+        (text) => text.toLowerCase().includes(q)
+      )
+    );
+  }, [unlockRows, unlockQuery, courseName]);
 
   if (!isOpen) return null;
 
@@ -252,9 +287,14 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
   ) => {
     if (busy) return;
     setBusy(true);
-    const result = await action();
-    setBusy(false);
-    report(result, done);
+    try {
+      report(await action(), done);
+    } catch (e) {
+      report({ ok: false, error: e instanceof Error ? e.message : undefined }, done);
+    } finally {
+      // Always, or one dropped connection leaves every button here off until the page reloads.
+      setBusy(false);
+    }
     if (!demo) void load();
   };
 
@@ -268,6 +308,15 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
       {STATUS_TEXT[r.status]}
     </span>
   );
+
+  /** Ask, or stop asking, and keep keyboard focus on the button that replaces the one pressed. */
+  const askToRevoke = (id: string | null, button: HTMLButtonElement) => {
+    const actions = button.parentElement;
+    setConfirmRevoke(id);
+    requestAnimationFrame(() =>
+      actions?.querySelector<HTMLButtonElement>('[data-revoke-focus]')?.focus()
+    );
+  };
 
   // Revoke takes a second press: on a real site it takes back something paid for.
   const rowActions = (r: UnlockRowView) => (
@@ -288,7 +337,12 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
           >
             Yes, revoke
           </button>
-          <button type="button" className={SMALL_BUTTON} onClick={() => setConfirmRevoke(null)}>
+          <button
+            type="button"
+            data-revoke-focus
+            className={SMALL_BUTTON}
+            onClick={(e) => askToRevoke(null, e.currentTarget)}
+          >
             Keep it
           </button>
         </>
@@ -296,8 +350,9 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
         <button
           type="button"
           disabled={busy}
+          data-revoke-focus
           className={SMALL_BUTTON}
-          onClick={() => setConfirmRevoke(r.id)}
+          onClick={(e) => askToRevoke(r.id, e.currentTarget)}
         >
           Revoke
         </button>
@@ -404,10 +459,14 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
             {!demo && (
               <button
                 type="button"
-                onClick={() => void load()}
-                disabled={loading}
+                onClick={() => {
+                  if (!loading) void load();
+                }}
+                // Not `disabled`, which would drop keyboard focus out of the window.
+                aria-disabled={loading || undefined}
+                aria-busy={loading || undefined}
                 aria-label="Refresh"
-                className={TOOL_CLOSE}
+                className={`${TOOL_CLOSE} aria-disabled:cursor-default`}
               >
                 {loading ? <BandSpinner size="sm" /> : <RefreshCw className="w-4 h-4" />}
               </button>
@@ -679,16 +738,29 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                 <button
                   type="submit"
                   disabled={busy || courses.length === 0}
-                  className="min-h-10 px-4 py-2 rounded-lg text-sm font-bold bg-amber-400 hover:bg-amber-300 text-slate-900 disabled:opacity-50"
+                  className="min-h-11 sm:min-h-10 px-4 py-2 rounded-lg text-sm font-bold bg-amber-400 hover:bg-amber-300 text-slate-900 disabled:opacity-50"
                 >
                   Grant
                 </button>
               </form>
 
-              <h3 className={`${SECTION_TITLE} mb-3`}>
-                {demo ? 'Unlocks in this browser' : 'Newest unlocks'}
-              </h3>
-              {!snapshot || snapshot.rows.length === 0 ? (
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 mb-3">
+                <h3 className={SECTION_TITLE}>
+                  {demo ? 'Unlocks in this browser' : 'Newest unlocks'}
+                </h3>
+                {snapshot && snapshot.rows.length > FILTER_FROM && (
+                  <input
+                    type="search"
+                    value={unlockQuery}
+                    onChange={(e) => setUnlockQuery(e.target.value)}
+                    placeholder="Filter by account, course or status"
+                    aria-label="Filter by account, course or status"
+                    className={`${FIELD} w-full sm:w-80`}
+                  />
+                )}
+              </div>
+              {snapshot?.error && snapshot.rows.length === 0 ? null : !snapshot ||
+                snapshot.rows.length === 0 ? (
                 <p className="text-sm text-[rgb(var(--color-text-secondary))]">
                   {loading
                     ? 'Loading…'
@@ -696,11 +768,15 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                       ? 'None yet. Buy one with the test checkout, or grant one above.'
                       : 'No unlocks yet.'}
                 </p>
+              ) : shownUnlocks.length === 0 ? (
+                <p className="text-sm text-[rgb(var(--color-text-secondary))]">
+                  None of the newest unlocks match that.
+                </p>
               ) : (
                 <>
                   {/* A phone gets one card per unlock: seven columns do not fit 375px. */}
                   <ul className="sm:hidden space-y-3">
-                    {snapshot.rows.map((r) => (
+                    {shownUnlocks.map((r) => (
                       <li
                         key={r.id}
                         className="rounded-xl border border-edge p-3"
@@ -712,7 +788,8 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                               {courseName(r.courseId)}
                             </p>
                             <p className="text-xs text-[rgb(var(--color-text-secondary))]">
-                              {r.accountLabel} · {sourceText(r)}
+                              {r.accountLabel}
+                              {r.accountUsername && ` (${r.accountUsername})`} · {sourceText(r)}
                             </p>
                           </div>
                           {statusChip(r)}
@@ -740,13 +817,20 @@ const CourseUnlocksPanel: React.FC<CourseUnlocksPanelProps> = ({
                         </tr>
                       </thead>
                       <tbody>
-                        {snapshot.rows.map((r) => (
+                        {shownUnlocks.map((r) => (
                           <tr
                             key={r.id}
                             className="border-b border-slate-100 dark:border-white/5"
                             data-testid="unlock-row"
                           >
-                            <td className={CELL}>{r.accountLabel}</td>
+                            <td className={CELL}>
+                              {r.accountLabel}
+                              {r.accountUsername && (
+                                <span className="block text-xs font-mono text-[rgb(var(--color-text-muted))]">
+                                  {r.accountUsername}
+                                </span>
+                              )}
+                            </td>
                             <td className={CELL}>{courseName(r.courseId)}</td>
                             <td className={CELL}>{sourceText(r)}</td>
                             <td className={`${CELL} whitespace-nowrap`}>{dateText(r.grantedAt)}</td>

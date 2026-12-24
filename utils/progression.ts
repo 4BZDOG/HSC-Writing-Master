@@ -82,7 +82,7 @@ export const averageMarkPercent = (stats: UserStats): number | null =>
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 /** The local calendar day a timestamp falls on, as a count of days since the epoch. */
-const localDayNumber = (at: number): number => {
+export const localDayNumber = (at: number): number => {
   const d = new Date(at);
   return Math.round(new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() / DAY_MS);
 };

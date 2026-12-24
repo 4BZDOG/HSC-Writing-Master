@@ -14,6 +14,7 @@ import {
   type QuestionPlace,
 } from './classRecords';
 import { assignmentProgress } from './assignments';
+import { CSV_BOM, csvCell } from './csv';
 import { agreementSummary, bandOf } from './moderation';
 import { formatVerbLabel } from './profileHistory';
 import { BAND_HEX } from './renderUtils';
@@ -22,20 +23,8 @@ import { BAND_HEX } from './renderUtils';
 // CSV
 // ----------------------------------------------------------------------------
 
-/**
- * One CSV cell. Text a spreadsheet would read as a formula is prefixed with an
- * apostrophe, since names and answers come from students' own files.
- */
-export const csvCell = (value: string | number | null | undefined): string => {
-  if (value === null || value === undefined) return '';
-  let text = String(value);
-  if (typeof value === 'string' && /^[=+\-@\t\r]/.test(text)) text = `'${text}`;
-  return /[",\n\r]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
-};
-
 const toCsv = (rows: (string | number | null | undefined)[][]): string =>
-  // A byte-order mark so Excel reads the file as UTF-8.
-  '﻿' + rows.map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
+  CSV_BOM + rows.map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
 
 const day = (iso: string | null) => (iso ? iso.slice(0, 10) : '');
 

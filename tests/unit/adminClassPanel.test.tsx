@@ -132,7 +132,7 @@ describe('Usage Dashboard — class record-keeping', () => {
   it('hides the panel entirely on a database that predates schema §19', async () => {
     vi.mocked(responseService.fetchMyClasses).mockRejectedValue(new Error('no such function'));
     render(<UsageDashboard isOpen onClose={vi.fn()} showToast={showToast} />);
-    await waitFor(() => expect(screen.getByText('Calls Today')).toBeTruthy());
+    await waitFor(() => expect(screen.getByText('Calls today')).toBeTruthy());
     // Same progressive-enhancement rule as schools: absent RPC hides the
     // section rather than claiming the deployment has no classes.
     expect(screen.queryByText('Classes')).toBeNull();

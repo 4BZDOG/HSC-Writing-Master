@@ -55,7 +55,7 @@ interface BillingOverviewProps {
 /** How many upcoming renewals to list before saying "and N more". */
 const UPCOMING_SHOWN = 12;
 
-const rtf = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' });
+const rtf = new Intl.RelativeTimeFormat('en-AU', { numeric: 'auto' });
 
 /**
  * "2 hours ago", "yesterday", "in 3 days". Measured from when the figures were
@@ -69,10 +69,10 @@ const relativeTo = (iso: string, asOfMs: number): string => {
 };
 
 const dateLabel = (iso: string): string =>
-  new Date(iso).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+  new Date(iso).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' });
 
 const dateTimeLabel = (iso: string): string =>
-  new Date(iso).toLocaleString(undefined, {
+  new Date(iso).toLocaleString('en-AU', {
     day: 'numeric',
     month: 'short',
     hour: 'numeric',
@@ -258,7 +258,7 @@ const AttentionSection: React.FC<AttentionSectionProps> = ({
           </p>
         </div>
       ) : items.length > 0 ? (
-        <ul className="space-y-2">
+        <ul className="grid gap-2 lg:grid-cols-2">
           {items.map((item, i) => {
             const copy = attentionCopy(item);
             const Icon = ICON_FOR[item.type];
@@ -363,7 +363,7 @@ const WindowLine: React.FC<{ label: string; counts: WindowCount }> = ({ label, c
 
 const UpcomingRow: React.FC<{ item: UpcomingRenewal }> = ({ item }) => (
   <li className="flex flex-wrap items-baseline gap-x-3 gap-y-1 py-2.5 border-b border-slate-200 dark:border-white/10 last:border-b-0">
-    <span className="w-32 shrink-0 text-sm font-bold tabular-nums text-[rgb(var(--color-text-primary))] light:text-slate-900">
+    <span className="w-24 shrink-0 text-sm font-bold tabular-nums text-[rgb(var(--color-text-primary))] light:text-slate-900">
       {dateLabel(item.endsAt)}
     </span>
     <span className="text-sm text-[rgb(var(--color-text-secondary))] light:text-slate-700">
@@ -388,7 +388,7 @@ const ComingUpSection: React.FC<{ overview: BillingOverview }> = ({ overview }) 
   const shown = upcoming.list.slice(0, UPCOMING_SHOWN);
   const hidden = upcoming.list.length - shown.length;
   return (
-    <section aria-labelledby="billing-coming">
+    <section aria-labelledby="billing-coming" className="min-w-0">
       <SectionHeading icon={<CalendarClock className="w-3.5 h-3.5" />}>
         <span id="billing-coming">Coming up</span>
       </SectionHeading>
@@ -424,7 +424,7 @@ const WebhookSection: React.FC<{ overview: BillingOverview; asOfMs: number }> = 
 }) => {
   const { webhook, recentEvents } = overview;
   return (
-    <section aria-labelledby="billing-webhook">
+    <section aria-labelledby="billing-webhook" className="min-w-0">
       <SectionHeading icon={<Webhook className="w-3.5 h-3.5" />}>
         <span id="billing-webhook">Recent webhook activity</span>
       </SectionHeading>
@@ -610,8 +610,11 @@ const BillingOverviewDialog: React.FC<BillingOverviewProps> = ({ isOpen, onClose
           onIncidentResolved={resolveIncident}
         />
         <ActiveSection overview={overview} />
-        <ComingUpSection overview={overview} />
-        <WebhookSection overview={overview} asOfMs={asOfMs} />
+        {/* Two short lists of dates. One above the other, each left half its row empty. */}
+        <div className="grid gap-6 lg:grid-cols-2 lg:gap-8">
+          <ComingUpSection overview={overview} />
+          <WebhookSection overview={overview} asOfMs={asOfMs} />
+        </div>
         <SeatEconomics />
         <p className="text-xs text-[rgb(var(--color-text-muted))] light:text-slate-600">
           Revenue is not shown. The app's display prices are not Stripe amounts, so a total would be
@@ -658,8 +661,12 @@ const BillingOverviewDialog: React.FC<BillingOverviewProps> = ({ isOpen, onClose
           </div>
           <div className="flex items-center gap-2 shrink-0">
             <button
-              onClick={load}
-              disabled={loading || !remote || deciding !== null}
+              onClick={() => {
+                if (!loading) void load();
+              }}
+              disabled={!remote || deciding !== null}
+              // Not `disabled` while it reads, which would drop keyboard focus out of the window.
+              aria-disabled={loading || undefined}
               aria-label="Refresh"
               aria-busy={loading || undefined}
               title={
@@ -667,7 +674,7 @@ const BillingOverviewDialog: React.FC<BillingOverviewProps> = ({ isOpen, onClose
                   ? `Read again (last read ${relativeTo(overview.asOf, Date.now())})`
                   : 'Refresh'
               }
-              className="w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-200 hover:bg-white/10 light:hover:bg-slate-300 transition-all flex items-center justify-center disabled:opacity-50"
+              className="w-11 h-11 sm:w-9 sm:h-9 shrink-0 rounded-lg bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-200 hover:bg-white/10 light:hover:bg-slate-300 transition-all flex items-center justify-center disabled:opacity-50 aria-disabled:opacity-50 aria-disabled:cursor-default"
             >
               {loading ? (
                 <BandSpinner size="sm" />

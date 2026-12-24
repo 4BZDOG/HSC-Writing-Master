@@ -15,9 +15,9 @@ import {
   answersCsv,
   classReportHtml,
   classResultsCsv,
-  csvCell,
   reportFileName,
 } from '../../utils/classReport';
+import { csvCell } from '../../utils/csv';
 import { moderate } from '../../utils/moderation';
 
 const NOW = new Date(2026, 11, 10, 12, 0, 0).getTime();

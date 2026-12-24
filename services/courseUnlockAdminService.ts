@@ -27,6 +27,8 @@ export interface UnlockRowView {
   accountId: string;
   /** How the account reads on screen. */
   accountLabel: string;
+  /** The username, when the label is a display name. Two people can share a display name. */
+  accountUsername?: string;
   courseId: string;
   source: 'purchase' | 'grant';
   grantedAt: string;
@@ -129,6 +131,7 @@ export const loadUnlockAdminSnapshot = async (): Promise<UnlockAdminSnapshot> =>
       id: r.id,
       accountId: r.user_id,
       accountLabel: r.profiles?.display_name || r.profiles?.username || r.user_id,
+      accountUsername: r.profiles?.display_name ? (r.profiles.username ?? undefined) : undefined,
       courseId: r.course_id,
       source: r.source,
       grantedAt: r.granted_at,

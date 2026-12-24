@@ -6,6 +6,7 @@ import {
   type StaffRegistrationRequest,
 } from '../../services/staffRegistrationService';
 import type { SchoolRow } from '../../services/quotaService';
+import { SECTION_TITLE } from '../../utils/adminChrome';
 import {
   CREATOR_ALERT,
   CREATOR_FIELD_LABEL,
@@ -66,7 +67,7 @@ const ReviewRequest = ({
   ];
 
   return (
-    <li className="rounded-panel border border-slate-300 bg-surface-elevated p-4 dark:border-white/10 dark:bg-white/[0.03] sm:p-5">
+    <li className="flex flex-col rounded-panel border border-slate-300 bg-surface-elevated p-4 dark:border-white/10 dark:bg-white/[0.03] sm:p-5">
       <div className="flex items-start gap-4">
         <span className={CREATOR_ICON_TILE}>
           <Icon className="w-5 h-5" aria-hidden="true" />
@@ -135,7 +136,7 @@ const ReviewRequest = ({
           <span>{error}</span>
         </p>
       )}
-      <div className="mt-4 flex flex-wrap justify-end gap-2">
+      <div className="mt-auto pt-4 flex flex-wrap justify-end gap-2">
         <button
           type="button"
           className={CREATOR_SECONDARY_BUTTON}
@@ -163,9 +164,12 @@ const ReviewRequest = ({
 
 const StaffRegistrationQueue = ({
   schools,
+  refreshKey = 0,
   onSchoolApproved,
 }: {
   schools: SchoolRow[] | null;
+  /** Goes up each time the dashboard's Refresh is pressed, to read the queue again. */
+  refreshKey?: number;
   onSchoolApproved: () => void;
 }) => {
   const [requests, setRequests] = useState<StaffRegistrationRequest[] | null>(null);
@@ -181,7 +185,7 @@ const StaffRegistrationQueue = ({
 
   useEffect(() => {
     void load();
-  }, [load]);
+  }, [load, refreshKey]);
 
   const onReviewed = (request: StaffRegistrationRequest) => {
     setRequests(
@@ -195,10 +199,7 @@ const StaffRegistrationQueue = ({
   return (
     <section aria-labelledby="staff-queue-heading">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <h3
-          id="staff-queue-heading"
-          className="t-section !normal-case !tracking-normal !text-sm text-[rgb(var(--color-text-muted))] light:text-slate-600 flex items-center gap-2"
-        >
+        <h3 id="staff-queue-heading" className={`${SECTION_TITLE} flex items-center gap-2`}>
           <UserCheck className="w-3.5 h-3.5" aria-hidden="true" /> Teacher and school requests
         </h3>
         <button
@@ -210,7 +211,7 @@ const StaffRegistrationQueue = ({
           Refresh requests
         </button>
       </div>
-      <p className="text-[11px] text-[rgb(var(--color-text-dim))] light:text-slate-600 mb-3 max-w-xl">
+      <p className="text-xs text-muted light:text-slate-600 mb-3">
         Verify the applicant’s staff role and school before approving access.
       </p>
       {error ? (
@@ -227,7 +228,7 @@ const StaffRegistrationQueue = ({
           No pending requests.
         </p>
       ) : (
-        <ul className="space-y-3">
+        <ul className={`grid gap-3 ${requests.length > 1 ? 'lg:grid-cols-2' : ''}`}>
           {requests.map((request) => (
             <ReviewRequest
               key={`${request.user_id}:${request.kind}:${request.requested_at}`}

@@ -193,7 +193,13 @@ const SeatTable: React.FC<{
 }> = ({ usage, costPerCallAud, seatPriceAud }) => {
   const costSet = costPerCallAud !== null;
   return (
-    <div className="overflow-x-auto custom-scrollbar rounded-lg border border-white/10 light:border-slate-200">
+    // Ten columns scroll sideways on a phone, so the box takes focus for the arrow keys.
+    <div
+      role="region"
+      aria-label="Seat usage by school"
+      tabIndex={0}
+      className="overflow-x-auto custom-scrollbar rounded-lg border border-white/10 light:border-slate-200"
+    >
       <table className="w-full min-w-[40rem]">
         <caption className="sr-only">
           Seat usage by licensed school over the last {usage.days} days
@@ -304,7 +310,13 @@ const SeatEconomics: React.FC = () => {
       <div className="mt-4 space-y-4">
         <HowToRead />
 
-        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Window">
+        {/* A track with a raised tile. Without the track the light theme's white tile
+            vanished into the white card and the other button looked chosen. */}
+        <div
+          className="inline-flex max-w-full items-center gap-1 rounded-xl border border-edge bg-[rgb(var(--color-bg-surface-inset))] light:bg-slate-200 p-1"
+          role="group"
+          aria-label="Window"
+        >
           {SEAT_USAGE_WINDOWS.map((window) => (
             <button
               key={window}
@@ -313,8 +325,8 @@ const SeatEconomics: React.FC = () => {
               onClick={() => setDays(window)}
               className={`min-h-[44px] px-4 py-2 rounded-lg text-sm font-bold transition-all ${
                 days === window
-                  ? 'bg-white/[0.12] text-[rgb(var(--color-text-primary))] light:bg-white light:text-slate-900 light:shadow-sm'
-                  : 'bg-[rgb(var(--color-bg-surface-inset))] light:bg-slate-200 text-[rgb(var(--color-text-primary))] light:text-slate-900 hover:bg-white/10 light:hover:bg-slate-300'
+                  ? 'bg-white/[0.12] text-[rgb(var(--color-text-primary))] ring-1 ring-white/25 light:bg-white light:text-slate-900 light:shadow-sm light:ring-slate-500'
+                  : 'text-[rgb(var(--color-text-secondary))] light:text-slate-700 hover:text-[rgb(var(--color-text-primary))] light:hover:text-slate-900'
               }`}
             >
               Last {window} days
