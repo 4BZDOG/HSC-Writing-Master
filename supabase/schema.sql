@@ -300,12 +300,12 @@ $$;
 
 create or replace function public.is_admin()
 returns boolean language sql stable as $$
-  select public.current_role() = 'admin';
+  select coalesce(public.current_role() = 'admin', false);
 $$;
 
 create or replace function public.is_reviewer()
 returns boolean language sql stable as $$
-  select public.current_role() in ('admin', 'teacher');
+  select coalesce(public.current_role() in ('admin', 'teacher'), false);
 $$;
 
 -- ----------------------------------------------------------------------------
