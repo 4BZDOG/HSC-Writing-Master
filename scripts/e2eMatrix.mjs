@@ -17,23 +17,18 @@
  * `tests/unit/e2eMatrix.test.ts` pins that the two agree.
  *
  * A project's shard count is a cost/benefit call. Each extra shard buys back
- * test time but pays a leg's fixed set-up again (checkout, the dependency
- * restore, the browser image), and the hosted-runner pool is finite, so a push to
- * main should keep its legs well under the concurrency cap. Measured on 24 Dec
- * 2026 (one worker per WebKit and Mobile Safari leg, two per Chromium leg):
- * desktop WebKit took 34 minutes for 59 of its 118 tests, Mobile Safari 18
- * minutes for 59, and Chromium 19 minutes for all 118. Split as below, those
- * come to roughly 17, 12 and 10 minutes a leg, so the browser tests stop being
- * the longest wait on a pull request or a push to main.
- * Move the numbers when the per-leg times in a run's log say a leg has become
- * the long pole again.
+ * test time but pays a leg's fixed set-up again (the browser image, checkout,
+ * the dependency restore, the build), and the hosted-runner pool is finite.
+ * Playwright splits by test count, not by time, so a file of slow tests can make
+ * one shard the long pole however many there are: look for those tests before
+ * adding a shard. Move the numbers when the per-leg times in a run's log say so.
  */
 
 /** @typedef {{ project: string, engine: 'chromium'|'webkit'|'firefox', servers: 'default'|'supabase'|'test-site', shards: number, fast: boolean }} E2eProject */
 
 /**
  * `project` is the Playwright project name, `engine` the browser that has to be
- * installed for it, and `servers` which Vite dev server the project talks to
+ * installed for it, and `servers` which app server the project talks to
  * (the Supabase and test-site projects each need their own server, with its env).
  *
  * @type {E2eProject[]}

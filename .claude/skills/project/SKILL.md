@@ -60,9 +60,16 @@ about 20 seconds.
 CI runs one job per Playwright project, side by side, not one long job. The legs
 come from `scripts/e2eMatrix.mjs` (`node scripts/e2eMatrix.mjs pull_request`
 prints a PR's, `push` prints main's); a pull request runs Chromium, Mobile
-Safari and the Supabase project, and a push to main adds Firefox, desktop WebKit
-and Mobile Chrome. The slow WebKit pair is split into shards. A gate job keeps
-the check name **E2E Tests**, so anything waiting on that name still finds it.
+Safari, the Supabase project and the test site, and a push to main adds Firefox,
+desktop WebKit and Mobile Chrome. The slow engines are split into shards. A gate
+job keeps the check name **E2E Tests**, so anything waiting on that name still
+finds it. A spec that behaves differently on Firefox or Mobile Chrome therefore
+passes its pull request and fails on main: before merging one, run every browser
+on the branch from the Actions tab (Build & Test, Run workflow).
+
+CI tests a production build (`PW_TARGET=build`), not the dev server, because the
+dev server sends some 360 modules per page load. Locally the dev server is the
+default; add `PW_TARGET=build` to reproduce a failure that only CI shows.
 
 To run one leg locally: `npx playwright test --project=chromium` (add
 `--shard=1/2` for half of it). Only Chromium is installed in the development
