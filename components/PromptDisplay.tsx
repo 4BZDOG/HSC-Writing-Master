@@ -70,10 +70,8 @@ import { ownTextPracticePrompt, ownTextQuestion } from '../utils/ownTextAnswer';
 import { useOwnTextAnswer } from '../hooks/useOwnTextAnswer';
 import PastHscScenario from './PastHscScenario';
 import { splitPastHscScenario } from '../utils/pastHscScenario';
-import OutcomeDetailModal from './OutcomeDetailModal';
 import AiBusyOverlay from './AiBusyOverlay';
 import LoadingIndicator from './LoadingIndicator';
-import FlagContentModal from './FlagContentModal';
 import { TERM_CHIP_RESTING } from '../utils/termChrome';
 import { withIndefiniteArticle } from '../utils/grammar';
 import { canStepReadingSize, stepReadingSize } from '../utils/readingSize';
@@ -82,6 +80,10 @@ import { reservePdfExport } from '../services/pdfExportQuota';
 import { splitQuestionStem } from '../utils/questionStem';
 import { capOutcomeLinks } from '../utils/outcomeCodes';
 import BandSpinner from './BandSpinner';
+import { lazyDialog } from './lazyDialog';
+
+const FlagContentModal = lazyDialog(() => import('./FlagContentModal'));
+const OutcomeDetailModal = lazyDialog(() => import('./OutcomeDetailModal'));
 
 interface PromptDisplayProps {
   prompt: Prompt;

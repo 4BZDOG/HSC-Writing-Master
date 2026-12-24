@@ -16,7 +16,6 @@ import PromptDisplay from './PromptDisplay';
 import ReferenceMaterials, { MarkingGuidePanel, SyllabusTermsPanel } from './ReferenceMaterials';
 import ExamConditionsPlacard from './ExamConditionsPlacard';
 import { Lock } from 'lucide-react';
-import CommandTermGuideModal from './CommandTermGuideModal';
 import Breadcrumb from './Breadcrumb';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
 import { findAndUpdateItem } from '../utils/stateUtils';
@@ -48,6 +47,7 @@ import { READING_SIZE_DEFAULT } from '../utils/readingSize';
 import FocusSplitter from './FocusSplitter';
 import { buildAssignmentLink } from '../utils/assignmentLink';
 import { useFocusArrangement } from '../hooks/useFocusArrangement';
+import { lazyDialog } from './lazyDialog';
 import {
   FOCUS_FILL_MIN_WIDTH,
   FOCUS_SIDE_CARD_HEIGHT,
@@ -68,6 +68,8 @@ import {
   whenAncestorsSettle,
   writeFocusPromptHeight,
 } from '../utils/focusLayout';
+
+const CommandTermGuideModal = lazyDialog(() => import('./CommandTermGuideModal'));
 
 const useKeyboardShortcuts = (shortcuts: { [key: string]: (e: KeyboardEvent) => void }) => {
   useEffect(() => {

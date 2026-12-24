@@ -94,12 +94,9 @@ import {
   ZONE_FIGURE,
   ZONE_LABEL,
 } from '../utils/sampleAnswerChrome';
-import SampleAnswerGeneratorModal from './SampleAnswerGeneratorModal';
 import SampleAnswerRevisionModal from './SampleAnswerRevisionModal';
 import SampleAnswerEditorModal from './SampleAnswerEditorModal';
-import RecalibrateSamplesModal from './RecalibrateSamplesModal';
 import ConfirmationModal from './ConfirmationModal';
-import FlagContentModal from './FlagContentModal';
 import { READING_SIZE_DEFAULT, canStepReadingSize, stepReadingSize } from '../utils/readingSize';
 import {
   ChevronDown,
@@ -141,6 +138,11 @@ import { PlusLockChip } from './UpgradeModal';
 import type { SyllabusKeywordContext } from '../services/geminiService';
 import { marksLabel } from '../utils/marksLabel';
 import BandSpinner from './BandSpinner';
+import { lazyDialog } from './lazyDialog';
+
+const FlagContentModal = lazyDialog(() => import('./FlagContentModal'));
+const RecalibrateSamplesModal = lazyDialog(() => import('./RecalibrateSamplesModal'));
+const SampleAnswerGeneratorModal = lazyDialog(() => import('./SampleAnswerGeneratorModal'));
 
 /** Words in an exemplar, counted the way the live word guide counts a draft. */
 const countWords = (text: string | undefined): number =>

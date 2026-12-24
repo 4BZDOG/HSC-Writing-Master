@@ -1,5 +1,5 @@
 import path from 'path';
-import { readFileSync } from 'fs';
+import { existsSync, readFileSync, statSync } from 'fs';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { isIndexable, resolveSiteUrl, robotsTxt, seoHeadTags, sitemapXml } from './utils/seo';
@@ -310,6 +310,54 @@ function apiDevProxy(): Plugin {
   };
 }
 
+/**
+ * Every app module the entry reaches through STATIC imports, found by reading
+ * the import statements at config time rather than asking Rollup.
+ *
+ * Rollup's `manualChunks` runs while modules are still loading, before the
+ * module graph is complete, so it cannot tell which modules the first load
+ * needs. A dynamic `import()` does not count, because that is how lazy code is
+ * reached. A type-only import is erased, so it does not count either.
+ * Over-counting is harmless here (a module is only pinned to `core`), and
+ * `checkChunkInitOrder` catches any cycle a wrong answer would create.
+ */
+const STATIC_IMPORT =
+  /(?:^|\n)\s*(?:import|export)\s+(?!type\s)(?:[^'";]*?\sfrom\s+)?['"]([^'"]+)['"]/g;
+
+const staticAppModules = (entry: string): Set<string> => {
+  const reached = new Set<string>();
+  const resolveSpecifier = (from: string, spec: string): string | null => {
+    let base: string;
+    if (spec.startsWith('.')) base = path.resolve(path.dirname(from), spec);
+    else if (spec.startsWith('@/')) base = path.resolve(__dirname, spec.slice(2));
+    else return null;
+    for (const candidate of [
+      base,
+      `${base}.ts`,
+      `${base}.tsx`,
+      `${base}/index.ts`,
+      `${base}/index.tsx`,
+    ]) {
+      if (existsSync(candidate) && statSync(candidate).isFile()) return candidate;
+    }
+    return null;
+  };
+  const stack = [entry];
+  while (stack.length) {
+    const file = stack.pop() as string;
+    if (reached.has(file)) continue;
+    reached.add(file);
+    if (!/\.(?:ts|tsx)$/.test(file)) continue;
+    for (const match of readFileSync(file, 'utf8').matchAll(STATIC_IMPORT)) {
+      const next = resolveSpecifier(file, match[1]);
+      if (next) stack.push(next);
+    }
+  }
+  return reached;
+};
+
+let eagerAppModules: Set<string> | null = null;
+
 export default defineConfig(({ mode }) => {
   // Load all env vars (including non-VITE_ server-side keys) for the dev proxy.
   const env = loadEnv(mode, process.cwd(), '');
@@ -366,7 +414,14 @@ export default defineConfig(({ mode }) => {
       minify: 'esbuild',
       rollupOptions: {
         output: {
-          manualChunks(id) {
+          manualChunks(id, api) {
+            // Whether a module is in the entry's STATIC import graph, which is the
+            // only code a student downloads before the app is interactive. A
+            // feature chunk that also holds lazy code is preloaded whole, so lazy
+            // modules must not be pinned into one of the eager feature chunks below.
+            if (!eagerAppModules)
+              eagerAppModules = staticAppModules(path.resolve(__dirname, 'index.tsx'));
+            const eager = eagerAppModules.has(id);
             if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {
               return 'vendor';
             }
@@ -378,6 +433,16 @@ export default defineConfig(({ mode }) => {
             // Keep the (large, lazily imported) PDF engine in its own chunk so
             // it never rides along with the eager vendor bundle.
             if (id.includes('node_modules/jspdf')) {
+              return 'pdf-engine';
+            }
+
+            // The app's own PDF layout code (pdf/*.ts) goes into the same lazy
+            // chunk. Without a home of its own, Rollup folded it into `modals`
+            // once the marking screen stopped importing it statically, and the
+            // entry then had to preload that whole chunk. `reportModel` is the
+            // exception: the settings code reads its option lists on the first
+            // load, so it stays in the eager graph.
+            if (/\/pdf\/(?!reportModel\.ts$)[^/]+\.ts$/.test(id)) {
               return 'pdf-engine';
             }
 
@@ -456,7 +521,12 @@ export default defineConfig(({ mode }) => {
             // admin bundle stayed in every student's eager preload graph
             // even after its components went lazy.
             if (id.includes('/services/') || id.includes('/utils/') || id.includes('/hooks/')) {
-              return 'core';
+              // Only what the entry reaches. Pinning all of it here put ~370 kB of
+              // lazily used services and utils (the demo cohort, billing overview,
+              // data rights, class analytics) into the first load. The rest goes to
+              // one lazy `shared` chunk, so a dialog that imports a helper also used
+              // by the admin tools does not drag the admin tools in with it.
+              return eager ? 'core' : 'shared';
             }
 
             if (id.includes('/components/dataManager/')) {
@@ -464,7 +534,7 @@ export default defineConfig(({ mode }) => {
             }
 
             if (id.includes('/components/Workspace') || id.includes('/components/Evaluation')) {
-              return 'workspace';
+              return eager ? 'workspace' : undefined;
             }
 
             if (
@@ -472,7 +542,7 @@ export default defineConfig(({ mode }) => {
               id.includes('/components/SampleAnswer') ||
               id.includes('/components/ReferenceMaterials')
             ) {
-              return 'prompts';
+              return eager ? 'prompts' : undefined;
             }
 
             // The dialogs AppModals opens on demand, in one chunk of their own.
@@ -486,6 +556,15 @@ export default defineConfig(({ mode }) => {
             ) {
               return 'modals';
             }
+
+            // Plain-TypeScript modules the entry reaches statically (a rewrite helper,
+            // a legal text constant) go into `core` with the other shared code. Left
+            // to Rollup, such a leaf lands in whichever feature chunk imports it
+            // first, and then `core` and that chunk import each other, the cycle
+            // `checkChunkInitOrder` exists to catch. Components stay where Rollup
+            // puts them: the entry imports the feature chunks, so pinning a component
+            // to `core` would make `core` import them back.
+            if (eager && id.endsWith('.ts')) return 'core';
           },
         },
       },

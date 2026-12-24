@@ -162,11 +162,29 @@ for (const file of files) {
   visit(sf);
 }
 
+/*
+ * Modules whose EXPORTS may be read at module init from anywhere. Keyed by the
+ * module the value comes from, not the reading file, because one leaf is used
+ * by many files. Only a module that imports nothing from the app can go here.
+ */
+const SAFE_SOURCES = [
+  {
+    from: 'lazyDialog',
+    reason:
+      'A leaf: it imports only React, which lives in the vendor chunk and imports nothing from ' +
+      'the app, so no chunk cycle can run through it.',
+  },
+];
+const safeSource = (f) => SAFE_SOURCES.find((k) => f.from.endsWith(`/${k.from}`));
+
 const safeFor = (file) => KNOWN_SAFE.find((k) => k.file === file);
-const review = findings.filter((f) => !safeFor(f.file));
+const isSafe = (f) => !!safeFor(f.file) || !!safeSource(f);
+const review = findings.filter((f) => !isSafe(f));
 
 if (process.argv.includes('--json')) {
-  console.log(JSON.stringify({ review, accepted: findings.filter((f) => safeFor(f.file)) }, null, 2));
+  console.log(
+    JSON.stringify({ review, accepted: findings.filter((f) => safeFor(f.file)) }, null, 2)
+  );
   process.exit(0);
 }
 
@@ -191,12 +209,17 @@ if (review.length === 0) {
   }
 }
 
-const accepted = group(findings.filter((f) => safeFor(f.file)));
+const accepted = group(findings.filter((f) => isSafe(f) && safeFor(f.file)));
 if (accepted.length > 0) {
   console.log('Accepted as safe:');
   for (const [file, hits] of accepted) {
     console.log(`  ${file} (${hits.length}) — ${safeFor(file).reason}`);
   }
+}
+const acceptedSource = findings.filter((f) => !safeFor(f.file) && safeSource(f));
+if (acceptedSource.length > 0) {
+  console.log(`Accepted as safe (read from a leaf module, ${acceptedSource.length} read(s)):`);
+  console.log(`  ${safeSource(acceptedSource[0]).from} — ${safeSource(acceptedSource[0]).reason}`);
 }
 
 /*

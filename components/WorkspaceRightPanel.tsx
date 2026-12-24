@@ -4,10 +4,7 @@ import Editor from './Editor';
 import DraftCheck from './DraftCheck';
 import { insertIntoDraft } from '../utils/insertIntoDraft';
 import WritingMetricsDashboard from './WritingMetricsDashboard';
-import EvaluationResultModal from './EvaluationResultModal';
-import ImprovementReviewModal from './ImprovementReviewModal';
 import TryAgainBrief from './TryAgainBrief';
-import AttemptHistoryModal from './AttemptHistoryModal';
 import { markDraftAdoptedAi } from '../utils/attemptProgress';
 import EvaluationProgressBar from './EvaluationProgressBar';
 import { AlertTriangle, LogIn, Sparkles } from 'lucide-react';
@@ -32,6 +29,11 @@ import type { AppGeminiHandlers } from '../hooks/appHandlerTypes';
 import { MARKING_TOAST_SLOT, type ShowToast } from '../hooks/useToast';
 import { expectsCodeAnswer, promptInvolvesCode } from '../utils/codeAnswer';
 import BandSpinner from './BandSpinner';
+import { lazyDialog } from './lazyDialog';
+
+const AttemptHistoryModal = lazyDialog(() => import('./AttemptHistoryModal'));
+const ImprovementReviewModal = lazyDialog(() => import('./ImprovementReviewModal'));
+const EvaluationResultModal = lazyDialog(() => import('./EvaluationResultModal'));
 
 /** Apple keyboards say ⌘; everything else says Ctrl. Read once — it cannot
  *  change while the page is open. */

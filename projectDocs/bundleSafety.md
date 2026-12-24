@@ -121,9 +121,16 @@ Chunking is a performance decision (the sentence above still holds — never fix
 correctness bug by rearranging it). The current split is deliberate, and two of
 its rules exist to keep bytes out of the _eager_ graph rather than to tidy the
 build output. Measured at the time of writing: **524.5 kB → 442.0 kB gzipped**
-on first load.
+on first load. After the lazy-dialog and shared-chunk round (Dec 2026): **516 kB →
+408 kB gzipped, 1682 kB → 1327 kB raw**, with the same eight preloaded chunks.
 
-- **`core` — every `services/`, `utils/` and `hooks/` module.** Without it,
+- **`core` — every `services/`, `utils/` and `hooks/` module the entry reaches
+  through static imports, and every plain `.ts` module it reaches.** The rest of
+  those folders go to one lazy `shared` chunk, so a dialog that imports a helper
+  also used by the admin tools no longer pulls the admin tools in. Which modules
+  the entry reaches is read from the import statements in `vite.config.ts`
+  (`staticAppModules`), not from Rollup: `manualChunks` runs before the module
+  graph is complete. Without the pin for the eager set, Rollup
   Rollup folds a shared module into whichever feature chunk imports it, and one
   eager importer then drags that whole chunk into the preload graph. That is
   exactly how `agreementService`, `errorHandler` and `quotaService` ended up
@@ -135,6 +142,18 @@ on first load.
   272 kB of `@google/genai` back into first load.
 - **`supabase` and `zod` have their own chunks** so a change to a question
   component cannot invalidate a cached copy of the client library.
+- **`pdf-engine` holds jsPDF and the app's `pdf/` layout code.** Only
+  `pdf/reportModel.ts` stays eager, because the settings code reads its option
+  lists. Both exporters load their module on the first export, not on open.
+- **Dialogs that open on demand use `lazyDialog`** (`components/lazyDialog.tsx`).
+  It loads the dialog the first time `isOpen` turns true and then keeps it
+  mounted, so its state survives a close. Use it for any `isOpen` dialog that is
+  not on the first screen. A dialog loads on its first open, so tests that check
+  it must wait for it (`findByRole`).
+- A lazy module must not be pinned into a feature chunk that is eager
+  (`workspace`, `prompts`). Those rules now apply only to eager modules. A
+  lazy-only chunk such as `modals` or `admin` may be preloaded only by mistake,
+  and `checkEagerChunks` is what catches it.
 
 Two related rules live outside this file but belong to the same budget:
 
@@ -147,6 +166,7 @@ Two related rules live outside this file but belong to the same budget:
   already role-gated, so lazy loading costs an admin one round trip on first
   open and saves every student the entire chunk.
 
-There is no automated size gate. To check the eager total after a change, build
-and sum the gzipped size of everything `dist/index.html` references — those are
-the bytes a student waits for before the app paints.
+`npm run check:build` prints the eager total (`checkEagerChunks.mjs`): the sum of
+everything `dist/index.html` references, which is the code a student waits for
+before the app paints. It does not fail on size, only on a lazy chunk rejoining
+the first load.
