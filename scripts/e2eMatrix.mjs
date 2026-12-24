@@ -31,8 +31,9 @@
  * installed for it, and `servers` which app server the project talks to
  * (the Supabase and test-site projects each need their own server, with its env).
  * `workers` is how many tests the leg runs at once on its 4-vCPU runner. A starved
- * worker fails as a timeout rather than as slowness, and WebKit is the heaviest of
- * the three, so it gets one fewer.
+ * worker fails as a timeout rather than as slowness. WebKit gets one: a single test
+ * keeps most of the runner busy, so with two each took about twice as long, one
+ * Mobile Safari shard finished no sooner, and more tests needed a retry.
  *
  * @type {E2eProject[]}
  */
@@ -50,7 +51,7 @@ export const E2E_PROJECTS = [
     engine: 'webkit',
     servers: 'default',
     shards: 3,
-    workers: 2,
+    workers: 1,
     fast: true,
   },
   {
@@ -70,7 +71,7 @@ export const E2E_PROJECTS = [
     fast: true,
   },
   { project: 'firefox', engine: 'firefox', servers: 'default', shards: 1, workers: 3, fast: false },
-  { project: 'webkit', engine: 'webkit', servers: 'default', shards: 4, workers: 2, fast: false },
+  { project: 'webkit', engine: 'webkit', servers: 'default', shards: 4, workers: 1, fast: false },
   {
     project: 'Mobile Chrome',
     engine: 'chromium',
