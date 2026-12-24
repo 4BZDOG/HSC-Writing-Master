@@ -26,6 +26,8 @@ import {
   createBackup,
   loadCoursesFromDB,
   saveCoursesMerged,
+  foldCourseChanges,
+  forgetFullRecord,
   readCoursesRev,
   readStoredCourses,
   StorageStatus,
@@ -589,6 +591,7 @@ export const useSyllabusData = ({
         let dataToLoad = loadResult.data;
 
         if (savedVersion !== DATA_VERSION) {
+          forgetFullRecord(cacheScope);
           dataToLoad = runMigrations(dataToLoad, savedVersion);
           // A returning browser never runs discovery again, so shipped courses it is
           // missing are added here, and unedited copies are brought up to date. The
@@ -794,6 +797,13 @@ export const useSyllabusData = ({
             mergeOrAddTopic(targetCourse.topics, importedTopic);
           });
         });
+
+        // A library that starts here is the shipped files of this version. Unrecorded, the next
+        // visit took it for one from before versions, ran every migration over it, and downloaded
+        // all the course files a second time to bring it up to date.
+        if (courses.length === 0 && coursesAdded > 0) {
+          safeSetItem(STORAGE_KEYS.DATA_VERSION, DATA_VERSION);
+        }
 
         setDiscoveredDocs((existingDocs) =>
           existingDocs.filter(
@@ -1090,6 +1100,23 @@ export const useSyllabusData = ({
     saveTimerRef.current = handler;
     return () => clearTimeout(handler);
   }, [courses, isReady, cacheScope, writeCourses]);
+
+  // Leaving the tab folds the courses saved since the last full write back into it
+  // (foldCourseChanges). On a timer, so that it follows the draft the workspace writes on the same
+  // event: that small write is the one that has to land if the page is going.
+  useEffect(() => {
+    if (!isReady) return;
+    const fold = () => setTimeout(() => void foldCourseChanges(cacheScope), 0);
+    const onHidden = () => {
+      if (document.visibilityState === 'hidden') fold();
+    };
+    document.addEventListener('visibilitychange', onHidden);
+    window.addEventListener('blur', fold);
+    return () => {
+      document.removeEventListener('visibilitychange', onHidden);
+      window.removeEventListener('blur', fold);
+    };
+  }, [isReady, cacheScope]);
 
   // Coming back into view takes what another tab has written (see pullForeignDrafts).
   useEffect(() => {

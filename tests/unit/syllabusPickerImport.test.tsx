@@ -40,6 +40,9 @@ import {
   loadCoursesFromDB,
   saveCoursesToDB as saveCoursesToDBImport,
   createBackup as createBackupImport,
+  DATA_VERSION,
+  safeSetItem,
+  STORAGE_KEYS,
 } from '../../utils/storageUtils';
 
 const saveCoursesToDB = saveCoursesToDBImport as unknown as ReturnType<typeof vi.fn>;
@@ -87,6 +90,34 @@ describe('useSyllabusData — importing from the syllabus picker', () => {
     expect(ok).toBe(true);
     expect(showToast).toHaveBeenCalledWith('Added 1 syllabus.', 'success');
     expect(result.current.courses.map((c) => c.id)).toEqual(['course-1', 'course-2']);
+  });
+
+  /**
+   * Left unrecorded, the next visit read the library as one from before versions: it ran every
+   * migration over it and downloaded all the course files again.
+   */
+  it('records the data version of a library that starts here, and of no other', async () => {
+    saveCoursesToDB.mockResolvedValue('IndexedDB');
+    const recorded = () =>
+      vi.mocked(safeSetItem).mock.calls.filter(([key]) => key === STORAGE_KEYS.DATA_VERSION);
+
+    const existing = renderHook(() => useSyllabusData({ showToast: vi.fn() }));
+    await waitFor(() => expect(existing.result.current.isReady).toBe(true));
+    await act(async () => {
+      await existing.result.current.importDiscoveredDocs([courseDoc('course-2', 'Biology')]);
+    });
+    expect(recorded()).toEqual([]);
+    existing.unmount();
+
+    vi.mocked(loadCoursesFromDB).mockResolvedValue(null);
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('offline')));
+    const fresh = renderHook(() => useSyllabusData({ showToast: vi.fn() }));
+    await waitFor(() => expect(fresh.result.current.isReady).toBe(true));
+    await act(async () => {
+      await fresh.result.current.importDiscoveredDocs([courseDoc('course-2', 'Biology')]);
+    });
+    expect(recorded()).toEqual([[STORAGE_KEYS.DATA_VERSION, DATA_VERSION]]);
+    vi.unstubAllGlobals();
   });
 
   it('still says nothing was added when every topic is missing its course', async () => {

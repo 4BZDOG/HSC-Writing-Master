@@ -36,26 +36,44 @@ export const fetchCurriculumRevision = async (): Promise<number | null> => {
 export const savedCopyKey = (revision: number, dataVersion: string): string =>
   `${revision}|${dataVersion}`;
 
+const holdsOpenedSamples = (course: Course): boolean =>
+  course.topics.some((topic) =>
+    topic.subTopics.some((sub) =>
+      sub.dotPoints.some((dot) =>
+        dot.prompts.some(
+          (prompt) =>
+            prompt.sampleAnswers?.length !== 0 || prompt.pendingSampleAnswersId !== prompt.id
+        )
+      )
+    )
+  );
+
+const clearSamples = (course: Course): Course => ({
+  ...course,
+  topics: course.topics.map((topic) => ({
+    ...topic,
+    subTopics: topic.subTopics.map((sub) => ({
+      ...sub,
+      dotPoints: sub.dotPoints.map((dot) => ({
+        ...dot,
+        prompts: dot.prompts.map((prompt) => ({
+          ...prompt,
+          sampleAnswers: [],
+          pendingSampleAnswersId: prompt.id,
+        })),
+      })),
+    })),
+  })),
+});
+
 /**
  * The curriculum as a deferred-sample load builds it: no sample answers, each
  * question waiting to fetch them when it is opened. Drafts and everything else
  * are kept as they are.
+ *
+ * A course already in that state, which is every course the student did not open,
+ * is the same object it was, so the next save can tell that it has not changed
+ * (utils/courseChanges.ts).
  */
 export const withDeferredSamples = (courses: Course[]): Course[] =>
-  courses.map((course) => ({
-    ...course,
-    topics: course.topics.map((topic) => ({
-      ...topic,
-      subTopics: topic.subTopics.map((sub) => ({
-        ...sub,
-        dotPoints: sub.dotPoints.map((dot) => ({
-          ...dot,
-          prompts: dot.prompts.map((prompt) => ({
-            ...prompt,
-            sampleAnswers: [],
-            pendingSampleAnswersId: prompt.id,
-          })),
-        })),
-      })),
-    })),
-  }));
+  courses.map((course) => (holdsOpenedSamples(course) ? clearSamples(course) : course));

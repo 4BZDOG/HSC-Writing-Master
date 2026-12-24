@@ -342,3 +342,62 @@ describe('persistNow', () => {
     expect(storedDraft('p2')).toBe('pending');
   });
 });
+
+describe('a library of several courses', () => {
+  const several = (): Course[] =>
+    Array.from({ length: 6 }, (_, i) => {
+      const [course] = library();
+      return { ...course, id: `course-${i + 1}`, name: `Course ${i + 1}` };
+    });
+  const keysWritten = () => fake.writes.filter((w) => w.store === 'main_store').map((w) => w.key);
+  const hide = (state: 'hidden' | 'visible') => {
+    vi.spyOn(document, 'visibilityState', 'get').mockReturnValue(state);
+    document.dispatchEvent(new Event('visibilitychange'));
+  };
+
+  beforeEach(() => {
+    fake.stores.get('main_store')!.set('courses_data', several());
+  });
+
+  it('autosaves only the course being written in', async () => {
+    const tab = await openTab();
+    typeIn(tab.result, 'p1', 'my draft');
+    await waitFor(() => expect(keysWritten()).toEqual(['courses_changed', 'courses_rev']), {
+      timeout: 4000,
+    });
+    tab.unmount();
+
+    const reopened = await openTab();
+    expect(promptIn(reopened.result.current.courses, 'p1').userDraft).toBe('my draft');
+  });
+
+  it.each([
+    ['the tab is hidden', () => hide('hidden')],
+    ['another window is used', () => window.dispatchEvent(new Event('blur'))],
+  ])('makes the full record complete when %s', async (_, leave) => {
+    const tab = await openTab();
+    typeIn(tab.result, 'p1', 'saved a moment ago');
+    await act(async () => void (await tab.result.current.persistNow()));
+    expect(storedDraft('p1')).toBeUndefined();
+
+    // The last words, written on the same event the workspace writes them on.
+    await act(async () => {
+      leave();
+      void tab.result.current.persistNow((draft) => {
+        promptIn(draft, 'p1').userDraft = 'saved on the way out';
+      });
+    });
+    await waitFor(() => expect(storedDraft('p1')).toBe('saved on the way out'));
+    expect(fake.stores.get('main_store')!.has('courses_changed')).toBe(false);
+  });
+
+  it('writes the full record after an upgrade has changed the library', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.DATA_VERSION, JSON.stringify('2.20.0'));
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('offline')));
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    const tab = await openTab();
+    await waitFor(() => expect(keysWritten()).toContain('courses_data'), { timeout: 4000 });
+    expect(stored()).toEqual(tab.result.current.courses);
+    vi.unstubAllGlobals();
+  });
+});
