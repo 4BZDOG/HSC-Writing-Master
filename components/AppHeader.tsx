@@ -236,4 +236,5 @@ const AppHeader: React.FC<AppHeaderProps> = ({
   );
 };
 
-export default AppHeader;
+// Memoised: App renders on every keystroke in the response, and the header shows none of it.
+export default React.memo(AppHeader);

@@ -788,6 +788,69 @@ test.describe('workspace card chrome', () => {
   });
 
   /**
+   * Moving the caret through a response longer than the card. The line is read from the layer
+   * that sizes the writing area, so this pins the reading against where the letters really are,
+   * at the start, on a wrapped line in the middle and at the end.
+   */
+  test('the caret stays in view as it moves through a long response', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 700 });
+    await openWorkspace(page);
+    await page.waitForTimeout(900);
+    const area = page.locator('textarea[data-writing-response]');
+    await area.click();
+
+    const line =
+      'The scientist weighs the evidence for each claim, then explains why the second study is the stronger of the two. ';
+    const text = `${line.repeat(3).trim()}\n\n`.repeat(8);
+    await area.evaluate((el: HTMLTextAreaElement, value) => {
+      Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value')!.set!.call(el, value);
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+    }, text);
+
+    // Puts the caret one place past `at`, then steps back onto it with a real key press.
+    const caretLineAt = async (at: number) => {
+      await area.evaluate((el: HTMLTextAreaElement, pos) => {
+        el.focus();
+        el.setSelectionRange(pos, pos);
+      }, at + 1);
+      await page.keyboard.press('ArrowLeft');
+      await twoFrames(page);
+      return area.evaluate((el: HTMLTextAreaElement) => {
+        const body = el.closest('[class*="overflow-y-auto"]') as HTMLElement;
+        // The visible words, in the highlights layer: walk its text to the caret.
+        const layer = el.nextElementSibling as HTMLElement;
+        const walker = document.createTreeWalker(layer, NodeFilter.SHOW_TEXT);
+        let left = el.selectionStart;
+        let node = walker.nextNode() as Text | null;
+        while (node && left >= node.length) {
+          left -= node.length;
+          node = walker.nextNode() as Text | null;
+        }
+        if (!node) return null;
+        const range = document.createRange();
+        range.setStart(node, left);
+        range.setEnd(node, left + 1);
+        const glyph = range.getBoundingClientRect();
+        const view = body.getBoundingClientRect();
+        return {
+          scrolls: body.scrollHeight > body.clientHeight + 1,
+          above: glyph.top - view.top,
+          below: view.bottom - glyph.bottom,
+        };
+      });
+    };
+
+    const middle = text.indexOf('second study', Math.floor(text.length / 2));
+    for (const at of [text.length - 8, 4, middle, text.length - 8, middle, 4]) {
+      const caret = await caretLineAt(at);
+      expect(caret, `the letter at ${at} is on the page`).not.toBeNull();
+      expect(caret!.scrolls, 'the response is longer than the card').toBe(true);
+      expect(caret!.above, `the caret at ${at} is below the top edge`).toBeGreaterThanOrEqual(0);
+      expect(caret!.below, `the caret at ${at} is above the bottom edge`).toBeGreaterThanOrEqual(0);
+    }
+  });
+
+  /**
    * A response is only worth marking if the student wrote it, so the writing
    * surface refuses pasted text — and the exemplars offer a student no
    * one-click route around it.

@@ -122,7 +122,7 @@ const FocusAreaEditorModal = lazyDialog(() => import('./FocusAreaEditorModal'));
 /** How long the course list may be arriving before the wait says it may be slow. */
 const SLOW_COURSES_MS = 3000;
 
-interface PromptSelectorProps {
+export interface PromptSelectorProps {
   courses: Course[];
   /** The signed-in viewer. Needed to tell which courses are locked for them (course unlocks). */
   user?: User | null;
@@ -2654,4 +2654,6 @@ const PromptSelector: React.FC<PromptSelectorProps> = ({
   );
 };
 
-export default PromptSelector;
+// Memoised: it sits beside the writing area and shows nothing the student types. App keeps its
+// callbacks stable for this.
+export default React.memo(PromptSelector);

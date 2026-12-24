@@ -621,7 +621,12 @@ const notifyEvalCount = (): void => {
 /** Subscribe to changes in the local free-evaluation mirror. */
 export const subscribeEvalCount = (listener: () => void): (() => void) => {
   evalCountListeners.add(listener);
+  // The count also moves with nobody writing it: the day turns over at midnight UTC, which is
+  // 10 or 11 in the morning in New South Wales, in the middle of a lesson. React compares the
+  // figure and draws nothing unless it changed.
+  const dayCheck = setInterval(listener, 60_000);
   return () => {
+    clearInterval(dayCheck);
     evalCountListeners.delete(listener);
   };
 };

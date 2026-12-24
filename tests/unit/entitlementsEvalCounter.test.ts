@@ -22,6 +22,7 @@ import {
   recordEvaluation,
   freeEvalsRemaining,
   isEvalLimitReached,
+  subscribeEvalCount,
   FREE_TIER_EVAL_LIMIT,
 } from '../../services/entitlements';
 
@@ -51,5 +52,32 @@ describe('free evaluation counter is per-account', () => {
 
     currentUsername = 'bob';
     expect(isEvalLimitReached()).toBe(false);
+  });
+});
+
+describe('the count when the day turns over', () => {
+  beforeEach(() => {
+    localStorage.clear();
+    currentUsername = 'alice';
+  });
+
+  // Midnight UTC is 10 or 11 in the morning in New South Wales. A chip that says "0 left today"
+  // has to change by itself then: the header no longer redraws with every letter typed.
+  it('is announced within a minute, with nobody marking or typing', () => {
+    vi.useFakeTimers({ now: new Date('2026-05-12T23:59:30Z') });
+    try {
+      for (let i = 0; i < FREE_TIER_EVAL_LIMIT; i++) recordEvaluation();
+      const seen: number[] = [];
+      const stop = subscribeEvalCount(() => seen.push(freeEvalsRemaining()));
+
+      vi.advanceTimersByTime(60_000);
+      expect(seen).toEqual([FREE_TIER_EVAL_LIMIT]);
+
+      stop();
+      vi.advanceTimersByTime(180_000);
+      expect(seen).toHaveLength(1);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
