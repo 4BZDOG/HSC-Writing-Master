@@ -57,41 +57,53 @@ const wantsServer = (kind: 'default' | 'supabase' | 'test-site'): boolean => {
 
 type WebServer = Extract<NonNullable<PlaywrightTestConfig['webServer']>, unknown[]>[number];
 
-/* Dev servers: the default mock-mode app, plus a Supabase-configured instance
-   (Vite bakes VITE_* env at serve time, so a separate server is the only way to
-   get isSupabaseConfigured=true). The stub URL never resolves — the spec
-   intercepts all requests to it. */
+/**
+ * What the tests run against: the dev server, or (`PW_TARGET=build`, which CI
+ * sets) a production build served by `vite preview`.
+ *
+ * The dev server sends the app as about 360 separate modules on every page
+ * load, and nearly every test starts with one. The build sends 16 files. It is
+ * also what ships, so a fault that only the bundler introduces fails here.
+ * Locally the dev server stays the default: it reloads as you edit.
+ */
+const testsBuild = process.env.PW_TARGET === 'build';
+
+/** One server on `port`. Vite bakes VITE_* in when it serves or builds, so each set of flags needs its own. */
+const appServer = (kind: string, port: number, env: Record<string, string> = {}): WebServer => {
+  const outDir = `node_modules/.e2e-build/${kind}`;
+  return {
+    command: testsBuild
+      ? `npx vite build --outDir ${outDir} --emptyOutDir --logLevel warn && npx vite preview --outDir ${outDir} --port ${port} --strictPort`
+      : `npm run dev -- --port ${port}`,
+    url: `http://localhost:${port}`,
+    reuseExistingServer: !process.env.CI,
+    // The build comes first, so allow longer than the default minute.
+    timeout: 180_000,
+    // The dev server always allows the demo accounts; a build has to be told to.
+    env: testsBuild ? { VITE_ENABLE_DEMO_AUTH: 'true', ...env } : env,
+  };
+};
+
+/* The default mock-mode app, a Supabase-configured one (the stub URL never
+   resolves, and the specs intercept every request to it), and the course unlock
+   test site (the Pages build's mode) with no Supabase. */
 const webServers: WebServer[] = [];
-if (wantsServer('default')) {
-  webServers.push({
-    command: 'npm run dev',
-    url: 'http://localhost:3000',
-    reuseExistingServer: !process.env.CI,
-  });
-}
+if (wantsServer('default')) webServers.push(appServer('default', 3000));
 if (wantsServer('supabase')) {
-  webServers.push({
-    command: 'npm run dev -- --port 3100',
-    url: 'http://localhost:3100',
-    reuseExistingServer: !process.env.CI,
-    env: {
+  webServers.push(
+    appServer('supabase', 3100, {
       VITE_SUPABASE_URL: 'https://stub.supabase.test',
       VITE_SUPABASE_ANON_KEY: 'stub-anon-key',
-    },
-  });
+    })
+  );
 }
-// The course unlock test site (the Pages build's mode) with no Supabase. The
-// flags have to reach the server, not the test runner, so they go here.
 if (wantsServer('test-site')) {
-  webServers.push({
-    command: 'npm run dev -- --port 3200',
-    url: 'http://localhost:3200',
-    reuseExistingServer: !process.env.CI,
-    env: {
+  webServers.push(
+    appServer('test-site', 3200, {
       VITE_COURSE_UNLOCKS_ENABLED: 'true',
       VITE_COURSE_UNLOCKS_DEMO: 'true',
-    },
-  });
+    })
+  );
 }
 
 export default defineConfig({

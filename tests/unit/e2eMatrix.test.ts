@@ -104,7 +104,7 @@ describe('the workflow that consumes it', () => {
     // The old single job had this name; anything that waits on it by name (a
     // required status check) has to keep finding it.
     expect(workflow).toMatch(/e2e-gate:\n\s+name: E2E Tests/);
-    expect(workflow).toMatch(/needs: \[build, test, rls, e2e-gate, security\]/);
+    expect(workflow).toMatch(/needs: \[lint, build, test, rls, e2e-gate, security\]/);
   });
 
   it('reports the gate even when a leg fails or is cancelled', () => {
@@ -112,16 +112,42 @@ describe('the workflow that consumes it', () => {
     expect(gate).toMatch(/if: always\(\)/);
   });
 
-  it('does not make the E2E legs wait for lint', () => {
-    const e2e = workflow
-      .slice(workflow.indexOf('  e2e:\n'), workflow.indexOf('  e2e-gate:'))
-      // The job's own comment explains why it is not `needs: lint`; only the
-      // YAML that GitHub reads should be matched.
-      .split('\n')
-      .filter((line) => !line.trim().startsWith('#'))
-      .join('\n');
-    expect(e2e).toMatch(/needs: e2e-plan\n/);
-    expect(e2e).not.toMatch(/needs:.*lint/);
+  it('makes nothing but the deploy wait for lint', () => {
+    const waiting = [...workflow.matchAll(/^    needs: (.*)$/gm)].filter((m) =>
+      /\blint\b/.test(m[1])
+    );
+    expect(waiting).toHaveLength(1);
+    expect(waiting[0][1]).toContain('e2e-gate');
+  });
+
+  it('gives every job that does real work a time limit', () => {
+    // The default is six hours, and a run on main that hangs holds up the next one.
+    const jobs = workflow
+      .slice(workflow.indexOf('\njobs:\n'))
+      .split(/^  (?=[a-z0-9-]+:\n)/m)
+      .slice(1);
+    const unlimited = jobs
+      .filter((job) => !/^    timeout-minutes: \d+$/m.test(job))
+      .map((job) => job.slice(0, job.indexOf(':')));
+    expect(jobs.length).toBeGreaterThanOrEqual(9);
+    expect(unlimited).toEqual([]);
+  });
+
+  it('tests the production build, not the dev server', () => {
+    expect(workflow).toMatch(/PW_TARGET: build/);
+    expect(config).toContain("process.env.PW_TARGET === 'build'");
+  });
+
+  it('checks the coverage floor on the merged unit suite, under the old name', () => {
+    expect(workflow).toMatch(
+      /\n  test:\n\s+name: Unit Tests\n\s+runs-on: ubuntu-latest\n\s+needs: unit\n/
+    );
+    const merge = workflow.match(/run: (.*--merge-reports.*)/);
+    expect(merge?.[1]).toContain('test:coverage');
+    expect(merge?.[1]).not.toContain('thresholds');
+    // Every shard that is asked for has to exist, or part of the suite never runs.
+    const shards = workflow.match(/shard: \[([\d, ]+)\]/)?.[1].split(',').length;
+    expect(workflow).toContain(`--shard=\${{ matrix.shard }}/${shards}`);
   });
 
   it('lets one failing browser leave the others running', () => {

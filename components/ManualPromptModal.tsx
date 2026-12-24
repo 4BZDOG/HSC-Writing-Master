@@ -231,7 +231,9 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
   // Tab stays inside the dialog while it is open, and focus returns to
   // whatever opened it on close. Partners `useEscapeKey` — same stack,
   // same topmost-only arbitration.
-  const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
+  // Not until `mounted`: the dialog is drawn one render after it opens, and focus
+  // can only move into a dialog that is on the page.
+  const dialogRef = useFocusTrap<HTMLDivElement>(isOpen && mounted);
   useScrollLock(isOpen);
 
   const handleRefine = async () => {

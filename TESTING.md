@@ -85,11 +85,13 @@ Located in `tests/unit/` — over a hundred files, so they are not listed here;
 
 ### E2E Tests
 
-Located in `tests/e2e/`, run against a real dev server across several browser
-projects (see `playwright.config.ts`; `PW_FAST` narrows them for a PR). Specs
+Located in `tests/e2e/`, run across several browser projects (see
+`playwright.config.ts`; `PW_FAST` narrows them for a PR). Locally they run
+against the dev server; CI sets `PW_TARGET=build` and runs them against a
+production build. Specs
 that need a backend intercept Supabase and AI requests with deterministic fakes
 rather than hitting anything real — `contribution-loop` runs against a second,
-Supabase-configured dev server for that reason.
+Supabase-configured server for that reason.
 
 - `evaluation-flow.spec.ts` — evaluate an answer, improve it, handle errors
 - `contribution-loop.spec.ts` — submit → review queue → approve, end to end

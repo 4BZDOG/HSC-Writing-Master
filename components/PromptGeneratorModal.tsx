@@ -115,10 +115,12 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
   const [isLoading, setIsLoading] = useState(false);
   // Escape closes this modal like every other modal surface (but never mid-operation).
   useEscapeKey(isOpen && !isLoading, onClose);
-  const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
+  const [mounted, setMounted] = useState(false);
+  // Not until `mounted`: the dialog is drawn one render after it opens, and focus
+  // can only move into a dialog that is on the page.
+  const dialogRef = useFocusTrap<HTMLDivElement>(isOpen && mounted);
   useScrollLock(isOpen);
   const [error, setError] = useState<string | null>(null);
-  const [mounted, setMounted] = useState(false);
 
   const [selectedTier, setSelectedTier] = useState<number>(4);
   const [selectedSpecificVerb, setSelectedSpecificVerb] = useState<PromptVerb | null>(null);

@@ -50,6 +50,10 @@ const visibleWritingHeight = (l: Layout): number =>
   Math.max(0, Math.min(l.bodyBottom, l.pageHeight) - Math.max(l.bodyTop, l.headerBottom));
 
 test.describe('phone writing with the keyboard up', () => {
+  test.skip(
+    ({ browserName }) => browserName === 'firefox',
+    'Playwright cannot emulate a phone in Firefox'
+  );
   test.use({
     viewport: { width: 390, height: 844 },
     isMobile: true,
@@ -110,6 +114,10 @@ test.describe('phone writing with the keyboard up', () => {
 });
 
 test.describe('small phone with the keyboard up', () => {
+  test.skip(
+    ({ browserName }) => browserName === 'firefox',
+    'Playwright cannot emulate a phone in Firefox'
+  );
   test.use({
     viewport: { width: 375, height: 667 },
     isMobile: true,
@@ -132,7 +140,9 @@ test.describe('small phone with the keyboard up', () => {
 });
 
 test.describe('desktop window', () => {
-  test.use({ viewport: { width: 1024, height: 768 } });
+  // `hasTouch` off as well: the phone projects turn it on, and a touch screen gets
+  // the phone's held height, not the window's. Desktop projects have it off already.
+  test.use({ viewport: { width: 1024, height: 768 }, hasTouch: false });
   test.setTimeout(150_000);
 
   test('a mouse-driven window still sizes the card to the window', async ({ page }) => {

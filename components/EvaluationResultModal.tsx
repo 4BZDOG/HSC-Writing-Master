@@ -137,7 +137,9 @@ const EvaluationResultModal: React.FC<EvaluationResultModalProps> = ({
       };
     }
   }, [isOpen, result, mounted]);
-  const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
+  // Not until `mounted`: the dialog is drawn one render after it opens, and focus
+  // can only move into a dialog that is on the page.
+  const dialogRef = useFocusTrap<HTMLDivElement>(isOpen && mounted);
 
   if (!isOpen || !mounted || typeof document === 'undefined' || !document.body) return null;
 
