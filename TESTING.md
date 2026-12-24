@@ -109,6 +109,8 @@ Supabase-configured server for that reason.
   course cost each test about six seconds on Chromium and more on WebKit. A spec that needs a particular course, or
   several, passes `{ courses: 'all' }`: `past-hsc-navigator`, `audit-studio`,
   `student-subject-onboarding` and the band headers in `light-theme` do.
+- `signIn` also holds the drifting background still (`stillBackground`). It redraws the whole page on every frame,
+  and a CI runner has no graphics card. A spec with its own sign-in calls `stillBackground` before its first `goto`.
 - A library of one course fits in localStorage, so the app's fallback takes it when IndexedDB refuses a write, and
   "Saved" is then correct. A test of a refused save has to refuse both stores.
 - A scroll-driven animation (`animation-timeline: view()`) never finishes on its own, so `document.getAnimations()`
