@@ -1,4 +1,5 @@
 import React, {
+  useCallback,
   useRef,
   useImperativeHandle,
   forwardRef,
@@ -423,6 +424,7 @@ const Editor = forwardRef<
     // loud things at word zero would have spent the page's attention twice.
     const [showStrategy, setShowStrategy] = useState(false);
     const strategyOpened = useOpenedOnce(showStrategy, verb);
+    const toggleStrategy = useCallback(() => setShowStrategy((open) => !open), []);
     // Bold/italic, folded away by default — see the toolbar below.
     const [showFormatting, setShowFormatting] = useState(false);
 
@@ -606,62 +608,46 @@ const Editor = forwardRef<
     // the caret on its own: past roughly thirty lines a student was typing
     // below the fold, unable to see the words appearing.
     //
-    // A mirror element with the textarea's text metrics gives the caret's
-    // y-offset: render the text UP TO the caret and take its height. One
-    // detached node is reused for the life of the component.
-    const caretMirrorRef = useRef<HTMLDivElement | null>(null);
-
-    useEffect(
-      () => () => {
-        caretMirrorRef.current?.remove();
-        caretMirrorRef.current = null;
-      },
-      []
-    );
+    // The layer that sets the writing area's height already holds the same text in
+    // the same metrics, laid out for this frame, so the caret's line is read from it.
+    // It used to be measured in a detached copy of the whole response, laid out again
+    // twice for every letter: with an essay in the box that was most of the cost of a
+    // keystroke on a slow laptop.
+    const sizerRef = useRef<HTMLDivElement>(null);
 
     const scrollCaretIntoView = () => {
       const el = textareaRef.current;
       const body = bodyRef.current;
       if (!el || !body) return;
+      // The whole response fits, so there is nothing to scroll and nothing to measure.
+      if (body.scrollHeight <= body.clientHeight) return;
 
-      let mirror = caretMirrorRef.current;
-      if (!mirror) {
-        mirror = document.createElement('div');
-        mirror.setAttribute('aria-hidden', 'true');
-        mirror.style.cssText =
-          'position:absolute;top:0;left:-9999px;visibility:hidden;white-space:pre-wrap;word-wrap:break-word;overflow-wrap:break-word;';
-        document.body.appendChild(mirror);
-        caretMirrorRef.current = mirror;
-      }
+      // The sizer's text is the response plus one space, so there is always a character
+      // at the caret, including on a fresh empty line and at the very end.
+      const text = sizerRef.current?.firstChild;
+      if (!(text instanceof Text)) return;
+      const at = Math.min(el.selectionStart, text.length - 1);
+      const range = document.createRange();
+      range.setStart(text, at);
+      range.setEnd(text, at + 1);
+      const glyph = range.getBoundingClientRect();
+      if (glyph.height === 0) return;
 
       const cs = getComputedStyle(el);
-      for (const prop of [
-        'fontFamily',
-        'fontSize',
-        'fontWeight',
-        'fontStyle',
-        'letterSpacing',
-        'lineHeight',
-        'textTransform',
-        'paddingTop',
-        'paddingRight',
-        'paddingBottom',
-        'paddingLeft',
-      ] as const) {
-        mirror.style[prop] = cs[prop];
-      }
-      mirror.style.width = `${el.clientWidth}px`;
-      // The zero-width space stops a trailing newline from collapsing, so the
-      // caret on a fresh empty line still measures as a line of its own.
-      mirror.textContent = el.value.slice(0, el.selectionStart) + '\u200B';
-
       const lineHeight = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.8;
-      const caretBottom = mirror.offsetHeight - parseFloat(cs.paddingBottom);
-      const caretTop = caretBottom - lineHeight;
+      // The glyph's box is centred in its line, so the line is half a line height either
+      // side of its middle. Measured from the top of the scrolled content.
+      const viewTop = body.scrollTop;
+      const middle =
+        (glyph.top + glyph.bottom) / 2 -
+        body.getBoundingClientRect().top -
+        body.clientTop +
+        viewTop;
+      const caretBottom = middle + lineHeight / 2;
+      const caretTop = middle - lineHeight / 2;
 
       // Breathing room so the caret never sits flush against either edge.
       const MARGIN = Math.round(lineHeight * 1.5);
-      const viewTop = body.scrollTop;
       const viewBottom = viewTop + body.clientHeight;
 
       if (caretBottom > viewBottom - MARGIN) {
@@ -1294,7 +1280,7 @@ const Editor = forwardRef<
                 bandCeiling={bandCeiling}
                 totalMarks={totalMarks}
                 open={showStrategy}
-                onToggle={() => setShowStrategy((s) => !s)}
+                onToggle={toggleStrategy}
                 read={strategyOpened}
               />
             )}
@@ -1400,8 +1386,11 @@ const Editor = forwardRef<
                   } as React.CSSProperties
                 }
               >
-                {/* Invisible phantom div to force height based on content */}
+                {/* Invisible phantom div to force height based on content. The caret's
+                    line is read from it too (see scrollCaretIntoView), so it must stay
+                    one text node with the textarea's metrics. */}
                 <div
+                  ref={sizerRef}
                   className={`${gridStackItemStyles} invisible`}
                   style={{ fontSize: `${internalFontSize}px` }}
                 >

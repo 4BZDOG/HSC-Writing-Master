@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef, lazy, Suspense } from 'react';
 import { createPortal } from 'react-dom';
-import PromptSelector from './components/PromptSelector';
+import PromptSelector, { type PromptSelectorProps } from './components/PromptSelector';
+import { ViewerContext } from './utils/viewerContext';
 import Workspace from './components/Workspace';
 import AppHeader from './components/AppHeader';
 import MeshOverlay from './components/MeshOverlay';
@@ -627,7 +628,12 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     ),
     user,
     onUpdateUser,
-    onCourseLocked: (id) => requestCourseUnlock(id, true),
+    // Stable for the same reason as onApiKeyInvalid above. Inline, it rebuilt every AI handler on
+    // each keystroke, which also cancelled a background enrichment as soon as the student typed.
+    onCourseLocked: useCallback(
+      (id: string) => requestCourseUnlock(id, true),
+      [requestCourseUnlock]
+    ),
   });
 
   const globalLoadingMessage = useMemo(() => {
@@ -1314,6 +1320,72 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     ]
   );
 
+  // The header, the navigator and the breadcrumb bar are memoised, because this component renders
+  // on every keystroke in the response and none of the three shows it. Their callbacks are built
+  // here, each on what it really uses, so a new letter does not hand them new props.
+  const headerActions = useMemo(
+    () => ({
+      onOpenAudit: () => setIsAuditModalOpen(true),
+      onOpenReviewQueue: () => setIsReviewQueueOpen(true),
+      onOpenClassInsights: () => setIsClassInsightsOpen(true),
+      onOpenStudentProgress: () => setIsStudentProgressOpen(true),
+      onOpenTeacherHub: () => setIsTeacherHubOpen(true),
+      onOpenUsageDashboard: () => setIsUsageDashboardOpen(true),
+      onOpenRuntimeKeys: () => setIsRuntimeKeyOpen(true),
+    }),
+    []
+  );
+  const openMySubjects = useCallback(() => setSubjectsOpen(true), []);
+  const expandNavigator = useCallback(() => setIsNavExpanded(true), []);
+  const openCourseLibrary = useCallback(() => openModal('courseLibrary'), [openModal]);
+  const navigatorActions = useMemo(
+    () => ({
+      onAddCourse: () => openModal('courseCreator'),
+      onRequestCourse: (prefill?: string) => {
+        // Carries the text they searched for, so the request form
+        // opens on their own words rather than an empty field.
+        setCourseRequestPrefill(prefill ?? '');
+        openModal('courseRequest');
+      },
+      onAddSubTopic: () => openModal('subTopicCreator'),
+      onGeneratePrompt: () => openModal('promptGenerator'),
+      onManualEntry: () => openModal('manualPrompt'),
+      onEditOutcomes: () => openModal('outcomesEditor'),
+      onOpenDataManager: () => openModal('dataManager'),
+      onAddTopicFromSyllabus: () => openModal('topicSyllabusImport'),
+      onGenerateDotPoints: () => openModal('dotPointGenerator'),
+      onImportTopic: () => openModal('topicImport'),
+      onImportSyllabus: () => openModal('fullSyllabusImport'),
+    }),
+    [openModal]
+  );
+  const addTopicWithContent = useCallback<PromptSelectorProps['onAddTopicWithContent']>(
+    (topicName, subTopics, placement) => {
+      // Created where the reader was when they asked, not where they
+      // are now: this closure can be a render behind an awaited parse,
+      // so it reads the place from PromptSelector, not from statePath.
+      // The year is resolved there the same way the navigator
+      // resolves it, `allowEmpty` and all, so an empty Year 11 does not
+      // turn into a Year 12 topic.
+      if (!placement.courseId) return;
+      const newTopic = handleCreateTopicWithContent(
+        placement.courseId,
+        topicName,
+        subTopics,
+        placement.syllabusYear
+      );
+      setNewlyAddedIds((prev) => new Set(prev).add(newTopic.id));
+      if (!placement.select) return;
+      handlePathChange({
+        topicId: newTopic.id,
+        subTopicId: undefined,
+        dotPointId: undefined,
+        promptId: undefined,
+      });
+    },
+    [handleCreateTopicWithContent, handlePathChange]
+  );
+
   // The navigator is "collapsed" (shown as a breadcrumb bar) when a question is
   // selected and the student hasn't re-opened it to change their choice.
   const isNavCollapsed = !!currentPrompt && !isNavExpanded;
@@ -1327,7 +1399,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   );
 
   return (
-    <>
+    <ViewerContext.Provider value={user}>
       {/* The app's first tab stop, and until now a keyboard user had nothing
           like it: the header put up to five controls between the page loading
           and the writing surface, on every single load, and <header> was the
@@ -1357,16 +1429,8 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           storageStatus={storageStatus}
           auditRunning={isAuditRunning}
           openModal={openModal}
-          onOpenMySubjects={
-            user.role === 'user' && subjectsLoaded ? () => setSubjectsOpen(true) : undefined
-          }
-          onOpenAudit={() => setIsAuditModalOpen(true)}
-          onOpenReviewQueue={() => setIsReviewQueueOpen(true)}
-          onOpenClassInsights={() => setIsClassInsightsOpen(true)}
-          onOpenStudentProgress={() => setIsStudentProgressOpen(true)}
-          onOpenTeacherHub={() => setIsTeacherHubOpen(true)}
-          onOpenUsageDashboard={() => setIsUsageDashboardOpen(true)}
-          onOpenRuntimeKeys={() => setIsRuntimeKeyOpen(true)}
+          onOpenMySubjects={user.role === 'user' && subjectsLoaded ? openMySubjects : undefined}
+          {...headerActions}
         />
       )}
 
@@ -1421,7 +1485,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             crumbs={syllabusCrumbs}
             prompt={currentPrompt}
             expandButtonRef={expandButtonRef}
-            onExpand={() => setIsNavExpanded(true)}
+            onExpand={expandNavigator}
             onShareAssignment={canCurateContent(user.role) ? handleShareAssignment : undefined}
           />
         )}
@@ -1496,54 +1560,15 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
                   user={user}
                   statePath={statePath}
                   onPathChange={handlePathChange}
-                  onAddCourse={() => openModal('courseCreator')}
-                  onOpenCourseLibrary={
-                    courseLibraryAvailable ? () => openModal('courseLibrary') : undefined
-                  }
+                  {...navigatorActions}
+                  onAddTopicWithContent={addTopicWithContent}
+                  onOpenCourseLibrary={courseLibraryAvailable ? openCourseLibrary : undefined}
                   onToggleCourseStatus={handleSetCourseStatus}
-                  onRequestCourse={(prefill) => {
-                    // Carries the text they searched for, so the request form
-                    // opens on their own words rather than an empty field.
-                    setCourseRequestPrefill(prefill ?? '');
-                    openModal('courseRequest');
-                  }}
-                  onAddSubTopic={() => openModal('subTopicCreator')}
-                  onGeneratePrompt={() => openModal('promptGenerator')}
-                  onManualEntry={() => openModal('manualPrompt')}
-                  onEditOutcomes={() => openModal('outcomesEditor')}
-                  onOpenDataManager={() => openModal('dataManager')}
                   onRenameItem={requestRename}
                   onDeleteItem={requestDelete}
                   onUpdateFocusAreas={
                     canCurateContent(user.role) ? handleUpdateFocusAreas : undefined
                   }
-                  onAddTopicFromSyllabus={() => openModal('topicSyllabusImport')}
-                  onAddTopicWithContent={(topicName, subTopics, placement) => {
-                    // Created where the reader was when they asked, not where they
-                    // are now: this closure can be a render behind an awaited parse,
-                    // so it reads the place from PromptSelector, not from statePath.
-                    // The year is resolved there the same way the navigator
-                    // resolves it, `allowEmpty` and all, so an empty Year 11 does not
-                    // turn into a Year 12 topic.
-                    if (!placement.courseId) return;
-                    const newTopic = handleCreateTopicWithContent(
-                      placement.courseId,
-                      topicName,
-                      subTopics,
-                      placement.syllabusYear
-                    );
-                    setNewlyAddedIds((prev) => new Set(prev).add(newTopic.id));
-                    if (!placement.select) return;
-                    handlePathChange({
-                      topicId: newTopic.id,
-                      subTopicId: undefined,
-                      dotPointId: undefined,
-                      promptId: undefined,
-                    });
-                  }}
-                  onGenerateDotPoints={() => openModal('dotPointGenerator')}
-                  onImportTopic={() => openModal('topicImport')}
-                  onImportSyllabus={() => openModal('fullSyllabusImport')}
                   onShareAssignment={
                     canCurateContent(user.role) ? handleShareAssignment : undefined
                   }
@@ -1930,7 +1955,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
           )}
         </Suspense>
       </main>
-    </>
+    </ViewerContext.Provider>
   );
 };
 

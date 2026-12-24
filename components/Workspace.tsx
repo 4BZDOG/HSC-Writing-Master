@@ -5,6 +5,7 @@ import {
   StatePath,
   EvaluationResult,
   Prompt,
+  SampleAnswer,
   UserRole,
   Topic,
   SubTopic,
@@ -70,6 +71,13 @@ import {
 } from '../utils/focusLayout';
 
 const CommandTermGuideModal = lazyDialog(() => import('./CommandTermGuideModal'));
+
+/** Hands a syllabus term to the writing surface, which listens for it. */
+const insertWord = (word: string) =>
+  window.dispatchEvent(new CustomEvent('insert-text', { detail: word }));
+
+/** The question card opens its own outcome brief, so the workspace has nothing to add. */
+const ignoreOutcomeClick = () => {};
 
 const useKeyboardShortcuts = (shortcuts: { [key: string]: (e: KeyboardEvent) => void }) => {
   useEffect(() => {
@@ -526,6 +534,75 @@ const Workspace: React.FC<WorkspaceProps> = ({
     return strays.length ? [...linkableOutcomes, ...strays] : linkableOutcomes;
   }, [linkableOutcomes, currentCourse, currentPrompt?.linkedOutcomes]);
 
+  // The question card and the reference panels are memoised, because this component renders on every
+  // keystroke in the response and only the terms panel reads it. The callbacks they are given are
+  // built here, on the question they write to. Each is rebuilt when `statePath` changes and never
+  // reads a later one, so an AI result that lands after the student has moved to another question
+  // is still filed under the question it was asked for.
+  const { updateCourses } = syllabusHandlers;
+  const { suggestOutcomesForPrompt, recalibrateSamples, setEnrichError } = geminiHandlers;
+  const updateQuestion = useCallback(
+    (edit: (question: any) => void) =>
+      updateCourses((draft: any) => {
+        findAndUpdateItem(draft, statePath, edit);
+      }),
+    [updateCourses, statePath]
+  );
+  const handleUpdatePrompt = useCallback(
+    (updates: Partial<Prompt>) => updateQuestion((p) => Object.assign(p, updates)),
+    [updateQuestion]
+  );
+  const handleKeywordsChange = useCallback(
+    (keywords: string[]) =>
+      updateQuestion((p) => {
+        p.keywords = keywords;
+      }),
+    [updateQuestion]
+  );
+  const handleMarkingCriteriaChange = useCallback(
+    (criteria: string) =>
+      updateQuestion((p) => {
+        p.markingCriteria = criteria;
+      }),
+    [updateQuestion]
+  );
+  const openGuide = useCallback(() => setIsGuideOpen(true), []);
+  const dismissEnrichError = useCallback(() => setEnrichError(null), [setEnrichError]);
+  const crumbLabels = useMemo(() => crumbs.map((c) => c.label), [crumbs]);
+  const sampleSyllabus = useMemo(
+    () => ({
+      topicName: syllabusPlacement.topicName,
+      subTopicName: syllabusPlacement.subTopicName,
+      dotPoint: syllabusPlacement.dotPointText,
+    }),
+    [syllabusPlacement]
+  );
+  const {
+    handleSampleAnswerGenerated,
+    handleDeleteSampleAnswer,
+    handleUpdateSampleAnswer,
+    handleContributeSampleAnswer,
+  } = syllabusHandlers;
+  const sampleAnswerActions = useMemo(
+    () => ({
+      onSampleAnswerGenerated: (answer: SampleAnswer) =>
+        handleSampleAnswerGenerated(statePath, answer),
+      onDeleteSampleAnswer: (id: string) => handleDeleteSampleAnswer(statePath, id),
+      onUpdateSampleAnswer: (answer: SampleAnswer) => handleUpdateSampleAnswer(statePath, answer),
+    }),
+    [handleSampleAnswerGenerated, handleDeleteSampleAnswer, handleUpdateSampleAnswer, statePath]
+  );
+  const contributeSampleAnswer = useCallback(
+    (answer: SampleAnswer) => handleContributeSampleAnswer(statePath, answer),
+    [handleContributeSampleAnswer, statePath]
+  );
+  const recalibrate = useCallback(
+    async (ids: string[], onProgress?: (done: number, total: number) => void) => {
+      if (currentPrompt) await recalibrateSamples(currentPrompt, ids, onProgress);
+    },
+    [recalibrateSamples, currentPrompt]
+  );
+
   const handleSaveDraft = () => {
     // The same ownership rule as flushDraft below. A blur in the render gap after
     // a question switch must not file the previous question's words under this one.
@@ -700,27 +777,32 @@ const Workspace: React.FC<WorkspaceProps> = ({
     };
   }, [flushDraftFinal]);
 
-  const handleSuggestOutcomes = async () => {
+  const handleSuggestOutcomes = useCallback(async () => {
     if (!currentPrompt || !currentCourse || isSuggestingOutcomes) return;
     setIsSuggestingOutcomes(true);
     try {
-      const outcomes = await geminiHandlers.suggestOutcomesForPrompt(
+      const outcomes = await suggestOutcomesForPrompt(
         currentPrompt.question,
         // New links come from this question's own year only.
         linkableOutcomes,
         currentPrompt.totalMarks
       );
       if (outcomes) {
-        syllabusHandlers.updateCourses((draft: any) => {
-          findAndUpdateItem(draft, statePath, (p: any) => {
-            p.linkedOutcomes = outcomes;
-          });
+        updateQuestion((p) => {
+          p.linkedOutcomes = outcomes;
         });
       }
     } finally {
       setIsSuggestingOutcomes(false);
     }
-  };
+  }, [
+    currentPrompt,
+    currentCourse,
+    isSuggestingOutcomes,
+    suggestOutcomesForPrompt,
+    linkableOutcomes,
+    updateQuestion,
+  ]);
 
   const onInternalEvaluate = () => {
     handleSaveDraft();
@@ -762,19 +844,21 @@ const Workspace: React.FC<WorkspaceProps> = ({
     document.querySelector<HTMLElement>('[data-focus-toggle]')?.focus();
   }, [isFocusMode]);
 
-  const handleRunQualityCheck = (content: string, type: 'question' | 'code') => {
-    modalHandlers.showQualityCheck({
-      content,
-      type,
-      onUpdate: (newContent: string) => {
-        syllabusHandlers.updateCourses((draft: any) => {
-          findAndUpdateItem(draft, statePath, (p: any) => {
+  const { showQualityCheck } = modalHandlers;
+  const handleRunQualityCheck = useCallback(
+    (content: string, type: 'question' | 'code') => {
+      showQualityCheck({
+        content,
+        type,
+        onUpdate: (newContent: string) => {
+          updateQuestion((p) => {
             if (type === 'question') p.question = newContent;
           });
-        });
-      },
-    });
-  };
+        },
+      });
+    },
+    [showQualityCheck, updateQuestion]
+  );
 
   useEffect(() => {
     // The selection has moved: nothing in the writing surface belongs to it
@@ -815,11 +899,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
     <MarkingGuidePanel
       prompt={currentPrompt}
       userRole={panelRole}
-      onMarkingCriteriaChange={(mc) =>
-        syllabusHandlers.updateCourses((d) =>
-          findAndUpdateItem(d, statePath, (p) => (p.markingCriteria = mc))
-        )
-      }
+      onMarkingCriteriaChange={handleMarkingCriteriaChange}
       courseOutcomes={courseOutcomes}
     />
   );
@@ -834,11 +914,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
       dotPointText={currentDotPoint?.description}
       subTopicName={currentSubTopic?.name}
       userRole={panelRole}
-      onKeywordsChange={(kw) =>
-        syllabusHandlers.updateCourses((d) =>
-          findAndUpdateItem(d, statePath, (p) => (p.keywords = kw))
-        )
-      }
+      onKeywordsChange={handleKeywordsChange}
       isEnriching={isEnriching}
       onRegenerateKeywords={geminiHandlers.handleRegenerateKeywords}
       isRegeneratingKeywords={geminiHandlers.isRegeneratingKeywords}
@@ -847,9 +923,9 @@ const Workspace: React.FC<WorkspaceProps> = ({
       isSuggestingKeywords={geminiHandlers.isSuggestingKeywords}
       suggestError={geminiHandlers.suggestKeywordsError}
       userAnswer={userAnswer}
-      onAddWord={(word) => window.dispatchEvent(new CustomEvent('insert-text', { detail: word }))}
+      onAddWord={insertWord}
       courseOutcomes={courseOutcomes}
-      breadcrumb={crumbs.map((c) => c.label)}
+      breadcrumb={crumbLabels}
     />
   );
 
@@ -874,32 +950,18 @@ const Workspace: React.FC<WorkspaceProps> = ({
       // The syllabus above this question, so an exemplar is written on the
       // terms the question and its dot point actually name — the same terms
       // the Syllabus Terms panel tells the student to weave in.
-      syllabus={{
-        topicName: syllabusPlacement.topicName,
-        subTopicName: syllabusPlacement.subTopicName,
-        dotPoint: syllabusPlacement.dotPointText,
-      }}
-      onSampleAnswerGenerated={(answer) =>
-        syllabusHandlers.handleSampleAnswerGenerated(statePath, answer)
-      }
+      syllabus={sampleSyllabus}
+      {...sampleAnswerActions}
       // Handed down for a curator only. The writing surface refuses pasted
       // text from a student so a response is the student's own writing, and
       // "Use" is that same act in one click — the button is not rendered
       // without this handler, and a student's workspace never supplies it.
-      onUseSampleAnswer={canCurateContent(panelRole) ? (text) => setUserAnswer(text) : undefined}
-      onDeleteSampleAnswer={(id) => syllabusHandlers.handleDeleteSampleAnswer(statePath, id)}
-      onUpdateSampleAnswer={(answer) =>
-        syllabusHandlers.handleUpdateSampleAnswer(statePath, answer)
-      }
+      onUseSampleAnswer={canCurateContent(panelRole) ? setUserAnswer : undefined}
       onContributeSampleAnswer={
-        isCurriculumRemote() && panelRole !== 'guest'
-          ? (answer) => syllabusHandlers.handleContributeSampleAnswer(statePath, answer)
-          : undefined
+        isCurriculumRemote() && panelRole !== 'guest' ? contributeSampleAnswer : undefined
       }
       userRole={panelRole}
-      onRecalibrate={(ids: string[], onProgress?: (done: number, total: number) => void) =>
-        geminiHandlers.recalibrateSamples(currentPrompt, ids, onProgress)
-      }
+      onRecalibrate={recalibrate}
       fontSize={promptFontSize}
       onFontSizeChange={setPromptFontSize}
     />
@@ -983,19 +1045,15 @@ const Workspace: React.FC<WorkspaceProps> = ({
               syllabus={syllabusPlacement}
               isEnriching={isEnriching}
               enrichError={enrichError}
-              onVerbClick={() => setIsGuideOpen(true)}
+              onVerbClick={openGuide}
               onGenerateScenario={geminiHandlers.handleGenerateScenario}
-              onUpdatePrompt={(updates) =>
-                syllabusHandlers.updateCourses((draft: any) => {
-                  findAndUpdateItem(draft, statePath, (p: any) => Object.assign(p, updates));
-                })
-              }
+              onUpdatePrompt={handleUpdatePrompt}
               isGeneratingScenario={geminiHandlers.isGeneratingScenario}
               generateScenarioError={geminiHandlers.generateScenarioError}
               courseOutcomes={courseOutcomes}
-              onOutcomeClick={() => {}}
+              onOutcomeClick={ignoreOutcomeClick}
               userRole={userRole}
-              onDismissEnrichError={() => geminiHandlers.setEnrichError(null)}
+              onDismissEnrichError={dismissEnrichError}
               onRunQualityCheck={handleRunQualityCheck}
               onSuggestOutcomes={handleSuggestOutcomes}
               isSuggestingOutcomes={isSuggestingOutcomes}
@@ -1007,7 +1065,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
               onFooterResize={setPromptFooterHeight}
               minFooterHeight={syncedFooter}
               minTotalHeight={cardTotal}
-              breadcrumb={crumbs.map((c) => c.label)}
+              breadcrumb={crumbLabels}
               courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
               showToast={showToast}
@@ -1033,19 +1091,15 @@ const Workspace: React.FC<WorkspaceProps> = ({
               syllabus={syllabusPlacement}
               isEnriching={isEnriching}
               enrichError={enrichError}
-              onVerbClick={() => setIsGuideOpen(true)}
+              onVerbClick={openGuide}
               onGenerateScenario={geminiHandlers.handleGenerateScenario}
-              onUpdatePrompt={(updates) =>
-                syllabusHandlers.updateCourses((d) =>
-                  findAndUpdateItem(d, statePath, (p) => Object.assign(p, updates))
-                )
-              }
+              onUpdatePrompt={handleUpdatePrompt}
               isGeneratingScenario={geminiHandlers.isGeneratingScenario}
               generateScenarioError={geminiHandlers.generateScenarioError}
               courseOutcomes={courseOutcomes}
-              onOutcomeClick={() => {}}
+              onOutcomeClick={ignoreOutcomeClick}
               userRole={panelRole}
-              onDismissEnrichError={() => geminiHandlers.setEnrichError(null)}
+              onDismissEnrichError={dismissEnrichError}
               onRunQualityCheck={handleRunQualityCheck}
               onSuggestOutcomes={handleSuggestOutcomes}
               isSuggestingOutcomes={isSuggestingOutcomes}
@@ -1067,7 +1121,7 @@ const Workspace: React.FC<WorkspaceProps> = ({
                       }
                     : undefined
               }
-              breadcrumb={crumbs.map((c) => c.label)}
+              breadcrumb={crumbLabels}
               courseYear={crumbs[0]?.badge}
               examMode={isExamMode}
               showToast={showToast}
@@ -1171,16 +1225,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
                 dotPointText={currentDotPoint?.description}
                 subTopicName={currentSubTopic?.name}
                 userRole={userRole}
-                onKeywordsChange={(kw) =>
-                  syllabusHandlers.updateCourses((d) =>
-                    findAndUpdateItem(d, statePath, (p) => (p.keywords = kw))
-                  )
-                }
-                onMarkingCriteriaChange={(mc) =>
-                  syllabusHandlers.updateCourses((d) =>
-                    findAndUpdateItem(d, statePath, (p) => (p.markingCriteria = mc))
-                  )
-                }
+                onKeywordsChange={handleKeywordsChange}
+                onMarkingCriteriaChange={handleMarkingCriteriaChange}
                 isEnriching={isEnriching}
                 onRegenerateKeywords={geminiHandlers.handleRegenerateKeywords}
                 isRegeneratingKeywords={geminiHandlers.isRegeneratingKeywords}
@@ -1189,11 +1235,9 @@ const Workspace: React.FC<WorkspaceProps> = ({
                 isSuggestingKeywords={geminiHandlers.isSuggestingKeywords}
                 suggestError={geminiHandlers.suggestKeywordsError}
                 userAnswer={userAnswer}
-                onAddWord={(word) =>
-                  window.dispatchEvent(new CustomEvent('insert-text', { detail: word }))
-                }
+                onAddWord={insertWord}
                 courseOutcomes={courseOutcomes}
-                breadcrumb={crumbs.map((c) => c.label)}
+                breadcrumb={crumbLabels}
               />
             )}
           </div>

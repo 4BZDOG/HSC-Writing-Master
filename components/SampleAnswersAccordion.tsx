@@ -136,6 +136,7 @@ import {
 } from '../services/entitlements';
 import { PlusLockChip } from './UpgradeModal';
 import type { SyllabusKeywordContext } from '../services/geminiService';
+import { useViewer } from '../utils/viewerContext';
 import { marksLabel } from '../utils/marksLabel';
 import BandSpinner from './BandSpinner';
 import { lazyDialog } from './lazyDialog';
@@ -355,6 +356,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
     fontSize,
     criterion,
   }) => {
+    useViewer(); // The lock below reads the plan from storage: draw again when the account changes.
     const [isContributing, setIsContributing] = useState(false);
     const [currentIndex, setCurrentIndex] = useState(0);
     const [isCopied, setIsCopied] = useState(false);
@@ -996,6 +998,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   // AI generation (draft/recalibrate) is a separate capability from manual
   // curation so the role sets can diverge — see utils/permissions.ts.
   const canGenerate = canUseAiGeneration(userRole);
+  useViewer(); // The locks read the plan from storage: draw again when the account changes.
   const studioLocked = isFeatureLocked('aiContentStudio');
   const commandTermInfo = useMemo(
     () => getPromptTermInfo(prompt),
@@ -1473,4 +1476,6 @@ interface SampleAnswersAccordionProps {
   onFontSizeChange?: (size: number) => void;
 }
 
-export default SampleAnswersAccordion;
+// Memoised: Workspace renders on every keystroke in the response, and the exemplars do not
+// change with it. Workspace keeps the callbacks stable for this.
+export default React.memo(SampleAnswersAccordion);

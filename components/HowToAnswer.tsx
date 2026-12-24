@@ -173,4 +173,5 @@ const HowToAnswer: React.FC<HowToAnswerProps> = ({
   );
 };
 
-export default HowToAnswer;
+// Memoised: it sits on the writing card, which renders on every keystroke, and shows none of it.
+export default React.memo(HowToAnswer);

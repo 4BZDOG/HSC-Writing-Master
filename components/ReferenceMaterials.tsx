@@ -1,4 +1,4 @@
-import React, { useId, useMemo, useState } from 'react';
+import React, { useDeferredValue, useId, useMemo, useState } from 'react';
 import { Prompt, Topic, UserRole, CourseOutcome } from '../types';
 import KeywordEditor from './KeywordEditor';
 import MarkingCriteriaManager from './MarkingCriteriaAccordion';
@@ -29,6 +29,7 @@ import {
 } from './ReferencePanelHeader';
 import { useSupportResource } from '../hooks/useSupportResource';
 import type { SupportResourceId } from '../utils/supportEngagement';
+import { useViewer } from '../utils/viewerContext';
 import { marksLabel } from '../utils/marksLabel';
 
 interface AccordionSectionProps {
@@ -192,6 +193,9 @@ export const AccordionSection: React.FC<AccordionSectionProps> = ({
   );
 };
 
+/** One empty list, so a missing `courseOutcomes` is the same value on every render. */
+const NO_OUTCOMES: CourseOutcome[] = [];
+
 interface MarkingGuidePanelProps {
   prompt: Prompt;
   userRole: UserRole;
@@ -204,12 +208,13 @@ interface MarkingGuidePanelProps {
  * Focus Mode, which have no other shared parent: both had their own copy of this
  * composition, and the two had already drifted apart.
  */
-export const MarkingGuidePanel: React.FC<MarkingGuidePanelProps> = ({
+const MarkingGuidePanelInner: React.FC<MarkingGuidePanelProps> = ({
   prompt,
   userRole,
   onMarkingCriteriaChange,
-  courseOutcomes = [],
+  courseOutcomes = NO_OUTCOMES,
 }) => {
+  useViewer(); // Its locks read the plan from storage: draw again when the account changes.
   // The question's own ceiling, not a fixed band: the hero's tile takes this
   // question's tier hue, and the Sample Answers and Syllabus Terms panels read the
   // same figure, so the three headers of a question agree.
@@ -246,6 +251,10 @@ export const MarkingGuidePanel: React.FC<MarkingGuidePanelProps> = ({
     </AccordionSection>
   );
 };
+
+// Memoised: Workspace renders on every keystroke in the response, and the guide does not change
+// with it.
+export const MarkingGuidePanel = React.memo(MarkingGuidePanelInner);
 
 /**
  * The Syllabus Terms header's count: how many of the question's terms the question
@@ -286,16 +295,10 @@ interface ReferenceMaterialsProps {
   breadcrumb?: string[];
 }
 
-/**
- * The Syllabus Terms panel. Built here once, for the reference rail and for Focus
- * Mode, which has no rail: the two used to differ by this panel being missing from
- * Focus Mode altogether, so a student on a phone who folded the page away to write
- * lost the list of terms the marker rewards. It is the same component in both, so
- * the two cannot drift apart again.
- */
-export const SyllabusTermsPanel: React.FC<
-  Omit<ReferenceMaterialsProps, 'onMarkingCriteriaChange'>
-> = (props) => {
+type SyllabusTermsPanelProps = Omit<ReferenceMaterialsProps, 'onMarkingCriteriaChange'>;
+
+const SyllabusTermsBody: React.FC<SyllabusTermsPanelProps> = React.memo((props) => {
+  useViewer(); // Its locks read the plan from storage: draw again when the account changes.
   const { prompt, topic, dotPointText, subTopicName } = props;
   const topicName = topic?.name;
 
@@ -336,10 +339,24 @@ export const SyllabusTermsPanel: React.FC<
       />
     </AccordionSection>
   );
+});
+
+/**
+ * The Syllabus Terms panel. Built here once, for the reference rail and for Focus
+ * Mode, which has no rail: the two used to differ by this panel being missing from
+ * Focus Mode altogether, so a student on a phone who folded the page away to write
+ * lost the list of terms the marker rewards. It is the same component in both, so
+ * the two cannot drift apart again.
+ */
+export const SyllabusTermsPanel: React.FC<SyllabusTermsPanelProps> = ({ userAnswer, ...rest }) => {
+  // The panel ticks off each term as the response uses it. The tick follows the letter rather
+  // than holding it up: the writing area is drawn first, then this.
+  const settledAnswer = useDeferredValue(userAnswer);
+  return <SyllabusTermsBody {...rest} userAnswer={settledAnswer} />;
 };
 
 const ReferenceMaterials: React.FC<ReferenceMaterialsProps> = (props) => {
-  const { prompt, userRole, courseOutcomes = [] } = props;
+  const { prompt, userRole, courseOutcomes = NO_OUTCOMES } = props;
 
   // What's Assessed, Common mistakes and Grade Standards are off the workspace
   // for the time being, and the data behind them (linked outcomes,

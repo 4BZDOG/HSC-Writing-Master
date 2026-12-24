@@ -3,6 +3,7 @@ import type { ToastType } from '../hooks/useToast';
 import { createPortal } from 'react-dom';
 import { Prompt, UserRole, CourseOutcome, User } from '../types';
 import { authService } from '../services/authService';
+import { useViewer } from '../utils/viewerContext';
 import { canCurateContent, canUseAiGeneration } from '../utils/permissions';
 import {
   describeAccess,
@@ -582,6 +583,7 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
    * whether the control is drawn at all; this decides whether pressing it does
    * the work or opens the upgrade prompt.
    */
+  useViewer(); // The locks below read the plan from storage: draw again when the account changes.
   const studioLocked = isFeatureLocked('aiContentStudio');
   /** Run the real action, or sell the plan that unlocks it. */
   const studioAction = (action: () => void) => () =>
@@ -1859,4 +1861,6 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
   );
 };
 
-export default PromptDisplay;
+// Memoised: Workspace renders on every keystroke in the response, and the question does not
+// change with it. Workspace keeps the callbacks stable for this.
+export default React.memo(PromptDisplay);

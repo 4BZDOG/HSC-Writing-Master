@@ -131,4 +131,5 @@ const SyllabusNavBar: React.FC<SyllabusNavBarProps> = ({
   );
 };
 
-export default SyllabusNavBar;
+// Memoised: App renders on every keystroke in the response, and this bar shows none of it.
+export default React.memo(SyllabusNavBar);
