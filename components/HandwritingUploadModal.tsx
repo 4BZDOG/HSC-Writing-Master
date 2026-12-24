@@ -137,6 +137,19 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
     []
   );
 
+  // A focused control that leaves the page takes focus to <body>. Transcribe
+  // becomes Cancel while the page is read, and the review step replaces that, so
+  // a keyboard or screen-reader user was left outside the dialog. When the step
+  // changes and focus has gone, it moves to the step's first control.
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog || dialog.contains(document.activeElement)) return;
+    const first = dialog.querySelector<HTMLElement>(
+      'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), [href]'
+    );
+    (first ?? dialog).focus({ preventScroll: true });
+  }, [step]);
+
   // Object URLs for the thumbnails. Created in the effect (not in render) so a
   // StrictMode double-run makes fresh ones rather than reusing revoked ones.
   useEffect(() => {

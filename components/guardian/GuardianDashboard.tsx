@@ -35,10 +35,10 @@ const CARD =
   'min-w-0 rounded-panel border border-slate-300 bg-surface shadow-sm dark:border-white/10 dark:bg-white/[0.03] dark:shadow-none p-5 sm:p-6';
 
 const BUTTON_QUIET =
-  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl border border-edge bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation select-none transition-colors disabled:cursor-wait disabled:text-muted';
+  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl border border-edge bg-surface text-secondary can-hover:hover:bg-surface-inset touch-manipulation select-none transition-colors disabled:cursor-wait disabled:text-muted aria-disabled:cursor-wait aria-disabled:text-muted';
 
 const BUTTON_PLUS =
-  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl bg-amber-700 text-white shadow-sm dark:bg-amber-600 dark:text-slate-950 can-hover:hover:bg-amber-800 dark:can-hover:hover:bg-amber-500 active:scale-[0.98] transition-colors touch-manipulation select-none disabled:cursor-wait disabled:bg-surface-light disabled:text-muted';
+  't-label min-h-11 sm:min-h-0 px-4 py-2 rounded-xl bg-amber-700 text-white shadow-sm dark:bg-amber-600 dark:text-slate-950 can-hover:hover:bg-amber-800 dark:can-hover:hover:bg-amber-500 active:scale-[0.98] transition-colors touch-manipulation select-none disabled:cursor-wait disabled:bg-surface-light disabled:text-muted aria-disabled:cursor-wait aria-disabled:bg-surface-light aria-disabled:text-muted';
 
 const SECTION_TITLE = 't-display text-base sm:text-lg tracking-tight text-primary';
 
@@ -356,6 +356,7 @@ const GuardianDashboard: React.FC<GuardianDashboardProps> = ({
 
   const handleLink = async (event: React.FormEvent) => {
     event.preventDefault();
+    if (linking) return;
     const trimmed = code.trim();
     setLinkNotice(null);
     setLinkError(null);
@@ -400,6 +401,7 @@ const GuardianDashboard: React.FC<GuardianDashboardProps> = ({
   };
 
   const handleManageBilling = async () => {
+    if (billingBusy) return;
     setBillingBusy(true);
     setBillingError(null);
     try {
@@ -514,7 +516,9 @@ const GuardianDashboard: React.FC<GuardianDashboardProps> = ({
                   />
                   <button
                     type="submit"
-                    disabled={linking}
+                    // aria-disabled, not disabled: a disabled button drops focus to the page
+                    // while the link is made, and the parent is left with nowhere to land.
+                    aria-disabled={linking || undefined}
                     aria-busy={linking || undefined}
                     className={BUTTON_PLUS}
                   >
@@ -616,7 +620,7 @@ const GuardianDashboard: React.FC<GuardianDashboardProps> = ({
                 <button
                   type="button"
                   onClick={() => void handleManageBilling()}
-                  disabled={billingBusy}
+                  aria-disabled={billingBusy || undefined}
                   className={BUTTON_QUIET}
                 >
                   {billingBusy ? 'Opening…' : 'Manage billing'}
