@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion, EVALUATE_BUTTON } from './support/workspace';
+import { EVALUATE_BUTTON, openWorkspace } from './support/workspace';
 
 /**
  * The daily AI allowance, as a student meets it.
@@ -132,14 +132,9 @@ test.describe('daily AI allowance', () => {
   // Two animated dialogs plus the mock login's deliberate 800ms delay.
   test.describe.configure({ timeout: 120_000 });
 
-  test.beforeEach(async ({ page }) => {
-    await signIn(page);
-    await clearOnboarding(page);
-  });
-
   test('warns as the allowance runs low', async ({ page }) => {
     const proxy = await meteredProxy(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     proxy.meter({ used: 40, limit: 50 });
 
     // Nothing has warned yet. This is the assertion that keeps the one below
@@ -159,7 +154,7 @@ test.describe('daily AI allowance', () => {
 
   test('says so when the allowance is spent, while still marking the answer', async ({ page }) => {
     const proxy = await meteredProxy(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     // The 100% snapshot rides on a SUCCESSFUL call — the one that spent the
     // last unit. The marking must still arrive; the warning is about the next
     // call, not this one.
@@ -174,7 +169,7 @@ test.describe('daily AI allowance', () => {
 
   test('stays quiet while there is plenty left', async ({ page }) => {
     const proxy = await meteredProxy(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     proxy.meter({ used: 10, limit: 50 });
     await evaluate(page, FIRST);
 
@@ -187,7 +182,7 @@ test.describe('daily AI allowance', () => {
 
   test('warns once per threshold, not once per call', async ({ page }) => {
     const proxy = await meteredProxy(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     proxy.meter({ used: 41, limit: 50 });
 
     await evaluate(page, FIRST);
@@ -207,7 +202,7 @@ test.describe('daily AI allowance', () => {
 
   test('a refusal tells the student, and does not take their work with it', async ({ page }) => {
     const proxy = await meteredProxy(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     proxy.exhaust({ used: 50, limit: 50 });
 
     await writingSurface(page).fill(FIRST);
@@ -227,7 +222,7 @@ test.describe('daily AI allowance', () => {
     // user of a keyless local deployment. Never metered, so the proxy answers
     // every call — the enrichment on question-open included — without a stamp.
     await meteredProxy(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     await evaluate(page, FIRST);
 
     await expect(page.getByText(MARKED_RESPONSE.overallFeedback)).toBeVisible({ timeout: 30_000 });

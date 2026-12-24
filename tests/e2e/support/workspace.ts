@@ -44,10 +44,8 @@ const offerOneCourse = async (page: Page): Promise<void> => {
  * 0.15 of a core with the background still. WebKit draws the same page at two to
  * three times the resolution. No spec is about the background, and everything else
  * that moves still does.
- *
- * Call it before the first `goto`. `signIn` does.
  */
-export const stillBackground = (page: Page): Promise<void> =>
+const stillBackground = (page: Page): Promise<void> =>
   page.addInitScript(() => {
     document.addEventListener('DOMContentLoaded', () => {
       const style = document.createElement('style');
@@ -55,6 +53,21 @@ export const stillBackground = (page: Page): Promise<void> =>
       document.head.append(style);
     });
   });
+
+/**
+ * What every page needs before its first `goto`: the background held still, and one course
+ * on offer. `signIn` does this. A spec that opens the app itself (a guest, a parent) calls it.
+ */
+export const prepareApp = async (
+  page: Page,
+  { courses = 'one' }: { courses?: 'one' | 'all' } = {}
+): Promise<void> => {
+  await stillBackground(page);
+  if (courses === 'one') await offerOneCourse(page);
+};
+
+/** The mock accounts a spec can sign in as. */
+export type MockAccount = 'user' | 'teacher' | 'admin';
 
 /**
  * Sign in as one of the mock accounts. `user` is the free tier, which is what
@@ -71,11 +84,10 @@ export const stillBackground = (page: Page): Promise<void> =>
  */
 export const signIn = async (
   page: Page,
-  account: 'user' | 'teacher' | 'admin' = 'user',
-  { courses = 'one' }: { courses?: 'one' | 'all' } = {}
+  account: MockAccount = 'user',
+  options: { courses?: 'one' | 'all' } = {}
 ): Promise<void> => {
-  await stillBackground(page);
-  if (courses === 'one') await offerOneCourse(page);
+  await prepareApp(page, options);
   await page.goto('/');
   await page.fill('#username', account);
   await page.fill('#password', account);
@@ -132,6 +144,17 @@ export const clearOnboarding = async (page: Page, appearWithin = 20_000): Promis
     await agree.click({ timeout: 30_000 });
     await agree.waitFor({ state: 'hidden', timeout: 15_000 }).catch(() => {});
   }
+  await clearFirstRun(page, appearWithin);
+};
+
+/**
+ * What a first run shows once the charter is answered: the subject picker, if there are
+ * courses to add, and then the quick-start guide. For a spec that answers the charter itself.
+ */
+export const clearFirstRun = async (page: Page, appearWithin = 20_000): Promise<void> => {
+  const guideDialog = page
+    .getByRole('dialog')
+    .filter({ has: page.getByRole('button', { name: /getting started/i }) });
   // First run offers the subject picker before the guide, so take it first. Its
   // "Add N syllabuses" button saves the subjects and closes the picker, and only
   // then does the guide open.
@@ -139,7 +162,13 @@ export const clearOnboarding = async (page: Page, appearWithin = 20_000): Promis
   // a database operation on a count of records rather than the thing a teacher
   // is actually doing.
   const importButton = page.getByRole('button', { name: /add \d+ syllabus(es)?/i });
-  await importButton.waitFor({ state: 'visible', timeout: appearWithin }).catch(() => {});
+  // Whichever comes first. Not every account is offered courses, and waiting for a picker
+  // that never comes costs the whole of `appearWithin` with the guide already open.
+  await importButton
+    .or(guideDialog)
+    .first()
+    .waitFor({ state: 'visible', timeout: appearWithin })
+    .catch(() => {});
   if (await importButton.count()) {
     await importButton.first().click();
     await importButton.waitFor({ state: 'hidden', timeout: 20_000 }).catch(() => {});
@@ -175,9 +204,6 @@ export const clearOnboarding = async (page: Page, appearWithin = 20_000): Promis
   //
   // Scoped by the dialog that contains the guide's own tabs, so it cannot pick
   // up the import prompt's buttons or a toast's "Close notification".
-  const guideDialog = page
-    .getByRole('dialog')
-    .filter({ has: page.getByRole('button', { name: /getting started/i }) });
   await guideDialog.waitFor({ state: 'visible', timeout: appearWithin }).catch(() => {});
   if (await guideDialog.count()) {
     // "Start writing" rather than the header's X: it is the guide's own
@@ -500,11 +526,148 @@ export const expandNavigator = async (page: Page): Promise<void> => {
   await page.waitForTimeout(700);
 };
 
-/** Sign in, clear the gates and open a question — the usual preamble. */
-export const openWorkspace = async (page: Page): Promise<void> => {
-  await signIn(page);
+/**
+ * The localStorage a copy keeps: who is signed in, what they have been offered, and the question
+ * they have open. Nothing else, so a setting that one spec starts with (`focus-arrangement` has
+ * two) or a width measured in one spec's window never reaches the next test in the worker.
+ */
+const COPIED_KEYS = [
+  'hsc-ai-auth-user-v2',
+  'hsc-ai-evaluator-offered-shipped',
+  'hsc-ai-evaluator-path',
+];
+
+/** What the browser has stored for the app, as JSON: `COPIED_KEYS`, and every IndexedDB store. */
+const readStorage = (page: Page): Promise<string> =>
+  page.evaluate(async (copiedKeys) => {
+    const done = <T>(request: IDBRequest<T>): Promise<T> =>
+      new Promise((resolve, reject) => {
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+    const databases = [];
+    for (const { name } of await indexedDB.databases()) {
+      const db = await done(indexedDB.open(name!));
+      const stores = [];
+      for (const storeName of Array.from(db.objectStoreNames)) {
+        const store = db.transaction(storeName, 'readonly').objectStore(storeName);
+        const [keys, values] = await Promise.all([done(store.getAllKeys()), done(store.getAll())]);
+        stores.push({
+          name: storeName,
+          keyPath: store.keyPath,
+          autoIncrement: store.autoIncrement,
+          indexes: Array.from(store.indexNames, (indexName) => {
+            const { name, keyPath, unique, multiEntry } = store.index(indexName);
+            return { name, keyPath, unique, multiEntry };
+          }),
+          records: keys.map((key, i) => ({ key, value: values[i] })),
+        });
+      }
+      databases.push({ name: name!, version: db.version, stores });
+      db.close();
+    }
+    const local = Object.fromEntries(
+      copiedKeys.flatMap((key) => {
+        const value = localStorage.getItem(key);
+        return value === null ? [] : [[key, value]];
+      })
+    );
+    return JSON.stringify({ local, databases });
+  }, COPIED_KEYS);
+
+/** Puts back what `readStorage` read, on a page of the same origin where the app is not running. */
+const writeStorage = (page: Page, saved: string): Promise<void> =>
+  page.evaluate(async (json) => {
+    type Saved = {
+      local: Record<string, string>;
+      databases: {
+        name: string;
+        version: number;
+        stores: {
+          name: string;
+          keyPath: string | string[] | null;
+          autoIncrement: boolean;
+          indexes: {
+            name: string;
+            keyPath: string | string[];
+            unique: boolean;
+            multiEntry: boolean;
+          }[];
+          records: { key: IDBValidKey; value: unknown }[];
+        }[];
+      }[];
+    };
+    const { local, databases } = JSON.parse(json) as Saved;
+    for (const [key, value] of Object.entries(local)) localStorage.setItem(key, value);
+    for (const { name, version, stores } of databases) {
+      await new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open(name, version);
+        open.onerror = () => reject(open.error);
+        open.onupgradeneeded = () => {
+          for (const { name: storeName, keyPath, autoIncrement, indexes, records } of stores) {
+            const store = open.result.createObjectStore(storeName, { keyPath, autoIncrement });
+            for (const index of indexes) store.createIndex(index.name, index.keyPath, index);
+            // A store with a key path reads the key from the value and refuses another.
+            for (const { key, value } of records) store.put(value, keyPath ? undefined : key);
+          }
+        };
+        open.onsuccess = () => {
+          open.result.close();
+          resolve();
+        };
+      });
+    }
+  }, saved);
+
+/** What the browser held once each account had a question open. A test worker has its own copy. */
+const openedWorkspaces = new Map<MockAccount, string>();
+
+/**
+ * Sign in, clear the gates and open a question: the usual preamble.
+ *
+ * The first test in a worker to ask for an account walks the real screens. What the browser has
+ * stored by then is kept, and each later test starts from a copy, as a student who comes back to
+ * a question they left open does. The walk is seven seconds on Chromium and about twice that on
+ * WebKit; the copy is under two. Every test still has its own empty browser, so nothing one
+ * writes reaches the next.
+ *
+ * A spec about the walk itself, or one that needs something in place before the app first
+ * starts, calls `signIn`, `clearOnboarding` and `openFirstQuestion` instead.
+ */
+export const openWorkspace = async (page: Page, account: MockAccount = 'user'): Promise<void> => {
+  const saved = openedWorkspaces.get(account);
+  if (saved) {
+    await prepareApp(page);
+    // A blank page on the app's origin: storage can only be written from there, and the app must
+    // not be running while it is.
+    await page.route('**/blank-for-tests', (route) =>
+      route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Blank</title>' })
+    );
+    await page.goto('/blank-for-tests');
+    await writeStorage(page, saved);
+    await page.goto('/');
+    await expect(page.getByRole('heading', { name: /Writing Prompt/i })).toBeVisible({
+      timeout: 60_000,
+    });
+    await settleVerbRibbon(page);
+    return;
+  }
+
+  await signIn(page, account);
   await clearOnboarding(page);
   await openFirstQuestion(page);
+  // The import is saved a moment after the question opens, and a copy without it is no use.
+  await expect
+    .poll(
+      async () => {
+        const storage = await readStorage(page);
+        if (!storage.includes('"courses_data"')) return false;
+        openedWorkspaces.set(account, storage);
+        return true;
+      },
+      { message: 'the imported course was never saved', timeout: 30_000 }
+    )
+    .toBe(true);
 };
 
 /**

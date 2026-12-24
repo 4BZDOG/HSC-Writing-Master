@@ -1,6 +1,6 @@
 import { test, expect, type Page, type Route } from '@playwright/test';
 import { deflateSync } from 'zlib';
-import { signIn, clearOnboarding, openFirstQuestion } from './support/workspace';
+import { openWorkspace } from './support/workspace';
 
 /**
  * The handwritten-answer upload (`handwritingUpload`, Plus), end to end.
@@ -107,9 +107,7 @@ const stubHandwriting = async (page: Page): Promise<unknown[]> => {
 
 const openWriting = async (page: Page, account: 'user' | 'teacher') => {
   await withoutMotion(page);
-  await signIn(page, account);
-  await clearOnboarding(page);
-  await openFirstQuestion(page);
+  await openWorkspace(page, account);
 };
 
 const uploadButton = (page: Page) =>

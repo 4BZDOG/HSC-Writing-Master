@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { clearOnboarding, openFirstQuestion, openWorkspace, signIn } from './support/workspace';
+import { openWorkspace } from './support/workspace';
 
 /**
  * Focus Mode on a desktop: the student picks how the question and the writing
@@ -135,9 +135,7 @@ test.describe('Focus Mode question stays in view', () => {
     await page.setViewportSize({ width: 1440, height: 900 });
     // A question with no scenario is the case that used to be centred. A curator
     // clears the scenario in the normal workspace, then Focus Mode is entered.
-    await signIn(page, 'admin');
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page, 'admin');
     const edit = page.getByRole('button', { name: 'Edit Scenario' });
     if (await edit.count()) {
       await edit.first().click();

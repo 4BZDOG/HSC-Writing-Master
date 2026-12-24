@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion } from './support/workspace';
+import { openWorkspace, signIn } from './support/workspace';
 
 /**
  * The paywall's WIRING, as opposed to its logic.
@@ -70,8 +70,7 @@ test.describe('the profile hands off rather than stacking', () => {
     // model occlusion, so only a click could catch it: the buried CTA reported
     // "element intercepts pointer events" from the profile's own subtree.
     await withoutMotion(page);
-    await signIn(page, 'user');
-    await clearOnboarding(page);
+    await openWorkspace(page);
     await openPlanComparison(page);
     await expect(page.getByRole('dialog', { name: /your profile/i })).toHaveCount(0);
   });
@@ -103,18 +102,13 @@ test.describe('a modal can be closed by its close button', () => {
    */
   test('the upgrade prompt closes from its X, at both widths', async ({ page }) => {
     await withoutMotion(page);
-    await signIn(page, 'user');
-    await clearOnboarding(page);
+    await openWorkspace(page);
     for (const width of [390, 1280]) {
       await page.setViewportSize({ width, height: 844 });
       const prompt = page.getByRole('dialog', { name: /full marking feedback/i });
-      // Sent until the prompt is up, not once. The request is a window event,
-      // and one sent before the app is listening is simply lost: `signIn` does
-      // not wait for the app, and every wait in `clearOnboarding` gives up
-      // quietly, so on a loaded runner the single dispatch could land before
-      // the prompt's listener was attached, and the spec waited 20s for a
-      // dialog nothing had asked for. A second request for the same feature
-      // while the prompt is open changes nothing.
+      // Sent until the prompt is up, not once. The request is a window event, and one
+      // sent before the prompt's listener is attached is simply lost. A second request
+      // for the same feature while the prompt is open changes nothing.
       await expect(async () => {
         await page.evaluate(() =>
           window.dispatchEvent(
@@ -163,9 +157,7 @@ test.describe('the free tier can see what it is held to', () => {
     // A `title` attribute is not a limit anyone on a phone can plan around,
     // and most students are on one.
     await withoutMotion(page);
-    await signIn(page, 'user');
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     const counter = page.getByTestId('free-eval-counter');
     await expect(counter).toBeVisible({ timeout: 20_000 });
     await expect(counter).toContainText(/\d+\/\d+ left/);
@@ -175,8 +167,7 @@ test.describe('the free tier can see what it is held to', () => {
     page,
   }) => {
     await withoutMotion(page);
-    await signIn(page, 'user');
-    await clearOnboarding(page);
+    await openWorkspace(page);
     await openPlanComparison(page);
     await expect(page.getByText(/Your plan/i).first()).toBeVisible();
     // The School column says who it is for. A student is not offered a licence to buy.
@@ -186,8 +177,7 @@ test.describe('the free tier can see what it is held to', () => {
 
   test('offers an upgrade route from the comparison', async ({ page }) => {
     await withoutMotion(page);
-    await signIn(page, 'user');
-    await clearOnboarding(page);
+    await openWorkspace(page);
     await openPlanComparison(page);
     // Plus is not on sale, so the route out of the table reads Coming soon. Find it
     // by the note beside it, so no other Coming soon control can be picked up.
@@ -211,8 +201,7 @@ test.describe('staff can reach the School licence', () => {
     // — which is where the seat picker used to live, alone — cannot open. The
     // route has to be somewhere they actually go.
     await withoutMotion(page);
-    await signIn(page, 'teacher');
-    await clearOnboarding(page);
+    await openWorkspace(page, 'teacher');
     await openPlanComparison(page);
     // The ROUTE, not any text mentioning a licence. `/school licence/i` also
     // matches the comparison table's own row note — which is `hidden sm:block`,
@@ -224,9 +213,7 @@ test.describe('staff can reach the School licence', () => {
 
   test('a teacher is not shown a free-tier marking limit', async ({ page }) => {
     await withoutMotion(page);
-    await signIn(page, 'teacher');
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page, 'teacher');
     await expect(page.getByTestId('free-eval-counter')).toHaveCount(0);
   });
 });
@@ -234,9 +221,7 @@ test.describe('staff can reach the School licence', () => {
 test.describe('an unlocked account sees no paywall', () => {
   test('an admin is metered by nothing and sold nothing', async ({ page }) => {
     await withoutMotion(page);
-    await signIn(page, 'admin');
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page, 'admin');
     await expect(page.getByTestId('free-eval-counter')).toHaveCount(0);
     await openPlanComparison(page);
     // Nothing to upgrade to: the CTA is for free-plan accounts only.

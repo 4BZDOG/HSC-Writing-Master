@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { signIn, clearOnboarding, openFirstQuestion } from './support/workspace';
+import { openWorkspace } from './support/workspace';
 
 /**
  * The page holds still behind a modal.
@@ -24,9 +24,7 @@ test.describe('modal scrolling', () => {
 
   test('the wheel never moves the page behind an open dialog', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 1400, height: 900 });
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     // Scrolled programmatically, not with the wheel: WebKit's driver does not
     // deliver synthetic wheel events to the page, and this step is only setup.

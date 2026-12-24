@@ -1,5 +1,5 @@
 import { expect, Page, test } from '@playwright/test';
-import { clearOnboarding, stillBackground } from './support/workspace';
+import { clearFirstRun, prepareApp } from './support/workspace';
 import { expectOnTop } from './support/paint';
 
 /**
@@ -14,7 +14,7 @@ import { expectOnTop } from './support/paint';
  */
 
 const signInAsParent = async (page: Page) => {
-  await stillBackground(page);
+  await prepareApp(page);
   await page.goto('/');
   await page.fill('#username', 'parent');
   await page.fill('#password', 'parent');
@@ -68,7 +68,7 @@ test.describe('parent dashboard', () => {
 
     // First-run dialogs (quick start, syllabus import) open over the question
     // bank. The shared helper clears them, as it does for every other spec.
-    await clearOnboarding(page);
+    await clearFirstRun(page);
 
     // And the way back returns to the dashboard.
     await back.click({ timeout: 60_000 });

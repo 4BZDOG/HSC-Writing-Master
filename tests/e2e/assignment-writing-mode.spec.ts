@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { clearOnboarding, openFirstQuestion, signIn } from './support/workspace';
+import { clearOnboarding, openWorkspace, prepareApp } from './support/workspace';
 
 test('teachers share the exact question in either writing mode', async ({
   page,
@@ -16,9 +16,7 @@ test('teachers share the exact question in either writing mode', async ({
       },
     });
   });
-  await signIn(page, 'teacher');
-  await clearOnboarding(page);
-  await openFirstQuestion(page);
+  await openWorkspace(page, 'teacher');
   const share = page.getByRole('button', { name: 'Share assignment link' }).first();
   const dialog = page.getByRole('dialog', { name: 'Share assignment link' });
   const links: URL[] = [];
@@ -50,6 +48,7 @@ test('teachers share the exact question in either writing mode', async ({
   const student = await browser.newContext();
   try {
     const receiver = await student.newPage();
+    await prepareApp(receiver);
     // Open the link before signing in or importing the curriculum.
     await receiver.goto(links[0].toString());
     await receiver.fill('#username', 'user');

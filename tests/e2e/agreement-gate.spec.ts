@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { stillBackground } from './support/workspace';
+import { clearFirstRun, prepareApp } from './support/workspace';
 
 /**
  * The agreement gate, as a user actually meets it.
@@ -19,7 +19,7 @@ const STUDENT_CHARTER = 'How we work together';
 
 /** Fresh browser state per test: acceptance is remembered, which is the point. */
 const signIn = async (page: Page, username: string, password: string) => {
-  await stillBackground(page);
+  await prepareApp(page);
   await page.goto('/');
   await page.fill('#username', username);
   await page.fill('#password', password);
@@ -34,24 +34,6 @@ const acceptAgreement = async (page: Page) => {
   const gate = page.getByRole('dialog').filter({ has: agree });
   await gate.getByRole('checkbox').check();
   await agree.click();
-};
-
-/**
- * The quick-start guide opens by itself over the app on a first sign-in.
- *
- * Dismissed with Escape rather than by clicking its button: the dialog animates
- * in (fade + translate), and WebKit reports the button as "not stable" for long
- * enough that Playwright's click retry loop can eat the whole test budget. A
- * keypress does not care whether the element has finished moving.
- */
-const dismissQuickStart = async (page: Page) => {
-  const guide = page.getByRole('button', { name: /start writing/i });
-  // Short waits on purpose: if the guide never shows, or lingers, the
-  // assertions that follow are unaffected — Playwright treats an element behind
-  // a modal as visible — so there is nothing to be gained by waiting long.
-  await guide.waitFor({ state: 'visible', timeout: 8_000 }).catch(() => {});
-  await page.keyboard.press('Escape');
-  await guide.waitFor({ state: 'hidden', timeout: 8_000 }).catch(() => {});
 };
 
 test.describe('agreement gate', () => {
@@ -73,14 +55,14 @@ test.describe('agreement gate', () => {
     await expect(continueButton).toBeDisabled();
 
     await acceptAgreement(page);
-    await dismissQuickStart(page);
+    await clearFirstRun(page);
     await expect(page.getByText(WORKSPACE_MARKER)).toBeVisible();
   });
 
   test('acceptance survives a reload', async ({ page }) => {
     await signIn(page, 'user', 'user');
     await acceptAgreement(page);
-    await dismissQuickStart(page);
+    await clearFirstRun(page);
 
     await page.reload();
 
@@ -105,6 +87,7 @@ test.describe('agreement gate', () => {
   });
 
   test('a guest is shown the charter but never blocked by it', async ({ page }) => {
+    await prepareApp(page);
     await page.goto('/');
     await page.getByRole('button', { name: /try it as a guest/i }).click();
 
@@ -127,7 +110,7 @@ test.describe('agreement gate', () => {
     await expect(gate.getByRole('checkbox')).toHaveCount(0);
 
     await page.getByRole('button', { name: /let me look around/i }).click();
-    await dismissQuickStart(page);
+    await clearFirstRun(page);
     await expect(page.getByText(WORKSPACE_MARKER)).toBeVisible();
   });
 

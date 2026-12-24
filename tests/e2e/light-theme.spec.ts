@@ -1,12 +1,13 @@
 import { test, expect, Page, Locator } from '@playwright/test';
 import {
-  signIn,
   clearOnboarding,
-  openFirstQuestion,
-  openVerbRibbon,
-  typeAnswer,
-  openPanel,
   expandNavigator,
+  openFirstQuestion,
+  openPanel,
+  openVerbRibbon,
+  openWorkspace,
+  signIn,
+  typeAnswer,
 } from './support/workspace';
 import {
   freezeAnimations,
@@ -68,9 +69,7 @@ test.describe('light theme', () => {
 
   test.beforeEach(async ({ page }) => {
     await page.setViewportSize(WIDE);
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     // The verb ribbon is shut beneath the breadcrumb, and shut it is invisible
     // to a checker that walks text nodes. Opening it puts roughly 120 more of
     // them into the audit — and until the ribbon rendered in this state at all,
@@ -235,9 +234,7 @@ test.describe('light theme, past the first screen', () => {
   for (const state of STATES) {
     test(`every reading surface meets AA with ${state.name}`, async ({ page }) => {
       await page.setViewportSize(WIDE);
-      await signIn(page, state.as ?? 'user');
-      await clearOnboarding(page);
-      await openFirstQuestion(page);
+      await openWorkspace(page, state.as ?? 'user');
       await state.reach(page);
 
       for (const theme of ['light', 'dark'] as const) {

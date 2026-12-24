@@ -1,13 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import {
-  signIn,
-  clearOnboarding,
-  openFirstQuestion,
-  openPanel,
-  openVerbRibbon,
-  EVALUATE_BUTTON,
-} from './support/workspace';
+import { EVALUATE_BUTTON, openPanel, openVerbRibbon, openWorkspace } from './support/workspace';
 import { freezeAnimations, measureContrast, describeReadings } from './support/contrast';
 import { stubMarking } from './support/markingStub';
 
@@ -99,9 +92,7 @@ test.describe('reflow — the primary action is reachable at phone widths', () =
   for (const width of [320, 375, 390]) {
     test(`Evaluate is fully within the viewport at ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 844 });
-      await signIn(page);
-      await clearOnboarding(page);
-      await openFirstQuestion(page);
+      await openWorkspace(page);
 
       // Write something, so the button is in its live state rather than disabled.
       const editor = page.locator('[contenteditable="true"], textarea').first();
@@ -150,9 +141,7 @@ test.describe('reflow — the primary action is reachable at phone widths', () =
   for (const width of [320, 375, 390]) {
     test(`every control is reachable at ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 844 });
-      await signIn(page);
-      await clearOnboarding(page);
-      await openFirstQuestion(page);
+      await openWorkspace(page);
 
       const editor = page.locator('[contenteditable="true"], textarea').first();
       if (await editor.count()) {
@@ -249,9 +238,7 @@ test.describe('brand-coloured text meets its contrast floor', () => {
     // count at 5, so the guard below failed with the workspace open. Measured
     // where the words show, the chips are checked as well as counted.
     await page.setViewportSize({ width: 1680, height: 900 });
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     // Shut, the verb ribbon is invisible to a checker that walks text nodes,
     // and it is most of the brand-coloured chrome there is: 3 readings without
     // it against 11 with — which the count assertion below turned into a
@@ -315,9 +302,7 @@ test.describe('accessibility (axe, WCAG 2.1 AA)', () => {
     // "Getting started" tab has nothing interactive in it, and the tabs and
     // footer buttons sit OUTSIDE the scroller — so a keyboard user could reach
     // everything around the guide and never scroll the guide.
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     const surfaces: Array<[string, RegExp]> = [
       ['quick start guide', /quick start guide/i],
@@ -343,9 +328,7 @@ test.describe('accessibility (axe, WCAG 2.1 AA)', () => {
     // this file: the outcome strip only overflows once the card is narrow
     // enough, so the extra width hid it. A sweep that quietly picks a
     // comfortable layout tests the layout, not the app.
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
 
     for (const theme of ['dark', 'light'] as const) {
       const toggle = page.getByRole('button', {
@@ -373,9 +356,7 @@ test.describe('accessibility (axe, WCAG 2.1 AA)', () => {
     // where the band-coloured head and the "View marking criterion" button
     // live), then the three dialogs reached from the prompt card. Scanning the
     // workspace shut — as the test above does — never sees any of it.
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     await openVerbRibbon(page);
     for (const panel of [/syllabus terms/i, /marking guide|marking criteria/i, /sample answers/i]) {
       await openPanel(page, panel);
@@ -463,9 +444,7 @@ test.describe('outline: landmarks and headings a screen reader walks', () => {
   });
 
   test('the workspace headings never skip a level', async ({ page }) => {
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     await freezeAnimations(page);
     await page.waitForTimeout(600);
 
@@ -495,9 +474,7 @@ test.describe('focus through marking, from the keyboard', () => {
   test('focus moves into the marking result, and back to Evaluate when it closes', async ({
     page,
   }) => {
-    await signIn(page);
-    await clearOnboarding(page);
-    await openFirstQuestion(page);
+    await openWorkspace(page);
     await stubMarking(page);
     await page
       .locator('textarea')
