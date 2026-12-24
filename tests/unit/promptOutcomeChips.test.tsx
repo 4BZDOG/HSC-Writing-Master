@@ -193,16 +193,16 @@ describe('outcome chips in the prompt footer', () => {
       vi.spyOn(AICache, 'set').mockResolvedValue(undefined as never);
     });
 
-    it('opens the verb sheet over the brief, without closing the brief', () => {
+    it('opens the verb sheet over the brief, without closing the brief', async () => {
       const onVerbClick = vi.fn();
       render(<PromptDisplay {...props} onVerbClick={onVerbClick} />);
 
       fireEvent.click(chipFor('SE-12-03'));
-      const brief = screen.getByRole('dialog', { name: 'SE-12-03' });
+      const brief = await screen.findByRole('dialog', { name: 'SE-12-03' });
       fireEvent.click(within(brief).getByRole('button', { name: 'What does ASSESS ask for?' }));
 
       expect(onVerbClick).toHaveBeenCalledTimes(1);
-      expect(screen.getByRole('dialog', { name: 'SE-12-03' })).toBeTruthy();
+      expect(await screen.findByRole('dialog', { name: 'SE-12-03' })).toBeTruthy();
     });
   });
 

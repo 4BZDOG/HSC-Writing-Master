@@ -3,7 +3,6 @@ import { createPortal } from 'react-dom';
 import { Check, FileDown, RefreshCw, X } from 'lucide-react';
 import type { Course, User } from '../types';
 import type { ProgressReport, ReportAudience, ReportSections } from '../pdf/reportModel';
-import { exportProgressReportPdf, progressReportFilename } from '../pdf/exportProgressReport';
 import type { PageSizeName } from '../pdf/types';
 import {
   buildSchoolReport,
@@ -428,6 +427,9 @@ const ReportDialog: React.FC<ReportDialogProps> = ({
     try {
       // The progress report draws on the monthly PDF allowance (schema §35) like the others.
       if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
+      // The PDF engine is loaded on the first export, not when the dialog opens.
+      const { exportProgressReportPdf, progressReportFilename } =
+        await import('../pdf/exportProgressReport');
       await exportProgressReportPdf({
         report: view.report,
         filename: progressReportFilename(view.report),

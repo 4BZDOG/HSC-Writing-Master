@@ -130,7 +130,7 @@ describe('the flag in Focus Mode with nothing linked, in the header corner', () 
     const trigger = screen.getByRole('button', { name: 'Flag this question for review' });
     activate(trigger);
 
-    const dialog = screen.getByRole('dialog', { name: 'Flag this question' });
+    const dialog = await screen.findByRole('dialog', { name: 'Flag this question' });
     fireEvent.click(within(dialog).getByRole('button', { name: 'Cancel' }));
 
     await waitFor(() => expect(document.activeElement).toBe(trigger));
@@ -146,7 +146,7 @@ describe('focus returns to the prompt card’s triggers', () => {
       const trigger = opener();
       activate(trigger);
 
-      const brief = screen.getByRole('dialog', { name: 'SE-12-01' });
+      const brief = await screen.findByRole('dialog', { name: 'SE-12-01' });
       fireEvent.click(within(brief).getByRole('button', { name: 'Close' }));
 
       await waitFor(() => expect(document.activeElement).toBe(trigger));
@@ -156,7 +156,7 @@ describe('focus returns to the prompt card’s triggers', () => {
       render(<CardWithGuide />);
       const trigger = opener();
       activate(trigger);
-      expect(screen.getByRole('dialog', { name: 'SE-12-01' })).toBeTruthy();
+      expect(await screen.findByRole('dialog', { name: 'SE-12-01' })).toBeTruthy();
 
       pressEscape();
 
@@ -174,7 +174,7 @@ describe('focus returns to the prompt card’s triggers', () => {
       const trigger = opener();
       activate(trigger);
 
-      const guide = screen.getByRole('dialog', { name: /ASSESS/ });
+      const guide = await screen.findByRole('dialog', { name: /ASSESS/ });
       fireEvent.click(within(guide).getByRole('button', { name: 'Close the command verb guide' }));
 
       await waitFor(() => expect(document.activeElement).toBe(trigger));
@@ -184,7 +184,7 @@ describe('focus returns to the prompt card’s triggers', () => {
       render(<CardWithGuide />);
       const trigger = opener();
       activate(trigger);
-      expect(screen.getByRole('dialog', { name: /ASSESS/ })).toBeTruthy();
+      expect(await screen.findByRole('dialog', { name: /ASSESS/ })).toBeTruthy();
 
       pressEscape();
 
@@ -201,7 +201,7 @@ describe('focus returns to the prompt card’s triggers', () => {
       const trigger = opener();
       activate(trigger);
 
-      const dialog = screen.getByRole('dialog', { name: 'Flag this question' });
+      const dialog = await screen.findByRole('dialog', { name: 'Flag this question' });
       fireEvent.click(within(dialog).getByRole('button', { name: 'Cancel' }));
 
       await waitFor(() => expect(document.activeElement).toBe(trigger));
@@ -211,7 +211,7 @@ describe('focus returns to the prompt card’s triggers', () => {
       render(<CardWithGuide />);
       const trigger = opener();
       activate(trigger);
-      expect(screen.getByRole('dialog', { name: 'Flag this question' })).toBeTruthy();
+      expect(await screen.findByRole('dialog', { name: 'Flag this question' })).toBeTruthy();
 
       pressEscape();
 

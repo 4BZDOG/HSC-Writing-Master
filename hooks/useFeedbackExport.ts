@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react';
 import type { ToastType } from './useToast';
 import { EvaluationResult, HierarchyContext, Prompt } from '../types';
-import { exportEvaluationPdf, feedbackFilename } from '../pdf';
 import {
   PdfExportPreferences,
   readPdfPreferences,
@@ -57,6 +56,10 @@ export function useFeedbackExport({
       // The monthly PDF allowance (schema §35) is spent before the report is built. A
       // refused report is not built, and a free account is offered the upgrade instead.
       if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
+      // The PDF layout code is loaded here, on the first export, rather than with
+      // the marking screen: most students never export a report in a session, so
+      // it stays out of the first load.
+      const { exportEvaluationPdf, feedbackFilename } = await import('../pdf');
       // Pass raw content through; the pdf module normalises HTML/markup safely
       // (a whitelist strip that preserves bare `<`/`>` in code and maths).
       await exportEvaluationPdf({

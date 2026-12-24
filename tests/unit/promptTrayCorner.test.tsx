@@ -146,12 +146,12 @@ describe('the flag in Focus Mode with nothing linked', () => {
     expect(flag.parentElement!.parentElement).toBe(zoomGroup().parentElement);
   });
 
-  it('opens the flag dialog from the header', () => {
+  it('opens the flag dialog from the header', async () => {
     render(<PromptDisplay {...baseProps()} condensed prompt={unlinked} />);
 
     fireEvent.click(screen.getByRole('button', { name: 'Flag this question for review' }));
 
-    expect(screen.getByRole('dialog', { name: 'Flag this question' })).toBeTruthy();
+    expect(await screen.findByRole('dialog', { name: 'Flag this question' })).toBeTruthy();
   });
 
   it('has the same name and tooltip as the footer flag', () => {

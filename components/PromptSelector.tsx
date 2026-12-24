@@ -86,7 +86,6 @@ import {
 } from '../data/commandTerms';
 import { getTierScaleConfig } from '../utils/renderUtils';
 import { getFocusAreas, splitDotPointDescription } from '../utils/dataManagerUtils';
-import FocusAreaEditorModal from './FocusAreaEditorModal';
 import {
   countPastHsc,
   countPastHscInSubTopic,
@@ -116,6 +115,9 @@ import { PlusLockChip } from './UpgradeModal';
 import { parseSyllabusStructure } from '../services/geminiService';
 import BandSpinner from './BandSpinner';
 import BandLadderMark from './BandLadderMark';
+import { lazyDialog } from './lazyDialog';
+
+const FocusAreaEditorModal = lazyDialog(() => import('./FocusAreaEditorModal'));
 
 /** How long the course list may be arriving before the wait says it may be slow. */
 const SLOW_COURSES_MS = 3000;
