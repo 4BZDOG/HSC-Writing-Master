@@ -1,4 +1,6 @@
 import { runAiProxy } from './_lib/providers.js';
+import { openProgressStream, wantsProgress } from './_lib/progressStream.js';
+import { LONG_PROVIDER_TIMEOUT_MS } from './_lib/providerTimeout.js';
 import { verifyRequestAuth, extractBearerToken } from './_lib/auth.js';
 import {
   consumeAiQuota,
@@ -67,6 +69,8 @@ interface ResponseLike {
   status: (code: number) => ResponseLike;
   json: (data: unknown) => void;
   setHeader?: (name: string, value: string) => void;
+  write?: (chunk: string) => unknown;
+  flushHeaders?: () => void;
   end?: () => void;
 }
 
@@ -106,8 +110,9 @@ interface ResultPolicy {
 }
 
 /**
- * Sends a provider response with the content paywall applied. Used for a fresh
- * marking and for a replay, so a replayed answer gets the caller's CURRENT plan.
+ * Applies the content paywall to a provider response. Used for a fresh marking, for a
+ * replay, so a replayed answer gets the caller's CURRENT plan, and for the marking sent
+ * ahead of its improved answer.
  *
  * Enforce the content paywall HERE, not in the UI. The client blurs locked
  * feedback, but blurred text is still in the DOM and readable in devtools —
@@ -125,39 +130,67 @@ interface ResultPolicy {
  * summary trade-off, while the rewritten answer is the `answerUpgrades`
  * feature. One switch used to govern both.
  */
-const sendProviderResult = (
-  res: ResponseLike,
-  status: number,
-  providerBody: unknown,
-  policy: ResultPolicy
-): void => {
+const trimForPlan = (providerBody: unknown, policy: ResultPolicy): unknown => {
   const withholdFeedbackDetail = policy.onFreeTier && shouldRedactFreeTierFeedback();
   const withholdRewrite = policy.isEvaluation && !policy.rewriteAllowed;
-  const payload =
-    policy.isEvaluation && status === 200 && (withholdFeedbackDetail || withholdRewrite)
-      ? redactEvaluationResponse(providerBody, {
-          feedbackDetail: withholdFeedbackDetail,
-          rewrite: withholdRewrite,
-        })
-      : providerBody;
+  return policy.isEvaluation && (withholdFeedbackDetail || withholdRewrite)
+    ? redactEvaluationResponse(providerBody, {
+        feedbackDetail: withholdFeedbackDetail,
+        rewrite: withholdRewrite,
+      })
+    : providerBody;
+};
+
+/** What the caller is sent: the provider's response, trimmed for their plan. */
+const resultForCaller = (status: number, providerBody: unknown, policy: ResultPolicy): unknown => {
+  const payload = status === 200 ? trimForPlan(providerBody, policy) : providerBody;
 
   // Echo the caller's post-call usage on success so the client can warn as the
   // budget runs low (80% / 100%) without a separate round trip. Additive and
   // ignored by provider-response consumers; only attached to a plain object
   // response (never overwrites an array/error body).
   const quota = policy.quota;
-  const body =
-    quota && status === 200 && payload && typeof payload === 'object' && !Array.isArray(payload)
-      ? {
-          ...(payload as Record<string, unknown>),
-          __quota: {
-            used: quota.used,
-            limit: quota.limit,
-            ...(quota.units !== undefined && quota.units > 1 ? { units: quota.units } : {}),
-          },
-        }
-      : payload;
-  res.status(status).json(body);
+  return quota &&
+    status === 200 &&
+    payload &&
+    typeof payload === 'object' &&
+    !Array.isArray(payload)
+    ? {
+        ...(payload as Record<string, unknown>),
+        __quota: {
+          used: quota.used,
+          limit: quota.limit,
+          ...(quota.units !== undefined && quota.units > 1 ? { units: quota.units } : {}),
+        },
+      }
+    : payload;
+};
+
+/**
+ * One line in the function log saying where the time went, so a slow answer can be explained.
+ * Numbers and the names of the task and model only: never the question, the answer or who
+ * sent it. The task's name comes from the browser, so anything but a plain word is left out.
+ */
+const logTiming = (
+  request: unknown,
+  model: string | undefined,
+  body: unknown,
+  timing: { firstWordsMs?: number; markingMs?: number }
+): void => {
+  const feature = (request as { __feature?: unknown } | null)?.__feature;
+  const task = typeof feature === 'string' && /^[a-z]{1,40}$/i.test(feature) ? feature : 'untagged';
+  const { __elapsedMs, usageMetadata } = (body ?? {}) as {
+    __elapsedMs?: number;
+    usageMetadata?: { thoughtsTokenCount?: number; candidatesTokenCount?: number };
+  };
+  const seconds = (ms: number | undefined) =>
+    ms === undefined ? '-' : `${(ms / 1000).toFixed(1)}s`;
+  console.log(
+    `[gemini] ${task} on ${model && /^[\w./:-]{1,80}$/.test(model) ? model : 'unknown'}: first words ${seconds(timing.firstWordsMs)}, ` +
+      `marking ${seconds(timing.markingMs)}, finished ${seconds(__elapsedMs)}, ` +
+      `thinking ${usageMetadata?.thoughtsTokenCount ?? '-'} tokens, ` +
+      `answer ${usageMetadata?.candidatesTokenCount ?? '-'} tokens`
+  );
 };
 
 export default async function handler(req: RequestLike, res: ResponseLike): Promise<void> {
@@ -321,12 +354,14 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
       const unlimited = await resolveCallerUnlimited(token);
       const onFreeTier = unlimited === null ? (await callerPlan()) === 'free' : !unlimited;
       const plan = await callerPlan();
-      sendProviderResult(res, 200, claim.result, {
-        isEvaluation: monetisationEnabled(),
-        onFreeTier,
-        rewriteAllowed: plan ? planUnlocks(plan, 'answerUpgrades') : !onFreeTier,
-        quota: null,
-      });
+      res.status(200).json(
+        resultForCaller(200, claim.result, {
+          isEvaluation: monetisationEnabled(),
+          onFreeTier,
+          rewriteAllowed: plan ? planUnlocks(plan, 'answerUpgrades') : !onFreeTier,
+          quota: null,
+        })
+      );
       return;
     }
     // An earlier attempt at this submit made these charges; this one must not repeat them.
@@ -505,7 +540,34 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     groq: process.env.GROQ_API_KEY,
     kimi: process.env.KIMI_API_KEY,
   };
-  const result = await runAiProxy(forwardBody, keys);
+  const policy: ResultPolicy = { isEvaluation, onFreeTier, rewriteAllowed, quota };
+  const marking = isMarkingRun(req.body);
+  // Every refusal is behind us, so a stream opened here only ever carries an answer.
+  const stream = wantsProgress(headerValue(req.headers?.accept))
+    ? openProgressStream(res, {
+        marking,
+        trim: (text) => {
+          const { text: allowed } = trimForPlan({ text }, policy) as { text?: string };
+          return allowed || null;
+        },
+      })
+    : null;
+  let result = await runAiProxy(forwardBody, keys, {
+    timeoutMs: LONG_PROVIDER_TIMEOUT_MS,
+    ...(stream ? { onText: stream.onText } : {}),
+  }).catch((error: unknown) => {
+    // A stream left open would hold the browser to the function's time limit.
+    stream?.finish(500, { error: 'The AI service stopped unexpectedly.' });
+    throw error;
+  });
+  // The marking was finished, and already shown, when the model failed or ran out of time on
+  // the improved answer. That marking stands: marking again would cost the student another
+  // wait and could give a different mark. The app offers the improved answer on its own.
+  const finishedMarking = result.status === 200 ? null : stream?.marking();
+  if (finishedMarking) {
+    console.warn(`[gemini] improved answer lost (${result.status}); sent the marking without it`);
+    result = { status: 200, body: { text: finishedMarking } };
+  }
   if (result.status !== 200) {
     await refundIfSpent();
     if (unitsUserId && unitsSpent > 1) await refundAiQuotaUnits(unitsUserId, unitsSpent);
@@ -517,10 +579,8 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     claimed = null;
   }
 
-  sendProviderResult(res, result.status, result.body, {
-    isEvaluation,
-    onFreeTier,
-    rewriteAllowed,
-    quota,
-  });
+  logTiming(req.body, requestModel(forwardBody), result.body, stream?.timing() ?? {});
+  const body = resultForCaller(result.status, result.body, policy);
+  if (stream) stream.finish(result.status, body);
+  else res.status(result.status).json(body);
 }

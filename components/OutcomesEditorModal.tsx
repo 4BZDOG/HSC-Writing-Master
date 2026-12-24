@@ -517,6 +517,7 @@ const OutcomesEditorModal: React.FC<OutcomesEditorModalProps> = ({
         <AiBusyOverlay show={isBusy}>
           <LoadingIndicator
             task="enrichment"
+            wait="outcomes"
             message={isFetching ? 'Reading the outcomes page' : 'Parsing the outcomes'}
             messages={
               isFetching

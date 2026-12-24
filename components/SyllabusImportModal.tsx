@@ -1393,6 +1393,21 @@ const SyllabusImportModal: React.FC<SyllabusImportModalProps> = ({
             // Reading a page is not an AI call; the card must not say "Working with Gemini".
             noAi={siblingProgress !== null || isFetchingUrl}
             task="enrichment"
+            // Several topics are read at once, so that wait counts the topics finished instead.
+            wait={
+              siblingProgress || isFetchingUrl || (isAnalyzing && (analysed?.total ?? 0) > 1)
+                ? undefined
+                : isSplitting
+                  ? 'topics'
+                  : isAnalyzing
+                    ? 'syllabus'
+                    : 'outcomes'
+            }
+            detail={
+              isAnalyzing && analysed && analysed.total > 1
+                ? `${analysed.done} of ${analysed.total} topics done`
+                : undefined
+            }
             message={
               siblingProgress
                 ? `Reading ${siblingProgress.done} of ${siblingProgress.total}…`

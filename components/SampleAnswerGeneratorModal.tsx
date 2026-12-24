@@ -696,17 +696,11 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
                 ? `Writing answer ${progress.done + 1} of ${progress.total}`
                 : `Writing a Band ${selectedBand} answer`
             }
-            // What generateSampleAnswer asks the model for, in its order: the
-            // verb's demand, the length for the mark, the syllabus terms, the
-            // answer itself, and marker's feedback on the mark.
+            wait="sampleAnswer"
             messages={[
-              `Working out what '${prompt.verb}' asks for`,
-              `Matching the length to ${progress?.mark ?? selectedMarks[0]} of ${marksLabel(prompt.totalMarks)}`,
-              'Using the syllabus terms for this topic',
-              'Writing the answer',
-              'Writing marker feedback',
+              `Working out what earns ${progress?.mark ?? selectedMarks[0]} of ${marksLabel(prompt.totalMarks)}`,
+              'Writing the answer and its marker feedback',
             ]}
-            duration={8}
             band={progressBand}
           />
         </AiBusyOverlay>

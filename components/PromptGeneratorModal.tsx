@@ -822,17 +822,15 @@ const PromptGeneratorModal: React.FC<PromptGeneratorModalProps> = ({
           <LoadingIndicator
             task="generation"
             message="Writing your question"
+            wait="question"
             messages={[
-              focusItems.length > 0
-                ? 'Reading the parts of the dot point you chose'
-                : 'Reading the dot point',
               selectedSpecificVerb
                 ? `Pitching it to '${selectedSpecificVerb}'`
                 : 'Choosing a command verb',
-              includeScenario ? 'Writing a scenario' : 'Writing a direct question',
-              'Drafting the marking guidelines',
+              includeScenario
+                ? 'Writing the question, its scenario and the marking guidelines'
+                : 'Writing the question and the marking guidelines',
             ]}
-            duration={12}
             band={selectedTier}
           />
         </AiBusyOverlay>

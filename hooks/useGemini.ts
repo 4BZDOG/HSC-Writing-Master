@@ -18,7 +18,6 @@ import {
   SyllabusYear,
 } from '../types';
 import * as gemini from '../services/geminiService';
-import { emitEvalProgress } from '../services/aiCore';
 import {
   evalLimitMessage,
   isFeatureLocked,
@@ -368,7 +367,6 @@ export const useGemini = ({
       setShowImprovementReview(false);
       setImprovementReviewLeadsToFeedback(false);
       const evalStart = Date.now();
-      emitEvalProgress({ phase: 'started', message: 'Preparing evaluation…' });
       // Read the question's earlier attempts while the marker works, so the
       // comparison is ready the moment the mark is.
       const owner = journalOwner;
@@ -390,6 +388,7 @@ export const useGemini = ({
           {
             withRewrite: !isFeatureLocked('answerUpgrades'),
             courseId: currentCourse?.id,
+            watched: true,
           }
         );
         // The server has now spent one of the caller's daily evaluations, so
@@ -400,12 +399,6 @@ export const useGemini = ({
         // student a second evaluation the server never metered.
         if (!isMounted.current) return;
         recordEvaluation();
-        const elapsed = Math.round((Date.now() - evalStart) / 1000);
-        emitEvalProgress({
-          phase: 'done',
-          message: `Evaluation complete (${elapsed}s)`,
-          elapsedMs: Date.now() - evalStart,
-        });
 
         // Say whether this is the student's own work, before anything is saved:
         // the verdict goes on the attempt AND on the sample answer, which used to
@@ -609,11 +602,6 @@ export const useGemini = ({
         }
       } catch (error) {
         const elapsed = Math.round((Date.now() - evalStart) / 1000);
-        emitEvalProgress({
-          phase: 'error',
-          message: `Evaluation failed after ${elapsed}s`,
-          elapsedMs: Date.now() - evalStart,
-        });
         console.error(`[Evaluation] Failed after ${elapsed}s:`, error);
         const message = handleApiError(error);
         if (activePromptIdRef.current === prompt.id) setEvaluationError(message);

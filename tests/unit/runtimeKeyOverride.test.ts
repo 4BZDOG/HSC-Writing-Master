@@ -24,7 +24,7 @@ beforeEach(() => {
 describe('runAiProxy — runtime key override', () => {
   it('uses the server env key when no override is supplied', async () => {
     await runAiProxy({ provider: 'gemini', contents: 'x' }, { gemini: 'ENV_KEY' });
-    expect(geminiMock).toHaveBeenCalledWith('ENV_KEY', { contents: 'x' });
+    expect(geminiMock).toHaveBeenCalledWith('ENV_KEY', { contents: 'x' }, {});
   });
 
   it('prefers the request __keyOverride over the env key', async () => {
@@ -32,7 +32,7 @@ describe('runAiProxy — runtime key override', () => {
       { provider: 'gemini', contents: 'x', __keyOverride: { gemini: 'RUNTIME_KEY' } },
       { gemini: 'ENV_KEY' }
     );
-    expect(geminiMock).toHaveBeenCalledWith('RUNTIME_KEY', { contents: 'x' });
+    expect(geminiMock).toHaveBeenCalledWith('RUNTIME_KEY', { contents: 'x' }, {});
   });
 
   it('strips __keyOverride so it never reaches the provider SDK', async () => {
@@ -98,7 +98,7 @@ describe('runAiProxy — internal request tags', () => {
       { provider: 'gemini', contents: 'x', __feature: 'evaluation' },
       { gemini: 'ENV_KEY' }
     );
-    expect(geminiMock).toHaveBeenCalledWith('ENV_KEY', { contents: 'x' });
+    expect(geminiMock).toHaveBeenCalledWith('ENV_KEY', { contents: 'x' }, {});
   });
 });
 

@@ -712,7 +712,12 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
             // rather than over the whole box. See Editor for why the header
             // stays uncovered and the border never sits under the veil.
             busyOverlay={
-              isEvaluating ? <EvaluationProgressBar verb={currentPrompt.verb} /> : undefined
+              isEvaluating ? (
+                <EvaluationProgressBar
+                  verb={currentPrompt.verb}
+                  totalMarks={currentPrompt.totalMarks}
+                />
+              ) : undefined
             }
             blockPaste={blockPaste}
             questionText={currentPrompt.question}

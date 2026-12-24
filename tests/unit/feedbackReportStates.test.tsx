@@ -106,6 +106,20 @@ describe('the report below full marks', () => {
     expect(screen.getByText(/3\/4 · Band \d/)).toBeTruthy();
   });
 
+  it('offers to write the improved answer when the marking came back without one', () => {
+    const onImproveAnswer = vi.fn();
+    renderReport(base({ revisedAnswer: undefined }), { onImproveAnswer });
+
+    const section = document.getElementById('report-improved') as HTMLElement;
+    fireEvent.click(within(section).getByRole('button', { name: 'Write my improved answer' }));
+    expect(onImproveAnswer).toHaveBeenCalledTimes(1);
+  });
+
+  it('offers nothing to write at full marks', () => {
+    renderReport(base({ overallMark: 4, revisedAnswer: undefined }));
+    expect(document.getElementById('report-improved')).toBeNull();
+  });
+
   it('lists the edits the marker made beneath the rewrite', () => {
     renderReport(base());
 

@@ -234,6 +234,8 @@ export const STORAGE_KEYS = {
   // The extract questions this reader answers on a text they studied rather than
   // the one the paper printed (see utils/ownTextAnswer.ts).
   OWN_TEXT_QUESTIONS: 'hsc-ai-evaluator-own-text-questions',
+  // How long recent markings and improved answers took here (utils/aiTimings.ts).
+  AI_TIMINGS: 'hsc-ai-evaluator-ai-timings',
 } as const;
 
 export type StorageStatus = 'IndexedDB' | 'LocalStorage' | 'Supabase' | 'Error' | 'Loading';

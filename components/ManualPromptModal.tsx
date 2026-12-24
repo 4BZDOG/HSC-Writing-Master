@@ -1045,14 +1045,13 @@ const ManualPromptModal: React.FC<ManualPromptModalProps> = ({
             <LoadingIndicator
               task="generation"
               message="Polishing your question"
+              wait="refine"
               messages={[
-                'Reading your idea',
-                `Sizing it for ${marksLabel(marks)}`,
-                pinnedVerb ? `Keeping your verb, '${pinnedVerb}'` : 'Choosing a command verb',
-                includeScenario ? 'Writing a scenario' : 'Sharpening the question',
-                'Drafting the marking guidelines',
+                `Sizing your idea for ${marksLabel(marks)}`,
+                includeScenario
+                  ? 'Writing the question, its scenario and the marking guidelines'
+                  : 'Writing the question and the marking guidelines',
               ]}
-              duration={8}
               band={ceilingBand}
             />
           </AiBusyOverlay>

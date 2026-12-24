@@ -106,7 +106,12 @@ Return JSON and nothing else:
         },
       ],
     },
-    config: { responseMimeType: 'application/json' },
+    // A score and a sentence for a reviewer who decides, while the student waits to hear it
+    // was sent. Left to itself the model thinks for as long as it likes.
+    config: {
+      responseMimeType: 'application/json',
+      thinkingConfig: { thinkingBudget: 1024 },
+    },
   };
 
   try {

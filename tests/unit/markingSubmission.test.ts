@@ -266,7 +266,7 @@ describe('one charge per marking submit', () => {
     expect(h.consumeEvaluationMock).toHaveBeenCalledTimes(1);
 
     // Its lease runs out, and the retry takes the claim over.
-    h.clock.now += 91_000;
+    h.clock.now += 151_000;
     const retry = makeRes();
     await handler(post(submit(K1)), retry);
 

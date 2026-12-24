@@ -174,7 +174,13 @@ describe('the report’s figures and links', () => {
     const labels = within(nav)
       .getAllByRole('link')
       .map((a) => a.textContent);
-    expect(labels).toEqual(['Next mark', 'Commentary', 'Criteria', 'Your response']);
+    expect(labels).toEqual([
+      'Next mark',
+      'Improved response',
+      'Commentary',
+      'Criteria',
+      'Your response',
+    ]);
     for (const a of within(nav).getAllByRole('link')) {
       const id = a.getAttribute('href')!.slice(1);
       expect(document.getElementById(id)).not.toBeNull();

@@ -42,6 +42,7 @@ import {
   useOpenCriterionRequest,
 } from '../utils/ladderLink';
 import { PANEL_NAME } from './PanelDisclosure';
+import AiWaitLine from './AiWaitLine';
 import BandSpinner from './BandSpinner';
 
 /**
@@ -303,6 +304,13 @@ const MarkingCriteriaManager: React.FC<MarkingCriteriaAccordionProps> = ({
       )}
 
       <div className={embedded ? '' : 'p-4 bg-slate-50/30 dark:bg-black/20'}>
+        {isGenerating && (
+          <AiWaitLine
+            wait="rubric"
+            steps={['Working out what each mark asks for', 'Writing the marking guide']}
+            className="mb-3"
+          />
+        )}
         {generateError && (
           <div className="mb-3 p-3 rounded-xl border border-red-600/40 bg-red-500/10 t-label text-red-800 dark:border-red-400/40 dark:text-red-300 flex items-center justify-between gap-2 animate-fade-in">
             <span className="flex items-center gap-2">

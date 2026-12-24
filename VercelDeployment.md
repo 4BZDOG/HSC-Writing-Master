@@ -118,6 +118,9 @@ This is a client-side SPA. A [`vercel.json`](./vercel.json) is already committed
   "installCommand": "npm ci --legacy-peer-deps",
   "regions": ["syd1"],
   "functions": {
+    "api/gemini.ts": {
+      "maxDuration": 120
+    },
     "api/*.ts": {
       "maxDuration": 60
     }
@@ -138,7 +141,7 @@ This is a client-side SPA. A [`vercel.json`](./vercel.json) is already committed
 
 - **`installCommand`** uses `npm ci` (not `npm install`) so the deploy builds the lockfile's exact tree, with `--legacy-peer-deps` for React 19's peer ranges.
 - **`regions`** pins the functions to Sydney. Without it they default to Washington DC, so every marking call would round-trip Sydney → US → Sydney against an Australian database. This is a latency and data-path decision, not a preference.
-- **`functions`** raises `maxDuration` to 60s — a long marking call exceeds the 10s default. The glob is `api/*.ts`, deliberately not `api/**/*.ts`: the recursive form pulls in `api/_lib/`, which would declare 36 functions (the 11 routes plus 25 shared modules) against the Hobby plan's 12-function ceiling and fail the deploy.
+- **`functions`** gives the AI proxy (`api/gemini.ts`) 120s, because a careful marking of a long answer can take more than a minute, and every other function 60s. The first pattern that matches wins, so the proxy's comes first. The limits nest, and `tests/unit/aiTimeLimits.test.ts` holds them to it: the model has 110s, the function 120s, the browser 125s, and a marking submit's claim 150s. The glob is `api/*.ts`, deliberately not `api/**/*.ts`: the recursive form pulls in `api/_lib/`, which would declare 36 functions (the 11 routes plus 25 shared modules) against the Hobby plan's 12-function ceiling and fail the deploy.
 - **`rewrites`** sends any deep link to the SPA shell **except** `/api/*`, so the serverless functions stay reachable instead of being swallowed by the SPA fallback.
 - **`headers`** caches Vite's content-hashed `assets/*` aggressively (immutable per build), while `index.html` is revalidated every load so new deploys are picked up immediately.
 

@@ -17,7 +17,7 @@
 > - `gemini-3-pro-preview` is a **dead model** (shut down 2026-03-09); the current
 >   reasoning model is `gemini-3.1-pro-preview`.
 > - The `vercel.json` snippet below does not match the committed file. The real
->   `vercel.json` pins `regions: ["syd1"]`, `functions` `maxDuration: 60`, an
+>   `vercel.json` pins `regions: ["syd1"]`, `functions` `maxDuration: 60` (120 for the AI proxy), an
 >   `installCommand` of `npm ci --legacy-peer-deps`, and SPA rewrites.
 >
 > For current environment variables see [`.env.example`](./.env.example) and

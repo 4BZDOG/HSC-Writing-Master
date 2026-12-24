@@ -161,12 +161,8 @@ const QualityCheckModal: React.FC<QualityCheckModalProps> = ({
               <LoadingIndicator
                 task="enrichment"
                 message="Checking quality"
-                messages={[
-                  `Reading the ${subject}`,
-                  'Scoring its quality',
-                  'Listing the issues and how to fix them',
-                ]}
-                duration={5}
+                wait="quality"
+                messages={[`Judging the ${subject}`, 'Writing the score, the issues and the fixes']}
                 band={4}
               />
             </div>

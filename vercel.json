@@ -6,6 +6,9 @@
   "installCommand": "npm ci --legacy-peer-deps",
   "regions": ["syd1"],
   "functions": {
+    "api/gemini.ts": {
+      "maxDuration": 120
+    },
     "api/*.ts": {
       "maxDuration": 60
     }

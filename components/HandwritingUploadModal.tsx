@@ -56,12 +56,7 @@ const tooManyPagesMessage = (): string =>
   `You can send up to ${HANDWRITING_MAX_PAGES} pages at once. Split a longer answer into two uploads.`;
 
 /** The reading wait's steps, in the order the student sees them. */
-const READING_STEPS = [
-  'Preparing your pages',
-  'Reading your handwriting',
-  'Joining lines into paragraphs',
-  'Checking for words it could not read',
-];
+const READING_STEPS = ['Reading your handwriting', 'Copying out your answer'];
 
 const formatSize = (bytes: number): string =>
   bytes >= 1024 * 1024
@@ -432,8 +427,8 @@ const HandwritingUploadModal: React.FC<HandwritingUploadModalProps> = ({
               <LoadingIndicator
                 task="enrichment"
                 message="Transcribing your answer"
+                wait="handwriting"
                 messages={READING_STEPS}
-                duration={6 + 4 * pageCount}
                 engine={engineLabel}
                 resultsChart={false}
               />
