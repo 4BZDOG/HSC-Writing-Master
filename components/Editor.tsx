@@ -71,6 +71,7 @@ import AttemptChips, { type AttemptStatus } from './AttemptChips';
 import { CODE_INDENT, codeNewline } from '../utils/codeAnswer';
 import { READING_SIZE_DEFAULT } from '../utils/readingSize';
 import { EXAM_BOOKLET_BORDER } from '../utils/panelStyles';
+import { setWriting } from '../utils/writingSignal';
 import {
   HandwritingUploadButton,
   HandwritingUploadDialog,
@@ -409,6 +410,10 @@ const Editor = forwardRef<
     const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle');
     const copyTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
     const mounted = useRef(true);
+
+    // The editor can go while its response has focus, and that sends no blur in every browser.
+    useEffect(() => () => setWriting(false), []);
+
     useEffect(() => {
       mounted.current = true;
       return () => {
@@ -1413,7 +1418,11 @@ const Editor = forwardRef<
                   onClick={queueCaretScroll}
                   onPaste={refuseTransfer}
                   onDrop={refuseTransfer}
-                  onBlur={() => onSave?.()}
+                  onFocus={() => setWriting(true)}
+                  onBlur={() => {
+                    setWriting(false);
+                    onSave?.();
+                  }}
                   // A name for the field: the placeholder is painted transparent
                   // and is not one for assistive technology.
                   aria-label={codeMode ? 'Your response (code)' : 'Your response'}
