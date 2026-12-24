@@ -1,5 +1,14 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-24 (Shorter AI answers)
+
+- **Changed (marking).** The feedback has a length: 2 to 4 sentences overall, up to three strengths and three improvements, and one or two sentences a criterion. Most of it was open-ended, and every extra sentence is a longer wait. The rules that decide the mark are unchanged.
+- **Changed (marking).** At most six sample answers go with a marking (`utils/referenceSamples.ts`), spread over the marks. On a question with a ladder for every prescribed text, they are the ones on the text the student wrote about. One English question used to send all 42.
+- **Fixed (marking).** A program reaches the marker with its indentation as the student wrote it. The first line used to arrive indented by twenty spaces. An answer can no longer close the block it is quoted in.
+- **Changed (syllabus import).** "Auto-split topics" asks the AI where each topic starts and cuts the text here (`utils/splitAtHeadings.ts`). It used to have the AI copy the whole syllabus out, which was the longest answer in the app.
+- **Changed (sample answers, quality checks).** The marker's comment on a sample is at most 60 words, and a quality check lists at most six issues. The batch quality screen asks only for the score and summary it keeps.
+- **Fixed (sample answers, improved answers).** All of them are asked for British spelling and for formulas in this app's notation. A revised sample is now written to the question's marking guide, which it was not sent before.
+
 ## [Unreleased] - 2026-12-24 (Shorter AI waits, and real progress in them)
 
 - **Changed (marking).** The server passes on the marker's progress as it is written (`api/_lib/progressStream.ts`), so the mark, the band and the coach's tip show while the improved answer is still being written. The early marking goes through the same plan rules as the finished one.
