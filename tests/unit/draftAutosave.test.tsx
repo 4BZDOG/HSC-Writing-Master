@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import React from 'react';
+import React, { useState } from 'react';
+import { flushSync } from 'react-dom';
 import { render, cleanup, act } from '@testing-library/react';
 import Workspace from '../../components/Workspace';
 import { Course, Prompt, PromptVerb, StatePath } from '../../types';
@@ -356,6 +357,98 @@ describe('the draft saves itself', () => {
     expect(writes.some((w) => w.promptId === 'p1')).toBe(true);
     // p2 must never receive it.
     expect(writes.filter((w) => w.promptId === 'p2')).toHaveLength(0);
+  });
+
+  /**
+   * The new question's own text has to be in the box before a keystroke can be. It used to
+   * arrive one task after the switch. A key pressed in between replaced it, the box never
+   * matched the stored draft, and nothing written in that question was ever saved.
+   */
+  it('saves words typed the instant a question opens', () => {
+    const prompts: Record<string, Prompt> = {
+      p1: prompt({ id: 'p1', userDraft: 'An answer about DNA' }),
+      p2: prompt({ id: 'p2' }),
+    };
+    const writes: string[] = [];
+    const syllabusHandlers = {
+      updateCourses: (recipe: (draft: unknown) => void) => {
+        const tree = [
+          {
+            id: 'c1',
+            topics: [
+              {
+                id: 't1',
+                subTopics: [
+                  { id: 's1', dotPoints: [{ id: 'd1', prompts: [{ ...prompts.p1 }, prompt()] }] },
+                ],
+              },
+            ],
+          },
+        ];
+        tree[0].topics[0].subTopics[0].dotPoints[0].prompts[1].id = 'p2';
+        recipe(tree);
+        writes.push(tree[0].topics[0].subTopics[0].dotPoints[0].prompts[1].userDraft ?? '');
+      },
+      persistNow: vi.fn(),
+      stashPendingDraft: vi.fn(),
+    } as never;
+
+    let open: (promptId: string) => void = () => {};
+    let type: (answer: string) => void = () => {};
+    let onScreen = '';
+    const App = () => {
+      const [promptId, setPromptId] = useState('p1');
+      const [answer, setAnswer] = useState('');
+      open = setPromptId;
+      type = setAnswer;
+      onScreen = answer;
+      return (
+        <Workspace
+          courses={[]}
+          statePath={{ ...statePath, promptId } as StatePath}
+          currentSelection={{ currentPrompt: prompts[promptId] }}
+          userAnswer={answer}
+          debouncedUserAnswer={answer}
+          setUserAnswer={setAnswer}
+          evaluationResult={null}
+          isEvaluating={false}
+          evaluationError={null}
+          isEnriching={false}
+          enrichError={null}
+          isImproving={false}
+          improveAnswerError={null}
+          evaluatedAnswer=""
+          handleEvaluate={vi.fn()}
+          geminiHandlers={{} as never}
+          modalHandlers={{} as never}
+          syllabusHandlers={syllabusHandlers}
+          userRole="user"
+          isFocusMode={false}
+          onToggleFocusMode={vi.fn()}
+          writingMode="coach"
+          onWritingModeChange={vi.fn()}
+          showBreadcrumb={false}
+          crumbs={crumbs}
+        />
+      );
+    };
+    render(<App />);
+    expect(onScreen).toBe('An answer about DNA');
+
+    // Outside `act`, which would run every queued render before the "keystroke" and close the
+    // gap that this is about. `flushSync` is what React does for a click.
+    const env = globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean };
+    env.IS_REACT_ACT_ENVIRONMENT = false;
+    try {
+      flushSync(() => open('p2'));
+      expect(onScreen, 'the new question opens with its own text').toBe('');
+      flushSync(() => type('A new answer'));
+    } finally {
+      env.IS_REACT_ACT_ENVIRONMENT = true;
+    }
+    act(() => {});
+
+    expect(writes).toContain('A new answer');
   });
 
   /**

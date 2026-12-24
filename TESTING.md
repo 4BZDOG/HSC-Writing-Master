@@ -98,8 +98,8 @@ Supabase-configured server for that reason.
 - `class-analytics-ranking.spec.ts` — cohort weakness ranked on marks
 - `agreement-gate.spec.ts` — the user agreement blocks use until accepted
 - `modal-scroll.spec.ts`, `workspace-chrome.spec.ts` — UI regressions
-- `draft-durability.spec.ts` — a student's draft across tabs and closes. Four tests: a second tab does not revert a
-  draft written in the first; text typed just before the tab closes survives a real navigation; the footer says
+- `draft-durability.spec.ts` — a student's draft across tabs and closes. Five tests: a second tab does not revert a
+  draft written in the first; words typed the instant a question opens are saved; text typed just before the tab closes survives a real navigation; the footer says
   "Not saved", never "Saved", while storage refuses writes; a stashed draft is discarded once the stored draft has
   moved on. Pages opened in one browser context share IndexedDB, which is how the two-tab cases are tested.
 
