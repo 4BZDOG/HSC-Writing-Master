@@ -28,10 +28,6 @@ jobs:
     name: Compare marking
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    env:
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      ANSWERS: ${{ inputs.answers }}
-      VARIANTS: ${{ inputs.variants }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,3 +36,8 @@ jobs:
           cache: npm
       - run: npm ci --legacy-peer-deps
       - run: npm run compare:marking
+        # Here and not on the job, so that installing packages never sees the key.
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANSWERS: ${{ inputs.answers }}
+          VARIANTS: ${{ inputs.variants }}
