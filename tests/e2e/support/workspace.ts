@@ -36,6 +36,27 @@ const offerOneCourse = async (page: Page): Promise<void> => {
 };
 
 /**
+ * Hold the drifting background still (`AmbientAurora`).
+ *
+ * It is five large blended shapes that never stop moving, behind every screen, and
+ * a CI runner has no graphics card. So the whole page is drawn again for each frame:
+ * a question left open and untouched kept one processor core busy on Chromium, and
+ * 0.15 of a core with the background still. WebKit draws the same page at two to
+ * three times the resolution. No spec is about the background, and everything else
+ * that moves still does.
+ *
+ * Call it before the first `goto`. `signIn` does.
+ */
+export const stillBackground = (page: Page): Promise<void> =>
+  page.addInitScript(() => {
+    document.addEventListener('DOMContentLoaded', () => {
+      const style = document.createElement('style');
+      style.textContent = '.aurora * { animation: none !important; }';
+      document.head.append(style);
+    });
+  });
+
+/**
  * Sign in as one of the mock accounts. `user` is the free tier, which is what
  * most specs want; `admin` holds the most permissive plan, so it is the one to
  * use when a spec needs a feature the free tier has withheld (the answer
@@ -53,6 +74,7 @@ export const signIn = async (
   account: 'user' | 'teacher' | 'admin' = 'user',
   { courses = 'one' }: { courses?: 'one' | 'all' } = {}
 ): Promise<void> => {
+  await stillBackground(page);
   if (courses === 'one') await offerOneCourse(page);
   await page.goto('/');
   await page.fill('#username', account);

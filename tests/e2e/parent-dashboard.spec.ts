@@ -1,5 +1,5 @@
 import { expect, Page, test } from '@playwright/test';
-import { clearOnboarding } from './support/workspace';
+import { clearOnboarding, stillBackground } from './support/workspace';
 import { expectOnTop } from './support/paint';
 
 /**
@@ -14,6 +14,7 @@ import { expectOnTop } from './support/paint';
  */
 
 const signInAsParent = async (page: Page) => {
+  await stillBackground(page);
   await page.goto('/');
   await page.fill('#username', 'parent');
   await page.fill('#password', 'parent');

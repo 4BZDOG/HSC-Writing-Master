@@ -1,4 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
+import { stillBackground } from './support/workspace';
 
 /**
  * The agreement gate, as a user actually meets it.
@@ -18,6 +19,7 @@ const STUDENT_CHARTER = 'How we work together';
 
 /** Fresh browser state per test: acceptance is remembered, which is the point. */
 const signIn = async (page: Page, username: string, password: string) => {
+  await stillBackground(page);
   await page.goto('/');
   await page.fill('#username', username);
   await page.fill('#password', password);

@@ -1,4 +1,5 @@
 import { expect, Page, test, TestInfo } from '@playwright/test';
+import { stillBackground } from './support/workspace';
 import { expectOnTop } from './support/paint';
 
 /**
@@ -32,6 +33,7 @@ const SLOW = 60_000;
 
 /** Signs in as the mock parent. Stops before the agreement gate is answered. */
 const signInAsParent = async (page: Page) => {
+  await stillBackground(page);
   await page.goto('/');
   await page.fill('#username', 'parent');
   await page.fill('#password', 'parent');
