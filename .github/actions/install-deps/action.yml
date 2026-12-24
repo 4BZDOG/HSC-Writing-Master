@@ -1,0 +1,29 @@
+name: Install dependencies
+description: >-
+  Restores node_modules from the cache when package.json and package-lock.json
+  are unchanged, and runs `npm ci --legacy-peer-deps` only on a cache miss.
+  Needs Node set up and the repository checked out first.
+
+# `npm ci` took 50 to 65 seconds on every job of a run, and a run starts about
+# a dozen of them. Restoring the installed tree is a single archive download, so
+# the cache holds the whole node_modules directory rather than npm's download
+# cache: on a hit nothing is re-linked or re-run.
+#
+# The key covers both manifests, so a dependency change is always a miss and
+# `npm ci` reinstalls exactly what the lockfile says. There is deliberately no
+# restore-keys fallback: `npm ci` deletes node_modules before it installs, so a
+# partial restore would save nothing and could hide a stale tree.
+runs:
+  using: composite
+  steps:
+    - name: Restore node_modules
+      id: deps-cache
+      uses: actions/cache@v4
+      with:
+        path: node_modules
+        key: node-modules-node20-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package.json', 'package-lock.json') }}
+
+    - name: Install dependencies
+      if: steps.deps-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: npm ci --legacy-peer-deps

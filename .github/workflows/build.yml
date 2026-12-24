@@ -39,9 +39,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - run: npm ci --legacy-peer-deps
+      - uses: ./.github/actions/install-deps
 
       - name: Run ESLint
         run: npm run lint
@@ -82,9 +81,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - run: npm ci --legacy-peer-deps
+      - uses: ./.github/actions/install-deps
 
       - name: Check Vercel API imports in Node
         run: npm exec -- tsc --noEmit --module NodeNext --moduleResolution NodeNext --target es2022 --skipLibCheck api/*.ts
@@ -159,9 +157,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - run: npm ci --legacy-peer-deps
+      - uses: ./.github/actions/install-deps
 
       # One pass, not two. This job used to run the whole suite, then run it
       # again under coverage — the second run repeats every test the first one
@@ -241,7 +238,7 @@ jobs:
   # runner, two tests at a time — about twenty minutes on a pull request and
   # thirty-five to fifty on main, which is what a review round spent most of its
   # time waiting for. It is now one job per browser project (and per shard of
-  # the slow WebKit pair), all running at once, so the wall-clock is the slowest
+  # the slow engines), all running at once, so the wall-clock is the slowest
   # leg instead of the sum. The matrix itself lives in scripts/e2eMatrix.mjs so
   # it can be run and tested; this job only asks it what to run.
   e2e-plan:
@@ -309,9 +306,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - run: npm ci --legacy-peer-deps
+      - uses: ./.github/actions/install-deps
 
       # The image was chosen from package-lock.json in e2e-plan. This checks that
       # the install agrees with it, so a mismatch fails here with its reason
@@ -371,9 +367,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - run: npm ci --legacy-peer-deps
+      - uses: ./.github/actions/install-deps
 
       - name: Check for known vulnerabilities
         run: npm audit --audit-level=moderate || true
@@ -408,9 +403,8 @@ jobs:
         if: steps.netlify.outputs.configured == 'true'
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - run: npm ci --legacy-peer-deps
+      - uses: ./.github/actions/install-deps
         if: steps.netlify.outputs.configured == 'true'
 
       - name: Build
