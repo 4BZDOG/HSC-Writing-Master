@@ -44,8 +44,12 @@ interface AuditTreeRowProps {
   hasChildren: boolean;
   /** This is the row the arrow keys are on, and the tree has focus. */
   isActive: boolean;
+  /** This question is the one in the side panel. */
+  isOpen: boolean;
   onToggleSelect: (id: string, checked: boolean, extend: boolean) => void;
   onToggleExpand: (id: string) => void;
+  /** Shows a question in the side panel. */
+  onOpen: (id: string) => void;
 }
 
 /** One indent step. The tree gained a sixth level when courses moved under
@@ -113,14 +117,16 @@ const nameColumnCap = (level: number) => `calc(${NAME_COLUMN_REM}rem - ${level *
 // Keep the flexible spacer below lg, even when the tally itself is hidden.
 // Removing it makes each row's figures follow the length of its name.
 const GAP_SLOT =
-  'flex flex-1 min-w-0 invisible lg:visible lg:min-w-[6rem] items-center justify-end lg:pr-5';
+  'group-data-[compact]/tree:max-2xl:!hidden flex flex-1 min-w-0 invisible lg:visible lg:min-w-[6rem] items-center justify-end lg:pr-5';
+// Beside an open question there is no room for the readouts until 2xl, so the names keep it.
 // Sight lines: a hairline at the start of each readout column, in every row, so a figure
 // can be followed back to its column. Both sides of the column share these colours.
 const GUIDE = 'border-white/[0.16] light:border-slate-400';
-const COVERAGE_SLOT = `hidden sm:flex items-center gap-2.5 shrink-0 border-l ${GUIDE} pl-3`;
+const COVERAGE_SLOT = `group-data-[compact]/tree:max-2xl:!hidden hidden sm:flex items-center gap-2.5 shrink-0 border-l ${GUIDE} pl-3`;
 const COVERAGE_BAR = 'w-16 lg:w-28';
 const COVERAGE_PCT = 'w-9 text-right';
-const FIGURES_SLOT = 'flex shrink-0 items-center gap-4 ml-4';
+const FIGURES_SLOT =
+  'group-data-[compact]/tree:max-2xl:!hidden flex shrink-0 items-center gap-4 ml-4';
 const FIGURE = `w-20 pl-3 text-right border-l ${GUIDE}`;
 
 const coverageTone = (pct: number) =>
@@ -258,13 +264,15 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
     isExpanded,
     hasChildren,
     isActive,
+    isOpen,
     onToggleSelect,
     onToggleExpand,
+    onOpen,
   } = props;
 
   return (
     <div
-      className={`flex items-center ${BRANCH_ROW_H} pr-6 hover:bg-white/[0.03] light:hover:bg-slate-50 transition-all group border-b border-white/10 light:border-slate-300 ${isActive ? ACTIVE_RING : ''} ${isSelected ? 'bg-indigo-500/5 light:bg-indigo-50' : ''}`}
+      className={`flex items-center ${BRANCH_ROW_H} pr-6 hover:bg-white/[0.03] light:hover:bg-slate-50 transition-all group border-b border-white/10 light:border-slate-300 ${isActive ? ACTIVE_RING : ''} ${isOpen ? 'bg-indigo-500/20 light:bg-indigo-100' : isSelected ? 'bg-indigo-500/5 light:bg-indigo-50' : ''}`}
       style={{ paddingLeft: `${level * INDENT_STEP + 16}px` }}
     >
       <button
@@ -293,22 +301,35 @@ const BranchRow: React.FC<AuditTreeRowProps> = (props) => {
         className={`flex items-center gap-3 min-w-0 mr-4 ${node.type === 'prompt' ? 'flex-1' : ''}`}
         style={node.type === 'prompt' ? undefined : { maxWidth: nameColumnCap(level) }}
       >
-        {node.type === 'course' && <BookOpen className={`w-4 h-4 ${LEVEL_ICON_TINT.course}`} />}
-        {node.type === 'topic' && <Layers className={`w-4 h-4 ${LEVEL_ICON_TINT.topic}`} />}
-        {node.type === 'subTopic' && <Folder className={`w-4 h-4 ${LEVEL_ICON_TINT.subTopic}`} />}
+        {node.type === 'course' && (
+          <BookOpen className={`w-4 h-4 shrink-0 ${LEVEL_ICON_TINT.course}`} />
+        )}
+        {node.type === 'topic' && (
+          <Layers className={`w-4 h-4 shrink-0 ${LEVEL_ICON_TINT.topic}`} />
+        )}
+        {node.type === 'subTopic' && (
+          <Folder className={`w-4 h-4 shrink-0 ${LEVEL_ICON_TINT.subTopic}`} />
+        )}
         {node.type === 'dotPoint' &&
           ((node.dataRef as DotPoint).focusAreas?.length ? (
-            <Target className={`w-4 h-4 ${LEVEL_ICON_TINT.dotPoint}`} />
+            <Target className={`w-4 h-4 shrink-0 ${LEVEL_ICON_TINT.dotPoint}`} />
           ) : (
-            <Hash className="w-4 h-4 text-slate-600" />
+            <Hash className="w-4 h-4 shrink-0 text-slate-600" />
           ))}
-        {node.type === 'prompt' && <FileText className={`w-4 h-4 ${LEVEL_ICON_TINT.prompt}`} />}
-        <span
+        {node.type === 'prompt' && (
+          <FileText className={`w-4 h-4 shrink-0 ${LEVEL_ICON_TINT.prompt}`} />
+        )}
+        {/* The name does what a click on it should: a question opens beside the tree, a branch
+            opens in it. */}
+        <button
+          type="button"
+          tabIndex={-1}
           title={node.label}
-          className={`text-sm truncate font-medium ${node.type === 'course' ? 'font-black text-white light:text-slate-900 tracking-tight' : node.type === 'topic' ? 'font-semibold text-white light:text-slate-900' : 'text-slate-300 light:text-slate-700'}`}
+          onClick={() => (node.type === 'prompt' ? onOpen(node.id) : onToggleExpand(node.id))}
+          className={`text-sm text-left truncate font-medium ${node.type === 'course' ? 'font-black text-white light:text-slate-900 tracking-tight' : node.type === 'topic' ? 'font-semibold text-white light:text-slate-900' : 'text-slate-300 light:text-slate-700'} ${node.type === 'prompt' ? 'hover:underline underline-offset-2' : ''}`}
         >
           {node.label}
-        </span>
+        </button>
         <GapBadges node={node} />
       </div>
       {node.type !== 'prompt' && (

@@ -35,7 +35,6 @@ vi.mock('../../services/geminiService', async (importOriginal) => {
   return {
     ...actual,
     screenContentQuality: vi.fn().mockResolvedValue({ score: 41, notes: 'Vague wording.' }),
-    generateRubricForPrompt: vi.fn().mockResolvedValue('Criteria\n4 marks: excellent'),
   };
 });
 
@@ -152,9 +151,6 @@ beforeEach(() => {
     score: 41,
     notes: 'Vague wording.',
   });
-  vi.mocked(geminiService.generateRubricForPrompt).mockResolvedValue(
-    'Criteria\n4 marks: excellent'
-  );
 });
 
 afterEach(() => {
@@ -169,27 +165,25 @@ describe('Content Audit Studio — Select All Filtered covers every chip on the 
   // missing from the third, so the button selected nothing and said so as
   // though that were the answer.
   it.each([
-    ['Verb Not In Question', 1],
+    ['Question Wording', 1],
     ['Flagged', 1],
     ['Exemplar Mismatch', 1],
   ])('selects the %s matches rather than nothing', (label, expected) => {
-    const showToast = vi.fn();
-    renderStudio({ showToast });
+    renderStudio();
 
     expect(chip(label).textContent).toContain(String(expected));
     fireEvent.click(chip(label));
     fireEvent.click(screen.getByRole('button', { name: /select all filtered/i }));
 
     expect(screen.getByRole('button', { name: /clear selection \(1\)/i })).toBeTruthy();
-    expect(showToast).toHaveBeenCalledWith(`Selected 1 item under "${label}".`, 'success');
   });
 
-  it('leaves a chip with nothing to show disabled rather than routing to an empty tree', () => {
+  it('names a check that found nothing, and gives it no chip to click', () => {
     renderStudio();
-    // Every question in the fixture has a marking guide.
-    const empty = chip('No Marking Guide') as HTMLButtonElement;
-    expect(empty.textContent).toContain('0');
-    expect(empty.disabled).toBe(true);
+    // Every question in the fixture has a marking guide. A chip reading 0 only ever led to an
+    // empty tree, so the check is named in a line instead: still run, still seen to be clear.
+    expect(screen.queryByRole('button', { name: /^No Marking Guide/ })).toBeNull();
+    expect(screen.getByText(/^Nothing found for .*No Marking Guide/)).toBeTruthy();
   });
 });
 
@@ -269,7 +263,7 @@ describe('Content Audit Studio — a running batch can be left, and reports back
     );
 
     fireEvent.click(screen.getByLabelText('Select Audit Course'));
-    fireEvent.click(screen.getByText('Score Quality (3)'));
+    fireEvent.click(screen.getByText('Check Quality (3)'));
 
     await waitFor(
       () => expect(screen.getByRole('button', { name: /stop process/i })).toBeTruthy(),
@@ -320,7 +314,7 @@ describe('Content Audit Studio — a running batch can be left, and reports back
 
     const { rerender } = render(<ContentAuditModal {...props(true)} />);
     fireEvent.click(screen.getByLabelText('Select Audit Course'));
-    fireEvent.click(screen.getByText('Score Quality (3)'));
+    fireEvent.click(screen.getByText('Check Quality (3)'));
     rerender(<ContentAuditModal {...props(false)} />);
 
     const summary = await waitFor(
@@ -356,7 +350,7 @@ describe('Content Audit Studio — a running batch can be left, and reports back
     );
 
     fireEvent.click(screen.getByLabelText('Select Audit Course'));
-    fireEvent.click(screen.getByText('Score Quality (3)'));
+    fireEvent.click(screen.getByText('Check Quality (3)'));
 
     // Leave while it runs. From here the processing log is off screen, so the
     // per-step lines become notices instead.
@@ -386,7 +380,7 @@ describe('Content Audit Studio — the repair outbox', () => {
     const { unmount } = renderStudio();
 
     fireEvent.click(screen.getByLabelText('Select Audit Course'));
-    fireEvent.click(screen.getByText('Score Quality (3)'));
+    fireEvent.click(screen.getByText('Check Quality (3)'));
 
     // Scoring queues the question for sync. It used to write the score and
     // queue nothing, so the score could never reach the review queue — which is

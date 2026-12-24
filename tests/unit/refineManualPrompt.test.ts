@@ -54,8 +54,8 @@ describe('refineManualPrompt options', () => {
     expect(prompt.totalMarks).toBe(4);
 
     const sent = JSON.stringify(bodyOf(fetchMock));
-    expect(sent).toContain('Select Verb');
-    expect(sent).toContain('Create a Scenario');
+    expect(sent).toContain('COMMAND VERB: choose the one that suits the task from');
+    expect(sent).toContain('SCENARIO: write one that the answer has to use');
   });
 
   it('holds the question to a pinned verb even when the model returns another', async () => {
@@ -65,7 +65,7 @@ describe('refineManualPrompt options', () => {
 
     expect(prompt.verb).toBe('ASSESS');
     const sent = JSON.stringify(bodyOf(fetchMock));
-    expect(sent).toContain('Command Verb (FIXED)');
+    expect(sent).toContain('COMMAND VERB (fixed by the teacher)');
     expect(sent).toContain('ASSESS');
   });
 
@@ -77,7 +77,7 @@ describe('refineManualPrompt options', () => {
     expect(prompt.scenario).toBe('');
 
     const body = bodyOf(fetchMock);
-    expect(JSON.stringify(body)).toContain('No Scenario');
+    expect(JSON.stringify(body)).toContain('NO SCENARIO');
     expect(body.config.responseSchema.required).not.toContain('scenario');
   });
 
@@ -90,7 +90,7 @@ describe('refineManualPrompt options', () => {
 
     // The unchosen outcome is not even offered to the model.
     const sent = JSON.stringify(bodyOf(fetchMock));
-    expect(sent).toContain('Outcomes (FIXED)');
+    expect(sent).toContain('OUTCOMES (fixed by the teacher)');
     expect(sent).not.toContain('SE-11-02');
   });
 

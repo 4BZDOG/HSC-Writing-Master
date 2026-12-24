@@ -5,7 +5,6 @@ import type { Updater } from 'use-immer';
 import {
   Course,
   Topic,
-  SubTopic,
   DotPoint,
   Prompt,
   StatePath,
@@ -17,55 +16,62 @@ import { outcomesForYear, yearOfTopic } from '../../utils/syllabusYear';
 import {
   buildTopicExportPayload,
   filterDataBySelection,
+  getFocusAreas,
   mergeOrAddTopic,
   reconcileImportedTopicIds,
 } from '../../utils/dataManagerUtils';
 import { clearQuestionsInScopeDraft } from '../../utils/stateUtils';
-import MeshOverlay from '../MeshOverlay';
 import {
   TreeNode,
   VisibilityFilter,
-  BulkActionType,
   AUDIT_FILTERS,
   buildAuditTree,
   countFilterMatches,
   matchesFilter,
-  isEmptyDotPoint,
-  needsSamples,
-  needsRubric,
-  hasNonStandardRubric,
-  needsOutcomes,
   hasSamplesToRecalibrate,
-  hasOffSyllabusTerms,
-  offSyllabusTermCount,
-  termContextFor,
-  syllabusTermGaps,
-  hasThinTerms,
-  broadenTermList,
 } from './contentAudit/auditModel';
-import { InstrumentMetric, AuditActionButton, FilterRow } from './contentAudit/AuditPieces';
+import {
+  type FixKind,
+  type FixTotals,
+  aiCallsFor,
+  applyText,
+  describeFixes,
+  fixesSomething,
+  hasRules,
+  planFix,
+  sortRepair,
+  totalFixes,
+} from './contentAudit/repairPlan';
+import {
+  type Suggestion,
+  type SuggestionText,
+  isCurrent,
+  keepWording,
+  readSuggestions,
+  textOf,
+  writeSuggestions,
+} from './contentAudit/suggestions';
+import ActionBar from './contentAudit/ActionBar';
+import QuestionPanel from './contentAudit/QuestionPanel';
+import { STUDIO_SECONDARY } from './contentAudit/studioButtons';
+import { FilterRow } from './contentAudit/AuditPieces';
 import AuditTreeRow, { INDENT_STEP, TreeColumnHeader } from './contentAudit/AuditTreeRow';
 import TopicImportModal from '../TopicImportModal';
 import ConfirmationModal from '../ConfirmationModal';
 import { BatchTask, BatchFatalError } from '../../utils/batchProcessor';
 import { useBatchRun } from '../../hooks/useBatchRun';
 import { setBatchModelOverride } from '../../services/aiConfig';
-import { AI_MODELS } from '../../services/aiModels';
 import {
+  type QuestionInCourse,
   generateNewPrompt,
   generateSampleAnswer,
-  generateRubricForPrompt,
-  reviseRubricForPrompt,
-  suggestOutcomesForPrompt,
+  repairQuestion,
   evaluateAnswer,
   screenContentQuality,
-  generateKeywordsForPrompt,
 } from '../../services/geminiService';
-import { getFocusAreas } from '../../utils/dataManagerUtils';
 import {
   getCommandTermsForMarks,
   extractCommandVerb,
-  getCommandTermInfo,
   getPromptTermInfo,
 } from '../../data/commandTerms';
 import { promptBandForMark } from '../../utils/guideBands';
@@ -74,8 +80,7 @@ import {
   savePromptContribution,
   saveSampleAnswerContribution,
 } from '../../services/contributionService';
-import { dropNonSyllabusTerms } from '../../services/geminiService';
-import { SECTION_TITLE, TOOL_HEAD, TOOL_RAIL, TOOL_WELL } from '../../utils/adminChrome';
+import { TOOL_CLOSE, TOOL_HEAD, TOOL_RAIL, TOOL_WELL } from '../../utils/adminChrome';
 import { useEscapeKey } from '../../hooks/useEscapeKey';
 import { useFocusTrap } from '../../hooks/useFocusTrap';
 import { useScrollLock } from '../../hooks/useScrollLock';
@@ -83,25 +88,11 @@ import {
   ChevronRight,
   ChevronDown,
   CheckSquare,
-  Square,
   X,
   Filter,
-  Terminal,
-  Link2,
   Search,
-  RefreshCw,
   RotateCcw,
-  Scale,
-  Cpu,
-  Wrench,
-  UploadCloud,
-  Gauge,
   AlertTriangle,
-  Download,
-  Eraser,
-  ListPlus,
-  Sparkles,
-  Trash2,
 } from 'lucide-react';
 
 // --- Types ---
@@ -118,16 +109,9 @@ interface TouchedPrompt {
 }
 
 /**
- * What each batch action is called when something other than its own button
- * has to name it — the retry control, and the toast that follows a retry. The
- * button labels themselves stay at their call sites, where the target count
- * belongs.
- */
-/**
  * How much longer a run has, from how long it has taken so far.
  *
- * A batch is paced at 1.5s between calls and runs one at a time, so two
- * hundred questions is upwards of ten minutes — long enough that the honest
+ * Two hundred questions is upwards of ten minutes — long enough that the honest
  * question is "can I go and do something else", and a bar creeping along
  * answers it only by being watched. Two tasks in is enough for the average to
  * mean something; before that the figure would swing between wild numbers on
@@ -145,17 +129,11 @@ export const estimateRemaining = (
   return `~${Math.round(seconds / 60)} min left`;
 };
 
-const ACTION_LABELS: Record<BulkActionType, string> = {
-  generateQuestions: 'Write Questions',
-  generateRubrics: 'Write Marking Guides',
-  reviseRubrics: 'Reformat Guides',
-  linkOutcomes: 'Link Outcomes',
-  generateSamples: 'Draft Samples',
-  recalibrateSamples: 'Re-mark Samples',
-  screenQuality: 'Score Quality',
-  broadenTerms: 'Broaden Terms',
-  fixAllGaps: 'Fix All Gaps',
-};
+/** Questions worked on at once. Each has its own calls, so they do not wait on each other. */
+const RUN_CONCURRENCY = 3;
+
+/** Past this many AI calls a run says what it costs and asks first. */
+const ASK_FIRST_ABOVE = 100;
 
 const OUTBOX_STORAGE_KEY = 'hsc.contentAudit.syncOutbox.v1';
 
@@ -221,6 +199,9 @@ interface ContentAuditModalProps {
   onRunStateChange?: (running: boolean) => void;
 }
 
+/** NESA's own questions are not scored: they are what the standard was read from. */
+const isCheckable = (n: TreeNode) => n.type === 'prompt' && !(n.dataRef as Prompt).isPastHSC;
+
 const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   isOpen,
   onClose,
@@ -272,14 +253,54 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     writeOutbox(Array.from(touchedRef.current.values()));
   };
 
+  const recordTouches = (nodes: TreeNode[]) => {
+    nodes.forEach(({ path, label }) => {
+      if (path.promptId && path.dotPointId)
+        touchedRef.current.set(path.promptId, {
+          promptAppId: path.promptId,
+          dotPointAppId: path.dotPointId,
+          label,
+        });
+    });
+    persistOutbox();
+  };
+
   const recordTouch = (promptAppId: string, dotPointAppId: string, label: string) => {
     touchedRef.current.set(promptAppId, { promptAppId, dotPointAppId, label });
     persistOutbox();
   };
+
+  // Changes to words already in the library, waiting to be read. See `suggestions.ts`.
+  const [suggestions, setSuggestions] = useState(
+    () => new Map(readSuggestions().map((s) => [s.promptId, s]))
+  );
+  const suggestionsRef = useRef(suggestions);
+  const changeSuggestions = (change: (all: Map<string, Suggestion>) => void) => {
+    const next = new Map(suggestionsRef.current);
+    change(next);
+    suggestionsRef.current = next;
+    writeSuggestions(next.values());
+    setSuggestions(next);
+  };
+  // Bumped when a curator keeps a question's wording, which no change to the library records.
+  const [keptVersion, setKeptVersion] = useState(0);
+
+  // The question in the side panel, and what is running for it alone.
+  const [openId, setOpenId] = useState<string | null>(null);
+  // Counts the times the keyboard asked for the panel, open or not, so each one moves the focus.
+  const [panelFocus, setPanelFocus] = useState(0);
+  const [single, setSingle] = useState<'fix' | 'check' | null>(null);
+  const [panelError, setPanelError] = useState<string | null>(null);
+  const [isAcceptAllOpen, setIsAcceptAllOpen] = useState(false);
+  // A run big enough to ask about first.
+  const [bigRun, setBigRun] = useState<{ only: FixKind | null; totals: FixTotals } | null>(null);
+  const [isLogOpen, setIsLogOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeFilter, setActiveFilter] = useState<VisibilityFilter>(null);
 
-  const logsEndRef = useRef<HTMLDivElement>(null);
+  // One piece of work at a time, so a single repair and a run never share the engine choice.
+  const busyNow = isProcessing || single !== null;
+
   // When the run in flight started, for the estimate in the progress row.
   // A ref rather than state: nothing should re-render because the clock moved,
   // only because a task finished.
@@ -290,7 +311,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
    *
    * A batch task captured `courses` and its own `node.dataRef` at assembly
    * time, then ran minutes later against whatever the AI returned in between —
-   * so under "Fix All Gaps" the sample-answer task drafted from a copy of the
+   * so under Fix the sample-answer task drafted from a copy of the
    * question that predated the marking guide the same run had just written for
    * it. Tasks resolve their question through this ref at action time instead,
    * which also lets them stop cleanly when the question was deleted mid-run.
@@ -363,7 +384,11 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
    */
   const deferredSearchQuery = React.useDeferredValue(searchQuery);
 
-  const treeData = useMemo(() => buildAuditTree(courses), [courses]);
+  const treeData = useMemo(
+    () => buildAuditTree(courses),
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- see `keptVersion`
+    [courses, keptVersion]
+  );
 
   const flatMap = useMemo(() => {
     const map = new Map<string, TreeNode>();
@@ -377,6 +402,10 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     return map;
   }, [treeData]);
 
+  // For a task that runs long after it was built: the row as it stands then.
+  const flatMapRef = useRef(flatMap);
+  flatMapRef.current = flatMap;
+
   /**
    * The chip counts, derived from the one filter registry rather than from a
    * second hand-written copy of every predicate. The old block listed eleven
@@ -385,63 +414,34 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
    */
   const counts = useMemo(() => countFilterMatches(flatMap.values()), [flatMap]);
 
-  // How many items the CURRENT SELECTION actually targets, per action — so
-  // the footer buttons can show what a click will do (and disable when it
-  // would do nothing) instead of failing with a toast after the fact.
-  const selectionTargets = useMemo(() => {
-    let questions = 0;
-    let rubrics = 0;
-    let rubricRevisions = 0;
-    let samples = 0;
-    let outcomes = 0;
-    let recalibrations = 0;
-    let screenings = 0;
-    let termLists = 0;
-    let termGaps = 0;
-    let thinTerms = 0;
+  const waiting = useMemo(
+    () =>
+      [...suggestions.values()].filter((s) => {
+        const prompt = flatMap.get(s.promptId)?.dataRef as Prompt | undefined;
+        return !!prompt && isCurrent(s, prompt);
+      }),
+    [suggestions, flatMap]
+  );
 
-    selectedIds.forEach((id) => {
-      const node = flatMap.get(id);
-      if (!node) return;
-      if (isEmptyDotPoint(node)) questions++;
-      if (needsRubric(node)) rubrics++;
-      if (hasNonStandardRubric(node)) rubricRevisions++;
-      if (needsSamples(node)) samples++;
-      if (needsOutcomes(node)) outcomes++;
-      if (hasSamplesToRecalibrate(node))
-        recalibrations += (node.dataRef as Prompt).sampleAnswers?.length || 0;
-      if (node.type === 'prompt') screenings++;
-      if (hasOffSyllabusTerms(node)) termLists++;
-      if (syllabusTermGaps(node).length > 0) termGaps++;
-      if (hasThinTerms(node)) thinTerms++;
-    });
-
+  /** Everything a run over the selection would do, so the bar can say it before it is pressed. */
+  const { fixes, checks, remarks } = useMemo(() => {
+    const waitingIds = new Set(waiting.map((s) => s.promptId));
+    const nodes = [...selectedIds].map((id) => flatMap.get(id)).filter((n): n is TreeNode => !!n);
     return {
-      questions,
-      rubrics,
-      rubricRevisions,
-      samples,
-      outcomes,
-      recalibrations,
-      screenings,
-      termLists,
-      termGaps,
-      thinTerms,
-      allGaps: questions + rubrics + samples + outcomes,
+      fixes: totalFixes(nodes.map((n) => planFix(n, null, waitingIds.has(n.id)))),
+      checks: nodes.filter(isCheckable).length,
+      remarks: nodes
+        .filter(hasSamplesToRecalibrate)
+        .reduce((sum, n) => sum + ((n.dataRef as Prompt).sampleAnswers?.length ?? 0), 0),
     };
-  }, [selectedIds, flatMap]);
+  }, [selectedIds, flatMap, waiting]);
 
   /**
-   * What is selected, in the words a teacher would use.
-   *
-   * The footer showed the size of the selection as one large figure, and 47
-   * could be one course, or eleven dot points, or forty-seven questions —
-   * three selections whose batches cost wildly different amounts of AI quota
-   * and time. The number stays; this says what it is made of, coarsest level
-   * first, and names only the levels actually in the selection.
+   * What is selected, in the words a teacher would use: 47 rows could be one
+   * course, or eleven dot points, or forty-seven questions. Coarsest level
+   * first, naming only the levels actually in the selection.
    */
   const selectionSummary = useMemo(() => {
-    if (selectedIds.size === 0) return 'Nothing yet — tick a faculty, course or topic';
     const tally: Record<string, number> = {};
     selectedIds.forEach((id) => {
       const node = flatMap.get(id);
@@ -747,11 +747,6 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   }, [isOpen, treeData]);
 
   useEffect(() => {
-    // Optional call: scrollIntoView is missing in some environments (jsdom).
-    logsEndRef.current?.scrollIntoView?.({ behavior: 'smooth' });
-  }, [progress?.logs]);
-
-  useEffect(() => {
     runStartedAtRef.current = isProcessing ? Date.now() : null;
   }, [isProcessing]);
 
@@ -959,7 +954,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   };
 
   /**
-   * What "Select All Filtered" would actually select: the rows the narrowing
+   * What "Select All Filtered" selects: the rows the narrowing
    * is ABOUT, not every row on screen.
    *
    * A filtered tree also shows the courses and topics above each match, as the
@@ -991,21 +986,9 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     return n;
   }, [flatMap, isNarrowed, isOwnMatch]);
 
-  /**
-   * Select everything the narrowing is showing.
-   *
-   * The predicate now comes from the filter registry. The hand-written copy
-   * that used to live here had fallen three filters behind the rail —
-   * `verbNotInQuestion`, `flagged` and `exemplarMismatch` matched nothing, so
-   * the button selected zero items and then reported "Selected 0 items for
-   * optimisation" as though that were a result. It also only ever worked for a
-   * filter: after a search you were left ticking each row by hand.
-   */
+  /** Ticks everything the narrowing is showing, and opens the way to it. */
   const handleSelectAllShown = () => {
     if (!isNarrowed) return;
-    const definition = activeFilter ? AUDIT_FILTERS.find((f) => f.id === activeFilter) : null;
-    const scope = definition ? `under "${definition.label}"` : `matching "${deferredSearchQuery}"`;
-
     const newSelected = new Set<string>();
     const newExpanded = new Set<string>(expandedIds);
 
@@ -1024,12 +1007,6 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
     setSelectedIds(newSelected);
     setExpandedIds(newExpanded);
-    showToast(
-      newSelected.size === 0
-        ? `Nothing on screen matches ${scope}.`
-        : `Selected ${newSelected.size} item${newSelected.size === 1 ? '' : 's'} ${scope}.`,
-      newSelected.size === 0 ? 'info' : 'success'
-    );
   };
 
   // The hook holds the controller and clears `isProcessing` only when the
@@ -1040,9 +1017,14 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     showToast('Stopping… waiting for the current task to finish.', 'info');
   };
 
-  // --- Per-node task builders --------------------------------------------
-  // Each returns the batch task(s) that repair one kind of gap on one node.
-  // Both the single-action buttons and "Fix All Gaps" compose from these.
+  /** Shows a question in the side panel. The rows hold this, so it keeps one identity. */
+  const openQuestion = React.useCallback((id: string, focus = false) => {
+    if (focus) setPanelFocus((n) => n + 1);
+    setPanelError(null);
+    setOpenId(id);
+  }, []);
+
+  // --- The work ----------------------------------------------------------
 
   const findPromptIn = (courses: Course[], path: StatePath) =>
     courses
@@ -1051,24 +1033,6 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
       ?.subTopics.find((st) => st.id === path.subTopicId)
       ?.dotPoints.find((dp) => dp.id === path.dotPointId)
       ?.prompts.find((p) => p.id === path.promptId);
-
-  const findDraftPrompt = findPromptIn;
-
-  /**
-   * The question as it stands NOW, not as it stood when the batch was
-   * assembled. A run of 200 tasks takes minutes and rewrites the library as it
-   * goes; reading `node.dataRef` at that point returns the question as it was
-   * before any of it happened.
-   */
-  const livePrompt = (path: StatePath): Prompt | undefined =>
-    findPromptIn(coursesRef.current, path);
-
-  /** The same, but a missing question stops the task instead of skipping it silently. */
-  const requireLivePrompt = (path: StatePath): Prompt => {
-    const prompt = livePrompt(path);
-    if (!prompt) throw new Error('The question was deleted before this task ran.');
-    return prompt;
-  };
 
   /**
    * The outcomes an AI may link a question to, for a question anywhere in the
@@ -1079,9 +1043,134 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   const outcomesForNode = (course: Course, path: StatePath): CourseOutcome[] =>
     outcomesForYear(course, yearOfTopic(course.topics.find((t) => t.id === path.topicId)));
 
+  const courseOf = (path: StatePath): Course => {
+    const course = coursesRef.current.find((c) => c.id === path.courseId);
+    if (!course) throw new Error('The course was deleted before this task ran.');
+    return course;
+  };
+
+  /** The row as it stands now. A run takes minutes, and rewrites the library as it goes. */
+  const liveNode = (id: string): TreeNode => {
+    const node = flatMapRef.current.get(id);
+    if (!node) throw new Error('The question was deleted before this task ran.');
+    return node;
+  };
+
+  /** Changes one question, and queues it to be shared. */
+  const savePrompt = (path: StatePath, label: string, change: (prompt: Prompt) => void) => {
+    updateCourses((draft) => {
+      const prompt = findPromptIn(draft, path);
+      if (prompt) change(prompt);
+    });
+    if (path.promptId && path.dotPointId) recordTouch(path.promptId, path.dotPointId, label);
+  };
+
+  /** A question with the course and the syllabus around it, as the AI is told it. */
+  const inCourse = (node: TreeNode, prompt: Prompt): QuestionInCourse => {
+    const course = courseOf(node.path);
+    const topic = course.topics.find((t) => t.id === node.path.topicId);
+    const subTopic = topic?.subTopics.find((st) => st.id === node.path.subTopicId);
+    const dotPoint = subTopic?.dotPoints.find((dp) => dp.id === node.path.dotPointId);
+    return {
+      prompt,
+      courseName: course.name,
+      syllabus: {
+        topicName: topic?.name,
+        subTopicName: subTopic?.name,
+        dotPoint: dotPoint?.description,
+        focusAreas: getFocusAreas(dotPoint),
+        outcomeTexts: (prompt.linkedOutcomes ?? [])
+          .map((code) => course.outcomes.find((o) => o.code === code))
+          .filter((o): o is CourseOutcome => !!o)
+          .map((o) => `${o.code}: ${o.description}`),
+      },
+    };
+  };
+
+  /** What a run proposed, and what it read and would not change, for its closing notice. */
+  const tallyRef = useRef({ proposed: 0, unchanged: 0 });
+
+  const propose = (suggestion: Suggestion) => {
+    changeSuggestions((all) => all.set(suggestion.promptId, suggestion));
+    tallyRef.current.proposed++;
+  };
+
+  const isWaiting = (prompt: Prompt): boolean => {
+    const suggestion = suggestionsRef.current.get(prompt.id);
+    return !!suggestion && isCurrent(suggestion, prompt);
+  };
+
+  /**
+   * Everything one question needs, in order: what a rule can mend, then one AI call for the
+   * rest, then a sample answer for the question as it now stands. What it needs is worked out
+   * again here, so a retry does only what is still to do.
+   */
+  const fixQuestion = async (id: string, only: FixKind | null, watched = false): Promise<void> => {
+    const node = liveNode(id);
+    let prompt = node.dataRef as Prompt;
+    const plan = planFix(node, only, isWaiting(prompt));
+    const save = (change: Partial<Prompt>) => {
+      if (Object.keys(change).length === 0) return;
+      prompt = { ...prompt, ...change };
+      savePrompt(node.path, prompt.question, (p) => Object.assign(p, change));
+    };
+
+    save(plan.rules);
+    if (plan.parts.length > 0) {
+      const course = courseOf(node.path);
+      const repair = await repairQuestion(
+        inCourse(node, plan.retag ? { ...prompt, verb: plan.retag } : prompt),
+        plan.parts,
+        plan.faults,
+        outcomesForNode(course, node.path),
+        { watched }
+      );
+      const { save: gaps, suggestion } = sortRepair(prompt, plan, repair, node.dotPointText);
+      save(gaps);
+      if (suggestion) propose(suggestion);
+      else if (plan.parts.includes('wording')) tallyRef.current.unchanged++;
+      if (repair.linkedOutcomes?.length === 0)
+        throw new Error('The AI did not choose an outcome the course has.');
+    } else if (plan.retag) {
+      proposeTag(prompt, plan.retag);
+    }
+    if (plan.sample) {
+      // The dot point goes with it, so the answer is built on the syllabus's own terms.
+      const answer = await generateSampleAnswer(prompt, prompt.totalMarks, [], {
+        dotPoint: node.dotPointText,
+      });
+      savePrompt(node.path, prompt.question, (p) => {
+        p.sampleAnswers = [...(p.sampleAnswers ?? []), answer];
+      });
+    }
+  };
+
+  /** A tag that names a different verb from the question's own needs no AI, only a decision. */
+  const proposeTag = (prompt: Prompt, verb: SuggestionText['verb']) =>
+    propose({
+      promptId: prompt.id,
+      before: textOf(prompt),
+      after: { verb },
+      reasons: [],
+      remaining: [],
+    });
+
+  /** Scores one question against the question standard, and keeps what the check said. */
+  const checkQuestion = async (id: string, watched = false): Promise<void> => {
+    const node = liveNode(id);
+    const prompt = node.dataRef as Prompt;
+    const quality = await screenContentQuality(inCourse(node, prompt), { watched });
+    // It answers nothing when the call failed, which must not pass for a question that was read.
+    if (!quality) throw new Error('The check returned no score.');
+    savePrompt(node.path, prompt.question, (p) => {
+      p.qualityScore = quality.score;
+      p.qualityNotes = quality.notes;
+    });
+  };
+
   const makeQuestionTask = (node: TreeNode): BatchTask<void> => ({
     id: `q-${node.id}`,
-    description: `Generating question: ${node.label.slice(0, 30)}…`,
+    description: `Writing a question: ${node.label.slice(0, 60)}`,
     action: async () => {
       const path = node.path;
       const course = coursesRef.current.find((c) => c.id === path.courseId);
@@ -1137,136 +1226,16 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     },
   });
 
-  const makeSampleTask = (node: TreeNode): BatchTask<void> => ({
-    id: `sa-${node.id}`,
-    description: `Drafting sample answer: ${node.label.slice(0, 30)}…`,
-    action: async () => {
-      // Read live: under "Fix All Gaps" the marking guide for this same
-      // question is written earlier in the run, and the exemplar should be
-      // drafted against it rather than against the gap it replaced.
-      const prompt = requireLivePrompt(node.path);
-      // The dot point travels with a prompt node, so a batch-written exemplar
-      // is built on the syllabus's own terms rather than the question's wording
-      // alone — the same brief the workspace generator gets.
-      const answer = await generateSampleAnswer(prompt, prompt.totalMarks, [], {
-        dotPoint: node.dotPointText,
-      });
-      updateCourses((draft) => {
-        const p = findDraftPrompt(draft, node.path);
-        if (p) {
-          if (!p.sampleAnswers) p.sampleAnswers = [];
-          p.sampleAnswers.push(answer);
-        }
-      });
-      if (node.path.promptId && node.path.dotPointId)
-        recordTouch(node.path.promptId, node.path.dotPointId, node.label);
-    },
-  });
-
-  const makeRubricTask = (node: TreeNode): BatchTask<void> => ({
-    id: `rubric-${node.id}`,
-    description: `Writing marking guide: ${node.label.slice(0, 30)}…`,
-    action: async () => {
-      const prompt = requireLivePrompt(node.path);
-      const course = coursesRef.current.find((c) => c.id === node.path.courseId);
-      if (!course) throw new Error('The course was deleted before this task ran.');
-      const rubric = await generateRubricForPrompt(prompt, outcomesForNode(course, node.path));
-      updateCourses((draft) => {
-        const p = findDraftPrompt(draft, node.path);
-        if (p) p.markingCriteria = rubric;
-      });
-      if (node.path.promptId && node.path.dotPointId)
-        recordTouch(node.path.promptId, node.path.dotPointId, node.label);
-    },
-  });
-
-  /**
-   * The Syllabus Terms panel's "Suggest with AI", run across the selection: the
-   * same generator, given the same syllabus context the workspace builds, and the
-   * same merge (nothing already on the list is touched; new terms are appended).
-   */
-  const makeTermsTask = (node: TreeNode): BatchTask<void> => ({
-    id: `terms-${node.id}`,
-    description: `Broadening syllabus terms: ${node.label.slice(0, 30)}…`,
-    action: async () => {
-      const prompt = requireLivePrompt(node.path);
-      const course = coursesRef.current.find((c) => c.id === node.path.courseId);
-      if (!course) throw new Error('The course was deleted before this task ran.');
-      const topic = course.topics.find((t) => t.id === node.path.topicId);
-      const subTopic = topic?.subTopics.find((st) => st.id === node.path.subTopicId);
-      const dotPoint = subTopic?.dotPoints.find((dp) => dp.id === node.path.dotPointId);
-      const outcomeTexts = (prompt.linkedOutcomes ?? [])
-        .map((code) => course.outcomes.find((o) => o.code === code))
-        .filter((o): o is CourseOutcome => !!o)
-        .map((o) => `${o.code}: ${o.description}`);
-      const generated = await generateKeywordsForPrompt(prompt, getPromptTermInfo(prompt), {
-        topicName: topic?.name,
-        subTopicName: subTopic?.name,
-        dotPoint: dotPoint?.description,
-        focusAreas: getFocusAreas(dotPoint),
-        outcomeTexts,
-      });
-      updateCourses((draft) => {
-        const p = findDraftPrompt(draft, node.path);
-        if (p) p.keywords = broadenTermList(p.keywords ?? [], generated);
-      });
-      if (node.path.promptId && node.path.dotPointId)
-        recordTouch(node.path.promptId, node.path.dotPointId, node.label);
-    },
-  });
-
-  const makeRubricRevisionTask = (node: TreeNode): BatchTask<void> => ({
-    id: `revise-rubric-${node.id}`,
-    description: `Reformatting marking guide: ${node.label.slice(0, 30)}…`,
-    action: async () => {
-      const prompt = requireLivePrompt(node.path);
-      if (!prompt.markingCriteria) return;
-      const revised = await reviseRubricForPrompt(prompt, prompt.markingCriteria);
-      updateCourses((draft) => {
-        const p = findDraftPrompt(draft, node.path);
-        if (p) p.markingCriteria = revised;
-      });
-      if (node.path.promptId && node.path.dotPointId)
-        recordTouch(node.path.promptId, node.path.dotPointId, node.label);
-    },
-  });
-
-  const makeOutcomeTask = (node: TreeNode): BatchTask<void> => ({
-    id: `link-${node.id}`,
-    description: `Linking outcomes: ${node.label.slice(0, 30)}…`,
-    action: async () => {
-      const prompt = requireLivePrompt(node.path);
-      const course = coursesRef.current.find((c) => c.id === node.path.courseId);
-      if (!course) throw new Error('The course was deleted before this task ran.');
-      const suggested = await suggestOutcomesForPrompt(
-        prompt.question,
-        outcomesForNode(course, node.path),
-        prompt.totalMarks
-      );
-      updateCourses((draft) => {
-        const p = findDraftPrompt(draft, node.path);
-        if (p) p.linkedOutcomes = suggested;
-      });
-      if (node.path.promptId && node.path.dotPointId)
-        recordTouch(node.path.promptId, node.path.dotPointId, node.label);
-    },
-  });
-
   const makeRecalibrationTasks = (node: TreeNode): BatchTask<void>[] => {
     const prompt = node.dataRef as Prompt;
-    // Calculate strict constraints based on the Prompt's Verb
     const verbInfo = getPromptTermInfo(prompt);
-    const verbTier = verbInfo.tier;
     if (!prompt.sampleAnswers || prompt.sampleAnswers.length === 0) return [];
 
     return prompt.sampleAnswers.map((sample) => ({
       id: `recal-${sample.id}`,
-      // Tier, not band: `verbTier` is the command verb's cognitive tier, which
-      // is what caps the band. Calling it "Band 4" in the log said the sample
-      // was being marked to Band 4.
-      description: `Recalibrating sample (tier ${verbTier} rules): ${node.label.slice(0, 20)}…`,
+      description: `Re-marking a sample answer: ${node.label.slice(0, 60)}`,
       action: async () => {
-        const current = requireLivePrompt(node.path);
+        const current = liveNode(node.id).dataRef as Prompt;
         const liveSample = (current.sampleAnswers ?? []).find((s) => s.id === sample.id);
         if (!liveSample) throw new Error('The sample answer was deleted before this task ran.');
 
@@ -1289,7 +1258,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         const strictBand = promptBandForMark(current, result.overallMark);
 
         updateCourses((draft) => {
-          const p = findDraftPrompt(draft, node.path);
+          const p = findPromptIn(draft, node.path);
           if (p && p.sampleAnswers) {
             const targetSample = p.sampleAnswers.find((s: SampleAnswer) => s.id === sample.id);
             if (targetSample) {
@@ -1306,74 +1275,19 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     }));
   };
 
-  /**
-   * AI quality pre-screen for an existing question. Structural gaps are caught
-   * by the badges; this catches content that EXISTS but is weak. The score is
-   * stored on the prompt (persisted locally, shown as an inline badge, and
-   * carried to the shared library on sync so reviewers can triage).
-   */
-  const makeScreeningTask = (node: TreeNode): BatchTask<void> => ({
-    id: `screen-${node.id}`,
-    description: `Scoring quality: ${node.label.slice(0, 30)}…`,
-    action: async () => {
-      const prompt = requireLivePrompt(node.path);
-      const quality = await screenContentQuality(prompt.question, 'question');
-      // screenContentQuality swallows its own errors; surface that as a
-      // failed task rather than silently recording nothing.
-      if (!quality) throw new Error('Quality screening returned no result.');
-      updateCourses((draft) => {
-        const p = findDraftPrompt(draft, node.path);
-        if (p) {
-          p.qualityScore = quality.score;
-          p.qualityNotes = quality.notes;
-        }
-      });
-      // The score is one of the things `handleSyncToLibrary` carries, and the
-      // outbox is what decides whether a question is ever pushed — so a
-      // screened question that was never queued could never take its score to
-      // the review queue, which is the only reason the score is stored.
-      if (node.path.promptId && node.path.dotPointId)
-        recordTouch(node.path.promptId, node.path.dotPointId, node.label);
-    },
-  });
-
-  const buildTasks = (actionType: BulkActionType): BatchTask<void>[] => {
-    const tasks: BatchTask<void>[] = [];
-    const all = actionType === 'fixAllGaps';
-
-    selectedIds.forEach((id) => {
-      const node = flatMap.get(id);
-      if (!node) return;
-
-      if ((all || actionType === 'generateQuestions') && isEmptyDotPoint(node))
-        tasks.push(makeQuestionTask(node));
-      if ((all || actionType === 'generateRubrics') && needsRubric(node))
-        tasks.push(makeRubricTask(node));
-      if (actionType === 'reviseRubrics' && hasNonStandardRubric(node))
-        tasks.push(makeRubricRevisionTask(node));
-      if ((all || actionType === 'linkOutcomes') && needsOutcomes(node))
-        tasks.push(makeOutcomeTask(node));
-      if ((all || actionType === 'generateSamples') && needsSamples(node))
-        tasks.push(makeSampleTask(node));
-      if (actionType === 'recalibrateSamples' && hasSamplesToRecalibrate(node))
-        tasks.push(...makeRecalibrationTasks(node));
-      if (actionType === 'screenQuality' && node.type === 'prompt')
-        tasks.push(makeScreeningTask(node));
-      if (actionType === 'broadenTerms' && hasThinTerms(node)) tasks.push(makeTermsTask(node));
-    });
-
-    return tasks;
-  };
+  const selectedNodes = (): TreeNode[] =>
+    [...selectedIds].map((id) => flatMap.get(id)).filter((n): n is TreeNode => !!n);
 
   /**
-   * Run a set of tasks and summarise the outcome. The terminal collapses when
-   * the batch ends, so the result has to survive as a toast.
+   * Run a set of tasks and summarise the outcome as a notice, which is all that is
+   * left on screen when it ends.
    */
   const executeBatch = async (
     tasks: BatchTask<void>[],
-    summarise: (done: number, failed: number, aborted: boolean, fatal?: BatchFatalError) => void
+    summarise: (done: number, failed: number, aborted: boolean, fatal?: BatchFatalError) => void,
+    concurrency = 1
   ) => {
-    const outcome = await runBatch(tasks, 1);
+    const outcome = await runBatch(tasks, concurrency);
 
     if (outcome.runnerError) {
       // The runner counts and carries on from task failures, so reaching here
@@ -1412,199 +1326,205 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     setFailedTasks({ label, tasks: tasks.filter((t) => byId.has(t.id)) });
   };
 
-  const handleBulkAction = async (actionType: BulkActionType) => {
-    if (isProcessing) return; // a batch is already running
+  /** The first suggestion still to be read, for a notice that lands after a run. */
+  const reviewRef = useRef<() => void>(() => {});
+  reviewRef.current = () => waiting[0] && openQuestion(waiting[0].promptId);
 
-    const tasks = buildTasks(actionType);
+  /**
+   * One run, from any button. Its failures are kept to be tried again, through the same engine
+   * choice, so a run that was rate-limited can be finished on another model.
+   */
+  const startRun = async (label: string, tasks: BatchTask<void>[]) => {
+    if (busyNow) return;
     if (tasks.length === 0) {
-      showToast(
-        'Nothing in this selection needs that action. Widen the filters and try again.',
-        'info'
-      );
+      showToast('Nothing in this selection needs that.', 'info');
       return;
     }
-
-    // A new run supersedes whatever the last one left behind — its failures
-    // are about to be re-attempted or replaced by this run's own.
     setFailedTasks({ label: '', tasks: [] });
-
-    // Route every AI call in this batch to the engine the admin picked for
-    // the run (or leave the app's per-role defaults when 'default').
-    setBatchModelOverride(batchEngine === 'default' ? null : batchEngine);
-    try {
-      const outcome = await executeBatch(tasks, (done, failed, aborted, fatal) => {
-        // A run can now finish while the studio is closed, so its summary
-        // carries the way back in — read at completion time rather than
-        // captured when the batch was assembled, because the studio was still
-        // open then and the offer would be pointless.
-        const back = isOpenRef.current ? undefined : reopenActionRef.current;
-        if (aborted) {
-          showToast(`Batch stopped — ${done} of ${tasks.length} completed.`, 'info', back);
-        } else if (fatal) {
-          showToast(`Batch halted: ${fatal.userMessage} ${fatal.suggestion}`, 'error', back);
-        } else if (failed > 0) {
-          showToast(
-            `Batch finished: ${done} succeeded, ${failed} failed. Check the processing log for details.`,
-            'error',
-            back
-          );
-        } else {
-          showToast(
-            `Batch complete: ${done} item${done === 1 ? '' : 's'} updated.`,
-            'success',
-            back
-          );
-        }
-      });
-      if (outcome && outcome.failedTaskIds.length > 0)
-        keepFailures(ACTION_LABELS[actionType], tasks, outcome.failedTaskIds);
-    } finally {
-      setBatchModelOverride(null);
-    }
-  };
-
-  /**
-   * Take everything that is not a syllabus term out of the selected questions'
-   * term lists.
-   *
-   * The only repair on this screen that needs no AI: `dropNonSyllabusTerms` is
-   * a rule the app already owns and already applies to every list it generates,
-   * so this is one local edit rather than a batch run. Putting it through the
-   * batch runner would have spent its 1.5s-per-task provider pacing on two
-   * hundred writes to IndexedDB.
-   *
-   * It only ever REMOVES, and it does not cap the list: generation stops at
-   * twelve terms because that is a sensible size for something being written
-   * from scratch, and applying that to a curated list of nineteen would throw
-   * away seven real terms a teacher put there.
-   */
-  const handleTidyTerms = () => {
-    if (isProcessing) return;
-    const targets: { path: StatePath; label: string; dropped: number; dotPointText: string }[] = [];
-    selectedIds.forEach((id) => {
-      const node = flatMap.get(id);
-      if (!node || !hasOffSyllabusTerms(node)) return;
-      const dotPointText = node.dotPointText ?? '';
-      targets.push({
-        path: node.path,
-        label: node.label,
-        dropped: offSyllabusTermCount(node.dataRef as Prompt, dotPointText),
-        dotPointText,
-      });
-    });
-    if (targets.length === 0) return;
-
-    const droppedTotal = targets.reduce((sum, t) => sum + t.dropped, 0);
-
-    updateCourses((draft) => {
-      targets.forEach(({ path, dotPointText }) => {
-        const prompt = findDraftPrompt(draft, path);
-        if (prompt)
-          prompt.keywords = dropNonSyllabusTerms(
-            prompt.keywords,
-            prompt.verb,
-            termContextFor(prompt, dotPointText)
-          );
-      });
-    });
-
-    targets.forEach(({ path, label }) => {
-      if (path.promptId && path.dotPointId) recordTouch(path.promptId, path.dotPointId, label);
-    });
-
-    showToast(
-      `Removed ${droppedTotal} entr${droppedTotal === 1 ? 'y' : 'ies'} that ${droppedTotal === 1 ? 'was' : 'were'} not a syllabus term, across ${targets.length} question${targets.length === 1 ? '' : 's'}.`,
-      'success'
-    );
-  };
-
-  /**
-   * Put the terms the syllabus dot point and the question are built on onto the
-   * question's Syllabus Terms list.
-   *
-   * The other half of Tidy Terms, and local for the same reason: the judgement
-   * is `missingSyllabusTerms`, which needs no model. It only ever APPENDS, and
-   * only terms none of the existing entries already covers, so a curated list
-   * keeps its own wording and its own order.
-   */
-  const handleAddTerms = () => {
-    if (isProcessing) return;
-    const targets: { path: StatePath; label: string; terms: string[]; dotPointText?: string }[] =
-      [];
-    selectedIds.forEach((id) => {
-      const node = flatMap.get(id);
-      if (!node) return;
-      const terms = syllabusTermGaps(node);
-      if (terms.length > 0)
-        targets.push({
-          path: node.path,
-          label: node.label,
-          terms,
-          dotPointText: node.dotPointText,
-        });
-    });
-    if (targets.length === 0) return;
-
-    const added = targets.reduce((sum, t) => sum + t.terms.length, 0);
-
-    // The same rule Tidy Terms applies, and the same context, so a term is
-    // appended only if the app would keep it. Deduped against what is already
-    // listed, in case the list changed since the gap was computed.
-    updateCourses((draft) => {
-      targets.forEach(({ path, terms, dotPointText }) => {
-        const prompt = findDraftPrompt(draft, path);
-        if (!prompt) return;
-        const existing = prompt.keywords ?? [];
-        const have = new Set(existing.map((k) => String(k).trim().toLowerCase()));
-        const fresh = dropNonSyllabusTerms(
-          terms,
-          prompt.verb,
-          termContextFor(prompt, dotPointText)
-        ).filter((t) => !have.has(t.toLowerCase()));
-        prompt.keywords = [...existing, ...fresh];
-      });
-    });
-
-    targets.forEach(({ path, label }) => {
-      if (path.promptId && path.dotPointId) recordTouch(path.promptId, path.dotPointId, label);
-    });
-
-    showToast(
-      `Added ${added} syllabus term${added === 1 ? '' : 's'} across ${targets.length} question${targets.length === 1 ? '' : 's'} — each one taken from the wording of the dot point the question sits under.`,
-      'success'
-    );
-  };
-
-  /**
-   * Run the last batch's failures again, and nothing else.
-   *
-   * It goes through the same engine picker as any other run, so an admin whose
-   * batch was rate-limited on Pro can drop to Flash and retry the remainder
-   * without rebuilding the selection.
-   */
-  const handleRetryFailed = async () => {
-    if (isProcessing || failedTasks.tasks.length === 0) return;
-    const { label, tasks } = failedTasks;
-    setFailedTasks({ label: '', tasks: [] });
+    setIsLogOpen(false);
+    tallyRef.current = { proposed: 0, unchanged: 0 };
 
     setBatchModelOverride(batchEngine === 'default' ? null : batchEngine);
     try {
-      const outcome = await executeBatch(tasks, (done, failed, aborted) => {
-        if (aborted) showToast(`Retry stopped — ${done} of ${tasks.length} completed.`, 'info');
-        else if (failed > 0)
-          showToast(`Retry finished: ${done} succeeded, ${failed} still failing.`, 'error');
-        else
-          showToast(
-            `Retry complete: ${done} item${done === 1 ? '' : 's'} updated on the second attempt.`,
-            'success'
-          );
-      });
+      const outcome = await executeBatch(
+        tasks,
+        (done, failed, aborted, fatal) => {
+          const { proposed, unchanged } = tallyRef.current;
+          const also = [
+            proposed > 0 &&
+              `${proposed} suggested change${proposed === 1 ? '' : 's'} to read before ${proposed === 1 ? 'it is' : 'they are'} saved.`,
+            unchanged > 0 &&
+              `The AI would not change the wording of ${unchanged} question${unchanged === 1 ? '' : 's'}.`,
+          ]
+            .filter(Boolean)
+            .join(' ');
+          const say = (text: string) => [text, also].filter(Boolean).join(' ');
+          // Read when it lands: the studio may have been closed since the run started.
+          const next = !isOpenRef.current
+            ? reopenActionRef.current
+            : proposed > 0
+              ? { label: 'Review', onClick: () => reviewRef.current() }
+              : undefined;
+          if (aborted)
+            showToast(say(`Batch stopped: ${done} of ${tasks.length} completed.`), 'info', next);
+          else if (fatal)
+            showToast(`Batch halted: ${fatal.userMessage} ${fatal.suggestion}`, 'error', next);
+          else if (failed > 0)
+            showToast(say(`Batch finished: ${done} succeeded, ${failed} failed.`), 'error', next);
+          else
+            showToast(
+              say(`Batch complete: ${done} item${done === 1 ? '' : 's'} done.`),
+              'success',
+              next
+            );
+        },
+        RUN_CONCURRENCY
+      );
       if (outcome && outcome.failedTaskIds.length > 0)
         keepFailures(label, tasks, outcome.failedTaskIds);
     } finally {
       setBatchModelOverride(null);
     }
   };
+
+  /**
+   * Fix the selection, or run one kind of repair over it.
+   *
+   * What a rule can mend is saved in one edit, before the run: it needs no AI, and a library's
+   * worth of it is instant.
+   */
+  const handleFix = (only: FixKind | null, confirmed = false) => {
+    if (busyNow) return;
+    const work = selectedNodes()
+      .map((node) => ({ node, plan: planFix(node, only, isWaiting(node.dataRef as Prompt)) }))
+      .filter(({ plan }) => fixesSomething(plan));
+    const totals = totalFixes(work.map((w) => w.plan));
+    if (totals.aiCalls > ASK_FIRST_ABOVE && !confirmed) {
+      setBigRun({ only, totals });
+      return;
+    }
+
+    const byRule = work.filter(({ plan }) => hasRules(plan));
+    if (byRule.length > 0) {
+      updateCourses((draft) => {
+        byRule.forEach(({ node, plan }) => {
+          const prompt = findPromptIn(draft, node.path);
+          if (prompt) Object.assign(prompt, plan.rules);
+        });
+      });
+      recordTouches(byRule.map(({ node }) => node));
+    }
+    const tasks = work
+      .filter(({ plan }) => aiCallsFor(plan) > 0)
+      .map(({ node }) =>
+        node.type === 'dotPoint'
+          ? makeQuestionTask(node)
+          : {
+              id: `fix-${node.id}`,
+              description: `Fixing: ${node.label.slice(0, 60)}`,
+              action: () => fixQuestion(node.id, only),
+            }
+      );
+    if (tasks.length > 0) void startRun('Fix', tasks);
+    // After the run has started its count of suggestions, so these are in its closing notice.
+    const retags = work.filter(({ plan }) => plan.retag && plan.parts.length === 0);
+    retags.forEach(({ node, plan }) => proposeTag(node.dataRef as Prompt, plan.retag!));
+    if (tasks.length === 0 && work.length > 0) {
+      const done = [
+        byRule.length > 0 &&
+          `Fixed ${byRule.length} question${byRule.length === 1 ? '' : 's'}. No AI was needed.`,
+        retags.length > 0 &&
+          `${retags.length} verb tag${retags.length === 1 ? '' : 's'} to read before ${retags.length === 1 ? 'it is' : 'they are'} changed.`,
+      ];
+      showToast(done.filter(Boolean).join(' '), 'success');
+    }
+  };
+
+  const handleCheck = () =>
+    void startRun(
+      'Check Quality',
+      selectedNodes()
+        .filter(isCheckable)
+        .map((node) => ({
+          id: `check-${node.id}`,
+          description: `Checking: ${node.label.slice(0, 60)}`,
+          action: () => checkQuestion(node.id),
+        }))
+    );
+
+  const handleRemark = () =>
+    void startRun(
+      'Re-mark Samples',
+      selectedNodes().filter(hasSamplesToRecalibrate).flatMap(makeRecalibrationTasks)
+    );
+
+  const handleRetryFailed = () => void startRun(failedTasks.label, failedTasks.tasks);
+
+  // --- One question, in the side panel -------------------------------------
+
+  /** Fix or check the open question alone, with its progress in the panel. */
+  const runSingle = async (kind: 'fix' | 'check') => {
+    if (busyNow || !openId) return;
+    setSingle(kind);
+    setPanelError(null);
+    tallyRef.current = { proposed: 0, unchanged: 0 };
+    setBatchModelOverride(batchEngine === 'default' ? null : batchEngine);
+    try {
+      if (kind === 'fix') await fixQuestion(openId, null, true);
+      else await checkQuestion(openId, true);
+      if (tallyRef.current.unchanged > 0)
+        showToast('The AI read it and would not change its wording.', 'info');
+    } catch (err) {
+      setPanelError(err instanceof Error ? err.message : 'Something went wrong. Try again.');
+    } finally {
+      setBatchModelOverride(null);
+      setSingle(null);
+    }
+  };
+
+  /** Moves on to the next suggestion, or stays on the question when there are no more. */
+  const settle = (done: Suggestion[]) => {
+    const settled = new Set(done.map((s) => s.promptId));
+    const place = waiting.findIndex((s) => s.promptId === openId);
+    const left = waiting.filter((s) => !settled.has(s.promptId));
+    changeSuggestions((all) => settled.forEach((id) => all.delete(id)));
+    if (left.length > 0) openQuestion(left[Math.min(Math.max(place, 0), left.length - 1)].promptId);
+  };
+
+  const acceptSuggestions = (accepted: Suggestion[]) => {
+    const nodes = accepted.map((s) => flatMap.get(s.promptId)).filter((n): n is TreeNode => !!n);
+    updateCourses((draft) => {
+      accepted.forEach((s) => {
+        const node = flatMap.get(s.promptId);
+        const prompt = node && findPromptIn(draft, node.path);
+        const course = node && draft.find((c) => c.id === node.path.courseId);
+        if (prompt && course) applyText(prompt, course.name, s.after);
+      });
+    });
+    recordTouches(nodes);
+    settle(accepted);
+    if (accepted.length > 1) showToast(`${accepted.length} changes saved.`, 'success');
+  };
+
+  const keepOriginal = (suggestion: Suggestion) => {
+    const prompt = flatMap.get(suggestion.promptId)?.dataRef as Prompt | undefined;
+    if (prompt) keepWording(prompt);
+    setKeptVersion((v) => v + 1);
+    settle([suggestion]);
+  };
+
+  const saveByHand = (node: TreeNode, text: { question: string; scenario: string }) => {
+    const { name } = courseOf(node.path);
+    savePrompt(node.path, text.question, (p) => applyText(p, name, text));
+    changeSuggestions((all) => all.delete(node.id));
+  };
+
+  const resolveReport = (node: TreeNode) =>
+    savePrompt(node.path, node.label, (p) => {
+      [p, ...(p.sampleAnswers ?? [])].forEach((item) => {
+        if (item.contentFlag?.status === 'open') item.contentFlag.status = 'resolved';
+      });
+    });
 
   /**
    * Push everything the studio has repaired to the shared Supabase library
@@ -1614,7 +1534,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
    * removed from the outbox on success, so a failed push is retryable.
    */
   const handleSyncToLibrary = async () => {
-    if (isProcessing) return;
+    if (busyNow) return;
     const entries = Array.from(touchedRef.current.values());
     if (entries.length === 0) return;
 
@@ -1705,8 +1625,10 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           isExpanded={isExpanded}
           hasChildren={hasChildren}
           isActive={treeHasFocus && node.id === activeId}
+          isOpen={node.id === openId}
           onToggleSelect={toggleSelect}
           onToggleExpand={toggleExpand}
+          onOpen={openQuestion}
         />
         {isExpanded && node.children && (
           <div role="group">{node.children.map((child) => renderNode(child, level + 1))}</div>
@@ -1787,32 +1709,60 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
       case ' ':
       case 'Enter':
         /**
-         * Space is the tick. Held with shift it extends from the last one, the
-         * same reach a shift-click makes.
+         * Enter opens: a question in the side panel, a branch in the tree. Space
+         * is the tick. Held with shift it extends from the last one, the same
+         * reach a shift-click makes.
          *
          * Unless a control inside the row has focus. The row's buttons are out
          * of the tab order but a click still focuses them, and this handler
-         * sits on the tree, so without the guard a curator who clicked "Write
-         * Marking Guides" and pressed Enter to run it again would have the
-         * keypress swallowed here and the row's tick flipped instead. Arrow
+         * sits on the tree, so without the guard Enter on a clicked button would
+         * be swallowed here. Arrow
          * keys are left to bubble either way — moving off a button and on to
          * the next row is what they should do.
          */
         if ((e.target as HTMLElement).closest('button')) break;
         e.preventDefault();
-        if (node) toggleSelect(currentId, !selectedIds.has(currentId), e.shiftKey);
+        if (!node) break;
+        if (e.key === ' ') toggleSelect(currentId, !selectedIds.has(currentId), e.shiftKey);
+        else if (node.type === 'prompt') openQuestion(currentId, true);
+        else if (branches && !isNarrowed) toggleExpand(currentId);
         break;
       default:
         break;
     }
   };
 
+  // Opened from the keyboard, the panel takes the focus, and closing gives it back to the row.
+  useEffect(() => {
+    if (panelFocus > 0)
+      dialogRef.current?.querySelector<HTMLElement>('[data-question-panel]')?.focus();
+  }, [panelFocus]);
+
+  const closeQuestion = () => {
+    const hadFocus = !!document.activeElement?.closest('[data-question-panel]');
+    const row = openId;
+    setOpenId(null);
+    if (hadFocus && row) focusRow(row);
+  };
+
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
 
   if (!isOpen) return null;
 
+  const timeLeft =
+    progress && runStartedAtRef.current
+      ? estimateRemaining(
+          Date.now() - runStartedAtRef.current,
+          progress.completed + progress.failed,
+          progress.total
+        )
+      : null;
+  const openNode = openId ? flatMap.get(openId) : undefined;
+  const openSuggestion = waiting.find((s) => s.promptId === openId) ?? null;
+  const place = openSuggestion ? waiting.indexOf(openSuggestion) : -1;
+  const clearChecks = AUDIT_FILTERS.filter((f) => counts[f.id] === 0 && f.id !== activeFilter);
+
   const totalQuestions = treeData.reduce((sum, n) => sum + n.stats.questions, 0);
-  const totalSamples = treeData.reduce((sum, n) => sum + n.stats.samples, 0);
   const totalDotPoints = treeData.reduce((sum, n) => sum + n.stats.totalDotPoints, 0);
   const coveredDotPoints = treeData.reduce((sum, n) => sum + n.stats.coveredDotPoints, 0);
   const healthPercentage =
@@ -1833,95 +1783,19 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
       aria-label="Content audit studio"
       className="fixed inset-0 z-modal-elevated bg-[rgb(var(--color-bg-base))] flex flex-col overflow-hidden animate-fade-in"
     >
-      {/* Header.
-          It used to be a 10rem band holding the title, a paragraph, an
-          instrument cluster and the whole filter rail, capped at 42vh because
-          the rail wrapped onto three lines and pushed the tree off the bottom
-          of the screen. The rail has moved to the column on the left, so what
-          is left here is what a header is for: what this screen is, and how
-          much of the syllabus is covered. */}
       <header
-        className={`flex-shrink-0 border-b border-white/5 light:border-slate-200 ${TOOL_HEAD} z-20 shadow-lg light:shadow-sm relative`}
+        className={`flex-shrink-0 border-b border-white/5 light:border-slate-200 ${TOOL_HEAD} z-20 relative flex flex-wrap items-center gap-x-6 gap-y-1 px-5 md:px-8 py-2 pr-16 md:pr-20`}
       >
-        <MeshOverlay opacity="opacity-[0.05]" />
-        <div className="relative w-full max-w-[1800px] px-5 md:px-8 pr-16 md:pr-20 py-4 flex flex-wrap items-center gap-x-8 gap-y-4">
-          <div className="min-w-0">
-            <h2 className="text-xl md:text-2xl font-black text-white light:text-slate-900 tracking-tighter italic leading-none">
-              Content Audit Studio
-            </h2>
-            <p className="hidden md:block text-xs text-slate-400 light:text-slate-600 mt-2 leading-relaxed max-w-[64ch]">
-              Every syllabus dot point, and what each of its questions is still missing — a marking
-              guide, sample answers, linked outcomes. Pick a scope and fill the gaps in one run.
-            </p>
-          </div>
-
-          <div
-            className={`flex flex-wrap items-center ml-auto ${TOOL_WELL} dark:bg-black/40 rounded-panel border border-white/5 light:border-slate-200 py-2 shadow-inner`}
-          >
-            <div className="flex items-center gap-4 px-4 md:px-6 border-r border-white/5 light:border-slate-200">
-              <div className="relative w-14 h-14 flex items-center justify-center shrink-0">
-                <svg className="transform -rotate-90 w-14 h-14" viewBox="0 0 64 64">
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="28"
-                    stroke="currentColor"
-                    strokeWidth="6"
-                    fill="transparent"
-                    className="text-white/5 light:text-slate-300"
-                  />
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="28"
-                    stroke="currentColor"
-                    strokeWidth="6"
-                    fill="transparent"
-                    strokeDasharray={176}
-                    strokeDashoffset={176 - healthPercentage * 1.76}
-                    strokeLinecap="round"
-                    className={`${healthColor} transition-all duration-1000`}
-                  />
-                </svg>
-                <span className={`absolute text-[11px] font-bold ${healthColor}`}>
-                  {healthPercentage}%
-                </span>
-              </div>
-              <div>
-                <span className="t-label text-white/50 light:text-slate-600 whitespace-nowrap">
-                  Dot points covered
-                </span>
-                <div className="flex items-baseline gap-2">
-                  <span className={`text-2xl font-black ${healthColor} tracking-tighter`}>
-                    {coveredDotPoints}
-                  </span>
-                  <span className="t-label text-slate-400 light:text-slate-600">
-                    of {totalDotPoints}
-                  </span>
-                </div>
-              </div>
-            </div>
-            {/* "Content Units" and "Proof Data" named the storage, not the
-                thing: they are questions and sample answers everywhere else
-                in the app, and the second line of each metric was already
-                saying so under the first. */}
-            <InstrumentMetric
-              label="Questions"
-              value={totalQuestions}
-              colorClass="text-white light:text-slate-900"
-            />
-            <InstrumentMetric
-              label="Sample answers"
-              value={totalSamples}
-              colorClass="text-indigo-400 light:text-indigo-700"
-            />
-          </div>
-
-          {/* Escape was already blocked during a run, but this button was
-              not — clicking it walked away from a live batch that kept
-              spending AI quota and writing to the library with its progress
-              log and its Stop control gone from the screen. */}
-        </div>
+        <h2 className="text-lg md:text-xl font-black text-white light:text-slate-900 tracking-tighter italic">
+          Content Audit Studio
+        </h2>
+        <p className="text-xs tabular-nums text-slate-300 light:text-slate-700">
+          {totalQuestions.toLocaleString('en-GB')} questions.{' '}
+          <span className={healthColor}>
+            {coveredDotPoints.toLocaleString('en-GB')} of {totalDotPoints.toLocaleString('en-GB')}
+          </span>{' '}
+          syllabus dot points have at least one ({healthPercentage}%).
+        </p>
         <button
           onClick={handleCloseStudio}
           aria-label="Close"
@@ -1930,16 +1804,9 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
               ? 'Close the studio — the batch carries on, and each step reports as it finishes'
               : 'Close'
           }
-          /* z-20 is preventive here, not a fix: this button already paints on
-             top, because it is the LAST positioned sibling and the header's
-             content wrapper carries no explicit z-index. Two other modals had
-             the same absolute close button sitting under a wrapper that DID
-             (`relative z-10`, later in the DOM) and were silently unclickable.
-             Declaring the z-index brings this one under the same rule, which
-             `tests/unit/modalCloseButtonStacking.test.ts` now enforces. */
-          className="absolute top-4 right-4 md:right-6 z-20 w-11 h-11 sm:w-9 sm:h-9 rounded-lg bg-[rgb(var(--color-bg-surface-inset))]/50 light:bg-slate-200 hover:bg-white/10 light:hover:bg-slate-300 transition-all flex items-center justify-center"
+          className={`absolute top-1/2 -translate-y-1/2 right-3 md:right-6 z-20 ${TOOL_CLOSE}`}
         >
-          <X className="w-4 h-4 text-[rgb(var(--color-text-muted))]" />
+          <X className="w-4 h-4" />
         </button>
       </header>
 
@@ -1950,7 +1817,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           middle of every band, and the middle of every tree row, was empty.
           The rail spends that space on the thing an admin reaches for most
           (which gap am I working on?) and lets the tree keep the rest. */}
-      <div className="flex-1 min-h-0 flex flex-col md:flex-row">
+      <div className="relative flex-1 min-h-0 flex flex-col md:flex-row">
         <aside
           aria-label="Find and filter the curriculum"
           className={`shrink-0 w-full md:w-[17rem] flex flex-col gap-3 md:gap-5 md:overflow-y-auto custom-scrollbar border-b md:border-b-0 md:border-r border-white/5 light:border-slate-200 ${TOOL_RAIL} px-4 py-3 md:py-5`}
@@ -1989,6 +1856,17 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             )}
           </div>
 
+          {isNarrowed && (
+            <button
+              onClick={handleSelectAllShown}
+              disabled={busyNow || filteredMatchCount === 0}
+              title="Select every item the search and the active filter are showing"
+              className="t-label w-full h-11 sm:h-10 rounded-xl bg-white/10 light:bg-indigo-50 border border-white/20 light:border-indigo-300 text-white light:text-indigo-700 hover:bg-white/20 light:hover:bg-indigo-100 transition-all flex items-center justify-center gap-2 disabled:opacity-30 disabled:cursor-not-allowed"
+            >
+              <CheckSquare className="w-4 h-4" /> Select All Filtered
+            </button>
+          )}
+
           <div className="flex items-center gap-1">
             <button
               onClick={expandAll}
@@ -2006,51 +1884,53 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             </button>
           </div>
 
-          {/* The filters, rendered from the one registry, grouped by what the
-              studio can do about them: content that is missing and can be
-              generated, then content that exists and reads wrong. */}
+          {/* The problems that exist, each with its count: content that is missing, then content
+              that is there and reads wrong. A check that finds nothing is only named. */}
           <div className="flex md:flex-col gap-4 md:gap-5 overflow-x-auto md:overflow-x-visible custom-scrollbar pb-1 md:pb-0">
-            {(['missing', 'review'] as const).map((group) => (
-              <div key={group} className="shrink-0 md:shrink">
-                <h3 className="t-section !normal-case !tracking-normal text-slate-400 light:text-slate-600 dark:text-slate-400 px-2.5 mb-2">
-                  {group === 'missing' ? 'Missing' : 'Needs review'}
-                </h3>
-                <div className="flex md:flex-col gap-1 md:gap-0.5">
-                  {AUDIT_FILTERS.filter((f) => f.group === group).map((filter) => (
-                    <FilterRow
-                      key={filter.id}
-                      active={activeFilter === filter.id}
-                      tone={filter.tone}
-                      label={filter.label}
-                      count={counts[filter.id]}
-                      title={filter.title}
-                      onClick={() => handleFilterToggle(filter.id)}
-                    />
-                  ))}
+            {(['missing', 'review'] as const).map((group) => {
+              const shown = AUDIT_FILTERS.filter(
+                (f) => f.group === group && !clearChecks.includes(f)
+              );
+              if (shown.length === 0) return null;
+              return (
+                <div key={group} className="shrink-0 md:shrink">
+                  <h3 className="t-section !normal-case !tracking-normal text-slate-400 light:text-slate-600 dark:text-slate-400 px-2.5 mb-2">
+                    {group === 'missing' ? 'Missing' : 'Needs a look'}
+                  </h3>
+                  <div className="flex md:flex-col gap-1 md:gap-0.5">
+                    {shown.map((filter) => (
+                      <FilterRow
+                        key={filter.id}
+                        active={activeFilter === filter.id}
+                        tone={filter.tone}
+                        label={filter.label}
+                        count={counts[filter.id]}
+                        title={filter.title}
+                        onClick={() => handleFilterToggle(filter.id)}
+                      />
+                    ))}
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
-
-          {isNarrowed && (
-            <button
-              onClick={handleSelectAllShown}
-              disabled={isProcessing || filteredMatchCount === 0}
-              title="Select every item the search and the active filter are showing"
-              className="t-label w-full h-11 sm:h-10 rounded-xl bg-white/10 light:bg-indigo-50 border border-white/20 light:border-indigo-300 text-white light:text-indigo-700 hover:bg-white/20 light:hover:bg-indigo-100 transition-all flex items-center justify-center gap-2 disabled:opacity-30 disabled:cursor-not-allowed"
-            >
-              <CheckSquare className="w-4 h-4" /> Select All Filtered
-            </button>
+          {clearChecks.length > 0 && treeData.length > 0 && (
+            <p className="hidden md:block px-2.5 text-xs leading-relaxed text-slate-400 light:text-slate-600">
+              Nothing found for {clearChecks.map((f) => f.label).join(', ')}.
+            </p>
           )}
         </aside>
 
-        <div className="flex-1 min-w-0 flex flex-col">
+        <div className="flex-1 min-w-0 min-h-0 flex flex-col">
           {/* Tree */}
           <div className="flex-1 min-h-0 overflow-auto bg-[rgb(var(--color-bg-base))] custom-scrollbar">
             {/* The tree takes the pane's width up to the same 1800px the header
                 uses. It was capped at 1528px, which left a strip of bare
                 background down the right of every widescreen window. */}
-            <div className="min-w-[700px] max-w-[1800px] pb-16">
+            <div
+              data-compact={openNode ? '' : undefined}
+              className={`group/tree max-w-[1800px] pb-16 ${openNode ? '' : 'min-w-[700px]'}`}
+            >
               {filteredTreeData.length > 0 && <TreeColumnHeader />}
               {filteredTreeData.length > 0 ? (
                 <div
@@ -2110,354 +1990,147 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             </div>
           </div>
         </div>
+
+        {openNode?.type === 'prompt' && (
+          <QuestionPanel
+            node={openNode}
+            courseName={courses.find((c) => c.id === openNode.path.courseId)?.name ?? ''}
+            suggestion={openSuggestion}
+            position={place + 1}
+            waiting={waiting.length}
+            canFix={fixesSomething(planFix(openNode))}
+            busy={single}
+            locked={isProcessing}
+            error={panelError}
+            onClose={closeQuestion}
+            onStep={(by) =>
+              openQuestion(waiting[(place + by + waiting.length) % waiting.length].promptId)
+            }
+            onAccept={() => openSuggestion && acceptSuggestions([openSuggestion])}
+            onAcceptAll={() => setIsAcceptAllOpen(true)}
+            onKeep={() => openSuggestion && keepOriginal(openSuggestion)}
+            onFix={() => void runSingle('fix')}
+            onCheck={() => void runSingle('check')}
+            onSave={(text) => saveByHand(openNode, text)}
+            onResolveFlag={() => resolveReport(openNode)}
+          />
+        )}
       </div>
 
-      {/* Operations Terminal (Footer) */}
-      <div
-        className={`border-t border-white/5 light:border-slate-200 ${TOOL_RAIL} flex flex-col flex-shrink-0 relative z-20 shadow-[0_-32px_64px_-16px_rgba(0,0,0,0.5)] light:shadow-[0_-8px_24px_-8px_rgba(0,0,0,0.1)] transition-all duration-500 ${isProcessing ? 'h-80' : ''}`}
+      <footer
+        /* Above the tree's pinned rows, which More opens over. Below lg an open question covers
+           the tree, and its own buttons are the ones that count. */
+        className={`border-t border-white/10 light:border-slate-300 ${TOOL_RAIL} flex-shrink-0 relative z-40 px-4 md:px-8 ${openNode && !isProcessing ? 'max-lg:hidden' : ''}`}
       >
-        <MeshOverlay opacity="opacity-[0.05]" />
-        <div className="relative w-full max-w-[1800px] px-4 md:px-8 flex flex-col flex-1 min-h-0">
-          {isProcessing && progress && (
-            <div className="flex-1 overflow-hidden flex flex-col py-5 animate-fade-in">
-              <div className="flex justify-between items-center mb-3">
-                <div className="flex items-center gap-4">
-                  <Terminal className="w-5 h-5 text-indigo-400 light:text-indigo-700" />
-                  <span className="t-label text-slate-400 light:text-slate-600 italic">
-                    Processing Log
+        {progress && isLogOpen && (
+          <div
+            role="log"
+            aria-live="polite"
+            aria-label="Run log"
+            className={`mt-3 h-44 ${TOOL_WELL} rounded-xl border border-white/10 light:border-slate-300 px-4 py-3 overflow-y-auto font-mono text-xs space-y-1.5 custom-scrollbar`}
+          >
+            {progress.logs.map((log, i) => {
+              // Inks that clear 4.5:1 on the inset well, in each theme.
+              const colour = log.includes('✓')
+                ? 'text-emerald-400 light:text-emerald-800'
+                : log.includes('⚠')
+                  ? 'text-amber-400 light:text-amber-800'
+                  : /⛔|✗/.test(log)
+                    ? 'text-red-400 light:text-red-700'
+                    : 'text-slate-300 light:text-slate-700';
+              return (
+                <p key={i} className={colour}>
+                  {log}
+                </p>
+              );
+            })}
+          </div>
+        )}
+        {progress?.fatalError && (
+          <p className="flex items-start gap-2 pt-3 text-sm text-red-300 light:text-red-700">
+            <AlertTriangle className="w-4 h-4 mt-0.5 shrink-0" />
+            {progress.fatalError.userMessage} {progress.fatalError.suggestion}
+          </p>
+        )}
+
+        {isProcessing ? (
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3 py-3">
+            <div className="min-w-0 flex-1 basis-72">
+              <div className="flex items-baseline justify-between gap-4 mb-1.5 text-xs text-slate-300 light:text-slate-700">
+                <span className="truncate">{progress?.currentTask ?? 'Starting…'}</span>
+                {progress && (
+                  <span className="tabular-nums whitespace-nowrap">
+                    {progress.completed + progress.failed} of {progress.total}
+                    {progress.failed > 0 && `, ${progress.failed} failed`}
+                    {timeLeft && ` · ${timeLeft}`}
                   </span>
-                  <span className="t-label flex items-center gap-1.5 px-2 py-0.5 rounded-lg bg-black/40 light:bg-slate-100 border border-white/10 light:border-slate-200 text-indigo-400 light:text-indigo-700">
-                    <Cpu className="w-3 h-3" />
-                    {batchEngine === 'default'
-                      ? 'App Default'
-                      : (AI_MODELS.find((m) => m.id === batchEngine)?.label ?? batchEngine)}
-                  </span>
-                </div>
-                <div className="t-label flex gap-8">
-                  <span className="text-emerald-400 light:text-emerald-700">
-                    Completed: {progress.completed}
-                  </span>
-                  <span className="text-red-400 light:text-red-700">Failed: {progress.failed}</span>
-                  <span className="text-slate-400 light:text-slate-600">
-                    Total: {progress.total}
-                  </span>
-                </div>
+                )}
               </div>
               <div
-                role="log"
-                aria-live="polite"
-                aria-label="Processing log"
-                className={`flex-1 ${TOOL_WELL} dark:bg-black/40 rounded-panel border border-white/5 light:border-slate-200 p-5 overflow-y-auto font-mono text-xs space-y-2 custom-scrollbar shadow-inner`}
+                role="progressbar"
+                aria-valuemin={0}
+                aria-valuemax={progress?.total ?? 1}
+                aria-valuenow={progress ? progress.completed + progress.failed : 0}
+                aria-label="Batch progress"
+                className="h-2 bg-black/40 light:bg-slate-200 rounded-full overflow-hidden"
               >
-                {progress.fatalError && (
-                  <div className="flex items-start gap-3 p-3 mb-2 rounded-xl bg-red-500/10 border border-red-500/20 text-red-400 light:text-red-600 animate-fade-in">
-                    <AlertTriangle className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                    <div>
-                      <p className="text-xs">{progress.fatalError.userMessage}</p>
-                      <p className="text-[11px] mt-0.5">{progress.fatalError.suggestion}</p>
-                    </div>
-                  </div>
-                )}
-                {progress.logs.map((log, i) => {
-                  // The log sits on the inset well in the light theme, so each ink is the
-                  // step that clears 4.5:1 on that well, not the step that looks the same
-                  // as its dark twin on the black one.
-                  let colour = 'text-indigo-300/60 light:text-indigo-700';
-                  if (log.includes('✓')) colour = 'text-emerald-400 light:text-emerald-800';
-                  else if (log.includes('⛔')) colour = 'text-red-400 light:text-red-700';
-                  else if (log.includes('⚠')) colour = 'text-amber-400 light:text-amber-800';
-                  else if (log.includes('✗')) colour = 'text-red-300 light:text-red-700';
-                  return (
-                    <div key={i} className={`animate-fade-in truncate ${colour}`}>{`> ${log}`}</div>
-                  );
-                })}
-                <div ref={logsEndRef} />
-              </div>
-            </div>
-          )}
-
-          {isProcessing && progress ? (
-            <div className="h-20 border-t border-white/5 light:border-slate-200 flex items-center gap-6 animate-fade-in">
-              <div className="flex-1 min-w-0">
-                {/* `progress.currentTask` was being computed by the batch runner
-                    and thrown away. During a long run the bar moved and nothing
-                    said which of two hundred questions it was on. */}
-                <div className="flex items-baseline justify-between gap-4 mb-2">
-                  <span className="t-label text-slate-400 light:text-slate-600 truncate">
-                    {progress.currentTask ?? 'Working…'}
-                  </span>
-                  <span className="t-label text-slate-400 light:text-slate-600 tabular-nums whitespace-nowrap">
-                    {progress.completed + progress.failed} of {progress.total}
-                    {(() => {
-                      const eta = estimateRemaining(
-                        runStartedAtRef.current ? Date.now() - runStartedAtRef.current : 0,
-                        progress.completed + progress.failed,
-                        progress.total
-                      );
-                      return eta ? <span className="ml-3 text-slate-600">{eta}</span> : null;
-                    })()}
-                  </span>
-                </div>
                 <div
-                  role="progressbar"
-                  aria-valuemin={0}
-                  aria-valuemax={progress.total}
-                  aria-valuenow={progress.completed + progress.failed}
-                  aria-label="Batch progress"
-                  className="h-3 bg-black/40 light:bg-slate-100 rounded-full overflow-hidden border border-white/5 light:border-slate-200 p-0.5"
-                >
-                  <div
-                    className="h-full bg-gradient-to-r from-indigo-600 to-purple-600 transition-all duration-500 relative rounded-full"
-                    style={{
-                      width: `${progress.total > 0 ? ((progress.completed + progress.failed) / progress.total) * 100 : 0}%`,
-                    }}
-                  >
-                    <div className="absolute inset-0 bg-white/20 animate-shimmer" />
-                  </div>
-                </div>
-              </div>
-              <button
-                onClick={handleStop}
-                disabled={isStopping}
-                title="Finish the task in flight, then stop the run"
-                className="t-label px-10 h-11 sm:h-10 rounded-xl bg-red-500/10 text-red-400 light:text-red-700 border border-red-500/20 hover:bg-red-600 hover:text-white transition-all disabled:opacity-50 disabled:cursor-not-allowed shrink-0"
-              >
-                {isStopping ? 'Stopping…' : 'Stop Process'}
-              </button>
-            </div>
-          ) : (
-            /* One left-to-right flow rather than two clusters pinned to
-               opposite edges: the scope, then what it will run on, then the
-               run. Capped and independently scrollable, because the button row
-               keeps growing and without a cap that wrapped growth is what
-               pushes the tree toward 0px on a short viewport. */
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-3 py-3 max-h-[38vh] overflow-y-auto custom-scrollbar">
-              <div className="flex items-center gap-3 shrink-0">
-                <div className="px-3 py-1.5 rounded-xl bg-white/5 light:bg-slate-100 border border-white/10 light:border-slate-200 text-white light:text-slate-900 font-black text-xl tracking-tighter italic tabular-nums">
-                  {selectedIds.size}
-                </div>
-                <div className="min-w-0">
-                  <span className="t-label text-white/50 light:text-slate-600 block">Selected</span>
-                  {/* A bare count could not tell one selected course from forty
-                      selected questions, and those run very different batches. */}
-                  <span className="t-label text-slate-400 light:text-slate-600 block whitespace-nowrap">
-                    {selectionSummary}
-                  </span>
-                </div>
-                {selectedIds.size > 0 && (
-                  <button
-                    onClick={clearSelection}
-                    disabled={isProcessing}
-                    title="Deselect everything in the tree"
-                    className="t-label px-2.5 h-11 sm:h-8 rounded-lg text-slate-400 light:text-slate-600 hover:text-white light:hover:text-slate-900 hover:bg-white/5 light:hover:bg-slate-100 transition-all flex items-center gap-1.5 disabled:opacity-40"
-                  >
-                    <Square className="w-3.5 h-3.5" /> Clear Selection ({selectedIds.size})
-                  </button>
-                )}
-              </div>
-
-              <div className="w-px h-8 bg-white/10 light:bg-slate-200 hidden lg:block" />
-
-              <div className="flex items-center gap-2 shrink-0">
-                <label
-                  htmlFor="audit-engine"
-                  className="t-label text-white/50 light:text-slate-600 flex items-center gap-1.5"
-                >
-                  <Cpu className="w-3 h-3" /> Batch Engine
-                </label>
-                <select
-                  id="audit-engine"
-                  value={batchEngine}
-                  onChange={(e) => setBatchEngine(e.target.value)}
-                  title={
-                    batchEngine === 'default'
-                      ? 'Uses the app-wide engine selection per call type'
-                      : AI_MODELS.find((m) => m.id === batchEngine)?.description
-                  }
-                  className="bg-black/40 light:bg-slate-50 border border-white/10 light:border-slate-300 rounded-lg px-3 h-11 sm:h-9 text-base sm:text-xs font-medium text-white light:text-slate-900 focus:outline-none focus:border-indigo-500/50 cursor-pointer"
-                >
-                  <option value="default">App Default</option>
-                  {AI_MODELS.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <div className="w-px h-8 bg-white/10 light:bg-slate-200 hidden lg:block" />
-
-              {/* The "AI Operations" caption above this row is gone: every
-                  button below now leads with its own verb, so the caption was
-                  a label over content that already named itself. The buttons
-                  used to be nouns — "Rubrics (8)" — beside a chip that said
-                  "No Marking Guide" and a row badge that said "No Rubric", for
-                  one thing under three names. */}
-              <div className="flex flex-wrap items-center gap-2">
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'generateQuestions')}
-                  disabled={isProcessing || selectionTargets.questions === 0}
-                  title="Write a question for each selected dot point that has none"
-                  tone="red"
-                  label="Write Questions"
-                  count={selectionTargets.questions}
+                  className="h-full bg-indigo-500 light:bg-indigo-600 transition-all duration-500 rounded-full"
+                  style={{
+                    width: `${progress && progress.total > 0 ? ((progress.completed + progress.failed) / progress.total) * 100 : 0}%`,
+                  }}
                 />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'generateRubrics')}
-                  disabled={isProcessing || selectionTargets.rubrics === 0}
-                  title="Write a marking guide for each selected question missing one, or whose guide is non-standard"
-                  tone="indigo"
-                  label="Write Marking Guides"
-                  count={selectionTargets.rubrics}
-                />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'generateSamples')}
-                  disabled={isProcessing || selectionTargets.samples === 0}
-                  title="Draft a full-mark sample answer for each selected question with none"
-                  tone="amber"
-                  label="Draft Samples"
-                  count={selectionTargets.samples}
-                />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'linkOutcomes')}
-                  disabled={isProcessing || selectionTargets.outcomes === 0}
-                  title="Suggest syllabus outcomes for each selected question with none linked"
-                  tone="pink"
-                  label="Link Outcomes"
-                  count={selectionTargets.outcomes}
-                  icon={<Link2 className="w-3.5 h-3.5" />}
-                />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'reviseRubrics')}
-                  disabled={isProcessing || selectionTargets.rubricRevisions === 0}
-                  title="Reformat non-standard marking guides into descending mark bands, keeping the criteria they already carry"
-                  tone="orange"
-                  label="Reformat Guides"
-                  count={selectionTargets.rubricRevisions}
-                />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'recalibrateSamples')}
-                  disabled={isProcessing || selectionTargets.recalibrations === 0}
-                  title="Re-mark every existing sample answer under the strict verb/band rules"
-                  tone="teal"
-                  label="Re-mark Samples"
-                  count={selectionTargets.recalibrations}
-                  icon={<Scale className="w-3.5 h-3.5" />}
-                />
-                <AuditActionButton
-                  onClick={handleAddTerms}
-                  disabled={isProcessing || selectionTargets.termGaps === 0}
-                  title="Add the terms the syllabus dot point and the question are built on, that the Syllabus Terms list leaves out. Appends only; nothing already on a list is touched. A local edit: no AI, no quota, instant."
-                  tone="lime"
-                  label="Add Terms"
-                  count={selectionTargets.termGaps}
-                  icon={<ListPlus className="w-3.5 h-3.5" />}
-                />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'broadenTerms')}
-                  disabled={isProcessing || selectionTargets.thinTerms === 0}
-                  title="Run the Syllabus Terms generator on each selected question with fewer than six terms, and append the terms it suggests (up to ten in all). Nothing already on a list is touched."
-                  tone="lime"
-                  label="Broaden Terms"
-                  count={selectionTargets.thinTerms}
-                  icon={<Sparkles className="w-3.5 h-3.5" />}
-                />
-                <AuditActionButton
-                  onClick={handleTidyTerms}
-                  disabled={isProcessing || selectionTargets.termLists === 0}
-                  title="Remove the entries that are not syllabus terms — the command verb, generic words, connectives like “therefore”, over-long phrases and duplicates — from the selected questions' Syllabus Terms lists. A local edit: no AI, no quota, instant."
-                  tone="sky"
-                  label="Tidy Terms"
-                  count={selectionTargets.termLists}
-                  icon={<Eraser className="w-3.5 h-3.5" />}
-                />
-                <AuditActionButton
-                  onClick={handleBulkAction.bind(null, 'screenQuality')}
-                  disabled={isProcessing || selectionTargets.screenings === 0}
-                  title="AI-score every selected question (0-100) so weak content is flagged, filterable, and triaged in the review queue"
-                  tone="fuchsia"
-                  label="Score Quality"
-                  count={selectionTargets.screenings}
-                  icon={<Gauge className="w-3.5 h-3.5" />}
-                />
-                <button
-                  onClick={handleBulkAction.bind(null, 'fixAllGaps')}
-                  disabled={isProcessing || selectionTargets.allGaps === 0}
-                  title="One run that fills every gap in the selection: missing questions, marking guides, outcomes and samples"
-                  className="t-label px-4 h-11 sm:h-10 rounded-xl bg-gradient-to-r from-emerald-700 to-teal-700 text-white shadow-lg hover:shadow-emerald-500/30 hover:scale-[1.03] active:scale-[0.98] transition-all disabled:opacity-25 disabled:grayscale disabled:shadow-none disabled:hover:scale-100 flex items-center gap-2"
-                >
-                  <Wrench className="w-4 h-4" />
-                  Fix All Gaps ({selectionTargets.allGaps})
-                </button>
-              </div>
-
-              <div className="w-px h-8 bg-white/10 light:bg-slate-200 hidden lg:block" />
-
-              <div className="flex flex-wrap items-center gap-2">
-                <button
-                  onClick={handleExportJson}
-                  disabled={isProcessing || !exportTarget}
-                  title={
-                    exportTarget
-                      ? `Export "${exportTarget.label}" as a JSON file`
-                      : 'Select exactly one topic or course to export'
-                  }
-                  className="t-label px-3.5 h-11 sm:h-10 rounded-xl bg-emerald-500/10 light:bg-emerald-50 border border-emerald-500/30 light:border-emerald-300 text-emerald-300 light:text-emerald-700 hover:bg-emerald-500/20 light:hover:bg-emerald-100 transition-all flex items-center gap-2 disabled:opacity-30 disabled:grayscale disabled:cursor-not-allowed"
-                >
-                  <Download className="w-3.5 h-3.5" /> Export JSON
-                </button>
-                <button
-                  onClick={() => importTargetCourseId && setImportCourseId(importTargetCourseId)}
-                  disabled={isProcessing || !importTargetCourseId}
-                  title={
-                    importTargetCourseId
-                      ? `Import a topic JSON file into "${courses.find((c) => c.id === importTargetCourseId)?.name ?? ''}"`
-                      : 'Select exactly one topic or course to import into'
-                  }
-                  className="t-label px-3.5 h-11 sm:h-10 rounded-xl bg-sky-500/10 light:bg-sky-50 border border-sky-500/30 light:border-sky-300 text-sky-300 light:text-sky-700 hover:bg-sky-500/20 light:hover:bg-sky-100 transition-all flex items-center gap-2 disabled:opacity-30 disabled:grayscale disabled:cursor-not-allowed"
-                >
-                  <UploadCloud className="w-3.5 h-3.5" /> Import JSON…
-                </button>
-                {failedTasks.tasks.length > 0 && (
-                  <button
-                    onClick={handleRetryFailed}
-                    disabled={isProcessing}
-                    title={`Run the ${failedTasks.tasks.length} task${failedTasks.tasks.length === 1 ? '' : 's'} that failed in the last "${failedTasks.label}" run again — the selection does not need rebuilding, and the engine picker above still applies`}
-                    className="t-label px-3.5 h-11 sm:h-10 rounded-xl bg-amber-500/10 light:bg-amber-50 border border-amber-500/30 light:border-amber-300 text-amber-300 light:text-amber-700 hover:bg-amber-500/20 light:hover:bg-amber-100 transition-all flex items-center gap-2 disabled:opacity-30"
-                  >
-                    <RefreshCw className="w-3.5 h-3.5" />
-                    Retry Failed ({failedTasks.tasks.length})
-                  </button>
-                )}
-                {isCurriculumRemote() && pendingSyncCount > 0 && (
-                  <button
-                    onClick={handleSyncToLibrary}
-                    disabled={isProcessing}
-                    title="Push the questions repaired by this studio to the shared library as pending contributions — they go through the review queue before publishing"
-                    className="t-label px-3.5 h-11 sm:h-10 rounded-xl bg-emerald-500/10 text-emerald-300 light:text-emerald-700 border border-emerald-500/30 hover:bg-emerald-500/20 transition-all flex items-center gap-2 disabled:opacity-30"
-                  >
-                    <UploadCloud className="w-3.5 h-3.5" />
-                    Sync to Library ({pendingSyncCount})
-                  </button>
-                )}
-                <button
-                  onClick={() => setIsClearConfirmOpen(true)}
-                  disabled={isProcessing || clearTargets.length === 0}
-                  title={
-                    clearTargets.length > 0
-                      ? `Delete all questions under the selected scope(s), keeping the topic/sub-topic/dot point structure`
-                      : 'Select a course, topic, sub-topic or dot point to clear its questions'
-                  }
-                  className="t-label px-3.5 h-11 sm:h-10 rounded-xl bg-red-500/10 text-red-400 light:text-red-700 border border-red-500/30 hover:bg-red-600 hover:text-white active:scale-[0.98] transition-all disabled:opacity-25 disabled:grayscale disabled:hover:bg-red-500/10 disabled:hover:text-red-400 flex items-center gap-2"
-                >
-                  <Trash2 className="w-3.5 h-3.5" />
-                  Clear Questions ({clearQuestionsCount})
-                </button>
               </div>
             </div>
-          )}
-        </div>
-      </div>
+            <button
+              type="button"
+              aria-expanded={isLogOpen}
+              onClick={() => setIsLogOpen((open) => !open)}
+              className={STUDIO_SECONDARY}
+            >
+              {isLogOpen ? 'Hide Log' : 'Show Log'}
+            </button>
+            <button
+              type="button"
+              onClick={handleStop}
+              disabled={isStopping}
+              title="Finish the questions in hand, then stop the run"
+              className={`${STUDIO_SECONDARY} !text-red-400 light:!text-red-700`}
+            >
+              {isStopping ? 'Stopping…' : 'Stop Process'}
+            </button>
+          </div>
+        ) : (
+          <ActionBar
+            selected={selectedIds.size}
+            selectionSummary={selectionSummary}
+            onClearSelection={clearSelection}
+            busy={busyNow}
+            fixes={fixes}
+            checks={checks}
+            remarks={remarks}
+            onFix={handleFix}
+            onCheck={handleCheck}
+            onRemark={handleRemark}
+            waiting={waiting.length}
+            onReview={() => openQuestion(waiting[0].promptId)}
+            failed={failedTasks.tasks.length}
+            failedLabel={failedTasks.label}
+            onRetry={handleRetryFailed}
+            isLogOpen={isLogOpen}
+            onToggleLog={() => setIsLogOpen((open) => !open)}
+            unshared={isCurriculumRemote() ? pendingSyncCount : 0}
+            onShare={() => void handleSyncToLibrary()}
+            fileTarget={exportTarget?.label ?? null}
+            onExport={handleExportJson}
+            onImport={() => setImportCourseId(importTargetCourseId)}
+            clearable={clearTargets.length > 0 ? clearQuestionsCount : null}
+            onClearQuestions={() => setIsClearConfirmOpen(true)}
+            engine={batchEngine}
+            onEngine={setBatchEngine}
+          />
+        )}
+      </footer>
 
       {/* Nested import modal — a second, independent instance of the same
           component the main navigator opens (see AppModals.tsx), scoped to
@@ -2484,6 +2157,34 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         message={clearQuestionsMessage}
         confirmButtonText="Clear Questions"
         isDestructive
+      />
+
+      <ConfirmationModal
+        isOpen={bigRun !== null}
+        onClose={() => setBigRun(null)}
+        onConfirm={() => {
+          if (bigRun) handleFix(bigRun.only, true);
+          setBigRun(null);
+        }}
+        title="Start a long run?"
+        message={
+          bigRun
+            ? `This run writes ${describeFixes(bigRun.totals)}. You can stop it at any time, and what is finished is kept.`
+            : ''
+        }
+        confirmButtonText="Start"
+      />
+
+      <ConfirmationModal
+        isOpen={isAcceptAllOpen}
+        onClose={() => setIsAcceptAllOpen(false)}
+        onConfirm={() => {
+          acceptSuggestions(waiting);
+          setIsAcceptAllOpen(false);
+        }}
+        title="Accept every suggestion?"
+        message={`This saves all ${waiting.length} suggested changes, including the ones you have not read.`}
+        confirmButtonText="Accept All"
       />
     </div>,
     document.body

@@ -21,7 +21,11 @@ If the syllabus outcome uses the verb "Describe", the generator will rarely sugg
 ### The "Including" Rule
 
 When a syllabus item says: _"Explain X, including A, B, and C"_
-The **Content Audit Studio** logic checks for coverage of all sub-items (A, B, and C) across the prompt dataset for that dot point.
+The questions under that dot point should cover A, B and C between them. The app does not check this: it is for the author, or for a curator reading the dot point in the Content Audit Studio.
+
+### The question standard
+
+What the project expects of a question is written once, in `utils/questionStandard.ts`. `buildQuestionStandard` puts it in every AI prompt that writes, checks or rewords a question, and `questionProblems` is the part a rule can check without AI (a verb in capitals, a second task above the tagged verb, a dot point handed back as a question, a source that is not printed, American spelling, marks in the wording, more than 50 words). Change the standard there and the prompts, the studio's checks and its repairs all follow. Past HSC questions keep NESA's wording and are never held to it.
 
 ## III. Scenario Generation: The Authenticity Engine
 

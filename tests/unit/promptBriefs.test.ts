@@ -126,11 +126,26 @@ describe('what each AI task is asked to write', () => {
 
   it('asks the batch screen for a score and summary, and nothing it throws away', async () => {
     answerWith({ score: 70, summary: 'Clear.' });
-    await expect(screenContentQuality('A question?')).resolves.toEqual({
+    const question = {
+      prompt: { ...PROMPT, scenario: 'A program reads a list.' },
+      courseName: 'Software Engineering',
+      syllabus: { dotPoint: 'trace an algorithm that searches an array' },
+    };
+    await expect(screenContentQuality(question)).resolves.toEqual({
       score: 70,
       notes: 'Clear.',
     });
     expect(sent()).not.toMatch(/issues|refinedContent/);
+    // It judges the question in its course, against the project's standard, on a stated scale.
+    for (const told of [
+      'Course: Software Engineering',
+      'Marks: 4',
+      'A program reads a list.',
+      'trace an algorithm that searches an array',
+      'THE QUESTION STANDARD',
+      '50 to 74: it breaks one rule',
+    ])
+      expect(sent()).toContain(told);
     await performQualityCheck('A question?', 'question');
     expect(sent()).toMatch(/"issues"[\s\S]*"refinedContent"/);
   });

@@ -1,11 +1,11 @@
 import { describe, it, expect } from 'vitest';
 import {
   buildAuditTree,
-  verbNotInQuestion,
-  verbIsMistagged,
+  wordingProblems,
   TreeNode,
 } from '../../components/admin/contentAudit/auditModel';
 import { getCommandTermInfo } from '../../data/commandTerms';
+import { verbIsMistagged } from '../../utils/questionStandard';
 import { Course, PromptVerb } from '../../types';
 
 /**
@@ -65,20 +65,21 @@ const promptNode = (c: Course): TreeNode => {
   return node;
 };
 
+const isFlagged = (node: TreeNode): boolean =>
+  wordingProblems(node).some((p) => p.id === 'verbTag');
+
 describe('audit: the verb the question does not use', () => {
   it('flags a question whose recorded verb is absent from it', () => {
     // The exact shape that shipped: tagged CLARIFY, text says "Analyse".
     const node = promptNode(
       course('CLARIFY' as PromptVerb, 'Analyse the relationship between asbestos and mesothelioma.')
     );
-    expect(node.stats.verbNotInQuestion).toBe(1);
-    expect(verbNotInQuestion(node)).toBe(true);
+    expect(isFlagged(node)).toBe(true);
   });
 
   it('does not flag a question that uses its verb', () => {
     const node = promptNode(course('ANALYSE' as PromptVerb, 'Analyse the relationship.'));
-    expect(node.stats.verbNotInQuestion).toBe(0);
-    expect(verbNotInQuestion(node)).toBe(false);
+    expect(isFlagged(node)).toBe(false);
   });
 
   it('accepts the verb in an inflected form', () => {
@@ -87,20 +88,13 @@ describe('audit: the verb the question does not use', () => {
     const node = promptNode(
       course('IDENTIFY' as PromptVerb, 'Having identified the enzyme, explain its role.')
     );
-    expect(node.stats.verbNotInQuestion).toBe(0);
+    expect(isFlagged(node)).toBe(false);
   });
 
-  it('rolls the count up through every level, so a filter finds it', () => {
-    const tree = buildAuditTree([course('CLARIFY' as PromptVerb, 'Analyse the relationship.')]);
-    // Found by type rather than by index: the tree's depth is the model's
-    // business, and a test that hard-codes it breaks on an unrelated change.
-    const byType = (n: TreeNode, type: string): TreeNode | undefined =>
-      n.type === type ? n : (n.children ?? []).map((c) => byType(c, type)).find(Boolean);
-    for (const level of ['course', 'topic', 'subTopic', 'dotPoint']) {
-      const node = tree.map((n) => byType(n, level)).find(Boolean);
-      expect(node, `no ${level} node`).toBeDefined();
-      expect(node!.stats.verbNotInQuestion, `${level} did not roll the count up`).toBe(1);
-    }
+  it('flags the tag of a past HSC question too, since the tag is the library’s', () => {
+    const past = course('CLARIFY' as PromptVerb, 'Analyse the relationship.');
+    past.topics[0].subTopics[0].dotPoints[0].prompts[0].isPastHSC = true;
+    expect(isFlagged(promptNode(past))).toBe(true);
   });
 });
 
@@ -119,14 +113,14 @@ describe('audit: a verb tag the length floor requires is not a mistag', () => {
         20
       )
     );
-    expect(node.stats.verbNotInQuestion).toBe(0);
+    expect(isFlagged(node)).toBe(false);
   });
 
   it('does not flag a 20-mark "To what extent…" tagged ASSESS (verbless stem)', () => {
     const node = promptNode(
       course('ASSESS' as PromptVerb, 'To what extent did the reforms change rural life?', 20)
     );
-    expect(node.stats.verbNotInQuestion).toBe(0);
+    expect(isFlagged(node)).toBe(false);
   });
 
   it('does not flag an "In what ways…" stem that mentions "the extract"', () => {
@@ -138,7 +132,7 @@ describe('audit: a verb tag the length floor requires is not a mistag', () => {
         20
       )
     );
-    expect(node.stats.verbNotInQuestion).toBe(0);
+    expect(isFlagged(node)).toBe(false);
   });
 
   it('does not flag a 10-mark "Compare…" tagged ANALYSE (Compare is below the floor)', () => {
@@ -146,14 +140,14 @@ describe('audit: a verb tag the length floor requires is not a mistag', () => {
     const node = promptNode(
       course('ANALYSE' as PromptVerb, 'Compare the two perspectives on the treaty.', 10)
     );
-    expect(node.stats.verbNotInQuestion).toBe(0);
+    expect(isFlagged(node)).toBe(false);
   });
 
   it('still flags a 3-mark "Analyse…" tagged CLARIFY (no floor at 3 marks)', () => {
     const node = promptNode(
       course('CLARIFY' as PromptVerb, 'Analyse the relationship between the two.', 3)
     );
-    expect(node.stats.verbNotInQuestion).toBe(1);
+    expect(isFlagged(node)).toBe(true);
   });
 
   it('flags a 15-mark "Evaluate…" tagged DISCUSS, because EVALUATE is Tier 6 (above the Tier 5 floor)', () => {
@@ -162,7 +156,7 @@ describe('audit: a verb tag the length floor requires is not a mistag', () => {
     const node = promptNode(
       course('DISCUSS' as PromptVerb, 'Evaluate the success of the policy.', 15)
     );
-    expect(node.stats.verbNotInQuestion).toBe(1);
+    expect(isFlagged(node)).toBe(true);
   });
 });
 

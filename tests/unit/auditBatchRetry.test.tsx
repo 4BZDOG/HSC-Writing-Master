@@ -118,7 +118,7 @@ describe('Content Audit Studio — picking up what a run dropped', () => {
 
     renderStudio(onePromptFixture);
     fireEvent.click(screen.getByLabelText('Select Retry Course'));
-    fireEvent.click(screen.getByText('Score Quality (1)'));
+    fireEvent.click(screen.getByText('Check Quality (1)'));
 
     const retry = await screen.findByRole(
       'button',
@@ -145,13 +145,13 @@ describe('Content Audit Studio — picking up what a run dropped', () => {
 
     renderStudio(onePromptFixture);
     fireEvent.click(screen.getByLabelText('Select Retry Course'));
-    fireEvent.click(screen.getByText('Score Quality (1)'));
+    fireEvent.click(screen.getByText('Check Quality (1)'));
 
     await vi.waitFor(() => expect(geminiService.screenContentQuality).toHaveBeenCalled(), {
       timeout: 15000,
     });
     await vi.waitFor(
-      () => expect(screen.queryByRole('button', { name: /score quality \(1\)/i })).toBeTruthy(),
+      () => expect(screen.queryByRole('button', { name: /check quality \(1\)/i })).toBeTruthy(),
       { timeout: 15000 }
     );
     expect(screen.queryByRole('button', { name: /retry failed/i })).toBeNull();

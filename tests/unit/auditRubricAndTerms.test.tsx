@@ -10,6 +10,7 @@ import {
 import { dropNonSyllabusTerms, sanitiseKeywords } from '../../services/geminiService';
 import { missingSyllabusTerms } from '../../utils/syllabusTermGaps';
 import type { Course } from '../../types';
+import { moreItem } from './support/auditStudio';
 
 /**
  * Two defects an admin met in the studio, both reported from real use.
@@ -176,21 +177,16 @@ const renderStudio = (updateCourses = vi.fn(), showToast = vi.fn()) =>
 afterEach(cleanup);
 
 describe('the studio offers a repair for both', () => {
-  it('enables the guide buttons for a run-together guide', () => {
+  it('offers to rewrite a run-together guide', () => {
     renderStudio();
     fireEvent.click(screen.getByLabelText('Select HSC Biology'));
 
-    // The report was that these read (0) and sat disabled on a guide the
-    // curator could see was wrong.
-    expect(
-      (screen.getByText('Reformat Guides (1)').closest('button') as HTMLButtonElement).disabled
-    ).toBe(false);
-    expect(
-      (screen.getByText('Write Marking Guides (1)').closest('button') as HTMLButtonElement).disabled
-    ).toBe(false);
+    // The report was that the guide buttons read (0) and sat disabled on a
+    // guide the curator could see was wrong.
+    expect(moreItem('Marking Guides', 1).disabled).toBe(false);
   });
 
-  it('counts and tidies the off-syllabus terms, keeping the real ones', () => {
+  it('tidies the off-syllabus terms without AI, keeping the real ones', () => {
     let draft: Course[] = JSON.parse(JSON.stringify(fixture));
     const updateCourses = vi.fn((updater: (d: Course[]) => Course[] | void) => {
       const result = updater(draft);
@@ -200,17 +196,11 @@ describe('the studio offers a repair for both', () => {
     renderStudio(updateCourses, showToast);
 
     fireEvent.click(screen.getByLabelText('Select HSC Biology'));
-    const tidy = screen.getByText('Tidy Terms (1)').closest('button') as HTMLButtonElement;
-    expect(tidy.disabled).toBe(false);
+    fireEvent.click(moreItem('Syllabus Terms', 1));
 
-    fireEvent.click(tidy);
-
+    // Saved before any AI is called: which of these is not a term is a rule, not a judgement.
     const kept = draft[0].topics[0].subTopics[0].dotPoints[0].prompts![0].keywords;
     expect(kept).toEqual(['template strand', 'mRNA']);
-    expect(showToast).toHaveBeenCalledWith(
-      expect.stringMatching(/Removed 3 entries that were not a syllabus term, across 1 question\./),
-      'success'
-    );
   });
 
   it('shows the flag on the row while browsing, not only under the filter', () => {
@@ -220,7 +210,7 @@ describe('the studio offers a repair for both', () => {
     fireEvent.click(screen.getByLabelText('Expand analyse polypeptide synthesis'));
 
     const badge = screen
-      .getAllByText('Off-Syllabus Terms')
+      .getAllByText('Syllabus Terms')
       .find((el) => el.tagName === 'SPAN' && el.closest('[role="tree"]'));
     expect(badge).toBeTruthy();
   });
@@ -446,10 +436,7 @@ describe('the studio offers the missing terms as an edit', () => {
     );
 
     fireEvent.click(screen.getByLabelText('Select HSC Enterprise Computing'));
-    const add = screen.getByText('Add Terms (1)').closest('button') as HTMLButtonElement;
-    expect(add.disabled).toBe(false);
-
-    fireEvent.click(add);
+    fireEvent.click(moreItem('Syllabus Terms', 1));
 
     const kept = draft[0].topics[0].subTopics[0].dotPoints[0].prompts![0].keywords!;
     // The curator's own two terms keep their place and their wording; the

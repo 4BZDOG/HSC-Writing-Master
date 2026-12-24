@@ -4,6 +4,7 @@ import { render, screen, fireEvent, cleanup, waitFor } from '@testing-library/re
 import ContentAuditModal from '../../components/admin/ContentAuditModal';
 import * as contributionService from '../../services/contributionService';
 import type { Course } from '../../types';
+import { moreItem } from './support/auditStudio';
 
 /**
  * The audit studio's repairs land in local storage first; in remote mode the
@@ -32,7 +33,9 @@ vi.mock('../../services/geminiService', async (importOriginal) => {
   const actual = await importOriginal<object>();
   return {
     ...actual,
-    generateRubricForPrompt: vi.fn().mockResolvedValue('Criteria\n4 marks: excellent'),
+    repairQuestion: vi
+      .fn()
+      .mockResolvedValue({ markingCriteria: 'Criteria\n4 marks: excellent', reasons: [] }),
   };
 });
 
@@ -109,7 +112,7 @@ describe('Content Audit Studio — sync repairs to the shared library', () => {
 
     // Repair the prompt's rubric (it has none) via a real batch run.
     fireEvent.click(screen.getByLabelText('Select Sync Course'));
-    fireEvent.click(screen.getByText('Write Marking Guides (1)'));
+    fireEvent.click(moreItem('Marking Guides', 1));
 
     // The batch has a 1.5s pre-task delay; wait for the outbox to fill.
     const syncBtn = await screen.findByRole(
@@ -166,7 +169,7 @@ describe('Content Audit Studio — sync repairs to the shared library', () => {
     );
 
     fireEvent.click(screen.getByLabelText('Select Sync Course'));
-    fireEvent.click(screen.getByText('Write Marking Guides (1)'));
+    fireEvent.click(moreItem('Marking Guides', 1));
     const syncBtn = await screen.findByRole(
       'button',
       { name: /sync to library \(1\)/i },
@@ -181,8 +184,7 @@ describe('Content Audit Studio — sync repairs to the shared library', () => {
 
     // The failed item is still queued — the button remains with count 1.
     await waitFor(
-      () =>
-        expect(screen.queryByRole('button', { name: /sync to library \(1\)/i })).not.toBeNull(),
+      () => expect(screen.queryByRole('button', { name: /sync to library \(1\)/i })).not.toBeNull(),
       { timeout: 8000 }
     );
   }, 30000);

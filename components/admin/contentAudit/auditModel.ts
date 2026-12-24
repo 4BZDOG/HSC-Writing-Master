@@ -1,16 +1,13 @@
 import { Course, Topic, SubTopic, DotPoint, Prompt, StatePath } from '../../../types';
 import { outcomesForYear, yearOfTopic } from '../../../utils/syllabusYear';
 import { SUBJECT_AREAS, subjectAreaOf, type SubjectArea } from '../../../utils/subjectAreas';
-import {
-  extractCommandVerb,
-  leadingCommandVerb,
-  minimumTierForMarks,
-} from '../../../data/commandTerms';
-import { createKeywordRegex } from '../../../utils/renderUtils';
+import { extractCommandVerb } from '../../../data/commandTerms';
 import { promptHasExemplarMismatch, sampleCountsAsAnswer } from '../../../utils/exemplarAudit';
 import { dropNonSyllabusTerms, isSyllabusTerm } from '../../../services/geminiService';
 import { courseWideWords, missingSyllabusTerms } from '../../../utils/syllabusTermGaps';
 import { guideStyleProblem } from '../../../utils/markingGuideLadder';
+import { type QuestionProblem, questionProblems } from '../../../utils/questionStandard';
+import { isKept } from './suggestions';
 
 /**
  * The audit tree's shared vocabulary — the node shape, the filter/action enums,
@@ -51,7 +48,6 @@ export interface TreeNode {
     missingOutcomes: number;
     missingMarkingCriteria: number;
     rubricNotDescending: number;
-    verbNotInQuestion: number;
     totalDotPoints: number;
     coveredDotPoints: number;
   };
@@ -99,68 +95,21 @@ export type AuditFilterId =
   | 'missingRubrics'
   | 'missingSamples'
   | 'missingOutcomes'
-  | 'rubricNotDescending'
-  | 'verbNotInQuestion'
+  | 'questionWording'
   | 'lowQuality'
+  | 'rubricNotDescending'
+  | 'syllabusTerms'
   | 'flagged'
-  | 'exemplarMismatch'
-  | 'offSyllabusTerms'
-  | 'missingTerms'
-  | 'hasSamples';
+  | 'exemplarMismatch';
 
 export type VisibilityFilter = AuditFilterId | null;
-
-export type BulkActionType =
-  | 'generateQuestions'
-  | 'generateSamples'
-  | 'generateRubrics'
-  | 'reviseRubrics'
-  | 'linkOutcomes'
-  | 'recalibrateSamples'
-  | 'screenQuality'
-  | 'broadenTerms'
-  | 'fixAllGaps';
-
-/**
- * The studio's one repair that needs no AI at all.
- *
- * Everything else on the action row is a generation call; this rewrites a
- * keyword list from a rule the app already owns, so it runs as a single edit
- * rather than through the batch runner — whose 1.5s pacing exists to keep a
- * provider happy and would spend five minutes doing nothing on two hundred
- * local writes.
- */
-export type LocalActionType = 'tidyTerms';
 
 // Gap predicates shared by the task assembly, the button target counts, and
 // the tree badges — one definition of "what counts as a gap".
 export const isEmptyDotPoint = (n: TreeNode) => n.type === 'dotPoint' && n.stats.questions === 0;
 export const needsSamples = (n: TreeNode) => n.type === 'prompt' && n.stats.samples === 0;
-export const needsRubric = (n: TreeNode) =>
-  n.type === 'prompt' && (n.stats.missingMarkingCriteria > 0 || n.stats.rubricNotDescending > 0);
 export const hasNonStandardRubric = (n: TreeNode) =>
   n.type === 'prompt' && n.stats.rubricNotDescending > 0;
-/**
- * The recorded verb appears nowhere in the question it governs.
- *
- * Twelve shipped questions were tagged with a verb their own text never uses —
- * five that open with the word "Analyse" were tagged CLARIFY, a tier 2 term, so
- * a full-mark response could reach Band 2 and no further. Two things go wrong
- * at once, and the colour is the lesser: `renderFormattedText` builds its
- * highlighter from the recorded verb, so nothing is coloured, and the Verb Gate
- * reads the same tag for the band ceiling.
- *
- * That was the first rule: any tagged verb missing from the text. It flagged all
- * 282 shipped exam-form stems that carry the nearest verb on purpose ("How…",
- * "To what extent…") and every long question tagged with the verb its length
- * floor requires, so the rule now flags only a real mistag (`verbIsMistagged`):
- * the question opens with a different command verb that the length calls for.
- *
- * It stays a FLAG rather than a fix. Which verb governs a two-part question
- * ("Convert this length … and justify …") is a marker's call, not a codemod's.
- */
-export const verbNotInQuestion = (n: TreeNode) =>
-  n.type === 'prompt' && n.stats.verbNotInQuestion > 0;
 export const needsOutcomes = (n: TreeNode) => n.type === 'prompt' && n.stats.missingOutcomes > 0;
 export const hasSamplesToRecalibrate = (n: TreeNode) => n.type === 'prompt' && n.stats.samples > 0;
 
@@ -178,8 +127,7 @@ export const hasThinTerms = (n: TreeNode) =>
 /**
  * A broadened list: every term the question already has, in its order, then the
  * generated terms it does not have yet (matched without case), up to ten in all.
- * Nothing already on a list is removed or moved, the same promise "Add Terms"
- * makes, so a teacher's own terms survive a run.
+ * Nothing already on a list is removed or moved, so a teacher's own terms survive a run.
  */
 export const broadenTermList = (existing: string[], generated: string[], cap = 10): string[] => {
   const out = existing.filter((k) => typeof k === 'string' && k.trim());
@@ -195,10 +143,15 @@ export const broadenTermList = (existing: string[], generated: string[], cap = 1
 };
 export const qualityOf = (n: TreeNode): number | null =>
   n.type === 'prompt' ? ((n.dataRef as Prompt).qualityScore ?? null) : null;
-// Thresholds match the Review Queue's QualityBadge: <50 needs a close look.
-export const isLowQuality = (n: TreeNode) => {
+/**
+ * Under 75 the check found at least one rule of the question standard broken (the scale is in
+ * `services/geminiService`, QUESTION_SCORE_SCALE). A question whose wording a curator has read
+ * and kept is no longer listed.
+ */
+export const STANDARD_SCORE = 75;
+export const isBelowStandard = (n: TreeNode) => {
   const q = qualityOf(n);
-  return q !== null && q < 50;
+  return q !== null && q < STANDARD_SCORE && !isKept(n.dataRef as Prompt);
 };
 // A question counts as flagged when it, or any of its sample answers, carries
 // an OPEN user-raised content flag (see ContentFlag in types.ts).
@@ -237,7 +190,7 @@ export const syllabusTermGaps = (n: TreeNode): string[] => {
   if (cached && cached.dotPointText === dotPointText && cached.headings === headings)
     return cached.terms;
   // Every candidate must also pass the app's own term rule, with the same
-  // context the Tidy Terms repair uses. This lives here rather than in
+  // context the repair uses (`repairPlan.ts`). This lives here rather than in
   // `utils/syllabusTermGaps`, because `services/geminiService` already imports
   // that module; importing back would be a cycle.
   const context = termContextFor(prompt, dotPointText);
@@ -283,6 +236,26 @@ export const offSyllabusTermCount = (prompt: Prompt, dotPointText?: string): num
   const context = termContextFor(prompt, dotPointText);
   return listed.length - dropNonSyllabusTerms(listed, prompt.verb, context).length;
 };
+
+const wordingCache = new WeakMap<Prompt, { dotPointText: string; problems: QuestionProblem[] }>();
+
+/**
+ * What a rule can see is wrong with the question itself. Empty once a curator has read the
+ * wording and kept it.
+ */
+export const wordingProblems = (n: TreeNode): QuestionProblem[] => {
+  if (n.type !== 'prompt') return [];
+  const prompt = n.dataRef as Prompt;
+  if (isKept(prompt)) return [];
+  const dotPointText = n.dotPointText ?? '';
+  const cached = wordingCache.get(prompt);
+  if (cached && cached.dotPointText === dotPointText) return cached.problems;
+  const problems = questionProblems(prompt, dotPointText);
+  wordingCache.set(prompt, { dotPointText, problems });
+  return problems;
+};
+
+export const hasWordingProblem = (n: TreeNode): boolean => wordingProblems(n).length > 0;
 
 /**
  * Keyed on the dot point's text as well as the prompt object, for the same
@@ -331,11 +304,41 @@ export const hasExemplarMismatch = (n: TreeNode): boolean => {
 };
 
 /**
+ * The question's Syllabus Terms list needs work: entries that are not terms, a term its dot
+ * point is built on left out, or too few to guide a student. A past HSC question's list is what
+ * its marking was calibrated on, so it is left to be edited by hand.
+ */
+export const hasTermProblem = (n: TreeNode): boolean =>
+  n.type === 'prompt' &&
+  !(n.dataRef as Prompt).isPastHSC &&
+  (hasThinTerms(n) || hasOffSyllabusTerms(n) || hasSyllabusTermGaps(n));
+
+/** What is wrong with the list, in a sentence or two. */
+const termProblemText = (n: TreeNode): string => {
+  const prompt = n.dataRef as Prompt;
+  const listed = (prompt.keywords ?? []).filter((k) => typeof k === 'string' && k.trim()).length;
+  const stray = offSyllabusTermCount(prompt, n.dotPointText);
+  const gaps = syllabusTermGaps(n);
+  const says: string[] = [];
+  if (hasThinTerms(n))
+    says.push(`It lists ${listed} syllabus term${listed === 1 ? '' : 's'}; 6 to 10 is usual.`);
+  if (stray > 0)
+    says.push(
+      `${stray} entr${stray === 1 ? 'y is' : 'ies are'} not a syllabus term: a command verb, a generic word, an over-long phrase or a duplicate.`
+    );
+  if (gaps.length > 0)
+    says.push(
+      `It leaves out ${gaps.join(', ')}, which the dot point and the question are built on.`
+    );
+  return says.join(' ');
+};
+
+/**
  * The filter rail, declared once.
  *
  * There used to be three copies of these predicates — one in the header's
  * `counts`, one in the modal's `filterNode`, one in `handleSmartSelect` — and
- * they had already drifted: the third was missing `verbNotInQuestion`,
+ * they had already drifted: the third was missing the mistagged verb,
  * `flagged` and `exemplarMismatch`, so "Select All Filtered" silently selected
  * nothing for those three chips and reported "Selected 0 items". One list is
  * the fix, because it is the only shape in which the three cannot disagree.
@@ -354,7 +357,6 @@ export type AuditTone =
   | 'fuchsia'
   | 'violet'
   | 'sky'
-  | 'lime'
   | 'teal';
 
 export interface AuditFilterDefinition {
@@ -366,8 +368,8 @@ export interface AuditFilterDefinition {
   tone: AuditTone;
   matches: (n: TreeNode) => boolean;
   /**
-   * Missing content the studio can generate, versus content that exists but
-   * looks wrong. The rail is ordered by this and ruled between the two.
+   * Missing content the studio can write, or content that exists and looks wrong. The rail is
+   * grouped by this.
    */
   group: 'missing' | 'review';
 }
@@ -376,7 +378,7 @@ export const AUDIT_FILTERS: AuditFilterDefinition[] = [
   {
     id: 'emptyDotPoints',
     label: 'No Questions',
-    title: 'Syllabus dot points that have no questions at all',
+    title: 'Syllabus dot points with no question',
     tone: 'red',
     group: 'missing',
     matches: isEmptyDotPoint,
@@ -384,7 +386,7 @@ export const AUDIT_FILTERS: AuditFilterDefinition[] = [
   {
     id: 'missingRubrics',
     label: 'No Marking Guide',
-    title: 'Questions with no marking guide to be scored against',
+    title: 'Questions with no marking guide to be marked against',
     tone: 'indigo',
     group: 'missing',
     matches: (n) => n.type === 'prompt' && n.stats.missingMarkingCriteria > 0,
@@ -392,7 +394,7 @@ export const AUDIT_FILTERS: AuditFilterDefinition[] = [
   {
     id: 'missingSamples',
     label: 'No Samples',
-    title: 'Questions with no sample answer to show what the marks look like',
+    title: 'Questions with no sample answer',
     tone: 'amber',
     group: 'missing',
     matches: needsSamples,
@@ -406,35 +408,43 @@ export const AUDIT_FILTERS: AuditFilterDefinition[] = [
     matches: needsOutcomes,
   },
   {
+    id: 'questionWording',
+    label: 'Question Wording',
+    title:
+      'Questions whose own wording breaks the question standard: two tasks in one, a verb in capitals, the dot point handed back as a question, a stimulus that is not printed, or a tag that names a different verb. Past HSC questions are left out.',
+    tone: 'rose',
+    group: 'review',
+    matches: hasWordingProblem,
+  },
+  {
+    id: 'lowQuality',
+    label: 'Below Standard',
+    title: `Questions that Check Quality scored under ${STANDARD_SCORE}, so at least one rule of the question standard is broken`,
+    tone: 'fuchsia',
+    group: 'review',
+    matches: isBelowStandard,
+  },
+  {
     id: 'rubricNotDescending',
     label: 'Guide Format',
-    title: 'Marking guides whose mark bands do not run from highest to lowest',
+    title: 'Marking guides that are not mark bands from highest to lowest, one to a line',
     tone: 'orange',
     group: 'review',
     matches: hasNonStandardRubric,
   },
   {
-    id: 'verbNotInQuestion',
-    label: 'Verb Not In Question',
+    id: 'syllabusTerms',
+    label: 'Syllabus Terms',
     title:
-      'Questions whose opening command verb differs from the verb they are tagged with — the tag sets the band ceiling, so this one changes what a student can score. Allows for the length floor (a long question may carry a higher-tier verb than it opens with) and for verbless exam stems like "How…" or "To what extent…"',
-    tone: 'rose',
+      'Questions whose Syllabus Terms list has fewer than six terms, carries something that is not a syllabus term, or leaves out a term its dot point is built on',
+    tone: 'sky',
     group: 'review',
-    matches: verbNotInQuestion,
-  },
-  {
-    id: 'lowQuality',
-    label: 'Low Quality',
-    title:
-      'Questions whose AI quality pre-screen scored below 50 (run Score Quality to score content)',
-    tone: 'fuchsia',
-    group: 'review',
-    matches: isLowQuality,
+    matches: hasTermProblem,
   },
   {
     id: 'flagged',
     label: 'Flagged',
-    title: 'Questions (or their sample answers) that a user flagged as looking off',
+    title: 'Questions, or their sample answers, that a user reported',
     tone: 'amber',
     group: 'review',
     matches: isFlagged,
@@ -443,40 +453,63 @@ export const AUDIT_FILTERS: AuditFilterDefinition[] = [
     id: 'exemplarMismatch',
     label: 'Exemplar Mismatch',
     title:
-      'Questions with a sample answer mechanically out of step with the band it claims (e.g. a top-band exemplar far too short) — a no-AI check',
+      'Questions with a sample answer out of step with the band it claims, such as a top-band answer that is far too short',
     tone: 'violet',
     group: 'review',
     matches: hasExemplarMismatch,
   },
-  {
-    id: 'offSyllabusTerms',
-    label: 'Off-Syllabus Terms',
-    title:
-      'Questions whose Syllabus Terms list carries something that is not a syllabus term — a command verb in any form ("evaluate", "evaluating"), a lone word the whole subject is written in ("security", "testing"), a generic academic word, a connective like "therefore", an over-long phrase (past six words; a named Act or other proper name, or a phrase the question or dot point uses, may run longer), task-instruction wording such as "close reference to the prescribed text", or a duplicate. A phrase built on one of those words is left alone: the subject matter is in the noun. Tidy Terms removes the rest without touching the real terms, and needs no AI.',
-    tone: 'sky',
-    group: 'review',
-    matches: hasOffSyllabusTerms,
-  },
-  {
-    id: 'missingTerms',
-    label: 'Missing Terms',
-    title:
-      'Questions built on a term the Syllabus Terms list leaves out. A phrase counts when the syllabus dot point and either the question or its scenario use it. A term the sub-topic or topic heading names ("Inflation") counts when the dot point and the question use it too, and must be listed in its own right, not only inside a longer phrase ("cost inflation"); a word on most of the course\'s pages ("economy") never does. Add Terms puts them on the list, and needs no AI.',
-    tone: 'lime',
-    group: 'review',
-    matches: hasSyllabusTermGaps,
-  },
-  {
-    id: 'hasSamples',
-    label: 'Has Samples',
-    title: 'Questions that already carry sample answers — the targets for a re-mark',
-    tone: 'teal',
-    group: 'review',
-    matches: hasSamplesToRecalibrate,
-  },
 ];
 
 const FILTER_BY_ID = new Map(AUDIT_FILTERS.map((f) => [f.id, f]));
+
+export const auditFilter = (id: AuditFilterId): AuditFilterDefinition =>
+  FILTER_BY_ID.get(id) as AuditFilterDefinition;
+
+/** One thing wrong with a row, for its badge and for the panel that explains it. */
+export interface RowProblem {
+  filter: AuditFilterId;
+  label: string;
+  detail: string;
+}
+
+export const rowProblems = (n: TreeNode): RowProblem[] => {
+  const problems: RowProblem[] = [];
+  const add = (filter: AuditFilterId, detail: string, label = auditFilter(filter).label) =>
+    problems.push({ filter, label, detail });
+
+  if (isEmptyDotPoint(n)) add('emptyDotPoints', 'This dot point has no question yet.');
+  if (n.type !== 'prompt') return problems;
+
+  const prompt = n.dataRef as Prompt;
+  if (isFlagged(n)) {
+    const onQuestion = prompt.contentFlag?.status === 'open';
+    const reason = onQuestion
+      ? prompt.contentFlag?.reason
+      : prompt.sampleAnswers?.find((sa) => sa.contentFlag?.status === 'open')?.contentFlag?.reason;
+    add(
+      'flagged',
+      `A user reported ${onQuestion ? 'this question' : 'one of its sample answers'}${reason ? `: ${reason}` : '.'}`
+    );
+  }
+  wordingProblems(n).forEach((p) => add('questionWording', p.detail, p.label));
+  if (isBelowStandard(n))
+    add('lowQuality', prompt.qualityNotes || `Check Quality scored it ${prompt.qualityScore}.`);
+  if (auditFilter('missingRubrics').matches(n)) add('missingRubrics', 'It has no marking guide.');
+  if (hasNonStandardRubric(n))
+    add(
+      'rubricNotDescending',
+      'Its marking guide is not mark bands from highest to lowest, one to a line.'
+    );
+  if (needsSamples(n)) add('missingSamples', 'It has no sample answer.');
+  if (needsOutcomes(n)) add('missingOutcomes', 'No syllabus outcome is linked.');
+  if (hasTermProblem(n)) add('syllabusTerms', termProblemText(n));
+  if (hasExemplarMismatch(n))
+    add(
+      'exemplarMismatch',
+      'A sample answer is out of step with the band it claims. Read it, or use Re-mark Samples.'
+    );
+  return problems;
+};
 
 /** Does this node match the active filter? A null filter matches everything. */
 export const matchesFilter = (node: TreeNode, filter: VisibilityFilter): boolean =>
@@ -519,9 +552,7 @@ const topOfBand = (match: RegExpMatchArray): number =>
  * together on ONE line — "…as demonstrated in the investigation.4 marks:
  * Provides an accurate analysis…3 marks: Describes…" — showed it exactly one
  * band, which cannot be out of order and cannot be absent. Nine of the shipped
- * guides are written that way. Every one of them reported as well-formed, which
- * disabled both buttons that could have repaired it: "Reformat Guides" needs
- * this predicate, and "Write Marking Guides" needs it or a missing guide. A
+ * guides were written that way. Every one of them reported as well-formed, so a
  * curator who could see the guide was wrong had nothing in the studio to press.
  *
  * Widening the scan to bands anywhere in the text flags all nine, and re-running
@@ -561,50 +592,6 @@ export const isNonStandardRubric = (criteria: string | undefined): boolean => {
 };
 
 /**
- * `createKeywordRegex` expands a term into its morphological variants and
- * compiles an alternation — real work, and it was being done once per prompt on
- * every rebuild of the tree, which is once per completed batch task. There are
- * about thirty distinct command verbs in the whole library, so the answer is
- * cached by verb.
- *
- * The `g` flag is dropped rather than carried: a global regex keeps `lastIndex`
- * between calls, so a shared instance would return alternating answers for the
- * same input. That is exactly why the call site used to rebuild the regex each
- * time; without `g` there is no state to share and the cache is safe.
- */
-const verbTestCache = new Map<string, RegExp | null>();
-
-const verbTestRegex = (verb: string): RegExp | null => {
-  const cached = verbTestCache.get(verb);
-  if (cached !== undefined) return cached;
-  const source = createKeywordRegex([verb]);
-  const compiled = source ? new RegExp(source.source, source.flags.replace(/g/g, '')) : null;
-  verbTestCache.set(verb, compiled);
-  return compiled;
-};
-
-/**
- * True when a question's recorded verb is a mistag: the question opens with a
- * different command verb, and that verb is one the length calls for.
- *
- * A tagged verb found anywhere in the question is never a mistag. Otherwise the
- * question must lead with a command verb (`leadingCommandVerb`), the tag must
- * differ from it, and the verb must reach the length floor. The floor is why a
- * 20-mark "Analyse how…" tagged DISCUSS is deliberate: a question of 15 marks or
- * more must carry Tier 5, and ANALYSE is Tier 4 (see `minimumTierForMarks`), so
- * the tag is the floor's stand-in, not a mistake. A verbless exam stem ("To what
- * extent…", "In what ways…") is never flagged: the playbook stores the nearest
- * verb for those.
- */
-export const verbIsMistagged = (question: string, tag: string, totalMarks: number): boolean => {
-  const regex = verbTestRegex(tag);
-  if (regex && regex.test(question)) return false;
-  const lead = leadingCommandVerb(question);
-  if (!lead || lead.term.toLowerCase() === tag.toLowerCase()) return false;
-  return lead.tier >= minimumTierForMarks(totalMarks);
-};
-
-/**
  * The library as an audit tree, grouped by faculty.
  *
  * Faculty is the top level because it is the unit a head teacher works in: the
@@ -629,7 +616,6 @@ export const buildAuditTree = (courses: Course[]): TreeNode[] => {
         missingOutcomes: acc.missingOutcomes + node.stats.missingOutcomes,
         missingMarkingCriteria: acc.missingMarkingCriteria + node.stats.missingMarkingCriteria,
         rubricNotDescending: acc.rubricNotDescending + node.stats.rubricNotDescending,
-        verbNotInQuestion: acc.verbNotInQuestion + node.stats.verbNotInQuestion,
         totalDotPoints: acc.totalDotPoints + node.stats.totalDotPoints,
         coveredDotPoints: acc.coveredDotPoints + node.stats.coveredDotPoints,
       }),
@@ -640,7 +626,6 @@ export const buildAuditTree = (courses: Course[]): TreeNode[] => {
         missingOutcomes: 0,
         missingMarkingCriteria: 0,
         rubricNotDescending: 0,
-        verbNotInQuestion: 0,
         totalDotPoints: 0,
         coveredDotPoints: 0,
       }
@@ -688,15 +673,6 @@ export const buildAuditTree = (courses: Course[]): TreeNode[] => {
                 )
               : [];
 
-            // 4. The verb the question actually asks for. Present-ness uses the
-            //    SAME matcher that drives the highlighting, so the flag and the
-            //    colour can never disagree; see `verbIsMistagged` for the rest.
-            const promptVerbIsAbsent =
-              !!p.verb &&
-              typeof p.question === 'string' &&
-              p.question.trim().length > 0 &&
-              verbIsMistagged(p.question, p.verb, Number(p.totalMarks) || 0);
-
             return {
               id: p.id,
               parentId: dp.id,
@@ -709,7 +685,6 @@ export const buildAuditTree = (courses: Course[]): TreeNode[] => {
                 missingOutcomes: validOutcomes.length === 0 ? 1 : 0,
                 missingMarkingCriteria: !hasRubric ? 1 : 0,
                 rubricNotDescending: rubricNonStd ? 1 : 0,
-                verbNotInQuestion: promptVerbIsAbsent ? 1 : 0,
                 totalDotPoints: 0,
                 coveredDotPoints: 0,
               },
@@ -743,7 +718,6 @@ export const buildAuditTree = (courses: Course[]): TreeNode[] => {
                 0
               ),
               rubricNotDescending: prompts.reduce((sum, p) => sum + p.stats.rubricNotDescending, 0),
-              verbNotInQuestion: prompts.reduce((sum, p) => sum + p.stats.verbNotInQuestion, 0),
               totalDotPoints: 1,
               coveredDotPoints: prompts.length > 0 ? 1 : 0,
             },

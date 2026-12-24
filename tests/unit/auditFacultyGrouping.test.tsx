@@ -4,6 +4,7 @@ import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import ContentAuditModal from '../../components/admin/ContentAuditModal';
 import { buildAuditTree, facultyNodeId } from '../../components/admin/contentAudit/auditModel';
 import type { Course } from '../../types';
+import { moreItem } from './support/auditStudio';
 
 /**
  * The studio groups the library by faculty.
@@ -131,8 +132,8 @@ describe('the studio — working a whole faculty', () => {
     // faculty + 2 courses + 2 topics + 2 sub-topics + 2 dot points + 2 prompts
     expect(screen.getByRole('button', { name: /clear selection \(11\)/i })).toBeTruthy();
     // Both Science questions are targeted; the TAS one is not.
-    expect(screen.getByText('Draft Samples (2)')).toBeTruthy();
-    expect(screen.getByText('Link Outcomes (2)')).toBeTruthy();
+    expect(moreItem('Draft Samples', 2)).toBeTruthy();
+    expect(moreItem('Link Outcomes', 2)).toBeTruthy();
   });
 
   it('says what is selected rather than only how much', () => {
@@ -150,7 +151,7 @@ describe('the studio — working a whole faculty', () => {
     renderStudio(fixture, updateCourses);
 
     fireEvent.click(screen.getByLabelText('Select the whole Science faculty'));
-    fireEvent.click(screen.getByRole('button', { name: /clear questions \(2\)/i }));
+    fireEvent.click(moreItem('Clear Questions', 2));
 
     // Two scopes, because a faculty is not a scope `clearQuestionsInScope` can
     // take — it is the two courses under it.
@@ -175,15 +176,11 @@ describe('the studio — working a whole faculty', () => {
   it('cannot export a faculty — that is a course or a topic', () => {
     renderStudio();
     fireEvent.click(screen.getByLabelText('Select the whole Science faculty'));
-    expect(
-      (screen.getByRole('button', { name: /export json/i }) as HTMLButtonElement).disabled
-    ).toBe(true);
+    expect(moreItem('Export JSON').disabled).toBe(true);
     // Selecting one course underneath resolves an export target again.
     fireEvent.click(screen.getByLabelText('Deselect the whole Science faculty'));
     fireEvent.click(screen.getByLabelText('Select HSC Biology'));
-    expect(
-      (screen.getByRole('button', { name: /export json/i }) as HTMLButtonElement).disabled
-    ).toBe(false);
+    expect(moreItem('Export JSON').disabled).toBe(false);
   });
 });
 

@@ -13858,7 +13858,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ent-11-12-cp-dsc-ppd-stg12-01-n0",
-                    "question": "Using cells B2 to B8, CALCULATE the total, mean and median of the seven daily sales values, and write the formula to enter in cell B10 to find the mean.",
+                    "question": "Using cells B2 to B8, calculate the total, mean and median of the seven daily sales values, and write the formula to enter in cell B10 to find the mean.",
                     "verb": "CALCULATE",
                     "totalMarks": 4,
                     "scenario": "Hypothetical: A small bakery records its daily sales in a spreadsheet, with the date in column A and the sales in dollars in column B. Sales for the seven days in B2 to B8 are 412, 388, 455, 390, 510, 620 and 475.",

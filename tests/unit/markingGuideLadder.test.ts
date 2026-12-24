@@ -14,7 +14,7 @@ vi.mock('../../services/aiCore', async (importOriginal) => {
 });
 
 import { expectedGuideRows, guideLadderProblem, guideRows } from '../../utils/markingGuideLadder';
-import { generateRubricForPrompt, reviseRubricForPrompt } from '../../services/geminiService';
+import { generateRubricForPrompt } from '../../services/geminiService';
 import { generateContentWithRetry } from '../../services/aiCore';
 
 const reply = (text: string) => ({ text }) as Awaited<ReturnType<typeof generateContentWithRetry>>;
@@ -90,13 +90,6 @@ describe('generating a marking guide', () => {
     vi.mocked(generateContentWithRetry).mockResolvedValue(reply('2 marks: a\n1 mark: b'));
     await expect(generateRubricForPrompt(prompt(4), [])).rejects.toThrow(
       /did not follow the 4-mark ladder.*Nothing was saved/
-    );
-  });
-
-  it('holds a revised guide to the same ladder', async () => {
-    vi.mocked(generateContentWithRetry).mockResolvedValue(reply('4 marks: a\n1 mark: b'));
-    await expect(reviseRubricForPrompt(prompt(4), '1 mark: x\n4 marks: y')).rejects.toThrow(
-      /Nothing was saved/
     );
   });
 });
