@@ -8,6 +8,33 @@ import { expect, Locator, Page } from '@playwright/test';
  * subject of any one test, so they live here.
  */
 
+/** The one syllabus a test gets unless it asks for them all: a real shipped file, and a small one. */
+const TEST_COURSE_FILE = 'HSCEnterpriseComputing09122025.json';
+
+/**
+ * Offer the app one shipped syllabus instead of every one.
+ *
+ * The first-run picker downloads every file in the manifest, about 50 MB, and
+ * its "Add N syllabuses" button then saves 38 MB of it to IndexedDB twice over,
+ * once as a backup. Every test starts from an empty browser, so every test paid
+ * for that before it began, and again on each reload: opening a question took
+ * 14 seconds on Chromium against 8 with one course, and a reload 3.8 seconds
+ * against 0.7. Hardly any test is about how many courses there are.
+ *
+ * Only the manifest is cut. The course itself is the file that ships.
+ */
+const offerOneCourse = async (page: Page): Promise<void> => {
+  await page.route('**/courseData/manifest.json', async (route) => {
+    const response = await route.fetch();
+    const manifest = (await response.json()) as { entries: { file: string }[] };
+    const entries = manifest.entries.filter((entry) => entry.file === TEST_COURSE_FILE);
+    if (entries.length !== 1) {
+      throw new Error(`${TEST_COURSE_FILE} is not in the manifest, so name another course here`);
+    }
+    await route.fulfill({ response, json: { ...manifest, entries } });
+  });
+};
+
 /**
  * Sign in as one of the mock accounts. `user` is the free tier, which is what
  * most specs want; `admin` holds the most permissive plan, so it is the one to
@@ -16,11 +43,17 @@ import { expect, Locator, Page } from '@playwright/test';
  * staff perk, which makes it the account with NOTHING locked and no
  * subscription of its own — the case the paywall's routing has to answer
  * without ever showing it a lock.
+ *
+ * `courses: 'all'` offers every shipped syllabus, for a spec that needs a
+ * particular one or walks across several. It costs about six seconds a test on
+ * Chromium and more on WebKit, so ask for it only then.
  */
 export const signIn = async (
   page: Page,
-  account: 'user' | 'teacher' | 'admin' = 'user'
+  account: 'user' | 'teacher' | 'admin' = 'user',
+  { courses = 'one' }: { courses?: 'one' | 'all' } = {}
 ): Promise<void> => {
+  if (courses === 'one') await offerOneCourse(page);
   await page.goto('/');
   await page.fill('#username', account);
   await page.fill('#password', account);

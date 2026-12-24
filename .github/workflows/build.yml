@@ -380,16 +380,13 @@ jobs:
       # with its stub env, and so does the test site. PW_TARGET=build makes that
       # server a production build rather than the dev server (see
       # playwright.config.ts).
-      # The WebKit legs run one worker, not the default two: a starved worker
-      # fails as a timeout rather than as slowness. On the red run that settled
-      # it, the WebKit shard's unrelated flows took 30 to 100% longer than on the
-      # green run before it, and the slowest flows ran into their budgets.
+      # How many tests run at once is set per browser in scripts/e2eMatrix.mjs.
       - name: Run E2E tests
         run: npx playwright test --project="${{ matrix.project }}" --shard=${{ matrix.shard }}/${{ matrix.shards }}
         env:
           PW_SERVERS: ${{ matrix.servers }}
           PW_TARGET: build
-          PW_WORKERS: ${{ (contains(matrix.project, 'Safari') || matrix.project == 'webkit') && '1' || '2' }}
+          PW_WORKERS: ${{ matrix.workers }}
 
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4

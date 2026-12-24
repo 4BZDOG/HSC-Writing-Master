@@ -18,6 +18,7 @@ type Leg = {
   servers: string;
   shard: number;
   shards: number;
+  workers: number;
   name: string;
   slug: string;
 };
@@ -31,6 +32,20 @@ const workflow = readFileSync('.github/workflows/build.yml', 'utf8');
 
 /** The project names declared in `playwright.config.ts`. */
 const configProjects = [...config.matchAll(/^\s{8}name: '([^']+)',/gm)].map((m) => m[1]);
+
+const installDeps = readFileSync('.github/actions/install-deps/action.yml', 'utf8');
+
+describe('the shared install step', () => {
+  // `actions/cache` alone saves when the job ends: ten minutes later for a browser
+  // leg, never for a cancelled run, and with the test build inside node_modules.
+  it('saves node_modules straight after installing it', () => {
+    const steps = ['actions/cache/restore@', 'npm ci --legacy-peer-deps\n', 'actions/cache/save@'];
+    const at = steps.map((step) => installDeps.indexOf(step));
+    expect(at.every((position) => position >= 0)).toBe(true);
+    expect([...at].sort((a, b) => a - b)).toEqual(at);
+    expect(installDeps).not.toMatch(/actions\/cache@/);
+  });
+});
 
 describe('the E2E matrix', () => {
   it('names exactly the projects the Playwright config declares', () => {
@@ -73,6 +88,15 @@ describe('the E2E matrix', () => {
     expect(new Set(legs.map((leg) => leg.slug)).size).toBe(legs.length);
     // upload-artifact rejects a slash, and a space makes the name awkward to use.
     for (const leg of legs) expect(leg.slug).toMatch(/^[a-z0-9-]+$/);
+  });
+
+  it('tells every leg how many tests to run at once, and the workflow passes it on', () => {
+    for (const leg of matrixFor('push')) {
+      expect(leg.workers, leg.name).toBeGreaterThanOrEqual(1);
+      // The hosted runner has four vCPUs, and one of them serves the app.
+      expect(leg.workers, leg.name).toBeLessThanOrEqual(3);
+    }
+    expect(workflow).toContain('PW_WORKERS: ${{ matrix.workers }}');
   });
 
   it('points each special project at its own dev server and the rest at the default one', () => {

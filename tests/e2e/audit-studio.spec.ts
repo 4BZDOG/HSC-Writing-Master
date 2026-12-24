@@ -11,7 +11,9 @@ test('audit loading contains focus and the readouts stay under their headings', 
     'One desktop browser exercises all four widths.'
   );
   test.setTimeout(180_000);
-  await signIn(page, 'admin');
+  // Every course: the studio shows its loading dialog only while there is enough to
+  // audit, and with one course it opens before there is anything to press.
+  await signIn(page, 'admin', { courses: 'all' });
   await clearOnboarding(page);
   // The import toast has its own deliberate Tab stop above the modal.
   await expect(page.locator('[data-focus-trap-companion]')).toHaveCount(0, { timeout: 15000 });

@@ -397,7 +397,8 @@ test.describe('text over gradients, the surfaces that shipped unseen', () => {
     await page.setViewportSize(WIDE);
     // A teacher, because the free account cannot open a question above tier 3: the
     // workspace shows its locked notice in place of the card, so no header is drawn.
-    await signIn(page, 'teacher');
+    // Every course, because the six questions may each come from a different one.
+    await signIn(page, 'teacher', { courses: 'all' });
     await clearOnboarding(page);
 
     const paths = await questionPathPerTier(page);

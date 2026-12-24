@@ -105,6 +105,11 @@ Supabase-configured server for that reason.
 
 **E2E lessons**
 
+- `signIn` from `tests/e2e/support/workspace.ts` offers the app one shipped course, not all of them. Loading every
+  course cost each test about six seconds on Chromium and more on WebKit. A spec that needs a particular course, or
+  several, passes `{ courses: 'all' }`: `past-hsc-navigator`, `audit-studio` and the band headers in `light-theme` do.
+- A library of one course fits in localStorage, so the app's fallback takes it when IndexedDB refuses a write, and
+  "Saved" is then correct. A test of a refused save has to refuse both stores.
 - A scroll-driven animation (`animation-timeline: view()`) never finishes on its own, so `document.getAnimations()`
   always contains one. A helper that awaits every animation hangs on it. Filter to `DocumentTimeline` animations with
   a finite end time, as `settleTransitions` in `tests/e2e/workspace-chrome.spec.ts` does.

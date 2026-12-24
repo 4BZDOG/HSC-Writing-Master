@@ -13,12 +13,19 @@ description: >-
 # `npm ci` reinstalls exactly what the lockfile says. There is deliberately no
 # restore-keys fallback: `npm ci` deletes node_modules before it installs, so a
 # partial restore would save nothing and could hide a stale tree.
+#
+# Restoring and saving are separate steps so the save comes straight after the
+# install. `actions/cache` on its own saves when the job ends. For a browser leg
+# that is ten minutes later, which a cancelled run never reaches, and by then
+# node_modules also holds the test build. The browser legs run in a container
+# whose cache archive is kept apart from the other jobs' (no zstd there), so they
+# missed on every run until one of them got that far.
 runs:
   using: composite
   steps:
     - name: Restore node_modules
       id: deps-cache
-      uses: actions/cache@v4
+      uses: actions/cache/restore@v4
       with:
         path: node_modules
         key: node-modules-node20-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package.json', 'package-lock.json') }}
@@ -27,3 +34,12 @@ runs:
       if: steps.deps-cache.outputs.cache-hit != 'true'
       shell: bash
       run: npm ci --legacy-peer-deps
+
+    # Several jobs can miss at once. One of them saves and the rest are told the
+    # key is taken, which is a warning and not a failure.
+    - name: Save node_modules
+      if: steps.deps-cache.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v4
+      with:
+        path: node_modules
+        key: ${{ steps.deps-cache.outputs.cache-primary-key }}
