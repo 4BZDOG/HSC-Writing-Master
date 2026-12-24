@@ -10,7 +10,7 @@
 
 - **Cubic Mesh Textures**: Subtle SVG overlays used in headers and cards to provide tactile depth.
 - **Glassmorphism**: Heavy use of `backdrop-blur-3xl` and semi-transparent surfaces (`bg-surface/80`).
-- **Aurora Motion**: Deep-layer animated blobs in the background to prevent a static feel.
+- **Aurora Motion**: Deep-layer animated blobs in the background to prevent a static feel. They hold still while the student is writing (the response has focus), to spare the processor and battery, and drift on from where they were afterwards.
 
 ## 2. Colour System
 

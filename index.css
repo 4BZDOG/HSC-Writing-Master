@@ -331,6 +331,15 @@ body.ai-busy .aurora {
   opacity: 1;
   transform: scale(0.94);
 }
+/* While the student is writing, the drift holds where it is, and carries on from
+   there when they stop. Redrawing it is cheap on a graphics chip, but without one
+   it kept a processor core busy for as long as the page was open, and writing is
+   the longest part of a sitting. `body.is-writing` is set by utils/writingSignal.ts.
+   Not `body:has(textarea:focus)`, which says the same without a script: it had the
+   browser restyle the page on every letter, and typing cost three times as much. */
+body.is-writing .aurora * {
+  animation-play-state: paused !important;
+}
 
 /*
  * The AI wait glyphs (components/AiWaitGlyph). Each one's LAST frame is its

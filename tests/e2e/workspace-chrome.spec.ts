@@ -795,6 +795,49 @@ test.describe('workspace card chrome', () => {
   });
 
   /**
+   * The background drifts, but holds where it is while the response has focus, and carries on
+   * from there. It is drawn again for every frame, which without a graphics chip is a processor
+   * core for as long as it moves.
+   */
+  test('the drifting background holds still while the student writes', async ({ page }) => {
+    await openWorkspace(page);
+    // `signIn` holds the background still for every other spec. This one is about it.
+    await page.evaluate(() => {
+      for (const style of document.querySelectorAll('style'))
+        if (style.textContent?.startsWith('.aurora *')) style.remove();
+    });
+    const places = () =>
+      page.evaluate(() =>
+        document
+          .getAnimations()
+          .filter((a) => a instanceof CSSAnimation && a.animationName.startsWith('aurora-drift'))
+          .map((a) => Number(a.currentTime))
+      );
+    /** How far each orb's animation moves on over half a second, in ms. */
+    const drift = async () => {
+      const before = await places();
+      await page.waitForTimeout(500);
+      return (await places()).map((at, i) => at - before[i]);
+    };
+
+    expect((await places()).length).toBeGreaterThanOrEqual(4);
+    expect(Math.min(...(await drift()))).toBeGreaterThan(200);
+
+    const area = page.locator('textarea[data-writing-response]');
+    await area.focus();
+    await page.keyboard.type('Words');
+    const held = await places();
+    expect(Math.max(...(await drift()))).toBe(0);
+
+    await area.blur();
+    expect(Math.min(...(await drift()))).toBeGreaterThan(200);
+    // On from where it was held, not from where it would have been.
+    const moved = (await places()).map((at, i) => at - held[i]);
+    expect(Math.min(...moved)).toBeGreaterThan(0);
+    expect(Math.max(...moved)).toBeLessThan(5000);
+  });
+
+  /**
    * Moving the caret through a response longer than the card. The line is read from the layer
    * that sizes the writing area, so this pins the reading against where the letters really are,
    * at the start, on a wrapped line in the middle and at the end.
