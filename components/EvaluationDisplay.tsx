@@ -163,7 +163,7 @@ const EvaluationDisplay: React.FC<EvaluationDisplayProps> = ({
     ...(levels.next && (result.criteria ?? []).some((c) => c.mark < c.maxMark)
       ? [{ id: 'report-next-mark', label: 'Next mark' }]
       : []),
-    ...(revisedText || (!atCeiling && upgradesLocked)
+    ...(revisedText || !atCeiling
       ? [{ id: 'report-improved', label: atCeiling ? "Marker's version" : 'Improved response' }]
       : []),
     { id: 'report-commentary', label: 'Commentary' },

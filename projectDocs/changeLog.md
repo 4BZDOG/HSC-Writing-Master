@@ -1,5 +1,12 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-24 (Shorter AI waits, and real progress in them)
+
+- **Changed (marking).** The server passes on the marker's progress as it is written (`api/_lib/progressStream.ts`), so the mark, the band and the coach's tip show while the improved answer is still being written. The early marking goes through the same plan rules as the finished one.
+- **Fixed (marking).** A marking that needed more than 55 seconds was thrown away and started again. It now has 110 seconds, and one that has not begun to write after 70 moves to another model at once instead of trying the same one twice. When only the improved answer fails, the marking is kept, and the report offers "Write my improved answer".
+- **Changed (every AI task).** Each call says how long the model may think (`LIGHT_THINKING`, `WRITING_THINKING` in `services/geminiService.ts`). Fourteen of them had no limit, so the model took its longest. Marking keeps its 4,096 tokens, so marks are not affected.
+- **Changed (every AI wait).** The cards report what the call is doing and how many words it has written, where they used to step through invented stages on a timer. "Usually about" is now the middle of this device's own recent waits, and is left out until there are three. Small waits (syllabus terms, a drafted marking guide, an outcome briefing) say the same in one line (`components/AiWaitLine.tsx`).
+
 ## [Unreleased] - 2026-12-24 (Admin dashboards: a second pass with data)
 
 - **Fixed (AI usage).** Existing limits show as values in their boxes, not as grey placeholder text. A save or a refresh re-reads behind the page, so the scroll position, the focus and any unsaved edits stay. A failed read says so and offers "Try again", where some sections used to vanish. "canceled" reads "cancelled", and a renewal date in the past reads "was due".

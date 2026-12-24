@@ -63,7 +63,8 @@ upgrade (`improveAnswer`) sends a median 5,300 characters, about 1,400 tokens.
 
 **Assumed.** The output is estimated from the response schema: about 650 tokens of feedback, plus about 350 for the
 rewritten answer. Thinking is capped at 4,096 tokens by the marking request; the central case assumes 2,500 (range
-1,000 to 4,096). An upgrade is 400 tokens out plus about 1,500 of thinking (Gemini 3.1 Pro thinks by default). A
+1,000 to 4,096). An upgrade is 400 tokens out plus about 1,500 of thinking. (Since 24 December 2026 its
+thinking is capped at 1,024 tokens, so the figures below are now on the high side for it.) A
 light call on Flash is 1,500 in and 1,100 out. **The providers return exact token counts on every call, but the
 app does not store them** (`ai_model_usage` counts calls only), so the output side cannot yet be measured. Section 7
 says how to close that.
@@ -228,6 +229,9 @@ To finish the change:
 
 ## 7. Next steps that would sharpen this
 
+- **Read the function log first.** Since 24 December 2026 every AI call logs one line with its task, model, time taken,
+  and thinking and answer tokens (`logTiming` in `api/gemini.ts`). Vercel keeps those lines for an hour on the Hobby
+  plan, long enough to check a few markings by hand.
 - **Store token counts.**
   - **Why:** every provider response carries `usageMetadata`. Recording prompt, output and thinking tokens beside
     each call in `ai_model_usage` would replace the assumed output sizes above with measured ones.
@@ -240,7 +244,7 @@ To finish the change:
     differ noticeably.
 - **Consider a lower thinking budget for marking.** Thinking is over half the cost of a marking (2,500 of about
   3,500 output tokens). Halving the budget would cut a marking by about a third, but it is a marking-quality
-  decision, to test the same way.
+  decision, to test the same way. It is also the largest part of what is left of a student's wait.
 - **Watch the January 2027 change.** Gemini 3.8 Flash doubles in price on 1 January 2027. It is only the overload
   fallback here, so the effect is small. Re-check Gemini 3.1 Pro and 3 Flash at the same time.
 

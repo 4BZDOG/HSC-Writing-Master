@@ -4,6 +4,7 @@ import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useBackdropDismiss } from '../hooks/useBackdropDismiss';
 import { CourseOutcome } from '../types';
 import { explainOutcomeInContext } from '../services/geminiService';
+import AiWaitLine from './AiWaitLine';
 import { AICache } from '../services/aiCache';
 import { renderBriefingText, getBandConfig } from '../utils/renderUtils';
 import { AlertCircle, PenLine, Target, X, ChevronRight, RefreshCw } from 'lucide-react';
@@ -542,16 +543,11 @@ const OutcomeBrief: React.FC<OutcomeDetailModalProps> = ({
                   guidance above to plan your response.
                 </p>
               ) : state.status === 'loading' || state.status === 'idle' ? (
-                <div className="flex flex-col items-center justify-center h-24 gap-2.5">
-                  {/* A spinner is motion that shows work happening. The text
-                      beside it used to `animate-pulse`, which animates opacity
-                      on a reading — the fault DesignSpec §2 rule 3 exists to
-                      keep out. */}
-                  <BandSpinner size="sm" />
-                  <p className="t-label text-[rgb(var(--color-text-muted))]">
-                    Reading this outcome against your question
-                  </p>
-                </div>
+                <AiWaitLine
+                  wait="briefing"
+                  steps={['Reading this outcome against your question', 'Writing your briefing']}
+                  className="h-24 justify-center"
+                />
               ) : state.status === 'error' ? (
                 <div
                   role="alert"

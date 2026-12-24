@@ -653,6 +653,7 @@ const TopicSyllabusImportModal: React.FC<TopicSyllabusImportModalProps> = ({
         <AiBusyOverlay show={isBusy}>
           <LoadingIndicator
             task="enrichment"
+            wait={isFetchingUrl ? undefined : 'syllabus'}
             message={isFetchingUrl ? 'Reading the syllabus page' : 'Analysing the syllabus'}
             messages={
               isFetchingUrl

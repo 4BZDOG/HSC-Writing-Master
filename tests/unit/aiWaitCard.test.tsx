@@ -1,4 +1,4 @@
-import { describe, it, expect, afterEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import React from 'react';
 import { render, screen, cleanup, act, fireEvent } from '@testing-library/react';
 import LoadingIndicator from '../../components/LoadingIndicator';
@@ -21,6 +21,9 @@ import { getBandHex } from '../../utils/renderUtils';
  * a drawing per task, a note worth reading, and a clock that only states an
  * expected time when someone actually gave one.
  */
+
+// Each card is of a marking that has just begun.
+beforeEach(() => emitEvalProgress({ phase: 'started', message: '' }));
 
 afterEach(() => {
   cleanup();

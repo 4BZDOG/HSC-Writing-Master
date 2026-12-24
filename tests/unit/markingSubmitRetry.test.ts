@@ -127,8 +127,8 @@ describe('marking submit ids on the client', () => {
 
     expect(error).toBeInstanceOf(Error);
     expect((error as Error).message).toMatch(/still being marked/i);
-    // The first request, then 30 waits: the wait is bounded, and the charge is not repeated.
-    expect(fetchMock).toHaveBeenCalledTimes(31);
+    // The first request, then 50 waits: the wait is bounded, and the charge is not repeated.
+    expect(fetchMock).toHaveBeenCalledTimes(51);
   });
 
   it('does not retry, reroute or count a fault when the daily allowance cannot be read', async () => {

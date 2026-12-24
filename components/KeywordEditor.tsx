@@ -34,6 +34,7 @@ import {
   TERM_PILL_SUPPORT_OPEN,
   TERM_PILL_SUPPORT_USED,
 } from '../utils/termChrome';
+import AiWaitLine from './AiWaitLine';
 import BandSpinner from './BandSpinner';
 
 interface KeywordEditorProps {
@@ -312,6 +313,13 @@ const KeywordEditor: React.FC<KeywordEditorProps> = ({
             </div>
           )}
         </div>
+      )}
+
+      {(isSuggesting || isRegenerating) && (
+        <AiWaitLine
+          wait="keywords"
+          steps={['Choosing terms from the syllabus', 'Listing the terms']}
+        />
       )}
 
       {total > 0 && <p className="t-label text-slate-600 dark:text-slate-400">{caption}</p>}

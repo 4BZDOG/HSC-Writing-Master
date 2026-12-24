@@ -14,10 +14,10 @@ import { getSupabaseAdmin } from './supabaseAdmin.js';
 
 /**
  * How long a claim stays live without an answer. It must outlast the longest the
- * marking function can run (vercel.json maxDuration is 60s), so a claim still held
+ * marking function can run (vercel.json maxDuration is 120s), so a claim still held
  * by a live request is never taken over.
  */
-export const CLAIM_LEASE_SECONDS = 90;
+export const CLAIM_LEASE_SECONDS = 150;
 
 /** Upper bound on one claim RPC, as quota.ts does for its own calls. */
 const CLAIM_TIMEOUT_MS = 5000;

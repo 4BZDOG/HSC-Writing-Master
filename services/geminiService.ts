@@ -98,6 +98,18 @@ import { WITHHELD_FEEDBACK } from '../utils/withheldFeedback';
 const aiTarget = (role: 'basic' | 'reasoning') => resolveTarget(role);
 
 /**
+ * How long the model may think before it writes, in tokens. Asked for nothing, Gemini thinks for
+ * as long as it likes, and on a short task that was most of the wait. So every call says.
+ *
+ * LIGHT is for a task whose answer is already in front of the model: picking terms or outcomes,
+ * tidying pasted text, a few sentences. WRITING is for content that has to land on a mark and
+ * is kept. The judgements that decide marks, and the two that plan a whole question, set their
+ * own 4,096.
+ */
+const LIGHT_THINKING = { thinkingBudget: 1024 };
+const WRITING_THINKING = { thinkingBudget: 2048 };
+
+/**
  * Closes every rubric instruction. Together with the example rows in
  * {@link buildMarkingCriteriaInstruction} — which are joined with REAL newlines
  * now, not an escaped `\n` — this is what decides whether a marking guide comes
@@ -241,14 +253,77 @@ export interface EvaluateOptions {
    * was before.
    */
   courseId?: string;
+  /** A student is watching this marking, so its card follows it. False for a batch. */
+  watched?: boolean;
 }
+
+/**
+ * Turns the marker's JSON into the marking the app shows and saves: structure checked, marks
+ * held to their bounds and the band worked out. Used for the finished answer and for the
+ * marking that arrives ahead of its improved answer, so the two can never show different marks.
+ */
+const finaliseEvaluation = (parsed: unknown, prompt: Prompt): EvaluationResult => {
+  // Validate structure before trusting it — throws a clear error if malformed.
+  const data = validateAiResponse(
+    EvaluationResponseSchema,
+    parsed,
+    'evaluation'
+  ) as EvaluationResult;
+
+  // Sanity checks - comprehensive bounds validation
+  data.overallMark = Math.max(0, Math.min(data.overallMark, prompt.totalMarks));
+
+  // Clamp criteria marks within their bounds (structure is schema-guaranteed).
+  for (const c of data.criteria) {
+    c.mark = Math.max(0, Math.min(c.mark, c.maxMark));
+  }
+
+  // Reconcile the overall mark with additive criteria. When the criteria
+  // partition the paper (their maxMarks sum to totalMarks), the sum of the
+  // awarded criterion marks *is* the overall mark — so make the score placard
+  // agree with the breakdown instead of letting the model's holistic number
+  // contradict the per-criterion marks shown directly beneath it. When the
+  // criteria don't partition the total (e.g. a single illustrative row), the
+  // model's overall mark is left untouched.
+  if (data.criteria.length > 0) {
+    const maxSum = data.criteria.reduce((sum, c) => sum + c.maxMark, 0);
+    if (maxSum === prompt.totalMarks) {
+      const markSum = data.criteria.reduce((sum, c) => sum + c.mark, 0);
+      data.overallMark = Math.max(0, Math.min(markSum, prompt.totalMarks));
+    }
+  }
+
+  // The rewrite is free prose inside a JSON field, so it arrives with the same
+  // announcements and fences the standalone upgrade does — and here they would
+  // be saved into the question's library as an exemplar. Normalised through the
+  // same cleaner so both paths produce the same kind of text. A redacted
+  // (free-tier) rewrite is empty and passes through untouched.
+  if (typeof data.revisedAnswer === 'string') {
+    data.revisedAnswer = cleanFreeTextAnswer(data.revisedAnswer);
+  } else if (data.revisedAnswer) {
+    data.revisedAnswer.text = cleanFreeTextAnswer(data.revisedAnswer.text);
+    // A rewrite with no text has nothing its "what changed" lines could describe.
+    data.revisedAnswer.keyChanges = data.revisedAnswer.text
+      ? cleanKeyChanges(data.revisedAnswer.keyChanges)
+      : [];
+  }
+
+  // Single source of truth for the band: derive it deterministically from the
+  // (reconciled) mark and the question's cognitive tier rather than trusting the
+  // model's free choice. This guarantees the band can never exceed the tier
+  // ceiling and stays consistent with promptBandForMark everywhere else in the app
+  // (sample answers, the marking-criteria panel, recalibration).
+  data.overallBand = promptBandForMark(prompt, data.overallMark);
+
+  return data;
+};
 
 export const evaluateAnswer = async (
   answer: string,
   prompt: Prompt,
   tierInfo?: CommandTermInfo,
   syllabus?: SyllabusKeywordContext,
-  { withRewrite = true, courseId }: EvaluateOptions = {}
+  { withRewrite = true, courseId, watched = false }: EvaluateOptions = {}
 ): Promise<EvaluationResult> => {
   const termInfo = tierInfo || getPromptTermInfo(prompt);
   // Each call is one deliberate submit. The retries aiCore makes reuse this id.
@@ -501,7 +576,10 @@ ${rewriteStep}
   };
 
   const evalStart = Date.now();
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, {
+    ...(watched ? { wait: 'marking' as const, withRewrite } : {}),
+    readMarking: (text) => finaliseEvaluation(safeJsonParse<unknown>(text), prompt),
+  });
   const aiMs = Date.now() - evalStart;
   console.log(
     `[Evaluation] AI response received in ${aiMs}ms. Tokens: ${response.usageMetadata?.totalTokenCount ?? '?'}`
@@ -516,59 +594,7 @@ ${rewriteStep}
     );
   }
 
-  // Validate structure before trusting it — throws a clear error if malformed.
-  const data = validateAiResponse(
-    EvaluationResponseSchema,
-    parsed,
-    'evaluation'
-  ) as EvaluationResult;
-
-  // Sanity checks - comprehensive bounds validation
-  data.overallMark = Math.max(0, Math.min(data.overallMark, prompt.totalMarks));
-
-  // Clamp criteria marks within their bounds (structure is schema-guaranteed).
-  for (const c of data.criteria) {
-    c.mark = Math.max(0, Math.min(c.mark, c.maxMark));
-  }
-
-  // Reconcile the overall mark with additive criteria. When the criteria
-  // partition the paper (their maxMarks sum to totalMarks), the sum of the
-  // awarded criterion marks *is* the overall mark — so make the score placard
-  // agree with the breakdown instead of letting the model's holistic number
-  // contradict the per-criterion marks shown directly beneath it. When the
-  // criteria don't partition the total (e.g. a single illustrative row), the
-  // model's overall mark is left untouched.
-  if (data.criteria.length > 0) {
-    const maxSum = data.criteria.reduce((sum, c) => sum + c.maxMark, 0);
-    if (maxSum === prompt.totalMarks) {
-      const markSum = data.criteria.reduce((sum, c) => sum + c.mark, 0);
-      data.overallMark = Math.max(0, Math.min(markSum, prompt.totalMarks));
-    }
-  }
-
-  // The rewrite is free prose inside a JSON field, so it arrives with the same
-  // announcements and fences the standalone upgrade does — and here they would
-  // be saved into the question's library as an exemplar. Normalised through the
-  // same cleaner so both paths produce the same kind of text. A redacted
-  // (free-tier) rewrite is empty and passes through untouched.
-  if (typeof data.revisedAnswer === 'string') {
-    data.revisedAnswer = cleanFreeTextAnswer(data.revisedAnswer);
-  } else if (data.revisedAnswer) {
-    data.revisedAnswer.text = cleanFreeTextAnswer(data.revisedAnswer.text);
-    // A rewrite with no text has nothing its "what changed" lines could describe.
-    data.revisedAnswer.keyChanges = data.revisedAnswer.text
-      ? cleanKeyChanges(data.revisedAnswer.keyChanges)
-      : [];
-  }
-
-  // Single source of truth for the band: derive it deterministically from the
-  // (reconciled) mark and the question's cognitive tier rather than trusting the
-  // model's free choice. This guarantees the band can never exceed the tier
-  // ceiling and stays consistent with promptBandForMark everywhere else in the app
-  // (sample answers, the marking-criteria panel, recalibration).
-  data.overallBand = promptBandForMark(prompt, data.overallMark);
-
-  return data;
+  return finaliseEvaluation(parsed, prompt);
 };
 
 // ... (keep remaining functions like improveAnswer, enrichPromptDetails, etc.) ...
@@ -664,6 +690,9 @@ export const improveAnswer = async (
     },
     config: {
       responseMimeType: 'application/json',
+      // Marking has already worked out what is missing, and the brief above lists it, so this
+      // is an edit, not a judgement.
+      thinkingConfig: LIGHT_THINKING,
       responseSchema: {
         type: Type.OBJECT,
         properties: {
@@ -674,7 +703,7 @@ export const improveAnswer = async (
       },
     },
   };
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'improve' });
   const raw = response.text || '';
   const parsed = ImprovedAnswerResponseSchema.safeParse(safeJsonParse<unknown>(raw));
 
@@ -803,6 +832,7 @@ Return JSON: { "scenario": string, "keywords": string[], "linkedOutcomes": strin
       ],
     },
     config: {
+      thinkingConfig: LIGHT_THINKING,
       responseMimeType: 'application/json',
     },
   };
@@ -843,8 +873,9 @@ export const generateScenarioForPrompt = async (prompt: Prompt): Promise<string>
         },
       ],
     },
+    config: { thinkingConfig: LIGHT_THINKING },
   };
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'scenario' });
   return response.text || '';
 };
 
@@ -874,10 +905,11 @@ Return a JSON array of strings only.`,
       ],
     },
     config: {
+      thinkingConfig: LIGHT_THINKING,
       responseMimeType: 'application/json',
     },
   };
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'keywords' });
   const raw = safeJsonParse<string[]>(response.text || '') || [];
   return groundKeywords(raw, syllabus, termInfo.term);
 };
@@ -1103,6 +1135,7 @@ export const suggestOutcomesForPrompt = async (
       ],
     },
     config: {
+      thinkingConfig: LIGHT_THINKING,
       responseMimeType: 'application/json',
     },
   };
@@ -1405,11 +1438,12 @@ export const reviseSampleAnswer = async (
       ],
     },
     config: {
+      thinkingConfig: WRITING_THINKING,
       responseMimeType: 'application/json',
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'sampleRevision' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!parsed) throw new Error('Revision failed: no parseable response from the AI.');
 
@@ -1460,11 +1494,12 @@ export const performQualityCheck = async (
       ],
     },
     config: {
+      thinkingConfig: WRITING_THINKING,
       responseMimeType: 'application/json',
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'quality' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!parsed) throw new Error('Quality check failed: no parseable response from the AI.');
   return validateAiResponse(
@@ -1628,7 +1663,7 @@ export const refineManualPrompt = async (
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'refine' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!parsed) throw new Error('Failed to refine prompt: no parseable response from the AI.');
 
@@ -1817,7 +1852,7 @@ export const generateNewPrompt = async (
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'question' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!parsed) throw new Error('Failed to generate prompt: no parseable response from the AI.');
 
@@ -1970,6 +2005,7 @@ export const generateSampleAnswer = async (
       ],
     },
     config: {
+      thinkingConfig: WRITING_THINKING,
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.OBJECT,
@@ -1982,7 +2018,7 @@ export const generateSampleAnswer = async (
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'sampleAnswer' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!parsed)
     throw new Error('Failed to generate sample answer: no parseable response from the AI.');
@@ -2032,6 +2068,7 @@ export const parseOutcomesFromText = async (text: string): Promise<CourseOutcome
       ],
     },
     config: {
+      thinkingConfig: LIGHT_THINKING,
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.ARRAY,
@@ -2048,7 +2085,7 @@ export const parseOutcomesFromText = async (text: string): Promise<CourseOutcome
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'outcomes' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!Array.isArray(parsed)) return [];
   // Element-level guard: responseSchema is only enforced server-side by some
@@ -2140,7 +2177,7 @@ export const parseSyllabusStructure = async (content: string): Promise<SyllabusP
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'syllabus' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   // Defensively normalise: the model can drift from the schema (wrapping the
   // array, renaming fields, topic-level dot points). This guarantees the import
@@ -2390,6 +2427,7 @@ export const splitSyllabusIntoTopics = async (
       ],
     },
     config: {
+      thinkingConfig: LIGHT_THINKING,
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.ARRAY,
@@ -2405,7 +2443,7 @@ export const splitSyllabusIntoTopics = async (
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'topics' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!Array.isArray(parsed)) return [];
 
@@ -2446,6 +2484,7 @@ export const generateDotPointsForSubTopic = async (
       ],
     },
     config: {
+      thinkingConfig: LIGHT_THINKING,
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.ARRAY,
@@ -2453,7 +2492,7 @@ export const generateDotPointsForSubTopic = async (
       },
     },
   };
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'dotPoints' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (!Array.isArray(parsed)) return [];
   return parsed
@@ -2506,8 +2545,9 @@ export const generateRubricForPrompt = async (
         },
       ],
     },
+    config: { thinkingConfig: WRITING_THINKING },
   };
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'rubric' });
   // Free-text response (no JSON schema to lean on), so the ladder has to be
   // repaired here or the teacher gets one undifferentiated block in the editor.
   return enforceGuideLadder(
@@ -2594,6 +2634,7 @@ VERB: ${prompt.verb} (Cognitive Tier: ${termInfo.tier})
         },
       ],
     },
+    config: { thinkingConfig: WRITING_THINKING },
   };
   const response = await generateContentWithRetry(request);
   return enforceGuideLadder(
@@ -2645,8 +2686,9 @@ Rules:
         },
       ],
     },
+    config: { thinkingConfig: LIGHT_THINKING },
   };
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'briefing' });
   return response.text || '';
 };
 
@@ -2724,7 +2766,7 @@ Return JSON: { "text": string, "illegibleCount": number, "notes": string[] }.`;
     },
   };
 
-  const response = await generateContentWithRetry(request);
+  const response = await generateContentWithRetry(request, { wait: 'handwriting' });
   const parsed = safeJsonParse<unknown>(response.text || '');
   if (parsed === null) {
     throw new Error('The pages could not be read. Please try again.');

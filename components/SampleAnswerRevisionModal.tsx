@@ -347,12 +347,8 @@ const SampleAnswerRevisionModal: React.FC<SampleAnswerRevisionModalProps> = ({
           <LoadingIndicator
             task="generation"
             message={`Recalibrating to Band ${targetBand}`}
-            messages={[
-              'Analysing original response…',
-              'Adjusting quality and depth…',
-              'Aligning to new mark criteria…',
-            ]}
-            duration={10}
+            wait="sampleRevision"
+            messages={['Reading the original answer', 'Rewriting it for the new mark']}
             band={targetBand}
           />
         </AiBusyOverlay>

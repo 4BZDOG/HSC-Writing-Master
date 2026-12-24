@@ -1587,12 +1587,11 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
                           <LoadingIndicator
                             task="generation"
                             message="Writing a scenario"
+                            wait="scenario"
                             messages={[
-                              'Reading the question',
-                              'Choosing a setting for it',
+                              'Choosing a setting for the question',
                               'Writing the scenario',
                             ]}
-                            duration={8}
                           />
                         </AiBusyOverlay>
                       </div>

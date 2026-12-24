@@ -6,6 +6,9 @@ import { getRuntimeKeyOverride } from './runtimeKeys';
 import { observeQuota, notifyAiNotice } from './quotaNotifier';
 import { markModelQuotaDead, getGeminiFreeTierFallback, getOverloadFallback } from './aiConfig';
 import { getModelByProviderModel } from './aiModels';
+import { recordWait } from '../utils/aiTimings';
+import { isProgressStream, PROGRESS_STREAM_TYPE, readProgressStream } from './aiStream';
+import type { EvaluationResult } from '../types';
 
 // All Gemini calls go through a server-side proxy so the API key never
 // reaches the browser bundle. See api/gemini.ts and api/_lib/generate.ts.
@@ -45,16 +48,18 @@ export const isProxyConfigured = (): boolean => !IS_STATIC_HOSTING;
 export const ERROR_THRESHOLD = 15;
 const TIME_WINDOW_MS = 60 * 1000;
 const COOLDOWN_MS = 2 * 60 * 1000;
-const API_TIMEOUT = 90000;
+// Longer than the server's own limit (110 seconds for the AI, 120 in all), so the server's
+// answer is the one that arrives, even when that answer is that the AI took too long.
+const API_TIMEOUT = 125000;
 const MAX_RETRIES = 3;
 const MAX_TIMEOUT_RETRIES = 1;
 const BASE_DELAY = 1000;
 // The same marking submit, retried while its first request is still running on the
 // server, is answered 409 `marking_in_progress` (api/gemini.ts, schema §36). Waiting
 // costs nothing; a new request would be charged again, so keep asking the same way.
-// 90s of polling outlasts the server's own limit (60s), so the outcome is always seen.
+// 150s of polling outlasts the server's own limit (120s), so the outcome is always seen.
 const MARKING_IN_PROGRESS_POLL_MS = 3000;
-const MARKING_IN_PROGRESS_MAX_POLLS = 30;
+const MARKING_IN_PROGRESS_MAX_POLLS = 50;
 
 // --- Evaluation progress events ---
 // Lightweight pub/sub so the progress bar can show what's actually happening
@@ -63,6 +68,10 @@ export type EvalProgressPhase =
   | 'started'
   | 'sending'
   | 'waiting'
+  /** The server has it and the model is thinking. The rest of the streamed stages follow. */
+  | 'thinking'
+  | 'writing'
+  | 'rewriting'
   | 'retrying'
   | 'fallback'
   | 'parsing'
@@ -75,27 +84,110 @@ export interface EvalProgressEvent {
   attempt?: number;
   maxAttempts?: number;
   elapsedMs?: number;
+  /** With `writing`: the criteria marked so far. */
+  criteria?: number;
+  /** With `rewriting`: the words written so far of the improved answer. */
+  words?: number;
+  /** With `started`: this marking will also write an improved answer. */
+  withRewrite?: boolean;
+  /** The finished marking, while its improved answer is still being written. */
+  marking?: EvaluationResult;
 }
 
 type EvalProgressListener = (event: EvalProgressEvent) => void;
-const evalProgressListeners = new Set<EvalProgressListener>();
 
-export const subscribeEvalProgress = (listener: EvalProgressListener): (() => void) => {
-  evalProgressListeners.add(listener);
-  return () => {
-    evalProgressListeners.delete(listener);
+/** One wait so far: its last event, with what earlier events of the same wait said. */
+export interface AiProgress extends EvalProgressEvent {
+  startedAt?: number;
+}
+
+export interface ProgressChannel {
+  emit: (event: EvalProgressEvent) => void;
+  /**
+   * Begins a wait and returns what reports on it. Once a later wait of the same kind begins,
+   * the earlier one goes quiet, so two calls never take turns on one card.
+   */
+  begin: (event?: Pick<EvalProgressEvent, 'withRewrite'>) => (event: EvalProgressEvent) => void;
+  subscribe: (listener: EvalProgressListener) => () => void;
+  /**
+   * Where the wait is now. A card is drawn after the wait has begun, and drawn again when a
+   * student comes back to the question, so it reads this rather than wait for the next event.
+   */
+  latest: () => AiProgress;
+}
+
+const createProgressChannel = (): ProgressChannel => {
+  const listeners = new Set<EvalProgressListener>();
+  let latest: AiProgress = { phase: 'started', message: '' };
+  let waits = 0;
+  const emit = (event: EvalProgressEvent): void => {
+    if (event.phase === 'started') latest = { ...event, startedAt: Date.now() };
+    else {
+      const { startedAt, withRewrite, marking } = latest;
+      latest = { startedAt, withRewrite, marking, ...event };
+    }
+    for (const listener of listeners) {
+      try {
+        listener(event);
+      } catch {
+        /* listener errors must not break the call */
+      }
+    }
+  };
+  return {
+    emit,
+    begin: (event) => {
+      const wait = ++waits;
+      emit({ phase: 'started', message: '', ...event });
+      return (next) => {
+        if (wait === waits) emit(next);
+      };
+    },
+    subscribe: (listener) => {
+      listeners.add(listener);
+      return () => {
+        listeners.delete(listener);
+      };
+    },
+    latest: () => latest,
   };
 };
 
-export const emitEvalProgress = (event: EvalProgressEvent): void => {
-  for (const listener of evalProgressListeners) {
-    try {
-      listener(event);
-    } catch {
-      /* listener errors must not break the call */
-    }
-  }
+/**
+ * The AI work someone waits for on screen, by name. A call made with one of these names has its
+ * progress followed (`progressOf`) and its time remembered (utils/aiTimings.ts), so the card
+ * for that wait can say what is happening. A call with no name is silent: background work must
+ * never move the card of something a student is watching.
+ */
+export type AiWait =
+  | 'marking'
+  | 'improve'
+  | 'question'
+  | 'refine'
+  | 'sampleAnswer'
+  | 'sampleRevision'
+  | 'quality'
+  | 'scenario'
+  | 'keywords'
+  | 'rubric'
+  | 'dotPoints'
+  | 'syllabus'
+  | 'topics'
+  | 'outcomes'
+  | 'briefing'
+  | 'handwriting';
+
+const channels = new Map<AiWait, ProgressChannel>();
+
+/** The progress of one kind of wait. */
+export const progressOf = (wait: AiWait): ProgressChannel => {
+  let channel = channels.get(wait);
+  if (!channel) channels.set(wait, (channel = createProgressChannel()));
+  return channel;
 };
+
+export const subscribeEvalProgress = progressOf('marking').subscribe;
+export const emitEvalProgress = progressOf('marking').emit;
 
 // --- Custom Errors ---
 export class ApiKeyError extends Error {
@@ -564,9 +656,39 @@ const isModelOverloadError = (error: any): boolean => {
   return status === 503 || /unavailable|overloaded|high demand/.test(msg);
 };
 
+/** What `generateContentWithRetry` can be asked for beyond the answer. */
+export interface AiRequestOptions {
+  /** The wait this call is, when someone is watching it. */
+  wait?: AiWait;
+  /** With `wait: 'marking'`: this marking will also write an improved answer. */
+  withRewrite?: boolean;
+  /** With `wait: 'marking'`: reads the marking that arrives ahead of its improved answer. */
+  readMarking?: (text: string) => EvaluationResult;
+}
+
+/** What one call to one model reports. */
+interface AiCallOptions {
+  /**
+   * Told how the call is going: sent, thinking, writing, retrying. Asking for this is also
+   * what makes the server stream its progress. Without it a call is silent, so background
+   * work can never move the bar on a marking the student is watching.
+   */
+  onProgress?: (event: EvalProgressEvent) => void;
+  /** The marking as JSON text, once written, ahead of its improved answer. */
+  onMarking?: (text: string) => void;
+}
+
 const callGeminiWithRetry = async <T>(
   apiCall: () => Promise<T>,
-  maxRetries: number = MAX_RETRIES
+  {
+    maxRetries = MAX_RETRIES,
+    maxTimeoutRetries = MAX_TIMEOUT_RETRIES,
+    onProgress = () => {},
+  }: {
+    maxRetries?: number;
+    maxTimeoutRetries?: number;
+    onProgress?: (event: EvalProgressEvent) => void;
+  } = {}
 ): Promise<T> => {
   if (apiGuard.isBlocked()) {
     throw new ApiKeyError(
@@ -581,7 +703,7 @@ const callGeminiWithRetry = async <T>(
   const callStart = Date.now();
   while (true) {
     try {
-      emitEvalProgress({
+      onProgress({
         phase: attempt === 0 ? 'sending' : 'retrying',
         message: attempt === 0 ? 'Sending to AI...' : `Retrying (attempt ${attempt + 1})...`,
         attempt: attempt + 1,
@@ -590,7 +712,7 @@ const callGeminiWithRetry = async <T>(
       });
 
       // The timer is cleared once the race settles — otherwise every call
-      // leaves a 90s timer pending, which keeps test runners (and Node) awake
+      // leaves a timer pending, which keeps test runners (and Node) awake
       // long after the response has been handled.
       let timeoutId: ReturnType<typeof setTimeout> | undefined;
       const result = await Promise.race([
@@ -612,7 +734,7 @@ const callGeminiWithRetry = async <T>(
       ]).finally(() => clearTimeout(timeoutId));
 
       apiGuard.reset();
-      emitEvalProgress({
+      onProgress({
         phase: 'parsing',
         message: 'Processing response...',
         elapsedMs: Date.now() - callStart,
@@ -645,7 +767,7 @@ const callGeminiWithRetry = async <T>(
             'Your answer is still being marked on the server. Wait a moment and check your feedback before you submit it again.'
           );
         }
-        emitEvalProgress({
+        onProgress({
           phase: 'waiting',
           message: 'Still marking your answer from the first attempt…',
           elapsedMs: Date.now() - callStart,
@@ -715,7 +837,7 @@ const callGeminiWithRetry = async <T>(
       }
 
       const isTimeout = isTimeoutError(error);
-      const effectiveMaxRetries = isTimeout ? MAX_TIMEOUT_RETRIES : maxRetries;
+      const effectiveMaxRetries = isTimeout ? maxTimeoutRetries : maxRetries;
 
       const isQuotaError =
         status === 429 ||
@@ -724,7 +846,7 @@ const callGeminiWithRetry = async <T>(
 
       if (isTimeout) {
         timeoutRetries++;
-        if (timeoutRetries > MAX_TIMEOUT_RETRIES) {
+        if (timeoutRetries > maxTimeoutRetries) {
           const elapsed = Math.round((Date.now() - callStart) / 1000);
           console.error(
             `[API Fail] Timed out after ${elapsed}s total (${timeoutRetries} timeout retries).`
@@ -753,7 +875,7 @@ const callGeminiWithRetry = async <T>(
           : isQuotaError
             ? 'The marker is busy.'
             : 'The marker hit a problem.';
-        emitEvalProgress({
+        onProgress({
           phase: 'retrying',
           message: `${plainReason} Trying again (${attempt} of ${effectiveMaxRetries}).`,
           attempt: attempt + 1,
@@ -803,7 +925,10 @@ const hashRequest = (request: any): string => {
   return h.toString(36);
 };
 
-const dedupedExecute = async (request: any): Promise<GenerateContentResponse> => {
+const dedupedExecute = async (
+  request: any,
+  call: AiCallOptions & { maxTimeoutRetries?: number } = {}
+): Promise<GenerateContentResponse> => {
   const key = hashRequest(request);
 
   const existing = inFlightRequests.get(key);
@@ -812,13 +937,45 @@ const dedupedExecute = async (request: any): Promise<GenerateContentResponse> =>
     return existing;
   }
 
-  const promise = executeGenerateContent(request);
+  const promise = executeGenerateContent(request, call);
   inFlightRequests.set(key, promise);
 
   try {
     return await promise;
   } finally {
     inFlightRequests.delete(key);
+  }
+};
+
+/**
+ * Makes one AI call: retries it, moves it to another model when its own cannot answer and,
+ * when it is a wait someone is watching, reports how it is going and remembers how long it took.
+ */
+export const generateContentWithRetry = async (
+  request: any,
+  { wait, withRewrite, readMarking }: AiRequestOptions = {}
+): Promise<GenerateContentResponse> => {
+  if (!wait) return generateWithFallback(request);
+  const start = Date.now();
+  const report = progressOf(wait).begin({ withRewrite });
+  try {
+    const response = await generateWithFallback(request, {
+      onProgress: report,
+      onMarking: (text) => {
+        try {
+          const marking = readMarking?.(text);
+          if (marking) report({ phase: 'rewriting', message: '', marking });
+        } catch {
+          /* the finished answer follows, and says what is wrong if anything is */
+        }
+      },
+    });
+    recordWait(wait, Date.now() - start);
+    report({ phase: 'done', message: '' });
+    return response;
+  } catch (error) {
+    report({ phase: 'error', message: '' });
+    throw error;
   }
 };
 
@@ -833,15 +990,28 @@ export const _resetOverloadNotices = (): void => {
   overloadNoticeShown.clear();
 };
 
-export const generateContentWithRetry = async (
+const generateWithFallback = async (
   request: any,
-  // Internal: set when this call is itself an overload reroute, so a second
+  // `rerouted` is set when this call is itself an overload reroute, so a second
   // overload cannot ping-pong back to the original model (A→B→A). Kept in a
   // param rather than on `request` so it never leaks into the proxy body.
-  opts: { rerouted?: boolean } = {}
+  opts: AiCallOptions & { rerouted?: boolean } = {}
 ): Promise<GenerateContentResponse> => {
+  const { onProgress, onMarking } = opts;
+  // A model that ran out of time once is likely to again, and the student has already waited
+  // for it. So where another model can take over, it does at once; only a call with nowhere
+  // to go tries the same model a second time.
+  const canReroute =
+    !opts.rerouted &&
+    request?.provider === 'gemini' &&
+    typeof request?.model === 'string' &&
+    getOverloadFallback(request.model) !== null;
   try {
-    return await dedupedExecute(request);
+    return await dedupedExecute(request, {
+      onProgress,
+      onMarking,
+      maxTimeoutRetries: canReroute ? 0 : MAX_TIMEOUT_RETRIES,
+    });
   } catch (error) {
     // Free-tier zero-quota fallback: the selected Gemini model can NEVER
     // succeed on this key (limit: 0), so rerun this request on the free-tier
@@ -866,11 +1036,14 @@ export const generateContentWithRetry = async (
       console.warn(
         `[AI Fallback] ${request.model} has zero free-tier quota; retrying on ${fallback.model}.`
       );
-      emitEvalProgress({
+      onProgress?.({
         phase: 'fallback',
-        message: `Switching to ${getModelByProviderModel(fallback.model)?.label ?? 'Flash'} (free-tier fallback)...`,
+        message: `Switching to ${getModelByProviderModel(fallback.model)?.label ?? 'Flash'} (free-tier fallback)`,
       });
-      return dedupedExecute({ ...request, provider: fallback.provider, model: fallback.model });
+      return dedupedExecute(
+        { ...request, provider: fallback.provider, model: fallback.model },
+        { onProgress, onMarking }
+      );
     }
 
     // Overload fallback: the model exhausted its retries because the
@@ -900,7 +1073,7 @@ export const generateContentWithRetry = async (
         console.warn(
           `[AI Fallback] ${request.model} is overloaded/unavailable; retrying on ${overloadFallback.model}.`
         );
-        emitEvalProgress({
+        onProgress?.({
           phase: 'fallback',
           message: `Switching to ${getModelByProviderModel(overloadFallback.model)?.label ?? overloadFallback.model} (high demand)...`,
         });
@@ -909,9 +1082,9 @@ export const generateContentWithRetry = async (
         // if this key cannot serve it either — otherwise a hard QuotaExceededError
         // escapes when a free-tier-safe model was one hop away. `rerouted` stops a
         // second overload from ping-ponging back to the original model.
-        return generateContentWithRetry(
+        return generateWithFallback(
           { ...request, provider: overloadFallback.provider, model: overloadFallback.model },
-          { rerouted: true }
+          { onProgress, onMarking, rerouted: true }
         );
       }
     }
@@ -943,10 +1116,30 @@ const buildProxyHeaders = async (): Promise<Record<string, string>> => {
   return headers;
 };
 
+/**
+ * The reason in a proxy error body. Provider errors passed through the proxy nest the text
+ * one level down ({ error: { message } }), so it is unwrapped, not stringified.
+ */
+const errorDetail = (body: unknown): string => {
+  const { error, message } = (body ?? {}) as { error?: unknown; message?: unknown };
+  const raw = error || message || '';
+  if (typeof raw === 'string') return raw;
+  const nested = (raw as { message?: unknown }).message;
+  return typeof nested === 'string' ? nested : '';
+};
+
+const countsOf = ({ criteria, words }: { criteria?: number; words?: number }) => ({
+  ...(criteria ? { criteria } : {}),
+  ...(words ? { words } : {}),
+});
+
 // Posts a single request to the server-side proxy. Errors are shaped with a
 // `.status` field so the existing ApiGuard / retry logic can classify them
 // exactly as it did when the SDK threw status-bearing errors directly.
-const callProxy = async (request: any): Promise<GenerateContentResponse> => {
+const callProxy = async (
+  request: any,
+  { onProgress, onMarking }: AiCallOptions = {}
+): Promise<GenerateContentResponse> => {
   // Attach an admin-supplied runtime key (local-testing affordance) as a
   // per-request override. Omitted entirely in the common case so normal
   // traffic is unchanged and the server env key is used. See services/runtimeKeys.ts.
@@ -969,7 +1162,10 @@ const callProxy = async (request: any): Promise<GenerateContentResponse> => {
   try {
     res = await fetch(GEMINI_PROXY_ENDPOINT, {
       method: 'POST',
-      headers: await buildProxyHeaders(),
+      headers: {
+        ...(await buildProxyHeaders()),
+        ...(onProgress ? { Accept: `${PROGRESS_STREAM_TYPE}, application/json` } : {}),
+      },
       body: JSON.stringify(payload),
     });
   } catch {
@@ -1032,15 +1228,7 @@ const callProxy = async (request: any): Promise<GenerateContentResponse> => {
           limit: spent?.limit ?? 0,
         };
       }
-      const raw = errBody?.error || errBody?.message || '';
-      // Provider errors passed through the proxy nest the text one level down
-      // ({ error: { message } }) — unwrap rather than stringifying the object.
-      detail =
-        typeof raw === 'string'
-          ? raw
-          : typeof (raw as { message?: unknown })?.message === 'string'
-            ? (raw as { message: string }).message
-            : '';
+      detail = errorDetail(errBody);
       // A 429 carries the caller's spent budget — surface it as the "limit
       // reached" notification instead of just a raw error string.
       if (res.status === 429) observeQuota(errBody?.quota);
@@ -1084,7 +1272,24 @@ const callProxy = async (request: any): Promise<GenerateContentResponse> => {
     throw error;
   }
 
-  const json = (await res.json()) as GenerateContentResponse & { __quota?: unknown };
+  let json: GenerateContentResponse & { __quota?: unknown };
+  if (isProgressStream(res)) {
+    const result = await readProgressStream(res, (event) => {
+      if (event.type === 'marking') onMarking?.(event.text);
+      else onProgress?.({ phase: event.stage, message: '', ...countsOf(event) });
+    });
+    if (result.status !== 200) {
+      // The provider failed after the stream had opened. Shaped as it is above.
+      const error: any = new Error(
+        errorDetail(result.body) || `AI service error (${result.status}).`
+      );
+      error.status = result.status;
+      throw error;
+    }
+    json = result.body as typeof json;
+  } else {
+    json = await res.json();
+  }
   // The proxy stamps the caller's post-call usage onto every authenticated
   // response so the client can warn as the budget runs low (80% / 100%)
   // without a separate round trip. Ignored downstream; consumers read the
@@ -1095,8 +1300,14 @@ const callProxy = async (request: any): Promise<GenerateContentResponse> => {
   return json as GenerateContentResponse;
 };
 
-const executeGenerateContent = async (request: any): Promise<GenerateContentResponse> => {
-  const response = await callGeminiWithRetry<GenerateContentResponse>(() => callProxy(request));
+const executeGenerateContent = async (
+  request: any,
+  { maxTimeoutRetries, ...call }: AiCallOptions & { maxTimeoutRetries?: number }
+): Promise<GenerateContentResponse> => {
+  const response = await callGeminiWithRetry<GenerateContentResponse>(
+    () => callProxy(request, call),
+    { maxTimeoutRetries, onProgress: call.onProgress }
+  );
 
   if (response?.usageMetadata) {
     apiMonitor.recordCall(response.usageMetadata);

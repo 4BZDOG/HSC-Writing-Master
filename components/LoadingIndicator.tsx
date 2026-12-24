@@ -5,6 +5,9 @@ import { getSelectionSnapshot } from '../services/aiConfig';
 import { getModelById } from '../services/aiModels';
 import { waitNotes } from '../utils/waitTips';
 import { acquireAiBusy } from '../utils/aiBusySignal';
+import { usualWait } from '../utils/aiTimings';
+import { describeProgress, useAiProgress } from '../hooks/useAiProgress';
+import type { AiWait } from '../services/aiCore';
 import AiWaitGlyph, { WAIT_INK } from './AiWaitGlyph';
 import HscResultsCard from './HscResultsCard';
 import WaitNoteFigure from './WaitNoteFigure';
@@ -17,8 +20,8 @@ import WaitQuiz from './WaitQuiz';
  *    band ladder being weighed for marking, handwriting for generation, a
  *    highlighter for reading — set full-bleed on the inset surface, in place of
  *    the three spinning rings every task used to share;
- *  - the current step in plain words under the title, a segmented track with one
- *    segment per step, and an honest clock: how long it has been, how long it
+ *  - the current step in plain words under the title (reported by the call itself where
+ *    the card is given its `wait`), a segmented track with one segment per step, and an honest clock: how long it has been, how long it
  *    usually takes, and a plain statement when it is running long, instead of a
  *    bar that crept to 98% and sat there;
  *  - on marking, a quick check (WaitQuiz) the reader answers while the marker
@@ -43,7 +46,7 @@ import WaitQuiz from './WaitQuiz';
  * phone gets the full card when it has the height for it. Each part that can go
  * carries an `ai-wait-*` class for that.
  *
- * The pieces are exported (WaitCard, WaitStage, WaitTrack, WaitClock) so that
+ * The pieces are exported (WaitCard, WaitStage, WaitTrack, WaitClock, WaitDetail) so that
  * EvaluationProgressBar draws the same card with its own wording.
  */
 
@@ -53,13 +56,22 @@ interface LoadingIndicatorProps {
   message?: string | null;
   error?: string | null;
   isError?: boolean;
-  /** Estimated duration in seconds. Paces the steps; when given, the card also
-   *  shows it as "usually about …" and says when a wait has run past it. */
+  /** Estimated duration in seconds, for a wait that is not reported. Paces the steps; when
+   *  given, the card also shows it as "usually about …" and says when it has run past it. */
   duration?: number;
   /** Target band accent (e.g. exemplar regeneration). Uses BAND_HEX. */
   band?: number;
   /** Custom step lines; overrides the task-derived defaults. */
   messages?: string[];
+  /**
+   * The AI call this card is for. Given, the card reports it instead of pacing invented steps:
+   * `messages` is then the line for while the model thinks and the line for while it writes,
+   * the clock counts from when the call began, and the usual time is what this device's own
+   * recent calls took.
+   */
+  wait?: AiWait;
+  /** How far the step has got ("2 of 5 topics done"). Shown, but not read out as it changes. */
+  detail?: string;
   /** Explicit task type. Falls back to sniffing the message when omitted. */
   task?: AiTaskType;
   /**
@@ -129,6 +141,9 @@ const TASK_TITLE: Record<AiTaskType, string> = {
   default: 'Working on it',
 };
 
+/** Before this device has a usual time for a wait, one this long is worth a word. */
+export const LONG_SECONDS = 60;
+
 /** Seconds between notes. Long enough to read one twice. */
 const TIP_SECONDS = 9;
 
@@ -158,7 +173,7 @@ const sniffTask = (message?: string | null): AiTaskType => {
   return 'default';
 };
 
-const formatSeconds = (sec: number): string =>
+export const formatSeconds = (sec: number): string =>
   sec < 60 ? `${sec}s` : `${Math.floor(sec / 60)}m ${String(sec % 60).padStart(2, '0')}s`;
 
 /** The clock's face: `0:07`, `1:02`. */
@@ -232,6 +247,19 @@ export const WaitStage: React.FC<{ task: AiTaskType; accent: string }> = ({ task
       <AiWaitGlyph task={task} accent={accent} />
     </div>
   </div>
+);
+
+/**
+ * How far the step in progress has got, in the marker's own counts. Outside the live region
+ * and hidden from a screen reader, which would otherwise read out every change of the count.
+ */
+export const WaitDetail: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <p
+    aria-hidden="true"
+    className="ai-wait-detail -mt-2 text-xs tabular-nums text-slate-600 dark:text-slate-400"
+  >
+    {children}
+  </p>
 );
 
 interface WaitTrackProps {
@@ -354,9 +382,11 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
   message,
   error,
   isError = false,
-  duration: estimate,
+  duration: givenEstimate,
   band,
   messages,
+  wait,
+  detail: givenDetail,
   task,
   noAi = false,
   quiz,
@@ -367,6 +397,11 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
   // Without an estimate the steps are paced as a five-second job, but the card
   // does not SAY five seconds: several call sites leave it out, and "usually
   // about 5s" on a fifteen-second request would be a claim nobody made.
+  const progress = useAiProgress(wait);
+  const { writing, detail: written, trouble } = describeProgress(progress);
+  const [usual] = useState(() => (wait ? usualWait(wait) : null));
+  const estimate = wait ? (usual ?? undefined) : givenEstimate;
+  const detail = givenDetail ?? written;
   const duration = estimate ?? 5;
   const hasEstimate = estimate !== undefined;
   const [stepIndex, setStepIndex] = useState(0);
@@ -374,6 +409,7 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
 
   const taskType: AiTaskType = task ?? sniffTask(message);
   const steps = messages && messages.length > 0 ? messages : TASK_STEPS[taskType];
+  const reported = wait ? (writing ? 1 : 0) : undefined;
   // Content key, NOT array identity: callers pass inline `messages` arrays, so
   // keying the effects on the array itself restarts the timer every parent
   // re-render — fast-re-rendering parents would freeze the steps on the first.
@@ -414,7 +450,7 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stepsKey]);
   useEffect(() => {
-    if (isError || steps.length <= 1) return;
+    if (isError || steps.length <= 1 || reported !== undefined) return;
     const interval = setInterval(
       () => {
         setStepIndex((prev) => Math.min(prev + 1, steps.length - 1));
@@ -423,16 +459,18 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
     );
     return () => clearInterval(interval);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [stepsKey, duration, isError]);
+  }, [stepsKey, duration, isError, reported === undefined]);
 
   // The clock, in whole seconds — the only thing it drives is text and the track
   // that fills between steps anyway, so ten renders a second bought nothing.
   useEffect(() => {
     if (isError) return;
-    const start = Date.now();
-    const interval = setInterval(() => setElapsed(Math.floor((Date.now() - start) / 1000)), 1000);
+    const start = progress.startedAt ?? Date.now();
+    const tick = () => setElapsed(Math.floor((Date.now() - start) / 1000));
+    tick();
+    const interval = setInterval(tick, 1000);
     return () => clearInterval(interval);
-  }, [isError]);
+  }, [isError, progress.startedAt]);
 
   // The background leans in for as long as a real AI wait is on screen.
   useEffect(() => {
@@ -442,13 +480,19 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
 
   // With no band in play the ink is the app's accent: a theme token, read at render.
   const accent = !isError && band ? getBandHex(band) : WAIT_INK;
-  const overdue = hasEstimate && elapsed > Math.max(duration * 1.25, duration + 4);
+  const overdue = hasEstimate
+    ? elapsed > Math.max(duration * 1.25, duration + 4)
+    : !!wait && elapsed > LONG_SECONDS;
   const visibleSteps = steps.slice(0, 5);
   // The timer can run one step past a short list only if the list was longer than
   // the five shown, so the display clamps to the last step it has.
-  const current = Math.min(stepIndex, visibleSteps.length - 1);
+  const current = Math.min(reported ?? stepIndex, visibleSteps.length - 1);
   // An indeterminate segment when there is no usual time, or the wait has run past it.
-  const trackStepMs = overdue || !hasEstimate ? undefined : stepDuration(duration, steps.length);
+  // A reported step has no usual time of its own, so it is not drawn as filling.
+  const trackStepMs =
+    overdue || !hasEstimate || reported !== undefined
+      ? undefined
+      : stepDuration(duration, steps.length);
 
   // The margin note, the results chart and the engine line. A quiz wait keeps them
   // in the aside under the quick check; any other wait keeps them under its steps.
@@ -526,7 +570,7 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
                   <span className="sr-only">
                     Step {current + 1} of {visibleSteps.length}:{' '}
                   </span>
-                  <span className="ai-wait-step-text">{visibleSteps[current]}</span>
+                  <span className="ai-wait-step-text">{trouble ?? visibleSteps[current]}</span>
                 </p>
               )}
             </div>
@@ -540,10 +584,14 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
                     : undefined
                 }
                 overdue={overdue}
-                overdueText="Taking longer than usual. Still working."
+                overdueText={
+                  hasEstimate ? 'Taking longer than usual. Still working.' : 'Still working.'
+                }
               />
             )}
           </div>
+
+          {!isError && detail && <WaitDetail>{detail}</WaitDetail>}
 
           {!isError && (
             <WaitTrack
@@ -551,6 +599,7 @@ const LoadingIndicator: React.FC<LoadingIndicatorProps> = ({
               active={current}
               ink={accent}
               stepMs={trackStepMs}
+              amber={!!trouble}
             />
           )}
 

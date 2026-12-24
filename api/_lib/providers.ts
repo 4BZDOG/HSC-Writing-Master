@@ -14,6 +14,7 @@ import { runAnthropicProxy } from './anthropic.js';
 import { runOpenRouterProxy } from './openrouter.js';
 import { runGroqProxy } from './groq.js';
 import { runKimiProxy } from './kimi.js';
+import type { ProviderCallOptions } from './providerTimeout.js';
 
 export interface ProviderKeys {
   gemini?: string;
@@ -23,7 +24,11 @@ export interface ProviderKeys {
   kimi?: string;
 }
 
-export const runAiProxy = async (request: unknown, keys: ProviderKeys): Promise<ProxyResult> => {
+export const runAiProxy = async (
+  request: unknown,
+  keys: ProviderKeys,
+  options: ProviderCallOptions = {}
+): Promise<ProxyResult> => {
   if (!request || typeof request !== 'object') {
     return { status: 400, body: { error: 'Invalid request body.' } };
   }
@@ -66,5 +71,5 @@ export const runAiProxy = async (request: unknown, keys: ProviderKeys): Promise<
     return runKimiProxy(effective.kimi, rest);
   }
   // Default + explicit 'gemini'
-  return runGeminiProxy(effective.gemini, rest);
+  return runGeminiProxy(effective.gemini, rest, options);
 };

@@ -345,8 +345,8 @@ const DotPointGeneratorModal: React.FC<DotPointGeneratorModalProps> = ({
           <LoadingIndicator
             task="generation"
             message="Generating dot points"
+            wait="dotPoints"
             messages={['Reading the course and topic', 'Drafting 3 to 5 syllabus dot points']}
-            duration={8}
             band={3}
           />
         </AiBusyOverlay>

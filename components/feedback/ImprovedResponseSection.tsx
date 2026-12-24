@@ -39,7 +39,8 @@ interface ImprovedResponseSectionProps {
 /**
  * The rewrite of the student's answer, one mark higher, as a card directly under
  * the next step. It is the text with its controls, the locked state a free plan
- * sees in its place, or — at full marks — the marker's version to compare against.
+ * sees in its place, an offer to write it when the marking came back without one,
+ * or — at full marks — the marker's version to compare against.
  *
  * The regeneration veil is laid INSIDE this card and nowhere else. Over the whole
  * report it sat about 780px above the viewport on a phone, so the student saw a
@@ -77,7 +78,7 @@ const ImprovedResponseSection: React.FC<ImprovedResponseSectionProps> = ({
     cardRef.current.scrollIntoView?.({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
   }, [isImproving]);
 
-  if (!revisedText && (atCeiling || !upgradesLocked)) return null;
+  if (!revisedText && atCeiling) return null;
 
   return (
     // The whole section is the improvement, so the band its light-theme card edges and
@@ -132,13 +133,9 @@ const ImprovedResponseSection: React.FC<ImprovedResponseSectionProps> = ({
         <AiBusyOverlay show={isImproving} rounded="rounded-none" maxWidth="max-w-3xl">
           <LoadingIndicator
             task="generation"
+            wait="improve"
             message={`Lifting your answer ${gapWords}`}
-            messages={[
-              'Keeping your wording and structure…',
-              'Adding what the marker asked for…',
-              'Sharpening the syllabus terminology…',
-            ]}
-            duration={12}
+            messages={['Working out the edits that earn it', 'Writing your improved answer']}
             band={exemplarBand}
             // A student's wait, like marking: the quick check gives them
             // something to answer while their answer is lifted.
@@ -224,6 +221,23 @@ const ImprovedResponseSection: React.FC<ImprovedResponseSectionProps> = ({
               </div>
             )}
           </>
+        ) : !upgradesLocked ? (
+          // The marking came back without it: the marker ran out of time on it, or left it out.
+          <div className="flex flex-col items-center text-center gap-3 px-6 py-10 no-print">
+            <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+              Your improved answer is not written yet
+            </p>
+            <p className="max-w-md text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+              Your marking is complete. The improved answer lifts your own words {gapWords}.
+            </p>
+            <button
+              onClick={onImproveAnswer}
+              disabled={isImproving}
+              className={`${PRIMARY_ACTION} ${NEXT_GROUND} mt-1`}
+            >
+              Write my improved answer
+            </button>
+          </div>
         ) : (
           <div className="flex flex-col items-center text-center gap-3 px-6 py-10 no-print">
             <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
