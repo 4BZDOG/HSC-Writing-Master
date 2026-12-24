@@ -1406,4 +1406,4 @@ const CommandVerbHierarchy: React.FC<CommandVerbHierarchyProps> = ({
   );
 };
 
-export default CommandVerbHierarchy;
+export default React.memo(CommandVerbHierarchy);
