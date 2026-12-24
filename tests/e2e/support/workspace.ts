@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { expect, Locator, Page } from '@playwright/test';
 
 /**
@@ -16,6 +17,11 @@ const TEST_COURSE_FILE = 'HSCEnterpriseComputing09122025.json';
  */
 const SECOND_COURSE_FILE = 'HSCSoftwareEngineering09122025.json';
 
+/** The course list that ships. The app is served this same file. */
+const MANIFEST = JSON.parse(
+  readFileSync(new URL('../../../public/courseData/manifest.json', import.meta.url), 'utf8')
+) as { entries: { file: string }[] };
+
 /**
  * Offer the app one or two shipped syllabuses instead of every one.
  *
@@ -27,19 +33,20 @@ const SECOND_COURSE_FILE = 'HSCSoftwareEngineering09122025.json';
  * against 0.7. Hardly any test is about how many courses there are.
  *
  * Only the manifest is cut. The courses themselves are the files that ship.
+ *
+ * It is read from disk, not with `route.fetch()`. A test can end while the app is still
+ * asking for it, and Playwright fails a test whose page closes in the middle of that fetch.
  */
 const offerOnly = async (page: Page, files: string[]): Promise<void> => {
-  await page.route('**/courseData/manifest.json', async (route) => {
-    const response = await route.fetch();
-    const manifest = (await response.json()) as { entries: { file: string }[] };
-    const entries = manifest.entries
-      .filter((entry) => files.includes(entry.file))
-      .map((entry) => ({ ...entry, selected: true }));
-    if (entries.length !== files.length) {
-      throw new Error(`${files.join(' or ')} is not in the manifest, so name another course here`);
-    }
-    await route.fulfill({ response, json: { ...manifest, entries } });
-  });
+  const entries = MANIFEST.entries
+    .filter((entry) => files.includes(entry.file))
+    .map((entry) => ({ ...entry, selected: true }));
+  if (entries.length !== files.length) {
+    throw new Error(`${files.join(' or ')} is not in the manifest, so name another course here`);
+  }
+  await page.route('**/courseData/manifest.json', (route) =>
+    route.fulfill({ json: { ...MANIFEST, entries } })
+  );
 };
 
 /**
