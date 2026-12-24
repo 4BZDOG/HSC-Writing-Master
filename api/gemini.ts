@@ -119,7 +119,7 @@ interface ResultPolicy {
  * pilot deployment (MONETISATION_ENABLED=false) or a deliberately generous
  * free tier (FREE_TIER_FULL_FEEDBACK=true) unlocks the feedback panel in the
  * client, and stripping the content anyway would leave a free user looking
- * at an unlocked panel full of "Upgrade to see this feedback."
+ * at an unlocked panel full of placeholders.
  * Two independent decisions, because they sell two different things:
  * the per-criterion detail and improvement path belong to the free tier's
  * summary trade-off, while the rewritten answer is the `answerUpgrades`
@@ -453,7 +453,10 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
         // The quota could not be read, and this caller is over the small allowance that
         // applies meanwhile (api/_lib/quota.ts). Not a daily limit, so not a 429: the
         // client may retry shortly, and nothing was spent.
+        // The claim is released too: a retry with the same id would otherwise be told for
+        // the length of the lease that this answer is still being marked, which it is not.
         await refundIfSpent();
+        await releaseClaimed();
         res.status(503).json({
           error: 'The AI service is busy right now. Try again in a minute or two.',
           code: 'quota_unavailable',

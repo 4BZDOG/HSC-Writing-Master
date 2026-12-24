@@ -67,6 +67,33 @@ const evaluationRequest = {
   __feature: 'evaluation',
 };
 
+const markingResult = {
+  overallMark: 7,
+  overallBand: 5,
+  overallFeedback: 'Sound response.',
+  quickTip: 'Name the term first.',
+  strengths: ['Clear thesis'],
+  improvements: ['Sustain the judgement'],
+  criteria: [{ criterion: 'Analysis', mark: 4, maxMark: 6, feedback: 'Secret paid detail.' }],
+  revisedAnswer: 'A band 6 rewrite…',
+};
+
+/** A provider's answer as every adapter sends it: in `candidates`, and again as `text`. */
+const providerBody = () => {
+  const text = JSON.stringify(markingResult);
+  return { candidates: [{ content: { parts: [{ text }] } }], text };
+};
+
+/** The marking the caller was sent. The app reads `text`, so both copies must agree. */
+const markingTextFrom = (body: unknown): string => {
+  const sent = body as {
+    text: string;
+    candidates: Array<{ content: { parts: Array<{ text: string }> } }>;
+  };
+  expect(sent.candidates[0].content.parts[0].text).toBe(sent.text);
+  return sent.text;
+};
+
 beforeEach(() => {
   consumeEvaluationMock.mockReset();
   consumeAiQuotaMock.mockReset();
@@ -202,26 +229,11 @@ describe('api/gemini free-tier evaluation gate', () => {
 });
 
 describe('api/gemini free-tier content redaction', () => {
-  const markingResult = {
-    overallMark: 7,
-    overallBand: 5,
-    overallFeedback: 'Sound response.',
-    quickTip: 'Name the term first.',
-    strengths: ['Clear thesis'],
-    improvements: ['Sustain the judgement'],
-    criteria: [{ criterion: 'Analysis', mark: 4, maxMark: 6, feedback: 'Secret paid detail.' }],
-    revisedAnswer: 'A band 6 rewrite…',
-  };
-
   const proxyReturnsMarking = () =>
     runAiProxyMock.mockResolvedValue({
       status: 200,
-      body: { candidates: [{ content: { parts: [{ text: JSON.stringify(markingResult) }] } }] },
+      body: providerBody(),
     });
-
-  const markingTextFrom = (body: unknown): string =>
-    (body as { candidates: Array<{ content: { parts: Array<{ text: string }> } }> }).candidates[0]
-      .content.parts[0].text;
 
   it('strips paid feedback from a free-tier result before it leaves the server', async () => {
     consumeEvaluationMock.mockResolvedValue({
@@ -301,21 +313,6 @@ describe('api/gemini free-tier content redaction', () => {
 });
 
 describe('api/gemini redaction honours the policy switches', () => {
-  const markingResult = {
-    overallMark: 7,
-    overallBand: 5,
-    overallFeedback: 'Sound response.',
-    quickTip: 'Name the term first.',
-    strengths: ['Clear thesis'],
-    improvements: ['Sustain the judgement'],
-    criteria: [{ criterion: 'Analysis', mark: 4, maxMark: 6, feedback: 'Secret paid detail.' }],
-    revisedAnswer: 'A band 6 rewrite…',
-  };
-
-  const markingTextFrom = (body: unknown): string =>
-    (body as { candidates: Array<{ content: { parts: Array<{ text: string }> } }> }).candidates[0]
-      .content.parts[0].text;
-
   beforeEach(() => {
     consumeEvaluationMock.mockResolvedValue({
       allowed: true,
@@ -325,7 +322,7 @@ describe('api/gemini redaction honours the policy switches', () => {
     });
     runAiProxyMock.mockResolvedValue({
       status: 200,
-      body: { candidates: [{ content: { parts: [{ text: JSON.stringify(markingResult) }] } }] },
+      body: providerBody(),
     });
   });
 
@@ -441,20 +438,6 @@ describe('the free-tier marking model (FREE_TIER_MARKING_MODEL)', () => {
 
 describe('api/gemini gives back a spent free evaluation', () => {
   const freeVerdict = { allowed: true, used: 1, limit: 5, unlimited: false };
-  const markingResult = {
-    overallMark: 7,
-    overallBand: 5,
-    overallFeedback: 'Sound response.',
-    quickTip: 'Name the term first.',
-    strengths: ['Clear thesis'],
-    improvements: ['Sustain the judgement'],
-    criteria: [{ criterion: 'Analysis', mark: 4, maxMark: 6, feedback: 'Secret paid detail.' }],
-    revisedAnswer: 'A band 6 rewrite…',
-  };
-  const markingTextFrom = (body: unknown): string =>
-    (body as { candidates: Array<{ content: { parts: Array<{ text: string }> } }> }).candidates[0]
-      .content.parts[0].text;
-
   beforeEach(() => {
     consumeEvaluationMock.mockResolvedValue(freeVerdict);
     consumeAiQuotaMock.mockResolvedValue({ allowed: true, used: 1, limit: 300 });
@@ -489,7 +472,7 @@ describe('api/gemini gives back a spent free evaluation', () => {
   it('does not refund a marking that came back with a 200', async () => {
     runAiProxyMock.mockResolvedValue({
       status: 200,
-      body: { candidates: [{ content: { parts: [{ text: JSON.stringify(markingResult) }] } }] },
+      body: providerBody(),
     });
     const res = makeRes();
     await handler(post(evaluationRequest), res);
@@ -548,7 +531,7 @@ describe('api/gemini gives back a spent free evaluation', () => {
     resolveCallerPlanMock.mockResolvedValue('free');
     runAiProxyMock.mockResolvedValue({
       status: 200,
-      body: { candidates: [{ content: { parts: [{ text: JSON.stringify(markingResult) }] } }] },
+      body: providerBody(),
     });
     const res = makeRes();
     await handler(post(evaluationRequest), res);

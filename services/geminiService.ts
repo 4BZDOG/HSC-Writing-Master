@@ -90,6 +90,7 @@ import { resolveTarget } from './aiConfig';
 import { courseUnlocksEnabled } from './courseAccess';
 import { getSupabase } from './supabaseClient';
 import { HANDWRITING_FEATURE, HANDWRITING_MODEL } from '../utils/handwritingLimits';
+import { WITHHELD_FEEDBACK } from '../utils/withheldFeedback';
 
 // Resolves a logical role to the active provider + model, spread onto each
 // request as `{ model, provider }`. The proxy routes by `provider`; defaults to
@@ -618,7 +619,8 @@ export const improveAnswer = async (
   // The marker's own list of what was missing is the brief for this edit —
   // sending only the overall summary left the model to guess at the gap and
   // invent a whole new answer around its guess.
-  const gaps = (evaluation.improvements || []).filter(Boolean);
+  // A marking made on the free tier carries a placeholder here, not advice.
+  const gaps = (evaluation.improvements || []).filter((gap) => gap && gap !== WITHHELD_FEEDBACK);
 
   const request = {
     ...aiTarget('reasoning'),

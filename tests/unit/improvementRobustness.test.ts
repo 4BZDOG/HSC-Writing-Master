@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { evaluateAnswer, improveAnswer } from '../../services/geminiService';
+import { WITHHELD_FEEDBACK } from '../../utils/withheldFeedback';
 import type { EvaluationResult, Prompt, PromptVerb } from '../../types';
 
 /**
@@ -56,6 +57,14 @@ describe('improveAnswer cleans what the model actually returns', () => {
     const result = await improveAnswer(ANSWER, prompt, evaluation);
 
     expect(result.text).toBe('Caching keeps data in memory.');
+  });
+
+  it('does not brief the model with the stand-in left on a free-tier marking', async () => {
+    fetchMock.mockResolvedValue(makeProxyResponse('Caching keeps data in memory.'));
+
+    await improveAnswer(ANSWER, prompt, { ...evaluation, improvements: [WITHHELD_FEEDBACK] });
+
+    expect(fetchMock.mock.calls[0][1].body).not.toContain(WITHHELD_FEEDBACK);
   });
 
   it('strips a leading announcement line', async () => {
@@ -127,7 +136,11 @@ describe('the marking rewrite is cleaned the same way', () => {
   it('strips a fence from the structured form', async () => {
     fetchMock.mockResolvedValue(
       makeProxyResponse(
-        evaluationReply({ text: '```\nCaching keeps data in memory.\n```', mark: 5, keyChanges: [] })
+        evaluationReply({
+          text: '```\nCaching keeps data in memory.\n```',
+          mark: 5,
+          keyChanges: [],
+        })
       )
     );
 

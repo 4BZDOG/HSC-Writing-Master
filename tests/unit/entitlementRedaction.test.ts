@@ -5,6 +5,10 @@ import {
   redactPaidFeedback,
   LOCKED_FEEDBACK_PLACEHOLDER,
 } from '../../api/_lib/entitlements';
+import { anthropicToClientResponse } from '../../api/_lib/anthropic';
+import { openRouterToClientResponse } from '../../api/_lib/openrouter';
+import { groqToClientResponse } from '../../api/_lib/groq';
+import { kimiToClientResponse } from '../../api/_lib/kimi';
 
 /**
  * The content paywall has to hold on the SERVER. The UI blurs locked feedback,
@@ -27,10 +31,25 @@ const evaluationPayload = () => ({
   revisedAnswer: 'A full band 6 rewrite of the student answer…',
 });
 
+/** As api/_lib/generate.ts sends it: the answer in `candidates`, and again as `text`. */
 const geminiResponse = (text: string) => ({
-  candidates: [{ content: { parts: [{ text }] } }],
+  candidates: [{ finishReason: 'STOP', content: { parts: [{ text }] } }],
   usageMetadata: { totalTokenCount: 1234 },
+  text,
 });
+
+/** Every phrase of the fixture that a free account has not paid for. */
+const PAID_PHRASES = [
+  'Thorough but uneven.',
+  'Describes where it should analyse.',
+  'Sustain the judgement through the final paragraph',
+  'A full band 6 rewrite',
+];
+
+const expectNothingPaidIn = (response: unknown) => {
+  const sent = JSON.stringify(response);
+  for (const phrase of PAID_PHRASES) expect(sent).not.toContain(phrase);
+};
 
 const evaluationSchema = {
   type: 'object',
@@ -162,19 +181,89 @@ describe('redactEvaluationResponse', () => {
       typeof geminiResponse
     >;
     const text = out.candidates[0].content.parts[0].text;
-    expect(text.startsWith('```json')).toBe(true);
+    expect(JSON.parse(text).overallMark).toBe(7);
     expect(text).toContain(LOCKED_FEEDBACK_PLACEHOLDER);
-    expect(text).not.toContain('Describes where it should analyse.');
+    expectNothingPaidIn(out);
   });
 
-  it('leaves non-evaluation responses untouched', () => {
-    const other = geminiResponse(JSON.stringify({ question: 'Analyse the causes.', marks: 8 }));
-    expect(redactEvaluationResponse(other)).toBe(other);
+  it('redacts the copy the app reads, whichever provider answered', () => {
+    // Every adapter carries the answer twice, and services/geminiService.ts reads the
+    // top-level `text`. Redacting `candidates` alone sent the full feedback to every
+    // free account while looking right in any test that only checked `candidates`.
+    const answer = JSON.stringify(evaluationPayload());
+    const responses: Record<string, unknown> = {
+      gemini: geminiResponse(answer),
+      anthropic: anthropicToClientResponse({ content: [{ type: 'text', text: answer }] }),
+      openrouter: openRouterToClientResponse({ choices: [{ message: { content: answer } }] }),
+      groq: groqToClientResponse({ choices: [{ message: { content: answer } }] }),
+      kimi: kimiToClientResponse({ choices: [{ message: { content: answer } }] }),
+    };
+    for (const [provider, response] of Object.entries(responses)) {
+      expect(JSON.stringify(response), provider).toContain('Thorough but uneven.');
+      const out = redactEvaluationResponse(response) as { text: string };
+      expect(JSON.parse(out.text).overallMark, provider).toBe(7);
+      expect(JSON.parse(out.text).criteria[0].feedback, provider).toBe(LOCKED_FEEDBACK_PLACEHOLDER);
+      expectNothingPaidIn(out);
+    }
   });
 
-  it('leaves prose responses untouched', () => {
-    const prose = geminiResponse('Here is some plain text with no JSON at all.');
-    expect(redactEvaluationResponse(prose)).toBe(prose);
+  it('keeps no copy in the thinking, in token logs, or in an answer split across parts', () => {
+    const answer = JSON.stringify(evaluationPayload());
+    const out = redactEvaluationResponse({
+      candidates: [
+        {
+          finishReason: 'STOP',
+          content: {
+            role: 'model',
+            parts: [
+              { text: 'Thorough but uneven. Describes where it should analyse.', thought: true },
+              { text: answer.slice(0, 200) },
+              { text: answer.slice(200) },
+            ],
+          },
+          logprobsResult: { chosenCandidates: [{ token: 'Thorough but uneven.' }] },
+        },
+      ],
+    }) as { candidates: { finishReason: string; content: { parts: { text: string }[] } }[] };
+
+    expectNothingPaidIn(out);
+    expect(out.candidates[0].finishReason).toBe('STOP');
+    expect(JSON.parse(out.candidates[0].content.parts[0].text).overallMark).toBe(7);
+  });
+
+  it('keeps no prose around the marking, and looks past an earlier brace', () => {
+    const answer = `A note {not json}.\n${JSON.stringify(evaluationPayload())}\nThorough but uneven.`;
+    const out = redactEvaluationResponse(geminiResponse(answer)) as { text: string };
+    expect(JSON.parse(out.text).overallMark).toBe(7);
+    expectNothingPaidIn(out);
+  });
+
+  it('drops a criteria list or an improvement path that arrives in another shape', () => {
+    const answer = JSON.stringify({
+      ...evaluationPayload(),
+      criteria: { Knowledge: 'Thorough but uneven.' },
+      improvements: 'Sustain the judgement through the final paragraph',
+    });
+    const mixed = JSON.stringify({ ...evaluationPayload(), criteria: ['Thorough but uneven.'] });
+    expectNothingPaidIn(redactEvaluationResponse(geminiResponse(answer)));
+    expectNothingPaidIn(redactEvaluationResponse(geminiResponse(mixed)));
+  });
+
+  it('withholds an answer with no readable marking in it', () => {
+    // Only a caller who has not paid for the whole marking gets here, and there is no
+    // way to trim what cannot be read. The app says "could not be read, try again" for
+    // an empty answer, as it already did for a garbled one.
+    for (const answer of [
+      'Here is some plain text with no JSON at all.',
+      JSON.stringify(evaluationPayload()).slice(0, -20),
+      JSON.stringify({ question: 'Analyse the causes.', marks: 8 }),
+    ]) {
+      const out = redactEvaluationResponse(geminiResponse(answer)) as ReturnType<
+        typeof geminiResponse
+      >;
+      expect(out.text).toBe('');
+      expect(out.candidates[0].content.parts[0].text).toBe('');
+    }
   });
 
   it('preserves everything outside the redacted part', () => {

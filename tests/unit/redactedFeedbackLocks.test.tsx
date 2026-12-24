@@ -16,7 +16,7 @@ import { planLabelForFeature } from '../../services/entitlements';
  *
  * That makes the pairing load-bearing. The Criteria Breakdown had the lock
  * treatment; "Areas for Growth" did not, so a free student read
- * "Upgrade to see this feedback." as the marker's actual advice, in a panel
+ * the placeholder as the marker's actual advice, in a panel
  * with no lock chip, no overlay and nothing to click. The placeholder is only
  * honest when something next to it says why it is there.
  */

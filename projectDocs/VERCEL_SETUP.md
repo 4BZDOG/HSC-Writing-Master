@@ -197,7 +197,7 @@ redeploy of these too:
 Each of these has a `VITE_` half read by the browser and an unprefixed half
 read by the API. **Set both to the same value.** Setting only the `VITE_` half
 unlocks the UI while the server keeps enforcing — a free user sees an unlocked
-feedback panel full of "Upgrade to see this feedback."
+feedback panel full of "This detail was not included when this answer was marked."
 
 | Variable                           | Value                    | Effect                                                                                                                          |
 | ---------------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
