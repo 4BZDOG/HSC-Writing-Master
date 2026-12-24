@@ -298,6 +298,11 @@ returns app_role language sql stable security definer set search_path = public a
   select role from public.profiles where id = auth.uid();
 $$;
 
+-- Both answer FALSE, never null, for a caller with no profile: someone who is not signed
+-- in, or whose account was deleted while their token was still valid. current_role() is
+-- null for them, and `null = 'admin'` is null. An RLS policy reads null as "no", but
+-- `if not public.is_admin() then raise` does not raise on it, so a null here would let
+-- that caller through every guard written that way.
 create or replace function public.is_admin()
 returns boolean language sql stable as $$
   select coalesce(public.current_role() = 'admin', false);
@@ -2080,7 +2085,7 @@ begin
     from public.profiles p
    where p.id = v_user;
 
-  if v_role not in ('admin', 'teacher') then
+  if v_role is null or v_role not in ('admin', 'teacher') then
     raise exception 'Only staff can see their school''s seat count';
   end if;
   if v_school is null then
@@ -6435,3 +6440,72 @@ $$;
 revoke all on function public.bump_curriculum_revision() from public, anon, authenticated;
 revoke all on function public.curriculum_revision() from public;
 grant execute on function public.curriculum_revision() to anon, authenticated;
+
+-- =============================================================================
+-- §39 · What a caller with no account may run
+--
+-- The anon key ships in the site's own code, and Supabase grants anon EXECUTE on
+-- every new function, so a function that is not revoked here or beside its
+-- definition can be called by anyone at all. Its own guard is then the only thing
+-- in the way. This section takes that grant back from every staff and admin
+-- function, and from the functions that act on the caller's own account, so a
+-- mistake in a guard is not enough on its own.
+--
+-- What anon keeps is what a row-level policy calls while a signed-out page reads
+-- the library, and what the library itself reads. supabase/tests/no_account_tests.sql
+-- holds the list, so a function added later has to be revoked or added there.
+-- =============================================================================
+do $$
+declare
+  f regprocedure;
+begin
+  foreach f in array array[
+    'public.set_user_role(uuid, public.app_role)',
+    'public.approve_prompt(uuid)',
+    'public.reject_prompt(uuid)',
+    'public.approve_sample_answer(uuid)',
+    'public.reject_sample_answer(uuid)',
+    'public.set_structure_status(text, uuid, public.content_status)',
+    'public.set_role_ai_quota(public.app_role, integer)',
+    'public.set_user_ai_quota(text, integer)',
+    'public.set_school_ai_quota(text, integer)',
+    'public.set_plan_setting(text, integer)',
+    'public.create_school(text, integer)',
+    'public.assign_user_school(text, text)',
+    'public.agreement_acceptance_report(text)',
+    'public.get_ai_usage_report(integer)',
+    'public.get_ai_model_usage_report(integer)',
+    'public.create_class(text, text, text, integer)',
+    'public.enrol_in_class(uuid, text, text)',
+    'public.remove_from_class(uuid, text)',
+    'public.list_my_classes()',
+    'public.list_class_members(uuid)',
+    'public.visible_student_ids(uuid)',
+    'public.get_class_analytics(integer, uuid)',
+    'public.get_class_cohort(integer, uuid)',
+    'public.get_response_students(integer, uuid)',
+    'public.get_student_progress(text, integer, uuid)',
+    'public.consume_ai_quota()',
+    'public.get_ai_quota_status()',
+    'public.record_ai_model_usage(text)',
+    'public.consume_evaluation()',
+    'public.get_evaluation_status()',
+    'public.delete_my_account()',
+    'public.save_marked_attempt(uuid, uuid, uuid, timestamptz, integer, text, integer, jsonb)'
+  ]::regprocedure[] loop
+    execute format('revoke all on function %s from public, anon', f);
+    execute format('grant execute on function %s to authenticated', f);
+  end loop;
+
+  -- These take any user's id and answer for that user, so no browser may call them.
+  -- The functions above that need them run as their owner, and the webhook uses the
+  -- service role.
+  foreach f in array array[
+    'public.resolve_ai_quota(uuid)',
+    'public.resolve_stripe_plan(uuid)',
+    'public.has_unlimited_evaluations(uuid)'
+  ]::regprocedure[] loop
+    execute format('revoke all on function %s from public, anon, authenticated', f);
+    execute format('grant execute on function %s to service_role', f);
+  end loop;
+end $$;
