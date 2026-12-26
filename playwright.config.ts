@@ -88,7 +88,14 @@ const appServer = (kind: string, port: number, env: Record<string, string> = {})
    resolves, and the specs intercept every request to it), and the course unlock
    test site (the Pages build's mode) with no Supabase. */
 const webServers: WebServer[] = [];
-if (wantsServer('default')) webServers.push(appServer('default', 3000));
+if (wantsServer('default'))
+  webServers.push(
+    appServer('default', 3000, {
+      VITE_STRIPE_PLUS_MONTHLY_PRICE_ID: 'price_sample_m',
+      VITE_STRIPE_PLUS_YEARLY_PRICE_ID: 'price_sample_y',
+      VITE_STRIPE_SCHOOL_PRICE_ID: 'price_sample_s',
+    })
+  );
 if (wantsServer('supabase')) {
   webServers.push(
     appServer('supabase', 3100, {
