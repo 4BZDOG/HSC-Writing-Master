@@ -31,7 +31,7 @@ const PastHscScenario: React.FC<{
    */
   extractFolded?: boolean;
 }> = ({ parts, image, keywords, verb, fontSize, extractFolded = false }) => {
-  const { url, loading } = useScenarioImage(image);
+  const { url, loading, onError } = useScenarioImage(image);
   const stimulusText = parts.stimulus ? (
     <blockquote
       className="font-serif leading-relaxed text-[rgb(var(--color-text-primary))] light:text-slate-800 border-l-2 border-white/20 light:border-slate-300 pl-4 break-words"
@@ -86,6 +86,7 @@ const PastHscScenario: React.FC<{
             <a href={url} target="_blank" rel="noopener noreferrer" title="Open full size">
               <img
                 src={url}
+                onError={onError}
                 alt={image.alt || 'Stimulus from the paper'}
                 className="max-w-full h-auto rounded-lg border border-white/10 light:border-slate-300 bg-white"
               />

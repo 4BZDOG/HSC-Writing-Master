@@ -9,6 +9,9 @@
     "api/gemini.ts": {
       "maxDuration": 120
     },
+    "api/past-figure.ts": {
+      "includeFiles": "public/courseData/images/**"
+    },
     "api/*.ts": {
       "maxDuration": 60
     }
