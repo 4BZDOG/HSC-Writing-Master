@@ -71,8 +71,8 @@ const ModerationPanel: React.FC<{
         <StatTile label="You raised" value={String(summary.raised)} />
       </div>
       <p className="text-sm text-secondary">
-        {describeGap(summary)} Your marks replace the AI’s in every class figure. Students see them
-        once the app’s online accounts are set up.
+        {describeGap(summary)} Your marks replace the AI’s in every class figure. Students do not
+        see them in the app.
       </p>
 
       <HubCard

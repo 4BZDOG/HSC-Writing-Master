@@ -102,7 +102,7 @@ describe('parseWorkPack', () => {
 
   it('says plainly why a file is not a pack', () => {
     expect(parseWorkPack('not json').error).toMatch(/could not be read/);
-    expect(parseWorkPack('{"kind":"other"}').error).toMatch(/not a Band 6 Writing work pack/);
+    expect(parseWorkPack('{"kind":"other"}').error).toMatch(/not a Band 6 work pack/);
     expect(parseWorkPack(JSON.stringify({ kind: WORK_PACK_KIND, version: 99 })).error).toMatch(
       /newer version/
     );

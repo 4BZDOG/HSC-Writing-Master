@@ -605,8 +605,8 @@ const TeacherHubModal: React.FC<TeacherHubModalProps> = ({
                       </li>
                     </ol>
                     <p className="text-xs leading-relaxed text-secondary">
-                      Your class records stay on this device. Once the app's online accounts are set
-                      up, students' work will reach you without the files.
+                      Your class records stay on this device. Students’ work reaches this hub only
+                      through the work packs they send you.
                     </p>
                     <button type="button" className={HUB_BUTTON} onClick={loadDemo} disabled={busy}>
                       <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />

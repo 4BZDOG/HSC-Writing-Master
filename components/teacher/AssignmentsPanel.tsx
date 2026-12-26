@@ -225,7 +225,7 @@ const AssignmentCard: React.FC<{
 
   const copyText = [
     `${assignment.title}${assignment.dueOn ? ` (${due.toLowerCase()})` : ''}`,
-    'Answer these in Band 6 Writing, then save a work pack from your profile’s Stats tab and send it to me:',
+    'Answer these in Band 6, then save a work pack from your profile’s Stats tab and send it to me:',
     ...assignment.promptIds.map((id, i) => `${i + 1}. ${questionOf(id)}`),
   ].join('\n');
 

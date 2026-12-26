@@ -153,7 +153,7 @@ export const parseWorkPack = (text: string): ParsedPack => {
     return { pack: null, error: 'This file is not a work pack (it could not be read as JSON).' };
   }
   if (!raw || typeof raw !== 'object' || (raw as { kind?: unknown }).kind !== WORK_PACK_KIND) {
-    return { pack: null, error: 'This file is not a Band 6 Writing work pack.' };
+    return { pack: null, error: 'This file is not a Band 6 work pack.' };
   }
   if (((raw as { version?: unknown }).version as number) > WORK_PACK_VERSION) {
     return {
