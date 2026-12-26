@@ -1,3 +1,4 @@
+import { readdirSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 const role = vi.hoisted(() => ({ value: 'admin' }));
@@ -15,7 +16,7 @@ vi.mock('../../api/_lib/supabaseAdmin.js', () => ({
   }),
 }));
 
-import handler from '../../api/past-figure';
+import handler from '../../api/fetch-url';
 
 const call = async (name: string, authorization?: string) => {
   let status = 0;
@@ -29,11 +30,11 @@ const call = async (name: string, authorization?: string) => {
       body = data as { dataUrl?: string };
     },
   };
-  await handler({ method: 'POST', body: { name }, headers: { authorization } }, res);
+  await handler({ method: 'POST', body: { figure: name }, headers: { authorization } }, res);
   return { status, body };
 };
 
-describe('POST /api/past-figure', () => {
+describe('POST /api/fetch-url { figure }', () => {
   afterEach(() => {
     role.value = 'admin';
   });
@@ -52,5 +53,12 @@ describe('POST /api/past-figure', () => {
 
   it('reads nothing outside the figures', async () => {
     expect((await call('../manifest.json', 'Bearer t')).status).toBe(400);
+  });
+});
+
+describe('api/', () => {
+  it('stays within the 12 functions a Vercel Hobby deployment allows', () => {
+    const routes = readdirSync('api').filter((f) => f.endsWith('.ts'));
+    expect(routes.length).toBeLessThanOrEqual(12);
   });
 });
