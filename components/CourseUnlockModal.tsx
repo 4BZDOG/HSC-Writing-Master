@@ -13,6 +13,7 @@ import {
   startCourseUnlockCheckout,
 } from '../services/courseAccess';
 import { gstNoteFor } from '../services/livePrices';
+import TestPaymentsNotice from './TestPaymentsNotice';
 import {
   courseUnlocksDemoMode,
   getDemoState,
@@ -247,6 +248,7 @@ const CourseUnlockModal: React.FC<CourseUnlockModalProps> = ({
               </>
             )}
 
+            {!demo && !isGuest && <TestPaymentsNotice className="mb-3" />}
             <div className="flex flex-col-reverse sm:flex-row gap-3 mt-6">
               <button
                 type="button"

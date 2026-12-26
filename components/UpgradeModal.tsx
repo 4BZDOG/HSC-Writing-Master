@@ -32,6 +32,7 @@ import { useLivePrices } from '../hooks/useLivePrices';
 import { useScrollLock } from '../hooks/useScrollLock';
 import SchoolLicencePanel from './SchoolLicencePanel';
 import ChampionKit from './ChampionKit';
+import TestPaymentsNotice from './TestPaymentsNotice';
 import { dailyResetPhrase } from '../utils/dailyReset';
 import { billingErrorMessage } from '../utils/billingMessages';
 import { guardianAvailable } from '../services/guardianService';
@@ -262,8 +263,7 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
       // here covers all of them, including any added later.
       if (!monetisationEnabled()) return;
       const detail = (e as CustomEvent).detail as
-        | { feature?: PremiumFeatureKey; reason?: UpgradeReason }
-        | undefined;
+        { feature?: PremiumFeatureKey; reason?: UpgradeReason } | undefined;
       const key = detail?.feature;
       if (key && key in PREMIUM_FEATURES) {
         // Nobody is sold what they already hold. A teacher who presses a Plus
@@ -598,6 +598,10 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
                 </span>
               </span>
             </div>
+          )}
+
+          {offersCheckout && !licenceHeld && !alreadySubscribed && (
+            <TestPaymentsNotice className="mb-3" />
           )}
 
           <div className="flex flex-col sm:flex-row gap-3">

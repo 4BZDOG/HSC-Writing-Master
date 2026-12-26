@@ -81,7 +81,7 @@ const ACCOUNT_TYPE_OPTIONS = [
     value: 'teacher',
     icon: GraduationCap,
     label: 'Teacher',
-    description: 'Share HSC questions in Coach or Exam mode and use sample answers in class.',
+    description: 'Set HSC questions, follow your classes and use sample answers in class.',
     action: 'Create teacher account',
   },
   {
@@ -613,7 +613,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                       className="text-lg font-bold text-white light:text-slate-900 outline-none"
                     >
                       {mode === 'signup'
-                        ? 'Create your HSC Writing Master account'
+                        ? 'Create your Band 6 account'
                         : mode === 'reset'
                           ? 'Reset your password'
                           : staffPath
@@ -648,7 +648,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
                     {mode === 'signup' && (
                       <fieldset className="space-y-2" disabled={authBusy}>
                         <legend className="t-label block text-slate-400 light:text-slate-600 ml-1 mb-2">
-                          How will you use HSC Writing Master?
+                          How will you use Band 6?
                         </legend>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           {ACCOUNT_TYPE_OPTIONS.map((option) => {
@@ -940,6 +940,9 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
               Terms &amp; Privacy
             </button>
             . <span className="font-mono">v{APP_VERSION}</span>
+          </p>
+          <p className="mt-1 text-center text-xs leading-relaxed text-slate-400 light:text-slate-600 px-4">
+            Independent of NESA. Marks are practice feedback, not official results.
           </p>
 
           <LegalDocumentModal isOpen={isLegalOpen} onClose={() => setIsLegalOpen(false)} />

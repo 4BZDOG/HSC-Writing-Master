@@ -173,6 +173,20 @@ describe('GET /api/prices: the happy path', () => {
   });
 });
 
+describe('GET /api/prices: test mode', () => {
+  it('says so while Stripe is using test prices', async () => {
+    PRICES.price_m = price({ id: 'price_m', livemode: false });
+
+    expect((await call()).body?.prices?.testMode).toBe(true);
+  });
+
+  it('says nothing once the prices are live', async () => {
+    PRICES.price_m = price({ id: 'price_m', livemode: true });
+
+    expect((await call()).body?.prices).not.toHaveProperty('testMode');
+  });
+});
+
 describe('AUD formatting', () => {
   it('prints whole dollars without cents and keeps the A$ prefix', () => {
     expect(formatAud(59)).toBe('A$59');
