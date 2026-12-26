@@ -22,7 +22,7 @@
  *
  * Format: `major.minor`.
  */
-export const AGREEMENT_VERSION = '1.0';
+export const AGREEMENT_VERSION = '1.1';
 
 /**
  * Bump when the quick-start guide changes enough that returning users should

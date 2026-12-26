@@ -55,6 +55,15 @@ export interface AgreementChange {
 /** Newest first. Shown in the "what changed" panel when re-accepting. */
 export const AGREEMENT_CHANGELOG: AgreementChange[] = [
   {
+    version: '1.1',
+    date: '2026-12-27',
+    summary: [
+      'Spells out how a teacher can see your work: through a class in the app, or a work pack you give them.',
+      'Adds what parent accounts, handwritten answers and payment testing involve.',
+      'Corrects who we share data with, and notes that AI processing may happen outside Australia.',
+    ],
+  },
+  {
     version: '1.0',
     date: '2026-07-26',
     summary: [
@@ -69,7 +78,7 @@ export const AGREEMENT_CHANGELOG: AgreementChange[] = [
 // ---------------------------------------------------------------------------
 
 export const LEGAL_CONFIG = {
-  entity: import.meta.env.VITE_LEGAL_ENTITY_NAME ?? 'the Band 6 HSC Writing Coach team',
+  entity: import.meta.env.VITE_LEGAL_ENTITY_NAME ?? 'the Band 6 team',
   contact: import.meta.env.VITE_LEGAL_CONTACT_EMAIL ?? '',
   jurisdiction: import.meta.env.VITE_LEGAL_JURISDICTION ?? 'New South Wales, Australia',
   productName: 'Band 6 — HSC Writing Coach',
@@ -168,8 +177,8 @@ const STUDENT_CHARTER: Charter = {
     },
     {
       icon: 'eye',
-      title: 'Your teacher can see how you are going',
-      body: 'If your teacher or school set you up here, they can see the questions you have attempted, your marks and band trends, and where the class as a whole is struggling. Write as though a teacher will read it, because one can.',
+      title: 'Your teacher can see your work',
+      body: 'If you are in a teacher’s class here, or you give your teacher a work pack, they can see the questions you attempted, your answers, marks and band trends. Write as though a teacher will read it, because one can.',
     },
     {
       icon: 'lock',
@@ -329,7 +338,7 @@ const buildTermsOfUse = (): LegalDocument => ({
       id: 'what',
       heading: '2. What the app does',
       body: [
-        'The app turns NESA syllabus content into exam-style practice questions with marking rubrics, and uses a large language model to mark responses the way a senior HSC marker would — awarding a mark and band, and explaining the reasoning criterion by criterion.',
+        'The app offers past HSC questions and exam-style practice questions built from NESA syllabus content, and uses a large language model to mark responses the way a senior HSC marker would — awarding a mark and band, and explaining the reasoning criterion by criterion.',
         'It also provides sample answers at each band, live writing feedback while you type, a timed exam simulation mode, and — for teachers — tools to author content and to see how a class is progressing.',
       ],
     },
@@ -372,6 +381,7 @@ const buildTermsOfUse = (): LegalDocument => ({
       body: [
         `The free plan is genuinely usable, and deliberately limited. Free accounts get ${freeTierLimits().evalLimit} marked evaluations per day, practice questions up to command-term tier ${freeTierLimits().maxQuestionTier}, sample answers up to Band ${freeTierLimits().maxSampleBand}, and a summary verdict rather than the full criterion-by-criterion breakdown.`,
         'Paid plans (Band 6 Plus for individuals, School for institutions) unlock the full toolkit and a larger daily AI allowance. Current inclusions and prices are shown in the app before you buy, and the amount actually charged is always the amount shown at checkout.',
+        'Where a payment screen says payments are being tested, checkout runs in Stripe’s test mode and no real money is taken.',
         'Payments are processed by Stripe. We never see or store your card details. Subscriptions renew automatically until cancelled, and you can cancel at any time from your profile — access continues until the end of the period you have already paid for.',
         'Daily limits reset each day (UTC). Limits, inclusions and prices can change; we will not reduce what you have already paid for during a period you have paid for.',
         'School licences are bought per seat by a school or faculty. While the licence is active, members of that school hold the School plan. When it lapses, accounts return to the free plan and no content is deleted.',
@@ -441,7 +451,9 @@ const buildPrivacyNotice = (): LegalDocument => ({
       heading: '2. What we collect',
       body: ['Depending on how you signed in, some or all of the following:'],
       bullets: [
-        'Account details — your email address and display name, from the sign-in method you chose (email and password, or Google, Microsoft or GitHub sign-in), plus your role (student, teacher or administrator) and the school you belong to, if any.',
+        'Account details — your email address and display name, from the way you sign in (email and password, or a Google, Microsoft or GitHub sign-in where one is offered), plus your role (student, parent or guardian, teacher or administrator) and the school you belong to, if any.',
+        'Links between accounts — the classes you are in, and any parent or guardian linked to you.',
+        'Handwritten answers — if you upload a photo or PDF, it is sent to the AI provider to be turned into text.',
         'Teacher and school registration — we use your account email and the details you submit about your role and school to review access requests. You and platform administrators can see your request and its status.',
         'Your work — the responses you write, the questions you attempted, the marks and bands the AI awarded, and the feedback it gave.',
         'Progress data — questions answered, words written, average band, streak, and experience points.',
@@ -455,18 +467,20 @@ const buildPrivacyNotice = (): LegalDocument => ({
       id: 'ai',
       heading: '3. Your writing and the AI provider',
       body: [
-        'To mark a response, the app sends the question, the marking criteria and the text you wrote to a large language model provider through our own server. The provider processes it and returns the marking.',
+        'To mark a response, the app sends the question, the marking criteria and the text you wrote to a large language model provider (currently Google, using its Gemini models) through our own server. The provider processes it, which may happen outside Australia, and returns the marking.',
         'The request carries your work, not your identity: we do not send your name, email address or account identifier to the AI provider.',
-        'Providers are used under their commercial API terms. Please still avoid putting personal details about yourself or anyone else into an answer — there is no reason a practice response needs them.',
+        'The provider handles that text under its own API terms. Please avoid putting personal details about yourself or anyone else into an answer — there is no reason a practice response needs them.',
       ],
     },
     {
       id: 'teachers',
-      heading: '4. What teachers and schools can see',
+      heading: '4. What teachers, schools and parents can see',
       body: [
-        'If you are part of a school or class in the app, teachers and administrators at your school can see the questions you have attempted, the marks and bands you received, your progress across command-term groups, and class-wide patterns.',
-        'They cannot see your password, your billing details, or work you did under a different account.',
-        'This visibility is the point of the tool — it is how a teacher spots that you are losing marks on "Evaluate" questions. It is not intended as general surveillance, and teachers agree to treat it accordingly.',
+        'If you are in a class in the app, that class’s teachers can see the questions you have attempted, your answers, the marks and bands you received, your progress across command-term groups, and class-wide patterns.',
+        'You can also save a work pack of your marked answers and give it to a teacher yourself. Whoever has the file can read what is in it.',
+        'Platform administrators can see accounts and work when they need to in order to run the service.',
+        'A parent or guardian you give a link code to can see your display name, username, plan and a progress summary. They cannot read your answers, and you can remove the link at any time.',
+        'Teachers cannot see your password, your billing details, or work you did under a different account. Class visibility is there so a teacher can spot, for example, that you are losing marks on "Evaluate" questions. It is not intended as general surveillance, and teachers agree to treat it accordingly.',
       ],
     },
     {
@@ -474,7 +488,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
       heading: '5. Where it is stored',
       body: [
         'Course content, your drafts and your recent work are stored locally in your browser (IndexedDB) so the app works offline and stays fast.',
-        'Where an account backend is configured, your profile, progress, submitted responses, usage counts and billing status are stored in a hosted Postgres database with row-level security, so one account cannot read another’s data.',
+        'Where an account backend is configured, your profile, progress, submitted responses, usage counts and billing status are stored in a hosted Postgres database with row-level security, so one account cannot read another’s data except as section 4 describes. For the site we host, that database is in Sydney, Australia.',
         'Guest sessions are local only. Nothing from a guest session reaches our servers, and clearing your browser data erases it.',
       ],
     },
@@ -484,10 +498,9 @@ const buildPrivacyNotice = (): LegalDocument => ({
       body: ['We share data with a small number of processors, and nobody else:'],
       bullets: [
         'AI providers — to mark your work and generate content, as described above.',
-        'Our hosting and database providers — to run the app and store your account.',
+        'Our hosting and database providers — to run the app, store your account and keep technical logs.',
         'Stripe — to take payments, if you are on a paid plan.',
-        'Error monitoring — technical diagnostics when something breaks, which may include the page you were on but not your written responses.',
-        'Your school — where your account belongs to one, as described in section 4.',
+        'Your teachers, and a parent or guardian you have linked — as described in section 4.',
       ],
     },
     {

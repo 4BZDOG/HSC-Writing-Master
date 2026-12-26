@@ -50,7 +50,7 @@ interface StaffRegistrationModalProps {
 }
 
 const INTENTS = [
-  { value: 'new', label: 'Set up my school', detail: 'It is not on HSC Writing Master yet.' },
+  { value: 'new', label: 'Set up my school', detail: 'It is not on Band 6 yet.' },
   { value: 'join', label: 'Join an existing school', detail: 'Colleagues already use it.' },
 ] as const;
 
@@ -300,7 +300,7 @@ const StaffRegistrationModal = ({
                 (hasSchoolRoute() ? (
                   <SchoolLicencePanel user={user} showToast={showToast} />
                 ) : (
-                  <p>Contact HSC Writing Master support to ask about a school licence.</p>
+                  <p>Contact Band 6 support to ask about a school licence.</p>
                 ))}
             </>
           )}

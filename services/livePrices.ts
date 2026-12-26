@@ -34,6 +34,8 @@ export interface LivePrices {
   schoolSeat?: LivePrice;
   /** The default one-off course unlock, when the server has one configured. */
   courseUnlock?: OneOffPrice;
+  /** True only while Stripe is in test mode, so no real money is taken. */
+  testMode?: boolean;
 }
 
 /**
@@ -232,6 +234,7 @@ export const parseLivePrices = (body: unknown): LivePrices | null => {
     // Only present when the server sent one, so a screen that checks for it is
     // not handed an `undefined` key it did not ask for.
     ...(courseUnlock ? { courseUnlock } : {}),
+    ...(p.testMode === true ? { testMode: true } : {}),
   };
 };
 

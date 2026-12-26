@@ -41,9 +41,11 @@ export interface PublicPrices {
   plusYearly?: PublicPrice;
   schoolSeat?: PublicPrice;
   courseUnlock?: PublicOneOffPrice;
+  /** Present, and true, only while Stripe is in test mode. */
+  testMode?: boolean;
 }
 
-type PriceKey = keyof PublicPrices;
+type PriceKey = Exclude<keyof PublicPrices, 'testMode'>;
 
 interface RequestLike {
   method?: string;
@@ -182,6 +184,12 @@ const currentPrices = async (): Promise<PublicPrices> => {
     const price = toPublicPrice(result.value);
     if (price) prices[key] = price;
   });
+
+  // Stripe marks every object made with a test key. The screens say so while
+  // that is true, and stop by themselves when live keys and prices replace them.
+  if (settled.some((r) => r.status === 'fulfilled' && r.value.livemode === false)) {
+    prices.testMode = true;
+  }
 
   cached = { prices, at };
   return prices;

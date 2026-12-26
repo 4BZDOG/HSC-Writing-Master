@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import type { User } from '../../types';
 import ConfirmationModal from '../ConfirmationModal';
 import GuardianChildProgress from './GuardianChildProgress';
+import TestPaymentsNotice from '../TestPaymentsNotice';
 import { useLivePrices } from '../../hooks/useLivePrices';
 import { PLAN_LABELS, STRIPE_PRICE_IDS, monetisationEnabled } from '../../services/entitlements';
 import type { PlanPriceText } from '../../services/livePrices';
@@ -217,6 +218,7 @@ const ChildCard: React.FC<ChildCardProps> = ({ student, prices, onRemove }) => {
               )}
             </p>
           )}
+          <TestPaymentsNotice />
           <div className="flex flex-wrap items-center gap-3">
             <button
               type="button"
