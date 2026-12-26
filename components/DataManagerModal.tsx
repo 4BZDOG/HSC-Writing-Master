@@ -179,11 +179,11 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
               </div>
               <div className="flex-1 min-w-0">
                 <h2 className="text-xl font-black text-white light:text-slate-900 tracking-tighter italic leading-none">
-                  Studio
+                  Data
                 </h2>
-                <span className="t-label text-indigo-400 light:text-indigo-700">Vault</span>
+                <span className="t-label text-indigo-400 light:text-indigo-700">vault</span>
               </div>
-              {/* Phones have no Escape key and the Disconnect footer is hidden
+              {/* Phones have no Escape key and the Close footer is hidden
                   below md, so the compact header carries the close control. */}
               <button
                 onClick={onClose}
@@ -209,14 +209,14 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
             <NavButton
               tab="import"
               icon={Upload}
-              label="Sync In"
+              label="Import"
               activeTab={activeTab}
               onSelect={setActiveTab}
             />
             <NavButton
               tab="export"
               icon={Download}
-              label="Archive Out"
+              label="Export"
               activeTab={activeTab}
               onSelect={setActiveTab}
             />
@@ -227,7 +227,7 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
               onClick={onClose}
               className="t-label w-full py-4 rounded-2xl bg-white/5 light:bg-surface hover:bg-white/10 light:hover:bg-slate-200 text-slate-400 light:text-slate-600 hover:text-white light:hover:text-slate-900 transition-all flex items-center justify-center gap-3 border border-white/5 light:border-slate-500 shadow-sm"
             >
-              <X className="w-4 h-4" /> Disconnect
+              <X className="w-4 h-4" /> Close
             </button>
           </div>
         </div>
@@ -242,15 +242,15 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
               <div className="flex items-center gap-3 mb-2">
                 <Zap className="w-3 h-3 text-indigo-400 light:text-indigo-700" />
                 <MicroLabel className="text-slate-400 light:text-slate-600">
-                  System Diagnostics
+                  Your library
                 </MicroLabel>
               </div>
               <h3 className="text-2xl md:text-3xl font-black text-white light:text-slate-900 tracking-tighter italic leading-none">
                 {activeTab === 'maintenance'
-                  ? 'Storage Calibrator'
+                  ? 'Maintenance'
                   : activeTab === 'import'
-                    ? 'Inbound Data Stream'
-                    : 'Archive Engine'}
+                    ? 'Import'
+                    : 'Export'}
               </h3>
             </div>
 
@@ -258,15 +258,15 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
               className={`flex ${TOOL_WELL} dark:bg-black/40 rounded-panel border border-white/5 light:border-slate-200 p-1 shadow-inner`}
             >
               <InstrumentMetric
-                label="Logical Units"
+                label="In the library"
                 value={courses.length}
                 subValue="Courses"
                 colorClass="text-[rgb(var(--color-text-primary))]"
               />
               <InstrumentMetric
-                label="Knowledge Payload"
+                label="In the library"
                 value={totalQuestions}
-                subValue="Units"
+                subValue="Questions"
                 colorClass="text-indigo-400 light:text-indigo-700"
               />
             </div>
@@ -282,9 +282,9 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
                         <ListOrdered className="w-5 h-5 text-indigo-400 light:text-indigo-700" />
                       </div>
                       <div>
-                        <h4 className={SECTION_TITLE}>Sequence manager</h4>
+                        <h4 className={SECTION_TITLE}>Topic order</h4>
                         <p className="text-xs text-slate-400 light:text-slate-600">
-                          Reorder curriculum hierarchy for optimal session flow and NESA alignment.
+                          Move topics up or down within each course.
                         </p>
                       </div>
                     </div>
@@ -297,17 +297,17 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
                         <div className="p-3 rounded-2xl bg-blue-500/20 light:bg-blue-100 text-blue-400 light:text-blue-700">
                           <Gauge className="w-6 h-6" />
                         </div>
-                        <h4 className={SECTION_TITLE}>Sensor reset</h4>
+                        <h4 className={SECTION_TITLE}>AI usage counts</h4>
                       </div>
                       <p className="text-sm text-slate-400 light:text-slate-600 font-medium leading-relaxed mb-8">
-                        Purge session and lifetime telemetry from the AI monitor. This recalibrates
-                        usage readings without affecting core data.
+                        Clears the counts in the AI monitor for this session and all time. Your
+                        courses are not affected.
                       </p>
                       <button
                         onClick={onResetApiStats}
                         className="t-label w-full py-4 rounded-2xl bg-blue-600/10 light:bg-blue-50 text-blue-400 light:text-blue-700 border border-blue-600/20 light:border-blue-300 hover:bg-blue-600 hover:text-white transition-all shadow-lg shadow-blue-900/10"
                       >
-                        Reset Telemetry
+                        Reset counts
                       </button>
                     </section>
 
@@ -316,24 +316,23 @@ const DataManagerModal: React.FC<DataManagerModalProps> = ({
                         <div className="p-3 rounded-2xl bg-red-500/20 light:bg-red-100 text-red-400 light:text-red-700">
                           <ShieldAlert className="w-6 h-6" />
                         </div>
-                        <h4 className={SECTION_TITLE}>Engine wipe</h4>
+                        <h4 className={SECTION_TITLE}>Delete or start again</h4>
                       </div>
                       <p className="text-sm text-slate-400 light:text-slate-600 font-medium leading-relaxed mb-8">
-                        Permanently discard all curriculum and session data. Revert the local
-                        database to factory defaults.
+                        Permanently removes courses and saved data from this device.
                       </p>
                       <div className="flex gap-4">
                         <button
                           onClick={onClearAll}
                           className="t-label flex-1 py-4 rounded-2xl bg-red-600/10 light:bg-red-50 text-red-400 light:text-red-700 border border-red-600/20 light:border-red-300 hover:bg-red-600 hover:text-white transition-all"
                         >
-                          Purge All
+                          Delete all
                         </button>
                         <button
                           onClick={onResetToDefault}
                           className="t-label flex-1 py-4 rounded-2xl bg-slate-800/40 light:bg-surface-inset text-slate-400 light:text-slate-600 border border-white/5 light:border-slate-300 hover:bg-white/10 light:hover:bg-slate-200 hover:text-white light:hover:text-slate-900 transition-all"
                         >
-                          Defaults
+                          Restore defaults
                         </button>
                       </div>
                     </section>
