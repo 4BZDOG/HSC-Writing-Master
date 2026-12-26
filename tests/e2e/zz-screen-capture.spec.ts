@@ -110,6 +110,10 @@ const open = async (page: Page, role: 'user' | 'teacher' | 'admin' | 'parent') =
       })
     );
   }, role);
+  await page.addInitScript((course) => {
+    if (!localStorage.getItem('hsc-ai-evaluator-courses'))
+      localStorage.setItem('hsc-ai-evaluator-courses', JSON.stringify(course));
+  }, SAMPLE_COURSE);
   await page.goto('/');
   await clearOnboarding(page);
 };
@@ -141,9 +145,10 @@ const tab = (page: Page, name: RegExp) =>
 
 test('student upgrade and subjects', async ({ page }) => {
   await open(page, 'user');
+  await shot(page, 'student-home-with-course');
   await attempt('upgrade', async () => {
     await page.reload();
-    await click(page, /get plus/i);
+    await click(page, /upgrade to/i);
     await shot(page, 'student-upgrade');
   });
 });
