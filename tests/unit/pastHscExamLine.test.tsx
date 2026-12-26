@@ -112,13 +112,16 @@ describe('PastHscExamLine', () => {
     expect(screen.getByTestId('own-text-toggle').textContent).toBe('Use the paper’s extract');
   });
 
-  it('draws nothing for a practice question or a past question with no front matter', () => {
+  it('draws nothing for a practice question, and only the credit with no front matter', () => {
     const { container } = render(
       <>
         <PastHscExamLine prompt={{ hscSection: 'Paper 1, Section II', totalMarks: 0 }} />
-        <PastHscExamLine prompt={{ isPastHSC: true, hscQuestionNumber: '21(a)', totalMarks: 0 }} />
       </>
     );
     expect(container.innerHTML).toBe('');
+    render(
+      <PastHscExamLine prompt={{ isPastHSC: true, hscQuestionNumber: '21(a)', totalMarks: 0 }} />
+    );
+    expect(screen.getByTestId('past-hsc-credit').textContent).toMatch(/not endorsed by NESA/);
   });
 });

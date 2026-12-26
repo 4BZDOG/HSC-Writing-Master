@@ -32,7 +32,7 @@ export const originOf = (
 };
 
 export const ORIGIN_LABEL: Record<SampleOrigin, string> = {
-  official: 'Official HSC',
+  official: 'NESA sample',
   human: 'Human written',
   'ai-human': 'AI + human',
   ai: 'AI only',
@@ -43,7 +43,7 @@ export const describeOrigin = (
   sample: Pick<SampleAnswer, 'source' | 'derivedFromStudent' | 'authorship'>
 ): string => {
   const origin = originOf(sample);
-  if (origin === 'official') return 'A verified HSC exemplar';
+  if (origin === 'official') return 'A sample answer published by NESA';
   if (origin === 'human') return 'Written by a student without AI wording, and marked by the AI';
   if (origin === 'ai-human')
     return sample.source === 'USER'

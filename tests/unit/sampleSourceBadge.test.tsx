@@ -71,7 +71,7 @@ describe('sample answer authorship badges', () => {
 
     cleanup();
     renderAccordion([sample({ source: 'HSC_EXEMPLAR' })]);
-    expect(screen.getByText('Official HSC')).toBeTruthy();
+    expect(screen.getByText('NESA sample')).toBeTruthy();
   });
 
   it('labels a student’s answer built from the AI’s version "AI + human"', () => {

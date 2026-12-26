@@ -482,7 +482,7 @@ describe('an open row: the picker, the page, then the actions', () => {
     });
     fireEvent.click(disclosureFor(4));
     const tabs = within(screen.getByRole('tablist')).getAllByRole('tab');
-    expect(tabs[0].textContent).toMatch(/Official/);
+    expect(tabs[0].textContent).toMatch(/NESA sample/);
     expect(tabs[0].textContent).toMatch(/3w/);
     expect(tabs[0].getAttribute('aria-selected')).toBe('true');
   });
