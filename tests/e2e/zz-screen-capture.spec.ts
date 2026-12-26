@@ -5,6 +5,57 @@ import { clearOnboarding, prepareApp } from './support/workspace';
  * TEMPORARY, never to be merged: pictures of the signed-in screens, attached to
  * the Playwright report. Sessions are seeded in storage with made-up accounts.
  */
+const SHOTS = process.env.SHOTS_DIR ?? '';
+test.skip(!SHOTS, 'Only the temporary capture workflow runs this');
+
+/** Every word of this course is made up. No real question may appear in a picture. */
+const question = (id: string, text: string) => ({
+  id,
+  question: text,
+  verb: 'EXPLAIN',
+  totalMarks: 4,
+  scenario: 'A made-up community garden keeps its planting records on paper.',
+  markingCriteria:
+    '4 marks: Explains two sample features in context\n2 marks: Outlines one feature',
+  keywords: ['records', 'database'],
+  linkedOutcomes: ['SAMPLE-1'],
+  markerNotes: 'Sample note.',
+  commonStudentErrors: ['Sample error.'],
+  sampleAnswers: [
+    { id: `${id}-a`, source: 'AI', mark: 3, band: 4, answer: 'A made-up answer.', feedback: 'Ok.' },
+  ],
+});
+const SAMPLE_COURSE = [
+  {
+    id: 'sample-course',
+    name: 'Sample Course',
+    outcomes: [{ code: 'SAMPLE-1', description: 'a made-up outcome', year: 'year12' }],
+    topics: [
+      {
+        id: 't1',
+        name: 'Sample topic',
+        year: 'year12',
+        subTopics: [
+          {
+            id: 's1',
+            name: 'Sample sub-topic',
+            dotPoints: [
+              {
+                id: 'd1',
+                description: 'sample record keeping',
+                prompts: [
+                  question('q1', 'Explain how a database could help the community garden.'),
+                  question('q2', 'Explain how the garden could protect its member records.'),
+                ],
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+];
+
 test.use({ viewport: { width: 1440, height: 900 } });
 test.describe.configure({ timeout: 300_000 });
 
@@ -18,6 +69,13 @@ const price = (amount: number, interval: string) => ({
 
 const open = async (page: Page, role: 'user' | 'teacher' | 'admin' | 'parent') => {
   await prepareApp(page);
+  await page.route('**/courseData/*.json', (route) => {
+    const url = route.request().url();
+    if (url.endsWith('manifest.json')) return route.fallback();
+    return url.includes('HSCEnterpriseComputing')
+      ? route.fulfill({ json: SAMPLE_COURSE })
+      : route.abort();
+  });
   await page.route('**/api/prices', (route) =>
     route.fulfill({
       json: {
@@ -58,10 +116,7 @@ const open = async (page: Page, role: 'user' | 'teacher' | 'admin' | 'parent') =
 
 const shot = async (page: Page, name: string) => {
   await page.waitForTimeout(1500);
-  await test.info().attach(name, {
-    body: await page.screenshot({ type: 'jpeg', quality: 70 }),
-    contentType: 'image/jpeg',
-  });
+  await page.screenshot({ path: `${SHOTS}/${name}.jpg`, type: 'jpeg', quality: 70 });
 };
 
 /** Runs a step without letting one missing control lose the other pictures. */
