@@ -19,7 +19,7 @@ const question = (id: string, text: string) => ({
     '4 marks: Explains two sample features in context\n2 marks: Outlines one feature',
   keywords: ['records', 'database'],
   linkedOutcomes: ['SAMPLE-1'],
-  markerNotes: 'Sample note.',
+  markerNotes: ['Sample note.'],
   commonStudentErrors: ['Sample error.'],
   sampleAnswers: [
     { id: `${id}-a`, source: 'AI', mark: 3, band: 4, answer: 'A made-up answer.', feedback: 'Ok.' },
