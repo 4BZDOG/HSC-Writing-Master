@@ -263,7 +263,8 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
       // here covers all of them, including any added later.
       if (!monetisationEnabled()) return;
       const detail = (e as CustomEvent).detail as
-        { feature?: PremiumFeatureKey; reason?: UpgradeReason } | undefined;
+        | { feature?: PremiumFeatureKey; reason?: UpgradeReason }
+        | undefined;
       const key = detail?.feature;
       if (key && key in PREMIUM_FEATURES) {
         // Nobody is sold what they already hold. A teacher who presses a Plus
