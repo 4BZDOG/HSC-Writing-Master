@@ -33,6 +33,7 @@ import { useDraftSync } from './hooks/useDraftSync';
 import DraftSyncPanel from './components/DraftSyncPanel';
 import GuestDraftNotice from './components/GuestDraftNotice';
 import { claimGuestDraft, clearGuestDraft, keepGuestDraft } from './utils/guestDraft';
+import { hidePastHsc } from './utils/pastHscAccess';
 import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
 import { clearAttemptCache } from './services/responseService';
 import { useGemini } from './hooks/useGemini';
@@ -227,7 +228,10 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   // straight into a draft course's content for a non-admin — the picker
   // would show nothing selected while Workspace quietly rendered the hidden
   // course anyway.
-  const navigatorCourses = useMemo(() => visibleCourses(courses, user.role), [courses, user.role]);
+  const navigatorCourses = useMemo(
+    () => hidePastHsc(visibleCourses(courses, user.role)),
+    [courses, user.role]
+  );
 
   // The AI generators calibrate against the library's real past HSC questions
   // (utils/pastPaperCalibration.ts); they read it from here rather than through

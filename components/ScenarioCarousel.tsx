@@ -36,7 +36,11 @@ const ScenarioCarousel: React.FC<ScenarioCarouselProps> = ({
   const showToggle = hasText && hasImage;
 
   const [activeSlide, setActiveSlide] = useState<Slide>(hasText ? 'text' : 'image');
-  const { url: imageDataUrl, loading: isLoadingImage } = useScenarioImage(scenarioImage);
+  const {
+    url: imageDataUrl,
+    loading: isLoadingImage,
+    onError: onImageError,
+  } = useScenarioImage(scenarioImage);
 
   // Keeps the active slide valid if which slides exist changes under the
   // component (text cleared, image removed) rather than showing nothing.
@@ -70,6 +74,7 @@ const ScenarioCarousel: React.FC<ScenarioCarouselProps> = ({
       ) : imageDataUrl ? (
         <img
           src={imageDataUrl}
+          onError={onImageError}
           alt={scenarioImage?.alt || 'Scenario diagram'}
           className="max-w-full max-h-96 rounded-xl object-contain"
         />

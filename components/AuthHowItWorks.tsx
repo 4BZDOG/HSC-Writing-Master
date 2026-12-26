@@ -12,7 +12,7 @@ import AuthBandPreview from './AuthBandPreview';
 const STEPS: { title: string; body: string }[] = [
   {
     title: 'Pick a question',
-    body: 'Real past HSC papers, and questions matched to the syllabus dot points.',
+    body: 'HSC-style questions matched to the syllabus dot points.',
   },
   {
     title: 'Write with a coach beside you',

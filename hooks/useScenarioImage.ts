@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ScenarioImageRef } from '../types';
 import { loadScenarioImage } from '../utils/scenarioImageStorage';
+import { fetchPastFigure } from '../services/pastFigureService';
 import { syncScenarioImageDown } from '../services/scenarioImageSyncService';
 
 /** The URL of an image shipped under `public/`, resolved against the app's base URL. */
@@ -17,10 +18,21 @@ export const shippedImageUrl = (src: string): string =>
  */
 export const useScenarioImage = (
   ref: ScenarioImageRef | undefined
-): { url: string | null; loading: boolean } => {
+): { url: string | null; loading: boolean; onError: () => void } => {
   const shipped = ref?.src ? shippedImageUrl(ref.src) : null;
   const [stored, setStored] = useState<string | null>(null);
   const [loading, setLoading] = useState(!!ref && !shipped);
+
+  // A shipped figure that will not load may be a hidden past-paper one, which an admin
+  // is still given.
+  const [fallback, setFallback] = useState<{ src: string; url: string } | null>(null);
+  const onError = () => {
+    const src = ref?.src;
+    if (!src || fallback?.src === src) return;
+    void fetchPastFigure(src).then((url) => {
+      if (url) setFallback({ src, url });
+    });
+  };
 
   useEffect(() => {
     if (!ref || shipped) {
@@ -56,5 +68,6 @@ export const useScenarioImage = (
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ref?.id, ref?.updatedAt, ref?.storagePath, shipped]);
 
-  return { url: shipped ?? stored, loading };
+  const fetched = fallback && fallback.src === ref?.src ? fallback.url : null;
+  return { url: fetched ?? shipped ?? stored, loading, onError };
 };

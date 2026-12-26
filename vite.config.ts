@@ -2,6 +2,7 @@ import path from 'path';
 import { existsSync, readFileSync, statSync } from 'fs';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
+import { stripPastHsc } from './scripts/stripPastHsc.mjs';
 import { isIndexable, resolveSiteUrl, robotsTxt, seoHeadTags, sitemapXml } from './utils/seo';
 
 const pkg = JSON.parse(readFileSync(path.resolve(__dirname, 'package.json'), 'utf-8')) as {
@@ -62,6 +63,21 @@ function seoPlugin(env: Record<string, string>): Plugin {
       });
       const sitemap = sitemapXml(siteUrl, indexable);
       if (sitemap) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemap });
+    },
+  };
+}
+
+/** Keeps past HSC questions out of the published files unless they are switched on. */
+function pastHscPlugin(env: Record<string, string>): Plugin {
+  let outDir = 'dist';
+  return {
+    name: 'past-hsc-switch',
+    apply: 'build',
+    configResolved(config) {
+      outDir = path.resolve(config.root, config.build.outDir);
+    },
+    closeBundle() {
+      if (env.VITE_SHOW_PAST_HSC !== 'true') stripPastHsc(path.join(outDir, 'courseData'));
     },
   };
 }
@@ -374,6 +390,7 @@ export default defineConfig(({ mode }) => {
       react(),
       buildVersionFile(),
       seoPlugin(env),
+      pastHscPlugin(env),
       fetchUrlDevProxy(),
       geminiDevProxy(env),
       apiDevProxy(),

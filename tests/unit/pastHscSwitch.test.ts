@@ -1,0 +1,40 @@
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { afterAll, describe, expect, it } from 'vitest';
+import { stripPastHsc } from '../../scripts/stripPastHsc.mjs';
+import { hidePastHsc } from '../../utils/pastHscAccess';
+import type { Course } from '../../types';
+
+const dir = mkdtempSync(join(tmpdir(), 'past-hsc-'));
+afterAll(() => rmSync(dir, { recursive: true, force: true }));
+
+const prompts = (node: unknown): { isPastHSC?: boolean }[] => {
+  if (!node || typeof node !== 'object') return [];
+  const own = 'totalMarks' in node && 'question' in node ? [node as { isPastHSC?: boolean }] : [];
+  return [...own, ...Object.values(node).flatMap(prompts)];
+};
+
+describe('past HSC switch', () => {
+  it('leaves no past question or past figure in the published files', () => {
+    cpSync(join(process.cwd(), 'public/courseData'), dir, { recursive: true });
+    stripPastHsc(dir);
+    const all = readdirSync(dir, { recursive: true, encoding: 'utf8' })
+      .filter((f) => f.endsWith('.json') && !f.endsWith('manifest.json'))
+      .flatMap((f) => prompts(JSON.parse(readFileSync(join(dir, f), 'utf8'))));
+    expect(all.length).toBeGreaterThan(1000);
+    expect(all.filter((p) => p.isPastHSC)).toEqual([]);
+    // The originals are untouched.
+    expect(existsSync(join(process.cwd(), 'public/courseData/images'))).toBe(true);
+  }, 60_000);
+
+  it('hides past questions a browser already holds, and nothing else', () => {
+    const courses = JSON.parse(
+      readFileSync(join(process.cwd(), 'public/courseData/HSCBiology.json'), 'utf8')
+    ) as Course[];
+    const hidden = prompts(hidePastHsc(courses, true));
+    expect(hidden.length).toBeGreaterThan(0);
+    expect(hidden.some((p) => p.isPastHSC)).toBe(false);
+    expect(hidePastHsc(courses, false)).toBe(courses);
+  });
+});

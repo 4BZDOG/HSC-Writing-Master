@@ -79,6 +79,7 @@ const STEPS = [
   { file: 'supabase/tests/ai_units_tests.sql', what: 'AI unit tests', tests: true },
   { file: 'supabase/tests/pdf_export_tests.sql', what: 'PDF export allowance', tests: true },
   { file: 'supabase/tests/no_account_tests.sql', what: 'callers with no account', tests: true },
+  { file: 'supabase/tests/past_hsc_tests.sql', what: 'past HSC switch', tests: true },
 ];
 
 const psql = (args, over = env) => spawnSync('psql', args, { env: over, encoding: 'utf8' });

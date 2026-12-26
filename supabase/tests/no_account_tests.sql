@@ -96,7 +96,7 @@ begin
      and p.proname not in (
        -- called by row-level policies while a signed-out page reads the library
        'current_role', 'is_admin', 'is_reviewer', 'can_view_class', 'can_view_student',
-       'sample_answer_withheld', 'free_sample_band_cap', 'caller_plan',
+       'sample_answer_withheld', 'free_sample_band_cap', 'caller_plan', 'past_hsc_visible',
        -- read by the library and the plan comparison; none of them names a person
        'withheld_sample_answers', 'curriculum_revision', 'free_evaluation_limit',
        -- pure helpers with no table access

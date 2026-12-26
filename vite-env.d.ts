@@ -6,6 +6,11 @@ interface ImportMetaEnv {
   /** Supabase anon (public) key — safe to expose to the client. */
   readonly VITE_SUPABASE_ANON_KEY?: string;
   /**
+   * `'true'` publishes past HSC questions in the static course files. Unset hides them.
+   * With Supabase the database decides who sees them (utils/pastHscAccess.ts).
+   */
+  readonly VITE_SHOW_PAST_HSC?: string;
+  /**
    * Opt-in for the local demo accounts (admin/teacher/user) in PRODUCTION
    * builds. Dev builds always allow them. Without this, a production deploy
    * that forgot its Supabase vars refuses credential logins instead of
