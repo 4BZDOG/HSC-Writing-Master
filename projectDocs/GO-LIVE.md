@@ -3,7 +3,7 @@
 ## Deployment status
 
 - The [Vercel production URL](https://hsc-writing-master.vercel.app/) serves the app and its curriculum manifest. GitHub reports a Vercel Git integration deployment. The optional CLI workflow skips when its separate credentials are absent.
-- Vercel's pricing endpoint returns HTTP 200 and the AI proxy responds with 401 to anonymous calls. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixed the function startup failure. The price feed currently lists no Stripe offers.
+- Vercel's pricing endpoint returns HTTP 200 and the AI proxy responds with 401 to anonymous calls. [PR #593](https://github.com/4BZDOG/HSC-Writing-Master/pull/593) fixed the function startup failure. The price feed serves the Stripe test prices (checked 23 Dec 2026).
 - The Supabase connection check and schema apply have passed. The public course table responds, and requests for purchases and subject preferences require sign-in. The curriculum upload uses Node 24.
 - GitHub Pages remains the demo with browser storage and simulated subject purchases.
 
@@ -73,16 +73,16 @@ as they are.
 Before pressing **Deploy**, open **Environment Variables** and add these. Tick **Production**
 and **Preview** for each.
 
-| Name                         | Value                  | Where to get it                                                                  |
-| ---------------------------- | ---------------------- | -------------------------------------------------------------------------------- |
-| `GEMINI_API_KEY`             | your Gemini key        | aistudio.google.com → **Get API key**                                            |
-| `VITE_SUPABASE_URL`          | Project URL            | Supabase → **Project Settings → Data API** → Project URL                         |
-| `SUPABASE_URL`               | the same Project URL   | as above                                                                         |
-| `VITE_SUPABASE_ANON_KEY`     | anon key               | Supabase → **Project Settings → API Keys → Legacy API keys** → `anon` `public`   |
-| `SUPABASE_ANON_KEY`          | the same anon key      | as above                                                                         |
-| `SUPABASE_SERVICE_ROLE_KEY`  | service_role key       | same tab → `service_role` `secret` (Reveal). Server only: never a `VITE_` name   |
-| `VITE_ALLOWED_EMAIL_DOMAINS` | `education.nsw.gov.au` | typed. Who may make an account; add a second domain with a comma if you need one |
-| `VITE_OAUTH_PROVIDERS`       | `none`                 | typed. Hides the Microsoft, Google and GitHub buttons until one is set up        |
+| Name                         | Value                | Where to get it                                                                  |
+| ---------------------------- | -------------------- | -------------------------------------------------------------------------------- |
+| `GEMINI_API_KEY`             | your Gemini key      | aistudio.google.com → **Get API key**                                            |
+| `VITE_SUPABASE_URL`          | Project URL          | Supabase → **Project Settings → Data API** → Project URL                         |
+| `SUPABASE_URL`               | the same Project URL | as above                                                                         |
+| `VITE_SUPABASE_ANON_KEY`     | anon key             | Supabase → **Project Settings → API Keys → Legacy API keys** → `anon` `public`   |
+| `SUPABASE_ANON_KEY`          | the same anon key    | as above                                                                         |
+| `SUPABASE_SERVICE_ROLE_KEY`  | service_role key     | same tab → `service_role` `secret` (Reveal). Server only: never a `VITE_` name   |
+| `VITE_ALLOWED_EMAIL_DOMAINS` | leave unset          | Sign-up is open to any email address. A comma-separated list here would limit it |
+| `VITE_OAUTH_PROVIDERS`       | `none`               | typed. Hides the Microsoft, Google and GitHub buttons until one is set up        |
 
 Use the **Legacy API keys** tab, not the newer publishable and secret keys: the app and
 `npm run check:deploy` are written for the `anon` and `service_role` pair.

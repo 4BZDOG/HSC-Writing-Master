@@ -32,6 +32,7 @@ import { useLivePrices } from '../hooks/useLivePrices';
 import { useScrollLock } from '../hooks/useScrollLock';
 import SchoolLicencePanel from './SchoolLicencePanel';
 import ChampionKit from './ChampionKit';
+import TestPaymentsNotice from './TestPaymentsNotice';
 import { dailyResetPhrase } from '../utils/dailyReset';
 import { billingErrorMessage } from '../utils/billingMessages';
 import { guardianAvailable } from '../services/guardianService';
@@ -598,6 +599,10 @@ const UpgradeModal: React.FC<UpgradeModalProps> = ({ showToast, user }) => {
                 </span>
               </span>
             </div>
+          )}
+
+          {offersCheckout && !licenceHeld && !alreadySubscribed && (
+            <TestPaymentsNotice className="mb-3" />
           )}
 
           <div className="flex flex-col sm:flex-row gap-3">

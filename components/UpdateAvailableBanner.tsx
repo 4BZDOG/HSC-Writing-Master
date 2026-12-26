@@ -21,8 +21,8 @@ const UpdateAvailableBanner: React.FC = () => {
         <RefreshCw className="w-4 h-4 text-sky-400 light:text-sky-700" aria-hidden="true" />
       </div>
       <p className="flex-1 min-w-[200px] text-sm text-sky-100 light:text-sky-900 leading-relaxed">
-        A new version of HSC AI Evaluator is available. Your drafts are saved on this device, so
-        refreshing won't lose any writing.
+        A new version of Band 6 is available. Your drafts are saved on this device, so refreshing
+        won't lose any writing.
       </p>
       <button
         type="button"

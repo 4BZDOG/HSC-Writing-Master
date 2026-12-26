@@ -77,7 +77,7 @@ describe('LoginPage sign-up', () => {
     await openSignUp(user);
 
     expect(document.activeElement).toBe(
-      screen.getByRole('heading', { name: /create your HSC Writing Master account/i })
+      screen.getByRole('heading', { name: /create your Band 6 account/i })
     );
   });
 

@@ -18,6 +18,7 @@ import { billingErrorMessage } from '../utils/billingMessages';
 import ChampionKit from './ChampionKit';
 import { invoicedLicencesEnabled } from '../services/licenceRequestService';
 import InvoiceRequestForm from './InvoiceRequestForm';
+import TestPaymentsNotice from './TestPaymentsNotice';
 
 /**
  * The School licence route for STAFF: a seat purchase, or the reason there is
@@ -273,6 +274,7 @@ const SchoolLicencePanel: React.FC<SchoolLicencePanelProps> = ({
           {prices.schoolSeatGst ? ` ${prices.schoolSeatGst}` : ''}
         </p>
       )}
+      <TestPaymentsNotice className="mt-2.5" />
       {/* Read before paying, so it is full size: this is the line that says who
           gets the licence and what has to be true first. */}
       <p className="mt-2.5 text-xs font-medium text-[rgb(var(--color-text-muted))] light:text-slate-600 leading-relaxed">
