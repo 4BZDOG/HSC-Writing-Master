@@ -1,5 +1,5 @@
 import { test, type Page } from '@playwright/test';
-import { clearOnboarding, prepareApp } from './support/workspace';
+import { clearOnboarding, openFirstQuestion, prepareApp } from './support/workspace';
 
 /**
  * TEMPORARY, never to be merged: pictures of the signed-in screens, attached to
@@ -170,4 +170,12 @@ test('teacher hub', async ({ page }) => {
       await shot(page, `hub-${name.toLowerCase()}`);
     });
   }
+});
+
+test('writing screen', async ({ page }) => {
+  await open(page, 'user');
+  await openFirstQuestion(page);
+  await shot(page, 'writing');
+  await page.locator('textarea').first().fill('A database keeps the planting records in one place so members can search them.');
+  await shot(page, 'writing-draft');
 });
