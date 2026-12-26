@@ -16,7 +16,7 @@ import SampleAnswersAccordion from '../../components/SampleAnswersAccordion';
 /**
  * Who wrote a sample answer, and what happens to the ones a student saves.
  *
- * A sample is labelled Official HSC, Human written, AI + human or AI only. One
+ * A sample is labelled NESA sample, Human written, AI + human or AI only. One
  * saved from the student's own marking or improving carries `savedAt`: it is their
  * work, like a draft, so a newer copy of the course keeps it, and it does not make
  * the course look edited.
@@ -198,7 +198,7 @@ describe('the sample answers filter', () => {
     expect(labels).toEqual([
       'All4',
       'Yours2',
-      'Official HSC1',
+      'NESA sample1',
       'Human written1',
       'AI + human1',
       'AI only1',

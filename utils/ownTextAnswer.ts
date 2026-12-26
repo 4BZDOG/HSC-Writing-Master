@@ -56,6 +56,10 @@ const WORDINGS: readonly OwnTextWording[] = [
   },
 ];
 
+/** True for the wording this module puts in place of the paper's. */
+export const isOwnTextWording = (question: string): boolean =>
+  WORDINGS.some((w) => w.question === question);
+
 /**
  * The question worded for any text, when this is a past extract question that a
  * student can answer on their own text. Null for every other question.

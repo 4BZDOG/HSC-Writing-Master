@@ -1,3 +1,4 @@
+import { ADAPTED_NOTE, PAST_HSC_CREDIT, isAdaptedPastQuestion } from '../utils/pastHscCredit';
 import React from 'react';
 import { Clock, Landmark } from 'lucide-react';
 import type { Prompt } from '../types';
@@ -21,7 +22,10 @@ const minutesPhrase = (minutes: number): string =>
  * figure the card's time chip and the writing timer use.
  */
 const PastHscExamLine: React.FC<{
-  prompt: Pick<Prompt, 'isPastHSC' | 'hscSection' | 'hscText' | 'hscQuestionNumber' | 'totalMarks'>;
+  prompt: Pick<
+    Prompt,
+    'isPastHSC' | 'hscSection' | 'hscText' | 'hscQuestionNumber' | 'totalMarks'
+  > & { id?: string };
   /**
    * For an extract question a student can answer on a text they studied (see
    * utils/ownTextAnswer): whether they have chosen to, and the switch.
@@ -31,8 +35,6 @@ const PastHscExamLine: React.FC<{
   if (!prompt.isPastHSC) return null;
   const ownText = isAnsweredOnOwnText(prompt);
   const { heading, minutes, fromPaper } = pastHscTiming(prompt);
-  if (!heading && !prompt.hscText && !ownText && minutes === null) return null;
-
   const question = (prompt.hscQuestionNumber ?? '').trim().replace(/^q(uestion)?\s*/i, '');
   const marks = prompt.totalMarks;
   const markWord = marks === 1 ? 'mark' : 'marks';
@@ -95,6 +97,14 @@ const PastHscExamLine: React.FC<{
           have studied.
         </p>
       )}
+      {isAdaptedPastQuestion(prompt, ownTextChoice?.on) && (
+        <p className="pl-5" data-testid="past-hsc-adapted">
+          {ADAPTED_NOTE}
+        </p>
+      )}
+      <p className="pl-5" data-testid="past-hsc-credit">
+        {PAST_HSC_CREDIT}
+      </p>
     </div>
   );
 };

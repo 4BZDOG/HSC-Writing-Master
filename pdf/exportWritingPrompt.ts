@@ -39,6 +39,8 @@
 // (`getFullMarkWordRange`) is divided by the words a line of handwriting holds,
 // so a 2-mark answer gets a few lines.
 
+import { ADAPTED_NOTE, PAST_HSC_CREDIT, isAdaptedPastQuestion } from '../utils/pastHscCredit';
+import { isOwnTextWording } from '../utils/ownTextAnswer';
 import qrcode from 'qrcode-generator';
 import {
   getFullMarkWordRange,
@@ -204,7 +206,8 @@ export type PromptForSheet = Pick<
   | 'bandCeiling'
   | 'markerNotes'
   | 'commonStudentErrors'
->;
+> &
+  Partial<Pick<Prompt, 'id' | 'isPastHSC'>>;
 
 /**
  * Who printed the sheet, when they are signed in. A student's name goes on the
@@ -1212,6 +1215,16 @@ export const exportWritingPromptPdf = async (
       }
     );
     y += 4;
+    if (prompt.isPastHSC) {
+      const adapted = isAdaptedPastQuestion(prompt, isOwnTextWording(prompt.question));
+      flow([adapted ? ADAPTED_NOTE : '', PAST_HSC_CREDIT].filter(Boolean).join(' '), {
+        fontPt: 8,
+        style: 'normal',
+        color: MUTED,
+        factor: 1.35,
+      });
+      y += 3;
+    }
 
     // ---- The stat strip: marks, length, time and the top band ----------------
     if (bottom - y < STAT_STRIP_MM + 4) newPage();
