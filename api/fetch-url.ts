@@ -1,5 +1,6 @@
 import { verifyRequestAuth } from './_lib/auth.js';
 import { corsHeadersFor } from './_lib/cors.js';
+import { sendPastFigure } from './_lib/pastFigure.js';
 import { nesaPageToText, nesaStartPage, parseNesaPage } from './_lib/nesaCurriculum.js';
 
 /**
@@ -204,7 +205,11 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     return;
   }
 
-  const { url } = (req.body || {}) as { url?: string };
+  const { url, figure } = (req.body || {}) as { url?: string; figure?: unknown };
+  if (figure !== undefined) {
+    await sendPastFigure(auth.userId, figure, res);
+    return;
+  }
   if (!url || typeof url !== 'string') {
     res.status(400).json({ error: 'Missing `url` in request body.' });
     return;

@@ -10,10 +10,10 @@ export const fetchPastFigure = async (src: string): Promise<string | null> => {
     const client = await getSupabase();
     const token = (await client?.auth.getSession())?.data.session?.access_token;
     if (!token) return null;
-    const res = await fetch(`${import.meta.env.VITE_API_BASE_URL ?? ''}/api/past-figure`, {
+    const res = await fetch(`${import.meta.env.VITE_API_BASE_URL ?? ''}/api/fetch-url`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ name }),
+      body: JSON.stringify({ figure: name }),
     });
     return res.ok ? (((await res.json()) as { dataUrl?: string }).dataUrl ?? null) : null;
   } catch {
