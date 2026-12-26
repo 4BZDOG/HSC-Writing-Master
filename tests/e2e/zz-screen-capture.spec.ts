@@ -139,93 +139,30 @@ const closeAll = async (page: Page) => {
 const tab = (page: Page, name: RegExp) =>
   page.getByRole('tab', { name }).or(page.getByRole('button', { name })).first();
 
-const profile = async (page: Page, role: string) => {
-  await attempt('profile', async () => {
-    await click(page, /open your profile/i);
-    await shot(page, `${role}-profile`);
-    await attempt('settings', async () => {
-      await tab(page, /^settings$/i).click({ timeout: 8000 });
-      await shot(page, `${role}-profile-settings`);
-      await click(page, /compare plans/i);
-      await shot(page, `${role}-compare-plans`);
-    });
-    await closeAll(page);
-  });
-};
-
-const toolItems = async (page: Page, role: string, items: [string, RegExp][]) => {
-  for (const [slug, label] of items) {
-    await attempt(slug, async () => {
-      await page.reload();
-      await click(page, /(admin|teaching) tools/i);
-      await page.getByRole('button', { name: label }).first().click({ timeout: 8000 });
-      await page.waitForTimeout(2500);
-      await shot(page, `${role}-${slug}`);
-    });
-  }
-};
-
-test('student screens', async ({ page }) => {
+test('student upgrade and subjects', async ({ page }) => {
   await open(page, 'user');
-  await shot(page, 'student-home');
-  await profile(page, 'student');
   await attempt('upgrade', async () => {
+    await page.reload();
     await click(page, /get plus/i);
     await shot(page, 'student-upgrade');
-    await closeAll(page);
-  });
-  await attempt('subjects', async () => {
-    await click(page, /my subjects/i);
-    await shot(page, 'student-subjects');
   });
 });
 
-test('teacher screens', async ({ page }) => {
-  await open(page, 'teacher');
-  await shot(page, 'teacher-home');
-  await attempt('tools', async () => {
-    await click(page, /(admin|teaching) tools/i);
-    await shot(page, 'teacher-tools');
-  });
-  await toolItems(page, 'teacher', [
-    ['review-queue', /review queue/i],
-    ['class-insights', /class insights/i],
-    ['student-progress', /student progress/i],
-    ['hub', /teacher hub/i],
-  ]);
-  await attempt('hub tabs', async () => {
-    await click(page, /demo class/i);
-    await shot(page, 'teacher-hub-overview');
-    for (const name of ['Students', 'Assignments', 'Moderation', 'Reports']) {
-      await attempt(name, async () => {
-        await tab(page, new RegExp(`^${name}`, 'i')).click({ timeout: 8000 });
-        await shot(page, `teacher-hub-${name.toLowerCase()}`);
-      });
-    }
-  });
-  await page.reload();
-  await profile(page, 'teacher');
-});
-
-test('admin screens', async ({ page }) => {
+test('teacher hub', async ({ page }) => {
   await open(page, 'admin');
-  await attempt('tools', async () => {
-    await click(page, /(admin|teaching) tools/i);
-    await shot(page, 'admin-tools');
-  });
-  await toolItems(page, 'admin', [
-    ['vault', /data vault/i],
-    ['audit', /content audit/i],
-    ['database', /database health/i],
-    ['usage', /usage dashboard/i],
-    ['keys', /runtime ai keys/i],
-    ['billing', /billing overview/i],
-  ]);
   await page.reload();
-  await profile(page, 'admin');
-});
-
-test('parent screens', async ({ page }) => {
-  await open(page, 'parent');
-  await shot(page, 'parent-dashboard');
+  await click(page, /admin tools/i);
+  await page
+    .getByRole('button', { name: /teacher hub/i })
+    .first()
+    .click({ timeout: 8000 });
+  await shot(page, 'hub-empty');
+  await click(page, /demo class/i);
+  await shot(page, 'hub-overview');
+  for (const name of ['Students', 'Assignments', 'Moderation', 'Reports']) {
+    await attempt(name, async () => {
+      await tab(page, new RegExp(`^${name}`, 'i')).click({ timeout: 8000 });
+      await shot(page, `hub-${name.toLowerCase()}`);
+    });
+  }
 });
