@@ -127,7 +127,15 @@ export type CharterAudience = 'student' | 'teacher' | 'parent';
 
 /** Icon keys resolved to lucide components in `components/agreementIcons.ts`. */
 export type CharterIcon =
-  'brain' | 'shield' | 'pencil' | 'eye' | 'lock' | 'scale' | 'users' | 'flag' | 'sparkles';
+  | 'brain'
+  | 'shield'
+  | 'pencil'
+  | 'eye'
+  | 'lock'
+  | 'scale'
+  | 'users'
+  | 'flag'
+  | 'sparkles';
 
 export interface CharterPromise {
   icon: CharterIcon;
