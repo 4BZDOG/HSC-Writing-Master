@@ -88,7 +88,7 @@ describe('many exemplars at one mark', () => {
     // The verified exemplar leads — it is the one closest to a real marked HSC
     // response, so it is what a student should read first.
     const tabs = within(strip).getAllByRole('tab');
-    expect(tabs[0].textContent).toMatch(/Official/);
+    expect(tabs[0].textContent).toMatch(/NESA sample/);
     expect(tabs[1].textContent).toMatch(/Human written/);
     expect(tabs[0].getAttribute('aria-selected')).toBe('true');
   });
