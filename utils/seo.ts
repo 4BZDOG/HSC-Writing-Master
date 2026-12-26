@@ -23,7 +23,7 @@ export type SeoEnv = Record<string, string | undefined>;
 export const SITE_NAME = 'Band 6';
 
 export const SITE_DESCRIPTION =
-  'Practise HSC extended responses on real past-paper questions and get AI marking against the NESA band descriptors, with feedback on how to lift your band.';
+  'Practise HSC extended responses on HSC-style questions and get AI marking against the NESA band descriptors, with feedback on how to lift your band.';
 
 /** Path of the link-preview image, relative to the site root (public/og-image.png). */
 export const OG_IMAGE_PATH = 'og-image.png';

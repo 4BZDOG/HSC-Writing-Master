@@ -46,6 +46,11 @@ on:
         description: 'Exact course filenames, comma separated. Blank uploads all courses.'
         type: string
         default: ''
+      past_hsc:
+        description: 'Past HSC questions for everyone (an admin always sees them)'
+        type: choice
+        options: ['leave as is', 'show', 'hide']
+        default: 'leave as is'
       signup_domains:
         description: 'Allowed sign-up email domains, comma separated ("any" clears)'
         type: string
@@ -115,6 +120,13 @@ jobs:
             exit 1
           fi
           echo "Admin set." | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Show or hide past HSC questions
+        if: inputs.past_hsc != 'leave as is'
+        run: |
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -c \
+            "update public.content_settings set show_past_hsc = ${{ inputs.past_hsc == 'show' }}"
+          echo "Past HSC questions: ${{ inputs.past_hsc }}" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Set sign-up domains
         if: inputs.signup_domains != ''

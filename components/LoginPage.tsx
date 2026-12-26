@@ -487,7 +487,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
         <AuthBrand
           align="split"
           headline="Write an HSC answer. See the band it earns, and how to lift it."
-          tagline="Practise on real HSC papers and questions calibrated against them, and see each response marked against the NESA band descriptors."
+          tagline="Practise on HSC-style questions written to the syllabus, and see each response marked against the NESA band descriptors."
           className="lg:col-start-1 lg:row-start-1 lg:self-end"
         />
 

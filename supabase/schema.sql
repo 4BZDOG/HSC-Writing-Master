@@ -6509,3 +6509,43 @@ begin
     execute format('grant execute on function %s to service_role', f);
   end loop;
 end $$;
+
+-- =============================================================================
+-- Past HSC switch
+-- =============================================================================
+-- Past HSC questions are NESA's. Until NESA permits their use, only an admin may
+-- read them. To show them to everyone again:
+--   update public.content_settings set show_past_hsc = true;
+-- (or run "Supabase setup" with past_hsc = show).
+create table if not exists public.content_settings (
+  id            boolean primary key default true check (id),
+  show_past_hsc boolean not null default false
+);
+-- Turning the switch changes what a reader may see, so browsers must reload the library.
+drop trigger if exists trg_content_settings_revision on public.content_settings;
+create trigger trg_content_settings_revision after insert or update on public.content_settings
+  for each statement execute function public.bump_curriculum_revision();
+insert into public.content_settings (id) values (true) on conflict do nothing;
+-- No policies and no grants: only the function below and the SQL editor reach it.
+alter table public.content_settings enable row level security;
+revoke all on public.content_settings from anon, authenticated;
+
+create or replace function public.past_hsc_visible()
+returns boolean language sql stable security definer set search_path = public as $$
+  select public.is_admin()
+      or coalesce((select show_past_hsc from public.content_settings), false);
+$$;
+
+-- RESTRICTIVE: these narrow the read policies above, whatever they allow.
+drop policy if exists prompts_past_hsc on public.prompts;
+create policy prompts_past_hsc on public.prompts as restrictive for select
+  using (not is_past_hsc or created_by = auth.uid() or (select public.past_hsc_visible()));
+
+-- A sample answer is read only with its question (the subquery is itself under RLS).
+drop policy if exists answers_past_hsc on public.sample_answers;
+create policy answers_past_hsc on public.sample_answers as restrictive for select
+  using (
+    created_by = auth.uid()
+    or (select public.past_hsc_visible())
+    or exists (select 1 from public.prompts p where p.id = sample_answers.prompt_id)
+  );

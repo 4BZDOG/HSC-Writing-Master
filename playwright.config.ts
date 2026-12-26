@@ -80,7 +80,11 @@ const appServer = (kind: string, port: number, env: Record<string, string> = {})
     // The build comes first, so allow longer than the default minute.
     timeout: 180_000,
     // The dev server always allows the demo accounts; a build has to be told to.
-    env: testsBuild ? { VITE_ENABLE_DEMO_AUTH: 'true', ...env } : env,
+    // The specs cover past questions, so they are switched on here.
+    env: {
+      VITE_SHOW_PAST_HSC: 'true',
+      ...(testsBuild ? { VITE_ENABLE_DEMO_AUTH: 'true', ...env } : env),
+    },
   };
 };
 

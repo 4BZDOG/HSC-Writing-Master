@@ -64,6 +64,9 @@ jobs:
           # Both are ignored once a Supabase project is configured.
           VITE_COURSE_UNLOCKS_ENABLED: 'true'
           VITE_COURSE_UNLOCKS_DEMO: 'true'
+          # Past HSC questions stay out of the published files unless the repository
+          # variable SHOW_PAST_HSC is 'true' (utils/pastHscAccess.ts).
+          VITE_SHOW_PAST_HSC: ${{ vars.SHOW_PAST_HSC }}
           # The Pages copy is a test site with demo sign-ins, so it asks search
           # engines not to list it. Its canonical link points at the public site
           # when the SITE_URL repository variable is set (utils/seo.ts).
