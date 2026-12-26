@@ -11,7 +11,7 @@ figures published by the NSW Education Standards Authority (NESA) are © State o
 They appear mainly in `data/referencePapers/`, `public/courseData/`, `projectDocs/` and seed data.
 NESA's terms: <https://www.nsw.gov.au/education-and-training/nesa/copyright>
 
-Band 6 Writing is independent and is not affiliated with or endorsed by NESA.
+Band 6 is independent and is not affiliated with or endorsed by NESA.
 
 ## Material quoted within examination papers
 
