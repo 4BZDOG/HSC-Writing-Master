@@ -2,7 +2,7 @@ import path from 'path';
 import { existsSync, readFileSync, statSync } from 'fs';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
-import { stripPastHsc } from './scripts/stripPastHsc.mjs';
+import { removeThirdPartyFigures, stripPastHsc } from './scripts/stripPastHsc.mjs';
 import { isIndexable, resolveSiteUrl, robotsTxt, seoHeadTags, sitemapXml } from './utils/seo';
 
 const pkg = JSON.parse(readFileSync(path.resolve(__dirname, 'package.json'), 'utf-8')) as {
@@ -77,7 +77,12 @@ function pastHscPlugin(env: Record<string, string>): Plugin {
       outDir = path.resolve(config.root, config.build.outDir);
     },
     closeBundle() {
-      if (env.VITE_SHOW_PAST_HSC !== 'true') stripPastHsc(path.join(outDir, 'courseData'));
+      const courseData = path.join(outDir, 'courseData');
+      if (env.VITE_SHOW_PAST_HSC !== 'true') stripPastHsc(courseData);
+      else if (existsSync(courseData)) {
+        const listed = readFileSync(path.resolve(__dirname, 'data/thirdPartyFigures.json'), 'utf8');
+        removeThirdPartyFigures(courseData, JSON.parse(listed) as string[]);
+      }
     },
   };
 }

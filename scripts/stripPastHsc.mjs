@@ -17,6 +17,15 @@ const withoutPast = (node) => {
   return Object.fromEntries(Object.entries(node).map(([key, value]) => [key, withoutPast(value)]));
 };
 
+/**
+ * Figures that carry someone else's photograph, artwork, map or data (data/thirdPartyFigures.json).
+ * NESA's permission would not cover them, so they stay out of the published files even when past
+ * questions are shown. The source files keep them; take a name off the list once it is cleared.
+ */
+export const removeThirdPartyFigures = (courseDataDir, names) => {
+  for (const name of names) rmSync(join(courseDataDir, 'images', name), { force: true });
+};
+
 export const stripPastHsc = (courseDataDir) => {
   if (!existsSync(courseDataDir)) return;
   const kept = [];

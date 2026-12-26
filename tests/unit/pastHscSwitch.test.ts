@@ -2,7 +2,7 @@ import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } fr
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
-import { stripPastHsc } from '../../scripts/stripPastHsc.mjs';
+import { removeThirdPartyFigures, stripPastHsc } from '../../scripts/stripPastHsc.mjs';
 import { hidePastHsc } from '../../utils/pastHscAccess';
 import { isAdaptedPastQuestion } from '../../utils/pastHscCredit';
 import type { Course } from '../../types';
@@ -45,5 +45,22 @@ describe('past HSC credit', () => {
     expect(isAdaptedPastQuestion({ id: 'prompt-en-158' })).toBe(true);
     expect(isAdaptedPastQuestion({ id: 'prompt-bio-hsc-2023-21a' })).toBe(false);
     expect(isAdaptedPastQuestion({ id: 'prompt-bio-hsc-2023-21a' }, true)).toBe(true);
+  });
+});
+
+describe("other people's figures", () => {
+  it('are left out of published files even when past questions are shown', () => {
+    const copy = mkdtempSync(join(tmpdir(), 'third-party-'));
+    cpSync(join(process.cwd(), 'public/courseData/images'), join(copy, 'images'), {
+      recursive: true,
+    });
+    const names = JSON.parse(
+      readFileSync(join(process.cwd(), 'data/thirdPartyFigures.json'), 'utf8')
+    ) as string[];
+    const before = readdirSync(join(copy, 'images'));
+    expect(names.filter((name) => !before.includes(name))).toEqual([]);
+    removeThirdPartyFigures(copy, names);
+    expect(readdirSync(join(copy, 'images'))).toHaveLength(before.length - names.length);
+    rmSync(copy, { recursive: true, force: true });
   });
 });

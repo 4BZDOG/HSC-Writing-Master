@@ -25,13 +25,12 @@ export const useScenarioImage = (
 
   // A shipped figure that will not load may be a hidden past-paper one, which an admin
   // is still given.
-  const [fallback, setFallback] = useState<{ src: string; url: string } | null>(null);
+  const [fallback, setFallback] = useState<{ src: string; url: string | null } | null>(null);
   const onError = () => {
     const src = ref?.src;
     if (!src || fallback?.src === src) return;
-    void fetchPastFigure(src).then((url) => {
-      if (url) setFallback({ src, url });
-    });
+    // A null url means this reader is not given it: say so rather than draw a broken image.
+    void fetchPastFigure(src).then((url) => setFallback({ src, url }));
   };
 
   useEffect(() => {
@@ -68,6 +67,6 @@ export const useScenarioImage = (
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ref?.id, ref?.updatedAt, ref?.storagePath, shipped]);
 
-  const fetched = fallback && fallback.src === ref?.src ? fallback.url : null;
-  return { url: fetched ?? shipped ?? stored, loading, onError };
+  const tried = fallback && fallback.src === ref?.src ? fallback : null;
+  return { url: tried ? tried.url : (shipped ?? stored), loading, onError };
 };
