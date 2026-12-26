@@ -119,7 +119,7 @@ export const revisionPlanText = (name: string, plan: RevisionPlan): string => {
     lines.push('');
   }
   if (plan.tryNext.length) {
-    lines.push('Questions to try next in Band 6 Writing:');
+    lines.push('Questions to try next in Band 6:');
     plan.tryNext.forEach((q) =>
       lines.push(`- ${q.prompt.question} (${q.topicName}, ${q.prompt.totalMarks} marks)`)
     );
