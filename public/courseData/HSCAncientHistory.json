@@ -10565,6 +10565,58 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "1",
                     "hscSection": "Section I — Cities of Vesuvius – Pompeii and Herculaneum"
+                  },
+                  {
+                    "id": "prompt-ah-practice-02",
+                    "question": "Assess the usefulness of Source B for a historian reconstructing the eruption of AD 79. Support your answer with your own knowledge.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "**Source B**\nPliny the Younger describes the cloud he saw from Misenum, in a letter to the historian Tacitus written about 25 years after the eruption (Letters 6.16, translated from the Latin for this app).\n\n“No tree could express its likeness and shape better than a pine. For it was carried high on what looked like a very long trunk and spread out into a number of branches.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a well-supported judgement about usefulness, weighing the strengths and limits of Source B against accurate other evidence\n6-7 marks: Judges usefulness, with sound weighing of strengths and limits and some other evidence\n4-5 marks: Explains some strengths or limits of Source B, with limited other evidence\n2-3 marks: Describes what Source B shows or identifies a feature of the eruption\n1 mark: Makes a general statement",
+                    "keywords": [
+                      "eyewitness",
+                      "reliability",
+                      "Plinian eruption",
+                      "pyroclastic",
+                      "Misenum",
+                      "Pliny the Younger"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Pliny was about 17, watched from across the bay, and wrote decades later at Tacitus’s request, mainly about his uncle’s death.",
+                      "Strong answers use volcanology: the column matches what is now called a Plinian eruption, and deposits show later pyroclastic surges.",
+                      "The date is debated: the traditional 24 August comes from the manuscripts of this letter, while some finds, including a charcoal inscription, have been read as pointing to October. Credit either view if it is supported."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Pliny the Younger died in the eruption.",
+                      "Calling the source useless because it was written later, without weighing what it does show."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-02-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Source B is very useful for the first stage of the eruption, though it cannot reconstruct the whole event. Pliny saw the column himself from Misenum, across the Bay of Naples, and his comparison with a pine tree gives its shape: a tall trunk that spread out at the top. Volcanologists have found this matches the behaviour of explosive columns, so much that such events are now called Plinian eruptions. The thick layer of pumice over Pompeii, carried south-east by the wind, fits a high column that spread and dropped material.\n\nIts limits come from distance, age and purpose. Pliny was about seventeen and wrote some 25 years later, so details may have been shaped by memory and by what he heard afterwards. He was answering Tacitus’s request for an account of his uncle’s death, so he had reason to present the elder Pliny as calm and brave. From Misenum he could not see conditions inside Pompeii or Herculaneum, and he says nothing that names either town’s fate in this extract. The surges that killed people at Herculaneum and later at Pompeii are known mainly from the deposits and human remains. The traditional date of 24 August, taken from the letter’s manuscripts, has been questioned, partly because of a charcoal inscription dated in October, although this is debated.\n\nOverall it is an outstanding source for what the eruption looked like and its early sequence, but a historian must join it to archaeology and volcanology to explain what happened on the ground.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-02-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Source B is useful because Pliny was an eyewitness. He describes the cloud as like a pine tree, which shows it went high and spread out. This is what we call a Plinian eruption. However, he wrote it 25 years later so he may have forgotten some things, and he was at Misenum so he was not in Pompeii. Archaeology shows pumice and ash at Pompeii. So it is useful but needs other evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-02-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Pliny says the cloud looked like a pine tree with a trunk and branches. This shows the eruption had a big cloud. He saw it happen so it is true.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -10937,6 +10989,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ah-2022-1.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ah-practice-03",
+                    "question": "Assess how far the different ways Pompeii and Herculaneum were buried affect what each site can tell historians.",
+                    "verb": "ASSESS",
+                    "totalMarks": 10,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "10 marks: Sustains a reasoned judgement that links how each site was buried to specific surviving evidence and its limits\n8-9 marks: Gives a sound judgement with accurate evidence from both sites\n5-7 marks: Explains some links between burial and survival, with uneven coverage or judgement\n3-4 marks: Describes the burial or finds of one or both sites\n1-2 marks: Makes general points",
+                    "keywords": [
+                      "pyroclastic surge",
+                      "pumice",
+                      "preservation",
+                      "carbonised",
+                      "body casts",
+                      "excavation"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Strong answers also note factors other than burial: early tunnelling, the modern town over Herculaneum, early excavation methods and later damage."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying both towns were buried by lava.",
+                      "Listing finds without linking them to the way they were preserved."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-03-s1",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The manner of burial has a large effect on what each site reveals, although it is not the only factor.\n\nPompeii, south-east of Vesuvius, was first covered by falling pumice and ash, and then by surges, to a depth of roughly four to six metres. Roofs collapsed under the weight and much wood decayed, but the shallow covering made wide excavation possible. Historians can therefore study streets, the Forum, shops, workshops and hundreds of houses together, along with painted election notices and graffiti. This suits questions about how a whole town worked. The fine ash also set around bodies, and Fiorelli’s plaster casts preserve posture and clothing folds that a skeleton cannot.\n\nHerculaneum lay west of the volcano and was hit by very hot surges and flows that eventually buried it about twenty metres deep. Heat carbonised organic material and the deep deposit sealed it, so wooden furniture, doors, food and the papyrus rolls of the Villa of the Papyri survived. The skeletons found at the ancient shoreline give evidence about health and diet. This makes Herculaneum especially valuable for domestic life and objects that have vanished at Pompeii.\n\nThe same depth limits it. Much of the town remains under modern Ercolano, so historians see only part of it and must be careful about drawing conclusions about the whole community. Other influences matter too. Bourbon tunnelling removed objects without recording their position, and exposed buildings at both sites have since been damaged by weather, tourism and poor restoration.\n\nOn balance, burial largely explains why Pompeii is stronger for the breadth of urban life and Herculaneum for fine organic detail. It does not decide everything, because what survived in AD 79 has been filtered again by nearly three centuries of excavation. The two sites are best used together.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-03-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Pompeii was buried in pumice and ash, which was not very deep, so a lot has been excavated. We can see streets, shops and graffiti, and there are body casts. Herculaneum was buried very deep by a pyroclastic surge, which carbonised wood and food, so they survived. But it is harder to dig because of the modern town. So each site tells us different things.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-03-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Pompeii was covered in ash and Herculaneum in mud. Archaeologists found bodies and houses.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -11487,6 +11589,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "2",
                     "hscSection": "Section I — Cities of Vesuvius – Pompeii and Herculaneum"
+                  },
+                  {
+                    "id": "prompt-ah-practice-01",
+                    "question": "Using Source A and your own knowledge, explain how public building could raise a family’s standing in Pompeii.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "**Source A**\nDedication of a public building beside the Forum at Pompeii, early first century AD (CIL X 810). Translated from the Latin for this app.\n\n“Eumachia, daughter of Lucius, public priestess, in her own name and that of her son, Marcus Numistrius Fronto, built at her own expense the chalcidicum, the covered passage and the porticoes in honour of Augustan Concord and Piety, and also dedicated them.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains clearly how paying for public building raised a family’s standing, using details of Source A and accurate further knowledge\n4 marks: Explains how building raised standing, with sound use of Source A and some further knowledge\n3 marks: Describes links between the building and status, with some use of Source A\n2 marks: Identifies relevant features of Source A or of public life\n1 mark: Makes a relevant general point",
+                    "keywords": [
+                      "benefaction",
+                      "public priestess",
+                      "Eumachia",
+                      "Forum",
+                      "patronage",
+                      "inscription"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Women could not vote or hold magistracies, so a public priesthood and benefaction were routes to prominence.",
+                      "Credit the naming of the son, whose political career could gain from the gift, and the link to imperial virtues.",
+                      "Scholars disagree about whether this son is the Marcus Numistrius Fronto who held local office, and about what the building was used for. Do not require either point."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Eumachia was elected as a magistrate.",
+                      "Retelling the source without explaining how the gift brought standing."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-01-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Source A shows Eumachia paying for a large building beside the Forum and putting her own name and office on it. Paying for something the whole town used turned private wealth into public honour, because everyone passing through the busiest part of Pompeii would read who had given it. She names her son, Marcus Numistrius Fronto, so the gift also advertised him. Women could not vote or stand for office, but a son of a generous family could seek magistracies, and voters would remember the benefaction. Dedicating it to Augustan Concord and Piety tied the family to the values promoted by the imperial house, much as Livia’s building did in Rome. The fullers later set up a statue of Eumachia inside the building, which suggests that the gift earned her lasting respect and useful supporters. Building therefore gave a family visibility, loyalty and political credit that wealth kept at home could not.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Source A says Eumachia was a public priestess and built porticoes with her own money. This would make people think highly of her because it was expensive. Her son is named too, so he would be respected. Women in Pompeii could be priestesses.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Rich people in Pompeii built things.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24652,6 +24806,59 @@
                     "hscQuestionNumber": "11(d)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option G: Spartan society to the Battle of Leuctra 371 BC"
+                  },
+                  {
+                    "id": "prompt-ah-practice-06",
+                    "question": "Assess how effectively the Spartan system of government prevented any one person or group from holding too much power. Use evidence from ancient sources in your answer.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Sustains a reasoned judgement about the checks in the system, supported by accurate detail and well-used sources\n10-12 marks: Makes a sound judgement supported by accurate detail and some sources\n7-9 marks: Explains the roles of several bodies with some judgement about checks\n4-6 marks: Describes features of government\n1-3 marks: Makes general statements",
+                    "keywords": [
+                      "ephors",
+                      "gerousia",
+                      "ekklesia",
+                      "dual kingship",
+                      "Great Rhetra",
+                      "Aristotle",
+                      "oligarchy"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Expect kings, ephors, gerousia and ekklesia, the Great Rhetra and its rider, and examples of checks in action.",
+                      "Strong answers note that only Spartiates took part, so helots and perioikoi had no share."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the ephors as hereditary.",
+                      "Describing each body without assessing how one restrained another."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-06-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Sparta’s government was quite effective at stopping a king from becoming a tyrant, but much less effective at stopping a small group of older and influential men from directing affairs, and it gave nothing to most of the population.\n\nThe first check was the dual kingship. Two kings, from the Agiad and Eurypontid families, shared military and religious duties, so each could watch and rival the other. Their quarrels were real: Cleomenes I engineered the removal of Demaratus. After a dispute between two kings on campaign, Herodotus reports that only one was to lead an army at a time.\n\nThe five ephors were the strongest restraint. Elected from the citizens for one year, they supervised the kings, could bring charges against them and exchanged oaths with them each month, according to Xenophon. Leotychidas was tried for taking a bribe and went into exile, and the regent Pausanias was pursued by the ephors when suspected of plotting. Their annual term limited any one ephor. Yet as a board they held great power with little immediate check, and Aristotle complains that they could be poor men open to bribery whose authority was close to tyranny.\n\nThe gerousia was the council of elders: both kings sat in it beside twenty-eight others aged at least sixty, chosen for life by shouting in the assembly. It prepared business and judged serious cases. Life membership gave it stability but also independence from the people, and Aristotle criticises both the method of election and the lack of accountability.\n\nThe ekklesia of Spartiates over thirty elected officials and voted on war and peace, so it was not powerless. The debate in Thucydides in 432 BC shows the ephor Sthenelaidas putting the question and the assembly deciding for war against the advice of King Archidamus. That example shows a king could be overruled. However, the rider to the Great Rhetra allowed the elders and kings to set aside a crooked decision, and ordinary citizens seem to have had limited chance to debate.\n\nOverall, the system succeeded in dividing authority so that no individual could rule alone for long. Ancient writers praised this mixture, and Sparta’s reputation for stability supports them. The sources need care, since most were written by outsiders such as Herodotus, Thucydides, Xenophon and Aristotle, some admiring and some critical. The balance was also narrow. It operated among Spartiates only, a shrinking body, while perioikoi and helots had no vote. It therefore prevented personal domination far better than it prevented domination by a privileged few.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-06-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Sparta divided power between several bodies, and this mostly stopped one person from taking over. There were two kings from two royal families, so each could check the other. Cleomenes and Demaratus show that they could be rivals. The five ephors were elected each year and watched the kings. They could put them on trial, for example Leotychidas, who was accused of taking a bribe and went into exile. The gerousia was made up of the two kings and twenty-eight older men who served for life, and it prepared business for the assembly. The assembly of Spartiates voted by shouting and could decide on war, as it did in 432 BC. However, the elders and kings could overrule a crooked decision. Aristotle criticised the ephors because they could be bribed and had a lot of power. Overall the system limited the kings well, but it did not limit the ephors as much, and only Spartiates had any say.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-06-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Sparta had two kings who led the army. There were ephors and a gerousia of old men. The assembly voted on things.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -25175,6 +25382,53 @@
                     "hscQuestionNumber": "11(d)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option G: Spartan society to the Battle of Leuctra 371 BC"
+                  },
+                  {
+                    "id": "prompt-ah-practice-04",
+                    "question": "Outline how membership of a syssition (common mess) shaped the life of a Spartiate man.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Outlines several main features of mess membership and their effect on a Spartiate’s life\n3 marks: Outlines some features and at least one effect\n2 marks: Identifies features of the mess\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "syssitia",
+                      "Spartiate",
+                      "kleros",
+                      "citizenship",
+                      "mess"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Admission by members’ vote, daily shared meals, a required contribution from the kleros, and loss of citizen rights for those who could not pay (see Plutarch, Lycurgus 12, and Aristotle, Politics 2)."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying helots were members of the mess."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-04-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "At about twenty a young man sought admission to a mess of around fifteen, and the members voted on him. He ate with them daily, even after marriage, which tied him to these men more than to his household and built the trust needed in battle. He had to supply a monthly share of food such as barley and wine from his land, worked by helots. A man who could not contribute lost his full citizen status.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-04-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Spartiates ate together in messes and had to bring food each month.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Spartans ate together.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25700,6 +25954,57 @@
                     "hscQuestionNumber": "11(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option G: Spartan society to the Battle of Leuctra 371 BC"
+                  },
+                  {
+                    "id": "prompt-ah-practice-05",
+                    "question": "Using Source C and your own knowledge, explain how religious observance could affect Spartan military decisions.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "**Source C**\nHerodotus, Histories 6.106, on the Spartan reply when Athens asked for help against the Persians in 490 BC (translated by G. C. Macaulay).\n\n“it was impossible for them to do so at once, since they did not desire to break their law … for it was the ninth day of the month, and on the ninth day they said they would not go forth … nor until the circle of the moon should be full.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains clearly how religious observance shaped military decisions, integrating Source C with accurate examples and some awareness of other motives or interpretations\n4-7 marks: Explains or describes the influence of religion on war, with some use of Source C\n1-3 marks: Identifies features of Source C or of Spartan religion",
+                    "keywords": [
+                      "Karneia",
+                      "Apollo",
+                      "sacrifice",
+                      "omens",
+                      "Herodotus",
+                      "piety"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit the Karneia delay before Thermopylae (Herodotus 7.206) and the waiting for favourable sacrifices at Plataea (9.61–62).",
+                      "Strong answers consider whether religion was also a convenient reason for delay.",
+                      "Herodotus does not name the Karneia at 6.106; linking the delay to it is a modern inference. He does name it at 7.206."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the Spartans refused to help Athens at all. Their force set out after the full moon and arrived after Marathon."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-05-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Source C shows Spartans putting a religious rule ahead of an urgent request. Herodotus says they would not march on the ninth day, before the moon was full, although Athens faced a Persian landing. The month is usually linked with the Karneia, a festival of Apollo during which campaigning was restricted. Sparta did send troops once the moon was full, but they reached Attica after the battle of Marathon.\n\nThe same concern appears in 480 BC, when the Karneia is given as the reason only an advance force under Leonidas went to Thermopylae, with the main army to follow. At Plataea in 479 BC Pausanias held his men under Persian missiles until the sacrifices were favourable. Kings took animals and sacred fire on campaign and sacrificed at the border, turning back if the signs were bad. Religion could therefore set the timing, size and movement of Spartan armies.\n\nIt may not be the whole explanation. Sparta was wary of sending soldiers far from home while the helots might revolt, and some historians suspect that a festival was a useful reason for caution. Herodotus also wrote decades later, partly from Athenian informants who may have had reason to stress Spartan slowness. Still, the repeated pattern suggests that the Spartans took religious duty seriously and that it was a real limit on military action, even when other interests pointed the same way.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-05-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Source C shows the Spartans would not leave until the full moon, so they were late to help Athens at Marathon. This is probably linked to the Karneia festival for Apollo. They also did sacrifices before battle to see if the gods approved. So religion affected when they fought.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-05-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Spartans were religious and waited for the full moon. They made sacrifices to the gods.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27770,7 +28075,57 @@
               {
                 "id": "dp-ah-12-historical-personalities-egypt-hatshepsut-2-3",
                 "description": "Claim to the throne and succession, including the Divine Birth and Coronation reliefs",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-practice-09",
+                    "question": "Explain how the Divine Birth and coronation reliefs at Deir el-Bahri supported Hatshepsut’s claim to rule.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how specific scenes from both sets of reliefs supported her claim to rule\n5 marks: Explains how scenes from both sets of reliefs supported her claim, with less detail on one\n4 marks: Describes scenes from the reliefs with some explanation of their purpose\n3 marks: Describes features of the reliefs with a limited link to her claim\n2 marks: Identifies features of the reliefs or of her claim\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "Divine Birth",
+                      "Amun",
+                      "legitimacy",
+                      "Thutmose I",
+                      "Deir el-Bahri",
+                      "propaganda"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Amun, in the form of Thutmose I, visits Queen Ahmose; Khnum fashions the child and her ka; Thutmose I is shown presenting her as his successor."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the coronation presentation by Thutmose I as a reliable record of events."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-09-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The Divine Birth reliefs show Amun taking the form of Thutmose I and visiting Queen Ahmose, so Hatshepsut is presented as the daughter of the chief god. Khnum shapes the child and her ka on his wheel, showing that the gods intended her from the start. This answered the problem that a woman was ruling while Thutmose III was also king: opposing her would mean opposing Amun. The coronation scenes add a human line of authority by showing Thutmose I presenting her to the court as his heir. Together they claim both divine and royal legitimacy. They are best read as a statement made after she took power, not as a record that she was chosen in her father’s lifetime.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-09-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The reliefs show that Amun was her real father and that Thutmose I chose her to be king. This made her look legitimate because Egyptians believed the king was chosen by the gods. They are propaganda.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-09-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The reliefs are at Deir el-Bahri and show her birth.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -28172,6 +28527,55 @@
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-practice-10",
+                    "question": "Assess the importance of the expedition to Punt for Hatshepsut as king. Support your answer with evidence.",
+                    "verb": "ASSESS",
+                    "totalMarks": 10,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "10 marks: Makes a sustained, reasoned assessment of the religious, economic and political importance of the expedition, using detailed evidence and recognising its limits\n8-9 marks: Assesses several kinds of importance with sound evidence\n5-7 marks: Explains some importance with some evidence\n3-4 marks: Describes the expedition\n1-2 marks: Makes general statements",
+                    "keywords": [
+                      "Punt",
+                      "incense",
+                      "Amun",
+                      "trade",
+                      "Deir el-Bahri",
+                      "prestige"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Year 9; reliefs on the middle colonnade at Deir el-Bahri; incense and myrrh trees, ebony, ivory and gold; offerings to Amun."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling it a military conquest."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-10-s1",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The expedition to Punt, dated to about Year 9, mattered to Hatshepsut because it showed that she could do what a successful king was expected to do: serve the gods, bring wealth to Egypt and extend its reputation.\n\nReligiously, the reliefs at Deir el-Bahri say that Amun himself directed the voyage. Its most valued cargo was incense and living trees for temple offerings, shown being presented to the god. Carrying out Amun’s wish supported her claim that he had chosen her, which was especially useful for a woman holding kingship alongside Thutmose III.\n\nEconomically, the ships are shown loaded with myrrh, ebony, ivory, gold and animals. These goods supplied temples and the court and showed that Egypt could reach a distant source directly, without relying on intermediaries. Earlier Egyptians had sailed to Punt, but the reliefs present her expedition as an outstanding achievement.\n\nPolitically, the scenes show the ruler of Punt and his wife receiving the Egyptians under the official Nehsi, and present the exchange as homage to Egypt. Placing this on her mortuary temple made a peaceful venture part of her permanent image as a powerful king, alongside claims of military action elsewhere.\n\nThe evidence has limits. It comes mainly from her own monument, so it is designed to praise. What may have been trade between partners is shown as tribute, and the scale of the voyage cannot be checked independently. Its importance to her image is therefore surer than its exact economic value.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-10-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Hatshepsut sent ships to Punt and they brought back incense trees, ebony, gold and animals. This was important because the incense was for Amun and it made Egypt richer. It also made her look like a good king. It is shown on her temple at Deir el-Bahri.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-10-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Hatshepsut sent an expedition to Punt and got trees and other goods.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -37722,6 +38126,58 @@
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option J: Rome – Agrippina the Younger",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-08",
+                    "question": "Evaluate the part played by family connections in both the rise and the fall of Agrippina the Younger. Support your answer with evidence from relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Sustains a judgement about family connections across rise and fall, weighs other factors and uses sources well\n10-12 marks: Makes a sound judgement about both, with accurate evidence and some sources\n7-9 marks: Explains how family affected her career, with some judgement\n4-6 marks: Describes her family and career\n1-3 marks: Makes general statements",
+                    "keywords": [
+                      "Germanicus",
+                      "Claudius",
+                      "Nero",
+                      "Augusta",
+                      "Julio-Claudian",
+                      "Pallas",
+                      "Tacitus"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-02",
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Credit other factors: her own political skill, allies such as Pallas, Seneca and Burrus, and Nero’s wish for independence."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing her with her mother, Agrippina the Elder.",
+                      "Narrating her life without evaluating the role of family."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-08-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Family connections were the foundation of Agrippina’s rise and a central cause of her fall, but it was her use of them, and her son’s reaction, that decided the outcome.\n\nHer birth gave her unusual status. She was a daughter of the popular general Germanicus, a great-granddaughter of Augustus and a sister of the emperor Gaius. Under Gaius she and her sisters received public honours, including appearances on coins. Yet the same closeness was dangerous. In AD 39 she was exiled for alleged involvement in a conspiracy with Lepidus, which shows that imperial blood made a person both important and suspect.\n\nRecall under her uncle Claudius and marriage to him in AD 49 turned status into power. Tacitus says the freedman Pallas argued that she would bring Germanicus’s grandson into the Claudian house. The title Augusta followed in AD 50, and Claudius adopted her son, who became Nero and moved ahead of Britannicus. Family alone did not achieve this. She built support through Pallas, had Seneca recalled to teach Nero and supported Burrus as prefect of the Praetorian Guard. When Claudius died in AD 54, an event ancient writers blame on her, these preparations secured her son’s succession.\n\nAt first her position as the emperor’s mother was at its height, and coins of AD 54 show her facing Nero. The same relationship then became the source of conflict. Her authority depended on a son who was growing up, taking advice from Seneca and Burrus and resisting her control. Tacitus reports that she threatened to back Britannicus, whose claim also rested on family. Britannicus died in AD 55, which ancient writers blame on Nero, and Agrippina then lost her bodyguard and was moved out of the palace. Because she carried the prestige of Augustus and Germanicus, she could not simply be ignored as an ordinary parent could. Nero had her killed in AD 59.\n\nThe ancient sources, Tacitus, Suetonius and Cassius Dio, were written later and tend to present an ambitious woman working through sex and scheming, so motives should be treated with caution. Coins and inscriptions confirm the public honours more securely than private plots.\n\nOverall, family connections were necessary for both rise and fall. Without them she could not have married Claudius or been worth killing. They were not sufficient: her political skill turned them into influence, and Nero’s desire to rule alone turned that influence into a threat.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-08-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Family connections were very important to Agrippina. She was the daughter of Germanicus, a great-granddaughter of Augustus and the sister of Gaius, which gave her high status. This could also be dangerous, because Gaius exiled her in AD 39 for being part of a plot. Claudius brought her back, and in AD 49 she married him even though he was her uncle. She was given the title Augusta and Claudius adopted her son Nero, who went ahead of Britannicus. This helped her rise, and Pallas also supported her. When Nero became emperor in AD 54 she had a lot of power and appeared with him on coins. Later Nero did not like her controlling him. Tacitus says he took away her guards and moved her out of the palace, and in AD 59 he had her killed. So family was important in both her rise and fall. Tacitus says she was very ambitious, but he may be biased.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-08-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Agrippina came from an important family. She married Claudius and was the mother of Nero. Nero killed her.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -38109,6 +38565,57 @@
                     "hscQuestionNumber": "22(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option J: Rome – Agrippina the Younger"
+                  },
+                  {
+                    "id": "prompt-ah-practice-07",
+                    "question": "Assess the value and limitations of Source D for a historian investigating the death of Agrippina the Younger. Support your answer with other relevant evidence.",
+                    "verb": "ASSESS",
+                    "totalMarks": 10,
+                    "scenario": "**Source D**\nTacitus, Annals 14.8, on the killing of Agrippina in AD 59 (translated by A. J. Church and W. J. Brodribb).\n\n“The assassins closed in round her couch, and the captain of the trireme first struck her head violently with a club.” Tacitus then reports her last demand, “Smite my womb,” after which “with many wounds she was slain.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "10 marks: Makes a well-reasoned judgement on both value and limitations, using features of Source D and accurate other evidence\n8-9 marks: Judges value and limitations with support from other evidence\n5-7 marks: Explains some value and some limitations\n3-4 marks: Describes the source or the death with little assessment\n1-2 marks: Makes general points",
+                    "keywords": [
+                      "Tacitus",
+                      "Suetonius",
+                      "Cassius Dio",
+                      "reliability",
+                      "Anicetus",
+                      "bias"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "markerNotes": [
+                      "Tacitus wrote about half a century later, under Trajan or early in Hadrian’s reign, from earlier writers. The last words are dramatic and cannot be checked. Cassius Dio reports a similar cry, and the play Octavia has a similar motif, so the idea was not necessarily Tacitus’s invention.",
+                      "Suetonius and Cassius Dio agree that Nero had her killed but differ on details."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Tacitus witnessed the event.",
+                      "Rejecting the whole account because one speech is dramatic."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-07-s1",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Source D is valuable for showing that Agrippina was killed violently by men acting for Nero, and for showing how a leading Roman historian wanted her death remembered. It is weaker as a record of exact words and actions.\n\nIts value lies in Tacitus’s access and method. As a senator writing in the early second century he could draw on earlier historians and records, and he sometimes notes where his sources disagree. The naval setting of the killers fits his account that Anicetus, commander of the fleet at Misenum, carried out the plan after a collapsing boat failed. Suetonius and Cassius Dio also hold Nero responsible, so the central event is well supported.\n\nThe limitations are serious. Tacitus was not there, and wrote more than fifty years later. Few people were present, and the killers had little reason to report faithfully. The command to strike her womb is a memorable piece of drama that links her death to the son she bore, and it serves Tacitus’s theme of a corrupt dynasty. His hostility to imperial power and to powerful women shapes the portrait, although here she shows courage. Suetonius and Dio are later again and may share earlier sources, so their agreement is not fully independent confirmation. Her own memoirs, which Tacitus cites elsewhere (Annals 4.53), are lost.\n\nOverall, a historian can rely on Source D for the fact and broad manner of a political murder, but should treat the dialogue and staging as interpretation. It is as much evidence for Roman attitudes to Nero and Agrippina as for the night itself.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-07-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Source D is useful because Tacitus gives details about how she was killed with a club and swords. Suetonius also says Nero killed her. But Tacitus was not there and wrote later, so the last words might be made up. He was also biased against emperors and women. So it has value and limitations.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-07-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Source D says Agrippina was hit on the head and stabbed. This shows Nero had her killed.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -47020,6 +47527,61 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option I: The Augustan Age 44 BC − AD 14",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-11",
+                    "question": "Assess the claim that Augustus handed control of the state back to the Senate and people. Use Source E and other evidence in your answer.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "**Source E**\nAugustus’s own account of the years 28 and 27 BC and his position afterwards, from the Res Gestae, chapter 34 (translated by F. W. Shipley).\n\n“I transferred the republic from my own control to the will of the senate and the Roman people.”\n\n“After that time I took precedence of all in rank, but of power I possessed no more than those who were my colleagues in any magistracy.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a well-reasoned judgement on the claim, with deep and accurate knowledge, critical use of Source E and other sources, and a cohesive argument\n16-20 marks: Makes a reasoned judgement with detailed knowledge and sound use of Source E and other sources\n11-15 marks: Gives some judgement with relevant knowledge and some use of sources\n6-10 marks: Describes relevant events or powers with little judgement\n1-5 marks: Makes general statements",
+                    "keywords": [
+                      "principate",
+                      "settlement",
+                      "imperium",
+                      "tribunicia potestas",
+                      "auctoritas",
+                      "Res Gestae",
+                      "Senate"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "markerNotes": [
+                      "Shipley’s “rank” translates a word now usually read as auctoritas (influence).",
+                      "Expect the settlements of 27 and 23 BC, provincial command and the army, tribunician power, auctoritas, and later titles.",
+                      "Strong answers treat the Res Gestae as self-presentation and compare Tacitus, Suetonius and Cassius Dio, and may note differing modern views such as Syme’s."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Augustus became a dictator.",
+                      "Accepting or rejecting Source E without weighing its purpose."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-11-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The claim in Source E is true in form but misleading in substance. Augustus returned offices, procedures and dignity to the Senate and people, yet he kept the means to decide anything that mattered. The settlement was less a surrender of control than a way of making control acceptable.\n\nThere was something real in the transfer. By 28 BC Octavian held extraordinary power as the victor of the civil wars. In 27 BC he gave up control of the state, elections continued, magistrates took office each year and the Senate met, debated and governed provinces through proconsuls. After the violence of the triumvirate, this restoration of regular government was a significant change. The Senate’s grant of the name Augustus and of honours at his house show that it was still the body that formally conferred status.\n\nThe same settlement, however, gave him a large province made up of regions such as Spain, Gaul and Syria, where most legions were stationed. Command there was for a fixed term but it was renewed. A Senate without an army could not realistically take back what it had received. His continuous consulship until 23 BC also kept him at the head of the magistrates, which strains the statement that he had no more power than his colleagues.\n\nThe settlement of 23 BC shows both adjustment and continuity. He gave up the annual consulship, opening it to others, but received tribunician power, which let him convene the Senate, propose laws and veto without holding the office of tribune, and a proconsular command that was greater than that of other governors and did not lapse inside the city. These powers were separated from the offices that had traditionally limited them. Under the Republic a magistrate had an equal colleague and a short term. Augustus had neither restraint in practice.\n\nHis informal power was as important as his legal power. Source E itself says he exceeded all in rank, using the idea of auctoritas. He controlled enormous wealth, paid veterans, commanded the loyalty of soldiers and held a network of clients across the empire. He later became pontifex maximus in 12 BC and was hailed as father of his country in 2 BC. He revised the membership of the Senate more than once, which shaped the body to which he claimed to have handed control. His promotion of family members such as Gaius and Lucius as future leaders also suggests that he expected his position to outlast him.\n\nThe nature of Source E matters. The Res Gestae was Augustus’s own record, completed near the end of his life and displayed outside his mausoleum. It was written to justify a career and it leaves out what did not serve that purpose, including the proscriptions. It is still valuable, because it shows the language in which he wished power to be understood and which contemporaries were expected to accept. Velleius Paterculus echoes the theme of restoration. Tacitus, writing about a century later, argues instead that Augustus won over soldiers with gifts and the people with grain and gradually drew to himself the functions of Senate, magistrates and laws. Suetonius reports that he twice considered restoring the Republic and decided against it. Cassius Dio treats the offer of 27 BC as a staged performance. These later writers had the advantage of knowing that monarchy continued, which may have made it look more planned than it was.\n\nModern historians also differ. Ronald Syme stressed the seizure of power by a faction behind republican forms, while it can also be argued that the arrangement developed through negotiation and that many senators and citizens welcomed stability. That welcome is important: the system lasted partly because it offered real honours and careers to the elite.\n\nOverall, the claim should be accepted only in a narrow sense. Augustus restored the working of republican institutions and gave the Senate a continuing role, but he did not give it back the power to govern independently of him. Control of the army, money, and powers without normal limits made him the dominant figure, and the language of restoration was itself one of the strongest supports of that dominance.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-11-s2",
+                        "source": "AI",
+                        "mark": 16,
+                        "answer": "Augustus claimed in the Res Gestae that he transferred the republic back to the Senate and people. There is some truth in this. In 27 BC he gave up the extraordinary control he had held after the civil wars, and received the name Augustus and other honours from the Senate. Elections still happened, consuls were still chosen and the Senate still met and governed some provinces through proconsuls. This looked like a return to the Republic after years of violence.\n\nHowever, he did not really give up power. He was given a large province including Spain, Gaul and Syria, where most of the army was. He also kept being consul until 23 BC. In 23 BC he gave up the consulship but received tribunician power, which let him call the Senate and veto, and a greater proconsular command. He held these powers without being limited in the way magistrates had been in the Republic. He also had great wealth, the loyalty of soldiers and what he called rank above everyone else. Later he became pontifex maximus and father of his country.\n\nSource E is useful because it shows how Augustus wanted to be seen. It is limited because he wrote it himself to justify his career. Tacitus gives a different view, saying that Augustus won over soldiers and people with gifts and grain and slowly took over the jobs of the Senate, magistrates and laws. Tacitus wrote much later and was critical of emperors.\n\nOverall, I think the claim is mostly not true. Augustus restored the institutions of the Republic, but he stayed in control of the most important parts, especially the army.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-11-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Augustus became the first emperor. He said he gave power back to the Senate in Source E but he kept the army. He had many titles. The Senate still existed but he was more powerful.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -48207,6 +48769,61 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option J: The Julio-Claudians AD 14−69",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-12",
+                    "question": "Evaluate the view that the character of each emperor, more than the system Augustus left behind, determined how Rome was governed from AD 14 to 68. Support your answer with evidence from relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a well-reasoned judgement on the view across the period, with deep and accurate knowledge, critical use of sources and a cohesive argument\n16-20 marks: Makes a reasoned judgement with detailed knowledge of several reigns and sound use of sources\n11-15 marks: Gives some judgement with relevant knowledge and some sources\n6-10 marks: Describes reigns or features of government with little judgement\n1-5 marks: Makes general statements",
+                    "keywords": [
+                      "principate",
+                      "Tiberius",
+                      "Gaius",
+                      "Claudius",
+                      "Nero",
+                      "Praetorian Guard",
+                      "freedmen",
+                      "Tacitus",
+                      "Suetonius"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-03",
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Expect all four emperors, and continuity in army, Praetorians, household officials, Senate and finances.",
+                      "Strong answers question the character portraits in Tacitus and Suetonius and use other evidence such as inscriptions and the Claudian speech on Gallic senators."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing four biographies with no judgement.",
+                      "Accepting stories of madness without comment."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-12-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Character made a large difference to the tone of each reign and to the safety of those near the emperor, but the system Augustus left did more to determine how Rome was governed. Indeed, the system explains why character could matter so much: it placed great power in one person with no reliable legal way to restrain or remove him.\n\nThe view has strong support. Tiberius, an experienced and reserved commander, at first deferred to the Senate, then withdrew to Capri in AD 26, leaving room for the praetorian prefect Sejanus. His suspicion and the treason trials that followed damaged relations with senators. Gaius came to power with great popularity and little experience, and his behaviour towards the elite was remembered as arrogant and cruel. Claudius, scholarly and long kept from public life, relied on capable freedmen such as Narcissus and Pallas, took an active part in law and administration and argued for admitting men from Gaul to the Senate. Nero devoted himself increasingly to performance and building, removed rivals and advisers, and lost the confidence of governors and armies. These differences affected who had influence, who was in danger and which projects were pursued.\n\nYet much stayed the same across very different personalities. Every ruler held the tribunician power and command over the armies that Augustus had assembled. Provinces continued to be governed by senators and equestrians, taxes were collected, legions guarded the frontiers and the imperial household managed money and correspondence. When Tiberius stayed away for years and when Nero was absorbed in other interests, routine government largely continued. Claudius’s use of freedmen extended an Augustan habit of governing through the household rather than inventing a new method.\n\nThe system also shaped events that personality alone cannot explain. The Praetorian Guard, organised by Augustus, made and unmade emperors: the officer Cassius Chaerea led the killing of Gaius, and the Guard then raised Claudius to power and received a payment. Uncertainty over succession, built into a position that was not formally hereditary, encouraged family rivalry under each ruler, from the fate of Germanicus’s family to the death of Britannicus. The Senate, keeping its dignity but not real independence, tended towards flattery and then conspiracy, as in the Pisonian plot of AD 65. In AD 68 the revolt of Vindex and the rise of Galba showed that support from armies was the true basis of rule, which Tacitus calls the revealing of a secret of empire.\n\nThe sources affect the question. Tacitus and Suetonius give much attention to character because Roman biography and history explained events through virtue and vice. Both wrote after the dynasty had ended, under emperors who could benefit from comparison with it, and Suetonius collects striking anecdotes. Stories of madness under Gaius or vanity under Nero may contain truth but are difficult to measure. Inscriptions, coins and the surviving text of Claudius’s speech about the Gauls show government working in a more regular way than the literary accounts suggest. Josephus is valuable for the detail he gives about the death of Gaius and the choice of Claudius.\n\nSome modern historians therefore separate the drama of the court from the government of the empire, where many provinces experienced considerable continuity. That distinction can be pushed too far, since a ruler’s decisions about war, taxation or officials reached well beyond Rome, as the grievances behind the revolts in Britain in AD 60 or 61 and Judaea in AD 66 suggest, though local officials were also to blame.\n\nOn balance, the view is only partly persuasive. Character determined how harshly, how openly and through whom each emperor used power. The Augustan system determined what that power was, who could challenge it and why each reign faced the same problems of army, Senate and succession. The two cannot be fully separated, but the lasting pattern of government owed more to the system than to any one man.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-12-s2",
+                        "source": "AI",
+                        "mark": 16,
+                        "answer": "The emperors between AD 14 and 68 had very different characters, and this affected how Rome was governed. Tiberius was reserved and suspicious. In AD 26 he went to Capri, which let the praetorian prefect Sejanus gain a lot of power, and there were many treason trials. Gaius was remembered as cruel and arrogant towards senators. Claudius relied on freedmen such as Narcissus and Pallas, worked hard on law and supported allowing men from Gaul into the Senate. Nero was more interested in performing and building, and he got rid of people who opposed him. This supports the view that character mattered.\n\nHowever, the system Augustus left was also very important. Every emperor had tribunician power and control of the armies. Provinces were still governed by senators and equestrians and taxes were still collected, even when Tiberius was away. The Praetorian Guard, which Augustus had organised, helped kill Gaius and made Claudius emperor. There was no clear law about succession, so family members were often rivals, such as Britannicus and Nero. The Senate had dignity but little power, so some senators flattered the emperor and others plotted, as in AD 65. In AD 68 the armies showed that they could choose an emperor.\n\nTacitus and Suetonius focus on the personalities of the emperors and wrote after the dynasty ended, so they may exaggerate their faults. Inscriptions and Claudius’s speech about the Gauls show a more normal side of government.\n\nOverall, both were important. Character affected how each emperor behaved, but the system decided what powers they had and what problems they faced, so I partly agree with the view.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-12-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Tiberius, Gaius, Claudius and Nero were different emperors. Augustus set up the principate.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },

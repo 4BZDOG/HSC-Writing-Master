@@ -9589,6 +9589,60 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-practice-01",
+                    "question": "Construct a Python function `parse_locker(code)` that returns the row letter and the locker number as a tuple if the code is valid, and `None` if it is not.",
+                    "verb": "CONSTRUCT",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A parcel locker accepts a code typed on a keypad. A valid code is a row letter from A to F, a hyphen, then a two-digit locker number from 01 to 20, for example `C-07`. Users may type lower-case letters or add spaces before or after the code. For example, `\" c-07 \"` should return `(\"C\", 7)` and `\"G-07\"` should return `None`.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Constructs a correct function that cleans the input, checks the format, the row and the number range, and returns both parts or None without crashing on any string\n4 marks: Constructs a substantially correct function with one minor error or one missing check\n3 marks: Constructs a function that correctly checks at least two of format, row and number range for well-formed codes, and returns a result\n2 marks: Constructs code with one relevant validation check or that correctly separates both parts of the code\n1 mark: Shows some understanding of the problem",
+                    "keywords": [
+                      "validation",
+                      "sanitisation",
+                      "range check",
+                      "error handling",
+                      "strip"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-07"
+                    ],
+                    "markerNotes": [
+                      "The number part must be checked as two digits before it is converted, so that text such as `C-AB` does not raise an exception.",
+                      "Accept a regular expression, string methods or try and except, provided every rule is enforced."
+                    ],
+                    "commonStudentErrors": [
+                      "Converting the number with int() before checking that it is made of digits.",
+                      "Accepting `C-7`, which is not two digits.",
+                      "Forgetting to allow lower-case letters."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-01-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "```python\ndef parse_locker(code):\n    text = code.strip().upper()\n    parts = text.split(\"-\")\n    if len(parts) != 2:\n        return None\n    row, number = parts\n    if len(row) != 1 or row not in \"ABCDEF\":\n        return None\n    if len(number) != 2 or not (number.isascii() and number.isdigit()):\n        return None\n    if not 1 <= int(number) <= 20:\n        return None\n    return row, int(number)\n```",
+                        "feedback": "Cleans the input, checks every rule and never crashes.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-se-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "```python\ndef parse_locker(code):\n    row = code[0]\n    number = int(code[2:])\n    if row in \"ABCDEF\" and number <= 20:\n        return row, number\n    return None\n```",
+                        "feedback": "Checks the row and the upper limit, but does not clean the input, accepts 0 and crashes on text.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```python\ndef parse_locker(code):\n    return code[0], code[2]\n```",
+                        "feedback": "Attempts to take the code apart but checks nothing.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -10159,6 +10213,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-practice-07",
+                    "question": "Explain how exception management could be added to this code to improve the user's experience.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A recipe app loads a user's saved recipes when it starts.\n\n```python\nimport json\n\ndef load_recipes():\n    file = open(\"recipes.json\")\n    recipes = json.load(file)\n    file.close()\n    return recipes\n```\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains how handling specific errors in this code would keep the app usable for the user\n2 marks: Describes a use of exception handling in this code\n1 mark: Identifies a possible error or a feature of exception handling",
+                    "keywords": [
+                      "try",
+                      "except",
+                      "FileNotFoundError",
+                      "JSONDecodeError",
+                      "exception handling"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-07"
+                    ],
+                    "markerNotes": [
+                      "Two likely failures are a missing file on first use and a damaged file that is not valid JSON.",
+                      "Reward specific exception types over a bare except."
+                    ],
+                    "commonStudentErrors": [
+                      "Wrapping the code in a bare except that hides the error and gives the user no message.",
+                      "Describing input validation, although the code takes no typed input."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-07-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Put the open and load inside try. Catch FileNotFoundError, which will happen the first time the app runs, and return an empty list so the user sees an empty recipe book rather than a crash. Catch json.JSONDecodeError for a damaged file and show a message saying the recipes could not be read and the file has been kept. Using with open() also closes the file if loading fails.",
+                        "feedback": "Specific errors, tied to what the user sees.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-07-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Add try and except around the file loading so that if there is an error the program prints a message instead of crashing.",
+                        "feedback": "Sound but general.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The file might not exist.",
+                        "feedback": "Identifies one error.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -10457,6 +10563,59 @@
                         "mark": 1,
                         "answer": "The function sends the user to another page.",
                         "feedback": "Describes what the function does without identifying a vulnerability.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-se-practice-08",
+                    "question": "Explain how this code is vulnerable to cross-site scripting (XSS) and how the vulnerability can be removed.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Hypothetical: A sports club website shows visitors' messages on a noticeboard. Messages are saved exactly as typed.\n\n```python\n@app.route(\"/board\")\ndef board():\n    page = \"<h1>Noticeboard</h1>\"\n    for message in get_messages():\n        page += \"<p>\" + message + \"</p>\"\n    return page\n```\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains how a script entered as a message would run in other visitors' browsers, its effect, and how escaping or a template removes it\n3 marks: Explains the vulnerability and identifies a suitable fix, or describes both\n2 marks: Describes the vulnerability or a suitable fix\n1 mark: Provides some relevant information about XSS",
+                    "keywords": [
+                      "cross-site scripting",
+                      "script",
+                      "escape",
+                      "browser",
+                      "template"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-07",
+                      "SE-12-04"
+                    ],
+                    "markerNotes": [
+                      "This is stored XSS: the script is saved and served to every visitor.",
+                      "Accept html.escape() or a template engine that escapes by default. Input filtering alone is weaker than escaping on output."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing XSS with SQL injection.",
+                      "Saying the script runs on the server."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-08-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The code joins each message straight into the HTML. If someone posts <script>...</script>, it is stored and then sent to every visitor, whose browser runs it as part of the club's page. It could read cookies that scripts can access or redirect visitors to a fake login. To fix it, escape each message on output, for example page += \"<p>\" + html.escape(message) + \"</p>\" (with import html), so the browser displays the characters as text. A template engine with automatic escaping does the same.",
+                        "feedback": "Complete explanation and fix.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-08-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Someone could type a script into a message and it would run when other people open the noticeboard. This is XSS.",
+                        "feedback": "Describes the vulnerability with no fix.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "XSS is a type of attack on websites.",
+                        "feedback": "General only.",
                         "band": 1
                       }
                     ]
@@ -11786,53 +11945,6 @@
                     "isPastHSC": false
                   },
                   {
-                    "id": "prompt-9986062f-511e-424a-983c-53f61269d400",
-                    "question": "Define the function of the HTTPS protocol.",
-                    "totalMarks": 1,
-                    "verb": "DEFINE",
-                    "scenario": "N/A",
-                    "markingCriteria": "1 mark: Defines HTTPS as a protocol that encrypts data in transit between a client and a server",
-                    "keywords": [
-                      "HTTPS",
-                      "Protocol",
-                      "Encryption",
-                      "Data Transfer",
-                      "browser",
-                      "server"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-3065db63-d841-4881-a7bb-39582b0ba699",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "The HTTPS protocol encrypts data sent between browser and server.",
-                        "feedback": "Defines HTTPS as encrypting data sent between browser and server, which meets the 1-mark row. Keep definitions to the function rather than the acronym.",
-                        "band": 2
-                      },
-                      {
-                        "id": "sa-ac1d637e-4b06-4d32-80f5-2436847d6646",
-                        "source": "AI",
-                        "mark": 0,
-                        "answer": "To load web pages.",
-                        "feedback": "Gives a general purpose that also applies to HTTP, so it does not reach the 1-mark row. Define HTTPS as a protocol that encrypts data in transit.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-04"
-                    ],
-                    "markerNotes": [
-                      "One mark rewards a single accurate function: encrypting data in transit between a browser and a server.",
-                      "Do not spend words on the acronym or its history; the definition is the function.",
-                      "A definition may mention TLS or certificates, but the security function must be stated."
-                    ],
-                    "commonStudentErrors": [
-                      "Describing a general purpose, such as loading web pages, which is true of HTTP and does not define HTTPS's security function.",
-                      "Defining HTTPS as a port or a file format rather than a protocol that secures communication."
-                    ]
-                  },
-                  {
                     "id": "prompt-1a284b14-dbf5-4e5c-9f13-ea9e5eaedfa9",
                     "question": "A software engineer is developing a web-based payment gateway for an e-commerce site. Describe the most appropriate application layer protocol for transmitting credit card details and identify the standard port associated with it.",
                     "totalMarks": 3,
@@ -12640,53 +12752,6 @@
                     "commonStudentErrors": [
                       "Defining the characteristics of big data without describing how they change the architecture.",
                       "Describing a single vertically scaled server as suitable for high-velocity data."
-                    ]
-                  },
-                  {
-                    "id": "prompt-c9148e97-b027-449f-8b15-f870b24b3ca6",
-                    "question": "Identify two architectural modifications or components that are often required in web applications to effectively handle Big Data.",
-                    "totalMarks": 2,
-                    "verb": "IDENTIFY",
-                    "scenario": "Hypothetical: A social media platform analyses petabytes of user interactions in real-time to generate targeted advertising.",
-                    "markingCriteria": "2 marks: Identifies two distinct architectural modifications or components often required for big data\n1 mark: Identifies one architectural modification or component for big data",
-                    "keywords": [
-                      "Big Data",
-                      "Web Architecture",
-                      "Distributed Systems",
-                      "NoSQL",
-                      "Scalability",
-                      "Horizontal Scaling"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-c4d6f888-f5dc-42d2-99c1-3e8f3c164064",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "One component is a NoSQL database, such as a distributed store, which spreads Big Data across many nodes in the web architecture. A second is horizontal scaling, which adds servers so real-time data can be processed.",
-                        "feedback": "Identifies two distinct components, a NoSQL store and horizontal scaling, each with a brief purpose, which meets the 2-mark row. The answer is precise and concise.",
-                        "band": 1
-                      },
-                      {
-                        "id": "prompt-c9148e97-b027-449f-8b15-f870b24b3ca6-s2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "The platform needs more servers to handle big data.",
-                        "feedback": "Provides some relevant information about more servers, which meets the 1-mark row. To reach 2 marks, name two distinct components, such as distributed storage, each with a purpose.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-03"
-                    ],
-                    "markerNotes": [
-                      "Identify two distinct components (for example a distributed file system and a real-time processing layer), not two versions of one idea.",
-                      "Name each component precisely (HDFS, a NoSQL database, a message queue) and tie it to real-time ad targeting.",
-                      "A brief purpose for each is enough for IDENTIFY; do not write a full explanation."
-                    ],
-                    "commonStudentErrors": [
-                      "Naming general improvements, such as faster servers, instead of architectural components.",
-                      "Listing two components that do the same job, such as two types of distributed storage."
                     ]
                   },
                   {
@@ -13864,64 +13929,6 @@
                     "isPastHSC": false
                   },
                   {
-                    "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2",
-                    "question": "Describe how Cascading Style Sheets (CSS) provide flexibility when displaying web content across different display devices.",
-                    "totalMarks": 3,
-                    "verb": "DESCRIBE",
-                    "scenario": "Hypothetical: A web development team is converting a legacy desktop-only website into a modern application that must be accessible on tablets and smartphones.",
-                    "markingCriteria": "3 marks: Describes how CSS separates presentation from structure, so the same content displays differently on devices through flexible layouts, units and media queries\n2 marks: Describes one way CSS gives flexibility across devices\n1 mark: Provides some relevant information",
-                    "keywords": [
-                      "CSS",
-                      "Responsiveness",
-                      "Media Queries",
-                      "Presentation Layer",
-                      "Flexibility",
-                      "cascading style sheets",
-                      "display devices"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-95f8f9f0-da9b-46b9-83d5-33c5c6f92f36",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "Cascading style sheets (CSS) provide flexibility by separating the presentation layer from the structural content in HTML. A developer can write one HTML structure and style it differently for different display devices. Using media queries, the browser detects characteristics such as screen width, resolution or orientation and applies different rules accordingly. For example, a multi-column desktop layout can reflow into a single column on a phone, so the content stays readable without a separate mobile website.",
-                        "feedback": "Describes how CSS separates presentation from structure, and how media queries apply different rules to one HTML page for each device, which meets the 3-mark row.",
-                        "band": 2
-                      },
-                      {
-                        "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2-s2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "CSS allows the same HTML page to look different on a phone and a desktop by changing the layout rules. This means developers do not need to build separate pages.",
-                        "feedback": "Describes that CSS changes the layout for different devices, which meets the 2-mark row. To reach 3 marks, name a mechanism such as relative units or media queries and explain it.",
-                        "band": 1
-                      },
-                      {
-                        "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2-s3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "CSS makes pages look nice on screens.",
-                        "feedback": "Provides some relevant information that CSS styles pages, which meets the 1-mark row. To reach 2 marks, explain one way CSS adapts to different display sizes.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-03",
-                      "SE-12-06"
-                    ],
-                    "markerNotes": [
-                      "Describe the mechanism of flexibility (separation of content and presentation, relative units, media queries), not only what CSS is.",
-                      "Link the flexibility to different display devices such as phones, tablets and desktops.",
-                      "Use one concrete CSS feature, such as flexbox or percentage widths, to show the point."
-                    ],
-                    "commonStudentErrors": [
-                      "Describing CSS only as making pages look attractive.",
-                      "Stating that CSS makes a website work on all devices without explaining how.",
-                      "Confusing the separation of presentation from structure with the separation of front-end and back-end code."
-                    ]
-                  },
-                  {
                     "id": "prompt-1764000000002-css-q1",
                     "question": "Evaluate the use of a CSS preprocessor, such as SASS/SCSS, compared to using plain CSS for managing the styling of a large, complex web application.",
                     "totalMarks": 6,
@@ -14232,64 +14239,6 @@
                       }
                     ],
                     "isPastHSC": false
-                  },
-                  {
-                    "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5",
-                    "question": "Describe the role of version control when a team of developers is collaborating on a complex web application.",
-                    "totalMarks": 3,
-                    "verb": "DESCRIBE",
-                    "scenario": "Hypothetical: A software development team is building a new e-commerce website using a shared repository.",
-                    "markingCriteria": "3 marks: Describes how version control manages changes to shared code, including history, branching and merging, and how this supports collaboration\n2 marks: Describes one role of version control in a team\n1 mark: Provides some relevant information",
-                    "keywords": [
-                      "Version Control",
-                      "Collaboration",
-                      "Branching",
-                      "Merging",
-                      "Rollback",
-                      "Conflict Resolution",
-                      "Git",
-                      "web application"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-9b40abe7-905f-43b3-8513-13f9f298fa74",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "Version control, such as Git, records every change to shared code, so the team can see who changed what and roll back if an update breaks the application. Branching lets each developer work on a feature without overwriting others' work, and merging combines those changes, with conflict resolution handling any clashes. This supports collaboration on the e-commerce website by keeping one trusted codebase for a complex web application.",
-                        "feedback": "Describes how version control records history, supports branching and merging, and links these to collaboration on the e-commerce site, which meets the 3-mark row. Keep each mechanism tied to a team benefit.",
-                        "band": 2
-                      },
-                      {
-                        "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5-s2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "Version control keeps a history of every change to the code, so the team can see who changed what. Developers work in a shared repository, which helps them collaborate.",
-                        "feedback": "Describes a shared history and repository for the team, which meets the 2-mark row. To reach 3 marks, explain how developers use branching and merging to combine work.",
-                        "band": 1
-                      },
-                      {
-                        "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5-s3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "Version control stores the website's code.",
-                        "feedback": "Provides some relevant information that version control stores code, which meets the 1-mark row. To reach 2 marks, describe one role it has for a team.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-06"
-                    ],
-                    "markerNotes": [
-                      "Describe the mechanisms (commit history, branches, merges, conflict resolution) and the benefit each gives a team.",
-                      "Link the description to the shared repository and the e-commerce project, rather than defining Git.",
-                      "A complex application needs a reason, such as recovering a broken feature or reviewing changes before they are merged."
-                    ],
-                    "commonStudentErrors": [
-                      "Defining version control as backing up files without describing collaboration.",
-                      "Confusing version control with deploying or hosting the website.",
-                      "Describing version control without mentioning the shared repository or the team."
-                    ]
                   }
                 ]
               },
@@ -15329,54 +15278,6 @@
                       "Stating that the front-end is secure because it validates forms, without server-side checks.",
                       "Ignoring the high-traffic requirement when discussing performance."
                     ]
-                  },
-                  {
-                    "id": "prompt-036e0da8-f8b1-459d-8e49-3e1898638f13",
-                    "question": "Identify two distinct ways in which back-end web development contributes to the operational success of a web application.",
-                    "totalMarks": 2,
-                    "verb": "IDENTIFY",
-                    "scenario": "Hypothetical: A financial technology company is developing a web-based portal for customers to view bank balances and transfer funds securely.",
-                    "markingCriteria": "2 marks: Identifies two distinct ways back-end development contributes to operational success\n1 mark: Provides some relevant information",
-                    "keywords": [
-                      "back-end",
-                      "server-side",
-                      "database",
-                      "dynamic data",
-                      "API",
-                      "web development",
-                      "web application"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-da2e6da5-838d-4770-9cf8-09fc67c2c402",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "Back-end web development manages database interactions, so dynamic data such as account balances is stored and retrieved accurately. It also implements server-side security, such as authentication and encryption, to protect the web application and its API.",
-                        "feedback": "Identifies two distinct contributions, database interactions and server-side security, each with a brief description tied to the financial portal, which meets the 2-mark row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "prompt-036e0da8-f8b1-459d-8e49-3e1898638f13-s2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "The back-end makes the website run.",
-                        "feedback": "Provides some relevant information that the back-end makes the website run, which meets the 1-mark row. To reach 2 marks, identify two distinct tasks, such as database management and authorisation.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-07"
-                    ],
-                    "markerNotes": [
-                      "Identify two distinct contributions (for example database efficiency and server-side security), not two versions of one idea.",
-                      "Name each contribution precisely, such as server-side authorisation or caching of database queries, rather than saying it helps the site work.",
-                      "A brief description for each is enough for IDENTIFY; do not write a full explanation."
-                    ],
-                    "commonStudentErrors": [
-                      "Naming front-end tasks, such as layout or colour choices, as back-end contributions.",
-                      "Listing two contributions that are really the same, such as storing data and managing the database."
-                    ]
                   }
                 ]
               },
@@ -15496,6 +15397,58 @@
                       "Naming the browser's actions, such as sending the form, as back-end processes.",
                       "Naming the same process twice, such as two different validation steps.",
                       "Naming 'the server' or 'the database' without describing what the server does with the data."
+                    ]
+                  },
+                  {
+                    "id": "prompt-se-practice-12",
+                    "question": "Describe how the back end of this application would process the request.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A user of a cinema booking website selects a session, and the browser sends `GET /sessions/42/seats`.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Describes the sequence from web server to application code to database and the response returned\n2 marks: Outlines some steps in processing the request\n1 mark: Identifies a back-end component",
+                    "keywords": [
+                      "web server",
+                      "framework",
+                      "route",
+                      "database",
+                      "response"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-06",
+                      "SE-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect the web server, routing by the framework to a function, a database query using 42, and a response such as HTML or JSON with a status code."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing only what the browser displays.",
+                      "Saying the browser queries the database directly."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-12-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The web server receives the request and passes it to the application. The web framework matches /sessions/42/seats to a route and calls its function with 42. The function queries the database for the seats in session 42, builds a list showing which are free, and returns it as JSON with status 200, which the web server sends to the browser.",
+                        "feedback": "Full sequence.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-12-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The server gets the request and looks up the seats in the database.",
+                        "feedback": "Two steps.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-se-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A database stores the seats.",
+                        "feedback": "One component.",
+                        "band": 1
+                      }
                     ]
                   }
                 ]
@@ -16136,6 +16089,60 @@
                       "updatedAt": 0,
                       "src": "courseData/images/se-2026-zoo-output.png"
                     }
+                  },
+                  {
+                    "id": "prompt-se-practice-02",
+                    "question": "Construct an SQL query that shows each genre and its number of overdue loans, for loans not yet returned whose due date is before 1 March 2027. List the genre with the most overdue loans first.",
+                    "verb": "CONSTRUCT",
+                    "totalMarks": 4,
+                    "scenario": "Hypothetical: A town library records its loans in two tables. A blank `Returned` value is stored as NULL.\n\n**Book**\n\n| BookID | Title | Genre |\n| --- | --- | --- |\n| 1 | Tide Lines | Mystery |\n| 2 | Red Dust | History |\n| 3 | The Ninth Key | Mystery |\n\n**Loan**\n\n| LoanID | BookID | DueDate | Returned |\n| --- | --- | --- | --- |\n| 101 | 1 | 2027-02-10 | NULL |\n| 102 | 2 | 2027-02-20 | 2027-02-18 |\n| 103 | 3 | 2027-02-25 | NULL |\n| 104 | 2 | 2027-03-09 | NULL |\n| 105 | 2 | 2027-02-01 | NULL |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Constructs a correct query that joins the tables, filters to overdue loans, groups and counts by genre and sorts in descending order\n3 marks: Constructs a substantially correct query with one of these requirements missing or wrong\n2 marks: Constructs a query that correctly joins the tables or counts filtered records\n1 mark: Shows some understanding of SQL",
+                    "keywords": [
+                      "JOIN",
+                      "WHERE",
+                      "GROUP BY",
+                      "COUNT",
+                      "ORDER BY"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-07",
+                      "SE-12-02"
+                    ],
+                    "markerNotes": [
+                      "`Returned IS NULL` is required. `Returned = NULL` matches no rows.",
+                      "Accept either JOIN syntax or a WHERE clause that matches the two BookID fields."
+                    ],
+                    "commonStudentErrors": [
+                      "Using `= NULL` instead of `IS NULL`.",
+                      "Leaving out GROUP BY, so one total is returned.",
+                      "Sorting by genre name instead of the count."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-02-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "```sql\nSELECT Book.Genre, COUNT(*) AS Overdue\nFROM Loan\nJOIN Book ON Loan.BookID = Book.BookID\nWHERE Loan.Returned IS NULL AND Loan.DueDate < '2027-03-01'\nGROUP BY Book.Genre\nORDER BY Overdue DESC;\n```",
+                        "feedback": "Meets every requirement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-se-practice-02-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "```sql\nSELECT Genre, COUNT(*) AS Overdue\nFROM Loan, Book\nWHERE Loan.BookID = Book.BookID AND Returned IS NULL\nGROUP BY Genre\nORDER BY Overdue DESC;\n```",
+                        "feedback": "Correct apart from the missing due date condition.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```sql\nSELECT * FROM Loan\n```",
+                        "feedback": "Shows a basic SELECT only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16266,62 +16273,6 @@
                       }
                     ],
                     "isPastHSC": false
-                  },
-                  {
-                    "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed",
-                    "question": "Describe the differences between using Object-Relational Mapping (ORM) and writing raw Structured Query Language (SQL) when developing a web application.",
-                    "totalMarks": 3,
-                    "verb": "DESCRIBE",
-                    "scenario": "Hypothetical: A development team is deciding how to implement the data access layer for a new e-commerce website.",
-                    "markingCriteria": "3 marks: Describes both ORM and raw SQL, with a clear difference identified for each, supported by a scenario example\n2 marks: Describes both ORM and raw SQL and identifies ONE difference between them\n1 mark: Provides some relevant information about ORM or raw SQL",
-                    "keywords": [
-                      "Object-Relational Mapping",
-                      "SQL",
-                      "Abstraction",
-                      "Database",
-                      "Objects",
-                      "Tables"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-85e9fb83-24bf-455a-8748-2303b0207839",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "Object-Relational Mapping (ORM) lets developers work with records as objects, providing abstraction and faster development, so the e-commerce team can update a product with one method call. Raw SQL means writing query strings directly against tables, giving finer control over query performance, such as for a complex sales report, but it requires knowledge of database syntax.",
-                        "feedback": "Describes both approaches and identifies a clear difference in each, abstraction and speed for an ORM and control for raw SQL, with a scenario example, which meets the 3-mark row.",
-                        "band": 2
-                      },
-                      {
-                        "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed-s2",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "An ORM lets developers work with database records as objects in their programming language, which makes the code quicker to write. Raw SQL is written directly as query statements.",
-                        "feedback": "Describes both approaches and identifies ONE difference, speed of writing code, which meets the 2-mark row. To reach 3 marks, identify a clear difference for raw SQL, such as the control the developer has over the SQL that runs.",
-                        "band": 1
-                      },
-                      {
-                        "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed-s3",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "An ORM is a library that maps database tables to objects. Raw SQL is written by hand.",
-                        "feedback": "Gives accurate definitions of each approach, which meets the 1-mark row. To reach 2 marks, identify a difference between them, such as development speed or control over queries.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-06"
-                    ],
-                    "markerNotes": [
-                      "Accept any two accurate differences, such as abstraction, development speed, control over performance or portability, as long as both approaches are described.",
-                      "Strong answers name the database work each approach requires, such as objects and method calls for an ORM versus query strings for raw SQL.",
-                      "Answers should be concise: the question asks for a description of differences, not a full evaluation."
-                    ],
-                    "commonStudentErrors": [
-                      "Describing only one approach and assuming the reader knows the other.",
-                      "Listing features of SQL, such as SELECT or JOIN, without contrasting them with an ORM.",
-                      "Stating that an ORM is 'always slower' or 'always faster' without a stated reason."
-                    ]
                   }
                 ]
               },
@@ -16637,56 +16588,6 @@
                       "Describing the manifest or service worker without explaining its effect on the PWA.",
                       "Saying the manifest is what makes the site work offline.",
                       "Listing general features, such as HTTPS or responsive design, without linking them to offline use or installation."
-                    ]
-                  },
-                  {
-                    "id": "prompt-003859a4-0f6d-4604-905e-be4645628fbe",
-                    "question": "Identify two essential technical components required to transform a standard web application into a Progressive Web App (PWA).",
-                    "totalMarks": 2,
-                    "verb": "IDENTIFY",
-                    "scenario": "Hypothetical: A development team is updating an existing news website to allow users to read articles while offline and install the site to their mobile home screen.",
-                    "markingCriteria": "2 marks: Identifies TWO distinct essential technical components, and states the role of each in making the site a PWA\n1 mark: Identifies ONE essential technical component of a PWA",
-                    "keywords": [
-                      "Progressive Web App",
-                      "PWA",
-                      "Service Worker",
-                      "Web App Manifest",
-                      "HTTPS",
-                      "offline functionality",
-                      "JSON"
-                    ],
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-faf990e2-edda-4c94-8b92-c6785188b206",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "Two essential technical components of a Progressive Web App (PWA) are a Web App Manifest (JSON file) that defines how the app appears to the user, and a Service Worker that handles offline functionality and caching.",
-                        "feedback": "Identifies TWO distinct essential components, a Web App Manifest and a service worker, and states the role of each, which meets the 2-mark row.",
-                        "band": 1
-                      },
-                      {
-                        "id": "prompt-003859a4-0f6d-4604-905e-be4645628fbe-s2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "An important component is a service worker, which allows the site to work offline.",
-                        "feedback": "Identifies ONE essential component, the service worker, which meets the 1-mark row. To reach 2 marks, identify a second, distinct component, such as the Web App Manifest.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "linkedOutcomes": [
-                      "SE-12-03",
-                      "SE-12-01"
-                    ],
-                    "markerNotes": [
-                      "Accept any two distinct, essential technical components, such as a Web App Manifest and a service worker; they must not be the same component named twice.",
-                      "Students should identify components rather than describe general features, so a short statement of each component's role is sufficient.",
-                      "Design choices such as colour schemes or icons are not technical components and should not be credited."
-                    ],
-                    "commonStudentErrors": [
-                      "Naming a feature, such as a responsive layout or a splash screen, instead of a technical component.",
-                      "Naming the same component twice, such as two different service workers.",
-                      "Naming a general technology, such as JavaScript, without identifying what it contributes to the PWA."
                     ]
                   }
                 ]
@@ -17797,6 +17698,57 @@
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "27"
+                  },
+                  {
+                    "id": "prompt-se-practice-15",
+                    "question": "Justify how a WAgile approach should be divided across this project.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A clinic needs a new system for billing and appointments. Health funds set exact billing rules and audit the clinic against them each year. The reception staff each book appointments in their own way and have not agreed on what they need.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Justifies WAgile by linking the Waterfall and Agile parts to the fixed and uncertain parts of this project\n2 marks: Describes WAgile with some link to the project\n1 mark: Identifies a feature of WAgile, Waterfall or Agile",
+                    "keywords": [
+                      "WAgile",
+                      "Waterfall",
+                      "Agile",
+                      "iteration",
+                      "requirements"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-01"
+                    ],
+                    "markerNotes": [
+                      "Expect Waterfall planning and sign-off for billing, and Agile iterations with staff feedback for the appointment booking part, including its screens."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing WAgile with no reference to the clinic.",
+                      "Assigning Agile to billing."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-15-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "WAgile suits the clinic because it has two kinds of requirement. The billing rules are set by the health funds and audited, so they can be specified, signed off and tested in Waterfall stages with clear records. What staff need from appointment booking is uncertain, so building that part in short iterations lets them try each version and change it. One method alone would delay sign-off or lock in screens staff have not tried.",
+                        "feedback": "Each part linked to a need.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-se-practice-15-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "WAgile mixes Waterfall and Agile, so the clinic can plan and still get feedback from staff.",
+                        "feedback": "Some link.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-se-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Agile uses sprints.",
+                        "feedback": "One feature.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -17917,6 +17869,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-practice-14",
+                    "question": "Analyse the effect on the finish date if the interface build takes three days longer, and if the database build takes three days longer instead.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A team is building a club membership system to this schedule. Integration needs both builds to be finished, and testing follows integration.\n\nStimulus: Gantt chart. Design, days 1–3. Database build, days 4–8. Interface build, days 4–6. Integration, days 9–11. Testing, days 12–14.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Analyses both delays using the dependency, stating the new finish day for each\n2 marks: Explains the effect of one delay, or both with limited support\n1 mark: Identifies a feature of the chart or of scheduling",
+                    "keywords": [
+                      "critical path",
+                      "dependency",
+                      "slack",
+                      "Gantt chart",
+                      "milestone"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-09"
+                    ],
+                    "markerNotes": [
+                      "The interface build has two days of slack, so a three-day delay ends it on day 9 and the finish moves one day to day 15.",
+                      "The database build is on the critical path, so the finish moves three days to day 17."
+                    ],
+                    "commonStudentErrors": [
+                      "Adding three days to the finish for both delays.",
+                      "Saying the interface delay has no effect because it is not on the critical path."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-14-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The interface build has two days of slack because it ends on day 6 and integration waits for the database until day 8. Three extra days end it on day 9, so integration starts on day 10 and the project finishes on day 15, one day late. The database build is on the critical path, so three extra days end it on day 11 and the project finishes on day 17, three days late.",
+                        "feedback": "Both delays analysed correctly.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-se-practice-14-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "If the database takes three more days the project finishes on day 17 because integration has to wait for it.",
+                        "feedback": "One delay only.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The two builds happen at the same time.",
+                        "feedback": "Reads the chart.",
+                        "band": 2
+                      }
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-se-practice-14",
+                      "alt": "A Gantt chart over 14 days. Design runs days 1 to 3. Database build runs days 4 to 8. Interface build runs days 4 to 6. Integration runs days 9 to 11. Testing runs days 12 to 14.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-practice-gantt.png"
+                    }
                   }
                 ]
               },
@@ -18894,6 +18904,59 @@
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "31(a)"
+                  },
+                  {
+                    "id": "prompt-se-practice-03",
+                    "question": "Construct a Python function `best_times(results)` that returns a dictionary giving each swimmer's fastest time, ignoring entries marked as disqualified.",
+                    "verb": "CONSTRUCT",
+                    "totalMarks": 4,
+                    "scenario": "Hypothetical: A swimming club stores race results as a list of tuples in the form (name, seconds, disqualified), for example `(\"Ari\", 31.4, False)`.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Constructs a correct function that skips disqualified entries, keeps the lowest time for each swimmer and returns the dictionary\n3 marks: Constructs a substantially correct function with one minor error\n2 marks: Constructs code that loops through the results and stores times by swimmer\n1 mark: Shows some understanding of the problem",
+                    "keywords": [
+                      "dictionary",
+                      "iteration",
+                      "selection",
+                      "minimum",
+                      "function"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-07"
+                    ],
+                    "markerNotes": [
+                      "The first eligible time for a swimmer must be stored before times can be compared.",
+                      "A swimmer with only disqualified swims should not appear in the dictionary."
+                    ],
+                    "commonStudentErrors": [
+                      "Overwriting each time, which keeps the last result and not the fastest.",
+                      "Comparing with a starting value of 0, so no time is ever lower."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-03-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "```python\ndef best_times(results):\n    best = {}\n    for name, seconds, disqualified in results:\n        if disqualified:\n            continue\n        if name not in best or seconds < best[name]:\n            best[name] = seconds\n    return best\n```",
+                        "feedback": "Correct and complete.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-se-practice-03-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "```python\ndef best_times(results):\n    best = {}\n    for name, seconds, dq in results:\n        best[name] = seconds\n    return best\n```",
+                        "feedback": "Loops and stores by swimmer, but keeps the last time and includes disqualified swims.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```python\ndef best_times(results):\n    for r in results:\n        print(r)\n```",
+                        "feedback": "Loops over the data only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19251,6 +19314,48 @@
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "30(b)"
+                  },
+                  {
+                    "id": "prompt-se-practice-05",
+                    "question": "Describe what the subroutine `Tidy` does to the input `\"  0412-555 019 \"`, and why a booking system needs this.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 2,
+                    "scenario": "Hypothetical: A booking system runs this subroutine on each phone number before saving it.\n\n```\nBEGIN Tidy(raw)\n   clean = \"\"\n   FOR each character c in raw\n      IF c is a digit THEN\n         clean = clean + c\n      ENDIF\n   NEXT c\n   RETURN clean\nEND Tidy\n```\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "2 marks: Describes what happens to the example, its result and why this is needed\n1 mark: Outlines what happens to the characters or why the data needs tidying",
+                    "keywords": [
+                      "sanitisation",
+                      "subroutine",
+                      "string",
+                      "digits"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-02"
+                    ],
+                    "markerNotes": [
+                      "The result is the string 0412555019.",
+                      "The reason: one consistent format, so numbers can be stored, compared, searched and dialled."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the subroutine checks that the number is valid. It only removes characters."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-05-s1",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Tidy removes every character that is not a digit, so numbers are saved in one format. For \"  0412-555 019 \" it drops the spaces and hyphen and returns \"0412555019\".",
+                        "feedback": "Purpose, example and result.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-05-s2",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It cleans up the phone number.",
+                        "feedback": "Outline only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20088,6 +20193,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-practice-04",
+                    "question": "Apply a desk check to this function for the input `[4, 2, 7, 9]` to identify its logic error. State the value returned and the value it should return.",
+                    "verb": "APPLY",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: This function is meant to return the largest value in a list.\n\n```python\ndef largest(values):\n    best = values[0]\n    for i in range(1, len(values) - 1):\n        if values[i] > best:\n            best = values[i]\n    return best\n```\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Applies a desk check showing the values of i and best, identifies that the last element is never checked, and states the returned and expected values\n2 marks: Applies a partly correct desk check or identifies the error with limited support\n1 mark: Provides some relevant information about desk checking or the error",
+                    "keywords": [
+                      "desk check",
+                      "trace table",
+                      "off-by-one",
+                      "test data",
+                      "logic error"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-08"
+                    ],
+                    "markerNotes": [
+                      "For this input the function returns 7 instead of 9, because index 3 is never reached.",
+                      "range(1, len(values) - 1) stops at index len(values) - 2."
+                    ],
+                    "commonStudentErrors": [
+                      "Claiming the function returns the wrong value for this input without tracing it.",
+                      "Thinking the first element is skipped, although best starts with it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-04-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "| i | values[i] | best |\n| --- | --- | --- |\n| start | | 4 |\n| 1 | 2 | 4 |\n| 2 | 7 | 7 |\n\nThe function returns 7, and it should return 9. The loop stops at index 2, so the last element (9) is never checked. The range should be range(1, len(values)).",
+                        "feedback": "Traces correctly and finds the skipped element.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-se-practice-04-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The loop only goes up to index 2, so the last number is never looked at.",
+                        "feedback": "Identifies the error without a desk check or values.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A desk check is when you go through the code by hand.",
+                        "feedback": "General information only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -20269,6 +20426,58 @@
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "31(b)"
+                  },
+                  {
+                    "id": "prompt-se-practice-06",
+                    "question": "Explain how ONE optimisation using Python's built-in features would reduce the running time of this code.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A ticketing program checks 50 000 scanned ticket numbers against a list of 80 000 sold tickets.\n\n```python\ndef find_fakes(scanned, sold):\n    fakes = []\n    for ticket in scanned:\n        if ticket not in sold:   # sold is a list\n            fakes.append(ticket)\n    return fakes\n```\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains how a specific optimisation, applied to this code, reduces the work done\n2 marks: Describes a suitable optimisation\n1 mark: Identifies an optimisation or why the code is slow",
+                    "keywords": [
+                      "set",
+                      "hash",
+                      "lookup",
+                      "optimisation",
+                      "loop"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-08"
+                    ],
+                    "markerNotes": [
+                      "Converting sold to a set once, before the loop, changes each lookup from a scan of the list to a hash lookup.",
+                      "A list comprehension alone is a small gain and does not remove the repeated scans."
+                    ],
+                    "commonStudentErrors": [
+                      "Converting to a set inside the loop, which repeats the conversion for every ticket.",
+                      "Suggesting shorter variable names or removing comments."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-06-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Convert sold to a set before the loop: sold_set = set(sold), then test ticket not in sold_set. A list is searched item by item, so each check may look at up to 80 000 tickets. A set uses hashing to find a value almost directly, so the time for each check barely grows with the number sold. The conversion happens once, so the total work falls greatly.",
+                        "feedback": "Specific, applied and explains why.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-06-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Use a set instead of a list for sold because looking things up in a set is faster.",
+                        "feedback": "Describes the change without explaining the reduced work.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The code is slow because the list is very long.",
+                        "feedback": "Identifies the cause only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20838,64 +21047,6 @@
                 "description": "Distinguish between artificial intelligence (AI) and ML",
                 "prompts": [
                   {
-                    "id": "prompt-ai-ml-distinction",
-                    "question": "Distinguish between Artificial Intelligence (AI) and Machine Learning (ML).",
-                    "totalMarks": 3,
-                    "verb": "DISTINGUISH",
-                    "scenario": "Hypothetical: A technology journalist is writing an article on the 'AI Revolution' and asks a software engineer to clarify for their readers whether the terms 'AI' and 'Machine Learning' can be used interchangeably, as many sources confuse them.",
-                    "linkedOutcomes": [
-                      "SE-12-03"
-                    ],
-                    "relatedTopics": [],
-                    "prerequisiteKnowledge": [],
-                    "markerNotes": [
-                      "Strong answers state that ML is a subset of AI and that ML learns patterns from data, whereas other AI systems rely on explicitly programmed rules.",
-                      "Look for a precise difference in method, such as data-driven learning versus rule-based or search-based approaches, rather than a list of definitions.",
-                      "Answers that describe AI and ML as the same have not distinguished them and cannot earn the top marks."
-                    ],
-                    "commonStudentErrors": [
-                      "Stating that AI and ML are interchangeable terms.",
-                      "Defining each term separately without contrasting how they work.",
-                      "Describing ML as the broader field, which reverses the relationship."
-                    ],
-                    "keywords": [
-                      "Artificial Intelligence",
-                      "Machine Learning",
-                      "Subset",
-                      "Rule-based systems",
-                      "Data-driven",
-                      "Explicit programming"
-                    ],
-                    "markingCriteria": "3 marks: Distinguishes AI as the broad discipline from ML as a data-driven subset, with accurate detail on how each approach solves problems\n2 marks: Distinguishes AI and ML by ONE accurate difference\n1 mark: Makes a basic or partly inaccurate statement about AI or ML",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-ai-ml-band6",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "Artificial Intelligence (AI) is the broad discipline of creating machines that simulate human intelligence, including rule-based systems where logic is explicitly programmed. Machine Learning (ML) is a data-driven subset of AI: its algorithms are trained on data to learn patterns and improve over time, rather than following explicit rules. Therefore, the terms are not interchangeable, since all Machine Learning is AI but not all AI is Machine Learning.",
-                        "feedback": "Distinguishes AI as the broad discipline from ML as a data-driven subset, and explains how each solves problems, which meets the 3-mark row. Give one example of a rule-based system to make the contrast concrete.",
-                        "band": 4
-                      },
-                      {
-                        "id": "sa-ai-ml-band4",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "AI is the broad idea of making computers smart so they can think like humans. Machine Learning is a type of AI. The difference is that Machine Learning uses data to learn how to do things, whereas other types of AI might just follow a set of rules a programmer wrote.",
-                        "feedback": "States that ML is a type of AI and gives one accurate difference, which meets the 2-mark row. To reach 3 marks, explain how ML learns from data while rule-based AI relies on explicit programming.",
-                        "band": 3
-                      },
-                      {
-                        "id": "sa-ai-ml-band2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "AI is artificial intelligence which makes computers smart. Machine learning is when the computer learns. They are basically the same thing but ML is a newer word for it.",
-                        "feedback": "Says the two are basically the same, which is a partly inaccurate statement and meets the 1-mark row. To reach 2 marks, state one accurate difference, such as ML being a subset of AI.",
-                        "band": 2
-                      }
-                    ],
-                    "isPastHSC": false
-                  },
-                  {
                     "id": "prompt-ai-ml-chess-scenario",
                     "question": "Distinguish between Artificial Intelligence (AI) and Machine Learning (ML), using the development of a chess-playing program as an example.",
                     "totalMarks": 4,
@@ -20952,56 +21103,6 @@
                       }
                     ],
                     "isPastHSC": false
-                  },
-                  {
-                    "id": "prompt-ai-relationship",
-                    "question": "State the relationship between Artificial Intelligence (AI) and Machine Learning (ML).",
-                    "totalMarks": 2,
-                    "scenario": "Hypothetical: A student is drawing a diagram to represent the field of computer science.",
-                    "linkedOutcomes": [
-                      "SE-12-03"
-                    ],
-                    "relatedTopics": [],
-                    "prerequisiteKnowledge": [],
-                    "markerNotes": [
-                      "Accept 'subset' or 'sub-field' as long as the direction is correct: ML sits inside AI.",
-                      "An answer that says the two are related, without the direction of the relationship, earns one mark.",
-                      "A list of AI techniques is not a statement of the relationship between the two fields."
-                    ],
-                    "commonStudentErrors": [
-                      "Reversing the relationship, such as stating that AI is a subset of ML.",
-                      "Saying the two are 'the same' or 'interchangeable', which is inaccurate.",
-                      "Stating that they are both part of computer science without giving the relationship between them."
-                    ],
-                    "keywords": [
-                      "Subset",
-                      "Field",
-                      "Relationship",
-                      "artificial intelligence",
-                      "machine learning",
-                      "AI system"
-                    ],
-                    "markingCriteria": "2 marks: States correctly that Machine Learning is a subset or sub-field of Artificial Intelligence, so ML sits inside AI\n1 mark: States that the two are related or both part of computer science",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-ai-rel-band3",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "The relationship is that Machine Learning is a subset of the Artificial Intelligence field, so every ML system is a form of AI, but not every AI system uses machine learning.",
-                        "feedback": "States that ML is a subset of AI, so ML sits inside AI, which meets the 2-mark row. Adding that not every AI system uses ML makes the statement precise.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-ai-rel-band2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "They are both part of computer science.",
-                        "feedback": "States that both are part of computer science, which meets the 1-mark row. To reach 2 marks, state that ML is a subset of AI.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false,
-                    "verb": "STATE"
                   }
                 ]
               },
@@ -21495,65 +21596,6 @@
                     "isPastHSC": false
                   },
                   {
-                    "id": "prompt-outline-forecasting",
-                    "question": "Outline how machine learning assists in data forecasting.",
-                    "totalMarks": 3,
-                    "verb": "OUTLINE",
-                    "scenario": "Hypothetical: A logistics manager needs to understand how the new AI system predicts stock shortages before they happen.",
-                    "linkedOutcomes": [
-                      "SE-12-03"
-                    ],
-                    "relatedTopics": [],
-                    "prerequisiteKnowledge": [],
-                    "markerNotes": [
-                      "Strong answers outline a sequence: historical data is collected, the model identifies patterns and trends, and those patterns are used to predict future values.",
-                      "Accept seasonality or non-linear trends as examples, but the answer must describe the process.",
-                      "A definition of forecasting without the ML process does not outline how ML assists it."
-                    ],
-                    "commonStudentErrors": [
-                      "Describing forecasting in general terms without mentioning ML.",
-                      "Omitting the historical data as the source of the patterns.",
-                      "Stating that ML guarantees accurate predictions."
-                    ],
-                    "keywords": [
-                      "Historical data",
-                      "Patterns",
-                      "Prediction",
-                      "Trends",
-                      "forecasting",
-                      "correlations",
-                      "seasonal trends"
-                    ],
-                    "markingCriteria": "3 marks: Outlines the process: ML analyses historical data to identify patterns and trends, and uses them to predict future values, in order\n2 marks: Outlines that ML uses historical data to find patterns and predict\n1 mark: Makes a basic statement that ML predicts the future",
-                    "sampleAnswers": [
-                      {
-                        "id": "sa-forecast-outline-band6",
-                        "source": "AI",
-                        "mark": 3,
-                        "answer": "Machine learning assists in forecasting by analysing vast amounts of historical data to identify complex, non-linear patterns such as seasonal trends or correlations that human analysts might miss. It then applies these learned patterns to current data to project future outcomes, allowing for accurate predictions of events like stock shortages.",
-                        "feedback": "Outlines the process from historical data to pattern identification, including non-linear trends, and the prediction step, which meets the 3-mark row.",
-                        "band": 2
-                      },
-                      {
-                        "id": "sa-forecast-outline-band4",
-                        "source": "AI",
-                        "mark": 2,
-                        "answer": "Machine learning uses old data to look for patterns, like how much stock is sold at Christmas. It then uses these patterns to guess what will happen next, helping the manager know when to order more stock.",
-                        "feedback": "Outlines that ML uses historical data to find patterns and predict, which meets the 2-mark row. To reach 3 marks, describe the steps in order, including how the learned patterns are applied to new data.",
-                        "band": 1
-                      },
-                      {
-                        "id": "sa-forecast-outline-band2",
-                        "source": "AI",
-                        "mark": 1,
-                        "answer": "It uses data to predict the future.",
-                        "feedback": "Makes a basic statement that ML predicts the future from data, which meets the 1-mark row. To reach 2 marks, say how ML uses historical data to find patterns and predict.",
-                        "band": 1
-                      }
-                    ],
-                    "isPastHSC": false
-                  },
-                  {
                     "id": "prompt-identify-ml-apps",
                     "question": "Identify two common applications of machine learning in daily life.",
                     "totalMarks": 2,
@@ -21777,6 +21819,65 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-se-practice-09",
+                    "question": "Explain how the decision tree reaches its output when soil moisture is 25% and the chance of rain is 80%, and why a software engineer might choose a decision tree rather than a neural network here.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Hypothetical: A community garden uses this decision tree, produced by a machine learning model, to control its watering system.\n\nStimulus: Decision tree. Soil moisture below 30%? No leads to Do not water. Yes leads to Rain forecast above 60%? Yes leads to Do not water, No leads to Water.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the path through the tree to the correct output AND why a decision tree suits this problem compared with a neural network\n3 marks: Explains one of these well and addresses the other in part\n2 marks: Describes the path to the output or a feature of decision trees\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "decision tree",
+                      "neural network",
+                      "node",
+                      "interpretable",
+                      "branch"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-02",
+                      "SE-12-03"
+                    ],
+                    "markerNotes": [
+                      "Path: 25% is below 30%, then 80% is above 60%, so the output is Do not water.",
+                      "Credit interpretability, small data needs and low computing cost."
+                    ],
+                    "commonStudentErrors": [
+                      "Stopping at the first question and answering Water.",
+                      "Saying neural networks cannot make yes or no decisions."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-09-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "At the first node, 25% is below 30%, so the tree follows the Yes branch. At the second node, 80% is above 60%, so it follows Yes again to the leaf Do not water. A decision tree suits this because there are only two inputs and a clear rule, and gardeners can read the tree to see why water was or was not used. A neural network would need more data and computing power, and its weights would not show the reason for a decision.",
+                        "feedback": "Both parts explained.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-09-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "25% is under 30% so it checks rain. 80% is over 60% so it does not water.",
+                        "feedback": "Correct path only.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-09-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A decision tree has branches.",
+                        "feedback": "Minimal.",
+                        "band": 1
+                      }
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-se-practice-09",
+                      "alt": "A decision tree. Root question: Soil moisture below 30 per cent? If no, Do not water. If yes, next question: Rain forecast above 60 per cent? If yes, Do not water. If no, Water.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/se-practice-tree.png"
+                    }
                   }
                 ]
               },
@@ -22767,6 +22868,60 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-se-practice-11",
+                    "question": "Evaluate the impact of introducing these harvesting robots on workers, the local community and the environment.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: An orchard that employs 60 seasonal pickers plans to replace most of them with robots that use image recognition to find and pick ripe fruit. The robots run on batteries charged from the mains overnight, can work in the dark and need two technicians. The nearby town has 2000 people, and many of its shops rely on the picking season. About a fifth of the fruit is now wasted because it is picked too early or too late.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Evaluates the impact on all three with linked benefits and costs from the scenario and a supported overall judgement\n5 marks: Explains benefits and costs for all three, with a judgement that is stated but not drawn from weighing them\n4 marks: Explains impacts on at least two of the three with both benefits and costs\n3 marks: Explains one impact area well, or outlines impacts on all three\n2 marks: Outlines some impacts of the robots\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "automation",
+                      "employment",
+                      "skills",
+                      "society",
+                      "environment",
+                      "image recognition"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-05"
+                    ],
+                    "markerNotes": [
+                      "A judgement is required. Either direction is acceptable when it follows from the points made.",
+                      "Strong answers weigh lost seasonal income in the town against skilled roles and reduced waste."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing advantages and disadvantages with no judgement.",
+                      "Writing about automation in general without the orchard.",
+                      "Leaving out the environment."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-11-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "For workers the effect is mostly negative. Most of the 60 pickers lose seasonal income, and only two technician jobs appear, which need skills pickers may not have. Those who remain avoid heavy loads, ladders and heat. The community loses the spending of seasonal workers in local shops and accommodation, although an orchard that stays profitable keeps buying local services. For the environment, accurate picking of ripe fruit may cut the fifth now wasted, and battery robots produce no exhaust where they work, but making and disposing of batteries and electronics has a cost, and overnight mains charging cannot use solar power directly and may draw on fossil fuels. Overall the change is harmful to workers and the town in the short term and only modestly helpful to the environment. It is justified only if the orchard would otherwise close, and it should be phased in with retraining.",
+                        "feedback": "All three areas weighed, with a supported judgement.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-se-practice-11-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The robots mean many pickers lose their jobs, which is bad for them. It is also safer because people will not fall off ladders. The town may suffer as fewer seasonal workers shop there, but the orchard could make more money and stay open. Technicians get new jobs.",
+                        "feedback": "Workers and community with both sides, no environment or judgement.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-11-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Robots will take jobs from pickers. They can work at night so more fruit is picked.",
+                        "feedback": "Two outlines.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -23331,6 +23486,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/se-2026-exam-results-graph.png"
                     }
+                  },
+                  {
+                    "id": "prompt-se-practice-10",
+                    "question": "With reference to the table, explain how bias in this data could affect the model's decisions.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A company trains a model to shortlist applicants for apprenticeships, using records of past applicants.\n\n| Applicant group | Past applications | Past shortlisted |\n| --- | --- | --- |\n| Lived within 10 km of the workshop | 900 | 450 |\n| Lived further than 10 km away | 100 | 10 |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains how the imbalance in the data could lead the model to disadvantage a group, using figures from the table\n2 marks: Describes a bias in the data\n1 mark: Identifies a feature of bias or of the table",
+                    "keywords": [
+                      "bias",
+                      "training data",
+                      "representation",
+                      "shortlist"
+                    ],
+                    "linkedOutcomes": [
+                      "SE-12-05",
+                      "SE-12-03"
+                    ],
+                    "markerNotes": [
+                      "Shortlisting rates are 50% and 10%, and the distant group is only a tenth of the records."
+                    ],
+                    "commonStudentErrors": [
+                      "Comparing 450 with 10 without using the rates.",
+                      "Saying the computer cannot be biased."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-se-practice-10-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "People who lived further away were shortlisted at 10% compared with 50% for locals, and they are only 100 of the 1000 records. The model is likely to learn that distance predicts rejection, so it may reject strong distant applicants. With so few examples of them it also has little evidence about who among them would do well, and its decisions would repeat the past pattern.",
+                        "feedback": "Uses rates and representation, and explains the effect.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-se-practice-10-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The data is biased because most applicants lived close and more of them got shortlisted.",
+                        "feedback": "Describes the bias without the effect.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-se-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There are more local applicants.",
+                        "feedback": "Reads the table only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }

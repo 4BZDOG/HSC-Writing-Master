@@ -1,0 +1,624 @@
+[
+  {
+    "id": "prompt-9986062f-511e-424a-983c-53f61269d400",
+    "replacedBy": "prompt-1763012345678-zxcv456",
+    "reason": "A 1-mark definition of HTTPS that questions 2 and 3 marks higher in the same topic already cover",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1763012345678-qwer123",
+    "prompt": {
+      "id": "prompt-9986062f-511e-424a-983c-53f61269d400",
+      "question": "Define the function of the HTTPS protocol.",
+      "totalMarks": 1,
+      "verb": "DEFINE",
+      "scenario": "N/A",
+      "markingCriteria": "1 mark: Defines HTTPS as a protocol that encrypts data in transit between a client and a server",
+      "keywords": ["HTTPS", "Protocol", "Encryption", "Data Transfer", "browser", "server"],
+      "sampleAnswers": [
+        {
+          "id": "sa-3065db63-d841-4881-a7bb-39582b0ba699",
+          "source": "AI",
+          "mark": 1,
+          "answer": "The HTTPS protocol encrypts data sent between browser and server.",
+          "feedback": "Defines HTTPS as encrypting data sent between browser and server, which meets the 1-mark row. Keep definitions to the function rather than the acronym.",
+          "band": 2
+        },
+        {
+          "id": "sa-ac1d637e-4b06-4d32-80f5-2436847d6646",
+          "source": "AI",
+          "mark": 0,
+          "answer": "To load web pages.",
+          "feedback": "Gives a general purpose that also applies to HTTP, so it does not reach the 1-mark row. Define HTTPS as a protocol that encrypts data in transit.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-04"],
+      "markerNotes": [
+        "One mark rewards a single accurate function: encrypting data in transit between a browser and a server.",
+        "Do not spend words on the acronym or its history; the definition is the function.",
+        "A definition may mention TLS or certificates, but the security function must be stated."
+      ],
+      "commonStudentErrors": [
+        "Describing a general purpose, such as loading web pages, which is true of HTTP and does not define HTTPS's security function.",
+        "Defining HTTPS as a port or a file format rather than a protocol that secures communication."
+      ]
+    }
+  },
+  {
+    "id": "prompt-c9148e97-b027-449f-8b15-f870b24b3ca6",
+    "replacedBy": "prompt-54a0ec06-cfcf-4bdd-82e7-4393bade42c3",
+    "reason": "Same task as another 2-mark question: two architecture changes for Big Data",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1763150000004-webtopic04",
+    "prompt": {
+      "id": "prompt-c9148e97-b027-449f-8b15-f870b24b3ca6",
+      "question": "Identify two architectural modifications or components that are often required in web applications to effectively handle Big Data.",
+      "totalMarks": 2,
+      "verb": "IDENTIFY",
+      "scenario": "Hypothetical: A social media platform analyses petabytes of user interactions in real-time to generate targeted advertising.",
+      "markingCriteria": "2 marks: Identifies two distinct architectural modifications or components often required for big data\n1 mark: Identifies one architectural modification or component for big data",
+      "keywords": [
+        "Big Data",
+        "Web Architecture",
+        "Distributed Systems",
+        "NoSQL",
+        "Scalability",
+        "Horizontal Scaling"
+      ],
+      "sampleAnswers": [
+        {
+          "id": "sa-c4d6f888-f5dc-42d2-99c1-3e8f3c164064",
+          "source": "AI",
+          "mark": 2,
+          "answer": "One component is a NoSQL database, such as a distributed store, which spreads Big Data across many nodes in the web architecture. A second is horizontal scaling, which adds servers so real-time data can be processed.",
+          "feedback": "Identifies two distinct components, a NoSQL store and horizontal scaling, each with a brief purpose, which meets the 2-mark row. The answer is precise and concise.",
+          "band": 1
+        },
+        {
+          "id": "prompt-c9148e97-b027-449f-8b15-f870b24b3ca6-s2",
+          "source": "AI",
+          "mark": 1,
+          "answer": "The platform needs more servers to handle big data.",
+          "feedback": "Provides some relevant information about more servers, which meets the 1-mark row. To reach 2 marks, name two distinct components, such as distributed storage, each with a purpose.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-03"],
+      "markerNotes": [
+        "Identify two distinct components (for example a distributed file system and a real-time processing layer), not two versions of one idea.",
+        "Name each component precisely (HDFS, a NoSQL database, a message queue) and tie it to real-time ad targeting.",
+        "A brief purpose for each is enough for IDENTIFY; do not write a full explanation."
+      ],
+      "commonStudentErrors": [
+        "Naming general improvements, such as faster servers, instead of architectural components.",
+        "Listing two components that do the same job, such as two types of distributed storage."
+      ]
+    }
+  },
+  {
+    "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2",
+    "replacedBy": "prompt-css-mediaquery-001",
+    "reason": "Same task as the CSS media queries question: display across devices",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-css-responsive-03",
+    "prompt": {
+      "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2",
+      "question": "Describe how Cascading Style Sheets (CSS) provide flexibility when displaying web content across different display devices.",
+      "totalMarks": 3,
+      "verb": "DESCRIBE",
+      "scenario": "Hypothetical: A web development team is converting a legacy desktop-only website into a modern application that must be accessible on tablets and smartphones.",
+      "markingCriteria": "3 marks: Describes how CSS separates presentation from structure, so the same content displays differently on devices through flexible layouts, units and media queries\n2 marks: Describes one way CSS gives flexibility across devices\n1 mark: Provides some relevant information",
+      "keywords": [
+        "CSS",
+        "Responsiveness",
+        "Media Queries",
+        "Presentation Layer",
+        "Flexibility",
+        "cascading style sheets",
+        "display devices"
+      ],
+      "sampleAnswers": [
+        {
+          "id": "sa-95f8f9f0-da9b-46b9-83d5-33c5c6f92f36",
+          "source": "AI",
+          "mark": 3,
+          "answer": "Cascading style sheets (CSS) provide flexibility by separating the presentation layer from the structural content in HTML. A developer can write one HTML structure and style it differently for different display devices. Using media queries, the browser detects characteristics such as screen width, resolution or orientation and applies different rules accordingly. For example, a multi-column desktop layout can reflow into a single column on a phone, so the content stays readable without a separate mobile website.",
+          "feedback": "Describes how CSS separates presentation from structure, and how media queries apply different rules to one HTML page for each device, which meets the 3-mark row.",
+          "band": 2
+        },
+        {
+          "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2-s2",
+          "source": "AI",
+          "mark": 2,
+          "answer": "CSS allows the same HTML page to look different on a phone and a desktop by changing the layout rules. This means developers do not need to build separate pages.",
+          "feedback": "Describes that CSS changes the layout for different devices, which meets the 2-mark row. To reach 3 marks, name a mechanism such as relative units or media queries and explain it.",
+          "band": 1
+        },
+        {
+          "id": "prompt-a89b1390-558b-4c0f-8ed2-791bf34604f2-s3",
+          "source": "AI",
+          "mark": 1,
+          "answer": "CSS makes pages look nice on screens.",
+          "feedback": "Provides some relevant information that CSS styles pages, which meets the 1-mark row. To reach 2 marks, explain one way CSS adapts to different display sizes.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-03", "SE-12-06"],
+      "markerNotes": [
+        "Describe the mechanism of flexibility (separation of content and presentation, relative units, media queries), not only what CSS is.",
+        "Link the flexibility to different display devices such as phones, tablets and desktops.",
+        "Use one concrete CSS feature, such as flexbox or percentage widths, to show the point."
+      ],
+      "commonStudentErrors": [
+        "Describing CSS only as making pages look attractive.",
+        "Stating that CSS makes a website work on all devices without explaining how.",
+        "Confusing the separation of presentation from structure with the separation of front-end and back-end code."
+      ]
+    }
+  },
+  {
+    "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5",
+    "replacedBy": "prompt-1763012345678-mnbvc12",
+    "reason": "Same task as the version control justification question",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1763012345678-zxcvb90",
+    "prompt": {
+      "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5",
+      "question": "Describe the role of version control when a team of developers is collaborating on a complex web application.",
+      "totalMarks": 3,
+      "verb": "DESCRIBE",
+      "scenario": "Hypothetical: A software development team is building a new e-commerce website using a shared repository.",
+      "markingCriteria": "3 marks: Describes how version control manages changes to shared code, including history, branching and merging, and how this supports collaboration\n2 marks: Describes one role of version control in a team\n1 mark: Provides some relevant information",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Branching",
+        "Merging",
+        "Rollback",
+        "Conflict Resolution",
+        "Git",
+        "web application"
+      ],
+      "sampleAnswers": [
+        {
+          "id": "sa-9b40abe7-905f-43b3-8513-13f9f298fa74",
+          "source": "AI",
+          "mark": 3,
+          "answer": "Version control, such as Git, records every change to shared code, so the team can see who changed what and roll back if an update breaks the application. Branching lets each developer work on a feature without overwriting others' work, and merging combines those changes, with conflict resolution handling any clashes. This supports collaboration on the e-commerce website by keeping one trusted codebase for a complex web application.",
+          "feedback": "Describes how version control records history, supports branching and merging, and links these to collaboration on the e-commerce site, which meets the 3-mark row. Keep each mechanism tied to a team benefit.",
+          "band": 2
+        },
+        {
+          "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5-s2",
+          "source": "AI",
+          "mark": 2,
+          "answer": "Version control keeps a history of every change to the code, so the team can see who changed what. Developers work in a shared repository, which helps them collaborate.",
+          "feedback": "Describes a shared history and repository for the team, which meets the 2-mark row. To reach 3 marks, explain how developers use branching and merging to combine work.",
+          "band": 1
+        },
+        {
+          "id": "prompt-bac87eb6-5bc6-42e6-874a-3a8b5e95ced5-s3",
+          "source": "AI",
+          "mark": 1,
+          "answer": "Version control stores the website's code.",
+          "feedback": "Provides some relevant information that version control stores code, which meets the 1-mark row. To reach 2 marks, describe one role it has for a team.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-06"],
+      "markerNotes": [
+        "Describe the mechanisms (commit history, branches, merges, conflict resolution) and the benefit each gives a team.",
+        "Link the description to the shared repository and the e-commerce project, rather than defining Git.",
+        "A complex application needs a reason, such as recovering a broken feature or reviewing changes before they are merged."
+      ],
+      "commonStudentErrors": [
+        "Defining version control as backing up files without describing collaboration.",
+        "Confusing version control with deploying or hosting the website.",
+        "Describing version control without mentioning the shared repository or the team."
+      ]
+    }
+  },
+  {
+    "id": "prompt-036e0da8-f8b1-459d-8e49-3e1898638f13",
+    "replacedBy": "prompt-03235591-0ba1-4904-a8dd-0da6a3a783a1",
+    "reason": "Same task as the back-end role question",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1763012345678-qwerty01",
+    "prompt": {
+      "id": "prompt-036e0da8-f8b1-459d-8e49-3e1898638f13",
+      "question": "Identify two distinct ways in which back-end web development contributes to the operational success of a web application.",
+      "totalMarks": 2,
+      "verb": "IDENTIFY",
+      "scenario": "Hypothetical: A financial technology company is developing a web-based portal for customers to view bank balances and transfer funds securely.",
+      "markingCriteria": "2 marks: Identifies two distinct ways back-end development contributes to operational success\n1 mark: Provides some relevant information",
+      "keywords": [
+        "back-end",
+        "server-side",
+        "database",
+        "dynamic data",
+        "API",
+        "web development",
+        "web application"
+      ],
+      "sampleAnswers": [
+        {
+          "id": "sa-da2e6da5-838d-4770-9cf8-09fc67c2c402",
+          "source": "AI",
+          "mark": 2,
+          "answer": "Back-end web development manages database interactions, so dynamic data such as account balances is stored and retrieved accurately. It also implements server-side security, such as authentication and encryption, to protect the web application and its API.",
+          "feedback": "Identifies two distinct contributions, database interactions and server-side security, each with a brief description tied to the financial portal, which meets the 2-mark row.",
+          "band": 1
+        },
+        {
+          "id": "prompt-036e0da8-f8b1-459d-8e49-3e1898638f13-s2",
+          "source": "AI",
+          "mark": 1,
+          "answer": "The back-end makes the website run.",
+          "feedback": "Provides some relevant information that the back-end makes the website run, which meets the 1-mark row. To reach 2 marks, identify two distinct tasks, such as database management and authorisation.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-07"],
+      "markerNotes": [
+        "Identify two distinct contributions (for example database efficiency and server-side security), not two versions of one idea.",
+        "Name each contribution precisely, such as server-side authorisation or caching of database queries, rather than saying it helps the site work.",
+        "A brief description for each is enough for IDENTIFY; do not write a full explanation."
+      ],
+      "commonStudentErrors": [
+        "Naming front-end tasks, such as layout or colour choices, as back-end contributions.",
+        "Listing two contributions that are really the same, such as storing data and managing the database."
+      ]
+    }
+  },
+  {
+    "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed",
+    "replacedBy": "prompt-1763012345678-zxcvbn04",
+    "reason": "Same task as the ORM versus raw SQL comparison",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1763012345678-asdfgh03",
+    "prompt": {
+      "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed",
+      "question": "Describe the differences between using Object-Relational Mapping (ORM) and writing raw Structured Query Language (SQL) when developing a web application.",
+      "totalMarks": 3,
+      "verb": "DESCRIBE",
+      "scenario": "Hypothetical: A development team is deciding how to implement the data access layer for a new e-commerce website.",
+      "markingCriteria": "3 marks: Describes both ORM and raw SQL, with a clear difference identified for each, supported by a scenario example\n2 marks: Describes both ORM and raw SQL and identifies ONE difference between them\n1 mark: Provides some relevant information about ORM or raw SQL",
+      "keywords": [
+        "Object-Relational Mapping",
+        "SQL",
+        "Abstraction",
+        "Database",
+        "Objects",
+        "Tables"
+      ],
+      "sampleAnswers": [
+        {
+          "id": "sa-85e9fb83-24bf-455a-8748-2303b0207839",
+          "source": "AI",
+          "mark": 3,
+          "answer": "Object-Relational Mapping (ORM) lets developers work with records as objects, providing abstraction and faster development, so the e-commerce team can update a product with one method call. Raw SQL means writing query strings directly against tables, giving finer control over query performance, such as for a complex sales report, but it requires knowledge of database syntax.",
+          "feedback": "Describes both approaches and identifies a clear difference in each, abstraction and speed for an ORM and control for raw SQL, with a scenario example, which meets the 3-mark row.",
+          "band": 2
+        },
+        {
+          "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed-s2",
+          "source": "AI",
+          "mark": 2,
+          "answer": "An ORM lets developers work with database records as objects in their programming language, which makes the code quicker to write. Raw SQL is written directly as query statements.",
+          "feedback": "Describes both approaches and identifies ONE difference, speed of writing code, which meets the 2-mark row. To reach 3 marks, identify a clear difference for raw SQL, such as the control the developer has over the SQL that runs.",
+          "band": 1
+        },
+        {
+          "id": "prompt-fb3ff393-09ae-4122-b2a0-58c5311bc0ed-s3",
+          "source": "AI",
+          "mark": 1,
+          "answer": "An ORM is a library that maps database tables to objects. Raw SQL is written by hand.",
+          "feedback": "Gives accurate definitions of each approach, which meets the 1-mark row. To reach 2 marks, identify a difference between them, such as development speed or control over queries.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-06"],
+      "markerNotes": [
+        "Accept any two accurate differences, such as abstraction, development speed, control over performance or portability, as long as both approaches are described.",
+        "Strong answers name the database work each approach requires, such as objects and method calls for an ORM versus query strings for raw SQL.",
+        "Answers should be concise: the question asks for a description of differences, not a full evaluation."
+      ],
+      "commonStudentErrors": [
+        "Describing only one approach and assuming the reader knows the other.",
+        "Listing features of SQL, such as SELECT or JOIN, without contrasting them with an ORM.",
+        "Stating that an ORM is 'always slower' or 'always faster' without a stated reason."
+      ]
+    }
+  },
+  {
+    "id": "prompt-003859a4-0f6d-4604-905e-be4645628fbe",
+    "replacedBy": "prompt-64c9d891-9a6f-410c-b8d3-05bbb82eafd1",
+    "reason": "The answer is given away by the wording of the service worker question",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1763160000004-devweb01",
+    "prompt": {
+      "id": "prompt-003859a4-0f6d-4604-905e-be4645628fbe",
+      "question": "Identify two essential technical components required to transform a standard web application into a Progressive Web App (PWA).",
+      "totalMarks": 2,
+      "verb": "IDENTIFY",
+      "scenario": "Hypothetical: A development team is updating an existing news website to allow users to read articles while offline and install the site to their mobile home screen.",
+      "markingCriteria": "2 marks: Identifies TWO distinct essential technical components, and states the role of each in making the site a PWA\n1 mark: Identifies ONE essential technical component of a PWA",
+      "keywords": [
+        "Progressive Web App",
+        "PWA",
+        "Service Worker",
+        "Web App Manifest",
+        "HTTPS",
+        "offline functionality",
+        "JSON"
+      ],
+      "sampleAnswers": [
+        {
+          "id": "sa-faf990e2-edda-4c94-8b92-c6785188b206",
+          "source": "AI",
+          "mark": 2,
+          "answer": "Two essential technical components of a Progressive Web App (PWA) are a Web App Manifest (JSON file) that defines how the app appears to the user, and a Service Worker that handles offline functionality and caching.",
+          "feedback": "Identifies TWO distinct essential components, a Web App Manifest and a service worker, and states the role of each, which meets the 2-mark row.",
+          "band": 1
+        },
+        {
+          "id": "prompt-003859a4-0f6d-4604-905e-be4645628fbe-s2",
+          "source": "AI",
+          "mark": 1,
+          "answer": "An important component is a service worker, which allows the site to work offline.",
+          "feedback": "Identifies ONE essential component, the service worker, which meets the 1-mark row. To reach 2 marks, identify a second, distinct component, such as the Web App Manifest.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "linkedOutcomes": ["SE-12-03", "SE-12-01"],
+      "markerNotes": [
+        "Accept any two distinct, essential technical components, such as a Web App Manifest and a service worker; they must not be the same component named twice.",
+        "Students should identify components rather than describe general features, so a short statement of each component's role is sufficient.",
+        "Design choices such as colour schemes or icons are not technical components and should not be credited."
+      ],
+      "commonStudentErrors": [
+        "Naming a feature, such as a responsive layout or a splash screen, instead of a technical component.",
+        "Naming the same component twice, such as two different service workers.",
+        "Naming a general technology, such as JavaScript, without identifying what it contributes to the PWA."
+      ]
+    }
+  },
+  {
+    "id": "prompt-ai-ml-distinction",
+    "replacedBy": "prompt-ai-ml-chess-scenario",
+    "reason": "Same task as the AI versus ML chess question",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-ai-vs-ml",
+    "prompt": {
+      "id": "prompt-ai-ml-distinction",
+      "question": "Distinguish between Artificial Intelligence (AI) and Machine Learning (ML).",
+      "totalMarks": 3,
+      "verb": "DISTINGUISH",
+      "scenario": "Hypothetical: A technology journalist is writing an article on the 'AI Revolution' and asks a software engineer to clarify for their readers whether the terms 'AI' and 'Machine Learning' can be used interchangeably, as many sources confuse them.",
+      "linkedOutcomes": ["SE-12-03"],
+      "relatedTopics": [],
+      "prerequisiteKnowledge": [],
+      "markerNotes": [
+        "Strong answers state that ML is a subset of AI and that ML learns patterns from data, whereas other AI systems rely on explicitly programmed rules.",
+        "Look for a precise difference in method, such as data-driven learning versus rule-based or search-based approaches, rather than a list of definitions.",
+        "Answers that describe AI and ML as the same have not distinguished them and cannot earn the top marks."
+      ],
+      "commonStudentErrors": [
+        "Stating that AI and ML are interchangeable terms.",
+        "Defining each term separately without contrasting how they work.",
+        "Describing ML as the broader field, which reverses the relationship."
+      ],
+      "keywords": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Subset",
+        "Rule-based systems",
+        "Data-driven",
+        "Explicit programming"
+      ],
+      "markingCriteria": "3 marks: Distinguishes AI as the broad discipline from ML as a data-driven subset, with accurate detail on how each approach solves problems\n2 marks: Distinguishes AI and ML by ONE accurate difference\n1 mark: Makes a basic or partly inaccurate statement about AI or ML",
+      "sampleAnswers": [
+        {
+          "id": "sa-ai-ml-band6",
+          "source": "AI",
+          "mark": 3,
+          "answer": "Artificial Intelligence (AI) is the broad discipline of creating machines that simulate human intelligence, including rule-based systems where logic is explicitly programmed. Machine Learning (ML) is a data-driven subset of AI: its algorithms are trained on data to learn patterns and improve over time, rather than following explicit rules. Therefore, the terms are not interchangeable, since all Machine Learning is AI but not all AI is Machine Learning.",
+          "feedback": "Distinguishes AI as the broad discipline from ML as a data-driven subset, and explains how each solves problems, which meets the 3-mark row. Give one example of a rule-based system to make the contrast concrete.",
+          "band": 4
+        },
+        {
+          "id": "sa-ai-ml-band4",
+          "source": "AI",
+          "mark": 2,
+          "answer": "AI is the broad idea of making computers smart so they can think like humans. Machine Learning is a type of AI. The difference is that Machine Learning uses data to learn how to do things, whereas other types of AI might just follow a set of rules a programmer wrote.",
+          "feedback": "States that ML is a type of AI and gives one accurate difference, which meets the 2-mark row. To reach 3 marks, explain how ML learns from data while rule-based AI relies on explicit programming.",
+          "band": 3
+        },
+        {
+          "id": "sa-ai-ml-band2",
+          "source": "AI",
+          "mark": 1,
+          "answer": "AI is artificial intelligence which makes computers smart. Machine learning is when the computer learns. They are basically the same thing but ML is a newer word for it.",
+          "feedback": "Says the two are basically the same, which is a partly inaccurate statement and meets the 1-mark row. To reach 2 marks, state one accurate difference, such as ML being a subset of AI.",
+          "band": 2
+        }
+      ],
+      "isPastHSC": false
+    }
+  },
+  {
+    "id": "prompt-ai-relationship",
+    "replacedBy": "prompt-ai-ml-chess-scenario",
+    "reason": "Its answer is one sentence of the AI versus ML question",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-ai-vs-ml",
+    "prompt": {
+      "id": "prompt-ai-relationship",
+      "question": "State the relationship between Artificial Intelligence (AI) and Machine Learning (ML).",
+      "totalMarks": 2,
+      "scenario": "Hypothetical: A student is drawing a diagram to represent the field of computer science.",
+      "linkedOutcomes": ["SE-12-03"],
+      "relatedTopics": [],
+      "prerequisiteKnowledge": [],
+      "markerNotes": [
+        "Accept 'subset' or 'sub-field' as long as the direction is correct: ML sits inside AI.",
+        "An answer that says the two are related, without the direction of the relationship, earns one mark.",
+        "A list of AI techniques is not a statement of the relationship between the two fields."
+      ],
+      "commonStudentErrors": [
+        "Reversing the relationship, such as stating that AI is a subset of ML.",
+        "Saying the two are 'the same' or 'interchangeable', which is inaccurate.",
+        "Stating that they are both part of computer science without giving the relationship between them."
+      ],
+      "keywords": [
+        "Subset",
+        "Field",
+        "Relationship",
+        "artificial intelligence",
+        "machine learning",
+        "AI system"
+      ],
+      "markingCriteria": "2 marks: States correctly that Machine Learning is a subset or sub-field of Artificial Intelligence, so ML sits inside AI\n1 mark: States that the two are related or both part of computer science",
+      "sampleAnswers": [
+        {
+          "id": "sa-ai-rel-band3",
+          "source": "AI",
+          "mark": 2,
+          "answer": "The relationship is that Machine Learning is a subset of the Artificial Intelligence field, so every ML system is a form of AI, but not every AI system uses machine learning.",
+          "feedback": "States that ML is a subset of AI, so ML sits inside AI, which meets the 2-mark row. Adding that not every AI system uses ML makes the statement precise.",
+          "band": 1
+        },
+        {
+          "id": "sa-ai-rel-band2",
+          "source": "AI",
+          "mark": 1,
+          "answer": "They are both part of computer science.",
+          "feedback": "States that both are part of computer science, which meets the 1-mark row. To reach 2 marks, state that ML is a subset of AI.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false,
+      "verb": "STATE"
+    }
+  },
+  {
+    "id": "prompt-outline-forecasting",
+    "replacedBy": "prompt-forecasting-retail",
+    "reason": "Same task as the retail forecasting question",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-applications-ml",
+    "prompt": {
+      "id": "prompt-outline-forecasting",
+      "question": "Outline how machine learning assists in data forecasting.",
+      "totalMarks": 3,
+      "verb": "OUTLINE",
+      "scenario": "Hypothetical: A logistics manager needs to understand how the new AI system predicts stock shortages before they happen.",
+      "linkedOutcomes": ["SE-12-03"],
+      "relatedTopics": [],
+      "prerequisiteKnowledge": [],
+      "markerNotes": [
+        "Strong answers outline a sequence: historical data is collected, the model identifies patterns and trends, and those patterns are used to predict future values.",
+        "Accept seasonality or non-linear trends as examples, but the answer must describe the process.",
+        "A definition of forecasting without the ML process does not outline how ML assists it."
+      ],
+      "commonStudentErrors": [
+        "Describing forecasting in general terms without mentioning ML.",
+        "Omitting the historical data as the source of the patterns.",
+        "Stating that ML guarantees accurate predictions."
+      ],
+      "keywords": [
+        "Historical data",
+        "Patterns",
+        "Prediction",
+        "Trends",
+        "forecasting",
+        "correlations",
+        "seasonal trends"
+      ],
+      "markingCriteria": "3 marks: Outlines the process: ML analyses historical data to identify patterns and trends, and uses them to predict future values, in order\n2 marks: Outlines that ML uses historical data to find patterns and predict\n1 mark: Makes a basic statement that ML predicts the future",
+      "sampleAnswers": [
+        {
+          "id": "sa-forecast-outline-band6",
+          "source": "AI",
+          "mark": 3,
+          "answer": "Machine learning assists in forecasting by analysing vast amounts of historical data to identify complex, non-linear patterns such as seasonal trends or correlations that human analysts might miss. It then applies these learned patterns to current data to project future outcomes, allowing for accurate predictions of events like stock shortages.",
+          "feedback": "Outlines the process from historical data to pattern identification, including non-linear trends, and the prediction step, which meets the 3-mark row.",
+          "band": 2
+        },
+        {
+          "id": "sa-forecast-outline-band4",
+          "source": "AI",
+          "mark": 2,
+          "answer": "Machine learning uses old data to look for patterns, like how much stock is sold at Christmas. It then uses these patterns to guess what will happen next, helping the manager know when to order more stock.",
+          "feedback": "Outlines that ML uses historical data to find patterns and predict, which meets the 2-mark row. To reach 3 marks, describe the steps in order, including how the learned patterns are applied to new data.",
+          "band": 1
+        },
+        {
+          "id": "sa-forecast-outline-band2",
+          "source": "AI",
+          "mark": 1,
+          "answer": "It uses data to predict the future.",
+          "feedback": "Makes a basic statement that ML predicts the future from data, which meets the 1-mark row. To reach 2 marks, say how ML uses historical data to find patterns and predict.",
+          "band": 1
+        }
+      ],
+      "isPastHSC": false
+    }
+  },
+  {
+    "id": "prompt-se-practice-13",
+    "replacedBy": "prompt-1762992228798-w9b30kg-n1",
+    "reason": "New question that repeated the privacy-as-default-setting analysis",
+    "courseFile": "HSCSoftwareEngineering09122025.json",
+    "dotPointId": "dp-1762984770472-tfrvuf2",
+    "prompt": {
+      "id": "prompt-se-practice-13",
+      "question": "Explain how a 'proactive not reactive' approach to privacy should shape the default settings of this application.",
+      "verb": "EXPLAIN",
+      "totalMarks": 3,
+      "scenario": "Hypothetical: A running app records each run's route and can share runs with other users. The developer is deciding what a new account does before the user changes any settings.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+      "markingCriteria": "3 marks: Explains how specific default settings prevent privacy harm before it happens, without any action by the user\n2 marks: Describes a suitable default setting\n1 mark: Identifies a feature of privacy by design",
+      "keywords": ["privacy by design", "default", "consent", "data minimisation", "opt in"],
+      "linkedOutcomes": ["SE-12-04", "SE-12-07"],
+      "markerNotes": [
+        "Expect sharing off, routes private, home start and finish points hidden and only needed data collected."
+      ],
+      "commonStudentErrors": [
+        "Saying users can turn privacy on if they want it.",
+        "Writing about encryption only."
+      ],
+      "sampleAnswers": [
+        {
+          "id": "prompt-se-practice-13-s1",
+          "source": "AI",
+          "mark": 3,
+          "answer": "Being proactive means preventing a privacy harm before it happens rather than fixing it after a complaint. A new account should keep every run private and share nothing until the user chooses to. Route start and end points should be hidden by default because they can reveal where someone lives. This protects people who never open the settings, and sharing becomes an informed opt-in choice.",
+          "feedback": "Specific defaults and why.",
+          "band": 3
+        },
+        {
+          "id": "prompt-se-practice-13-s2",
+          "source": "AI",
+          "mark": 2,
+          "answer": "Runs should be private when you first make an account.",
+          "feedback": "One default, little explanation.",
+          "band": 2
+        },
+        {
+          "id": "prompt-se-practice-13-s3",
+          "source": "AI",
+          "mark": 1,
+          "answer": "Privacy by design means thinking about privacy.",
+          "feedback": "Identifies only.",
+          "band": 1
+        }
+      ]
+    }
+  }
+]

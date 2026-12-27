@@ -194,7 +194,8 @@ import {
 // 2.91.0: every code block in Software Engineering and Enterprise Computing names its language (39 fences tagged).
 // 2.92.0: Software Engineering and Enterprise Computing stems mark up their lists and code (17 questions); an Ancient History credit line joined to its copyright line.
 // 2.97.0: 55 app-written questions put a capital command verb into sentence case (Earth and Environmental Science 48, Physics 3, Economics 2, Chemistry 1, Enterprise Computing 1).
-export const DATA_VERSION = '2.97.0';
+// 2.98.0: AI-written practice questions, labelled in each scenario: 12 Ancient History (short, source and extended response) and 14 Software Engineering; 10 repeated Software Engineering questions retired (data/retiredPrompts.json).
+export const DATA_VERSION = '2.98.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
