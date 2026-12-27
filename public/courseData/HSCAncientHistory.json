@@ -10572,7 +10572,7 @@
                     "verb": "ASSESS",
                     "totalMarks": 8,
                     "scenario": "**Source B**\nPliny the Younger describes the cloud he saw from Misenum, in a letter to the historian Tacitus written about 25 years after the eruption (Letters 6.16, translated from the Latin for this app).\n\n“No tree could express its likeness and shape better than a pine. For it was carried high on what looked like a very long trunk and spread out into a number of branches.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "7-8 marks: Makes a well-supported judgement about usefulness, weighing the strengths and limits of Source B against accurate other evidence\n5-6 marks: Judges usefulness with some weighing of strengths and limits and some other evidence\n3-4 marks: Describes what Source B shows, with limited comment on reliability or other evidence\n2 marks: Identifies a feature of the source or the eruption\n1 mark: Makes a general statement",
+                    "markingCriteria": "8 marks: Makes a well-supported judgement about usefulness, weighing the strengths and limits of Source B against accurate other evidence\n6-7 marks: Judges usefulness, with sound weighing of strengths and limits and some other evidence\n4-5 marks: Explains some strengths or limits of Source B, with limited other evidence\n2-3 marks: Describes what Source B shows or identifies a feature of the eruption\n1 mark: Makes a general statement",
                     "keywords": [
                       "eyewitness",
                       "reliability",
@@ -10607,7 +10607,7 @@
                         "source": "AI",
                         "mark": 5,
                         "answer": "Source B is useful because Pliny was an eyewitness. He describes the cloud as like a pine tree, which shows it went high and spread out. This is what we call a Plinian eruption. However, he wrote it 25 years later so he may have forgotten some things, and he was at Misenum so he was not in Pompeii. Archaeology shows pumice and ash at Pompeii. So it is useful but needs other evidence.",
-                        "band": 4
+                        "band": 3
                       },
                       {
                         "id": "prompt-ah-practice-02-s3",
@@ -10996,7 +10996,7 @@
                     "verb": "ASSESS",
                     "totalMarks": 10,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "9-10 marks: Makes a sustained, reasoned judgement that links how each site was buried to specific surviving evidence and its limits\n7-8 marks: Gives a sound judgement with accurate evidence from both sites\n5-6 marks: Explains some links between burial and survival, with uneven coverage or judgement\n3-4 marks: Describes the burial or finds of one or both sites\n1-2 marks: Makes general points",
+                    "markingCriteria": "10 marks: Sustains a reasoned judgement that links how each site was buried to specific surviving evidence and its limits\n8-9 marks: Gives a sound judgement with accurate evidence from both sites\n5-7 marks: Explains some links between burial and survival, with uneven coverage or judgement\n3-4 marks: Describes the burial or finds of one or both sites\n1-2 marks: Makes general points",
                     "keywords": [
                       "pyroclastic surge",
                       "pumice",
@@ -25961,7 +25961,7 @@
                     "verb": "EXPLAIN",
                     "totalMarks": 8,
                     "scenario": "**Source C**\nHerodotus, Histories 6.106, on the Spartan reply when Athens asked for help against the Persians in 490 BC (translated by G. C. Macaulay).\n\n“it was impossible for them to do so at once, since they did not desire to break their law … for it was the ninth day of the month, and on the ninth day they said they would not go forth … nor until the circle of the moon should be full.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "7-8 marks: Explains clearly how religious observance shaped military decisions, integrating Source C with accurate examples and some awareness of other motives or interpretations\n5-6 marks: Explains the influence of religion with use of Source C and at least one further example\n3-4 marks: Describes religious practices connected with war, with limited use of the source\n2 marks: Identifies a feature of Source C or Spartan religion\n1 mark: Makes a general statement",
+                    "markingCriteria": "8 marks: Explains clearly how religious observance shaped military decisions, integrating Source C with accurate examples and some awareness of other motives or interpretations\n4-7 marks: Explains or describes the influence of religion on war, with some use of Source C\n1-3 marks: Identifies features of Source C or of Spartan religion",
                     "keywords": [
                       "Karneia",
                       "Apollo",
@@ -26002,7 +26002,7 @@
                         "source": "AI",
                         "mark": 3,
                         "answer": "The Spartans were religious and waited for the full moon. They made sacrifices to the gods.",
-                        "band": 2
+                        "band": 1
                       }
                     ]
                   }
@@ -28082,7 +28082,7 @@
                     "verb": "EXPLAIN",
                     "totalMarks": 6,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "5-6 marks: Explains clearly how specific scenes from both sets of reliefs supported her claim\n3-4 marks: Describes the reliefs with some explanation of their purpose\n2 marks: Identifies features of the reliefs or her claim\n1 mark: Makes a relevant statement",
+                    "markingCriteria": "6 marks: Explains clearly how specific scenes from both sets of reliefs supported her claim to rule\n5 marks: Explains how scenes from both sets of reliefs supported her claim, with less detail on one\n4 marks: Describes scenes from the reliefs with some explanation of their purpose\n3 marks: Describes features of the reliefs with a limited link to her claim\n2 marks: Identifies features of the reliefs or of her claim\n1 mark: Makes a relevant statement",
                     "keywords": [
                       "Divine Birth",
                       "Amun",
@@ -28530,11 +28530,11 @@
                   },
                   {
                     "id": "prompt-ah-practice-10",
-                    "question": "Explain why the expedition to Punt was important to Hatshepsut as king. Support your answer with evidence.",
-                    "verb": "EXPLAIN",
+                    "question": "Assess the importance of the expedition to Punt for Hatshepsut as king. Support your answer with evidence.",
+                    "verb": "ASSESS",
                     "totalMarks": 10,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "9-10 marks: Explains clearly the religious, economic and political importance of the expedition, using detailed evidence and recognising its limits\n7-8 marks: Explains several kinds of importance with sound evidence\n5-6 marks: Explains some importance with some evidence\n3-4 marks: Describes the expedition\n1-2 marks: Makes general statements",
+                    "markingCriteria": "10 marks: Makes a sustained, reasoned assessment of the religious, economic and political importance of the expedition, using detailed evidence and recognising its limits\n8-9 marks: Assesses several kinds of importance with sound evidence\n5-7 marks: Explains some importance with some evidence\n3-4 marks: Describes the expedition\n1-2 marks: Makes general statements",
                     "keywords": [
                       "Punt",
                       "incense",
@@ -28559,21 +28559,21 @@
                         "source": "AI",
                         "mark": 10,
                         "answer": "The expedition to Punt, dated to about Year 9, mattered to Hatshepsut because it showed that she could do what a successful king was expected to do: serve the gods, bring wealth to Egypt and extend its reputation.\n\nReligiously, the reliefs at Deir el-Bahri say that Amun himself directed the voyage. Its most valued cargo was incense and living trees for temple offerings, shown being presented to the god. Carrying out Amun’s wish supported her claim that he had chosen her, which was especially useful for a woman holding kingship alongside Thutmose III.\n\nEconomically, the ships are shown loaded with myrrh, ebony, ivory, gold and animals. These goods supplied temples and the court and showed that Egypt could reach a distant source directly, without relying on intermediaries. Earlier Egyptians had sailed to Punt, but the reliefs present her expedition as an outstanding achievement.\n\nPolitically, the scenes show the ruler of Punt and his wife receiving the Egyptians under the official Nehsi, and present the exchange as homage to Egypt. Placing this on her mortuary temple made a peaceful venture part of her permanent image as a powerful king, alongside claims of military action elsewhere.\n\nThe evidence has limits. It comes mainly from her own monument, so it is designed to praise. What may have been trade between partners is shown as tribute, and the scale of the voyage cannot be checked independently. Its importance to her image is therefore surer than its exact economic value.",
-                        "band": 3
+                        "band": 5
                       },
                       {
                         "id": "prompt-ah-practice-10-s2",
                         "source": "AI",
                         "mark": 6,
                         "answer": "Hatshepsut sent ships to Punt and they brought back incense trees, ebony, gold and animals. This was important because the incense was for Amun and it made Egypt richer. It also made her look like a good king. It is shown on her temple at Deir el-Bahri.",
-                        "band": 2
+                        "band": 3
                       },
                       {
                         "id": "prompt-ah-practice-10-s3",
                         "source": "AI",
                         "mark": 3,
                         "answer": "Hatshepsut sent an expedition to Punt and got trees and other goods.",
-                        "band": 1
+                        "band": 2
                       }
                     ]
                   }
@@ -38572,7 +38572,7 @@
                     "verb": "ASSESS",
                     "totalMarks": 10,
                     "scenario": "**Source D**\nTacitus, Annals 14.8, on the killing of Agrippina in AD 59 (translated by A. J. Church and W. J. Brodribb).\n\n“The assassins closed in round her couch, and the captain of the trireme first struck her head violently with a club.” Tacitus then reports her last demand, “Smite my womb,” after which “with many wounds she was slain.”\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "9-10 marks: Makes a well-reasoned judgement on both value and limitations, using features of Source D and accurate other evidence\n7-8 marks: Judges value and limitations with some support from other evidence\n5-6 marks: Explains some value and some limitations\n3-4 marks: Describes the source or the death with little assessment\n1-2 marks: Makes general points",
+                    "markingCriteria": "10 marks: Makes a well-reasoned judgement on both value and limitations, using features of Source D and accurate other evidence\n8-9 marks: Judges value and limitations with support from other evidence\n5-7 marks: Explains some value and some limitations\n3-4 marks: Describes the source or the death with little assessment\n1-2 marks: Makes general points",
                     "keywords": [
                       "Tacitus",
                       "Suetonius",
@@ -48820,7 +48820,7 @@
                         "id": "prompt-ah-practice-12-s3",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Tiberius, Gaius, Claudius and Nero were all different. Nero was a bad emperor and Claudius was better. Augustus set up the principate. Tacitus wrote about them.",
+                        "answer": "Tiberius, Gaius, Claudius and Nero were different emperors. Augustus set up the principate.",
                         "band": 2
                       }
                     ]

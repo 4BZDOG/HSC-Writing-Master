@@ -18144,7 +18144,7 @@
                         "id": "prompt-se-practice-15-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "WAgile suits the clinic because the work has two kinds of requirement. Billing rules are set by the health funds, are unlikely to change during the project and are audited, so they can be specified, signed off and tested in Waterfall stages with clear records. What staff need from appointment booking is uncertain, so building that part and its screens in short iterations lets staff try each version and change it before release. One method alone would either delay sign-off or lock in screens staff have not tried.",
+                        "answer": "WAgile suits the clinic because it has two kinds of requirement. The billing rules are set by the health funds and audited, so they can be specified, signed off and tested in Waterfall stages with clear records. What staff need from appointment booking is uncertain, so building that part in short iterations lets them try each version and change it. One method alone would delay sign-off or lock in screens staff have not tried.",
                         "feedback": "Each part linked to a need.",
                         "band": 5
                       },
