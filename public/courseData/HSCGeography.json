@@ -7174,6 +7174,59 @@
                     "hscQuestionNumber": "25",
                     "hscSection": "Section III (40 marks). Attempt TWO questions from Questions 25–27. Allow about 1 hour and 15 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-geo-practice-05",
+                    "question": "Assess the impact of global economic change on ONE local economic enterprise you have studied.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Refer to relevant examples and geographical information in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Demonstrates comprehensive knowledge and understanding of one local economic enterprise and global change; makes a well-supported judgement about the impact of global economic change on the enterprise; integrates detailed examples and accurate geographical terms and concepts; presents a sustained, logical and cohesive response\n13-16 marks: Demonstrates thorough knowledge and understanding of one local economic enterprise and global change; makes a sound judgement about the impact of global economic change on the enterprise; uses relevant examples and geographical terms in a logical response\n9-12 marks: Demonstrates sound knowledge of one local economic enterprise and global change; explains some aspects of the impact of global economic change on the enterprise, with examples in a structured response\n5-8 marks: Describes some features of one local economic enterprise and global change, with limited examples\n1-4 marks: Makes some relevant statements about one local economic enterprise and global change",
+                    "keywords": [
+                      "global integration",
+                      "local enterprise",
+                      "trade",
+                      "technology",
+                      "locational factors"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-11-02"
+                    ],
+                    "markerNotes": [
+                      "Any local enterprise may be used, including a hypothetical case where the class has studied one; reward specific and plausible detail.",
+                      "Expect global change weighed against local, environmental and locational factors."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the business without linking it to global change.",
+                      "Assuming global change has only one effect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-05-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "The enterprise is a small family-owned winery in the Hunter Valley of New South Wales, studied through fieldwork. Global economic change has had a significant impact on its markets, costs and methods, but location and local decisions still determine much of how that change is felt.\n\nThe winery grows grapes, makes wine and sells it through a cellar door, a wine club, restaurants and a small export channel. Its location matters. The Hunter is within a few hours' drive of Sydney and close to Newcastle, giving access to a large visitor market. Warm conditions, humidity and rain near harvest create both a recognisable regional style and a risk of disease. These advantages and limits existed before recent global integration and continue to shape the business.\n\nTrade is the clearest global influence. Trade agreements and online communication make it easier for a small producer to reach overseas buyers, but they also expose it to decisions made elsewhere. When China imposed very high duties on bottled Australian wine from late 2020 to 2024, exporters across the industry lost much of that market and redirected wine to other countries and to Australia. Even a producer with few direct sales to China could face stronger competition and lower prices at home. The removal of the duties reopened opportunities, though relationships with buyers take time to rebuild. Imported wines also compete for shelf space and restaurant lists.\n\nFlows of people are equally important. Overseas tourism brings visitors and awareness of the region. The closure of international borders during the COVID-19 pandemic removed this market for a period, and restrictions also interrupted domestic visits. The winery responded with online sales and direct delivery, which retained some customers and reduced dependence on one channel.\n\nGlobal supply chains affect costs. Bottles, corks or caps, machinery and freight may be affected by exchange rates and disruption. A lower Australian dollar can make exports cheaper to foreign buyers and overseas holidays less attractive than local ones, while raising the price of imported equipment. Technology has spread internationally, including systems that monitor soil moisture and online booking and marketing. These can raise efficiency and widen reach, but require money and skills that a small business may find hard to provide.\n\nEnvironmental change interacts with these forces. Heat, drought, heavy rain and bushfire smoke can reduce the quantity or quality of grapes. In the 2019-20 season smoke affected many Hunter producers. Climate change is global in cause, but it is not mainly an economic flow, so it should be distinguished while recognising that it shapes the enterprise's ability to respond to markets.\n\nThe impact is therefore both positive and negative. Global integration offers buyers, visitors and ideas, and increases competition and vulnerability. The cellar door and wine club give the business some protection, because an experience of a particular place cannot easily be imported. This depends on effort and investment, and would not protect a producer selling mainly undifferentiated wine in bulk.\n\nThe effect also differs over time. A sudden shock, such as a border closure or a new duty, can cut sales within weeks, whereas changes in consumer taste, technology or climate alter the business over many years. The winery can respond quickly by changing where it sells, but replanting vines or building a new export relationship is slow and expensive, so earlier decisions limit present choices. Scale of ownership matters too, because a family business has less capital than a large wine company to absorb a lost market, carry unsold stock or invest in new technology, although it can often change direction more quickly.\n\nOverall, global economic change is highly significant but not the only determinant of success. Its effects are filtered through the winery's location, scale and choices. The most resilient response is to diversify markets while strengthening the local qualities that distinguish it.",
+                        "feedback": "A sustained assessment with specific detail, weighing global, locational and environmental influences.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-05-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "The enterprise is a family winery in the Hunter Valley. Global economic change has had a big impact on it.\n\nThe winery sells through its cellar door, a wine club, restaurants and some exports. It is close to Sydney, which brings visitors. The warm and humid climate affects how grapes grow.\n\nTrade is important. When China put high duties on Australian wine from late 2020 to 2024, many wineries lost that market and there was more wine to sell in Australia, which increased competition. Imported wines also compete.\n\nTourism is another global flow. During COVID-19, international visitors could not come, so the winery sold more online.\n\nExchange rates affect the price of exports and imported equipment. New technology helps with irrigation and marketing, but costs money.\n\nEnvironmental problems such as drought and bushfire smoke also affect the winery.\n\nOverall, global change has brought both opportunities and problems. The cellar door helps protect the business because people visit for the experience, but it still needs to have different markets.",
+                        "feedback": "A sound assessment with relevant detail; the weighing of factors is brief.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-geo-practice-05-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The winery is in the Hunter Valley. It makes wine and sells it to visitors and shops.\n\nGlobal changes affect it because it can sell wine overseas and tourists visit. China had a tax on Australian wine, which was bad for wineries.\n\nIt also has to deal with weather. So global change has some impact.",
+                        "feedback": "Gives basic information about the enterprise with limited assessment.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -13969,6 +14022,59 @@
                     "hscQuestionNumber": "23",
                     "hscSection": "Section IV (20 marks). Allow about 35 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-geo-practice-01",
+                    "question": "Discuss how energy flows, nutrient cycling and feedback mechanisms influence the way ecosystems respond to disturbance.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "Refer to relevant examples and geographical information in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Demonstrates comprehensive knowledge and understanding of ecosystem functioning; makes a well-supported judgement about how these processes influence responses to disturbance; integrates detailed examples and accurate geographical terms and concepts; presents a sustained, logical and cohesive response\n13-16 marks: Demonstrates thorough knowledge and understanding of ecosystem functioning; makes a sound judgement about how these processes influence responses to disturbance; uses relevant examples and geographical terms in a logical response\n9-12 marks: Demonstrates sound knowledge of ecosystem functioning; explains some aspects of how these processes influence responses to disturbance, with examples in a structured response\n5-8 marks: Describes some features of ecosystem functioning, with limited examples\n1-4 marks: Makes some relevant statements about ecosystem functioning",
+                    "keywords": [
+                      "energy flows",
+                      "nutrient cycles",
+                      "dynamic equilibrium",
+                      "feedback",
+                      "resilience"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect links between all three processes and disturbance, with at least one developed example.",
+                      "Credit recognition that other factors, such as biodiversity and the scale of disturbance, also matter."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing food chains with no link to disturbance.",
+                      "Confusing negative feedback with a harmful effect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-01-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "An ecosystem is a system of living things interacting with each other and with their physical environment. Its response to disturbance depends on how energy enters and moves through it, how nutrients are recycled and whether feedbacks dampen or amplify change. These processes operate together, and their influence is also shaped by biodiversity and by the size and frequency of the disturbance.\n\nEnergy usually enters through photosynthesis. Producers convert sunlight into chemical energy, which passes to consumers and decomposers. Much of it is lost as heat through respiration at each trophic level, so only a small share, often quoted as about ten per cent, becomes new biomass at the next. This explains why food webs depend heavily on the productivity of their base. A disturbance that reduces producers, such as drought, fire or clearing, reduces the energy available to every higher level. Top predators, with small populations and large energy needs, are often slow to recover. Where a web offers several pathways, the loss of one food source may be absorbed, whereas a specialised consumer may have no alternative.\n\nNutrients, unlike energy, are cycled. Carbon, nitrogen and phosphorus move between organisms, soil, water and the atmosphere, and decomposers are essential in returning them in usable forms. In many tropical rainforests a large share of the nutrients is held in living biomass, and decomposition and uptake are rapid. Clearing therefore removes much of the nutrient store, and heavy rain can leach what remains, so regrowth is slow. In grasslands, where more is stored in the soil, recovery after fire can be quick. Disturbance can also add too much. Fertiliser runoff can cause algal growth in waterways, and when the algae decompose, oxygen is depleted and fish may die.\n\nFeedback determines the direction of change. Negative feedback counteracts a change and helps maintain dynamic equilibrium, a state that fluctuates around a general condition and is not perfectly still. If a herbivore population grows, food becomes scarce and predators may increase, which reduces numbers again. Positive feedback reinforces a change. On a coral reef, warm water can cause bleaching as corals lose the algae that supply much of their energy. If many corals die, algae may cover the surface and limit the settlement of new coral, making further decline more likely. Herbivorous fish can interrupt this by grazing the algae, which links energy flow to resilience.\n\nThe loss of wolves and their reintroduction to Yellowstone from 1995, both disturbances in their own right, show the connections. Wolves prey on elk, and changes in elk numbers and behaviour have been linked to recovery of some willow and aspen. The strength of this cascade is debated, since climate, hunting and other predators also changed. It suggests that removing or restoring one level can affect others, while cautioning against a single cause.\n\nTime scale also matters. An ecosystem may appear unchanged over one season while slowly losing species, soil or genetic diversity, and may recover over decades from a single severe event. Judgements about response therefore need long-term monitoring, and should state which part of the system has recovered. Vegetation cover can return well before the animals that depend on old trees, hollows and leaf litter. Management has a role too, because reducing other pressures, such as pollution or overharvesting, gives feedbacks and nutrient cycles a better chance to restore the system. The same disturbance can therefore have different outcomes in a healthy ecosystem and in one that is already under stress.\n\nOverall, these processes strongly influence resistance and recovery. Ecosystems with functioning nutrient cycles, several energy pathways and effective negative feedback are generally more resilient. That resilience has limits. Repeated or intense disturbance can push a system past a threshold into a different state, so past recovery is no guarantee for the future. Management should therefore protect processes, not only particular species.",
+                        "feedback": "A sustained discussion linking all three processes to disturbance with accurate examples and appropriate caution.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-01-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Energy flows, nutrient cycles and feedback all affect how ecosystems respond to disturbance.\n\nEnergy comes from the sun and is captured by producers through photosynthesis. It moves to consumers, but much is lost at each level. If a disturbance such as fire or drought reduces plants, there is less energy for animals, and top predators can be badly affected.\n\nNutrients are recycled by decomposers. In rainforests most nutrients are stored in the plants, so when the forest is cleared they are lost and rain washes away what is left. This makes recovery slow. In grasslands, more nutrients are in the soil, so they can recover faster. Adding too many nutrients, such as fertiliser, can cause algal blooms.\n\nNegative feedback helps to keep an ecosystem balanced. For example, more prey can lead to more predators, which then reduces the prey. Positive feedback makes change bigger. When coral bleaches and dies, algae can take over and make it hard for coral to return.\n\nWolves were reintroduced to Yellowstone in 1995 and this affected elk and some plants.\n\nOverall, these processes are very important in resilience. Ecosystems with high biodiversity are usually able to recover better, but large or repeated disturbances can change them permanently.",
+                        "feedback": "A sound and logical discussion with relevant examples; links between processes are only partly developed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-geo-practice-01-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Ecosystems have plants and animals that depend on each other. Energy comes from the sun and goes through food chains. Nutrients are recycled by decomposers.\n\nWhen there is a disturbance like a bushfire, plants die and animals lose food. Over time the plants grow back.\n\nCoral reefs can bleach when the water is too warm. This shows ecosystems can be damaged.",
+                        "feedback": "Describes some features of functioning and disturbance with limited explanation.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -14782,6 +14888,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(a)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-practice-02",
+                    "question": "Evaluate the ecological sustainability of TWO strategies used to manage ecosystems.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Refer to relevant examples and geographical information in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Demonstrates comprehensive knowledge and understanding of strategies for managing ecosystems; makes a well-supported judgement about the ecological sustainability of two strategies; integrates detailed examples and accurate geographical terms and concepts; presents a sustained, logical and cohesive response\n13-16 marks: Demonstrates thorough knowledge and understanding of strategies for managing ecosystems; makes a sound judgement about the ecological sustainability of two strategies; uses relevant examples and geographical terms in a logical response\n9-12 marks: Demonstrates sound knowledge of strategies for managing ecosystems; explains some aspects of the ecological sustainability of two strategies, with examples in a structured response\n5-8 marks: Describes some features of strategies for managing ecosystems, with limited examples\n1-4 marks: Makes some relevant statements about strategies for managing ecosystems",
+                    "keywords": [
+                      "sustainable management",
+                      "protected areas",
+                      "conservation",
+                      "ecological sustainability",
+                      "scale"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-04"
+                    ],
+                    "markerNotes": [
+                      "Expect two strategies judged against stated criteria, such as biodiversity, ecological processes, long-term viability and the people involved.",
+                      "At least one successful program should be used."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing two strategies without comparing their sustainability.",
+                      "Claiming a protected area removes all threats."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-02-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "A strategy is ecologically sustainable if it maintains biodiversity and ecological processes over the long term, so that the ecosystem can continue to function and recover from disturbance. Marine zoning on the Great Barrier Reef and Indigenous-led fire management in northern Australia both meet this test in part. Each is effective against particular pressures and neither is sufficient alone.\n\nThe Great Barrier Reef Marine Park uses zones that allow different activities. A major rezoning that took effect in 2004 raised the proportion closed to fishing from under five per cent to about a third, choosing areas to represent the range of habitats. Studies have reported more and larger individuals of some targeted fish, such as coral trout, in closed zones. Protecting herbivores and predators supports food web functioning and may assist recovery. The strategy is relatively sustainable because it is based on law, applies across a large scale and allows tourism and fishing elsewhere, which helps maintain public support.\n\nIts limits are serious. A zone boundary cannot stop marine heatwaves, which caused widespread bleaching in 2016, 2017 and several later years. Sediment, fertiliser and pesticide runoff from catchments also reach protected waters, and crown-of-thorns starfish outbreaks damage coral regardless of fishing rules. Enforcement across such an area is difficult. Zoning therefore improves resilience but cannot secure the reef's future without action on water quality and greenhouse gas emissions.\n\nIn northern Australia, Traditional Owners and ranger groups use cool burns early in the dry season to create a mosaic of burnt and unburnt patches. These reduce fuel and act as breaks against large, intense fires later in the year. The West Arnhem Land Fire Abatement project, begun in 2006, earned income for reducing greenhouse gas emissions. The approach draws on long experience of Country, keeps refuges for plants and animals and provides employment, so the people with knowledge and responsibility can remain on the land. This supports ecological sustainability over generations.\n\nBurning is not automatically beneficial. The timing, frequency and pattern must suit the vegetation, and a practice designed for tropical savanna cannot simply be transferred to southern forests. Invasive grasses such as gamba grass increase fuel loads and can produce very hot fires. Funding tied to carbon credits may encourage a focus on emissions, while biodiversity outcomes need their own monitoring. Climate change may also shorten the period suitable for cool burning.\n\nComparing the two, fire management acts directly on an ecological process and can restore it, while zoning mainly removes one direct human pressure so that processes can continue. Fire management is closely tied to local people and knowledge; zoning is coordinated by government at a much larger scale, with consultation. Both depend on continued funding and adjustment as evidence changes.\n\nScale affects the judgement as well. A strategy can succeed locally while the wider ecosystem continues to decline, or take many years to show results. Clear baselines and regular surveys are therefore needed to show whether biodiversity is recovering, whether the recovery is caused by the strategy, and whether local people continue to support it when costs or restrictions are felt. Cost and governance matter as well. Rangers, patrols, research and community consultation all need reliable funding, and a strategy that depends on a short grant may not last long enough for ecological recovery to occur.\n\nOverall, each strategy is ecologically sustainable to a considerable but conditional extent. Indigenous fire management is especially strong in integrating ecological, cultural and economic goals. Zoning is effective for fished species yet weak against threats from outside the park. Ecosystem management is most sustainable when protection within an area is combined with action on wider pressures and with monitoring that allows the strategy to change.",
+                        "feedback": "A sustained evaluation against clear criteria, comparing two strategies with accurate evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-02-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "I will evaluate marine zoning on the Great Barrier Reef and cultural burning in northern Australia. Ecological sustainability means keeping biodiversity and ecological processes going in the long term.\n\nThe Great Barrier Reef is divided into zones. In 2004 the no-fishing areas were increased to about a third of the park. This has helped some fish such as coral trout to increase. It helps the food web and makes the reef more resilient. However, zoning cannot stop coral bleaching caused by warm water, or runoff from farms. This limits its sustainability.\n\nIn northern Australia, Indigenous rangers use cool burns early in the dry season. This stops large hot fires later in the year and leaves patches where animals can shelter. It also provides jobs and keeps cultural knowledge, and projects can earn carbon credits. However, burning must be done at the right time, and weeds such as gamba grass can make fires hotter.\n\nBoth strategies are fairly sustainable. Cultural burning is better at managing an ecological process and involving local people, while zoning works over a large area but cannot control outside threats.\n\nOverall, both need to continue along with action on climate change.",
+                        "feedback": "A sound evaluation of both strategies with relevant evidence; criteria are applied briefly.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-geo-practice-02-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "One strategy is marine parks on the Great Barrier Reef. Some areas do not allow fishing, so fish can grow. Another is Indigenous burning, where small fires are used to stop big bushfires.\n\nBoth help the environment. Marine parks cannot stop global warming. Burning has to be done carefully.\n\nSo both are good strategies but have some problems.",
+                        "feedback": "Identifies two strategies with limited description and judgement.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -18351,6 +18509,59 @@
                     "hscQuestionNumber": "23",
                     "hscSection": "Section IV (20 marks). Allow about 35 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-geo-practice-03",
+                    "question": "Assess the relative influence of physical and human processes in giving ONE rural place you have studied its character and identity.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Refer to relevant examples and geographical information in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Demonstrates comprehensive knowledge and understanding of the processes shaping one rural place; makes a well-supported judgement about the relative influence of physical and human processes; integrates detailed examples and accurate geographical terms and concepts; presents a sustained, logical and cohesive response\n13-16 marks: Demonstrates thorough knowledge and understanding of the processes shaping one rural place; makes a sound judgement about the relative influence of physical and human processes; uses relevant examples and geographical terms in a logical response\n9-12 marks: Demonstrates sound knowledge of the processes shaping one rural place; explains some aspects of the relative influence of physical and human processes, with examples in a structured response\n5-8 marks: Describes some features of the processes shaping one rural place, with limited examples\n1-4 marks: Makes some relevant statements about the processes shaping one rural place",
+                    "keywords": [
+                      "place identity",
+                      "physical processes",
+                      "human processes",
+                      "rural place",
+                      "change over time"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-02"
+                    ],
+                    "markerNotes": [
+                      "Any rural place may be used, including a remote town in a rural region; reward accurate, specific knowledge of the chosen place.",
+                      "Expect interaction between processes, change over time and a judgement."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the place with no link to identity.",
+                      "Treating physical and human processes as unconnected."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-03-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "The identity of Broken Hill, officially a city but a small and remote settlement in the rural far west of New South Wales, comes from the interaction of physical and human processes. Physical processes made the place possible and continue to set limits, but human processes have been more influential in turning a mineral deposit in a dry landscape into a community with a distinctive sense of itself.\n\nThe most important physical foundation is geological. Ancient processes concentrated a very large body of silver, lead and zinc ore in what became known as the Line of Lode. Without it, there is little reason to expect a city of this size in such a location. The semi-arid climate, with low and unreliable rainfall, hot summers and periods of dust storms, has also shaped daily life. Water has been a persistent problem, addressed by local storages and later by pipelines from the Darling River and then the Murray. The red earth, open skies and sparse vegetation give the area a visual character that residents and visitors recognise.\n\nHuman processes began well before mining, since this is land with a long Aboriginal history and continuing connection, including that of the Wilyakali people. After the ore was identified in 1883, and the Broken Hill Proprietary Company was formed in 1885 to mine it, investment and migration transformed the area. Railways connected it to Port Pirie in South Australia, which explains why its economic and cultural ties, including its time zone, lean towards Adelaide even though it is in New South Wales. Dangerous work and difficult conditions helped produce a strong union movement and a reputation for solidarity, with long industrial disputes becoming part of local memory. The planting of regeneration reserves around the town from the 1930s, associated with Albert Morris, shows people changing the physical environment to reduce drifting sand.\n\nThe identity has changed as mining employment has declined and the population has fallen from a peak of more than thirty thousand to under twenty thousand. Human responses have drawn on the past and the landscape together. Painters such as Pro Hart, the sculptures in the Living Desert, film production and heritage tourism have added an identity based on art and scenery. In 2015 Broken Hill became the first Australian city to be included on the National Heritage List. Renewable energy, including wind and solar farms, shows physical resources being used in new ways. Population loss, distance from services and concern about lead contamination show that not all parts of the identity are positive, and residents may experience the place differently according to age, work and cultural background.\n\nIt is difficult to separate the two sets of processes. Ore mattered only when people had the technology, capital and markets to use it. Isolation is partly a matter of physical distance and partly of transport and political boundaries. The regeneration reserves were a human answer to a physical problem.\n\nIdentity is also partly a matter of perception. A visitor may see a remote desert landscape or a film location, a former miner may remember dangerous work and union loyalty, and an Aboriginal resident may understand the place through Country and kinship that long predate the town. These views overlap and sometimes conflict. This reinforces the importance of human processes, since people select which physical and historical features come to represent the place. The balance between the two has not been constant: the physical presence of ore dominated in the early decades, while choices about heritage, culture and energy matter more now that mining employs far fewer people.\n\nOverall, physical processes were decisive in establishing Broken Hill and in constraining it. Human processes have had the greater influence on its identity, especially on its values, economy and image, and they explain how that identity can change while the geology and climate change much more slowly. The strongest explanation is one of continuing interaction.",
+                        "feedback": "A sustained assessment with precise place knowledge, interaction of processes and change over time.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-03-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Broken Hill is a rural place in far western New South Wales. Both physical and human processes have shaped its identity.\n\nPhysically, it has a large deposit of silver, lead and zinc, which is why the town exists. It has a semi-arid climate with low rainfall, heat and dust storms. Water has always been a problem. The red soil and open landscape are part of how people see it.\n\nHuman processes include mining, which began in the 1880s after the ore was found. BHP was formed in 1885 to mine it. Many people moved to the town and it developed a strong union culture. It was connected by rail to South Australia and uses South Australian time.\n\nAs mining jobs declined, the population fell. The town now also has an identity linked to art, such as Pro Hart, film making and tourism. In 2015 it was added to the National Heritage List. There are also wind and solar farms.\n\nPhysical and human processes work together, because the minerals would not matter without people mining them.\n\nOverall, physical processes started the town but human processes have had more influence on its identity, especially its culture and how it has changed.",
+                        "feedback": "A sound assessment with relevant place knowledge; interaction and relative influence are briefly argued.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-geo-practice-03-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Broken Hill is a mining town in New South Wales. It is very dry and hot. There are minerals in the ground like silver and zinc.\n\nPeople came to work in the mines. It now has art and tourism as well.\n\nBoth physical and human processes made it what it is.",
+                        "feedback": "Gives some features of the place with a simple statement about processes.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -19639,6 +19850,58 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "22(c)",
                     "hscSection": "Section III (20 marks). Allow about 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-practice-04",
+                    "question": "Evaluate strategies to improve people's quality of life and environmental sustainability in ONE large city outside Australia that you have studied.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Refer to relevant examples and geographical information in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Demonstrates comprehensive knowledge and understanding of urban challenges and responses in one large city; makes a well-supported judgement about the effectiveness of strategies for quality of life and sustainability; integrates detailed examples and accurate geographical terms and concepts; presents a sustained, logical and cohesive response\n13-16 marks: Demonstrates thorough knowledge and understanding of urban challenges and responses in one large city; makes a sound judgement about the effectiveness of strategies for quality of life and sustainability; uses relevant examples and geographical terms in a logical response\n9-12 marks: Demonstrates sound knowledge of urban challenges and responses in one large city; explains some aspects of the effectiveness of strategies for quality of life and sustainability, with examples in a structured response\n5-8 marks: Describes some features of urban challenges and responses in one large city, with limited examples\n1-4 marks: Makes some relevant statements about urban challenges and responses in one large city",
+                    "keywords": [
+                      "urban sustainability",
+                      "quality of life",
+                      "informal settlements",
+                      "public transport",
+                      "liveability"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-04"
+                    ],
+                    "markerNotes": [
+                      "Any large city outside Australia may be used.",
+                      "Expect at least two strategies judged against both quality of life and sustainability, with recognition that groups are affected differently."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing strategies without judging them.",
+                      "Treating all residents as benefiting equally."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-04-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Mumbai, one of India's largest cities, faces pressure on housing, transport, sanitation and its coastal environment. Its strategies have brought real gains, especially where they improve everyday services, but their effect on quality of life and sustainability is uneven. Those that involve residents and reduce environmental harm are more successful than those that simply move problems elsewhere.\n\nPublic transport is central. The suburban railway carries millions of passengers each day and is severely crowded. An expanding metro network, with lines opening in stages since 2014, aims to shorten journeys and reduce reliance on road vehicles. It can improve safety, access to work and air quality. Its value depends on fares that lower-income residents can afford, safe walking connections and integration with trains and buses. Construction has also been contested, notably over the clearing of trees at Aarey for a depot. New coastal and elevated roads may save time for drivers, but they are likely to encourage car use and benefit a smaller group.\n\nHousing and slum redevelopment is the second major strategy. A large share of residents live in informal settlements, where insecure tenure, crowding and poor sanitation affect health. Schemes allow developers to build free replacement flats for eligible residents in return for rights to build for sale. This can provide secure housing with water and toilets. However, rehousing in tightly packed towers may lack light, ventilation and space, and people judged ineligible may be displaced. In Dharavi, many households run businesses from their homes, so redevelopment that ignores livelihoods can reduce quality of life even while improving buildings.\n\nSanitation programs that build and maintain community toilet blocks, some managed with residents' organisations, show a smaller-scale alternative. They improve health and dignity, particularly for women, at much lower cost than redevelopment. Their success depends on water supply, maintenance and fees people can pay, and shared facilities are not a full substitute for household connections.\n\nEnvironmental sustainability is also tied to flooding. The severe flood of July 2005 drew attention to blocked drains, building on wetlands and damage along the Mithi River. Widening the river, upgrading drainage and pumping reduce some risk. Protecting mangroves adds a natural buffer and habitat. Heavy monsoon rain still floods parts of the city, and engineering cannot compensate for continued loss of natural drainage areas. Poorer residents in low-lying areas often carry the greatest risk.\n\nThe strategies differ in scale and in who benefits. Large infrastructure can reach many people but takes years and may impose costs on particular communities. Local upgrading is quicker and responds to residents, but is hard to expand. Coordination among several government bodies remains a difficulty, as do land prices and continued demand for housing.\n\nTime is another consideration. Some benefits, such as a working toilet block, are felt immediately, while the gains from a metro line depend on stations, connections and development over many years. A strategy that improves life today may also create problems later if maintenance is not funded or if population growth exceeds capacity. Evaluation should therefore be repeated, using measures such as travel time, access to safe water, flood losses and the number of households displaced. Finance and governance also shape results, since city, state and national bodies control different services, and a successful pilot may not spread without sustained funding and clear responsibility for maintenance.\n\nOverall, Mumbai's strategies are moderately effective. The metro and sanitation improvements offer clear benefits, while redevelopment is mixed and flood works are incomplete. Quality of life and sustainability would both improve if planning protected natural systems, involved residents in decisions and judged success by outcomes for the poorest groups, not only by the amount built.",
+                        "feedback": "A sustained evaluation of several strategies against both criteria, with attention to who benefits.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-04-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Mumbai in India is a large city with problems such as crowding, informal housing, poor sanitation and flooding.\n\nOne strategy is the metro. It gives people a faster way to travel and may reduce car use and pollution. It has to be affordable to help poorer people, and some trees were cleared for it at Aarey.\n\nAnother is slum redevelopment. Developers build new flats for residents and in return can build other buildings to sell. This gives people secure housing, water and toilets. However, the flats can be crowded and some people are not eligible. In Dharavi many people work from home, so moving them can hurt their incomes.\n\nCommunity toilet blocks improve health and safety, especially for women, but need maintenance.\n\nAfter the 2005 floods, there was work on drains and the Mithi River. Mangroves also protect the coast. Flooding still happens.\n\nOverall, the strategies have improved life for many people but not equally. The most successful ones involve the community and protect the environment.",
+                        "feedback": "A sound evaluation with relevant strategies; analysis of sustainability and of differing effects is limited.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-geo-practice-04-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Mumbai is a very big city with many slums and lots of traffic.\n\nThe government is building a metro to help people travel. It is also building new flats for people in slums.\n\nThese help people but there are still problems like flooding and pollution.",
+                        "feedback": "Identifies challenges and strategies with limited description.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
