@@ -24841,23 +24841,24 @@
                         "source": "AI",
                         "mark": 15,
                         "answer": "Sparta’s government was quite effective at stopping a king from becoming a tyrant, but much less effective at stopping a small group of older and influential men from directing affairs, and it gave nothing to most of the population.\n\nThe first check was the dual kingship. Two kings, from the Agiad and Eurypontid families, shared military and religious duties, so each could watch and rival the other. Their quarrels were real: Cleomenes I engineered the removal of Demaratus. After a dispute between two kings on campaign, Herodotus reports that only one was to lead an army at a time.\n\nThe five ephors were the strongest restraint. Elected from the citizens for one year, they supervised the kings, could bring charges against them and exchanged oaths with them each month, according to Xenophon. Leotychidas was tried for taking a bribe and went into exile, and the regent Pausanias was pursued by the ephors when suspected of plotting. Their annual term limited any one ephor. Yet as a board they held great power with little immediate check, and Aristotle complains that they could be poor men open to bribery whose authority was close to tyranny.\n\nThe gerousia was the council of elders: both kings sat in it beside twenty-eight others aged at least sixty, chosen for life by shouting in the assembly. It prepared business and judged serious cases. Life membership gave it stability but also independence from the people, and Aristotle criticises both the method of election and the lack of accountability.\n\nThe ekklesia of Spartiates over thirty elected officials and voted on war and peace, so it was not powerless. The debate in Thucydides in 432 BC shows the ephor Sthenelaidas putting the question and the assembly deciding for war against the advice of King Archidamus. That example shows a king could be overruled. However, the rider to the Great Rhetra allowed the elders and kings to set aside a crooked decision, and ordinary citizens seem to have had limited chance to debate.\n\nOverall, the system succeeded in dividing authority so that no individual could rule alone for long. Ancient writers praised this mixture, and Sparta’s reputation for stability supports them. The sources need care, since most were written by outsiders such as Herodotus, Thucydides, Xenophon and Aristotle, some admiring and some critical. The balance was also narrow. It operated among Spartiates only, a shrinking body, while perioikoi and helots had no vote. It therefore prevented personal domination far better than it prevented domination by a privileged few.",
-                        "band": 5
+                        "band": 6
                       },
                       {
                         "id": "prompt-ah-practice-06-s2",
                         "source": "AI",
                         "mark": 9,
                         "answer": "Sparta divided power between several bodies, and this mostly stopped one person from taking over. There were two kings from two royal families, so each could check the other. Cleomenes and Demaratus show that they could be rivals. The five ephors were elected each year and watched the kings. They could put them on trial, for example Leotychidas, who was accused of taking a bribe and went into exile. The gerousia was made up of the two kings and twenty-eight older men who served for life, and it prepared business for the assembly. The assembly of Spartiates voted by shouting and could decide on war, as it did in 432 BC. However, the elders and kings could overrule a crooked decision. Aristotle criticised the ephors because they could be bribed and had a lot of power. Overall the system limited the kings well, but it did not limit the ephors as much, and only Spartiates had any say.",
-                        "band": 3
+                        "band": 4
                       },
                       {
                         "id": "prompt-ah-practice-06-s3",
                         "source": "AI",
                         "mark": 5,
                         "answer": "Sparta had two kings who led the army. There were ephors and a gerousia of old men. The assembly voted on things.",
-                        "band": 2
+                        "band": 3
                       }
-                    ]
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -47563,23 +47564,24 @@
                         "source": "AI",
                         "mark": 25,
                         "answer": "The claim in Source E is true in form but misleading in substance. Augustus returned offices, procedures and dignity to the Senate and people, yet he kept the means to decide anything that mattered. The settlement was less a surrender of control than a way of making control acceptable.\n\nThere was something real in the transfer. By 28 BC Octavian held extraordinary power as the victor of the civil wars. In 27 BC he gave up control of the state, elections continued, magistrates took office each year and the Senate met, debated and governed provinces through proconsuls. After the violence of the triumvirate, this restoration of regular government was a significant change. The Senate’s grant of the name Augustus and of honours at his house show that it was still the body that formally conferred status.\n\nThe same settlement, however, gave him a large province made up of regions such as Spain, Gaul and Syria, where most legions were stationed. Command there was for a fixed term but it was renewed. A Senate without an army could not realistically take back what it had received. His continuous consulship until 23 BC also kept him at the head of the magistrates, which strains the statement that he had no more power than his colleagues.\n\nThe settlement of 23 BC shows both adjustment and continuity. He gave up the annual consulship, opening it to others, but received tribunician power, which let him convene the Senate, propose laws and veto without holding the office of tribune, and a proconsular command that was greater than that of other governors and did not lapse inside the city. These powers were separated from the offices that had traditionally limited them. Under the Republic a magistrate had an equal colleague and a short term. Augustus had neither restraint in practice.\n\nHis informal power was as important as his legal power. Source E itself says he exceeded all in rank, using the idea of auctoritas. He controlled enormous wealth, paid veterans, commanded the loyalty of soldiers and held a network of clients across the empire. He later became pontifex maximus in 12 BC and was hailed as father of his country in 2 BC. He revised the membership of the Senate more than once, which shaped the body to which he claimed to have handed control. His promotion of family members such as Gaius and Lucius as future leaders also suggests that he expected his position to outlast him.\n\nThe nature of Source E matters. The Res Gestae was Augustus’s own record, completed near the end of his life and displayed outside his mausoleum. It was written to justify a career and it leaves out what did not serve that purpose, including the proscriptions. It is still valuable, because it shows the language in which he wished power to be understood and which contemporaries were expected to accept. Velleius Paterculus echoes the theme of restoration. Tacitus, writing about a century later, argues instead that Augustus won over soldiers with gifts and the people with grain and gradually drew to himself the functions of Senate, magistrates and laws. Suetonius reports that he twice considered restoring the Republic and decided against it. Cassius Dio treats the offer of 27 BC as a staged performance. These later writers had the advantage of knowing that monarchy continued, which may have made it look more planned than it was.\n\nModern historians also differ. Ronald Syme stressed the seizure of power by a faction behind republican forms, while it can also be argued that the arrangement developed through negotiation and that many senators and citizens welcomed stability. That welcome is important: the system lasted partly because it offered real honours and careers to the elite.\n\nOverall, the claim should be accepted only in a narrow sense. Augustus restored the working of republican institutions and gave the Senate a continuing role, but he did not give it back the power to govern independently of him. Control of the army, money, and powers without normal limits made him the dominant figure, and the language of restoration was itself one of the strongest supports of that dominance.",
-                        "band": 5
+                        "band": 6
                       },
                       {
                         "id": "prompt-ah-practice-11-s2",
                         "source": "AI",
                         "mark": 16,
                         "answer": "Augustus claimed in the Res Gestae that he transferred the republic back to the Senate and people. There is some truth in this. In 27 BC he gave up the extraordinary control he had held after the civil wars, and received the name Augustus and other honours from the Senate. Elections still happened, consuls were still chosen and the Senate still met and governed some provinces through proconsuls. This looked like a return to the Republic after years of violence.\n\nHowever, he did not really give up power. He was given a large province including Spain, Gaul and Syria, where most of the army was. He also kept being consul until 23 BC. In 23 BC he gave up the consulship but received tribunician power, which let him call the Senate and veto, and a greater proconsular command. He held these powers without being limited in the way magistrates had been in the Republic. He also had great wealth, the loyalty of soldiers and what he called rank above everyone else. Later he became pontifex maximus and father of his country.\n\nSource E is useful because it shows how Augustus wanted to be seen. It is limited because he wrote it himself to justify his career. Tacitus gives a different view, saying that Augustus won over soldiers and people with gifts and grain and slowly took over the jobs of the Senate, magistrates and laws. Tacitus wrote much later and was critical of emperors.\n\nOverall, I think the claim is mostly not true. Augustus restored the institutions of the Republic, but he stayed in control of the most important parts, especially the army.",
-                        "band": 4
+                        "band": 5
                       },
                       {
                         "id": "prompt-ah-practice-11-s3",
                         "source": "AI",
                         "mark": 5,
                         "answer": "Augustus became the first emperor. He said he gave power back to the Senate in Source E but he kept the army. He had many titles. The Senate still existed but he was more powerful.",
-                        "band": 1
+                        "band": 2
                       }
-                    ]
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
