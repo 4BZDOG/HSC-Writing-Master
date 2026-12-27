@@ -830,6 +830,55 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "5",
                     "hscSection": "Section I — Texts and Human Experiences"
+                  },
+                  {
+                    "id": "prompt-esd-practice-01",
+                    "question": "Explain how the setting shapes what the characters consider worth saving.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Original reading extract\n\nAt the end of each shift, the market stallholders tipped their bruised fruit into the same crate. Jo had always assumed the crate was for rubbish. During the week the road flooded, she watched Mrs Tran sort it on an upturned bucket, cutting away brown patches and handing the clean slices to the children waiting for the bus. By Friday, Jo had brought a second crate and written TOMORROW on the side.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5: Explains how the market’s routines and disruption reshape a judgment about value, using specific evidence.\n3-4: Explains a change in how the fruit is valued with relevant evidence.\n2: Describes a relevant action or event.\n1: Makes a relevant observation.",
+                    "keywords": [
+                      "setting",
+                      "social context",
+                      "resourcefulness"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-01",
+                      "ESD-12-02"
+                    ],
+                    "markerNotes": [
+                      "Connect details of both the market and the disruption to the change in Jo’s judgment."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing reactions without connecting them to the setting."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-01-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Jo first reads the shared crate through the market’s routine of discarding damaged stock. The flooded road interrupts ordinary trade and gives her a chance to see Mrs Tran sort the fruit and feed children waiting for the bus. Jo’s label ‘TOMORROW’ then gives the second crate a purpose beyond disposal. The setting turns an everyday business routine into a way of looking after people.",
+                        "feedback": "Explains how the market routine and flood change the way Jo sees the fruit.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-esd-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The road floods and Mrs Tran shares the good bits of fruit with the waiting children. Jo realises the fruit can still be used, so she brings another crate.",
+                        "feedback": "Explains the change with evidence. Discuss how the flood brings out a different use for the crate.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-esd-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Jo sees Mrs Tran cutting fruit.",
+                        "feedback": "Identifies an action. Explain what it shows about the value of the fruit.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -1024,6 +1073,105 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "7",
                     "hscSection": "Section III — Elective Modules"
+                  },
+                  {
+                    "id": "prompt-esd-practice-02",
+                    "question": "Identify three details that show the narrator is preparing for someone’s arrival.",
+                    "verb": "IDENTIFY",
+                    "totalMarks": 3,
+                    "scenario": "Original reading extract\n\nThe spare room had been a storeroom since winter. I folded the empty boxes, carried them to the shed and put fresh sheets on the bed. Before dusk I cleared a space for a suitcase beside the wardrobe. The window still stuck halfway, but the room smelled of clean linen.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3: Identifies three distinct relevant preparations.\n2: Identifies two distinct relevant preparations.\n1: Identifies one relevant preparation.",
+                    "keywords": [
+                      "narrator",
+                      "preparation",
+                      "detail"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept an accurate paraphrase. Treat folding and moving the boxes as one preparation."
+                    ],
+                    "commonStudentErrors": [
+                      "Counting two parts of the same preparation as separate details."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-02-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The narrator moves the boxes to the shed, puts fresh sheets on the bed and clears space for a suitcase.",
+                        "feedback": "Identifies three separate actions from the extract.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-esd-practice-02-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The narrator puts fresh sheets on the bed and clears a space for a suitcase.",
+                        "feedback": "Identifies two preparations. Find one more action.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-esd-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The narrator puts fresh sheets on the bed.",
+                        "feedback": "Identifies one preparation. Look for two further actions in the extract.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-esd-practice-06",
+                    "question": "Analyse how a prescribed text uses everyday routines to reveal what people do when their sense of safety is threatened.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 20,
+                    "scenario": "Write about one prescribed text from your study of Narrative and human experiences. The sample answers use Henry Lawson’s ‘The Drover’s Wife’ as an illustration. Use the text set for your class. The story contains colonial stereotypes. It is available in While the Billy Boils (https://www.gutenberg.org/ebooks/7144).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains a clear analysis of how specific choices in the text make everyday routines reveal responses to threatened safety, with well-integrated evidence.\n13-16 marks: Develops an analysis of relevant textual choices and their effects with specific evidence.\n9-12 marks: Explains how routines help people respond to danger, with some evidence and attention to the way the text presents them.\n5-8 marks: Describes relevant events or actions with a basic connection to safety.\n1-4 marks: Makes a limited relevant statement about the text or task.",
+                    "keywords": [
+                      "routine",
+                      "safety",
+                      "narrative structure",
+                      "domestic work"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-01",
+                      "ESD-12-02",
+                      "ESD-12-05"
+                    ],
+                    "markerNotes": [
+                      "Reward sustained analysis linking the disruption, the routine and what the routine reveals about people’s responses. Accept any prescribed text supported by relevant evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the threat without examining how the text represents the routines around it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-06-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "In Henry Lawson’s ‘The Drover’s Wife’, a snake entering the family’s house makes ordinary actions a test of how the family stays safe. The mother moves the children, tends a fire and keeps watch. These simple actions give the story its shape. Lawson shows how an emergency can make domestic work more visible. He also shows how much skill goes into keeping a household going when help is far away.\n\nThe story first makes clear how little backup the family has. The description of the small house places it in flat bush country, with the nearest sign of civilisation far off. Her husband is away droving. Those details matter when the children spot the snake and it disappears under the house. The mother must decide what to do on the spot. She takes the children into the detached kitchen and sets up somewhere for them to sleep. She adapts the routine of putting them to bed to the danger she cannot see. The shift to another room shows her practical knowledge of the place, and it also shows how little freedom she has to get everyone further away.\n\nOnce the children are settled, the story slows down. The woman stays awake with a stick within reach while the dog Alligator listens for movement. The time it takes for the snake to emerge matters as much as the brief struggle that ends the watch. Lawson stretches the waiting across the night, so the reader feels the cost of being alert long after everyone else can sleep. The dog’s attention gives the woman another way to detect the threat. Keeping the fire going and remaining near the children become ways of working with the few resources at hand.\n\nLawson interrupts the watch with memories of earlier troubles. During a bushfire the woman wore her husband’s trousers and fought the fire until help arrived. She also tried to protect the dam with a shovel during a flood, and the dam still broke. Putting these incidents inside the night’s vigil changes how we read her actions. She has learned to start with familiar tools and improvise when they are insufficient. The failed attempt at the dam also shows the limits of her methods. Being resourceful can give her something to do while the outcome is uncertain.\n\nThe story makes room for one routine the woman chooses for her own pleasure. On Sundays she dresses herself and her children and takes them walking through country the narrator describes as monotonous. The contrast between the care she takes and the scenery she sees gives this weekly outing weight. It keeps a sense of occasion alive in a place where days can look alike. During the night of the snake, her efforts to settle the children likewise preserve some order while danger persists. The Sunday walks help us see why keeping an ordinary pattern can matter to her as well as to the children.\n\nWhen Alligator catches the snake, the mother strikes it and puts it on the fire. The story could have ended there with the danger removed. Instead, her eldest son sees her cry and promises he will never go droving. His promise links the night’s events back to the absences that make such nights possible. The ending reveals an emotional cost that her practical actions have kept out of sight. Lawson uses household routines to show that safety in this family has to be made repeatedly, through work the children only partly understand until they see what it costs.",
+                        "feedback": "Connects the sequence of routines and interruptions to the practical and emotional work of keeping the family safe.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-esd-practice-06-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "In ‘The Drover’s Wife’, a mother has to protect her children when a snake gets under their house. Their father is away and they live a long way from other people. The mother moves the children to the kitchen and makes a place for them to sleep. Getting them to bed is a normal job, but she has to do it differently because she does not know where the snake will come out.\n\nThe story follows the night as she sits up with a stick and watches with her dog. This makes the danger seem to last a long time. It also tells us about other times when she has dealt with a fire and a flood. These events show that she has experience doing things for herself when there is a problem.\n\nWhen the snake comes out, the dog catches it and the mother hits it. Her son sees her crying afterwards. He says he will never go droving. This shows that he is starting to see how hard it has been for her, even though she has made sure that the children can sleep. Lawson shows that the ordinary things she does for them help her protect them.",
+                        "feedback": "Explains how routines help the mother respond. Analyse how the order and pace of the story shape a reader’s understanding of her efforts.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-esd-practice-06-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The woman is by herself with the children when they see a snake. She puts them in the kitchen and she stays awake with her dog. She has to do these things because their father is away. The dog catches the snake and she kills it. She keeps the children safe.",
+                        "feedback": "Retells relevant events. Explain why the story shows ordinary household tasks during the emergency.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -1092,6 +1240,54 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "2",
                     "hscSection": "Section I — Texts and Human Experiences"
+                  },
+                  {
+                    "id": "prompt-esd-practice-03",
+                    "question": "Explain how the writer makes the narrator’s embarrassment ease over the course of the extract.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Original reading extract\n\nAt the repair café I kept my radio inside its shopping bag. Everyone else seemed to know how to name the tools laid out on the table. When I finally took the radio out, the woman next to me held up two screws. ‘Which one came out of this hole?’ she asked. I didn’t know. She didn’t either. We turned the radio over and started looking together.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4: Explains how details from the beginning and end show the change and how the writer creates it.\n3: Explains the change with relevant evidence and some attention to technique.\n2: Describes the change with a relevant detail.\n1: Makes a relevant observation.",
+                    "keywords": [
+                      "first-person narration",
+                      "embarrassment",
+                      "dialogue"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-02"
+                    ],
+                    "markerNotes": [
+                      "Credit explanations of how the ending changes the narrator’s relationship to the group."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the repair without tracing the narrator’s feelings."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-03-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The first-person account lets us see the narrator hiding the radio and assuming everyone else knows more. The clipped parallel sentences ‘I didn’t know. She didn’t either’ put the two people on equal terms. The move from ‘I’ to ‘We’ at the end shows how admitting uncertainty makes it easier to take part.",
+                        "feedback": "Explains how the shift in language makes the narrator’s feelings change.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-esd-practice-03-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "At first the narrator hides the radio. At the end the narrator and the woman look at it together.",
+                        "feedback": "Identifies the opening and ending actions. Explain how the parallel sentences change the narrator’s feelings.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-esd-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The narrator keeps the radio in a bag.",
+                        "feedback": "Identifies an early detail. Follow the narrator’s feelings through to the ending.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -1160,6 +1356,55 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "3",
                     "hscSection": "Section I — Texts and Human Experiences"
+                  },
+                  {
+                    "id": "prompt-esd-practice-04",
+                    "question": "Explain what the chalk line comes to represent for the narrator.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Original reading extract\n\nBefore the fence came down, Dad drew a chalk line where our yard ended. He said it would save arguments until the new posts went in. The neighbour’s twins rolled a ball across it in the afternoon. I rolled it back. All week the line faded under our shoes. On Saturday Dad brought out four cups of lemonade and set them right where the line had been.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4: Explains the changing symbolic meaning of the line using details from across the extract.\n3: Explains a relevant symbolic meaning with textual support.\n2: Describes what happens to the line with some understanding of its significance.\n1: Identifies a relevant detail.",
+                    "keywords": [
+                      "symbolism",
+                      "boundary",
+                      "neighbourhood"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-01",
+                      "ESD-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept different readings of the final gesture when grounded in the details."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the chalk without interpreting its changing significance."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-04-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "At first the line stands for a division Dad wants everyone to respect. The children send the ball across it so often that their shoes rub it away, turning the boundary into a place of repeated contact. Dad setting the drinks there suggests he now treats the spot as somewhere to share.",
+                        "feedback": "Traces the line’s changing significance with details from across the extract.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-esd-practice-04-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The line marks the end of the yard, but it fades when the children play together. By Saturday Dad puts drinks there.",
+                        "feedback": "Describes what happens. Explain what the fading line and shared drinks suggest about the neighbours.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-esd-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Dad draws a line in chalk.",
+                        "feedback": "Identifies the line. Consider why its position matters at the end.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -1228,6 +1473,54 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "4",
                     "hscSection": "Section I — Texts and Human Experiences"
+                  },
+                  {
+                    "id": "prompt-esd-practice-05",
+                    "question": "Explain how the change in tone reveals the narrator’s attitude to leaving.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Original reading extract\n\nI had a list. Cancel the milk. Return the keys. Leave the meter reading on the bench. By nine I had crossed out everything except the keys. At the door I tried them once more, listening for the click I could recognise from the other end of the hall. I left them on the bench beside the reading and waited for the door to shut by itself.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4: Explains the shift in tone and what it reveals, supported by analysis of specific language or structure.\n3: Explains how a relevant choice conveys the narrator’s mixed feelings.\n2: Describes the shift or the narrator’s feelings with a relevant detail.\n1: Identifies a relevant detail.",
+                    "keywords": [
+                      "tone",
+                      "sentence structure",
+                      "attachment"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-02"
+                    ],
+                    "markerNotes": [
+                      "Give credit for alternative descriptions of the shift in tone supported by the extract."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a tone without linking it to choices in the extract."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-05-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The clipped instructions make leaving sound like a routine job the narrator can finish by ticking boxes. The longer sentence about trying the keys slows the departure and lingers on a familiar sound. Waiting for the door to shut suggests that finishing the jobs is easier than making the final break.",
+                        "feedback": "Connects the shift in sentence pace to the narrator’s hesitation.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-esd-practice-05-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The list sounds businesslike. Later the narrator listens to the keys and seems sad to leave.",
+                        "feedback": "Describes the change in mood. Explain how the list and the later sentences create that change.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-esd-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The narrator has to return the keys.",
+                        "feedback": "Identifies a task. Follow the narrator’s attitude as the departure gets closer.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -1376,6 +1669,55 @@
                     "hscQuestionNumber": "8",
                     "hscSection": "Section IV — Writing Skills",
                     "bandCeiling": 5
+                  },
+                  {
+                    "id": "prompt-esd-practice-08",
+                    "question": "Write an imaginative piece for a school anthology in which a character makes a decision about what to do with the object in the stimulus.",
+                    "verb": "COMPOSE",
+                    "totalMarks": 15,
+                    "scenario": "Original stimulus\n\nInside the returned library book was a brass key tied to a paper tag. The tag said: PLEASE LEAVE ROOM FOR ONE MORE.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Sustains an engaging imaginative piece in which the stimulus object motivates a developed decision. Controls voice, detail and structure for the anthology audience.\n10-12 marks: Develops a coherent imaginative piece in which the object shapes a clear decision, with effective use of narrative detail and structure.\n7-9 marks: Tells a clear story in which the object prompts a decision. Develops the situation with some relevant details.\n4-6 marks: Presents a simple sequence that includes the object and has some connection to a decision.\n1-3 marks: Attempts an imaginative response with limited development of the object or the decision.",
+                    "keywords": [
+                      "imaginative writing",
+                      "characterisation",
+                      "decision",
+                      "setting"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit any plausible use of the key as a cause or focus of the decision. Reward development through action, voice, detail or structure."
+                    ],
+                    "commonStudentErrors": [
+                      "Mentioning the key at the start and then resolving the story through an unrelated event."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-08-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "When the library closed for lunch, I opened returned books to check for things nobody meant to leave behind. Shop receipts went in the bin. Photos went in the blue tray. We had no procedure for keys.\n\nThis one was brass, with a paper tag threaded through its head. PLEASE LEAVE ROOM FOR ONE MORE, someone had written in green pen. I knew the handwriting. The last word curled under itself the way Mrs Ilic’s writing did on our overdue slips.\n\nShe had run the Tuesday mending table until she moved. She kept the needles in a tall cupboard with a glass door. On our last Tuesday together she had handed me the tin of buttons and said I knew where everything went. I had taken that to mean I should put it away.\n\nI tried the key. The lock turned as smoothly as when I used to watch her do it.\n\nInside was a stack of calico squares, three hoops and a green cardigan with a safety pin where a button should have been. We had used that cardigan to practise on for years. I put it on the table. Then I took the key back out of the lock and closed my hand around it.\n\nThrough the front doors I could see Amir waiting on the step. His school jumper was tied around his waist, although it was cold enough for me to be wearing mine indoors. Last Tuesday he had stood beside the table for almost a minute while we packed away. I had asked if he was looking for a book. He had said he was fine.\n\nThe next volunteer would arrive in ten minutes. I could put the key in the blue tray with a note explaining where it belonged. She could decide whether the table would run again. I wrote ‘Mending cupboard’ on a sticky note and put it beside the cardigan.\n\nAmir caught me looking. He untied his jumper and folded it over his arm. One cuff hung lower than the other.\n\nI crumpled the sticky note and dropped it in the recycling. I took the key to the desk and asked Mel for a hook and a line in the sign-out book. She found me a hook inside the drawer where we kept the stapler. Under the tag I wrote ‘Tuesday table’ and signed my name for today.\n\nAt two I unlocked the cupboard again. I laid out two needles, then went back for a third in case someone else stopped. Amir sat down with his jumper folded into a square so neat it took him a moment to find the torn cuff.\n\n‘Can you show me how to start?’ he said.\n\nI picked up the green cardigan. The button I had sewn on in winter was still there, slightly off-centre. I turned it over so he could see the stitches.",
+                        "feedback": "Sustains a distinct voice and develops the decision through the key, the cupboard and Amir’s arrival.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-esd-practice-08-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "I found a key in one of the books people had given back at the library. It had a tag asking me to leave room for one more. I thought it was the key to the old mending cupboard, so I put it in the lock and tried to turn it. The door opened. Inside there was a lot of thread and some needles.\n\nI knew I was supposed to take things that people left in books to the desk. I started to walk there but then I noticed a boy at the window holding a jumper with a hole in it. We used to have a group where people could bring in something to fix. I decided to ask the librarian if we could start that group again. I gave her the key and asked her to label it so we could find it next week.\n\nShe said we could use the table that afternoon. I went outside to ask the boy if he wanted help with his jumper. He came in and I gave him a chair.",
+                        "feedback": "Uses the key to prompt a relevant decision in a clear sequence. Develop the narrator’s hesitation through more specific action or detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-esd-practice-08-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "There was a key when I opened the book. I read the tag. I wanted to keep it but I gave it to the librarian. She said it was for the cupboard.",
+                        "feedback": "Begins a relevant story. Develop the choice and show what it changes for a character.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -1795,7 +2137,59 @@
               {
                 "id": "dp-esd-12-year-12-elective-f-everyday-heroes-2-2",
                 "description": "Compose critical texts that use appropriate evidence to support a clear point of view",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-esd-practice-07",
+                    "question": "Discuss how a text you have studied for Everyday heroes shows what makes an act of responsibility meaningful to other people.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Name the text you studied. The sample answers use Charles Dickens’s A Christmas Carol to illustrate a possible reading for Everyday heroes. Use any text taught in this elective. The novel is available at https://www.gutenberg.org/ebooks/46.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Develops a sustained discussion of why an act of responsibility matters to others and how the text shows its significance, using well-chosen evidence.\n10-12 marks: Gives a clear explanation of why responsibility matters to others, using relevant evidence and explaining some textual choices.\n7-9 marks: Explains some effects of the act with relevant references, with limited attention to how the text conveys them.\n4-6 marks: Describes an act of responsibility and makes a simple link to its effect.\n1-3 marks: Makes a limited relevant statement about the text or the act.",
+                    "keywords": [
+                      "responsibility",
+                      "community",
+                      "characterisation",
+                      "perspective"
+                    ],
+                    "linkedOutcomes": [
+                      "ESD-12-01",
+                      "ESD-12-02",
+                      "ESD-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any studied text or interpretation when the response connects specific evidence to the meaning of responsibility for others."
+                    ],
+                    "commonStudentErrors": [
+                      "Praising a character’s generosity without explaining what it changes for others."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-esd-practice-07-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "In the Everyday heroes elective, Charles Dickens’s A Christmas Carol shows that an act of responsibility matters when it changes another person’s day and can be depended on after the moment has passed. Scrooge’s treatment of Bob Cratchit gives Dickens a way to show the difference between a generous gesture and a change in how a person uses their power.\n\nEarly in the story, coal shows what Scrooge thinks he owes Bob. Scrooge keeps control of the coal supply, while Bob works beside a very small fire and tries to warm himself at his candle. The detail makes the consequences of Scrooge’s decisions plain to the reader. Bob’s discomfort is part of his working day, and he lacks the freedom to fix it without risking a reprimand. Later, when Scrooge tells Bob to make up the fires and buy another coal scuttle, that ordinary object returns with a different function. It will allow Bob to keep warm at work from then on. Dickens makes responsibility visible through a condition Bob can count on.\n\nThe visit to the Cratchits with the Ghost of Christmas Present helps explain why Scrooge chooses to do more. The reader moves from the office into the family’s Christmas gathering, where the preparation and sharing of a modest dinner take time and care. Tiny Tim is part of the family’s happiness, and the Ghost’s warning about his future makes it harder for Scrooge to treat the family’s situation as someone else’s business. The change of setting lets Scrooge see that the man he pays is also a father. It gives him a reason to consider what his decisions mean beyond the office.\n\nThe final office scene begins with Bob arriving late. Scrooge briefly acts as if he is about to punish him, then surprises him with a promise to raise his salary and help his family. Dickens uses the pause between the threat and the promise to let the reader imagine what Bob has been trained to expect. The narrator later says that Scrooge becomes like a second father to Tiny Tim. That look into the future gives the promise at the desk a consequence. Readers can enjoy Scrooge’s sudden joy on Christmas morning and also see why the Cratchits need his changed behaviour to last. Dickens measures the act through the people who come to rely on it.",
+                        "feedback": "Explains the importance of ongoing changes through specific details about Bob and Tiny Tim.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-esd-practice-07-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "For Everyday heroes I studied A Christmas Carol. Scrooge changes from being selfish to helping Bob Cratchit and his family. At the beginning Bob is cold at work and cannot use much coal because Scrooge controls it. At the end Scrooge tells Bob to get more coal. This makes Bob’s workplace better and shows that Scrooge has changed.\n\nScrooge sees the Cratchit family with the Ghost of Christmas Present. They share their meal and care about Tiny Tim. Scrooge learns that Tiny Tim might die. He decides to help when he has the chance. He tells Bob he will raise his wages and help his family. It matters because the family needs money and Tiny Tim needs care. The story shows that people can help others once they know what is going on in their lives.",
+                        "feedback": "Links Scrooge’s actions to the family’s needs. Develop the explanation of how the recurring coal and final office scene convey those effects.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-esd-practice-07-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "I studied A Christmas Carol in Everyday heroes. Scrooge helps Bob at the end. It is meaningful because Bob’s family is poor.",
+                        "feedback": "Gives a relevant general statement. Use a specific moment to show how the family is affected.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-esd-12-year-12-elective-f-everyday-heroes-2-3",
