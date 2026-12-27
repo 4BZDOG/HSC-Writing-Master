@@ -14967,6 +14967,110 @@
                       }
                     ],
                     "scenario": "A police officer stops a car at night after seeing it leave a shopping centre car park where thefts from vehicles have been reported. The driver appears nervous, and the officer searches the car without a warrant and finds no stolen goods."
+                  },
+                  {
+                    "id": "prompt-ls-practice-02",
+                    "question": "Assess how police investigative powers and safeguards for accused people balance the needs of investigation and individual rights in New South Wales.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Makes an informed, sustained judgement that clearly addresses the question, integrating relevant and accurate legal examples and terminology in a cohesive response\n10-12 marks: Makes a sound judgement addressing the question, supported by relevant legal examples and terminology in a logical response\n7-9 marks: Provides some relevant judgement and understanding, with some legal examples and a structured response\n4-6 marks: Describes some relevant legal information with limited judgement or support\n1-3 marks: Makes a general relevant statement",
+                    "keywords": [
+                      "police powers",
+                      "searches",
+                      "questioning"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-08"
+                    ],
+                    "markerNotes": [
+                      "Credit a supported assessment of powers and safeguards, including qualifications on the right to silence.",
+                      "Source: https://www.legalaid.nsw.gov.au/my-problem-is-about/a-criminal-charge/police-and-my-rights"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating all searches without consent as unlawful.",
+                      "Assuming a special caution applies to every interview."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-02-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Police investigative powers and safeguards for accused people serve related but sometimes competing purposes. Powers to question and search can help police investigate suspected offending and obtain evidence, while limits on those powers and the right to silence protect individuals against arbitrary intrusion and unfair pressure. In New South Wales the balance is qualified rather than absolute: powers depend on circumstances, and important exceptions affect the practical operation of rights. Their effectiveness depends on understanding and access to advice.\n\nSearch powers illustrate the need for lawful authority. Legal Aid NSW explains that police may search a person in circumstances including arrest, a warrant, consent, or a reasonable suspicion that the person is carrying certain prohibited or unlawfully obtained items. This enables officers to investigate and protect the public without requiring consent in every situation. At the same time, the requirement for a lawful basis matters to individual liberty and privacy. A reasonable suspicion is not equivalent to an unrestricted power to search anyone merely because an officer wishes to do so. Other legal powers may apply in particular circumstances, so the examples should not be presented as an exhaustive account of every search power.\n\nA safeguard also has to operate after a disputed search. Legal Aid states that where police lacked power and the person did not consent, the person may be able to have incriminating evidence kept out of court. The word “may” is important: the possibility of exclusion is not an automatic guarantee that every item obtained in a disputed search will be rejected. The prospect of a court examining the legality of a search supports accountability, but an accused person must be able to raise and substantiate the issue. Legal assistance can therefore affect whether a formal safeguard is meaningful in practice.\n\nQuestioning presents a different balance. Legal Aid states that, in most cases, a person being investigated has a right to silence and does not have to participate in an interview or answer questions about allegations. This can protect someone from inadvertently making an unreliable statement or feeling compelled to assist an investigation against themselves. It may also constrain an investigation if police hope to obtain an explanation directly from a suspect. A fair process limits the means used to obtain evidence while valuing effective investigation.\n\nThe right is not unlimited. Legal Aid identifies particular situations in which police may require information, including some circumstances involving the identity of a driver or a vehicle connected with an offence. A separate special-caution regime can apply when specified conditions are met in relation to serious indictable offences. Legal Aid identifies conditions including that the person is at least 18, that police have reasonable cause to suspect the relevant serious offence, and that a lawyer is physically present at the police station. The person must have a reasonable opportunity to speak privately with the lawyer about the caution. These conditions matter: an adverse inference also concerns a fact the person could reasonably have been expected to mention when questioned; silence alone does not automatically permit one.\n\nThe practical value of legal advice follows from that complexity. A person who misunderstands a request for identification, the ordinary right to silence or a special caution may make a decision without appreciating its consequences. An available safeguard therefore promotes fairness only if it can be understood and used. Conversely, lawful searches and careful questioning remain important to gathering reliable evidence and protecting the community. The objective is not to eliminate police powers, but to ensure that their exercise can be justified and tested.\n\nOverall, NSW safeguards make a meaningful contribution to balancing investigation with individual rights by placing conditions on searches and recognising limits on questioning. Their effectiveness is qualified by exceptions, the contingent nature of remedies and unequal practical access to assistance. A strong assessment distinguishes a legal protection from a guarantee of a particular outcome, while recognising that effective investigation and procedural fairness are both public interests.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-02-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Police powers help officers investigate offences, but they must operate within the law. Police can search a person in some circumstances, including where there is reasonable suspicion that the person is carrying certain prohibited items. Search powers can help police find evidence, but they also affect privacy.\n\nA person generally has a right to silence when police are investigating them. This can protect an accused person from being pressured into answering questions. There are exceptions and a special caution can apply in some serious cases when legal conditions are met. A lawyer's advice can help a person understand the situation.\n\nThe balance is important because police need to investigate while individuals need protections. The rights are not unlimited and their effectiveness depends on how the rules are applied.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-02-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Police can investigate crime, but people also have legal rights such as the right to silence.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ls-practice-04",
+                    "question": "Analyse how legal controls on personal searches seek to balance police investigation with individual privacy in New South Wales.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis of the question, linking accurate legal information and relevant examples\n5-7 marks: Analyses relevant aspects using accurate legal information and examples\n3-4 marks: Describes relevant legal information with limited analysis\n1-2 marks: Makes a basic relevant statement",
+                    "keywords": [
+                      "police powers",
+                      "searches"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-08"
+                    ],
+                    "markerNotes": [
+                      "Credit both lawful search bases and the qualified possibility of exclusion of evidence, without assuming all searches require consent.",
+                      "Sources: https://www.legalaid.nsw.gov.au/my-problem-is-about/a-criminal-charge/police-and-my-rights; https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/police-powers"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating refusal of consent as automatically making a search unlawful.",
+                      "Claiming exclusion of improperly obtained evidence is automatic."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Legal controls on personal searches seek to give officers a practical investigative power while limiting interference with individual privacy. The power depends on the circumstances; it is not a general permission to search everyone without a lawful basis.\n\nLegal Aid NSW explains that police may search a person where they reasonably suspect that the person is carrying certain things, including illegal drugs, stolen or unlawfully obtained property, or an item that has been or may be used in a serious crime. Reasonable suspicion connects the power to a basis for suspecting the relevant circumstances. Legal Aid notes, for example, that an indication by a drug-detection dog may give rise to reasonable suspicion. The circumstances matter: the power is not simply a licence to search anyone. This can allow police to investigate promptly and obtain evidence or dangerous items without first relying on the person's agreement.\n\nThe same source identifies other possible bases for a search, including arrest, a warrant or consent, and notes that other powers may apply in particular circumstances. It would therefore be inaccurate to treat reasonable suspicion as the only possible basis. It would also be inaccurate to say that lack of consent makes every search unlawful: police may have another legal power.\n\nIf police lacked power and a person did not consent, Legal Aid says the person may be able to have incriminating evidence kept out of court. That possibility helps make the legality of a search reviewable, but it is not a promise that exclusion will automatically follow. The safeguard depends on the circumstances and on the ability to raise the issue. Reasonable suspicion thus provides a structured balance: it supports investigation while requiring a lawful basis for a significant intrusion.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-04-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Police may search a person when they reasonably suspect the person is carrying certain prohibited items. They may also have a warrant or consent. The power helps an investigation but can affect privacy.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ls-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Police have powers to search people in some situations.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15087,6 +15191,58 @@
                       }
                     ],
                     "scenario": "A school principal asks a police liaison officer to explain how police respond to a student who is caught shoplifting for the first time."
+                  },
+                  {
+                    "id": "prompt-ls-practice-08",
+                    "question": "Analyse why access to diversion is relevant to evaluating justice for Aboriginal young people in New South Wales.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis of the question, linking accurate legal information and relevant examples\n5-7 marks: Analyses relevant aspects using accurate legal information and examples\n3-4 marks: Describes relevant legal information with limited analysis\n1-2 marks: Makes a basic relevant statement",
+                    "keywords": [
+                      "police discretion",
+                      "warnings",
+                      "cautions"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-04",
+                      "LST-12-06",
+                      "LST-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit careful use of research about access and its limits; unexplained variation alone does not establish a cause in an individual case.",
+                      "Source: https://bocsar.nsw.gov.au/research-evaluations/2026/examining-disparities-in-police-diversion-between-aboriginal-and.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming formal availability proves equal access.",
+                      "Treating an unexplained disparity as proof of a particular cause in every case."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-08-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Evidence of unequal access to diversion matters when evaluating whether the criminal justice system provides equitable opportunities for young people. A program may offer constructive alternatives to court, but its benefits cannot be assumed to reach all eligible groups in the same way.\n\nIn 2026 the NSW Bureau of Crime Statistics and Research reported that Aboriginal children were substantially less likely than non-Aboriginal children to be diverted away from court by NSW Police. Its analysis used information available about offence and offender characteristics to examine the observed difference. The study found that those recorded characteristics explained part, but not all, of the disparity.\n\nThe result raises a question about access to diversion: if one group is less likely to be diverted, fewer children in that group may have the opportunity to experience the alternatives available through that decision. Diversion may reduce reliance on a court process and can provide other ways to respond to conduct. Evaluating fairness therefore requires attention to who receives an opportunity, as well as what the program is designed to do.\n\nThe finding also has limits. It concerns police diversion in the study and should not be described as a direct measure of every youth justice conference or every individual police decision. The portion of the difference that the available variables did not explain does not, by itself, establish a particular cause in an individual case. Nor does the research prove that all children would benefit from the same response. It does provide a reason to examine how discretion and access operate, and to assess reform against evidence rather than assuming formal availability ensures equal outcomes.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-08-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "BOCSAR found that Aboriginal children were less likely than non-Aboriginal children to be diverted by NSW Police. This raises a question about equal access to alternatives to court.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ls-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Diversion gives some young people an alternative to court.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15208,6 +15364,57 @@
                       }
                     ],
                     "scenario": "A 17-year-old is questioned by detectives about a stabbing. The detectives tell the teenager that staying silent may make them look guilty, and the teenager gives a partial account of the night."
+                  },
+                  {
+                    "id": "prompt-ls-practice-05",
+                    "question": "Analyse how the special-caution rules qualify the right to silence during police questioning in New South Wales.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis of the question, linking accurate legal information and relevant examples\n5-7 marks: Analyses relevant aspects using accurate legal information and examples\n3-4 marks: Describes relevant legal information with limited analysis\n1-2 marks: Makes a basic relevant statement",
+                    "keywords": [
+                      "rights of the accused",
+                      "right to silence"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-08"
+                    ],
+                    "markerNotes": [
+                      "Look for the statutory conditions and the qualification that the fact must be one the person could reasonably have been expected to mention.",
+                      "Source: https://www.legalaid.nsw.gov.au/my-problem-is-about/a-criminal-charge/police-and-my-rights"
+                    ],
+                    "commonStudentErrors": [
+                      "Claiming silence itself is always an offence.",
+                      "Assuming an adverse inference is automatic."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-05-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The NSW special-caution rules qualify the usual right to silence in defined circumstances while retaining important safeguards. They demonstrate that an accused person's decision not to answer questions may have different consequences depending on the legal setting.\n\nLegal Aid NSW states that a person being investigated generally does not have to participate in an interview or answer questions about allegations. This protects the person from being required to supply an account to investigators. However, Legal Aid also identifies exceptions and a separate special-caution regime for certain serious indictable offences.\n\nA special caution can be given only when specified conditions are met. Legal Aid identifies the person's age as at least 18, reasonable cause to suspect the serious offence, questioning about that offence and a lawyer physically present at the police station. The person must also have a reasonable opportunity to speak privately with the lawyer about the caution. These requirements matter because the decision about what to say can affect a later defence.\n\nWhere the conditions apply, failure to mention a fact during questioning which is later raised in court may permit an adverse inference about why it was not mentioned, if it is a fact the person could reasonably have been expected to mention and other statutory limits are met. This does not mean that remaining silent is itself an offence, or that an adverse inference follows automatically whenever someone remains silent. It does mean that the general right must be explained with its qualifications. The requirement for legal advice provides a safeguard, while the possibility of an inference can assist a court assessing a later account. The balance is complex and depends on the specific conditions being satisfied.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-05-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A special caution may apply when police question an adult about a serious indictable offence and a lawyer is present. A fact not mentioned may later affect the defence. The person still has a right to remain silent.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ls-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A special caution is given before some police questioning.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17325,6 +17532,109 @@
                       }
                     ],
                     "scenario": "A 23-year-old with no prior record pleads guilty to a minor assault after a fight outside a hotel. The magistrate must decide between a conditional release order and a short custodial sentence."
+                  },
+                  {
+                    "id": "prompt-ls-practice-03",
+                    "question": "Assess the effectiveness of community-based sentencing in promoting rehabilitation and community protection in New South Wales.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Makes an informed, sustained judgement that clearly addresses the question, integrating relevant and accurate legal examples and terminology in a cohesive response\n10-12 marks: Makes a sound judgement addressing the question, supported by relevant legal examples and terminology in a logical response\n7-9 marks: Provides some relevant judgement and understanding, with some legal examples and a structured response\n4-6 marks: Describes some relevant legal information with limited judgement or support\n1-3 marks: Makes a general relevant statement",
+                    "keywords": [
+                      "custodial penalties",
+                      "non-custodial penalties"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-07",
+                      "LST-12-08"
+                    ],
+                    "markerNotes": [
+                      "Distinguish the aims of sentencing from evidence of measured reoffending; recognise that the cited study concerns the reforms and specified population.",
+                      "Sources: https://www.judcom.nsw.gov.au/publications/benchbks/sentencing/community_correction_orders.html; https://www.judcom.nsw.gov.au/publications/benchbks/sentencing/purposes_of_sentencing.html; https://bocsar.nsw.gov.au/research-evaluations/2022/cjb246-summary-sentencing-reforms-on-reoffending.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming every community order has the same conditions.",
+                      "Claiming supervision always reduces reoffending."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-03-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Community-based sentencing can advance rehabilitation and community protection by combining restrictions with opportunities for treatment and supervision. It is effective only to a qualified extent: an order can impose enforceable conditions and avoid some disruption associated with custody, but those features do not guarantee compliance or lower reoffending. NSW sentencing law provides mechanisms for balancing the purposes of sentencing, while evidence about the 2018 reforms shows why intended outcomes must be distinguished from demonstrated results.\n\nThe Judicial Commission of NSW identifies rehabilitation and community protection among the purposes in section 3A of the Crimes (Sentencing Procedure) Act 1999. The section also includes accountability and recognition of harm. These purposes can reinforce each other: supporting a person to address causes of offending may reduce future harm. They can also pull in different directions when a court considers how much restriction is necessary. A fair assessment does not assume that rehabilitation is the only legitimate objective or that community safety always requires imprisonment.\n\nA community correction order (CCO) is one example of a community-based option. The Judicial Commission explains that CCOs began in September 2018 as part of changes to NSW sentencing options. A court can impose conditions including, where appropriate, participation in rehabilitation or treatment, supervision, community service work, non-association or restrictions on places. Conditions depend on the legal requirements and the individual order; they are not all automatically imposed. The availability of different conditions allows a court to tailor a response to circumstances while retaining obligations that the offender must follow.\n\nA treatment condition has an obvious rehabilitative purpose. If suitable treatment is accessible and the person participates, it can address a need relevant to future conduct while the person remains in the community. Supervision can provide a means of monitoring compliance and supporting progress. Community service may also require an offender to contribute work. These are potential benefits, not proof that every program succeeds. Services must be available and accessible, conditions must be appropriate, and a person can breach an order. An order that exists only in law cannot by itself ensure effective treatment or community safety.\n\nRestrictions can also contribute to protection. A non-association or place restriction condition may limit specified contacts or locations, while supervision can create opportunities to detect non-compliance. However, a condition does not physically prevent every breach. Conditions that are unrealistic or poorly matched to a person's circumstances can make compliance difficult. Community protection must therefore be assessed through the design and enforcement of individual orders as well as the existence of a sentencing option.\n\nResearch on the reforms provides a useful qualification. A 2022 NSW Bureau of Crime Statistics and Research study compared Local Court matters finalised in the 13 weeks before and after the 2018 reforms, adjusting for relevant characteristics and using a supplementary method. The reforms increased the proportion receiving supervised community sentences relative to short prison and unsupervised community sentences. The study found no statistically significant reduction in the measured short-term reoffending outcomes. It also reported no adverse impact on returns to custody. This is evidence about the reforms and study population, not a finding that every CCO or treatment program is ineffective.\n\nThe study limits a claim that more supervision necessarily produces less reoffending, but it does not settle every sentencing purpose. A community order may be assessed for its conditions, proportionality and contribution to accountability as well as its measured reoffending outcomes. Equally, a judge cannot promise a victim or the community that an order will eliminate risk. Comparing the available evidence with the purposes of sentencing is more reliable than treating either custody or treatment as universally successful.\n\nCommunity-based orders can therefore promote rehabilitation and protection through tailored conditions, supervision and accountability. Their success depends on implementation and resources, and the cited study found no short-term reoffending reduction attributable to the reforms it examined. They are a useful sentencing mechanism, but a balanced judgement recognises both their potential and the limits of the evidence.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-03-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "A community correction order is a sentence served in the community with conditions. A court may include treatment or supervision. Treatment can help a person address problems, while supervision helps monitor compliance.\n\nProtection of the community is one purpose of sentencing. Conditions may restrict behaviour, but a person can breach them. Community orders can support rehabilitation, although they depend on suitable services and do not guarantee that a person will not reoffend.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-03-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A community order lets someone serve a sentence in the community and may include conditions.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ls-practice-06",
+                    "question": "Analyse how conditions on a community correction order can contribute to rehabilitation in New South Wales.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis of the question, linking accurate legal information and relevant examples\n5-7 marks: Analyses relevant aspects using accurate legal information and examples\n3-4 marks: Describes relevant legal information with limited analysis\n1-2 marks: Makes a basic relevant statement",
+                    "keywords": [
+                      "non-custodial penalties"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-07"
+                    ],
+                    "markerNotes": [
+                      "Distinguish possible order conditions from conditions imposed on every order, and research findings from a guarantee for every individual.",
+                      "Sources: https://www.judcom.nsw.gov.au/publications/benchbks/sentencing/community_correction_orders.html; https://bocsar.nsw.gov.au/research-evaluations/2022/cjb246-summary-sentencing-reforms-on-reoffending.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming all orders include treatment and supervision.",
+                      "Treating the study as proof every program fails."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-06-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "A community correction order (CCO) can support rehabilitation by combining obligations in the community with conditions directed to an offender's needs. Its effectiveness depends on how the order is tailored and implemented, rather than on the label of the sentence alone.\n\nThe Judicial Commission of NSW explains that CCOs were introduced as a sentencing option in September 2018. A court may impose additional conditions including a rehabilitation or treatment condition and, where appropriate, supervision. Other available conditions can include community service work, non-association or restrictions on particular places. These conditions are options subject to legal requirements; a court does not automatically include every condition in every order.\n\nA rehabilitation condition may require participation in a program or treatment. If an appropriate service is accessible and the offender participates, it may address a need relevant to future conduct while allowing the person to remain in the community. Supervision can provide a means of monitoring compliance and supporting progress. The same order can also require accountability by imposing obligations whose breach has consequences.\n\nThere are practical limits. An unsuitable condition or an unavailable service cannot deliver its intended benefit simply because it appears on an order. Monitoring does not prevent every breach, and the impact on future offending must be measured rather than assumed. A BOCSAR study of the 2018 reforms found no statistically significant reduction in the short-term reoffending measures it examined despite increased use of supervised community sentences. That study evaluated the reforms and its specified population, not every individual program. CCOs therefore offer a structured opportunity for rehabilitation, but their results depend on implementation and evidence.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-06-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A community correction order can include treatment or supervision. These conditions may help rehabilitation and allow compliance to be monitored, but they do not guarantee that a person will not reoffend.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ls-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A community correction order can have conditions.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17687,6 +17997,110 @@
                       }
                     ],
                     "scenario": "A state government is weighing a diversion program for first-time young offenders against a short control order (detention) under the Children (Criminal Proceedings) Act 1987 (NSW). The budget office has asked for an examination of both options before a decision is made."
+                  },
+                  {
+                    "id": "prompt-ls-practice-01",
+                    "question": "Assess the effectiveness of youth justice conferencing in balancing accountability, rehabilitation and victims’ interests in New South Wales.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Makes an informed, sustained judgement that clearly addresses the question, integrating relevant and accurate legal examples and terminology in a cohesive response\n10-12 marks: Makes a sound judgement addressing the question, supported by relevant legal examples and terminology in a logical response\n7-9 marks: Provides some relevant judgement and understanding, with some legal examples and a structured response\n4-6 marks: Describes some relevant legal information with limited judgement or support\n1-3 marks: Makes a general relevant statement",
+                    "keywords": [
+                      "diversionary programs",
+                      "recidivism"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-07",
+                      "LST-12-08"
+                    ],
+                    "markerNotes": [
+                      "Assess accountability, rehabilitation and victims’ interests separately; do not assume that conferencing necessarily reduces reoffending more than court.",
+                      "Sources: https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/get-court-smart/sentencing-in-the-children-s-court; https://bocsar.nsw.gov.au/research-evaluations/2012/cjb160-youth-justice-conferences-versus-childrens-court-a-comparison-of-re-offending.html; https://bocsar.nsw.gov.au/research-evaluations/2013/cjb170-victim-and-offender-satisfaction-with-youth-justice-conferences.html; https://bocsar.nsw.gov.au/research-evaluations/2026/examining-disparities-in-police-diversion-between-aboriginal-and.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating participant satisfaction as proof of reduced reoffending.",
+                      "Assuming a court-referred process describes all conference referrals."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-01-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Youth justice conferencing can balance accountability, rehabilitation and victims’ interests by bringing an eligible young person into a structured response to harm without relying solely on a conventional court outcome. It offers a way to acknowledge harm and agree on practical steps, but its effectiveness is qualified by differences in access, participants’ experiences and the evidence about reoffending. The best assessment is that conferencing can contribute to justice for several parties, rather than that it automatically satisfies every interest or produces lower reoffending.\n\nLegal Aid NSW describes a youth justice conference as a meeting organised by a Youth Justice NSW convenor. The young person attends with support people, a police representative and, in many cases, the victim. Participants work out an outcome plan identifying steps to make amends. The plan can include an apology, counselling or a small amount of community work, and Legal Aid states that it cannot include something the young person does not agree to. In the court-referred process described by Legal Aid, successful completion of a court-approved plan results in the charges being dismissed without a conviction. That description should not be treated as a claim that every conference follows an identical referral pathway.\n\nThe process can promote accountability because the young person must engage with the consequences of their conduct and with agreed actions. Accountability is not necessarily equivalent to punishment: making amends may focus attention on harm to a person and community as well as on breach of the law. A plan can also connect the response to rehabilitation, for example through counselling. These features are potentially valuable because a response tailored to circumstances may address needs that a punitive response alone does not. Nevertheless, an agreed plan requires meaningful participation and access to suitable supports. A plan on paper is not proof that those supports will be available or effective.\n\nVictims’ interests are another measure of effectiveness. A 2013 NSW Bureau of Crime Statistics and Research (BOCSAR) study found that more than 85 per cent of victims and young offenders surveyed immediately after conferences were satisfied or very satisfied with most aspects. Victim satisfaction with most aspects remained high at the four-month follow-up. The finding supports the value of giving participants an opportunity to be heard. However, fewer than half of the victims surveyed at follow-up were satisfied or very satisfied with feedback about completion of the outcome plan. Satisfaction with the meeting is therefore not the same as satisfaction with the whole process or evidence that all victims participated.\n\nReoffending evidence requires an equally careful judgement. A 2012 BOCSAR comparison found no significant difference between conference and Children’s Court participants on the measured reoffending outcomes after adjustment for other factors. The study concluded that conferencing under the NSW Young Offenders Act 1997 was no more effective than the Children’s Court at reducing reoffending among young people eligible for a conference. It does not establish that rehabilitation is impossible or that conferencing has no other benefits. It does prevent a confident claim that this study proves conferencing reduces reoffending more effectively than court.\n\nFair access also affects justice. In 2026 BOCSAR reported that Aboriginal children were substantially less likely than non-Aboriginal children to be diverted away from court by NSW Police. Its analysis considered characteristics recorded in the data but could not account for all of the observed disparity. The result concerns police diversion generally, not a direct measure of every conference decision or an explanation for every case. It nevertheless raises an important question about whether opportunities to benefit from diversion are distributed equitably.\n\nConferencing is thus effective as a structured opportunity for accountability, participation and an individualised response, with evidence of high participant satisfaction in the study examined. Its limits are substantial: completion and follow-up matter, access may be unequal, and the cited comparison does not show superior reoffending outcomes. Its effectiveness should be judged across these different measures, not assumed from either the existence of a plan or a single statistic.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-01-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Youth justice conferencing brings a young person together with other people to respond to an offence. A victim may attend and the participants develop an outcome plan. The plan can include an apology or counselling.\n\nThis can make the young person think about the harm they caused and give a victim a chance to be heard. Conferences can support rehabilitation, but not every victim attends and a plan does not guarantee that a person will stop offending. The process has benefits but also limits.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-01-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A youth justice conference brings people together to respond to an offence. It can include an apology.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ls-practice-07",
+                    "question": "Analyse how youth justice conferencing can address victims’ interests, and the limits of that response, in New South Wales.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant legal information and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis of the question, linking accurate legal information and relevant examples\n5-7 marks: Analyses relevant aspects using accurate legal information and examples\n3-4 marks: Describes relevant legal information with limited analysis\n1-2 marks: Makes a basic relevant statement",
+                    "keywords": [
+                      "diversionary programs",
+                      "alternative approaches"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-01",
+                      "LST-12-06",
+                      "LST-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit consideration of victims’ participation and follow-up; distinguish the court-referred process from all possible pathways.",
+                      "Sources: https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/get-court-smart/sentencing-in-the-children-s-court; https://bocsar.nsw.gov.au/research-evaluations/2013/cjb170-victim-and-offender-satisfaction-with-youth-justice-conferences.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming every victim participates.",
+                      "Treating satisfaction with a meeting as proof of satisfaction with every aspect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-07-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Youth justice conferencing can give victims a voice and require a young person to address harm, but the process does not guarantee that every victim participates or is satisfied with every stage. Its contribution to justice is best assessed through both the meeting and what happens afterwards.\n\nLegal Aid NSW describes a youth justice conference as a meeting arranged by a Youth Justice NSW convenor. The young person attends with support people and a police representative; in many cases the victim also attends. Participants develop an outcome plan for making amends. Legal Aid states that the plan cannot include something to which the young person does not agree. In the court-referred process described by Legal Aid, successful completion of a court-approved plan results in dismissal of the charges without a conviction. This is a description of that process, not a claim that every referral follows the same path.\n\nVictim involvement can make the consequences of conduct visible to the young person and provide an opportunity to express the impact of the offence. A 2013 BOCSAR study found that more than 85 per cent of surveyed victims and young offenders immediately after a conference were satisfied or very satisfied with most aspects. This supports the view that the process can be meaningful to participants.\n\nThe same study found weaker satisfaction among victims at the four-month follow-up about feedback on completion of the outcome plan. It also called for more research comparing victim satisfaction after conferences and court. High satisfaction with a meeting therefore does not prove that every victim's needs were met or that conferencing always outperforms court. Effective follow-up matters as well as the chance to participate.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-07-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A youth justice conference can include the victim and young person. They may discuss the harm and develop an outcome plan. Some victims were satisfied with the process, but follow-up can also matter.",
+                        "feedback": "Relevant legal understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ls-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A victim may attend a youth justice conference.",
+                        "feedback": "Makes a relevant statement but needs further explanation and legal evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }

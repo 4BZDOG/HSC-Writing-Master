@@ -202,7 +202,8 @@ import {
 // 2.103.0: 8 AI-written English Standard practice questions, including three extended responses.
 // 2.104.0: 8 AI-written English Advanced practice questions, including three extended responses.
 // 2.105.0: 8 AI-written Modern History practice questions for the Australia national study.
-export const DATA_VERSION = '2.105.0';
+// 2.106.0: 8 AI-written Legal Studies criminal justice practice questions.
+export const DATA_VERSION = '2.106.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
