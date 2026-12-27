@@ -215,7 +215,8 @@ import {
 // 2.116.0: 4 AI-written Ancient History essays (remaining historical periods).
 // 2.117.0: 4 AI-written Geography questions with fictional stimuli.
 // 2.118.0: 10 AI-written Modern History essays (national studies and peace and conflict).
-export const DATA_VERSION = '2.118.0';
+// 2.119.0: Four Craft of Writing questions for English Standard and Advanced.
+export const DATA_VERSION = '2.119.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
