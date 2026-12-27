@@ -8252,6 +8252,57 @@
                     "hscQuestionNumber": "5(a)",
                     "hscSection": "Section II — National Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-06",
+                    "question": "Analyse the aims of soldier settlement and the difficulties that limited their achievement after the First World War.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the relationships in the question clearly and in depth using precise, relevant historical evidence\n5-7 marks: Analyses relevant relationships using accurate historical evidence\n3-4 marks: Describes relevant historical information with a limited link to the question\n1-2 marks: Makes a basic relevant historical statement",
+                    "keywords": [
+                      "social impact",
+                      "soldier settlement"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02",
+                      "MH-12-03",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Reward analysis of the relationship between the schemes’ aims and practical barriers; not all individual outcomes were identical.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/soldier-settlement"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming access to land alone ensured a viable farm.",
+                      "Treating every settler as having the same experience."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-06-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Soldier settlement was intended to help returned service personnel build livelihoods while advancing an existing vision of agricultural development. Its social and economic aims were connected, but the difficulties settlers encountered show why those aims were not necessarily realised.\n\nIn 1916 state and federal governments agreed to coordinate settlement schemes for returned soldiers and their families. The National Museum of Australia explains that officials drew on the earlier practice of dividing large pastoral estates into smaller farms. Policy-makers associated small farming communities with independence and social stability. Placing a returned soldier on land was therefore imagined as both recognition of service and a way to produce goods and populate rural districts.\n\nIn practice, settlers needed more than an allocation of land. They required sufficient capital, land capable of supporting production and skills suited to farming. An official inquiry led by Justice Pike in 1929 identified lack of capital and land, settler unsuitability and falling produce prices among the principal causes of losses. These findings complicate the optimistic assumption that a farm would automatically provide a secure livelihood.\n\nThe Western Australian experience illustrates both the reach and limitations of the policy. More than 5,000 returned soldiers were settled there, but just over 3,500 remained on the land by 1929. Those figures do not establish a single reason for every departure. They do show that the intention to establish stable farming communities had uneven results. The scheme's significance lies in the gap between its promise of productive independence and the financial and practical conditions required to achieve it.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-06-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Soldier settlement gave returned soldiers land to farm. Governments hoped the farms would support families and develop rural areas. Some settlers had too little capital or struggled when produce prices fell.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Returned soldiers were given opportunities to farm after the war.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8495,6 +8546,57 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option A: Australia 1918−1949",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-07",
+                    "question": "Analyse the effects of farming development on the Carnamah district of Western Australia between the First and Second World Wars and immediately afterwards.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the relationships in the question clearly and in depth using precise, relevant historical evidence\n5-7 marks: Analyses relevant relationships using accurate historical evidence\n3-4 marks: Describes relevant historical information with a limited link to the question\n1-2 marks: Makes a basic relevant historical statement",
+                    "keywords": [
+                      "innovation",
+                      "rural development"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01",
+                      "MH-12-02",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit the relationship between land clearing, changes to water movement and salinity alongside social and economic effects.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/soldier-settlement"
+                    ],
+                    "commonStudentErrors": [
+                      "Attributing every difficulty in Carnamah to salinity alone.",
+                      "Treating environmental impacts that appeared later as immediate consequences."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-07-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The development of farming around Carnamah in Western Australia brought new settlement and services after the First World War, but the clearing needed for cropping also contributed to environmental problems. The district shows why the effects of rural development should be assessed over time rather than judged only by the initial establishment of farms.\n\nAfter the war, the Western Australian Repatriation Department made land available to returned servicemen in the Carnamah district. According to the National Museum of Australia, about 40 returned servicemen took up land there. Farming required labour, and the growth of the settlement supported a service centre as well as social and sporting clubs. These developments connected land settlement with changes in the life of a rural community, not just with production on individual farms.\n\nClearing changed the landscape. Settlers made or bought devices to remove scrub for crops. Native trees, shrubs and grasses, which had used water efficiently, were replaced by cultivated ground and shallow-rooted annual crops. Water could then seep down and bring salts in the subsoil towards the surface. On Tom and Hilda White's farm, Rosedale, the nearby creek became saline and remaining trees beside it deteriorated over time.\n\nThe consequences were not confined to one season. In 1948 an inspector recorded land on the farm as already unusable because of salt and other land as affected by rising salt. Falling wheat prices and the Depression also caused difficulties, so salinity should not be treated as the only pressure on the district. Carnamah demonstrates how technological and agricultural development could support settlement while creating costs that emerged over a longer period.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-07-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Soldier settlers cleared land around Carnamah for farming. The town grew as settlers and workers arrived. Changes to the land later caused problems for some farms.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Farming changed the land around Carnamah.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8859,6 +8961,108 @@
                       }
                     ],
                     "scenario": "In 1930 the New South Wales government introduced a sustenance system under which unemployed men worked on public projects in return for a small payment. Victorian authorities also ran relief work, and charities such as the St Vincent de Paul Society provided food and clothing to families who had no other support."
+                  },
+                  {
+                    "id": "prompt-mh-practice-01",
+                    "question": "Assess how economic insecurity influenced government and charitable support for Australian households during the Great Depression.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "Great Depression",
+                      "Australian society"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01",
+                      "MH-12-02",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Look for a supported judgement about how insecurity shaped the role and limits of government and charitable support, including sustenance and public works.",
+                      "Background: National Museum of Australia, Great Depression: https://www.nma.gov.au/defining-moments/resources/great-depression"
+                    ],
+                    "commonStudentErrors": [
+                      "Describing hardship without explaining how governments or charities responded.",
+                      "Assuming that the national unemployment figure describes every group equally."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-01-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The Great Depression made economic insecurity a national problem that neither individual households nor charities could resolve alone. As jobs disappeared and incomes fell, families sought assistance from relatives, voluntary organisations and governments. State sustenance payments and public works increased the importance of government support, but eligibility restrictions and the limited value of relief meant that assistance did not guarantee security. Charities remained important, yet the scale of need exceeded their capacity. Economic insecurity therefore changed the relationship between households and assistance by making public support more consequential while exposing the limits and unevenness of that support.\n\nAustralia's vulnerability was connected to the international economy. Wheat and wool prices were under pressure before the Wall Street crash of 1929, and governments had borrowed heavily overseas. As commodity prices fell and access to London lending contracted, public finances weakened. The global downturn then intensified domestic hardship. According to the National Museum of Australia, unemployment reached a peak of 32 per cent in 1932. The figure demonstrates the scale of lost work, although it cannot show the particular circumstances of every household or capture every form of insecure employment. Large numbers of families had to seek help at the same time that governments faced falling revenue and pressure over debt.\n\nThe loss of a wage affected more than the worker who had held a job. Household income paid for necessities such as food and housing; when work disappeared, families had to reduce spending or seek support. Women often bore substantial responsibility for managing scarce resources and maintaining households. Some men travelled in search of work, while others relied on help where they lived. These responses show that the costs of unemployment extended across family members and communities. Assistance must therefore be assessed against household needs, not simply against the number of people who registered as unemployed.\n\nCharitable organisations provided help, especially in the absence of unemployment insurance. They were an important part of the response because immediate hunger could not wait for an economic recovery. Yet the National Museum notes that charities could not feed all those in need. This does not diminish their contribution; it demonstrates the mismatch between voluntary resources and a widespread crisis. A family might draw on both charity and personal networks, but such help depended on the availability of resources and could not guarantee a continuing income. The volume of need made a purely charitable response insufficient.\n\nState-based sustenance payments, known colloquially as the susso, brought government assistance more directly into the lives of unemployed households. The museum reports that more than 60,000 men, women and children depended on sustenance in 1932. This assistance enabled families to obtain basic food, rather than replacing the security of regular employment. It also came with conditions: the museum describes eligibility as restricted to people who had been without work for an extended period and had no family assets. The payment thus provided an essential minimum to some households, while the rules could exclude others in difficulty. Its significance lies in both facts: relief mattered and relief had limits.\n\nGovernment responses were shaped by conflicts over public finance. In 1931 federal and state governments adopted the Premiers' Plan, which involved cuts to government spending and increased taxes. These measures reflected the priority given to balancing budgets and meeting financial commitments. For households already short of income, reduced public expenditure could restrict the resources available to address need. The existence of sustenance alongside spending cuts shows that government was not absent, but neither was its response simply an expansion of support without constraints. The question is not whether government acted at all; it is how the scale and conditions of action related to need.\n\nPublic works provided another connection between government and household security. Government spending on infrastructure could create employment and wages, while cutbacks could remove opportunities. The museum identifies state and local public works, together with recovery among major trading partners, as contributors to the slow recovery. Employment and relief addressed need differently: a job could supply a wage through work, whereas sustenance supported eligible people who lacked work. Neither should be treated as a complete solution on its own. The museum reports unemployment remained at 11 per cent at the beginning of the Second World War, indicating that recovery was gradual and many people still lacked employment.\n\nThe availability of assistance did not erase inequalities that predated the Depression. Aboriginal people faced discriminatory restrictions and exclusion that cannot be inferred from a national unemployment figure alone. Aboriginal organisers' demands for equal citizenship at the 1938 Day of Mourning demonstrate that questions of political and social inequality remained pressing. It would be inaccurate to claim that the Depression created all those restrictions, or that every Aboriginal household had an identical experience of relief. The example instead warns against assuming that a general description of public support tells us equally about all communities.\n\nEconomic insecurity consequently strengthened the practical importance of support from governments and voluntary organisations, but it also revealed their limits. Sustenance and public works gave households forms of assistance that private charity could not provide at sufficient scale. At the same time, eligibility requirements, low levels of aid and financial austerity meant that receiving help was not equivalent to regaining security. A sound assessment recognises the contribution of assistance without treating it as a substitute for employment or assuming its benefits reached everyone equally.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-01-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The Great Depression caused unemployment and left many Australian families needing help. In 1932 unemployment reached a high level. Workers who lost wages could struggle to pay for food and housing, so families sought charity or government relief.\n\nCharitable organisations helped people who were hungry, but many people needed assistance at the same time. State governments provided sustenance, often called the susso, to people without sufficient means. The payments helped families buy basic food, although they did not replace secure work.\n\nGovernments also faced financial problems. The Premiers’ Plan of 1931 involved spending cuts and higher taxes. Public works could provide jobs, and governments had to decide how much they could spend. The Depression therefore made government and charitable support important to households, although it did not end hardship.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-01-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "During the Great Depression, unemployed families needed help and charities provided support.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-04",
+                    "question": "Analyse how dependence on agricultural exports and overseas borrowing increased Australia’s vulnerability to the Great Depression.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the relationships in the question clearly and in depth using precise, relevant historical evidence\n5-7 marks: Analyses relevant relationships using accurate historical evidence\n3-4 marks: Describes relevant historical information with a limited link to the question\n1-2 marks: Makes a basic relevant historical statement",
+                    "keywords": [
+                      "Great Depression",
+                      "Australian society"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit causal analysis of the connections between commodity markets, borrowing and domestic conditions.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/great-depression"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the 1929 crash as the sole cause of all Australian economic problems.",
+                      "Naming exports and borrowing without explaining vulnerability."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Australia's dependence on agricultural exports and overseas borrowing made a global downturn especially damaging because a decline in one area placed pressure on the other. The economy entered the crisis with vulnerabilities that predated the Wall Street crash of 1929; the crash intensified rather than created every difficulty.\n\nWool and wheat were important exports. When overseas competition increased and prices fell, Australian producers earned less for goods sold abroad. The National Museum of Australia notes that the value of wheat and wool exports fell sharply across 1929 and 1930. Lower export earnings reduced the income available to producers and affected spending in communities linked to agriculture. The consequence extended beyond farmers because rural towns and other businesses depended on that spending.\n\nGovernments had borrowed heavily from overseas during the 1920s, particularly to fund public works. Falling commodity prices made the economic outlook less favourable at the same time as access to London loan funds contracted. The fall in export earnings and the loss of credit reinforced the pressure on public finances: a weaker economy reduced resources available to meet needs, while interest on overseas debts still had to be paid. Governments therefore faced obligations and public needs when borrowing was harder. Cuts to public works could reduce employment, transmitting financial pressure to wage earners and households.\n\nNeither agricultural exports nor borrowing alone explains every consequence of the Depression. International economic contraction and domestic policy choices also mattered. Their interaction nevertheless helps explain why events overseas became a national crisis: reduced export income and less accessible credit constrained producers, governments and communities at once. The peak unemployment recorded by the museum in 1932 shows the scale of the eventual social consequences, not a separate proof that either factor acted alone.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-04-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Australia sold wheat and wool overseas and borrowed from overseas lenders. When export prices fell, farmers earned less money, and loans became harder to obtain. These problems added to the effects of the worldwide Depression.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Australian export prices fell during the Depression.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -9097,6 +9301,57 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "5(b)",
                     "hscSection": "Section II — National Studies"
+                  },
+                  {
+                    "id": "prompt-mh-practice-05",
+                    "question": "Analyse why Australian politicians disagreed over responses to the Great Depression.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the relationships in the question clearly and in depth using precise, relevant historical evidence\n5-7 marks: Analyses relevant relationships using accurate historical evidence\n3-4 marks: Describes relevant historical information with a limited link to the question\n1-2 marks: Makes a basic relevant historical statement",
+                    "keywords": [
+                      "political responses",
+                      "Great Depression"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02",
+                      "MH-12-03",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit accurate distinctions between balanced budgets, stimulus and proposals on overseas debt.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/great-depression"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming every Labor politician proposed the same remedy.",
+                      "Placing Lyons’s departure after agreement on the Premiers’ Plan."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-05-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Australian politicians disagreed about responses to the Depression because they gave different priority to public spending, debt obligations and the need to stimulate employment. Their disagreement concerned both the causes of the crisis and the costs they believed Australia could bear.\n\nThe federal Labor government led by James Scullin confronted falling revenue and severe economic distress. At a 1930 meeting of federal and state governments, Bank of England representative Sir Otto Niemeyer recommended balanced budgets and payment of loan interest. This approach required cuts, including reductions in government spending. Its supporters treated the maintenance of financial confidence and the meeting of debt obligations as central concerns.\n\nOther Labor figures proposed different priorities. Federal treasurer Ted Theodore favoured increased government spending to stimulate growth, while New South Wales premier Jack Lang advocated stopping interest payments on British loans. These approaches were not identical: Theodore's emphasis was on economic stimulus, whereas Lang challenged the priority given to overseas creditors. The federal government rejected both proposals. The disagreement contributed to divisions within Labor rather than producing a single agreed response.\n\nIn 1931 federal and state governments formulated the Premiers' Plan, involving spending cuts and increased taxes. Although presented as a compromise, it did not end political conflict. The party was already divided: Joseph Lyons and his supporters had left the government earlier in 1931, before the plan was agreed. The competing proposals illustrate the dilemma of addressing unemployment while governments faced debts and reduced revenue. An explanation should distinguish the plans rather than assume all opponents of cuts proposed the same policy.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-05-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Politicians disagreed about spending and debt. Ted Theodore wanted more government spending, while Jack Lang proposed stopping interest payments on British loans. The Premiers' Plan in 1931 involved cuts and higher taxes.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Australian politicians disagreed about how to respond to the Depression.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -9201,6 +9456,110 @@
                         "mark": 1,
                         "answer": "The Sydney Harbour Bridge was opened in the 1930s.",
                         "feedback": "One accurate event is named, but the link to nationhood is not explained, so the answer earns one mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-mh-practice-03",
+                    "question": "Assess how sport and military commemoration contributed to Australian national identity during the 1930s.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "Australian nationalism",
+                      "sport",
+                      "military identity"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01",
+                      "MH-12-03",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Assess how examples of sport and military commemoration contributed to identity, and credit recognition that national identity was contested.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/phar-lap and https://www.awm.gov.au/commemoration/anzac-day/traditions and https://www.nma.gov.au/defining-moments/resources/day-of-mourning"
+                    ],
+                    "commonStudentErrors": [
+                      "Equating a popular symbol with a unanimous national identity.",
+                      "Describing events without linking them to national identity."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-03-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Sporting achievement and military commemoration helped give Australians shared public occasions and stories in the 1930s, but neither created a single identity accepted equally by all. The achievements of Phar Lap and Don Bradman provided popular images of skill and success during the Depression. Anzac Day linked national identity to remembrance of service and loss in the First World War. At the same time, the 1938 Day of Mourning exposed the exclusions within official celebrations of the nation. Together these examples show that national identity was shaped by popular culture and commemoration, but also contested by those whose experiences national stories left out.\n\nThe Depression was an important setting for popular sporting culture. Falling export prices and the withdrawal of overseas lending contributed to economic distress, and unemployment rose sharply. In 1932, the National Museum of Australia records unemployment at 32 per cent. Sporting achievement did not reverse these conditions, but it offered audiences an occasion for excitement and discussion. The distinction matters: public enthusiasm for a champion cannot be used as proof that material hardship had ended. It can, however, help explain why particular successes acquired emotional force in a difficult decade.\n\nPhar Lap's victory in the 1930 Melbourne Cup illustrates the process. The National Museum describes the horse as a major celebrity whose success coincided with the onset of the Depression. His spectacular wins attracted widespread attention, and his image appeared on everyday commercial products as well as in reports of racing. Radio and cinema newsreels helped make the story available beyond those who could attend a race. The circulation of an achievement through different media helped turn a sporting performance into a widely recognised public story. It also shows that popular identity could be shaped commercially as well as through government ceremony.\n\nThere were limits to what that story represented. Phar Lap was bred in New Zealand and raced overseas, making his later status as an Australian sporting symbol more complicated than a simple story of national origins. Not everyone followed racing, and a celebrated horse could not stand for the experiences of all Australians. Nor should it be assumed that supporters understood his success in the same way. The example is significant because of its broad circulation and emotional appeal, not because it proves a unanimous national outlook.\n\nCricket offered another setting in which achievement could be associated with Australia. Don Bradman's performances made him a prominent sporting figure, and the controversy surrounding England's Bodyline bowling during the 1932–33 Ashes series shows how a sporting contest could acquire meaning beyond the playing field. A contest against England allowed audiences to think about Australia's relationship with Britain through rivalry as well as shared institutions. This does not mean cricket dissolved social divisions or that national feeling depended on sport alone. It shows how an international match could provide a widely reported occasion for expressing a sense of Australian distinction.\n\nMilitary commemoration worked differently. According to the Australian War Memorial, Anzac Day became established as a national day of remembrance during the 1920s, and every state observed some form of public holiday by 1927. By the mid-1930s, dawn vigils, marches, memorial services and reunions were established features of Anzac Day culture. These rituals offered recurring opportunities to remember those who had served and died. Their regularity and public character helped connect personal grief and community remembrance with a national narrative of service and sacrifice.\n\nYet commemoration could not carry one fixed meaning for everyone. Veterans, bereaved families and later generations had different relationships to the war. A march or ceremony could express grief, solidarity or pride without every participant interpreting it identically. Nor should the presence of public rituals be treated as evidence that all groups were represented equally within the nation being commemorated. Military remembrance was influential, but it existed alongside other ways of understanding Australia's past and present.\n\nThe Day of Mourning of 26 January 1938 makes that contest visible. As the sesquicentenary of British settlement was celebrated, Aboriginal organisers gathered in Sydney to mourn dispossession and discrimination and demand change. William Cooper, William Ferguson and Jack Patten were among the organisers; Aboriginal associations from different states cooperated. Their protest challenged the idea that the anniversary could be celebrated as a simple, inclusive national achievement. It also demonstrated political agency: Aboriginal activists articulated their own account of the national past and claimed equal citizenship. The gathering did not immediately secure its demands, but it exposed the difference between an official national story and the lived consequences of exclusion.\n\nSport and Anzac commemoration thus shaped national identity through different mechanisms. Sporting success was circulated through competition, commerce and mass media, while remembrance was sustained through repeated public rituals and communities of service and bereavement. Both could create connections among Australians, especially during a decade of hardship. Neither was complete or uncontested. The Day of Mourning demonstrates why an assessment of nationalism must also ask whose experiences were included in the stories being told and who challenged them. Australian identity in the 1930s was influential precisely because it was continually made, used and disputed.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-03-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Sport and Anzac Day helped shape Australian identity in the 1930s. People could follow sporting champions and take part in public ceremonies. Their experiences were not all the same.\n\nPhar Lap won the Melbourne Cup in 1930. The National Museum of Australia describes him as a popular figure during the Depression. Radio and cinema newsreels allowed people to hear about or see sporting stories. Don Bradman was also a famous cricketer, and the Bodyline controversy occurred during the 1932–33 Ashes series.\n\nAnzac Day was a day for remembering Australians who served and died in the First World War. By the mid-1930s it included marches, dawn vigils and services. These ceremonies gave communities an occasion to remember the war.\n\nNot everyone agreed with official ways of describing the nation. In 1938 Aboriginal organisers held the Day of Mourning during the celebrations of 150 years since the First Fleet. They protested against discrimination. Sport and commemoration were influential, but the protest shows that national identity was also contested.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-03-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Australians followed sport and remembered soldiers on Anzac Day. Both were part of Australian identity in the 1930s.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-08",
+                    "question": "Analyse how media helped sporting achievement become a widely shared public experience in Australia during the 1930s.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the relationships in the question clearly and in depth using precise, relevant historical evidence\n5-7 marks: Analyses relevant relationships using accurate historical evidence\n3-4 marks: Describes relevant historical information with a limited link to the question\n1-2 marks: Makes a basic relevant historical statement",
+                    "keywords": [
+                      "Australian nationalism",
+                      "sport"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02",
+                      "MH-12-03",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit a causal explanation of how media expanded an audience and qualified evaluation of who participated.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/phar-lap"
+                    ],
+                    "commonStudentErrors": [
+                      "Claiming that media access or interest in sport was universal.",
+                      "Confusing temporary diversion with a solution to unemployment."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-08-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Radio and cinema newsreels helped sporting achievements become shared public stories in 1930s Australia by carrying accounts beyond the people who attended events. The popularity of Phar Lap illustrates how media could give a performance a wider significance during the Depression, though it did not mean every Australian shared the same experience.\n\nPhar Lap won the Melbourne Cup in 1930 as the effects of economic downturn were being felt. The National Museum of Australia describes him as a celebrity whose success offered many people a respite from daily difficulties. Commercial radio and cinema newsreels made sporting stories more accessible, while his image also appeared on merchandise and advertising. Repeated exposure helped audiences recognise and discuss the horse even when they had not seen him race.\n\nThis circulation could contribute to a sense of collective excitement. A race became more than a single event at a track when it was reported, discussed and reproduced for audiences elsewhere. In a period of unemployment and hardship, a celebrated victory could provide a temporary focus for hope or enjoyment. The connection was cultural rather than a solution to economic problems: listening to a report did not provide wages or remove the need for relief.\n\nThe example also has limits. People differed in access to media and interest in racing, and popularity does not prove universal agreement about national identity. The role of advertising also means that the popularity of an image should not be treated as a direct measure of every audience member’s beliefs. Media helped create a widely recognised Australian sporting symbol without making that symbol representative of every person's life.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-08-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Radio and newsreels helped more people follow Phar Lap. He won the Melbourne Cup in 1930, and his success gave people something to enjoy during the Depression.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Phar Lap was a popular racehorse during the Depression.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
                         "band": 1
                       }
                     ]
@@ -9312,6 +9671,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-mh-practice-02",
+                    "question": "Assess the contribution of Aboriginal-led organisations to challenging exclusion in Australia during the 1930s.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "Aboriginal activism",
+                      "Day of Mourning"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02",
+                      "MH-12-03",
+                      "MH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Credit evidence of organising and political demands beyond the 1938 gathering as well as its impact and limits.",
+                      "Background: https://www.nma.gov.au/defining-moments/resources/day-of-mourning and https://indigenousrights.net.au/timeline/1930-39"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating Aboriginal people as passive recipients rather than political organisers.",
+                      "Claiming the protest immediately achieved the reforms sought."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-02-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Aboriginal-led organisations challenged exclusion during the 1930s through petitions, lobbying and public protest. The Day of Mourning in Sydney on 26 January 1938 was significant because organisers used a national anniversary to challenge the exclusion of Aboriginal peoples from the nation being celebrated. It brought together organisations across state lines, presented demands for equal citizenship and made the losses associated with colonisation visible in a public political setting. Its immediate capacity to change government policy was limited, however. Its significance is best understood as a contribution to a longer movement built by Aboriginal people, rather than as a sudden beginning or a single event that achieved equality.\n\nThe official sesquicentenary marked 150 years since the arrival of the First Fleet. For many organisers of the celebrations this was an occasion to commemorate the establishment of British settlement. For Aboriginal people, the same date could represent dispossession, loss of life and continuing restrictions. The National Museum of Australia records that Aboriginal men were brought from Menindee to take part in a re-enactment after Aboriginal people in Sydney refused. The men were kept at the Redfern Police Barracks stables before being made to participate. That example reveals a striking contradiction: the celebration represented a national past while denying Aboriginal participants control over how they were represented.\n\nThe Day of Mourning deliberately used that moment of attention for a different account. Aboriginal delegates met at Australian Hall in Sydney and mourned losses of country, freedom and kin. Their gathering was not simply a rejection of a celebration. It was a political intervention which connected the effects of colonisation to contemporary demands. The anniversary gave the protest a national audience and enabled organisers to contrast the language of progress with continuing discrimination. The timing matters because it turned an occasion designed to affirm a national story into an opportunity to contest it.\n\nThe organisations pursued political representation before the Day of Mourning. In 1933 Yorta Yorta leader William Cooper launched a petition to King George V seeking parliamentary representation for Aboriginal Australians. The National Museum's Indigenous Rights timeline records that there is no record of the petition ever being sent. Its importance therefore lies in the demand and the organising around it, not in an assumed royal response. Cooper's appeal sought recognition through an existing political authority; the later Day of Mourning used a public national anniversary to make the issue visible. Comparing the two reveals a range of tactics rather than one protest in isolation.\n\nThe protest also drew strength from organising that had developed before 1938. William Cooper was central to the Australian Aborigines’ League, established in Victoria in 1934. William Ferguson helped establish the Aborigines’ Progressive Association in New South Wales in 1937. Jack Patten was another key organiser. These associations show that the meeting did not arise without preparation. Aboriginal activists had already been lobbying and building organisations to address restrictions on their lives. The Day of Mourning gave this work a shared platform and brought groups from different states into cooperation.\n\nThe demands expressed at the gathering connected historical injustice to a proposal for change. The organisers called for new laws and equal citizenship, including improved education and care. Their argument did not ask merely for sympathy: it identified government policy as a field in which inequality could be challenged. By making claims on the Australian nation, delegates asserted political agency even though Aboriginal peoples were subject to extensive discrimination. A response that describes Aboriginal people only as victims would overlook this organised leadership and the purposeful choice of date, location and message.\n\nThe immediate results should not be exaggerated. After the protest, organisers met Prime Minister Joseph Lyons and Enid Lyons. The National Museum notes that the meeting did not produce a practical outcome at the time. A meeting with the prime minister indicates that the campaign obtained a hearing; it is not evidence that the demands were promptly implemented. Similarly, a national gathering did not mean that every Aboriginal person held the same view or that a single organisation spoke for all communities. Recognising these limits makes the assessment stronger, not weaker, because it distinguishes visibility and coordination from legislative success.\n\nThe event's longer significance lies partly in how it connected local and state-based activism with a national campaign. The museum identifies the meeting as a major moment in the development of the modern Aboriginal political movement. The Day of Mourning continued to be marked, and commemorative practices changed over time, eventually contributing to what became NAIDOC Week. This is a long and complex history, not a direct and automatic result of one meeting. The continuing commemoration nevertheless demonstrates that the organisers' challenge to the official anniversary was not confined to one day in 1938.\n\nThe political context also matters when assessing change. The Depression had intensified hardship across Australia, but Aboriginal people's demands cannot be reduced to an economic crisis that affected everyone. Their claims addressed discrimination, citizenship and dispossession that had deeper histories. Nor did the ability to gather in Sydney eliminate the restrictions experienced elsewhere. The achievement of the organisers was to articulate those issues publicly and collectively while governments retained the power to act slowly or not at all.\n\nAboriginal-led organisations were therefore highly significant in formulating claims and making exclusion visible, although their ability to secure immediate reform was limited. The Day of Mourning was especially important as an occasion for cooperation across states. Its public impact came from the deliberate use of the sesquicentenary and its clear demand for change. Its short-term limits are equally important: the Lyons meeting did not deliver immediate practical reform. Seen within the longer history of Aboriginal activism, the protest was a consequential act of leadership and mobilisation, not a complete victory or the sole beginning of the struggle for rights.",
+                        "feedback": "A sustained, well-supported response that addresses the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-02-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The Day of Mourning was held in Sydney on 26 January 1938. Aboriginal people met at Australian Hall while other events marked 150 years since the arrival of the First Fleet. The organisers wanted to draw attention to discrimination and to the loss of Aboriginal land and freedom. They also called for equal citizenship.\n\nThe protest was organised by Aboriginal leaders including Jack Patten, William Ferguson and William Cooper. The Australian Aborigines' League was based in Victoria and the Aborigines' Progressive Association was established in New South Wales. The gathering brought activists together from different states.\n\nThe date made the protest noticeable because the anniversary was being publicly celebrated. Organisers challenged the idea that the day meant the same thing to everyone. They met Prime Minister Joseph Lyons afterwards, although the meeting did not immediately produce a practical change.\n\nThe Day of Mourning was significant because it was a public protest about Aboriginal rights and brought groups together. It was part of a longer campaign rather than the end of discrimination.",
+                        "feedback": "Provides relevant knowledge but needs more developed analysis and specific evidence to reach a higher range.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-02-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Aboriginal people held the Day of Mourning in 1938. It was a protest about the way they had been treated.",
+                        "feedback": "Makes a relevant statement but needs explanation and historical evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
