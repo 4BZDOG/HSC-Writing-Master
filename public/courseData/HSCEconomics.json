@@ -26499,6 +26499,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/eco-2021-25.png"
                     }
+                  },
+                  {
+                    "id": "prompt-econ-practice-12",
+                    "question": "Evaluate the effectiveness of fiscal policy in achieving Australia's economic objectives.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "fiscal policy",
+                      "budget outcome",
+                      "automatic stabilisers",
+                      "time lags",
+                      "income distribution"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect effectiveness judged against more than one objective, with strengths and limitations and relevant evidence.",
+                      "Credit the distinction between automatic stabilisers and discretionary changes."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the budget without judging effectiveness.",
+                      "Treating a deficit as evidence of expansionary policy without regard to the change in stance."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-econ-practice-12-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Fiscal policy is highly effective for supporting demand in a severe downturn and for influencing the distribution of income, but less reliable for fine tuning inflation or raising long-term growth. Its effectiveness therefore differs between objectives and depends on the design and timing of measures.\n\nFiscal policy uses government revenue and spending. The change in the budget outcome indicates the stance, although part of it results from automatic stabilisers. When activity falls, tax collections decline and welfare payments rise, cushioning spending without a new decision. In a boom the reverse occurs. These stabilisers are timely and reverse themselves, but they only moderate a cycle. Discretionary changes can be larger and targeted, yet they face recognition, decision and implementation lags.\n\nThe response to the COVID-19 pandemic shows both power and limits. In 2020 the Australian Government introduced JobKeeper, raised support for many income recipients and provided business assistance, while health restrictions held back activity. These measures preserved incomes and connections between employers and workers, and employment recovered strongly. Unemployment fell to around 3.5 per cent in 2022, assisted also by very low interest rates, high savings and limited migration. The policy contributed to the full employment objective, but some support went to firms that did not need it, and strong demand alongside supply disruptions added to later inflation pressure.\n\nFor price stability, fiscal policy can assist by restraining net spending. The government recorded surpluses in 2022-23 and 2023-24, helped by strong employment and high commodity prices, which meant that part of the revenue windfall was withdrawn from demand rather than spent. Some cost of living relief, such as energy bill rebates, lowered measured prices directly while leaving households more money to spend elsewhere. The net effect on underlying inflation is debatable. Fiscal policy is also difficult to tighten quickly, because spending cuts and tax increases are politically unpopular. Monetary policy has therefore carried much of the task of returning inflation to the 2 to 3 per cent target.\n\nFiscal policy has a more direct effect on income distribution than monetary policy. A progressive income tax system and targeted transfers reduce inequality in disposable income, and public provision of health and education improves access. The redesign of the personal income tax cuts applying from July 2024 shifted more of the benefit towards low and middle income earners than the earlier design. Yet these tools cannot remove inequality arising from wealth and asset prices, and indirect taxes may be regressive.\n\nIts contribution to long-run growth depends on the quality of spending and taxation. Investment in infrastructure, skills, childcare and research can raise participation and productivity, expanding aggregate supply. The benefits take years and depend on careful project selection, and construction can strain capacity in the short run. Sustained structural deficits add to public debt and interest costs, reducing room to respond to the next shock. Australia's government debt is low compared with that of many advanced economies, which gives some flexibility, but spending pressures in areas such as aged care, disability support and defence make sustainability a continuing constraint.\n\nFiscal policy also works alongside other policies. When it pulls in the opposite direction to monetary policy, interest rates may need to be higher, shifting the burden to borrowers. External stability and environmental objectives involve further trade-offs that the budget can only partly address.\n\nEvidence about effectiveness should also be read carefully. A strong economy after a stimulus does not prove that every measure worked, because interest rates, commodity prices and population growth changed at the same time. The better test is whether each measure reached its intended group quickly, how much extra activity it produced for its cost, and whether it could be withdrawn. Targeted transfers to households likely to spend are usually stronger on these tests than permanent commitments introduced to meet a temporary problem.\n\nOverall, fiscal policy is very effective as a response to large shocks and as a means of redistribution, moderately effective in supporting price stability, and potentially but slowly effective in raising growth. It works best when temporary support is targeted and withdrawn as conditions recover, when the medium-term budget position is credible, and when it complements monetary and microeconomic policy.",
+                        "feedback": "A sustained evaluation across objectives with accurate evidence and a differentiated judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-econ-practice-12-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Fiscal policy is quite effective, especially in recessions, but it has limitations.\n\nFiscal policy is the use of government spending and taxes. Automatic stabilisers such as welfare payments and income tax change with the economy without new decisions. Discretionary policy is when the government chooses to change spending or taxes.\n\nDuring COVID-19 the government used JobKeeper and extra payments to support incomes. This helped keep people in jobs, and unemployment fell to about 3.5 per cent in 2022. This shows fiscal policy can help achieve full employment. However, it also added to demand when inflation was rising.\n\nTo reduce inflation, the government can run surpluses, as it did in 2022-23 and 2023-24. It is hard to cut spending, so the Reserve Bank has done much of the work with interest rates.\n\nFiscal policy can also improve income distribution through progressive taxes and welfare payments. The changes to tax cuts in 2024 gave more to low and middle income earners.\n\nIt can increase growth through spending on infrastructure and education, but this takes a long time. There are also time lags and political limits, and large deficits increase debt.\n\nOverall, fiscal policy is effective for jobs and income distribution but less effective for controlling inflation quickly.",
+                        "feedback": "A reasoned judgement across several objectives with relevant evidence; analysis of limitations is brief.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-econ-practice-12-s3",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Fiscal policy is when the government changes spending and taxation through the budget.\n\nIt can be expansionary or contractionary. In a recession the government spends more to create jobs. JobKeeper is an example. When there is inflation it can spend less.\n\nIt can also help poorer people with welfare.\n\nThere are time lags, so it does not always work well.",
+                        "feedback": "Describes relevant features of fiscal policy with limited analysis.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -27835,6 +27887,59 @@
                       "updatedAt": 0,
                       "src": "courseData/images/eco-2021-26.png"
                     }
+                  },
+                  {
+                    "id": "prompt-econ-practice-13",
+                    "question": "Assess the effectiveness of monetary policy in achieving price stability and full employment in Australia.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "monetary policy",
+                      "cash rate",
+                      "transmission mechanism",
+                      "price stability",
+                      "full employment"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect the transmission mechanism, evidence, limitations and the tension between objectives.",
+                      "Credit recognition that outcomes have several causes."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating that the cash rate directly sets prices or all interest rates.",
+                      "Ignoring supply-side causes of inflation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-econ-practice-13-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Monetary policy is an important and generally effective tool for keeping inflation low over the medium term, but it works with delays and unevenly, and it cannot secure both price stability and full employment when supply shocks push them in different directions.\n\nThe Reserve Bank of Australia sets a target for the cash rate and aims for consumer price inflation of 2 to 3 per cent, alongside sustained full employment. A change in the cash rate influences other borrowing and lending rates. A higher rate raises repayments for many borrowers, rewards saving, discourages new borrowing and investment, tends to lower asset prices and may support the exchange rate, which reduces import prices. Weaker demand then eases pressure on prices. The process also works through expectations: if households and firms believe the Bank will act, they are less likely to build high inflation into wage and price decisions.\n\nRecent experience provides evidence on effectiveness. Inflation peaked at 7.8 per cent in the year to December 2022, driven by global supply disruption and energy prices as well as strong domestic demand. The Bank raised the cash rate from 0.10 per cent in early 2022 to 4.35 per cent by late 2023. Household spending growth slowed markedly and inflation fell substantially. It would be wrong to attribute the whole decline to monetary policy, since supply conditions and global prices also improved. The episode suggests that policy helped to restrain demand and keep expectations anchored, while being unable to repair supply chains or lower world oil prices.\n\nThe fall was gradual and did not settle the problem. The Bank began lowering the cash rate in 2025, but inflation picked up again later that year and rates rose again in 2026. This illustrates the difficulty of judging the right setting, and the trade-off. A faster tightening might have reduced inflation sooner at the cost of more jobs. The Bank sought to keep much of the gain in employment, with unemployment rising only modestly from around 3.5 per cent. In a downturn, lower rates encourage spending and can support employment, as in 2020 when the cash rate was cut to 0.10 per cent and other measures, such as purchases of government bonds, were used. However, households and firms may not borrow when confidence is low, and there is little room to cut when rates are already near zero.\n\nThere are important limitations. Policy lags mean decisions must rely on forecasts, which can be wrong. The effect differs between groups: households with large variable rate mortgages face a sharp fall in disposable income, while savers may gain, and those who fixed their loans feel the change later. Renters may be affected through other channels. The instrument cannot target a particular region or industry. It also affects demand much more than the economy's capacity to supply, so it does little to raise productivity or to train workers who lack needed skills.\n\nIts effectiveness is therefore influenced by the rest of the policy mix. Fiscal policy that restrains demand during high inflation reduces the burden on interest rates. Microeconomic and labour market policies can improve supply and reduce structural unemployment, allowing lower unemployment without extra inflation. The Bank's operational independence supports credibility because decisions are less tied to the electoral cycle.\n\nThe employment objective is harder to measure than the inflation objective. Full employment cannot be observed directly, and the headline unemployment rate misses underemployment and people who have stopped looking for work. The Bank therefore has to consider several indicators, including vacancies, hours worked and wage growth. If it overestimates spare capacity, inflation may persist, while if it underestimates it, people may be kept out of work unnecessarily. This uncertainty limits how precisely monetary policy can meet both goals.\n\nOverall, monetary policy is effective in managing demand and anchoring inflation expectations, and can support employment during cyclical weakness. It is less effective against supply-driven inflation and structural unemployment, and its costs are unevenly shared. Its success should be judged over several years, not by the immediate effect of one decision, and it is greatest when supported by responsible fiscal policy and measures that expand productive capacity.",
+                        "feedback": "A sustained, balanced assessment with a clear transmission account, sound evidence and limitations.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-econ-practice-13-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Monetary policy is fairly effective at controlling inflation but has limits for employment.\n\nThe Reserve Bank changes the cash rate to aim for inflation of 2 to 3 per cent and full employment. When it raises the cash rate, other interest rates rise, so people borrow and spend less. This lowers demand and inflation. The exchange rate may also rise, making imports cheaper.\n\nInflation reached 7.8 per cent in 2022. The Bank raised the cash rate from 0.10 per cent to 4.35 per cent by late 2023, and inflation then fell, although it picked up again later in 2025. This shows monetary policy can work, but easing supply problems also helped and the job is not finished.\n\nWhen the economy is weak, lower rates can help create jobs, as in 2020. But people may not borrow if they are not confident.\n\nThere are limitations. There are time lags, and it affects some people more than others, such as those with mortgages. It cannot fix supply problems or structural unemployment. Raising rates to lower inflation can increase unemployment, so there is a trade-off.\n\nOverall, monetary policy is an effective tool for inflation, but it needs help from fiscal and microeconomic policies to achieve full employment.",
+                        "feedback": "A reasoned judgement with accurate transmission and evidence; the trade-off and limitations are only partly analysed.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-econ-practice-13-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Monetary policy is run by the Reserve Bank. It changes the cash rate.\n\nIf interest rates go up, people spend less and inflation falls. If rates go down, people spend more and there are more jobs.\n\nThe target for inflation is 2 to 3 per cent. Inflation was high in 2022 so rates went up.\n\nMonetary policy has time lags.",
+                        "feedback": "Describes relevant features with limited analysis or judgement.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -30432,6 +30537,58 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "22(c)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-econ-practice-14",
+                    "question": "Evaluate the effectiveness of labour market policies in achieving Australia's economic objectives.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "labour market policy",
+                      "productivity",
+                      "enterprise bargaining",
+                      "minimum wage",
+                      "structural unemployment"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect judgement against several objectives, such as employment, productivity, price stability and distribution, with trade-offs.",
+                      "Credit both wage-setting arrangements and training or participation measures."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing industrial relations history without evaluating.",
+                      "Assuming one policy setting achieves every objective."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-econ-practice-14-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Labour market policies can make a significant contribution to employment, productivity and fairness, but no single setting achieves all of Australia's objectives. Their success is greatest where wage arrangements balance flexibility with protection and where training addresses the skills that employers and workers need.\n\nThe main instruments are the framework for setting wages and conditions, and programs that affect the supply and quality of labour. The Fair Work Act 2009 provides the framework for most private sector employees, with national employment standards, awards made by the Fair Work Commission, enterprise agreements negotiated by the parties and individual arrangements. The Commission also reviews minimum wages. These arrangements influence incomes, costs and how work is organised.\n\nFor distribution, the minimum wage and awards are effective in providing a floor, particularly for workers with little individual bargaining power. They reduce wage inequality among employed people. The effect on household inequality is less direct, because some low-wage earners live in higher-income households and some poor households have no one in paid work. If wages are set well above productivity for particular jobs, employers may reduce hours or hiring, although the size of this effect depends on market conditions and is debated.\n\nEnterprise bargaining, expanded from the early 1990s, allows pay rises to be linked with changes in work practices. This can raise productivity and help moderate inflation, since wage growth supported by productivity does not raise unit labour costs as much. Its contribution has weakened where agreements have expired without being renegotiated or coverage has fallen. Reforms from 2022, including changes under the Secure Jobs, Better Pay Act, sought to make bargaining easier and to address job security and gender pay equity. Supporters expect stronger wage growth and fairer outcomes; critics are concerned about complexity and reduced flexibility. It is too simple to judge these changes by one year of data.\n\nTraining, education and employment services target structural unemployment. Vocational courses, apprenticeships and support for job seekers can match workers with available work, raising employment without the inflation that extra demand might cause. Fee-free TAFE places lower a barrier to training in areas of shortage. Effectiveness depends on completion, quality and whether jobs exist near the people trained. Childcare support and flexible work can raise participation, especially among parents, which increases the economy's potential output. Skilled migration can relieve shortages more quickly, but it adds to demand for housing and services as well as to supply.\n\nIn recent years unemployment has been low by historical standards and participation high. This cannot be credited mainly to labour market policy, because strong demand, fiscal and monetary settings and population changes also influenced the outcome. Meanwhile, weak productivity growth and persistent skill shortages show the limits of current measures.\n\nThere are trade-offs. Greater flexibility may encourage hiring and adjustment but increase insecurity. Stronger protections may improve income stability but raise costs for some firms. Benefits from training take years, while the cost is immediate. Labour market policy also cannot offset a large fall in demand by itself; macroeconomic policy is needed for cyclical unemployment.\n\nThe effect on external stability and international competitiveness is less direct. Higher productivity and moderate growth in unit labour costs can help exporters and import-competing firms, but the exchange rate, commodity prices and overseas demand usually have a larger short-term influence on trade. Similarly, labour market measures may support environmental goals by training workers for new energy industries, although this depends on investment taking place. These links show why the policy should be judged mainly on employment, productivity and fairness.\n\nOverall, labour market policy is moderately to highly effective for providing wage protection and, over time, reducing structural barriers to work. Its contribution to productivity and growth is important but uncertain, and its influence on inflation works mainly through unit labour costs. It is most effective as part of a coordinated mix that combines appropriate demand management with education, competition and participation measures, and that reviews programs against evidence of results.",
+                        "feedback": "A sustained evaluation against several objectives with accurate policy detail and trade-offs.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-econ-practice-14-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Labour market policies are fairly effective but have trade-offs.\n\nThe Fair Work Act 2009 provides the framework for national standards, awards and enterprise agreements. The Fair Work Commission sets the minimum wage each year. The minimum wage helps low-paid workers and reduces inequality, but if it is too high some firms might employ fewer people.\n\nEnterprise bargaining lets businesses and workers negotiate pay linked to productivity. Higher productivity helps economic growth and keeps inflation lower. Recent reforms in 2022 aimed to increase wages and job security, although some businesses say they reduce flexibility.\n\nTraining programs such as fee-free TAFE and apprenticeships help reduce structural unemployment by giving people skills. Childcare support helps more parents work, which increases participation. Skilled migration can fill shortages.\n\nUnemployment has been low recently, but this is also because of strong demand and other policies. Training takes a long time to work, and these policies cannot fix a recession on their own.\n\nOverall, labour market policies help with employment, equity and productivity, but they need to be used with monetary and fiscal policy.",
+                        "feedback": "A reasoned judgement with relevant policies and objectives; evidence and trade-offs are briefly treated.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-econ-practice-14-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Labour market policies are about jobs and wages. Australia has a minimum wage and awards to protect workers.\n\nThe government also provides training like TAFE so people can get jobs.\n\nThis helps unemployment and equity. Some businesses might not like high wages.\n\nSo the policies help the economy.",
+                        "feedback": "Describes relevant policies with limited analysis or support.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -33808,6 +33965,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(c)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-econ-practice-09",
+                    "question": "Evaluate the effects of trade protection on the Australian and global economies.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "protection",
+                      "tariffs",
+                      "free trade",
+                      "comparative advantage",
+                      "resource allocation"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect effects on both economies and on different groups, weighing short-run gains to protected industries against wider costs.",
+                      "Credit accurate use of diagrams described in words and of recent examples."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing methods of protection without judging their effects.",
+                      "Treating protection as costless to consumers or downstream firms."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-econ-practice-09-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Trade protection can deliver visible benefits to particular industries, but its effects on both the Australian and the global economy are on balance harmful. The case for it is strongest in narrow circumstances, such as genuine national security needs or a temporary response to unfair trading, and weakest when it is used to shelter inefficient production permanently.\n\nProtection includes tariffs, quotas, subsidies, local content rules and administrative barriers. A tariff raises the domestic price of an imported good. Domestic producers can then expand output and employ more workers, and the government collects revenue. However, consumers pay more and buy less. The extra domestic production comes from firms whose costs are higher than those of foreign suppliers, so resources are drawn away from activities in which the economy has a comparative advantage. For a small economy such as Australia, which has little influence on world prices, the loss to consumers is greater than the combined gain to producers and government, leaving a net loss of efficiency. A quota restricts quantity and may give the price gain to whoever holds the right to import, while a subsidy avoids raising the consumer price but imposes a cost on the budget.\n\nThe effects also travel along supply chains. When the protected product is an input, such as steel, every firm that uses it faces higher costs. These firms become less competitive in export markets and may employ fewer people, offsetting jobs saved in the protected industry. Protection can also reduce the pressure to innovate. Australia's experience illustrates this. High tariffs supported manufacturing for much of the twentieth century, but the industries often operated at small scale with limited exposure to competition. Reductions from the 1970s, and especially from the late 1980s, caused painful job losses concentrated in regions and among workers with industry-specific skills. They also lowered prices and encouraged resources to move towards more productive activities. The judgement must therefore recognise that the gains from openness are widely spread while the adjustment costs are concentrated, which explains continuing political support for protection.\n\nFor the global economy, the costs are magnified by retaliation. A country that raises tariffs may invite others to respond, so exporters on both sides lose markets. World trade and specialisation contract, and uncertainty discourages investment in cross-border production. Agricultural subsidies in large advanced economies can depress world prices and damage producers in developing countries that cannot match them. Australia, as a relatively small and open economy and a major exporter of agricultural and mineral commodities, is particularly exposed. China's restrictions from 2020 on products including barley and wine reduced access for affected Australian exporters, some of whom found other buyers at lower prices, before the measures were lifted by 2024. The additional tariffs imposed by the United States in 2025 show that protection can affect Australia both directly and indirectly, through slower growth and redirected trade among its main partners.\n\nThere are arguments in favour. Infant industry protection may allow a firm to reach economies of scale, and governments may wish to secure supplies of critical goods, a concern that grew during the COVID-19 pandemic. Anti-dumping duties can respond to goods sold below their normal value. These arguments have limits. It is difficult to identify which industries will become competitive, temporary assistance tends to become permanent, and security can sometimes be obtained at lower cost through diversified suppliers or stockpiles. Where support is justified, a transparent subsidy with a clear end point is usually less distorting than a tariff.\n\nOverall, protection redistributes income towards protected producers at a larger cost to consumers, other industries and trading partners. Multilateral rules through the World Trade Organization and agreements such as the China-Australia Free Trade Agreement and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership reduce these costs, although preferential agreements can also divert trade from more efficient non-members. The most effective response to the adjustment costs of openness is generally help for affected workers and regions, such as retraining and income support, rather than a permanent barrier that postpones change.",
+                        "feedback": "A sustained judgement with accurate theory, weighed arguments and well-chosen Australian and global evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-econ-practice-09-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Protection has some benefits but usually harms the Australian and global economies.\n\nMethods of protection include tariffs, quotas and subsidies. A tariff is a tax on imports. It raises their price, so local firms can sell more and employ more workers. The government also earns revenue. This helps industries that cannot yet compete with overseas producers.\n\nHowever, consumers pay higher prices and have less money for other things. Firms that use imported inputs also have higher costs, so they may become less competitive. Resources stay in less efficient industries instead of moving to industries where Australia has a comparative advantage, such as mining and agriculture. Australia reduced its tariffs from the 1970s and 1980s. Some manufacturing workers lost their jobs, but prices fell and the economy became more efficient.\n\nFor the global economy, protection can lead to retaliation. If one country puts up tariffs, others may do the same, and world trade falls. Australia is affected because it relies on exports. China restricted Australian barley and wine from 2020, which hurt exporters until the restrictions were removed. The United States also raised tariffs in 2025. Subsidies in rich countries can also reduce prices for farmers in poorer countries.\n\nThere are arguments for protection, such as helping infant industries, protecting national security and stopping dumping. During the COVID-19 pandemic, countries saw the risk of relying on others for essential goods. But protection often lasts longer than intended.\n\nOverall, the costs of protection are greater than the benefits. It would be better to help workers who lose jobs through retraining than to protect industries permanently.",
+                        "feedback": "A logical judgement with relevant concepts and examples; analysis of efficiency and global flow-on effects is less developed.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-econ-practice-09-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Protection is when a government protects local businesses from imports. It can use tariffs, quotas and subsidies.\n\nA tariff makes imports more expensive so people buy Australian goods. This helps jobs in Australia. But it also means prices are higher for consumers.\n\nOther countries might put tariffs on Australian exports, which is bad for exporters. China did this with wine.\n\nSo protection has good and bad effects on the economy.",
+                        "feedback": "Describes relevant methods and effects with limited analysis or support.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -37109,6 +37318,59 @@
                     "hscQuestionNumber": "28",
                     "hscSection": "Section IV 20 marks Attempt either Question 27 or Question 28 Allow about 35 minutes for this section",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-econ-practice-10",
+                    "question": "Assess the impact of a sustained depreciation of the Australian dollar on households, businesses, the government and the Australian economy.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "depreciation",
+                      "exchange rate",
+                      "net exports",
+                      "imported inflation",
+                      "external stability"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect costs and benefits for each group and an overall judgement that depends on cause, size, duration and the response of the economy.",
+                      "Credit the J-curve, valuation effects and hedging where accurate."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying a depreciation is simply good or bad.",
+                      "Confusing depreciation with a fall in domestic purchasing power only, or reversing the effect on exports and imports."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-econ-practice-10-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "A sustained depreciation of the Australian dollar redistributes income more than it makes the economy simply better or worse off. It tends to support activity by improving competitiveness, while reducing households' purchasing power and adding to inflation. Its overall impact depends on why the currency has fallen, how much spare capacity exists and how quickly firms and consumers respond.\n\nFor households, a depreciation raises the Australian dollar price of imports such as fuel, electronics, vehicles and overseas travel. Unless incomes rise equally, real incomes fall. The burden is likely to be greater for households that spend much of their income on traded necessities. There can be offsetting benefits: workers in exporting and import-competing industries may gain employment or hours, and superannuation funds holding unhedged foreign assets record higher values in Australian dollar terms.\n\nBusinesses are affected according to their position in trade. Exporters of education, tourism and manufactured goods become cheaper to foreign buyers, or can keep foreign prices unchanged and earn wider margins. Import-competing firms also gain as rival goods become dearer. Commodity exporters that are paid in United States dollars receive more Australian dollars for each sale, although their volumes may change little in the short run because capacity takes years to expand. In contrast, firms relying on imported equipment and components face higher costs, and those with unhedged foreign currency debt find repayments more expensive. Hedging can delay or reduce these effects.\n\nFor the government, higher profits in resource exporting firms can increase company tax and state royalties, strengthening budgets. However, imported items such as defence equipment cost more, and higher inflation raises the cost of some indexed payments. The budget effect is therefore likely to depend strongly on commodity prices. A depreciation caused by a collapse in those prices may coincide with lower revenue even though the currency cushions the fall.\n\nAt the macroeconomic level, stronger net exports can raise aggregate demand, output and employment. The improvement in the trade balance may not be immediate. Because contracts and habits adjust slowly, the value of imports can rise before volumes fall, producing the J-curve pattern, although exports priced in United States dollars are worth more in Australian dollars at once, which softens the initial effect. Over time, export and import volumes respond if demand is sufficiently elastic and producers have capacity. Valuation effects also matter for external stability. Much of Australia's foreign borrowing is in Australian dollars or hedged, which limits the increase in debt servicing costs, while foreign assets held by Australians rise in domestic currency value.\n\nThe main risk is imported inflation. If the economy is near full capacity, extra demand and higher import prices can raise inflation and inflationary expectations. The Reserve Bank of Australia may then keep interest rates higher than otherwise in pursuit of its 2 to 3 per cent target, which reduces consumption and investment and offsets part of the stimulus. In a weak economy with low inflation, the same depreciation would be far more helpful.\n\nThe floating exchange rate, in place since 1983, often acts as a shock absorber. When global demand for Australian commodities weakens, the currency usually falls, supporting other exporters and import-competing industries and reducing the size of the downturn. This does not protect every group, and a sharp fall driven by loss of confidence would be more damaging than a gradual adjustment.\n\nTime horizon also matters for each group. In the first months, contracts and currency hedges mean that many prices and volumes barely move, so the gains to exporters and the costs to importers can both look small. Over several years, firms change suppliers, invest in export capacity or pass higher costs on to customers. An assessment made too early may therefore understate both the stimulus to production and the pressure on household budgets, particularly if the currency stays low.\n\nOverall, a sustained depreciation is significant for all sectors. It is likely to benefit output and employment when there is spare capacity and it offsets a fall in external demand, but to impose a larger cost when inflation is already high. The lasting gain in living standards is limited, because a cheaper currency cannot by itself raise productivity. Its value lies in helping the economy adjust, while long-term competitiveness still depends on skills, investment and innovation.",
+                        "feedback": "A sustained, qualified assessment covering all four groups with precise mechanisms and conditions.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-econ-practice-10-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "A depreciation of the Australian dollar has both positive and negative effects, and overall I think it is helpful when the economy is weak.\n\nFor households, imported goods and overseas holidays become more expensive, so their purchasing power falls. Some workers may benefit if their employers export more.\n\nBusinesses that export, such as education and tourism providers, become more competitive because Australian services are cheaper for foreigners. Local firms that compete with imports also benefit. However, businesses that buy machinery or parts from overseas pay more, and those with debts in foreign currency may have higher repayments unless they are hedged.\n\nThe government may receive more tax from exporters such as miners, who earn more Australian dollars for their sales. But some government purchases from overseas cost more.\n\nFor the economy, net exports should rise, which increases aggregate demand, growth and employment. At first the trade balance may get worse because import prices rise before quantities change, which is known as the J-curve. This is smaller for exports priced in US dollars. Depreciation also causes imported inflation. If inflation goes above the Reserve Bank's 2 to 3 per cent target, the Bank may raise interest rates, which would slow spending.\n\nThe floating dollar can help the economy adjust when commodity prices fall.\n\nIn conclusion, a depreciation helps exporters and can support growth, but hurts consumers and importers. Its overall effect depends on the state of the economy.",
+                        "feedback": "A reasoned judgement with accurate mechanisms; external stability and the conditions are treated briefly.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-econ-practice-10-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "When the Australian dollar depreciates it is worth less compared with other currencies.\n\nThis makes imports more expensive, so households pay more for things from overseas. Exports become cheaper, so exporters can sell more. This is good for businesses that export and for jobs.\n\nIt can cause inflation. The government might get more tax from mining companies.\n\nSo there are good and bad effects.",
+                        "feedback": "Describes relevant effects with limited analysis.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -38449,6 +38711,59 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "24(b)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-econ-practice-11",
+                    "question": "Assess the relative importance of the factors that contribute to differences in economic development between countries.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "economic development",
+                      "institutions",
+                      "human capital",
+                      "investment",
+                      "global factors"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-05"
+                    ],
+                    "markerNotes": [
+                      "Expect both domestic and global factors with a judgement about relative importance.",
+                      "Development should be distinguished from growth in income alone."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing factors with no judgement about importance.",
+                      "Equating development only with GDP."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-econ-practice-11-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Differences in economic development arise from several connected factors, but the quality of institutions and investment in people are generally the most important, because they influence how well a country uses its resources and responds to global conditions. Global factors matter greatly and can restrict or widen opportunities, especially for low-income countries.\n\nEconomic development is broader than economic growth. It concerns living standards, health, education and people's opportunities, which the Human Development Index partly captures through life expectancy, schooling and income. A country can record rapid growth from a mineral boom while much of its population gains little.\n\nInstitutions include secure property rights, enforceable contracts, a capable and honest public service, and political stability. Where these are weak, investment is risky, public money may be diverted and essential services are unreliable. Conflict can destroy infrastructure and interrupt schooling for a generation. Institutions are important because aid, natural wealth or foreign capital produce little lasting development if they are wasted. Their effect is not simple, however, as countries with different political systems have achieved rapid growth, and higher incomes may themselves help to improve institutions.\n\nHuman capital is closely linked. Education and health raise productivity, help people adopt new technology and increase earnings. Gender equality in schooling and work enlarges the productive labour force and tends to improve child health. Physical capital and infrastructure, including power, water, transport and communications, then allow firms to produce and reach markets. Low incomes limit saving, which limits investment and keeps productivity low, creating a cycle that can be difficult to break.\n\nSouth Korea illustrates the combination. From a low base in the 1950s, it expanded education, encouraged high saving and investment, and pursued export-oriented industrialisation with considerable government direction. It gained access to large markets and foreign technology. Its success shows that global integration was powerful when the country had the capacity to take advantage of it. It does not prove that the same policies would succeed everywhere, since historical timing and foreign support also mattered.\n\nNatural resources and geography have a more conditional influence. Resources provide export income, but dependence on a few commodities exposes budgets and employment to price changes, can raise the exchange rate and harm other industries, and may encourage conflict over revenue. Norway has used resource income to build savings, showing that management can matter more than endowment. Being landlocked, remote or exposed to tropical disease and natural disasters raises costs, although infrastructure and health measures can reduce these disadvantages.\n\nGlobal factors include access to trade, foreign investment, technology, finance and aid. Trade barriers and agricultural subsidies in advanced economies can restrict developing country exporters. Debt servicing can absorb revenue needed for health and education, and it becomes heavier when world interest rates rise or the domestic currency falls. Foreign direct investment can bring capital and skills, but it is concentrated in countries already regarded as attractive, and its benefits are limited where few local links are formed. Aid can fund health programs and relieve emergencies, though its effect on growth varies with design and local capacity. Climate change also imposes large costs on some countries that contributed little to its cause.\n\nMeasurement affects the comparison as well. Gross national income per person shows average resources, but not how they are distributed or whether gains will last. Two countries with similar averages can differ sharply in literacy, infant mortality, access to clean water and the position of women. This is why policies that raise output, such as a new mine or export zone, should be judged by whether the income reaches schools, health services and local businesses, and whether the environment that supports later growth is protected.\n\nThe relative importance of these factors differs between countries and periods. For a small island economy, remoteness and exposure to disasters may dominate; for a country affected by war, restoring security comes first. Nevertheless, across cases, institutions and human capital appear most decisive over the long run, since they shape the returns from resources, investment and openness. Global factors are best understood as setting the constraints and opportunities within which these domestic strengths operate. Policy that addresses only one factor is therefore unlikely to produce broad development.",
+                        "feedback": "A sustained and nuanced judgement about relative importance with examples and clear qualification.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-econ-practice-11-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "There are many reasons why countries have different levels of development. I think institutions and education are the most important.\n\nDevelopment includes health and education as well as income, so it is broader than growth. The Human Development Index measures this.\n\nInstitutions such as stable government, the rule of law and low corruption encourage businesses to invest. Where there is war or corruption, money is wasted and services are poor. Education and health make workers more productive. Infrastructure such as roads and electricity is also needed so businesses can operate.\n\nSouth Korea is a good example. It invested in education, saved a lot and exported manufactured goods, and it moved from being poor to a high-income country.\n\nNatural resources can help, but countries that rely on one commodity can suffer when prices fall. Some countries also face problems because of geography, such as being landlocked or having many natural disasters.\n\nGlobal factors also matter. Developing countries can gain from trade, foreign investment and aid. However, trade barriers in rich countries and large debts can hold them back.\n\nOverall, institutions and education are most important because they decide whether a country can make good use of resources and trade, although global factors also affect poorer countries strongly.",
+                        "feedback": "A logical judgement with relevant factors and an example; the weighing of factors against each other is limited.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-econ-practice-11-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Some countries are more developed than others for many reasons.\n\nThey might have better education and health. Some have corrupt governments or wars. Some have natural resources like oil. Some do not have enough money to invest.\n\nTrade and aid can also help countries develop.\n\nAll of these factors are important for development.",
+                        "feedback": "Lists relevant factors with limited explanation and no real weighing.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
