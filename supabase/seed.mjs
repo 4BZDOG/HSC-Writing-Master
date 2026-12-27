@@ -206,6 +206,29 @@ async function importCourse(course, subject) {
   );
 }
 
+// --- retired questions ------------------------------------------------------
+
+/**
+ * Seeding never deletes, so a question taken out of the library is still in the
+ * database. Set each one in `data/retiredPrompts.json` to `archived`, which
+ * takes it out of students' lists and keeps the row. To bring one back, move it
+ * into its course file again and re-seed.
+ */
+async function archiveRetired(files) {
+  const retired = JSON.parse(
+    await readFile(new URL('../data/retiredPrompts.json', import.meta.url), 'utf8')
+  );
+  const ids = retired.filter((r) => files.includes(r.courseFile)).map((r) => r.id);
+  if (!ids.length) return;
+  // Library rows only: a user's own question with the same id is left alone.
+  const update = db.from('prompts').update({ status: 'archived' }).in('legacy_id', ids);
+  const { data, error } = await (
+    createdBy ? update.eq('created_by', createdBy) : update.is('created_by', null)
+  ).select('id');
+  if (error) throw new Error(`Could not archive retired questions: ${error.message}`);
+  console.log(`Archived ${data.length} retired question(s).`);
+}
+
 // --- main -------------------------------------------------------------------
 
 async function main() {
@@ -249,6 +272,8 @@ async function main() {
     }
     console.log(`Completed ${entry.file}`);
   }
+
+  await archiveRetired(entries.map((entry) => entry.file));
 
   console.log('\nDone. Seeded curriculum is marked approved.');
 }
