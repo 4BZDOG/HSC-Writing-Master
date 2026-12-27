@@ -19089,6 +19089,58 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-01",
+                    "question": "Evaluate the effectiveness of legislation and community support in protecting the welfare of children. Refer to the scenario or other examples.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A primary teacher notices that Jai, aged eight, often arrives hungry, is frequently absent and says he looks after his little sister at night. His mother has recently separated from his father and is working two casual jobs.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of child protection legislation and community support; makes a well-supported judgement about the effectiveness of legislation and community support; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of child protection legislation and community support; makes a sound judgement about the effectiveness of legislation and community support, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of child protection legislation and community support; explains some links with relevant examples\n4-6 marks: Provides some information about child protection legislation and community support, with an example\n1-3 marks: Provides some relevant information about child protection legislation and community support",
+                    "keywords": [
+                      "child protection",
+                      "mandatory reporting",
+                      "Children and Young Persons Act",
+                      "community organisations",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "The Children and Young Persons (Care and Protection) Act 1998 (NSW) sets the reporting threshold of risk of significant harm; teachers are mandatory reporters. The Mandatory Reporter Guide and Child Wellbeing Units help with concerns below the threshold.",
+                      "Credit judgements that weigh early support against statutory intervention."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming every concern leads to a child being removed.",
+                      "Describing laws without judging how well they work."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-01-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Legislation gives children a strong framework of protection, but its effectiveness depends on concerns being noticed, services having the capacity to respond and families being able to use support. Jai's situation shows both strengths and limits.\n\nIn New South Wales the Children and Young Persons (Care and Protection) Act 1998 makes the safety, welfare and wellbeing of the child the paramount concern. People who work with children, including teachers, are mandatory reporters and must report where they have reasonable grounds to suspect that a child is at risk of significant harm. Hunger, frequent absence and caring for a younger child at night may indicate neglect or a lack of supervision. The teacher therefore has a clear duty to record what has been observed, follow school procedures and report if the threshold is met. This is effective because protection does not rely on a child or parent asking for help. Education law requiring school attendance also gives the school a reason to act early.\n\nThe law has limits. It operates after someone has noticed a problem, and signs of neglect can be gradual and easy to explain away. A report does not guarantee a quick response, since child protection agencies must prioritise the most urgent cases. Where concerns fall below the threshold, legislation alone may provide little practical help. A fear that reporting will lead to children being removed can also make families hide difficulties.\n\nCommunity support can fill some of these gaps. Where concerns fall short of the threshold, teachers can use the Mandatory Reporter Guide and seek advice from a Child Wellbeing Unit. The school can provide breakfast and a counsellor, and family support services can help with parenting, budgeting and access to affordable care. Kids Helpline gives Jai someone private to talk to, although concerns about his safety may need to be passed on. A service working with his mother after the separation could address the causes, such as insecure income and no night-time care, rather than only the symptoms. This protects Jai while keeping the family together where it is safe to do so. However, these services may have waiting lists, limited hours or be hard to reach, particularly in rural areas, and a parent working two jobs may struggle to attend.\n\nInternational and national principles, including the rights in the United Nations Convention on the Rights of the Child, support decisions made in the child's best interests and listening to children's views. Jai should be listened to in a way suited to his age, without being asked to take responsibility for the outcome. Cultural background should also be respected when support is planned.\n\nEffectiveness could also be improved. Teachers need regular training to recognise patterns across weeks rather than single incidents, and agencies need enough staff to respond and to tell the school, where appropriate, what support has been arranged. Services that visit homes or meet at the school remove some barriers for parents who cannot attend during business hours. Feedback from children and families would show whether help feels safe to accept.\n\nOverall, legislation is effective in establishing duties, standards and the power to intervene, and it is essential where there is serious risk. It is less effective at preventing the pressures that lead to neglect. Protection is strongest when mandatory reporting is combined with early, coordinated and accessible community support. For Jai, the law ensures his teacher cannot simply ignore the signs, but his longer-term wellbeing is likely to depend on whether practical help reaches his family quickly.",
+                        "feedback": "Sustained judgement that weighs legislation and community support with accurate detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-01-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The Children and Young Persons (Care and Protection) Act protects children in NSW. Teachers are mandatory reporters, so Jai's teacher has to report if they think he is at risk of significant harm. This is effective because someone has to act even if the family does not ask.\n\nHowever, the law cannot help if nobody notices, and it can take time for a case to be looked at. Some families may be scared of being reported.\n\nCommunity organisations can also help. The school could give Jai breakfast and counselling. A family support service could help his mother with money, parenting and child care, since she works two jobs after separating. Kids Helpline gives children someone to talk to. These help his wellbeing but there may be waiting lists.\n\nLegislation works best when people notice signs early. The school can keep a record of absences and talk with Jai in a supportive way. Services need to be easy for his mother to use because she works two jobs. If help is offered early, Jai may be able to stay safely with his family, which is good for his wellbeing and sense of belonging.\n\nOverall legislation is quite effective but it works best with community support.",
+                        "feedback": "Relevant law and services with a brief judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-01-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "There are laws to protect children. Jai's teacher should tell someone because he is hungry. Community groups can help families.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -19871,6 +19923,59 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-cafs-practice-03",
+                    "question": "Discuss how the rights and responsibilities given to young people affect their wellbeing as they become adults. Refer to the scenario or other examples.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: Tahlia has just turned 17. She has a provisional driver licence, works 15 hours a week, wants to move out with friends and is annoyed that she cannot yet vote and is finding it hard to sign a lease in her own name.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of rights and responsibilities of young people; discusses benefits and drawbacks of rights and responsibilities and the age at which they are given; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of rights and responsibilities of young people; discusses benefits and drawbacks of rights and responsibilities and the age at which they are given, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of rights and responsibilities of young people; explains some links with relevant examples\n4-6 marks: Provides some information about rights and responsibilities of young people, with an example\n1-3 marks: Provides some relevant information about rights and responsibilities of young people",
+                    "keywords": [
+                      "rights and responsibilities",
+                      "age of majority",
+                      "provisional licence",
+                      "independence",
+                      "rites of passage"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.3"
+                    ],
+                    "markerNotes": [
+                      "Voting is at 18. In NSW a minor can be bound by a contract that is for their benefit (Minors (Property and Contracts) Act 1970), but landlords are often reluctant.",
+                      "Accept a range of views on age limits."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing ages without linking to wellbeing.",
+                      "Stating that all rights begin at 18."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-03-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Rights and responsibilities are introduced in stages as young people move towards adulthood. This can support wellbeing by building independence gradually, but it can also create frustration and pressure when a person's readiness does not match the law.\n\nTahlia's licence gives her greater freedom to reach work, study and friends, which supports social and economic wellbeing. It also brings responsibilities for other road users. Provisional licence conditions, such as zero alcohol and limits designed for inexperienced drivers, restrict some choices but protect her and the community while skills develop. She may feel trusted, yet fines or a crash could affect her finances, health and confidence.\n\nPaid work offers income, skills, self-esteem and practice at managing time and money. Workplace law gives young workers rights to safety, minimum entitlements and freedom from discrimination, while expecting them to follow reasonable instructions and meet their commitments. Junior pay rates, long shifts or an employer who ignores entitlements could leave Tahlia feeling undervalued or exploited, and too much work may affect study and sleep.\n\nMoving out could strengthen identity and independence, but she would take on rent, bills, food and household tasks. A lease is a serious legal commitment, and because she is under 18 landlords may be reluctant to contract with her. This limit can frustrate a young person who feels ready, but it also protects against debts and agreements they may not fully understand. The effect on her wellbeing depends on income, the reasons for leaving and the support available. A young person leaving an unsafe home has very different needs from one seeking more freedom.\n\nNot being able to vote may make Tahlia feel that decisions affecting her are made by others, even though she works and drives. Some argue that lowering the voting age would recognise young people's contribution; others argue that 18 gives time to develop political understanding. Either way, she can still take part through discussion, community groups and contacting representatives.\n\nSociety also expects different things of young people according to family, culture and gender. Rites of passage, such as gaining a licence or an 18th birthday, can give recognition and belonging, but some involve risky behaviour, especially around alcohol. Family expectations may support her or cause conflict if her parents still expect to set rules.\n\nResponsibilities also affect others, which is part of becoming an adult. Contributing to household costs, keeping work commitments and driving safely show that rights carry consequences. When young people are given information about contracts, pay and budgeting before they need it, responsibility is more likely to build confidence than cause harm. Tahlia might, for example, prepare a budget and agree on a trial period of greater independence at home before committing to a lease.\n\nOverall, gradual rights and matching responsibilities generally benefit wellbeing because they allow young people to practise adult roles with some protection. The difficulty is that fixed ages cannot reflect individual maturity or circumstances. Support from family, school and community, and open negotiation about independence, are likely to matter as much as the legal age itself.",
+                        "feedback": "Balanced discussion across several rights with links to wellbeing.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-03-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Young people get more rights and responsibilities as they grow up. Tahlia has a P plate licence, which gives her freedom and helps her get to work, but she has to follow rules like no alcohol. This keeps her safe.\n\nWorking gives her money and confidence. She has rights to a safe workplace, but if she works too much it could affect school.\n\nMoving out would make her independent but she would have to pay rent and bills, which could be stressful. Because she is under 18 it is harder to get a lease.\n\nShe cannot vote until 18, which may make her feel left out.\n\nHer family can affect how she copes. If her parents support her and talk about rules, she is likely to feel more confident. If they disagree, there may be conflict. Friends may also influence risky choices such as speeding. Learning about budgeting and contracts before moving out would help her manage the responsibility.\n\nOverall having rights and responsibilities helps her become an adult but it can also cause stress, so family support is important.",
+                        "feedback": "Covers several examples with some links.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-03-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Young people can drive at 17 and vote at 18. Tahlia has responsibilities like working. This helps her grow up.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -21095,6 +21200,59 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-02",
+                    "question": "Assess how well government entitlements and community support meet the needs of older people. Refer to the scenario or other examples.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: Mrs Haddad, 82, lives alone in a regional town. She receives the Age Pension, has stopped driving and has had two falls. Her daughter lives three hours away. Mrs Haddad wants to stay in her own home.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of issues for the aged, entitlements and community support; makes a well-supported judgement about how well needs are met, considering different needs and limits; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of issues for the aged, entitlements and community support; makes a sound judgement about how well needs are met, considering different needs and limits, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of issues for the aged, entitlements and community support; explains some links with relevant examples\n4-6 marks: Provides some information about issues for the aged, entitlements and community support, with an example\n1-3 marks: Provides some relevant information about issues for the aged, entitlements and community support",
+                    "keywords": [
+                      "Age Pension",
+                      "aged care",
+                      "home care",
+                      "elder abuse",
+                      "community support"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Support at Home (which replaced Home Care Packages in November 2025) and the Commonwealth Home Support Programme are the current in-home programs; accept recent names.",
+                      "Needs include financial, health, safety, transport, social and independence."
+                    ],
+                    "commonStudentErrors": [
+                      "Discussing only money.",
+                      "Assuming residential care is the only option."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-02-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Government entitlements and community services can meet many of an older person's needs, but the fit depends on eligibility, availability and how well services are coordinated. Mrs Haddad's needs include income, health, safety, transport, social contact and the wish to remain independent.\n\nThe Age Pension provides a regular, means-tested income, which supports her economic wellbeing and gives some security. Concession cards reduce the cost of medicines and some bills. These entitlements are effective as a safety net, though a pensioner with high heating costs or private rent may still struggle. Medicare gives access to doctors, but access is weaker in regional areas where appointments and specialists can be limited.\n\nGovernment-funded aged care, reached through My Aged Care, can help her stay at home, for example through Support at Home or the Commonwealth Home Support Programme. After an assessment, she may receive support such as help with cleaning and personal care, nursing, allied health, home modifications and equipment. After two falls, a physiotherapist, grab rails, better lighting and a personal alarm would address safety and confidence. This respects her choice and can delay a move into residential care. The limits are that assessment and services can involve waiting, co-payments may apply and regional providers may have staff shortages. Applying can be confusing, especially for someone without digital skills.\n\nCommunity organisations meet needs that money does not. Community transport could take her to appointments and shops now that she cannot drive. Meal delivery, visiting programs, seniors' groups, faith or cultural communities and neighbours can reduce isolation and notice changes in her health. These relationships support emotional and social wellbeing. They often rely on volunteers, so hours and places may be limited.\n\nHer daughter is an important informal support but distance restricts daily help. She could help arrange services, keep in regular contact and support decisions, while Mrs Haddad continues to make her own choices. Respecting that right matters because older people can be treated as unable to decide. Legal arrangements such as an enduring power of attorney for financial decisions and appointing an enduring guardian for health and lifestyle decisions can protect her wishes, and advice services can help prevent financial or other elder abuse, to which isolated people can be vulnerable.\n\nContemporary pressures, including an ageing population, mean demand for services is likely to grow. Cultural and language background can also affect whether a person feels comfortable using a service.\n\nHer needs will also change. A service that suits her now may not be enough after another fall or if her memory declines, so regular review is part of meeting needs well. Information should be offered face to face or by telephone as well as online, and her daughter can be included with her permission. Planning ahead, including discussing her wishes before a crisis, gives Mrs Haddad more control over decisions that affect her home and her safety.\n\nOverall, entitlements meet Mrs Haddad's basic financial needs reasonably well and, if she can access them promptly, in-home services and community support can substantially meet her needs for safety and independence. The main weakness is not the absence of programs but gaps in access, especially in a regional town. A timely assessment, a coordinated plan and reliable transport would decide whether she can stay at home safely.",
+                        "feedback": "Broad, well-judged response across several needs.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-02-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Mrs Haddad gets the Age Pension, which helps with money, and a concession card makes medicine cheaper. Medicare helps her see a doctor, but this can be harder in a regional town.\n\nBecause she has had falls, she could be assessed for aged care at home. This could give her help with cleaning, nursing and things like grab rails and a personal alarm. This helps her stay independent, but there can be waiting lists.\n\nCommunity transport could help because she cannot drive, and meals services and seniors' groups would reduce loneliness. Her daughter can help but lives far away.\n\nOther needs matter too. Mrs Haddad wants to stay at home, so support should respect her choice. Feeling safe after her falls and seeing people regularly would help her emotional wellbeing. Her rights should be protected, for example from people who might take advantage of her money. Services need to be reviewed as her needs change.\n\nOverall her needs can be met fairly well if she can get the services, but being in a regional area makes this harder.",
+                        "feedback": "Sound links between needs and supports with a brief judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-02-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Old people get the pension. Mrs Haddad could get help at home or move to a nursing home. Her daughter should help her.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -22557,6 +22715,59 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-04",
+                    "question": "Assess the impact of household and information technologies on the wellbeing of family members. Refer to the scenario or other examples.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: The Nguyen family includes two parents who often work from home, a 15-year-old who uses a phone late at night and a grandmother with limited mobility who lives with them. The home has a robot vacuum, a dishwasher, video calling and smart door locks.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of household and information technologies and wellbeing; makes a well-supported judgement about positive and negative impacts on different members; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of household and information technologies and wellbeing; makes a sound judgement about positive and negative impacts on different members, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of household and information technologies and wellbeing; explains some links with relevant examples\n4-6 marks: Provides some information about household and information technologies and wellbeing, with an example\n1-3 marks: Provides some relevant information about household and information technologies and wellbeing",
+                    "keywords": [
+                      "household technology",
+                      "information and communication technology",
+                      "wellbeing",
+                      "access and acceptance",
+                      "work/life balance"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Stronger responses distinguish between family members. Restrictions on social media accounts for under-16s (from December 2025) may be mentioned.",
+                      "Access, cost and acceptance affect who benefits."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating technology as entirely good or bad.",
+                      "Listing devices without linking to wellbeing."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-04-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Household and information technologies can greatly improve a family's wellbeing by saving time, supporting independence and keeping people connected. Their impact is not the same for every member, and depends on how they are used.\n\nThe dishwasher and robot vacuum reduce repetitive housework. This can give the parents more time for rest or for each other and may reduce arguments about chores. The benefit is not automatic: someone still maintains the devices, the purchase and running costs affect the budget, and saved time may simply be filled with more work. Children who do fewer chores may also miss chances to learn practical skills and responsibility.\n\nFor the grandmother, technology may have the strongest positive effect. Video calling allows contact with friends and relatives when travel is difficult, supporting emotional and cultural wellbeing. Smart locks can let her admit visitors or carers without moving quickly, and reduce the risk of a fall. However, if controls are complicated or hard to read, she may depend more on others and feel less in control. Teaching her and choosing simple features would improve acceptance. Smart devices also collect information, so privacy and secure passwords matter, and she should have a say in any monitoring.\n\nWorking from home lets the parents avoid commuting and respond to family needs, such as being present for the grandmother or their child after school. This can support work and life balance. It can also blur boundaries, with messages answered at meals and late at night, leaving family members feeling ignored. A set work space and agreed finishing times would help.\n\nThe 15-year-old gains access to learning, friendships and support through a phone. Late night use, however, can reduce sleep, affecting mood, concentration and health. Online contact may also expose a young person to bullying or harmful content. Rules agreed together, such as charging phones outside bedrooms, are likely to work better than secret monitoring, and parents' own habits set an example.\n\nAcross the family, technology can change communication. Group messages help organise busy lives, but several people on separate screens may talk less. A failure of power or internet can also disrupt work and security, showing how dependent the household has become.\n\nAccess and acceptance also matter across the family. Cost may limit which devices they can replace or repair, and each person's age, skills and attitudes affect whether technology helps or frustrates them. A short family discussion about which tasks technology should handle, when screens are put away and who can see information from smart devices would let them keep the benefits while protecting relationships. Reviewing these agreements as needs change, especially the grandmother's, is important.\n\nOverall, the impact is mainly positive for physical care, connection and convenience, particularly for the grandmother, provided the technology is affordable, understood and secure. The clearest risks are to sleep, privacy and family time. These arise more from patterns of use than from the devices themselves, so families who negotiate boundaries and include each member in decisions are likely to gain the greatest improvement in wellbeing.",
+                        "feedback": "Differentiated judgement across family members.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-04-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Technology affects the Nguyen family in good and bad ways. The dishwasher and robot vacuum save time, so the family can spend more time together, but they cost money.\n\nVideo calling helps the grandmother stay in touch with relatives and the smart locks mean she does not have to get up, which is safer. She might find the technology hard to use.\n\nThe parents can work from home, which helps with balance, but work may take over at night.\n\nThe teenager can learn and talk to friends on the phone, but using it late affects sleep and there is cyberbullying.\n\nThe impact depends on the person. The grandmother may need help to learn the devices, while the teenager already knows how to use them. Privacy is another concern with smart devices. The family could agree on times without screens, especially at meals and before bed, so that technology does not reduce their time together.\n\nOverall technology helps the family a lot but they need rules about using it.",
+                        "feedback": "Sound links for several members with a brief judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-04-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Technology saves time and helps people talk. The teenager uses the phone too much, which is bad. The vacuum cleans the floor.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -23728,6 +23939,59 @@
                     "hscQuestionNumber": "31(c)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-practice-05",
+                    "question": "Discuss the issues of privacy, safety and equity arising from the development of information and communication technologies. Refer to the scenario or other examples.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A rural public high school moves homework, parent notices and canteen orders to an app. Some families have poor internet or share one phone. The app also records students' location at school.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of issues related to information and communication technologies; discusses privacy, safety and equity in depth, considering benefits and different groups; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of issues related to information and communication technologies; discusses privacy, safety and equity, considering benefits and different groups, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of issues related to information and communication technologies; explains some links with relevant examples\n4-6 marks: Provides some information about issues related to information and communication technologies, with an example\n1-3 marks: Provides some relevant information about issues related to information and communication technologies",
+                    "keywords": [
+                      "privacy",
+                      "safety",
+                      "equity and access",
+                      "digital divide",
+                      "ethics"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.2"
+                    ],
+                    "markerNotes": [
+                      "A public school is covered by NSW law, including the Privacy and Personal Information Protection Act 1998.",
+                      "Benefits should be weighed alongside risks."
+                    ],
+                    "commonStudentErrors": [
+                      "Discussing only cyberbullying.",
+                      "Ignoring the families with poor access."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-05-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Information and communication technologies can make school communication faster and more convenient, but their development raises questions about who is protected, who can take part and who decides how information is used.\n\nPrivacy is a central issue because the app holds personal details and records where students are. Location data might help staff account for students in an emergency. It can also reveal patterns, such as visits to a counsellor or time spent away from class, and could be misused or stolen. Families and students should be told what is collected, why, who sees it, how long it is kept and whether it is necessary. Collecting less is safer than securing information that was never needed. The Privacy and Personal Information Protection Act 1998 (NSW) places duties on public schools that hold personal information, but consent is weak if families must accept tracking to receive notices. Young people also have a reasonable expectation of some privacy.\n\nSafety has both sides. Quick alerts about floods or bus delays can protect students in a rural area, and online homework records can help teachers notice a student who is struggling. Messaging features, however, may be used for bullying or unwanted contact, and a weak password could let someone see where a child is. Safety depends on secure design, limited access, clear reporting procedures and teaching students and parents to protect accounts. Technology should not replace adults noticing and listening.\n\nEquity is perhaps the most immediate issue here. Families with poor internet, one shared phone, limited data, low digital literacy, disability or a different home language may miss notices or homework deadlines. A student could then appear careless when the real problem is access, affecting learning, self-esteem and family stress. This digital divide can widen existing differences linked to income and geographical location. The school could keep printed and telephone options, allow offline access, provide devices or study time at school, use plain language and translation and ensure the app works with screen readers.\n\nThere are also wider ethical issues. A commercial provider might use data for other purposes, and families may come to feel constantly watched or contacted. The school should check contracts and consult students and parents before introducing new features.\n\nResponsibility is shared. The school must choose and configure the app carefully and respond to incidents; the provider must secure it; families can manage passwords and permissions; and students can learn respectful online behaviour. Governments also set standards through privacy and online safety laws. A short trial with feedback from families who have limited access would show problems before they affect learning, and regular review would be needed as new features are added.\n\nOverall, the app has genuine benefits for communication and safety, especially across long distances. It will improve wellbeing only if privacy is protected by collecting what is needed, safety is supported by design and education, and no family is disadvantaged for being offline. In this case, removing or limiting location tracking and keeping non-digital alternatives would be sensible before the app becomes the only channel.",
+                        "feedback": "Developed discussion of all three issues with solutions.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-05-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The school app raises several issues. Privacy is a problem because it records where students are, and this information could be hacked. Parents should know what is collected.\n\nFor safety, the app can send alerts quickly, which is good in a rural area, but there could be cyberbullying or someone could get into an account.\n\nEquity is a big issue because some families have bad internet or share a phone, so they could miss homework or notices. This is the digital divide. The school should still send paper notes and let students use school computers.\n\nParents and students should be asked what they think before the app is used. The school could teach students about passwords and respectful messages. It could also turn off location tracking when it is not needed. This would make the app safer and fairer for families.\n\nOverall the app is useful but the school needs to protect privacy and make sure everyone can use it.",
+                        "feedback": "Covers all three issues with limited depth.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-05-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Apps can be hacked and some people do not have internet. The school should be careful.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -23859,6 +24123,58 @@
                     "hscQuestionNumber": "31(c)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-practice-06",
+                    "question": "Evaluate the impact of an emerging health technology on individuals and communities. Refer to the scenario or another emerging health technology you have studied.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A regional health service introduces telehealth appointments supported by wearable monitors for people with long-term heart conditions. An AI program flags unusual readings for a nurse to check.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of an emerging technology and its impacts; makes a well-supported judgement weighing ethics, equity and access, health and safety and other effects; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of an emerging technology and its impacts; makes a sound judgement weighing ethics, equity and access, health and safety and other effects, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of an emerging technology and its impacts; explains some links with relevant examples\n4-6 marks: Provides some information about an emerging technology and its impacts, with an example\n1-3 marks: Provides some relevant information about an emerging technology and its impacts",
+                    "keywords": [
+                      "emerging technologies",
+                      "telehealth",
+                      "equity and access",
+                      "ethics",
+                      "health and safety"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "The emerging element here is AI-flagged wearable monitoring. Accept another emerging health technology if clearly identified.",
+                      "The nurse check is an important safeguard."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing how the device works without judging its impact.",
+                      "Ignoring people who cannot use it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-06-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Telehealth with wearable monitoring is likely to be a valuable development for regional communities, provided it adds to face-to-face care and does not replace it for people who need that care.\n\nThe main benefit for individuals is access. Patients can consult without long, costly travel, which saves time, income and stress for them and family carers. Continuous readings can reveal a change in heart rate that a short appointment might miss, allowing earlier treatment. Seeing their own information may help people manage their condition and remain independent. For the community, fewer unnecessary trips can free appointments and support older people to stay in their homes.\n\nHealth and safety effects are not only positive. Devices can be worn incorrectly, run flat or give inaccurate readings. An AI alert may be a false alarm, causing anxiety and extra work, or may fail to flag a real problem, giving false reassurance. Having a nurse check flagged readings is a sensible safeguard, but the service must state who checks, how quickly and what patients should do in an emergency. A monitor cannot replace calling emergency services for serious symptoms, and a video call cannot provide a full physical examination.\n\nEquity depends on access. People with poor mobile coverage, little money for data or devices, limited digital skills, vision or hearing impairment or another first language may benefit least, although some of them have the greatest need. Lending equipment, providing training, using interpreters and offering booths at local clinics would reduce this gap. Acceptance may also be affected by age, culture and trust, so communities, including Aboriginal communities, should be involved in planning.\n\nEthical issues include informed consent and privacy. Patients should understand what is collected, who can see it and whether it is shared, and they should be able to choose another form of care without penalty. Data must be stored securely. Decisions about treatment should remain with qualified people who can explain them, not with the program alone.\n\nThere are also effects on work and relationships. Nurses may care for more people and gain new skills, but constant alerts could increase pressure. Some patients value a visit as social contact, and losing it may affect wellbeing even if their readings are well managed.\n\nCost and sustainability affect the community as well. Devices, connections and staff to monitor alerts need ongoing funding, and a service that begins as a trial may be withdrawn after patients have come to rely on it. Planning for maintenance, replacement and what happens during an outage is therefore part of judging the technology. Collecting feedback from patients who stop using it would reveal barriers that usage figures alone can hide.\n\nOverall, the technology has a strong positive potential impact on access and early detection. Its success should be judged not only by the number of online appointments but by health outcomes, response times, patient confidence and who is being left out. With human oversight, informed choice and in-person alternatives, the benefits are likely to outweigh the risks.",
+                        "feedback": "Weighs several impacts and reaches a conditional judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-06-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Telehealth and wearable monitors are good for people in regional areas because they do not have to travel as far, which saves money and time. The monitor can pick up problems early and a nurse checks them.\n\nThere are risks. The device could be wrong or the internet could drop out. Older people may not know how to use it and some people cannot afford data, so it is not fair for everyone. Privacy is also an issue because health information is collected.\n\nThe health service should train people and still let them come in if they want.\n\nCommunities also need to think about cost and who will fix problems with the equipment. Some people enjoy seeing a doctor in person and may feel more lonely with online care. Offering a choice and checking results over time would help decide whether the technology is working.\n\nOverall it is a good technology because it improves access, but it needs support.",
+                        "feedback": "Relevant benefits and risks with a brief judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-06-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Telehealth is seeing a doctor on a screen. It is good because you do not travel. Watches can check your heart.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -25618,6 +25934,59 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "32(b)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-07",
+                    "question": "Assess the suitability of different patterns of work for individuals at different stages of life. Refer to the scenario or other examples.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: Three members of one family are considering work: Ella, 19, a university student; her father Sam, 46, who has a mortgage and cares for a parent with dementia; and her aunt Rose, 63, who wants to work less before retiring.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of patterns of work and life stages; makes well-supported judgements about several work patterns in relation to different needs; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of patterns of work and life stages; makes sound judgements about several work patterns in relation to different needs, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of patterns of work and life stages; explains some links with relevant examples\n4-6 marks: Provides some information about patterns of work and life stages, with an example\n1-3 marks: Provides some relevant information about patterns of work and life stages",
+                    "keywords": [
+                      "casual work",
+                      "part-time",
+                      "full-time",
+                      "job sharing",
+                      "flexible work arrangements"
+                    ],
+                    "linkedOutcomes": [
+                      "H5.2"
+                    ],
+                    "markerNotes": [
+                      "Fair Work Act gives some employees, including carers and those 55 or over, a right to request flexible arrangements after 12 months.",
+                      "No single pattern is best for everyone at a stage."
+                    ],
+                    "commonStudentErrors": [
+                      "Defining patterns without judging suitability.",
+                      "Treating casual work as including paid annual leave."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-07-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "A work pattern is suitable when it meets a person's needs for income, security, time and development. Life stage influences those needs, but health, family and finances mean people of the same age may choose differently.\n\nFor Ella, casual work is often suitable because hours can be arranged around classes and exams, and it offers income, experience and social contact. A casual loading is paid instead of benefits such as paid annual and sick leave. The disadvantage is uncertainty: shifts may be reduced without much warning, making rent or study costs hard to plan, and she may feel unable to refuse work at exam time. A regular part-time job would give predictable hours and leave entitlements on a pro rata basis, which would suit her better if she relies on the income. Full-time work is likely to conflict with full-time study, although it could suit a student who studies part-time.\n\nSam faces competing needs. His mortgage makes secure, adequate income important, so full-time permanent work supports economic wellbeing through regular pay, leave and superannuation. Caring for a parent with dementia requires time and can be unpredictable. A flexible full-time arrangement, such as changed start times, compressed hours or some work from home, may keep his income while helping him attend appointments. As a carer he may have a right to request flexibility, though an employer can refuse on reasonable business grounds. Part-time work or job sharing would give more time and reduce stress, but lower pay and superannuation could threaten the mortgage and his future. Casual work would offer little security. Carer's leave and outside respite services are also important, because a work pattern alone cannot meet all of his caring needs.\n\nRose could move to part-time work or a job share. This reduces physical and mental demands while maintaining income, skills, identity and relationships, and allows a gradual adjustment to retirement. She would earn less and accumulate less superannuation, so her financial position matters. A job share depends on finding a suitable partner and communicating well. If her job is physically light and she needs to build savings, continuing full-time may be more suitable. Consultancy or casual work could offer choice, but less certainty.\n\nChanging labour markets also affect suitability, since some industries offer mainly insecure work and others cannot offer remote work.\n\nSuitability also depends on the employer. A small business may be unable to offer job sharing, while a larger one may have formal flexibility policies. Each person can improve the fit by negotiating early, being clear about availability and reviewing the arrangement after a few months. Support outside paid work, such as family sharing care for Sam's parent or financial advice for Rose, can make a preferred pattern realistic.\n\nOverall, casual or part-time work is often suited to Ella, flexible full-time work appears the best balance for Sam and part-time work suits Rose's goal. These judgements could change with their circumstances. The most suitable pattern is the one that balances present wellbeing with future security and can be adjusted as needs change.",
+                        "feedback": "Judges several patterns against different needs with accurate detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-07-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Ella could work casually because it is flexible around uni, but she does not get paid sick leave and shifts can change.\n\nSam has a mortgage so he needs a secure income. Full-time work gives him leave and superannuation. Because he cares for his parent, he could ask for flexible hours or work from home. Part-time would give more time but less money.\n\nRose could work part-time or job share so that she can ease into retirement. She would earn less.\n\nSam's situation is the hardest because he has two demands. He could talk to his employer early and use carer's leave when needed. Rose should check her superannuation before reducing hours. Each person should review their choice as their life changes.\n\nOverall casual suits students, flexible full-time suits Sam and part-time suits older people, but it depends on their needs.",
+                        "feedback": "Matches patterns to stages with some judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-07-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Ella should be casual, Sam full-time and Rose part-time. Casual is flexible.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -26439,6 +26808,58 @@
                     "hscQuestionNumber": "32(c)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-practice-08",
+                    "question": "Evaluate how effectively workplace structures support the rights and responsibilities of employees and employers. Refer to the scenario or other examples.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: Priya, a warehouse worker for the past two years with a seven-year-old child, has asked for a changed shift so she can collect her child. Her manager says no without discussion. She has also noticed that new casual staff are using equipment without training.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of workplace structures, rights and responsibilities; makes a well-supported judgement about the effectiveness of legislation and workplace structures; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of workplace structures, rights and responsibilities; makes a sound judgement about the effectiveness of legislation and workplace structures, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of workplace structures, rights and responsibilities; explains some links with relevant examples\n4-6 marks: Provides some information about workplace structures, rights and responsibilities, with an example\n1-3 marks: Provides some relevant information about workplace structures, rights and responsibilities",
+                    "keywords": [
+                      "work health and safety",
+                      "Fair Work Act",
+                      "anti-discrimination",
+                      "flexible work",
+                      "grievance procedures"
+                    ],
+                    "linkedOutcomes": [
+                      "H6.2"
+                    ],
+                    "markerNotes": [
+                      "Parents of school-aged or younger children employed for at least 12 months may request flexible arrangements; the employer must discuss the request, respond in writing within 21 days and refuse only on reasonable business grounds; disputes can go to the Fair Work Commission. Legislation counts as a workplace structure.",
+                      "WHS duties apply to casual staff."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating an employer must always agree to a flexibility request.",
+                      "Listing laws without judging effectiveness."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-08-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Workplace structures, including legislation, policies and support bodies, are effective in defining rights and responsibilities, but less certain to deliver them when workers do not know about them or fear using them.\n\nPriya's request concerns work and family roles. Under the Fair Work Act 2009, an employee who is the parent of a child who is school aged or younger can generally request a change in working arrangements after 12 months of service. The employer must discuss the request, respond in writing and may refuse only on reasonable business grounds. If Priya is eligible, a refusal without discussion does not follow this process. This structure is effective because it requires genuine consideration and gives a path to dispute the decision, including through the Fair Work Commission. It does not guarantee the shift she wants, and employees with less service may not be covered, although anti-discrimination law may protect people with carer responsibilities.\n\nThe untrained casual staff raise a safety issue. The Work Health and Safety Act 2011 (NSW) requires the business to ensure, so far as is reasonably practicable, the health and safety of workers, including providing information, training and supervision. This applies to casual workers. Priya also has responsibilities to take reasonable care and to follow reasonable safety instructions, and should report the risk to a supervisor or health and safety representative. SafeWork NSW can investigate and enforce the law. This framework is strong because duties and penalties exist before anyone is injured. It relies, however, on reporting, inspection and a workplace culture that values safety over speed.\n\nInternal structures, such as clear policies, induction, consultation and grievance procedures, can solve problems early and preserve working relationships. Unions and employee assistance programs can give advice and support. Their value depends on managers being trained and acting fairly. Casual workers and people dependent on their income may stay silent in case shifts are reduced, even where the law protects them from adverse action.\n\nEmployers also have rights to expect reasonable work and to make business decisions, and responsibilities such as paying entitlements. A good solution for Priya might be a trial of the new shift or a swap with a colleague, balancing her family needs with staffing.\n\nEffectiveness also differs between workplaces. A large employer may have a human resources team and written procedures, while a small one may rely on a single manager's knowledge. Training managers in their duties, explaining rights during induction in plain language and recording safety concerns would make the structures work before a dispute arises. External bodies are most useful when internal discussion has failed or the risk is immediate.\n\nOverall, legislation is highly effective in setting minimum standards and providing remedies, but only moderately effective in daily practice when internal structures are weak. In this scenario the structures exist to support both concerns. Their effectiveness will depend on Priya having information, the manager following the required process and the business training every worker before equipment is used.",
+                        "feedback": "Applies both laws accurately and judges effectiveness.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-08-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Priya has rights under the Fair Work Act to ask for flexible hours as a parent if she has worked there 12 months. The manager should discuss it and respond in writing, and can only refuse on reasonable business grounds.\n\nThe Work Health and Safety Act means employers must train workers, including casuals. Priya also has a responsibility to report the safety problem. SafeWork NSW can investigate.\n\nThe workplace should have a grievance procedure, and a union could help her.\n\nPriya could first ask for a meeting and put her request in writing. For the training problem she should tell a health and safety representative. A business with clear policies is more likely to solve these problems quickly. If it does not, outside bodies can step in.\n\nThese structures are effective because they give rights and rules, but they may not work if people are scared to complain or managers do not follow them.",
+                        "feedback": "Sound use of both laws with a brief judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-08-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Workplaces have laws. Priya can ask for different hours. Workers should be trained to be safe.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -27180,6 +27601,59 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "32(a)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-09",
+                    "question": "Discuss the issues that affect the wellbeing of young people in employment and how they can be managed. Refer to the scenario or other examples.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: Marcus, 16, started a casual job at a fast food outlet. He is often asked to stay late on school nights, is unsure of his pay rate, has been shouted at by customers and was given only a brief safety talk.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge of youth employment issues; discusses several issues and management strategies for individuals, employers and the community; links clearly to wellbeing and the scenario or examples; presents a logical, cohesive response using appropriate terminology\n10-12 marks: Demonstrates thorough knowledge of youth employment issues; discusses several issues and ways to manage them for individuals, employers and the community, with links to wellbeing and relevant examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of youth employment issues; explains some links with relevant examples\n4-6 marks: Provides some information about youth employment issues, with an example\n1-3 marks: Provides some relevant information about youth employment issues",
+                    "keywords": [
+                      "youth employment",
+                      "personal management skills",
+                      "exploitation",
+                      "work health and safety",
+                      "support networks"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "Fair Work Ombudsman provides pay information; SafeWork NSW covers safety.",
+                      "Strategies should not put all responsibility on the young person."
+                    ],
+                    "commonStudentErrors": [
+                      "Only describing the job.",
+                      "Suggesting quitting as the only strategy."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-09-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Early employment can support a young person's income, confidence, skills and independence. It can also affect wellbeing when inexperience and insecure work make it hard to speak up, as Marcus's situation shows.\n\nLate shifts on school nights may reduce sleep, study and time with family and friends. Because he is casual, Marcus may believe that refusing will cost him future shifts. He needs communication and time management skills to state his availability early and discuss school commitments. The employer should plan rosters around agreed availability and not pressure him. His family can help him decide on a sensible number of hours. A written record of shifts would help if a dispute arose.\n\nUncertainty about pay creates a risk of underpayment or exploitation and affects his economic wellbeing. Junior rates are lawful, but he is entitled to at least the minimum under the relevant award or agreement, with any penalty rates that apply and a pay slip. He could check through the Fair Work Ombudsman, compare this with his pay slips and ask the manager. Employers have a responsibility to explain conditions clearly. Financial literacy, including tax and knowing when superannuation applies to workers under 18, supports his independence.\n\nBeing shouted at can cause stress and damage self-esteem. Marcus can learn to stay calm and refer serious incidents to a supervisor, but he should not be expected to manage abuse alone. The business has a duty to protect workers' physical and psychological health through procedures, supervision and support. Talking with family, friends, a school counsellor or a youth service can help him cope and decide what to do.\n\nA brief safety talk is concerning in a kitchen with hot oil, knives and wet floors. Under work health and safety law the employer must provide suitable training and supervision. Marcus has a responsibility to follow instructions and report hazards, and he should ask to be shown again before using equipment he does not understand. SafeWork NSW can provide information and act if risks are not addressed.\n\nPersonal factors affect how he manages these issues. A confident student with supportive parents may raise concerns easily, while a young person whose family relies on the income, or who has limited English, may not. Community organisations, unions and school vocational programs can build knowledge of rights before a young person starts work.\n\nManagement should involve more than one person. An induction that explains pay, breaks, safety and how to complain, with a named supervisor or buddy, would address several of these problems at once. Schools can teach workplace rights before students start work, and parents can notice tiredness or worry. Marcus should be encouraged to keep his own records and to ask questions, but the response to unsafe or unlawful practice should not depend on a 16-year-old being confident.\n\nOverall, the job can benefit Marcus if his hours are balanced, he is paid correctly and he is safe and respected. Managing the issues requires his own communication and self-advocacy, but the employer holds the legal duties for pay and safety. Early information and a trusted adult are likely to make the greatest difference, because they allow him to act before small problems become serious.",
+                        "feedback": "Discusses four issues with strategies across individuals and employers.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-cafs-practice-09-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Marcus has several issues at work. Staying late affects his sleep and school. He should tell his manager when he can work and manage his time.\n\nHe is not sure of his pay, so he could check the Fair Work website and his pay slips. Young people can be underpaid.\n\nCustomers shouting can make him stressed. He could tell a supervisor or talk to family.\n\nA short safety talk is not enough in a kitchen. The employer has to train him under work health and safety law and he should report hazards.\n\nFamily, friends and school staff can give advice. Marcus should write down his hours so he can check his pay. The employer should give proper training and support him with difficult customers. Knowing his rights will help him speak up and protect his wellbeing.\n\nOverall work is good for money and confidence but he needs support.",
+                        "feedback": "Identifies the issues with simple strategies.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-09-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Marcus works late and gets shouted at. He should ask for help or find another job.",
+                        "feedback": "Limited relevant points.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
