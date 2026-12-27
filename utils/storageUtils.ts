@@ -214,7 +214,8 @@ import {
 // 2.115.0: 6 AI-written Ancient History historical period essays.
 // 2.116.0: 4 AI-written Ancient History essays (remaining historical periods).
 // 2.117.0: 4 AI-written Geography questions with fictional stimuli.
-export const DATA_VERSION = '2.117.0';
+// 2.118.0: 10 AI-written Modern History essays (national studies and peace and conflict).
+export const DATA_VERSION = '2.118.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
