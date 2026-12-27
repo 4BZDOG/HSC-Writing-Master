@@ -39690,6 +39690,59 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option A: New Kingdom Egypt to the Death of Thutmose IV",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-26",
+                    "question": "Assess the extent to which Egyptian imperialism from Ahmose to the death of Thutmose IV depended on military conquest. Support your answer with evidence from relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "imperialism",
+                      "Thutmose III",
+                      "Nubia",
+                      "Syria-Palestine",
+                      "vassals"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect conquest weighed against administration and diplomacy, with attention to differences between Nubia and western Asia.",
+                      "Credit the Annals of Thutmose III, tomb biographies and scenes, stelae and temple reliefs, with their perspectives."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating Nubia and Syria-Palestine as governed in the same way.",
+                      "Accepting royal accounts of victories without question."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-26-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Military conquest was the foundation of Egyptian imperialism, but it was not enough to explain how Egypt held power abroad. Campaigns won territory and submission. Administration, the control of local rulers and diplomacy turned these gains into a continuing source of wealth and security. The balance also differed sharply between Nubia and western Asia.\n\nForce came first. After the expulsion of the Hyksos, Ahmose and his successors campaigned in both directions. The tomb biography of the sailor Ahmose son of Ibana records service in Nubia and western Asia, rewards of gold and captives, and gives a soldier's view that royal victory brought personal advancement. Thutmose I reached the Euphrates and set up a stela there, according to later records of his successors. The most detailed evidence concerns Thutmose III, whose Annals on the walls of the temple of Amun at Karnak record campaigns over about twenty years, including the victory at Megiddo and the long siege that followed. The text lists booty and tribute with care. It was carved to honour Amun and the king, so it presents decisive leadership and divine favour and does not dwell on failures. The need to campaign repeatedly suggests that one victory rarely secured lasting obedience.\n\nIn Nubia conquest led to direct rule. Fortified towns and temple centres were established, and a viceroy, a King's Son later titled King's Son of Kush, administered the region and saw that its products reached Egypt. Gold was especially important. Sons of Nubian leaders were raised in the Egyptian court, and some local elites adopted Egyptian dress, names and burial customs. The tomb of the vizier Rekhmire, from the time of Thutmose III, shows Nubians among those bringing goods to Egypt.\n\nIn Syria-Palestine Egypt relied far more on local rulers. Vassals kept their positions if they swore loyalty and delivered goods. Their sons or brothers could be taken to Egypt, where they served as hostages and were prepared to rule in Egypt's interest. Garrisons and officials supported this arrangement, but the region was not absorbed as fully as Nubia. This was economical: a small Egyptian presence could control many towns. It was also fragile, since vassals had to weigh Egyptian power against that of Mitanni.\n\nDiplomacy became more important as the dynasty continued. By the reign of Thutmose IV, Egypt had reached an understanding with Mitanni, sealed by the marriage of a Mitannian princess to the king. The Amarna Letters, written somewhat later, refer back to these negotiations. Peace with a rival reduced the need for major campaigns and recognised spheres of influence that conquest alone had not settled.\n\nRoyal images continued to stress military power. Kings are shown smiting enemies and listing foreign places among the conquered, and Amenhotep II's stelae at Memphis and Amada emphasise his personal strength and harsh treatment of rebels. These are statements of ideal kingship. Smiting scenes could be repeated whether or not a particular king had fought a major battle, so they show what legitimacy required more than what happened.\n\nThe benefits of empire also depended on organisation. Tribute and trade supplied temples and rewarded officials, which gave powerful groups a reason to support expansion. Scenes of foreigners bringing goods in the tomb of the vizier Rekhmire present an ordered world under the king, but they can blur the difference between tribute, trade and diplomatic gifts.\n\nThe motives for imperialism help to explain the methods used. Security mattered after the experience of Hyksos rule and a hostile Kushite kingdom to the south, while access to gold, timber, metals and labour offered continuing advantages. The god Amun was presented as granting victory and receiving a share of its results. Endowments to temples therefore linked campaigns with religion and with the wealth of important institutions. These motives did not require the same degree of control everywhere. Securing a trade route or a regular delivery could be achieved through a loyal ruler, whereas the exploitation of Nubian resources encouraged a more permanent presence.\n\nThe evidence itself shapes the apparent importance of conquest. Temple walls and royal stelae preserve military claims in durable form, while the routine work of messengers, scribes and local officials is less visible. Tomb owners also selected achievements that showed their closeness to the king. These sources are valuable for both events and ideology, but the silence of subject peoples limits what can be said about how obedience was experienced or resisted.\n\nOverall, conquest was essential to creating Egypt's empire and remained the threat behind every demand. Its continuation depended on methods suited to each region. In Nubia this meant direct administration and cultural integration, and in western Asia it meant loyal vassals, limited garrisons and eventually agreement with Mitanni. Imperialism therefore depended heavily on conquest, but it lasted because conquest was followed by systems that reduced the need to conquer the same places again.",
+                        "feedback": "A sustained judgement distinguishing regions, with sources used and assessed.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-26-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Egyptian imperialism depended a lot on military conquest but also on administration.\n\nAhmose son of Ibana describes campaigns in his tomb. Thutmose III campaigned many times and won at Megiddo, which is recorded in the Annals at Karnak.\n\nIn Nubia a viceroy ruled and gold was sent to Egypt. In Syria-Palestine local rulers stayed in power if they were loyal, and their sons were taken to Egypt. Later Thutmose IV made peace with Mitanni by marriage.\n\nOverall, conquest was very important but administration and diplomacy helped keep the empire.",
+                        "feedback": "A sound judgement with relevant detail; limited source analysis.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-26-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Egypt had a strong army. They took other lands. The pharaoh got gold.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -42285,6 +42338,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option C: The Ancient Levant – First Temple Period c. 970−586 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-27",
+                    "question": "Assess the extent to which the decisions of Judah’s own kings were responsible for the destruction of Jerusalem in 586 BCE. Support your answer with evidence from relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "Judah",
+                      "Babylon",
+                      "Nebuchadnezzar",
+                      "Zedekiah",
+                      "vassal"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept 587 or 586 BCE for the destruction, as the year is debated.",
+                      "Expect royal decisions weighed against Babylonian and Egyptian power and geography.",
+                      "Credit the Babylonian Chronicle, the Hebrew Bible, the Lachish letters and archaeology, noting the theological purpose of biblical accounts."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling biblical narrative as neutral history.",
+                      "Giving the wrong sequence of the Babylonian attacks of 597 and 587–586 BCE."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-27-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The decisions of Judah's last kings were largely responsible for the timing and severity of Jerusalem's destruction, but not for the situation in which those decisions were made. Judah was a small kingdom lying between stronger powers. Its kings could not choose to remove Babylon's ambitions, though they could choose whether to remain loyal or risk revolt.\n\nThe wider struggle set the limits. The collapse of Assyria left Egypt and Babylon competing for the Levant. Josiah died in 609 BCE after meeting Pharaoh Necho II at Megiddo, after which Egypt removed Jehoahaz and installed Jehoiakim. Nebuchadnezzar's victory at Carchemish in 605 BCE shifted the balance, and Jehoiakim became a Babylonian vassal. These changes show that Judah's kings were often placed on the throne, or kept there, by foreign powers.\n\nJehoiakim's decision to rebel after Babylon's campaign against Egypt in 601 met with difficulty was a serious miscalculation. He appears to have expected Egyptian strength to protect Judah. The Babylonian Chronicle records that Nebuchadnezzar captured the city of Judah in 597, seized its king, appointed another and took heavy tribute. By then Jehoiakim had died and Jehoiachin bore the consequences. The Chronicle is brief, a year by year record of the king's reign, and agrees with the outline given in the Second Book of Kings, which supplies the names of the Judean kings that the Chronicle does not. The surviving Chronicle breaks off in the 590s and so does not record the final destruction. It is concerned with Babylonian achievements and says little about Judah's reasons.\n\nZedekiah, installed by Babylon, later broke his obligations and looked to Egypt. This was the decisive choice, because the city had already experienced what rebellion could bring. The Book of Jeremiah presents the prophet urging submission and being treated as a traitor, while other voices promised deliverance. This suggests real division within Jerusalem. The account is shaped to show that Jeremiah was right and that disaster was God's judgement, so it should not be read as a simple transcript of political debate. It does show that submission could be imagined as a practical alternative.\n\nArchaeology and documents show the force of the Babylonian response. The Lachish letters, written on pottery in the final crisis, refer to watching for fire signals and convey anxiety among Judah's officials. Destruction layers in Jerusalem, including burnt buildings and arrowheads, support the reality of violent capture. After a siege the walls were breached, the Temple and palace were burnt and many people were deported. Zedekiah was captured, saw his sons killed and was blinded, according to the biblical account.\n\nOther factors reduce the kings' responsibility. Babylon sought to secure the route towards Egypt and could not easily tolerate a rebellious state on it. Egyptian encouragement raised hopes, and an Egyptian advance appears to have interrupted the siege only briefly. Court factions and public belief in the security of the Temple may also have limited a king's freedom to submit, although the extent of these pressures is difficult to measure. The sources give much more attention to kings and prophets than to ordinary people.\n\nThe biblical explanation also places responsibility on rulers, especially for religious disloyalty, including the sins attributed to Manasseh long before. This is important evidence of how later writers understood catastrophe. A historian can examine that interpretation without treating divine punishment as a cause that can be tested in the same way as alliances, revolt or military power.\n\nComparison with earlier events strengthens the judgement about choice. In 701 BCE Hezekiah's revolt against Assyria brought Sennacherib's forces into Judah, yet Jerusalem survived after heavy damage elsewhere and renewed submission. Later Judeans might have drawn confidence from the city's survival, but the political circumstances of the early sixth century were different. This comparison cannot prove what Zedekiah believed. It shows that rulers possessed examples both of the danger of rebellion and of the possibility that Jerusalem might escape the worst outcome.\n\nResponsibility should also be separated into stages. Babylonian expansion explains why Judah had to accept or resist overlordship. Jehoiakim's revolt helps explain the capture and deportation of 597. Zedekiah's revolt helps explain why Babylon then removed the monarchy and destroyed major institutions. Treating all these events as one inevitable fall would hide the changing choices available. Treating them as the result of one king alone would ignore the pressures that accumulated across successive reigns and the force available to Nebuchadnezzar.\n\nOverall, the kings were responsible to a considerable extent, particularly Zedekiah, whose rebellion turned a subordinate but surviving kingdom into a destroyed one. Loyalty may not have guaranteed independence or permanent safety, but it offered a greater chance of survival. Geography and Babylonian power created the danger, Egypt encouraged risk and royal judgement determined how Judah faced it.",
+                        "feedback": "A sustained judgement weighing royal choices and external pressures, with careful source evaluation.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-27-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "Judah's kings were quite responsible for the destruction of Jerusalem, but Babylon was also very powerful.\n\nJudah was caught between Egypt and Babylon. Jehoiakim rebelled, and in 597 Nebuchadnezzar took the city, which the Babylonian Chronicle records. Zedekiah was made king and later rebelled too, hoping for Egypt's help. Jeremiah advised him to submit, according to the Bible. The Lachish letters show the crisis. In 586 the city and Temple were destroyed.\n\nOverall, the kings made bad decisions, especially Zedekiah, but Judah was small and had few choices.",
+                        "feedback": "A sound judgement with relevant evidence; limited source analysis.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-27-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Jerusalem was destroyed by Babylon. The king did not do a good job. It was a sad time.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -44560,6 +44667,58 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option E: Imperial China – The Qin and Han 247−87 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-28",
+                    "question": "Evaluate the view that the Han governed their empire to 87 BCE in much the same way as the Qin had. Support your answer with evidence from relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "commanderies",
+                      "legalism",
+                      "Confucianism",
+                      "kingdoms",
+                      "continuity and change"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Expect continuity and change across institutions, law and ideology, including change over time within the Han to 87 BCE.",
+                      "Credit Sima Qian, Ban Gu and excavated legal texts, with their perspectives."
+                    ],
+                    "commonStudentErrors": [
+                      "Presenting the Han as replacing Legalism with Confucianism immediately.",
+                      "Ignoring the Han kingdoms."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-28-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The view is largely persuasive for the machinery of government, especially law, offices and local administration. It is less persuasive for the distribution of territory in the early Han and for the way emperors justified their rule. The Han condemned the Qin while inheriting much from it, and their government also changed considerably between Gaozu and the death of Wudi.\n\nContinuity was strong at the centre. The Qin had created the position of emperor and governed through senior officials and specialised offices. The Han kept the title and a similar structure headed by a chancellor. Both relied on commanderies and counties staffed by appointed officials who kept registers of households, collected taxes and arranged labour and military service. When Liu Bang's forces entered the Qin capital, his adviser Xiao He is said to have secured Qin maps and records, which gave the new regime knowledge needed to govern.\n\nLaw shows similar inheritance. The story that Liu Bang, later Gaozu, replaced harsh Qin laws with a brief code of three provisions comes from the received histories and served to mark him as humane. A fuller legal system was soon needed. Excavated legal texts from Shuihudi for the state of Qin, largely from before unification, and from Zhangjiashan for the early Han reveal detailed rules on officials, households and punishment. These documents are particularly useful because they were working texts rather than later judgements. They indicate substantial continuity, although the Han gradually moderated some punishments, including under Wendi.\n\nThe early arrangement of territory was a major difference. Qin had divided the empire into commanderies. Gaozu governed only part of his realm directly and granted large kingdoms, first to allies and then increasingly to members of his own family. This rewarded support and helped control distant regions, but created rival centres of power. The revolt of the Seven Kingdoms in 154 BCE led to tighter control, and Wudi further weakened the kingdoms by a measure of 127 BCE which allowed kings to divide their lands among their sons. Over time Han practice moved closer to centralised Qin rule.\n\nIdeology also changed, though gradually. Qin policy is associated with Legalist thinkers and with the measures of Li Si, including the suppression of certain texts. Early Han rulers often favoured a restrained approach associated with Huang-Lao thought. Under Wudi, Confucian learning gained official support through academic posts and the training of students, and Dong Zhongshu, whose influence at the time is debated, linked rule to the order of Heaven. This did not remove strict law. Wudi used demanding officials, expensive campaigns and state monopolies on salt and iron. Confucian language could justify authority while Qin-style administration enforced it.\n\nThe sources require care. Sima Qian wrote under Wudi, who punished him, and Ban Gu wrote later under the restored Han. Both had reasons to draw moral lessons from the fall of the Qin. A sharp contrast between a cruel Qin and a virtuous Han helped to support Han legitimacy. Their detail remains essential, but should be read alongside excavated documents.\n\nEconomic and military policy show further continuity and development. Both states mobilised labour, built roads and defences and confronted northern peoples. Wudi's expansion was on a larger scale and placed new strains on revenue. The monopolies were intended to meet these needs and extended state control beyond the earlier Han approach.\n\nThe position of local elites shows another form of adaptation. The Qin had relied on appointed officials and collective responsibility to extend state control into communities. Han officials also depended on records and local cooperation, while recommendation gradually became one way of bringing suitable men into service. Powerful families could assist administration but might also pursue their own interests. Wudi moved against some of them and appointed inspectors to watch regional officials. These measures suggest that a central system on paper did not guarantee obedience in practice.\n\nChange should not be measured only by institutions with new names. The same office or tax could operate differently because of an emperor's priorities, the influence of relatives or the resources available after war. The early Han needed recovery after years of conflict and could not immediately sustain the same demands as the Qin. Wudi's reign was far more interventionist. A comparison that treats all Han rule to 87 BCE as identical would therefore overlook this movement from cautious consolidation towards greater central activity.\n\nOverall, the Han governed in much the same basic way as the Qin because a large empire needed officials, records, law and regular revenue. They differed in the flexibility of their early territorial arrangements and in the values through which they explained government. By 87 BCE central control was again very strong. The best description is adaptation: the Han preserved the Qin framework, compromised with political conditions at first, and gave it a more durable basis of legitimacy.",
+                        "feedback": "A sustained evaluation of continuity and change with well-assessed sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-28-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "The Han did govern in a similar way to the Qin in many areas.\n\nBoth had an emperor, officials, commanderies and taxes. Han law was based on Qin law, as shown by excavated legal texts. However, Gaozu gave kingdoms to relatives, which was different. After the revolt of 154 BCE the kingdoms were weakened. Under Wudi Confucianism was supported, although strict law continued. Sima Qian wrote about these events.\n\nOverall, there was a lot of continuity but also some changes, especially in ideas.",
+                        "feedback": "A sound judgement with relevant detail; limited source analysis.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-28-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Qin and Han were in China. They had emperors. The Han came after the Qin.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -46171,6 +46330,58 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option G: 4th–Century Greece to the Death of Philip II",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-29",
+                    "question": "Evaluate the reasons why no Greek state was able to keep the leadership of Greece between 404 and 362 BCE. Support your answer with evidence from relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "hegemony",
+                      "Sparta",
+                      "Thebes",
+                      "Athens",
+                      "Persia"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect Sparta, Thebes and Athens to be considered with common causes weighed, including Persia.",
+                      "Credit Xenophon, Diodorus, Plutarch and inscriptions such as the decree of Aristoteles, with their perspectives."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating each hegemony without explaining failure.",
+                      "Treating Persia as the only cause."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-29-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "No state kept the leadership of Greece because each could defeat rivals more easily than it could secure their lasting consent. Sparta, Athens and Thebes had limited resources, and attempts to exercise control encouraged the others to combine. Persian money and diplomacy strengthened this pattern, but did not create it. The most important reason was the mismatch between ambition and the means of maintaining it.\n\nSparta emerged from the Peloponnesian War with great prestige, yet quickly damaged it. Lysander supported narrow governments in former Athenian territories, and governors and garrisons showed that the promised freedom of the Greeks had limits. Sparta's allies Corinth and Thebes were dissatisfied, and by 395 they had joined Athens and Argos in the Corinthian War, encouraged by Persian money and alarm at Spartan expansion. Sparta's small and declining number of full citizens made wide commitments difficult. Aristotle later identified a shortage of citizens and problems in the distribution of property as weaknesses of the Spartan system.\n\nPersia made Spartan recovery possible on particular terms. The King's Peace of 387 or 386 gave Persia control of the Greek cities of Asia and declared other cities autonomous. Sparta used the principle of autonomy against rival alliances while keeping its own leadership. The seizure of the Theban citadel in 382 increased hostility. Xenophon, an admirer of Spartan discipline who spent years in the Peloponnese, criticises this act and attributes later defeat to divine punishment. His account is valuable but selective, and gives limited attention to some Theban achievements.\n\nAthens rebuilt a maritime alliance from 378. The decree of Aristoteles of 377 promised that members would be free and would not face tribute, garrisons or Athenian ownership of land. These promises show that memories of the fifth-century empire were still powerful. Later financial pressure and intervention weakened trust, and the Social War after this period exposed the weakness of the alliance. Athens could challenge Sparta at sea, but could not dominate the whole Greek world.\n\nThe Theban victory at Leuctra in 371 destroyed confidence in Spartan military superiority. Epaminondas then invaded the Peloponnese, helped to free Messenia and supported new political centres such as Megalopolis. This struck at Sparta's economy and power. Thebes had skilled leadership in Epaminondas and Pelopidas and an effective army, but these successes drew Athens towards Sparta and unsettled Theban allies. Pelopidas died in 364 and Epaminondas at Mantinea in 362. Diodorus stresses the importance of these men, though he wrote centuries later and depended on earlier authors. Their deaths mattered, but the resistance Thebes faced shows that leadership alone does not explain the limit of its power.\n\nPersian intervention repeatedly shifted support between states, and common peace agreements gave diplomatic language to the balance of power. It appears to have suited the King that no Greek power should become too strong. Greek states nevertheless chose to seek Persian help against one another. Their own rivalry gave Persia its influence.\n\nThe failures were not identical. Sparta suffered from manpower and harsh intervention, Athens from limited resources and suspicion of renewed imperialism, and Thebes from a short period in which to build durable institutions. Xenophon ends his history by saying that after Mantinea there was even more uncertainty and disorder than before. It is a powerful judgement by a contemporary, although it serves as the close of his own interpretation.\n\nThe difference between liberation and leadership was especially important. A victorious state could attract support by opposing an existing dominant power, but that support did not mean that allies wanted a new master. Sparta had gained from hostility to Athens, Athens used fear of Sparta, and Thebes benefited from resentment of Spartan control. Once circumstances changed, former partners could reconsider. This recurring pattern explains why alliances could be large at a moment of crisis and unreliable when a leader tried to make them permanent.\n\nMoney and soldiers also mattered. Long campaigns placed pressure on citizen populations and public revenue, while mercenaries required regular payment. Persian funds could therefore alter what states were able to attempt. Yet money could not by itself solve disagreement over autonomy or make allies trust a stronger partner. The problem was both material and political: Greek states wanted security, but measures taken to secure one state often appeared to threaten another.\n\nOverall, hegemony failed because military victory did not create a stable system that other states accepted. Internal weaknesses and repeated coalitions were more important than any single battle or foreign power. The exhaustion and division left after 362 helped to open opportunities for Macedon, although Philip's later success was not inevitable.",
+                        "feedback": "A sustained evaluation comparing three states and common causes, with sources assessed.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-29-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "No state could keep leadership because they kept fighting each other and had weaknesses.\n\nSparta had few citizens and set up harsh governments, which helped to cause the Corinthian War. Persia made the King's Peace. Athens made a new league from 378 but did not have enough power. Thebes beat Sparta at Leuctra in 371, but Epaminondas died at Mantinea in 362. Xenophon describes much of this.\n\nOverall, rivalry between the states and their weaknesses were the main reasons, with Persia also important.",
+                        "feedback": "A sound judgement with relevant evidence; limited source analysis.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-29-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Greek states fought a lot. Sometimes Sparta won. Nobody stayed in charge.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
