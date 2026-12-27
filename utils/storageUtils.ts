@@ -197,7 +197,8 @@ import {
 // 2.98.0: AI-written practice questions, labelled in each scenario: 12 Ancient History (short, source and extended response) and 14 Software Engineering; 10 repeated Software Engineering questions retired (data/retiredPrompts.json).
 // 2.99.0: 12 AI-written Enterprise Computing practice questions (5 to 8 marks), two with figures.
 // 2.100.0: 8 AI-written Business Studies 20-mark practice questions (essays and business reports).
-export const DATA_VERSION = '2.100.0';
+// 2.101.0: 4 more Business Studies 20-mark practice questions.
+export const DATA_VERSION = '2.101.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
