@@ -213,6 +213,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 }) => {
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
   const [expandedIds, setExpandedIds] = useState<Set<string>>(new Set());
+  const [collapsedResultIds, setCollapsedResultIds] = useState<Set<string>>(new Set());
   // Course id an "Import JSON…" click will import a topic into — set only
   // while that nested TopicImportModal is open.
   const [importCourseId, setImportCourseId] = useState<string | null>(null);
@@ -693,35 +694,27 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     return treeData.map((node) => filterNode(node)).filter(Boolean) as TreeNode[];
   }, [treeData, deferredSearchQuery, activeFilter]);
 
-  /**
-   * A search or a filter narrows the tree to a handful of rows, and those rows
-   * are only useful expanded — so while either is on, everything shown is open.
-   *
-   * This used to be done by writing every id in the library into `expandedIds`
-   * when a chip was clicked, which had two costs: it built a 1,500-entry Set on
-   * each toggle, and it permanently destroyed whatever the admin had collapsed,
-   * because clearing the filter did not put it back. Deriving it leaves
-   * `expandedIds` as the record of the admin's own choices.
-   */
+  // Show the paths to matches on a new search or filter. Folding those results
+  // is independent of the expansion the admin chose for the full library.
   const isNarrowed = !!deferredSearchQuery || !!activeFilter;
+  const isExpanded = React.useCallback(
+    (id: string) => (isNarrowed ? !collapsedResultIds.has(id) : expandedIds.has(id)),
+    [isNarrowed, collapsedResultIds, expandedIds]
+  );
 
   const activeFilterLabel = activeFilter
     ? (AUDIT_FILTERS.find((f) => f.id === activeFilter)?.label ?? null)
     : null;
 
-  // Ids currently visible in the (search + filter) narrowed tree, so "Select
-  // All Filtered" only ever selects what's actually on screen.
-  const filteredIds = useMemo(() => {
-    const ids = new Set<string>();
-    const traverse = (nodes: TreeNode[]) => {
-      nodes.forEach((n) => {
-        ids.add(n.id);
-        if (n.children) traverse(n.children);
-      });
-    };
-    traverse(filteredTreeData);
-    return ids;
-  }, [filteredTreeData]);
+  // Keep the result tree's own children so the keyboard sees the same
+  // branches as the renderer, even when a filter removes siblings.
+  const filteredNodes = useMemo(
+    () =>
+      filteredTreeData === treeData
+        ? flatMap
+        : new Map(flattenAuditTree(filteredTreeData).map((node) => [node.id, node])),
+    [filteredTreeData, treeData, flatMap]
+  );
 
   // Auto-expand top-level courses once when the modal opens. Using a ref
   // (rather than "expandedIds.size === 0") means a user who deliberately
@@ -854,13 +847,12 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     const walk = (nodes: TreeNode[]) => {
       nodes.forEach((n) => {
         order.push(n.id);
-        const open = isNarrowed || expandedIds.has(n.id);
-        if (open && n.children) walk(n.children);
+        if (n.children && isExpanded(n.id)) walk(n.children);
       });
     };
     walk(filteredTreeData);
     return order;
-  }, [filteredTreeData, expandedIds, isNarrowed]);
+  }, [filteredTreeData, isExpanded]);
 
   const visibleOrderRef = useRef(visibleOrder);
   visibleOrderRef.current = visibleOrder;
@@ -921,93 +913,55 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     [flatMap, isProcessing]
   );
 
-  const toggleExpand = React.useCallback((id: string) => {
-    setExpandedIds((current) => {
-      const newExpanded = new Set(current);
-      if (newExpanded.has(id)) newExpanded.delete(id);
-      else newExpanded.add(id);
-      return newExpanded;
-    });
-  }, []);
+  const toggleExpand = React.useCallback(
+    (id: string) => {
+      const setBranchIds = isNarrowed ? setCollapsedResultIds : setExpandedIds;
+      setBranchIds((current) => {
+        const next = new Set(current);
+        if (next.has(id)) next.delete(id);
+        else next.add(id);
+        return next;
+      });
+    },
+    [isNarrowed]
+  );
 
   const expandAll = () => {
-    const all = new Set<string>();
-    flatMap.forEach((_, id) => all.add(id));
-    setExpandedIds(all);
+    if (isNarrowed) setCollapsedResultIds(new Set());
+    else setExpandedIds(new Set(flatMap.keys()));
   };
 
-  const collapseAll = () => setExpandedIds(new Set());
+  const collapseAll = () => {
+    if (isNarrowed) setCollapsedResultIds(new Set(filteredNodes.keys()));
+    else setExpandedIds(new Set());
+  };
 
   const clearSelection = () => setSelectedIds(new Set());
 
-  // Rows under a filter are expanded by derivation (`isNarrowed`), so toggling
-  // one is now only a change of filter — no Set rebuild, and the admin's own
-  // collapsed branches are still collapsed when the filter comes off.
   const handleFilterToggle = (criteria: VisibilityFilter) => {
+    setCollapsedResultIds(new Set());
     setActiveFilter((current) => (current === criteria ? null : criteria));
   };
 
   /** Back to the whole library: no search, no filter. */
   const resetNarrowing = () => {
+    setCollapsedResultIds(new Set());
     setSearchQuery('');
     setActiveFilter(null);
   };
 
-  /**
-   * What "Select All Filtered" selects: the rows the narrowing
-   * is ABOUT, not every row on screen.
-   *
-   * A filtered tree also shows the courses and topics above each match, as the
-   * path to it. Selecting those too would be the difference between "clear the
-   * three questions I searched for" and "clear the topic they are in", so a
-   * node counts only when it matches in its own right — the filter's predicate,
-   * or the search term in its own label.
-   */
-  const isOwnMatch = React.useCallback(
-    (node: TreeNode) => {
-      if (!filteredIds.has(node.id)) return false;
-      if (activeFilter) {
-        const definition = AUDIT_FILTERS.find((f) => f.id === activeFilter);
-        if (!definition || !definition.matches(node)) return false;
-      }
-      if (deferredSearchQuery)
-        return node.label.toLowerCase().includes(deferredSearchQuery.toLowerCase());
-      return !!activeFilter;
-    },
-    [filteredIds, activeFilter, deferredSearchQuery]
-  );
-
-  const filteredMatchCount = useMemo(() => {
-    if (!isNarrowed) return 0;
-    let n = 0;
-    flatMap.forEach((node) => {
-      if (isOwnMatch(node)) n++;
-    });
-    return n;
-  }, [flatMap, isNarrowed, isOwnMatch]);
-
-  /** Ticks everything the narrowing is showing, and opens the way to it. */
-  const handleSelectAllShown = () => {
-    if (!isNarrowed) return;
-    const newSelected = new Set<string>();
-    const newExpanded = new Set<string>(expandedIds);
-
-    flatMap.forEach((node) => {
-      if (!isOwnMatch(node)) return;
-
-      newSelected.add(node.id);
-      let current = node;
-      while (current.parentId) {
-        newExpanded.add(current.parentId);
-        const parent = flatMap.get(current.parentId);
-        if (parent) current = parent;
-        else break;
-      }
-    });
-
-    setSelectedIds(newSelected);
-    setExpandedIds(newExpanded);
-  };
+  // Select the matches themselves, including those in collapsed branches.
+  // The ancestor rows that lead to a match are only there for navigation.
+  const filteredMatches = useMemo(() => {
+    const ids = new Set<string>();
+    if (!isNarrowed) return ids;
+    const needle = deferredSearchQuery.toLowerCase();
+    for (const node of filteredNodes.values()) {
+      if (matchesFilter(node, activeFilter) && node.label.toLowerCase().includes(needle))
+        ids.add(node.id);
+    }
+    return ids;
+  }, [filteredNodes, isNarrowed, activeFilter, deferredSearchQuery]);
 
   // The hook holds the controller and clears `isProcessing` only when the
   // runner returns, so a task still in flight cannot land after the UI has
@@ -1590,7 +1544,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   const renderNode = (node: TreeNode, level: number = 0) => {
     const isSelected = selectedIds.has(node.id);
     const hasChildren = !!node.children && node.children.length > 0;
-    const isExpanded = hasChildren && (isNarrowed || expandedIds.has(node.id));
+    const expanded = hasChildren && isExpanded(node.id);
 
     return (
       <div
@@ -1608,7 +1562,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         aria-label={node.label}
         aria-level={level + 1}
         aria-selected={isSelected}
-        aria-expanded={hasChildren ? isExpanded : undefined}
+        aria-expanded={hasChildren ? expanded : undefined}
         className="relative outline-none"
       >
         {level > 1 && (
@@ -1622,7 +1576,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           node={node}
           level={level}
           isSelected={isSelected}
-          isExpanded={isExpanded}
+          isExpanded={expanded}
           hasChildren={hasChildren}
           isActive={treeHasFocus && node.id === activeId}
           isOpen={node.id === openId}
@@ -1630,7 +1584,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           onToggleExpand={toggleExpand}
           onOpen={openQuestion}
         />
-        {isExpanded && node.children && (
+        {expanded && node.children && (
           <div role="group">{node.children.map((child) => renderNode(child, level + 1))}</div>
         )}
       </div>
@@ -1655,6 +1609,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   const [activeId, setActiveId] = useState<string | null>(null);
   const [treeHasFocus, setTreeHasFocus] = useState(false);
   const treeRef = useRef<HTMLDivElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
 
   // Exactly one row is tabbable, so Tab enters the tree once and Shift+Tab
   // leaves it once. It is wherever the arrow keys last were, or the first row.
@@ -1668,16 +1623,14 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
   const handleTreeKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const order = visibleOrder;
-    if (order.length === 0) return;
-    const currentId = activeId && order.includes(activeId) ? activeId : order[0];
+    const targetId = (e.target as HTMLElement).closest<HTMLElement>('[data-node-id]')?.dataset
+      .nodeId;
+    const currentId = targetId ?? tabbableId;
+    if (!currentId) return;
     const index = order.indexOf(currentId);
-    const node = flatMap.get(currentId);
+    const node = filteredNodes.get(currentId);
     const branches = !!node?.children?.length;
-    // A search or a filter opens every row it shows (see `isNarrowed`), so
-    // folding one while narrowed would do nothing visible. Left then means
-    // "out to the parent" for the whole depth of the tree.
-    const isOpen = branches && (isNarrowed || expandedIds.has(currentId));
-    const canFold = branches && !isNarrowed && expandedIds.has(currentId);
+    const expanded = branches && isExpanded(currentId);
 
     switch (e.key) {
       case 'ArrowDown':
@@ -1698,12 +1651,12 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         break;
       case 'ArrowRight':
         e.preventDefault();
-        if (branches && !isOpen) toggleExpand(currentId);
-        else if (isOpen && order[index + 1]) focusRow(order[index + 1]);
+        if (branches && !expanded) toggleExpand(currentId);
+        else if (expanded && order[index + 1]) focusRow(order[index + 1]);
         break;
       case 'ArrowLeft':
         e.preventDefault();
-        if (canFold) toggleExpand(currentId);
+        if (expanded) toggleExpand(currentId);
         else if (node?.parentId && order.includes(node.parentId)) focusRow(node.parentId);
         break;
       case ' ':
@@ -1725,7 +1678,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         if (!node) break;
         if (e.key === ' ') toggleSelect(currentId, !selectedIds.has(currentId), e.shiftKey);
         else if (node.type === 'prompt') openQuestion(currentId, true);
-        else if (branches && !isNarrowed) toggleExpand(currentId);
+        else if (branches) toggleExpand(currentId);
         break;
       default:
         break;
@@ -1740,9 +1693,13 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
   const closeQuestion = () => {
     const hadFocus = !!document.activeElement?.closest('[data-question-panel]');
-    const row = openId;
     setOpenId(null);
-    if (hadFocus && row) focusRow(row);
+    if (!hadFocus) return;
+    let row = openId;
+    while (row && !visibleOrder.includes(row)) row = flatMap.get(row)?.parentId ?? null;
+    const target = row ?? tabbableId;
+    if (target) focusRow(target);
+    else searchRef.current?.focus();
   };
 
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
@@ -1826,11 +1783,15 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             <div className="relative group/search">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 light:text-slate-600 group-focus-within/search:text-indigo-400 transition-colors" />
               <input
+                ref={searchRef}
                 type="search"
                 aria-label="Search the curriculum by course, topic, dot point or question"
                 placeholder="Search curriculum…"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(e) => {
+                  if (collapsedResultIds.size > 0) setCollapsedResultIds(new Set());
+                  setSearchQuery(e.target.value);
+                }}
                 className="w-full bg-black/20 light:bg-surface border border-white/5 light:border-slate-300 rounded-xl pl-9 pr-3 h-11 sm:h-10 text-base sm:text-sm text-white light:text-slate-900 placeholder-slate-600 light:placeholder-slate-500 focus:outline-none focus:border-indigo-500/50 transition-colors"
               />
             </div>
@@ -1843,7 +1804,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
                   className="t-label text-slate-400 light:text-slate-600 tabular-nums"
                   title="Rows in the narrowed tree, out of every row in the library"
                 >
-                  {filteredIds.size} of {flatMap.size} rows
+                  {filteredNodes.size} of {flatMap.size} rows
                 </span>
                 <button
                   onClick={resetNarrowing}
@@ -1858,9 +1819,9 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
           {isNarrowed && (
             <button
-              onClick={handleSelectAllShown}
-              disabled={busyNow || filteredMatchCount === 0}
-              title="Select every item the search and the active filter are showing"
+              onClick={() => setSelectedIds(filteredMatches)}
+              disabled={busyNow || filteredMatches.size === 0}
+              title="Select all matches, including those in collapsed branches"
               className="t-label w-full h-11 sm:h-10 rounded-xl bg-white/10 light:bg-indigo-50 border border-white/20 light:border-indigo-300 text-white light:text-indigo-700 hover:bg-white/20 light:hover:bg-indigo-100 transition-all flex items-center justify-center gap-2 disabled:opacity-30 disabled:cursor-not-allowed"
             >
               <CheckSquare className="w-4 h-4" /> Select All Filtered
