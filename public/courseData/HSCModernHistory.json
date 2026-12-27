@@ -10866,6 +10866,59 @@
                       }
                     ],
                     "scenario": "After the German occupation of Prague on 15 March 1939, the British government reversed its policy towards Germany. Neville Chamberlain's government had to decide how to deter further German expansion in eastern Europe."
+                  },
+                  {
+                    "id": "prompt-mh-practice-12",
+                    "question": "Assess the responsibility of British and French appeasement for the outbreak of war in Europe in 1939.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "appeasement",
+                      "Versailles",
+                      "Munich Agreement",
+                      "foreign policy",
+                      "collective security"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect appeasement to be weighed against Hitler’s aims, the Nazi–Soviet Pact and the weakness of the League.",
+                      "Credit appreciation of the constraints on decision makers at the time."
+                    ],
+                    "commonStudentErrors": [
+                      "Judging appeasement only with hindsight.",
+                      "Ignoring Hitler’s intentions."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-12-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Appeasement contributed significantly to the circumstances in which war broke out, because it encouraged Hitler to believe that further expansion could succeed. It was not the principal cause. Primary responsibility lies with Hitler and his government, whose aims made a peaceful settlement very unlikely.\n\nAppeasement was a policy of meeting grievances through negotiation and concession in order to avoid war. It had understandable roots. Memories of the First World War were intense, many in Britain thought the Treaty of Versailles had been harsh, and both Britain and France faced economic difficulty. Military planners feared commitments in Europe, the Mediterranean and Asia at once. France was divided and reluctant to act without British support.\n\nThe policy nevertheless gave Germany important gains. Britain signed the Anglo-German Naval Agreement in 1935, which accepted German naval expansion beyond the Versailles limits. In March 1936 German troops reentered the demilitarised Rhineland without armed opposition. The Anschluss with Austria in March 1938 also went unresisted. At Munich in September 1938, Britain and France agreed to the transfer of the Sudetenland without Czechoslovakia's participation in the decision. Germany gained territory and industry, while Czechoslovakia lost its frontier defences. When German forces occupied Prague in March 1939, it became clear that Hitler's claims were not limited to uniting Germans.\n\nThese concessions affected Hitler's calculations. Each success increased his prestige at home, weakened potential opponents within the army and suggested that the democracies lacked resolve. Munich also deepened Soviet suspicion that the Western powers were willing to see Germany move east. In this way appeasement helped to undermine collective security, although the League of Nations had already been badly weakened by its failures over Manchuria and Abyssinia.\n\nHitler's intentions remain the central cause. He sought to destroy the Versailles system, unite German-speaking people and win living space in eastern Europe. The meeting recorded in the Hossbach Memorandum of 1937 indicates that he was considering the use of force, though historians disagree over how fixed a timetable it revealed. A. J. P. Taylor argued in 1961 that Hitler was largely an opportunist who responded to chances offered by others, an interpretation that increases the importance of appeasement. Many historians reject this emphasis and stress the consistency of Nazi ideology and the rapid rearmament that drove Germany towards expansion.\n\nOther decisions were also important in 1939. After Prague, Britain and France changed direction and guaranteed Poland. This was a move away from appeasement, but the guarantee was difficult to enforce and Hitler doubted that it would be honoured, partly because of earlier behaviour. The Nazi-Soviet Non-Aggression Pact of August 1939, with its secret division of eastern Europe, removed the immediate danger of a two-front war. Its timing was crucial, as Germany invaded Poland on 1 September. Britain and France declared war on 3 September.\n\nIt is also necessary to consider what alternatives existed. Stronger action over the Rhineland might have checked Germany when its army was weak. By 1938 the choices were harder, and some argue that delay allowed Britain to improve its air defences. This benefit was real, but Germany also gained strength, so it does not show that concession was the best course.\n\nFrance's position deserves separate consideration. Governments changed often, society was politically divided and military planning had become largely defensive, centred on the Maginot Line. French agreements with Czechoslovakia and the Soviet Union appeared to offer a means of containing Germany, but without British support and a willingness to take the offensive their value was limited. Public opinion in both countries welcomed the Munich settlement with considerable relief, although there were prominent critics such as Winston Churchill. Leaders were therefore responding to real pressures, even where they misjudged their opponent.\n\nInterpretations have changed. The early post-war view, associated with the book Guilty Men, condemned the appeasers as weak and foolish. Later research drew attention to financial, strategic and imperial constraints and presented Chamberlain's choices as more understandable. R. A. C. Parker has argued that Chamberlain nevertheless had alternatives and pursued his own policy with determination. This supports a balanced judgement: constraints explain appeasement but do not remove responsibility for the signals it sent, particularly when warnings about Hitler's ambitions were available.\n\nThe responsibility of appeasement also varies by stage. Concessions made before 1938 are easier to explain as attempts to revise a settlement many regarded as flawed. After Munich and especially after Prague, the pattern of broken assurances was plain. By then, however, the Western powers were trying to deter Germany while still hoping to negotiate, and had not secured an agreement with the Soviet Union. This half-changed policy did little to convince Hitler that further force would be met with effective resistance.\n\nOverall, appeasement bears a considerable secondary responsibility. It did not create Hitler's aims, but it improved Germany's position and encouraged risk-taking. War in 1939 resulted from the interaction of those aims with Western hesitation, the failure of collective security and the agreement with the Soviet Union.",
+                        "feedback": "A sustained, balanced judgement with precise evidence, constraints, alternatives and interpretation.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-12-s2",
+                        "source": "AI",
+                        "mark": 14,
+                        "answer": "Appeasement was partly responsible for the war, but Hitler was mainly responsible.\n\nBritain and France followed appeasement because they remembered the First World War, had economic problems and thought Versailles was harsh.\n\nGermany gained a lot from it. In 1935 Britain signed the naval agreement. In 1936 Germany moved into the Rhineland. In 1938 there was the Anschluss with Austria and then the Munich Agreement, which gave Germany the Sudetenland. In 1939 Germany took Prague. These successes made Hitler more confident and made the Soviet Union suspicious.\n\nHowever, Hitler wanted to destroy Versailles, unite Germans and gain living space. The Hossbach Memorandum suggests he was thinking about war. A. J. P. Taylor said Hitler was an opportunist, but many historians disagree.\n\nIn 1939 Britain and France guaranteed Poland, and the Nazi-Soviet Pact meant Germany did not have to fear a war on two fronts. Germany invaded Poland on 1 September and Britain and France declared war on 3 September.\n\nOverall, appeasement encouraged Hitler, but his aims and the pact were more important causes of the war.",
+                        "feedback": "A reasoned judgement with accurate detail; constraints and alternatives are only briefly treated.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-12-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Britain and France let Hitler have what he wanted because they did not want to fight. He kept asking for more. In the end there was a war.",
+                        "feedback": "Describes relevant information with limited analysis.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -11979,6 +12032,58 @@
                     "hscSection": "Section III — Peace and Conflict",
                     "hscText": "Option C: Conflict in Europe 1935−1945",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-13",
+                    "question": "Evaluate the relative importance of the battles of Moscow, Stalingrad and Kursk as turning points in the war against Germany.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "Operation Barbarossa",
+                      "turning point",
+                      "Eastern Front",
+                      "strategic initiative",
+                      "attrition"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect criteria for a turning point and a comparative judgement about all three.",
+                      "Credit reference to factors beyond the three battles."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing each battle in turn without comparison.",
+                      "Assuming the war was decided by one battle alone."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-13-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "A turning point can be judged by whether it changed what each side was able to do afterwards. By this test Moscow ended Germany's chance of a quick victory, Stalingrad shifted the initiative and morale decisively, and Kursk confirmed that Germany could not regain it. Stalingrad has the strongest claim, although its significance depends on what happened at Moscow.\n\nOperation Barbarossa, launched in June 1941, was planned on the expectation that the Soviet Union would collapse within months. German forces advanced rapidly and captured vast numbers of prisoners. By December, however, they were exhausted, poorly prepared for winter and at the end of long supply lines. The Soviet counter-offensive of early December, helped by reserves including troops from the east, drove them back from Moscow. The importance of this battle was strategic. It meant that Germany faced a long war of production and manpower, at the same time as the United States was entering the conflict. Yet the German army remained capable of a major offensive in 1942.\n\nThat offensive aimed at the oilfields of the Caucasus and at Stalingrad on the Volga. The city battle from August 1942 drew German forces into costly urban fighting. In November a Soviet operation broke through the weaker flanks and encircled the Sixth Army. Hitler refused to allow a breakout, air supply failed and Paulus surrendered early in 1943, with about ninety thousand men taken prisoner. Germany lost a whole army and much equipment, its allies suffered severely and the German drive for the Caucasus oilfields was abandoned. The defeat was also a major psychological blow, and it showed that Soviet commanders could plan and carry out large encirclements.\n\nAt Kursk in July 1943 Germany attempted to cut off a Soviet salient. Intelligence and preparation allowed the Red Army to construct deep defences, absorb the attack and then launch its own offensives. Armoured losses were heavy, particularly on the Soviet side, but the Soviet Union was better able to replace them. After Kursk Germany was essentially on the defensive in the east and the Red Army advanced towards the west. Kursk therefore proved that the change after Stalingrad was lasting. Its claim as the single turning point is weaker because the balance had already moved.\n\nComparing the three, Moscow was essential in preventing defeat, but it did not give the Soviet Union control of the war. Kursk was decisive militarily, but largely confirmed an existing trend. Stalingrad combined the destruction of a major force, a change in initiative and a change in expectations among both enemies and allies.\n\nThe battles should not be treated in isolation. Soviet industry relocated east of the front continued to produce tanks, guns and aircraft. Lend-Lease supplies, including large numbers of trucks, improved Soviet mobility, especially from 1943. British resistance, the war in North Africa, the Atlantic campaign and Allied bombing stretched German resources. German strategic errors, including divided objectives in 1942, also mattered. These factors explain why losses that the Soviet Union could survive became far more damaging for Germany.\n\nThe effect on the alliances of both sides strengthens the case for Stalingrad. Italian, Romanian and Hungarian forces suffered very heavy losses on the Don and the flanks, which reduced their capacity and willingness to support Germany. Among the Allies, the victory raised confidence that the Soviet Union would survive and increased its weight in later discussions about strategy. Within Germany, official announcements could not hide that a major army had been lost, and Goebbels responded in February 1943 with a call for total war. These consequences reached well beyond the city itself.\n\nHistorians rank the turning points differently. Some emphasise Moscow because Germany's plan for a short war failed there, and every later campaign took place under conditions Germany had hoped to avoid. Others stress Kursk because it ended Germany's ability to mount a major strategic offensive in the east. Richard Overy has highlighted the wider recovery of Soviet production and military skill between these battles. The choice therefore depends on the criterion, and a judgement based on visible and lasting change in the initiative gives Stalingrad the strongest claim.\n\nCriteria such as losses, territory and initiative do not always point to the same answer. Germany still recaptured Kharkov in March 1943, after the surrender at Stalingrad, and remained dangerous. This shows that a turning point need not end an opponent's ability to fight. It changes the range of outcomes that are realistically possible. Judged in that way, Stalingrad narrowed Germany's choices more sharply than Moscow, although fighting of great intensity still lay ahead.\n\nOverall, the war in the east turned in stages rather than in a single moment. Stalingrad was the most important stage, because after it German victory was no longer a realistic prospect and the direction of the war had visibly changed. Moscow made that outcome possible, and Kursk made it very difficult to reverse.",
+                        "feedback": "A sustained comparative evaluation using explicit criteria and accurate evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-13-s2",
+                        "source": "AI",
+                        "mark": 14,
+                        "answer": "All three battles were turning points, but I think Stalingrad was the most important.\n\nIn 1941 Germany invaded the Soviet Union in Operation Barbarossa. By December the Germans were near Moscow but were tired and not ready for winter. The Soviet counter-attack pushed them back. This showed that Germany would not win quickly and would have to fight a long war.\n\nIn 1942 Germany attacked towards the Caucasus and Stalingrad. There was heavy fighting in the city. In November the Soviets surrounded the Sixth Army, and Paulus surrendered in early 1943. About ninety thousand were taken prisoner. This was a huge loss for Germany and a boost for Soviet morale.\n\nAt Kursk in 1943 the Germans attacked, but the Soviets had prepared defences. After this Germany was mainly retreating in the east.\n\nOther factors also mattered, such as Soviet factories moved east and Lend-Lease supplies from the United States. Germany was also fighting on other fronts.\n\nOverall, Moscow stopped Germany from winning quickly and Kursk confirmed the change, but Stalingrad was the most important because it was where the initiative clearly passed to the Soviet Union.",
+                        "feedback": "A reasoned comparison with accurate knowledge; criteria are implied more than developed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-13-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "There were big battles in Russia. The Germans lost at Stalingrad and after that things went badly for them. This was important.",
+                        "feedback": "Describes relevant information with limited analysis.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -12854,6 +12959,59 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "15(a)",
                     "hscSection": "Section III — Peace and Conflict",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-14",
+                    "question": "Assess the contribution of economic and industrial strength to the Allied victory over Germany.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "war production",
+                      "Lend-Lease",
+                      "strategic bombing",
+                      "resources",
+                      "Allied victory"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect economic strength to be weighed against military strategy, leadership, manpower and German errors.",
+                      "Credit explanation of how production was turned into fighting power."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming greater production guaranteed victory.",
+                      "Listing statistics without linking them to outcomes."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-14-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Economic and industrial strength was a fundamental reason for the Allied victory, because it allowed the Allies to replace losses, equip very large forces and attack Germany on several fronts. It did not win the war automatically. Production had to be protected, transported and used by armies that could fight effectively.\n\nThe combined resources of the United States, the Soviet Union and the British Empire greatly exceeded those of Germany and its European partners, especially in oil, manpower and the capacity to build aircraft and ships. The United States produced around three hundred thousand military aircraft during the war and built merchant shipping on an enormous scale. These ships mattered as much as weapons, since they carried food, fuel and troops across the oceans and replaced vessels lost to submarines.\n\nLend-Lease, introduced in 1941, supplied Britain, the Soviet Union and others without requiring immediate payment. For the Soviet Union, its trucks, locomotives, communications equipment and food helped to supply advancing armies, particularly from 1943. It should not be exaggerated. Most weapons used by the Red Army were Soviet made, and the Soviet relocation of factories east in 1941 was a remarkable achievement that kept production going after large territorial losses. Simple and robust designs, such as the T-34 tank, suited mass production.\n\nGermany had a strong industrial base and control over much of Europe, but it used them less effectively for long periods. It had hoped for short campaigns, and competing agencies, a variety of equipment designs and forced labour policies reduced efficiency. Armaments output rose considerably from 1942, under Albert Speer as minister and building partly on earlier changes, which shows that German weakness was not simply fixed by its resources. The rise came too late to match the Allies and depended on harsh exploitation.\n\nEconomic war also directly affected Germany. The naval blockade restricted imports, and Allied bombing forced Germany to commit fighters, guns and labour to home defence. Bombing did not end production and caused heavy civilian loss, but attacks on synthetic fuel plants and transport in 1944 severely limited mobility and training. Germany could have aircraft and tanks without the fuel to use them.\n\nNevertheless, military and political factors were necessary. Britain's survival in 1940 kept a western base for later operations. Soviet forces inflicted the greatest share of German military losses while suffering enormous losses themselves, showing that human endurance and improving generalship were central. Allied cooperation and agreement on defeating Germany as a priority allowed resources to be coordinated, despite serious disputes. Operation Overlord in 1944 required planning, deception and air superiority as well as equipment. German strategic errors, including invading the Soviet Union while still at war with Britain and declaring war on the United States, turned a more limited conflict into one against superior combined power.\n\nComparing these factors, economic strength mattered most over time. It gave the Allies room to recover from defeats and made Germany's losses progressively harder to replace. It was less decisive in 1940 and 1941, when German skill and surprise could overcome opponents with large resources.\n\nQuality, organisation and technology also shaped the value of resources. The Allies developed long-range escort fighters, improved anti-submarine detection and used intelligence, including decrypted German signals, to direct forces more effectively. These advantages reduced losses and allowed material to arrive where it was needed. In 1942 and early 1943 the Battle of the Atlantic showed that American output alone could not help Europe if ships were sunk faster than they could be replaced. Once the threat was contained, the build-up for the invasion of France could proceed.\n\nRichard Overy, in Why the Allies Won, argued that victory should not be explained by resources alone, since fighting ability, leadership, technology and morale had to turn material into success. This is persuasive: France and Britain together had considerable resources in 1940, yet France was defeated within weeks. It does not make economics unimportant. Superior resources gave the Allies time to learn from mistakes and to build better forces, while Germany found that each new failure was more difficult to repair than the last.\n\nIt is also important to distinguish the defeat of Germany from the speed and form of that defeat. Soviet resources and manpower might have halted Germany even with less Western assistance, but recovery and the advance westward would probably have been slower and more costly. Such claims about what would otherwise have happened cannot be proved. They nevertheless suggest that combined economic strength affected how quickly and completely victory was achieved, as well as whether it was possible.\n\nOverall, industrial strength made a very great contribution and was probably indispensable to a complete victory. Its effect depended on Soviet resistance, secure sea lanes, coordinated strategy and capable forces. Victory came from the ability to convert superior resources into sustained military pressure on Germany from the east, west, south and air.",
+                        "feedback": "A sustained assessment explaining how resources became fighting power and weighing other factors.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-14-s2",
+                        "source": "AI",
+                        "mark": 14,
+                        "answer": "Economic and industrial strength was very important in the Allied victory, but other factors also contributed.\n\nThe Allies had more resources than Germany, including oil and people. The United States produced about three hundred thousand military aircraft and many ships. These helped to move troops and supplies.\n\nLend-Lease gave supplies to Britain and the Soviet Union, such as trucks and food. The Soviet Union also moved factories east and made many T-34 tanks.\n\nGermany's economy was not organised as well at first. Production rose from 1942 when Speer was minister, but it was not enough to match the Allies.\n\nBombing hurt Germany, especially attacks on fuel and transport in 1944, although it did not stop production completely.\n\nOther factors were also important. The Soviet army caused most German losses. The Allies worked together, D-Day opened a western front and Hitler made mistakes such as invading the Soviet Union and declaring war on the United States.\n\nOverall, economic strength was probably the most important factor in the long run, but it needed good strategy and soldiers to be effective.",
+                        "feedback": "A reasoned judgement with relevant detail; how production became military success is briefly explained.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-14-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Allies had more factories and resources than Germany. America made lots of planes and ships and sent supplies.\n\nGermany ran short of fuel. The Soviet Union also fought hard.\n\nThis helped the Allies win.",
+                        "feedback": "Describes relevant information with limited analysis.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
@@ -22385,6 +22543,59 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option F: Russia and the Soviet Union 1917−1941",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-09",
+                    "question": "Assess the extent to which Stalin's control of the Communist Party apparatus explains his victory in the leadership struggle by 1929.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "General Secretary",
+                      "power struggle",
+                      "Socialism in One Country",
+                      "factionalism",
+                      "Politburo"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect the party machine to be weighed against ideology, personalities, alliances and the errors of rivals.",
+                      "Credit accurate chronology of the alliances from 1923 to 1929."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating the struggle without assessing causes.",
+                      "Treating Stalin as certain to win from 1924."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-09-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Stalin's control of the party apparatus was the most important reason for his victory, but it was effective only because of the way he used policy and alliances, and because his rivals repeatedly misjudged him. The office gave him resources that others lacked; political skill turned those resources into supremacy.\n\nStalin became General Secretary in April 1922. The position was widely seen as administrative, yet it gave him influence over appointments, records and the organisation of party meetings. Officials who owed their posts to the Secretariat had reason to support its head, and local secretaries helped to shape the delegations sent to party congresses. The growth of membership, including the Lenin Enrolment of 1924, brought in many people with limited revolutionary experience who were inclined to follow the leadership. The ban on factions adopted in 1921 strengthened this advantage, because organised opposition could be condemned as a threat to unity.\n\nThe apparatus did not make his victory automatic. Lenin, gravely ill, criticised Stalin's conduct and in a note added to his Testament in early 1923 urged that he be removed as General Secretary. This was a serious danger. It was averted largely because other leaders chose not to act on it. In 1924 Zinoviev and Kamenev, fearing Trotsky more than Stalin, helped to ensure that the criticism was not used to remove him. Their decision shows that alliances were essential at the most vulnerable moment of Stalin's career.\n\nTrotsky's weaknesses also mattered. He had a brilliant record as an organiser of the October Revolution and the Red Army, but many colleagues distrusted him as arrogant and as a late convert to Bolshevism, having joined only in 1917. Some feared that he could become a military dictator. He did not press the issue of the Testament and was slow to build a disciplined group. His absence from Lenin's funeral, whatever its cause, allowed Stalin to present himself as the faithful disciple. Because Trotsky also accepted the authority of the party, he found it hard to appeal against its decisions once he had lost the vote. In January 1925 he lost his post as Commissar for War.\n\nIdeology and policy gave Stalin's manoeuvres a public justification. Socialism in One Country, developed from late 1924, offered a confident and national program to members weary of upheaval, in contrast with Trotsky's Permanent Revolution, which could be portrayed as risking Soviet security. When Zinoviev and Kamenev broke with Stalin and joined Trotsky in the United Opposition of 1926, Stalin relied on Bukharin and the supporters of the New Economic Policy. The opposition could be depicted as factional, and Trotsky was expelled from the party in 1927, sent into internal exile in 1928 and deported in 1929.\n\nStalin then turned against his allies. The grain procurement crisis of 1927 and 1928 led him to favour coercion and rapid industrialisation, positions close to those he had earlier attacked. Bukharin, Rykov and Tomsky resisted, but Stalin by then held majorities in the leading bodies. In 1929 Bukharin was removed from the Politburo. This final stage demonstrates most clearly the power of the apparatus, since rivals with considerable reputations could be defeated through votes that had been organised in advance. It also shows Stalin's flexibility in changing policy when it suited both circumstances and his position.\n\nHistorians differ in emphasis. Some stress the bureaucratic machine and the centralised character of the party that Lenin created; others give more weight to Stalin's personal cunning or to genuine support for his policies among activists. These views are not exclusive. Appointments explain why he could command majorities, but not why allies trusted him or why many members found his program attractive.\n\nThe timing of the struggle helps to explain why these advantages mattered so much. Manoeuvring began while Lenin was still alive, and there was no agreed rule for choosing a successor. Authority passed through bodies such as the Politburo, the Central Committee and the party congress, whose membership could be shaped over time. A leader who paid close attention to committees and personnel was well placed in such a system. Stalin also presented himself as moderate for much of the period, defending collective leadership while others appeared ambitious. His opponents often realised the extent of his power only after they had helped to remove a different rival.\n\nThe counter-argument is that any skilled politician in that office might not have achieved the same result. The Secretariat supplied opportunities, but Stalin had to judge when to attack, when to conceal disagreement and which language would appeal to activists. His lectures on Leninism and his public oath of loyalty after Lenin's death helped him claim ideological authority, although other leaders regarded him as a weaker theorist. This reinforces the conclusion that the machine was a necessary instrument rather than a complete explanation.\n\nOverall, control of the apparatus explains Stalin's victory to a large extent. It was the foundation on which every other advantage rested. However, it was not sufficient by itself in 1923 and 1924, when he depended on the choices of Zinoviev and Kamenev. His success is best explained by the combination of organisational power, shifting alliances, a persuasive policy and the divisions among those who might have stopped him.",
+                        "feedback": "A sustained, well-reasoned assessment with precise chronology, weighing several factors and historical interpretations.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-09-s2",
+                        "source": "AI",
+                        "mark": 14,
+                        "answer": "Stalin's control of the party was very important in his victory, although other factors also played a part.\n\nStalin became General Secretary in 1922. This allowed him to appoint people to positions, and these people then supported him. New members joined in the Lenin Enrolment of 1924 and tended to follow the leadership. The ban on factions in 1921 also made it easier to attack opponents.\n\nAlliances were also important. Lenin's Testament said that Stalin should be removed, but Zinoviev and Kamenev did not push this because they feared Trotsky. Stalin worked with them against Trotsky, and Trotsky lost his job as War Commissar in 1925.\n\nTrotsky made mistakes. He was seen as arrogant and had only joined the Bolsheviks in 1917. He did not attend Lenin's funeral. His idea of Permanent Revolution was less popular than Stalin's Socialism in One Country, which sounded safer.\n\nWhen Zinoviev and Kamenev joined Trotsky in 1926, Stalin sided with Bukharin. Trotsky was expelled in 1927 and deported in 1929. Stalin then turned on Bukharin and the right after the grain crisis, and Bukharin was removed from the Politburo in 1929. Stalin had enough supporters in the party to win each time.\n\nOverall, control of the party apparatus was the most important factor because it gave Stalin the votes, but the mistakes of his rivals and his use of alliances and policy also explain why he won.",
+                        "feedback": "A reasoned judgement with detailed and accurate knowledge; factors are explained more than weighed against each other.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-09-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "After Lenin died in 1924 there was a struggle for power between Stalin and Trotsky.\n\nStalin was General Secretary of the party, so he had many supporters. Trotsky had led the Red Army but some people did not like him.\n\nStalin worked with Zinoviev and Kamenev and later with Bukharin. Trotsky was expelled and Stalin became leader by 1929.",
+                        "feedback": "Describes relevant information with limited analysis.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -22656,6 +22867,58 @@
                     "hscQuestionNumber": "10(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option F: Russia and the Soviet Union 1917−1941"
+                  },
+                  {
+                    "id": "prompt-mh-practice-10",
+                    "question": "Evaluate the importance of terror, compared with propaganda and popular support, in maintaining Stalin's control of the Soviet Union from 1928 to 1941.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "terror",
+                      "propaganda",
+                      "cult of personality",
+                      "NKVD",
+                      "totalitarianism"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect terror to be weighed against other means of control, with a judgement.",
+                      "Credit discussion of the limits of the totalitarian model and of popular participation."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing purges without evaluating their role.",
+                      "Assuming every citizen either supported or opposed the regime."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-10-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Terror was the decisive means by which Stalin removed rivals and deterred open opposition, but it did not by itself hold the Soviet state together. Propaganda, material opportunity and genuine commitment gave many people reasons to cooperate. Terror was most important when these failed, and it also damaged the institutions on which control depended.\n\nCoercion was central from the start of Stalin's transformation. Collectivisation was enforced through requisitioning, deportation of those labelled kulaks and the use of the political police. The system of labour camps expanded, providing both punishment and labour. After the assassination of Kirov in December 1934, new procedures allowed faster arrest and execution. The show trials of 1936 to 1938 destroyed prominent Old Bolsheviks, including Zinoviev, Kamenev and Bukharin, on fabricated charges and public confessions. Under Yezhov, the Great Terror of 1937 and 1938 extended far beyond the party. Hundreds of thousands were executed and many more sent to camps, including people targeted by national origin or former social status. The purge of the Red Army in 1937, including Marshal Tukhachevsky, removed possible centres of military opposition, whether or not any real threat existed.\n\nThe effects were profound. Uncertainty discouraged people from speaking or organising, and denunciation weakened trust between colleagues and neighbours. Officials became careful to show loyalty. Yet the same uncertainty disrupted industry and the armed forces, as experienced managers and officers disappeared. The regime reduced the scale of the terror from late 1938 and replaced Yezhov with Beria, which suggests that unlimited violence was not a stable method of rule.\n\nPropaganda supplied meaning. The cult of personality presented Stalin as Lenin's true heir and a wise, caring leader. Socialist realism in art, control of newspapers and radio, youth organisations and the 1938 Short Course on party history promoted a single account of the past. Enemies and saboteurs were blamed for shortages and failures, which linked propaganda to terror. The 1936 Constitution advertised rights and genuine elections that did not exist in practice, again showing that the regime cared about appearing legitimate.\n\nPopular support should not be dismissed. Industrialisation offered promotion, training and urban employment to many workers and young people. Those who replaced purged officials often benefited and owed their rise to the system. Literacy and schooling expanded, and some people believed they were building a more just society. Campaigns such as Stakhanovism rewarded enthusiasm, though they also caused resentment. Support was mixed with fear and self-interest, and private grumbling, evasion and resistance continued, especially in the countryside.\n\nThe totalitarian interpretation emphasises Stalin's direction of a system that sought to control every part of life. Revisionist historians have drawn attention to social mobility, local initiative and the limits of central control. Evidence from the terror supports Stalin's personal responsibility, since he approved lists and policies, while the participation of officials and informers shows that control was not exercised by one person alone.\n\nThe balance between these methods changed over time and between groups. A party official in 1937 faced a very high risk of arrest, whereas a young worker who had recently been promoted might see the regime chiefly as a source of opportunity. Peasants who had experienced collectivisation had particular reasons for resentment. From 1939 to 1941 the mass operations had passed, but harsh labour laws, deportations from newly annexed territories and continued police surveillance show that coercion remained part of ordinary government. Control therefore did not depend on a constant level of violence once the memory of it was strong.\n\nHistorians help to sharpen the judgement. Robert Conquest placed Stalin and the terror at the centre of the system. Sheila Fitzpatrick has examined how ordinary people adapted to it and how some benefited, while J. Arch Getty has argued that the purges were more chaotic than a single detailed plan would suggest. Later access to archives has confirmed Stalin's close involvement. These approaches are most useful when combined, since direction from above and participation below both contributed to the reach of state control.\n\nThe importance of each method can also be tested by what happened when the regime faced crisis. The disruption caused by the terror left the state poorly placed in some respects, especially in the officer corps, when war approached. After the German invasion in 1941, appeals to patriotism and the defence of the homeland became much more prominent. This falls at the very end of the period, but it suggests that leaders recognised that fear and party slogans alone might not produce the sacrifice that was required.\n\nOverall, terror was of the greatest importance in eliminating alternative leaders and in making open opposition extremely dangerous. Propaganda and support were necessary for everyday compliance and for the effort that industrialisation demanded. They should be seen as working together: propaganda justified the violence, opportunity rewarded loyalty, and fear shaped what people were prepared to say. Without terror Stalin's personal dominance is unlikely to have been so complete, but a state relying on terror alone could not easily have mobilised its people for the tasks it set.",
+                        "feedback": "A sustained evaluation weighing three means of control with specific evidence and interpretations.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-10-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Terror was the most important way Stalin kept control, but propaganda and support also mattered.\n\nStalin used the secret police to arrest and execute opponents. After Kirov was killed in 1934, the purges grew. The show trials of 1936 to 1938 removed Old Bolsheviks such as Zinoviev, Kamenev and Bukharin. The Great Terror under Yezhov in 1937 and 1938 killed hundreds of thousands and sent many to labour camps. The army was purged, including Tukhachevsky. This made people afraid to oppose him.\n\nPropaganda was also used. The cult of personality showed Stalin as a great leader and the heir of Lenin. Newspapers, art and schools were controlled, and the Short Course of 1938 rewrote history. Saboteurs were blamed for problems.\n\nSome people supported Stalin because industrialisation gave them jobs and promotion. Education expanded and many believed in building socialism. Stakhanovites were rewarded for hard work.\n\nThe terror also caused problems because skilled managers and officers were lost, and it was reduced after 1938.\n\nOverall, terror was the most important because it removed opponents, but propaganda and support helped to keep people working and loyal.",
+                        "feedback": "A reasoned judgement supported by relevant knowledge; interaction between the methods is briefly treated.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-10-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Stalin made people afraid. Many were arrested and some were put on trial. He also had posters of himself. Some people liked him, but I think fear mattered most.",
+                        "feedback": "Describes relevant information with limited analysis.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -22788,6 +23051,59 @@
                     "hscQuestionNumber": "10(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option F: Russia and the Soviet Union 1917−1941",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-11",
+                    "question": "Assess the achievements and costs of collectivisation and industrialisation in the Soviet Union from 1928 to 1941.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Use relevant historical evidence to support your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Presents a sustained, well-reasoned judgement addressing the question; supports an argument with extensive, accurate and specific historical knowledge; communicates coherently using appropriate historical terms and concepts\n16-20 marks: Presents a reasoned judgement addressing the question; supports the argument with detailed, relevant and accurate historical knowledge; communicates in a structured response using appropriate historical terms\n11-15 marks: Provides a relevant judgement or implied judgement; uses a range of accurate historical information; communicates in a structured response using some historical terms\n6-10 marks: Describes relevant historical information with limited analysis; uses some historical terms\n1-5 marks: Provides some relevant historical information",
+                    "keywords": [
+                      "collectivisation",
+                      "Five-Year Plans",
+                      "kulaks",
+                      "heavy industry",
+                      "famine"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect achievements and costs, the relationship between agriculture and industry, and a judgement.",
+                      "Credit caution about official Soviet statistics."
+                    ],
+                    "commonStudentErrors": [
+                      "Accepting official production figures without question.",
+                      "Discussing industry and agriculture with no link between them."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-11-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Stalin's economic policies transformed the Soviet Union into a major industrial power, but at an immense human cost. Industry achieved much of what the regime most valued, while collectivisation was an agricultural and humanitarian disaster. The achievements were real, yet they do not show that the methods were necessary or justified.\n\nThe policies were driven by fear of military weakness, a wish to remove private trade and peasant independence, and the grain procurement crisis of 1927 and 1928. The First Five-Year Plan, launched in 1928 and declared complete in four years, set extremely ambitious targets. The second, from 1933 to 1937, continued the emphasis on heavy industry, and the third turned increasingly towards defence.\n\nIndustrial growth was striking. Coal, steel, electricity and machinery expanded greatly, with steel output rising from about four million tonnes in 1928 to about eighteen million in 1938. Projects such as the Magnitogorsk steelworks and the Dnieper dam symbolised the change, and new cities drew millions from the countryside. Development beyond the old western centres later proved valuable in war. Literacy and technical training expanded, and many workers gained skills. Official figures, however, were often exaggerated, quality was frequently poor, and targets encouraged waste and concealment. Consumer goods and housing were neglected, so living standards for many fell or recovered only slowly.\n\nCollectivisation, forced from late 1929, merged peasant holdings into collective and state farms. The campaign to liquidate the kulaks as a class led to deportations and deaths. Many peasants slaughtered animals rather than surrender them, and livestock numbers fell dramatically. Stalin's article 'Dizzy with Success' in 1930 blamed officials and allowed a temporary retreat before pressure resumed. The state continued to take grain even as harvests fell, and the famine of 1932 and 1933 killed millions, with especially severe loss in Ukraine and Kazakhstan. Restrictions on movement worsened the suffering. Historians continue to debate Stalin's intentions towards Ukraine, but state policy bears heavy responsibility.\n\nThe link between the two programs is central to the assessment. Collectivisation allowed the state to control grain for cities and export, and it released labour for industry. It did not, however, create an efficient agriculture. Machine Tractor Stations increased mechanisation and state supervision, but peasants often gave more effort to the small private plots permitted to them. Losses of livestock and skilled farmers meant that investment had to be diverted to repair damage, which casts doubt on the claim that collectivisation financed industrial growth.\n\nThe strongest argument in favour is that rapid industrialisation helped the Soviet Union survive the German invasion of 1941 and go on to produce very large quantities of arms. This should not be treated as proof that famine and terror were required. The New Economic Policy had supported recovery, and a slower approach might have achieved growth at far lower cost, although this cannot be tested. The purges of managers and engineers also disrupted the third plan.\n\nThe distribution of the costs also matters. Urban workers gained employment but faced crowded housing, rationing for part of the period and strict labour discipline. Forced labourers from the camps worked on construction, mining and timber projects. Women entered paid work in large numbers while still carrying most domestic responsibilities. Nationalities were affected differently, and the settlement of nomadic herders in Kazakhstan brought catastrophic loss of life. A national production total cannot show these experiences, which is why growth in output should not be treated as the same thing as an improvement in people's lives.\n\nHistorians have disagreed about necessity. Alec Nove asked whether Stalin was really necessary, recognising both the drive to industrialise and the burden of his methods. R. W. Davies and Stephen Wheatcroft have argued that the famine arose from disastrous policies and responses, not from a plan to kill, while others, especially in relation to Ukraine, see deliberate targeting. Either interpretation leaves the state responsible for continuing procurement amid mass hunger. It also shows that the assessment depends partly on whether state strength or human welfare is used as the measure of success.\n\nTime is a further consideration. Gains in capacity built during the plans continued to matter long after 1941, while many of the losses could never be recovered. Agriculture remained a weakness of the Soviet economy for decades, which suggests that the damage caused by collectivisation was not simply a temporary price of change. An assessment limited to the growth of the 1930s would therefore overstate how successful the whole program was.\n\nOverall, the achievements in heavy industry and defence capacity were substantial and lasting. The costs, measured in lives, liberty, living standards and agricultural capacity, were enormous and fell unevenly, above all on peasants. Judged as a way of building state power, the policies were largely successful in industry; judged by their effect on people, they were a failure on a vast scale.",
+                        "feedback": "A sustained assessment with specific evidence, linking agriculture to industry and questioning necessity.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-11-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Collectivisation and industrialisation had major achievements but very high costs.\n\nThe Five-Year Plans began in 1928. They focused on heavy industry such as coal, steel and electricity. Steel output rose from about four million to about eighteen million tonnes by 1938. Magnitogorsk and the Dnieper dam were large projects. Literacy and training also improved. However, figures were often exaggerated, quality was poor and there were few consumer goods.\n\nCollectivisation began in late 1929. Peasant farms were joined into collectives. Kulaks were deported. Peasants killed their animals instead of giving them up. In 1930 Stalin wrote 'Dizzy with Success' and there was a short retreat. The famine of 1932 and 1933 killed millions, especially in Ukraine and Kazakhstan.\n\nCollectivisation gave the state grain for the cities and for export and sent workers to industry, but agriculture was very inefficient.\n\nIndustrialisation helped the Soviet Union in the Second World War. However, this does not mean that such harsh methods were needed, and the NEP might have worked more slowly.\n\nOverall, industry was a success for the state, but the cost to people, especially peasants, was far too high.",
+                        "feedback": "A reasoned judgement with relevant and accurate knowledge; the link between the two programs is briefly analysed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-11-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Stalin changed farms and built factories. More things were made, but many farmers were unhappy and many people starved. So there was good and bad.",
+                        "feedback": "Describes relevant information with limited analysis.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
