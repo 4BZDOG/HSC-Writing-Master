@@ -40380,6 +40380,59 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option B: New Kingdom Egypt – Amenhotep III to the Death of Ramesses II",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-20",
+                    "question": "Assess the extent to which the Amarna period broke with the political and religious traditions of Egypt. Support your answer with evidence from relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "Amarna",
+                      "Aten",
+                      "kingship",
+                      "Amun",
+                      "restoration"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Expect both continuity and change in religion and in kingship, with a judgement on extent.",
+                      "Credit sources such as the boundary stelae, the Great Hymn to the Aten, the Amarna Letters and the Restoration Stela, and awareness of their perspective."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling Akhenaten a monotheist without discussing the debate.",
+                      "Narrating the reign without judging how much changed."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-20-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The Amarna period was a sharp break in religion and in the public presentation of kingship, but a much weaker break in the basic structure of power. Akhenaten changed which god stood at the centre of the state and how that god was approached. He did this as an Egyptian king, using an authority that tradition had already given him, and the speed with which his changes were reversed shows how shallow much of the break proved.\n\nThe religious change was far reaching. The Aten, the visible disc of the sun, had appeared in royal texts before, and solar theology was prominent under Amenhotep III. Akhenaten went well beyond this. He built temples to the Aten at Karnak, then changed his name from Amenhotep, and later had the name of Amun hacked from monuments, sometimes even where it formed part of his own father's name. Temples to the Aten were open to the sky, unlike the dark sanctuaries that housed cult statues. The Great Hymn to the Aten, preserved in the tomb of Ay at Amarna, presents one god who creates all lands and peoples and sustains them daily. It does not mention Osiris or the traditional journey through the underworld. Some scholars have called this monotheism, while others prefer to see an extreme elevation of one god, since concepts such as Maat and the solar deity Shu did not vanish at once.\n\nYet the hymn also shows continuity. Its imagery of the sun giving life draws on earlier solar hymns, and it makes the king the one who truly knows the god. The traditional role of pharaoh as intermediary between the divine and humanity was therefore narrowed and intensified rather than abandoned. Household objects from the workers' village at Amarna, including images of Bes and Taweret, suggest that many people continued older practices. The break was strongest in official cult and weaker in private belief.\n\nPolitically, the founding of Akhetaten was striking. The boundary stelae declare that the Aten chose the site, which belonged to no other god. Moving the court there distanced government from Thebes and the institutions of Amun, whose priesthood held great wealth. It is often argued that Akhenaten intended to weaken that priesthood, but the stelae are royal statements of religious purpose, and political motive has to be inferred. The prominence of Nefertiti, shown offering to the Aten and in scenes smiting an enemy, was unusual in degree, although Queen Tiye had already been a highly visible royal wife. Art changed as well, with elongated features and intimate family scenes replacing the usual restraint.\n\nGovernment itself continued to rest on the king, viziers, the army, scribes and officials who depended on royal favour. Some were promoted by Akhenaten, but men such as Ay and Horemheb could later serve a restored order. Foreign relations are recorded in the Amarna Letters, clay tablets written mainly in Akkadian. Appeals from vassals such as Rib-Hadda of Byblos have been read as proof that Akhenaten neglected the empire. This is uncertain: vassals had reasons to exaggerate danger, the archive is incomplete, and it includes correspondence from the previous reign. The diplomatic system of great kings and vassals was itself inherited.\n\nThe restoration under Tutankhamun is revealing. His Restoration Stela describes temples fallen into ruin and gods who had turned their backs on Egypt, and claims that the king repaired their cults. It exaggerates disorder, because every restorer had an interest in presenting the past as chaos. Even so, the return to Amun, the abandonment of Akhetaten and the later removal of the Amarna rulers from king lists show that later rulers and official tradition treated the episode as unacceptable.\n\nThe position of Amun also shows how far change depended on perspective. For the king, the Aten's supremacy was presented as revealed truth and recorded on monuments built to last. For priests, craftworkers and others whose livelihoods were connected with the older temples, the withdrawal of royal support would have been a practical disruption as much as a theological one. The surviving evidence does not allow their reactions to be measured, since opposition is rarely recorded under a ruling king and later texts were written to justify restoration.\n\nArchaeology adds a useful check on the royal picture. Excavation at Amarna has revealed houses, workshops and cemeteries beside the ceremonial buildings. Studies of skeletons from non-elite cemeteries suggest hard physical labour and poor diet for many inhabitants, which contrasts with scenes of abundance in temple and tomb art. This does not measure religious belief, but it warns against treating official images as a description of ordinary life. The talatat blocks reused in later buildings likewise show both the scale of Akhenaten's construction and the determination of successors to dismantle it.\n\nOverall, the break was profound in official religion, sacred architecture and royal self-presentation, but limited in the machinery of government and in popular practice. It was possible precisely because kingship was so powerful, and it failed to last because it depended heavily on one king. The period is therefore best judged as a radical experiment carried out through traditional authority rather than a complete revolution in Egyptian society.",
+                        "feedback": "A sustained judgement weighing change and continuity, with well-used sources and awareness of their limits.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-20-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The Amarna period was a big break in religion but less so in politics. Akhenaten made the Aten the main god and attacked the name of Amun. The Great Hymn to the Aten shows the Aten as the creator of everything. He moved the capital to Akhetaten, which the boundary stelae say was chosen by the Aten. Art also changed and Nefertiti was very prominent.\n\nHowever, the king was still the link between the gods and people, and ordinary people still had images of Bes and Taweret. Officials and the army continued. The Amarna Letters show that foreign relations carried on, although some vassals complained.\n\nAfter Akhenaten, Tutankhamun restored Amun, as the Restoration Stela says, and Akhetaten was abandoned. This shows the changes did not last.\n\nOverall, it was a major religious change but it did not completely break with tradition.",
+                        "feedback": "A sound judgement with relevant evidence; sources are used more than evaluated.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-20-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Akhenaten was a pharaoh who liked the sun. He built a new city. Later people changed things back.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -43194,6 +43247,58 @@
                     "hscQuestionNumber": "26(b)",
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option D: Persia – Cyrus II to the Death of Darius III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-21",
+                    "question": "Evaluate the view that administration, more than military force, held the Persian Empire together. Support your answer with evidence from relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "satrapy",
+                      "tribute",
+                      "Royal Road",
+                      "Behistun",
+                      "revolts"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect administration and force weighed against each other and their connection considered.",
+                      "Credit sources such as the Behistun inscription, Persepolis tablets, Herodotus and the Cyrus Cylinder, with their perspectives."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing Persian rule as simply tolerant or simply oppressive.",
+                      "Treating royal inscriptions as neutral accounts."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-21-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Administration was essential to holding the Persian Empire together over time, but it could not have done so without military force. The two were parts of one system: force secured the king's authority when it was challenged, and administration made that authority routine, profitable and acceptable enough that challenges did not happen everywhere at once. The view is persuasive for ordinary years and much less so for moments of crisis.\n\nThe crisis at the start of Darius I's reign shows the importance of force. The Behistun inscription records a wave of revolts in Persia, Elam, Media, Babylonia and elsewhere after Darius took the throne. It names rebel leaders, describes battles and reports harsh punishment, while its relief shows Darius standing over bound opponents. The text is royal propaganda, intended to justify a disputed accession by presenting rivals as followers of the Lie and Darius as chosen by Ahuramazda. Its claim of nineteen battles in one year may be shaped for effect, yet it leaves no doubt that an existing administrative structure had not prevented widespread rebellion. Loyal armies recovered the empire.\n\nAdministration then strengthened that recovery. Building on arrangements that already existed, Darius developed an empire organised into provinces governed by satraps, often drawn from the Persian elite, who collected tribute, maintained order and raised troops. Herodotus lists twenty tribute districts with their payments. His figures are valuable but cannot be treated as an official register, since he was writing later as a Greek outsider and his districts do not match the lists of peoples in Persian inscriptions. Regular obligations gave the king resources, while satraps gave local problems a responsible official. Their power could also be a danger, as when Darius removed Oroetes, the satrap at Sardis.\n\nCommunication and record keeping connected the centre with the provinces. The Royal Road from Sardis to Susa, described by Herodotus, had stations that allowed messengers to travel quickly. The Persepolis Fortification Tablets record rations for workers and travellers, some carrying sealed authorisations. Because they are working records from the heartland, they are strong evidence of careful organisation, although they cannot show that every province was managed in the same way. Imperial Aramaic allowed officials to communicate across many language communities.\n\nPersian rulers also worked through local traditions. The Cyrus Cylinder presents Cyrus as chosen by Marduk and as restoring cults in Babylonia, and the Hebrew Bible records permission for Judeans to return and rebuild their temple. In Egypt, Darius was presented as pharaoh. Such policies reduced reasons for resistance and gave local elites a place in the system. The Cylinder, however, follows Mesopotamian conventions of royal proclamation and should not be read as a charter of universal rights. Accommodation was conditional on loyalty.\n\nWhere loyalty failed, force returned. The Ionian revolt ended with the destruction of Miletus, and Xerxes put down revolts in Egypt and Babylonia. Garrisons, the threat of deportation and the king's army stood behind the collection of tribute. The army itself depended on administration for supplies, roads and contingents from subject peoples, so the two cannot easily be separated. The Persepolis reliefs show orderly gift bearers from many lands. They express the ideal of a cooperative empire, but it is an ideal composed at the centre.\n\nThe nature of royal ideology mattered to both sides of the question. Darius' inscriptions describe a king who rewards loyalty, punishes wrongdoing and rules by the favour of Ahuramazda. Such claims gave officials and elites a language for obedience, yet they reached only some audiences and we cannot assume that subject peoples accepted them. Gifts, honours and marriage connections probably did more to bind powerful families to the king. These personal relationships do not fit neatly into either administration or military force, although they supported both.\n\nConditions also differed across the empire. The heartland is illuminated by the Persepolis archive, while evidence for some eastern provinces is much thinner. Western regions are often seen through Greek writers, who were interested in conflict and royal decisions. Egypt and Babylonia preserve local records showing that older institutions could continue under Persian rule. This variety suggests that effective administration often meant adapting central demands to local practice. It also limits any general judgement, because what held Babylonia in the empire may not have been what held Sardis or Bactria.\n\nOverall, administration was the more important force in the daily continuity of the empire, which lasted about two centuries across enormous distances. It does not follow that it mattered more in every situation. Military strength created the empire and saved it in 522 to 521 BCE and at later moments of revolt. The best judgement is that administration made conquest durable, while force made administration possible. Ranking them is therefore only useful when the circumstances are stated.",
+                        "feedback": "A sustained evaluation connecting force and administration, with sources analysed for perspective.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-21-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "Administration was very important in holding the Persian Empire together, but military force was also needed.\n\nThe empire was divided into satrapies with satraps who collected tribute. Herodotus lists twenty districts. The Royal Road helped messages travel quickly and the Persepolis tablets show rations and organisation. Persian kings also respected local religions, as in the Cyrus Cylinder.\n\nHowever, the Behistun inscription shows many revolts when Darius became king and he crushed them with his army. This is propaganda but shows force mattered. The Ionian revolt was also put down by force.\n\nOverall, administration kept the empire running day to day, but without the army it could not have survived revolts. Both were important.",
+                        "feedback": "A sound judgement using relevant evidence; limited analysis of sources.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-21-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Persia had a big empire with a king. They had roads and soldiers. Some people did not like being ruled.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -45300,6 +45405,59 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-22",
+                    "question": "Assess the extent to which the actions of Athens, rather than those of its allies, turned the Delian League into an empire. Support your answer with evidence from relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "Delian League",
+                      "tribute",
+                      "Athenian empire",
+                      "Thucydides",
+                      "allies"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect Athenian actions weighed against allied choices, with a judgement and attention to change over time.",
+                      "Credit Thucydides Book 1, tribute lists and decrees, noting problems of dating and perspective."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating the League without addressing responsibility.",
+                      "Treating all allies as having the same experience."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-22-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Athenian actions were the main reason the Delian League became an empire, although choices made by the allies helped to make that possible. Athens held the leadership, commanded the fleet and collected the tribute from the beginning. Allies who preferred to pay rather than serve increased the imbalance, but it was Athens that used the imbalance to stop members leaving and to intervene in their affairs.\n\nThe League was founded after the Persian invasion, in 478 to 477 BCE. Thucydides explains that the allies turned to Athens partly because of anger at the behaviour of the Spartan Pausanias. Its treasury was on Delos and the allies met there, yet the officials called Hellenotamiai were Athenian, and Athens decided which states would provide ships and which money. Membership was therefore voluntary for many, but the structure already favoured its leader.\n\nThe allies' choices are important. Thucydides states that many avoided service away from home and agreed to contribute money, so that the Athenian navy grew at their expense while they were left without experience or resources if they revolted. This is a significant explanation from a historian who was himself Athenian. It should not be taken to mean that the allies chose subjection. They made a practical decision in order to reduce a burden, and some had limited means to maintain ships in any case.\n\nAthenian coercion appeared early. Naxos attempted to leave and was besieged and reduced, which Thucydides describes as the first allied city to be enslaved contrary to established custom. Thasos revolted after a dispute over markets and a mine; after a long siege it surrendered its walls and fleet and agreed to pay. Cimon's campaigns, including the victory at the Eurymedon, show that the war against Persia continued, so allies still received protection. Yet members could not decide for themselves when protection was no longer needed.\n\nThe changes around the middle of the century were especially revealing. In 454 BCE the treasury was moved to Athens, and the surviving tribute lists record a sixtieth given to Athena. The official reason may have been security after the failed Egyptian expedition, but the move placed common funds under closer Athenian control. If peace was made with Persia around 449, the original purpose of the League was weakened while payments continued. The existence and terms of this Peace of Callias are debated, so the argument should not rest on it alone. Plutarch reports criticism of Pericles for using allied money on Athenian buildings, and Pericles' answer that Athens owed no account while it protected the allies. Plutarch wrote centuries later, which limits his value for the exact words.\n\nInscriptions show intervention more directly. After the revolt of Euboea was crushed in 446, the Chalcis decree, usually dated to this time although the date has been questioned, required the Chalcidians to swear loyalty to the Athenian people and regulated legal matters. Athenian settlements called cleruchies placed citizens on allied land. Decrees enforcing Athenian standards of coins, weights and measures are evidence of control, although their dates are disputed. Surviving inscriptions are official and do not record how most allies felt.\n\nThe allies were not only victims or only participants. Some local democrats benefited from Athenian support, and many cities paid for long periods without recorded revolt. Revolts, however, gave Athens occasions to impose new terms. Persian pressure and Spartan rivalry also shaped Athenian decisions.\n\nAthenian domestic politics helps to explain why these choices were made. The fleet provided pay and status for many poorer citizens, and revenue and overseas settlements brought benefits to the city. Leaders therefore had reasons to maintain the alliance even when the immediate Persian threat declined. Sparta's hostility strengthened the argument that control of allies was necessary for Athenian security. These motives do not remove responsibility. They explain why giving allies greater freedom would have seemed costly to the Athenians who voted on policy.\n\nThe evidence also changes our view of timing. The harsh treatment of Naxos and Thasos came before the treasury was moved, so compulsion cannot be dated only to the 440s. At the same time, early coercion of individual states was different from a general system of control. The accumulation of precedents is important: once one city could be forced to remain, the voluntary character of the whole alliance had altered. The tribute lists show continuing payments and changes between years, but interpretation of fragmentary inscriptions requires caution and they cannot by themselves reveal motives.\n\nOverall, the transformation was a process rather than a single event, and it was driven chiefly by Athens. Allied payment of money and periodic revolt created opportunities, but opportunity is not the same as responsibility. By 440 BCE Athens controlled the finances, military power and, in some cities, the institutions of its allies, and the revolt of Samos that followed showed how hard it was to resist. The League had become an empire because Athens repeatedly chose to treat membership as an obligation that others were not free to end.",
+                        "feedback": "A sustained judgement weighing Athenian and allied actions, with careful use of sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-22-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "Athens was mostly responsible for turning the League into an empire.\n\nThe Delian League began in 478 to 477 BCE to fight Persia. Athens led it and Athenians were the treasurers. Thucydides says many allies paid money instead of providing ships, which made Athens stronger and them weaker.\n\nAthens then forced Naxos to stay and besieged Thasos. In 454 the treasury was moved from Delos to Athens. Athens also sent cleruchies and made Chalcis swear loyalty after the Euboean revolt.\n\nThe allies did contribute by choosing to pay and by revolting, but Athens chose how to respond.\n\nOverall, Athenian actions were more important than the allies' actions.",
+                        "feedback": "A sound judgement with accurate evidence; sources receive little analysis.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-22-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Athens had lots of ships and was the leader. The other cities gave money. Athens became powerful.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -47110,6 +47268,59 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option H: The Fall of the Roman Republic 78−31 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-23",
+                    "question": "Assess the extent to which the ambitions of individual commanders brought down the Roman Republic between 78 and 42 BCE. Support your answer with evidence from relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "Pompey",
+                      "Caesar",
+                      "Senate",
+                      "armies",
+                      "civil war"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect individual ambition weighed against longer-term and institutional causes, with a judgement.",
+                      "Credit sources such as Cicero, Caesar, Sallust, Plutarch, Suetonius and Appian, with their perspectives."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing biographies with no argument about responsibility.",
+                      "Saying the Republic ended with one event without explanation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-23-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The ambitions of powerful commanders were the most immediate cause of the Republic's collapse, but they were destructive because the political system could no longer contain them. Pompey, Crassus, Caesar and later the triumvirs pursued honour, command and security in ways that Romans had long valued. What had changed was the scale of their resources, the loyalty of their armies and the willingness of all sides to use force.\n\nThe legacy of Sulla is essential. He had shown that an army could be led against Rome and that political enemies could be eliminated by proscription. His reforms strengthened the Senate on paper, but did not remove the conditions that had produced him. The rising of the elder Lepidus in 78 to 77 BCE and the war against Sertorius showed that the settlement was fragile. The Senate relied on Pompey, despite his irregular career, against both, and popular laws later gave him still larger commands. This made exceptional commands a normal response to emergencies.\n\nPompey's commands against the pirates and Mithridates gave him enormous power, wealth and clients. Cicero supported the eastern command in his speech for the Manilian law, which shows that respected politicians could justify such grants as necessary. When the Senate delayed ratifying his eastern arrangements and providing land for veterans, Pompey joined Crassus and Caesar. The alliance of 60 BCE was not a formal office, yet it allowed three men to override opposition. Their ambitions damaged ordinary politics, although the obstruction of senators such as Cato also encouraged them to act outside it.\n\nCaesar's campaigns in Gaul increased his military and financial strength. His commentaries present him as an effective servant of Rome, and they must be read as works that defended his reputation. In 49 BCE he crossed the Rubicon rather than give up his command and face opponents who might prosecute or destroy him politically. His own account stresses the rights of the tribunes and the hostility of a small faction. Cicero's letters from this period show fear and doubt, and suggest that he distrusted the intentions of both Pompey and Caesar. They are valuable because they were written as events unfolded, although they express one senator's view.\n\nIndividual ambition is not a complete explanation. Violence by gangs under Clodius and Milo, electoral bribery and the use of vetoes and religious objections weakened public institutions. In 52 BCE the Senate supported Pompey as sole consul to restore order. Poor soldiers looked to commanders for land, which tied personal loyalty to material security. Sallust blamed moral decline and greed among the elite after Rome's great conquests. This interpretation identifies real competition but has a moralising purpose and simplifies social and political change.\n\nCaesar's dictatorship concentrated power further, and his appointment as dictator for life in 44 BCE alienated those who valued shared aristocratic government. His assassins claimed to restore liberty but had no secure plan for controlling the armies. Antony, Octavian and Lepidus formed a triumvirate with legal powers and carried out proscriptions, in which Cicero died, and Antony and Octavian defeated Brutus and Cassius at Philippi in 42. These events show that removing one ambitious man did not restore the Republic.\n\nComparison between leaders is revealing. Pompey often sought honours and commands within a system that had already granted him exceptions, and he later became the champion of the Senate. Caesar's decision in 49 BCE was more openly a choice to fight rather than accept political defeat. Crassus' pursuit of prestige in the East ended at Carrhae in 53 BCE, removing one balance between the other two. Ambition therefore did not operate in the same way in every case, and timing, alliances and accident affected its consequences.\n\nThe role of ordinary supporters should also be considered. Soldiers followed commanders for pay, land, loyalty and shared experience, and crowds could support laws that the Senate resisted. Their choices were not merely manipulated by ambitious men. Unmet needs gave popular leaders real support. A judgement that focuses only on a few great individuals follows the emphasis of biographical writers such as Plutarch and Suetonius, whose interest in character is useful but can overshadow social conditions and the actions of less prominent groups.\n\nOverall, ambitious commanders were largely responsible because their decisions turned disputes into civil wars. They were not solely responsible. A competitive aristocracy, unresolved problems for veterans, inadequate control of provincial commands and repeated violence gave ambition its opportunity. The Senate and its members also made choices that rewarded extraordinary power or closed paths to compromise. The Republic fell through the interaction of individual ambition and institutional weakness, with armies loyal to leaders as the decisive link between them.",
+                        "feedback": "A sustained judgement weighing several causes, with sources used and evaluated.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-23-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Ambitious commanders were a major reason for the fall of the Republic, but not the only reason.\n\nSulla had already marched on Rome. Pompey got large commands against the pirates and Mithridates, supported by Cicero. He joined Caesar and Crassus in the First Triumvirate. Caesar conquered Gaul and crossed the Rubicon in 49 BCE, starting civil war. His commentaries defend his actions.\n\nOther factors included violence by Clodius and Milo, bribery and soldiers wanting land. The Senate was also divided. Sallust blamed greed.\n\nAfter Caesar was killed, the Second Triumvirate used proscriptions, and Antony and Octavian won at Philippi.\n\nOverall, ambition mattered most but the system was also weak.",
+                        "feedback": "A sound judgement with relevant evidence; factors are listed more than linked.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-23-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Caesar and Pompey wanted power. They had armies and fought. Then the Republic ended.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -48839,6 +49050,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option I: The Augustan Age 44 BC − AD 14",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-24",
+                    "question": "Assess the importance of the army in securing both the position of Augustus and his empire. Support your answer with evidence from relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "legions",
+                      "Praetorian Guard",
+                      "veterans",
+                      "aerarium militare",
+                      "frontiers"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect both the political security of Augustus and the empire to be addressed, weighed against other supports.",
+                      "Credit the Res Gestae, Suetonius, Tacitus and Dio with awareness of perspective.",
+                      "A response that addresses only his position or only the empire has not answered the whole question."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing army organisation without assessing importance.",
+                      "Ignoring setbacks such as AD 9."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-24-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The army was fundamental to Augustus' position and to the security of the empire. It was not the only support of his rule, which also depended on legal powers, wealth, patronage and public acceptance. Its importance lay in the way Augustus turned armies that had served rival politicians into a standing force tied to himself, while keeping that dependence largely in the background of his claim to have restored the state.\n\nAugustus' rise shows the military basis of his power. As Octavian he used Caesar's name to attract veterans, raised forces as a private individual and defeated his opponents through war, ending with Actium and the capture of Alexandria. The Res Gestae opens with Augustus' claim that at nineteen, on his own initiative and at his own expense, he raised an army with which he freed the state from the domination of a faction. This presents private military action as public service and leaves out the violence of the proscriptions. It is Augustus' own account and is valuable for how he wished his power to be understood.\n\nAfter victory, the large armies of the civil wars were a danger. Augustus reduced them to a permanent force of about twenty-eight legions, supported by auxiliaries. He settled veterans in colonies and paid for land, a point he emphasises in the Res Gestae. In 13 BCE terms of service were regulated, and in AD 6 he established the military treasury, the aerarium militare, with his own contribution and new taxes. These measures reduced the need for soldiers to look to individual generals for their retirement. They were perhaps the most important protection against a return to civil war.\n\nHis provincial powers reinforced control. The settlement of 27 BCE gave him responsibility for provinces where most legions were stationed, and commanders there were his legates. The Praetorian Guard provided a force close to him and in Italy. Suetonius describes the distribution of the army and fleets and says that soldiers' pay and rewards were fixed to discourage revolution. Suetonius wrote about a century later with access to useful material, but arranged it by theme, so change over time can be harder to see.\n\nThe army also secured and expanded the empire. Campaigns completed the conquest of Spain, advanced to the Danube and pushed into Germany, while client kings protected other regions. Diplomacy could achieve what war might not: the return of Roman standards from Parthia in 20 BCE was presented as a triumph. The destruction of three legions under Varus in AD 9 exposed the limits of military power. It ended confidence in control east of the Rhine and, according to Suetonius, deeply distressed Augustus. The great revolt in Pannonia from AD 6 had already strained manpower.\n\nOther foundations mattered. Augustus held tribunician power and greater proconsular power, became pontifex maximus and was named father of his country. His wealth funded distributions to the people and building in Rome. Many elite families accepted rule because it brought peace and offered careers. Force alone could not have supplied this cooperation, although cooperation might not have been offered so readily without the knowledge that he controlled the legions. Tacitus, writing critically of the principate, says Augustus won over soldiers with gifts, the people with grain and everyone with the comfort of peace. The passage captures the connection between these supports, while its sharp tone reflects the historian's view.\n\nThe army's importance can be tested by considering opposition. Conspiracies occurred, but no major rival was able to turn the legions against Augustus after the civil wars. This suggests that control over appointments, pay and rewards was effective, although weariness with civil war also helps to explain it. It does not prove that every soldier was content: Tacitus describes mutinies on the Rhine and in Pannonia immediately after Augustus' death, with complaints about long service and poor rewards. These reveal pressures that had been contained rather than solved.\n\nThe relationship between peace and military strength was part of Augustus' public image. The closing of the doors of Janus, noted in the Res Gestae, celebrated peace won through victory. The statue from Prima Porta shows Augustus in armour with the returned standard represented on the breastplate. Such images made military success part of dynastic authority. They must be read as representations rather than measurements of security, but they show that the army mattered symbolically as well as practically, even within a government that stressed tradition and restored order.\n\nOverall, the army was the most important ultimate guarantee of Augustus' position and was essential to the empire. Its political success depended on regular pay, retirement provision and command arrangements that made loyalty to him normal. The army's presence did not make other forms of authority unimportant. Augustus lasted because he joined military control to a constitutional appearance and real benefits, which allowed force to be effective without being constantly displayed.",
+                        "feedback": "A sustained assessment weighing the army against other supports, with well-used sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-24-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "The army was very important to Augustus' position and empire.\n\nHe used armies to defeat his enemies, including at Actium. After this he reduced the army to about twenty-eight legions and settled veterans. In AD 6 he set up the military treasury to pay retirement. He controlled the provinces with most legions and had the Praetorian Guard. The Res Gestae mentions the veterans, and Suetonius describes the organisation.\n\nThe army expanded the empire in Spain and the Danube, although three legions were lost under Varus in AD 9.\n\nAugustus also had tribunician power, was pontifex maximus and gave grain to the people.\n\nOverall, the army was the most important support but not the only one.",
+                        "feedback": "A sound judgement with accurate detail; limited source analysis.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-24-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Augustus had a large army. They fought battles for him. This helped him stay as emperor.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -49530,6 +49795,58 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option J: The Julio-Claudians AD 14−69",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-25",
+                    "question": "Evaluate the view that the lack of a clear rule of succession was the greatest weakness of the principate under the Julio-Claudians. Support your answer with evidence from relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates perceptive judgement relevant to the question; demonstrates extensive and accurate historical knowledge and understanding; supports the response with interpretation and well-selected evidence from relevant sources; communicates ideas in a sustained, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Demonstrates judgement relevant to the question; demonstrates detailed and accurate historical knowledge and understanding; supports the response with interpretation and/or evidence from relevant sources; communicates ideas in a logical and cohesive response using appropriate historical terms and concepts\n11-15 marks: Demonstrates some judgement relevant to the question; demonstrates sound historical knowledge and understanding; supports the response with some interpretation and/or evidence; presents a logical response using some historical terms\n6-10 marks: Demonstrates some knowledge relevant to the question; may use evidence from sources; communicates using some historical terms\n1-5 marks: Makes general statements; may use some historical terms",
+                    "keywords": [
+                      "succession",
+                      "Praetorian Guard",
+                      "Senate",
+                      "dynasty",
+                      "legitimacy"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect succession weighed against other weaknesses, such as dependence on the army, relations with the Senate and concentration of power.",
+                      "Credit Tacitus, Suetonius, Dio and documentary or numismatic evidence, with their perspectives."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing each emperor’s accession without judging the view.",
+                      "Accepting hostile stories as established fact."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-25-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The lack of a clear rule of succession was a serious weakness, because each change of emperor invited rivalry and exposed the gap between republican appearances and dynastic reality. It was not clearly the greatest weakness. A deeper problem was that so much power rested in one person while the means of restraining or removing him were violent. Succession was the point at which this problem appeared most sharply.\n\nAugustus could not openly leave the state to an heir, since his position was presented as a collection of powers and honours granted to him. Instead he promoted chosen relatives and shared key powers with them. Tiberius received tribunician power and great military authority, so that by AD 14 the transfer was relatively secure. Tacitus nonetheless opens Tiberius' reign with the killing of Agrippa Postumus and presents the Senate's debate as full of pretence. He wrote about a century later and was deeply critical of the principate, so his account of motives needs care, though it highlights the awkwardness of a succession that could not be acknowledged.\n\nUncertainty encouraged competition within the family. The death of Germanicus in AD 19 was followed by the trial of Piso, and the surviving senatorial decree shows the official effort to affirm the unity and virtue of the imperial house. It is important contemporary evidence, but it gives the version authorities wished to publish. Sejanus exploited family divisions until his fall in AD 31. Under Claudius, the marriage to Agrippina and the adoption of Nero placed Nero ahead of Claudius' own son Britannicus. The literary sources accuse Agrippina of poisoning Claudius; this cannot be proved, and hostility to powerful women shaped such accounts.\n\nSuccession also gave the Praetorian Guard influence. After Gaius was assassinated in AD 41, some senators discussed restoring the Republic or choosing another ruler, but the Guard supported Claudius. He rewarded them, and coins advertised his relationship with the praetorians. Nero also gave a donative at his accession. These episodes show that legal approval by the Senate often followed a decision shaped by armed support and dynastic connection.\n\nYet other weaknesses were at least as important. Treason trials and informers damaged trust between emperors and senators. Gaius alienated the elite and was murdered, although accounts of his behaviour are often extreme and should not all be accepted. Nero's court faced the Pisonian conspiracy, and the events of AD 68, when Vindex revolted in Gaul, Galba was put forward, the praetorians abandoned Nero and the Senate declared him a public enemy, showed that support from armed forces could decide who ruled. Nero died without an heir, but he was not overthrown merely because the rules were unclear. He had lost the confidence of important groups.\n\nThe system also had strengths. Dynastic loyalty helped transfers in 14, 37 and 54 take place without full civil war. Provincial administration and the imperial bureaucracy continued despite conflict at court. A fixed hereditary rule might have reduced some rivalry, but could also have guaranteed the succession of an unsuitable child. Clarity alone would not have created accountability.\n\nThe importance of succession changed across the dynasty. Augustus spent many years preparing several possible heirs, and the deaths of Marcellus, Agrippa, Gaius Caesar and Lucius Caesar repeatedly disrupted his plans. Tiberius left Gaius and Gemellus as heirs to his property, and Gaius quickly secured power alone. Claudius' emergence showed that a previously marginal family member could be chosen in a crisis. These examples show flexibility, which could preserve dynastic rule, but also allowed powerful groups to decide which claim counted.\n\nThe Senate's weakness was not simply a result of uncertain inheritance. It had limited independent force and many senators depended on the emperor for advancement. It could confer titles, debate and give legitimacy, but it struggled to control the person who commanded armies and resources. The Praetorian Guard's role was therefore dangerous even where the heir seemed obvious. A settled order of succession would have been useful only if important groups were willing and able to uphold it against a ruler or claimant with military support.\n\nOverall, the view identifies an important weakness but overstates it if succession is treated separately. The greater weakness was concentrated authority without a peaceful and reliable way to control an emperor. Lack of a succession rule made families, guards and armies more important at moments of transition, and 68 to 69 showed the danger clearly once the dynasty ended. Succession was therefore the most visible weakness, but dependence on personal power and armed loyalty was the more fundamental one.",
+                        "feedback": "A sustained evaluation weighing succession against deeper weaknesses, with sources assessed.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-25-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "The lack of a succession rule was a big weakness but not the only one.\n\nAugustus chose Tiberius by giving him powers. Later there was rivalry, shown by suspicions around the death of Germanicus and by the rise of Sejanus. Claudius was made emperor by the Praetorian Guard after Gaius was killed. Agrippina helped Nero become emperor over Britannicus. Tacitus and Suetonius describe these events but can be biased.\n\nOther weaknesses included treason trials, bad relations with the Senate and the power of the army. In AD 68 Nero lost support and died, and the dynasty ended.\n\nOverall, succession was important but the power of one man and reliance on soldiers were also serious weaknesses.",
+                        "feedback": "A sound judgement with relevant examples; source evaluation is brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-25-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The emperors were from one family. It was not always clear who was next. Some were not liked.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
