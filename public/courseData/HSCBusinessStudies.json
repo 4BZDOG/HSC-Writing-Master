@@ -20155,6 +20155,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-09",
+                    "question": "Assess the importance of supply chain management to the performance of a business. Refer to Greenfield Meal Kits or a business you have studied.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Greenfield Meal Kits delivers weekly boxes of fresh ingredients. It buys vegetables from a single farm and protein from two suppliers, packs orders on Mondays and uses one courier. Last year a flood closed the farm for three weeks, and 9 per cent of boxes arrived late or with items missing.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a well-supported judgement on the importance of supply chain management, linking sourcing (including global sourcing where relevant), logistics and e-commerce to performance objectives and other influences on performance; applies the business information provided or a studied business and contemporary issues; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes supply chains or operations in general terms, with little application\n1-4 marks: Makes limited relevant points about supply chains or operations",
+                    "keywords": [
+                      "supply chain management",
+                      "logistics",
+                      "e-commerce",
+                      "global sourcing",
+                      "performance objectives"
+                    ],
+                    "linkedOutcomes": [
+                      "H4"
+                    ],
+                    "markerNotes": [
+                      "A judgement of importance should compare supply chain management with other contributors to performance.",
+                      "The single farm and single courier are concentration risks. The cause of the faulty boxes is not given. Climate-related disruption is a relevant contemporary issue."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing logistics without judging its importance.",
+                      "Ignoring the perishable nature of the inputs."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-09-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Supply chain management is the coordination of the flow of inputs from suppliers, through transformation, to delivery to customers. For Greenfield Meal Kits it is of very high importance, because the product is largely the delivery of the right fresh ingredients at the right time. It is not the only influence on performance, but weakness in the chain reaches almost every objective.\n\nSourcing determines the quality and dependability of inputs. Buying vegetables from one farm may give consistent quality, a close relationship and lower administration. It also means a single event can stop supply, as the three week flood showed. Fresh produce cannot be stockpiled, so Greenfield had no buffer. Adding a second grower in a different district, and agreeing in advance on substitutes, would improve dependability and flexibility, although smaller orders from each might raise unit cost and require more quality checking. The two protein suppliers already show the value of an alternative.\n\nGlobal sourcing could reduce cost or provide out of season items, but longer lead times, spoilage, biosecurity requirements and exchange rates make it unsuitable for most fresh inputs. It may be useful only for stable items such as spices.\n\nLogistics covers receiving, storage, packing and distribution. Packing on Mondays concentrates work and leaves little time to correct a late delivery from a supplier. A cold chain is essential, since a box that becomes warm may be unsafe to eat. One courier simplifies coordination and may offer a volume price, but its breakdown or peak period delay affects every customer. A second courier for some areas and tracked delivery windows would reduce that risk.\n\nE-commerce links the chain to demand. Orders placed online with a cut-off allow Greenfield to buy closer to the quantity sold, which reduces waste and inventory cost. Sharing forecasts with suppliers helps them plan harvests. Automatic messages can warn customers of a substitution before the box arrives. These benefits depend on accurate data and a reliable website.\n\nOther factors also matter. Quality management in packing determines whether items are left out, and product design affects how many ingredients must be sourced. Marketing wins subscribers, and finance must fund operations. Some of the 9 per cent of faulty boxes may have causes inside the packing room, not with suppliers, so records should separate them. However, good marketing cannot retain customers who repeatedly receive incomplete meals, and replacement deliveries raise costs and reduce profit.\n\nClimate-related disruption, such as floods, is a current issue for many food businesses, which makes this planning more pressing. Supply chain management is also a source of competitive advantage. Dependable delivery, fresh local produce and honest information about origin can differentiate Greenfield from supermarkets. Treating growers fairly, for example by paying on time and not cancelling at short notice without cause, is ethically sound and more likely to secure supply in a shortage. Holding spare capacity and backup suppliers costs money, so the business should weigh that cost against the likely loss of customers from another disruption.\n\nThe chain also affects other functions. Finance feels disruption through refunds, replacement deliveries and lost subscriptions, while holding deposits or weekly payments from customers helps fund purchases. Marketing can only promise local, fresh and reliable meals if purchasing and delivery support those claims. Staff need to know what to do when an ingredient is missing, including how substitutions are approved and how allergy information is updated, because a careless replacement could harm a customer. Planning for disruption should therefore be written down and tested, not left until the next flood. A simple review with each supplier every quarter would show where delays are arising.\n\nOverall, supply chain management is critical to Greenfield's performance, probably the most important operations strategy for this business, because its inputs are perishable and its promise is time-bound. Its effect on cost, quality and dependability is direct. The judgement would be less strong for a business selling durable products that can be held in stock. Greenfield should diversify its vegetable supply, create a backup delivery option and track on-time, complete boxes as its key measure.",
+                        "feedback": "A sustained judgement that compares supply chain management with other influences and uses the case.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-09-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Supply chain management is very important for Greenfield because it sells fresh food that has to arrive on time. It includes sourcing, logistics and e-commerce.\n\nGreenfield buys vegetables from one farm. This may give good quality, but when the flood came it had no vegetables for three weeks. It should find a second farm so that it is more dependable. It has two protein suppliers, which is less risky.\n\nFor logistics, it packs on Mondays and uses one courier. If the courier has problems all boxes could be late. The food also has to be kept cold. A second courier could help. E-commerce lets customers order online, so Greenfield knows how much to buy and wastes less.\n\nGlobal sourcing would not suit most fresh food because it takes too long.\n\nThe flood shows why planning matters. Greenfield could agree with a second farm before there is a problem and tell customers early when an item has to be changed. Records of late or missing boxes would show whether the cause is the supplier, the packing or the courier, so money is spent in the right place. These changes would cost more, but losing customers would cost more.\n\nOther things such as marketing and quality are also important. Overall supply chain management is very important because late or missing items mean customers will leave, which affects profit.",
+                        "feedback": "Sound, applied assessment with a brief judgement.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-09-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Supply chain management is about getting materials to the business and products to customers. Greenfield gets food from suppliers and sends it with a courier. It is important because if food is late customers are not happy.",
+                        "feedback": "General description with little assessment.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -28901,6 +28954,59 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-10",
+                    "question": "Discuss the use of e-marketing to reach and keep customers. Refer to Paper Lantern Books or a business you have studied.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Paper Lantern Books is an independent bookshop in a suburban shopping strip. Most regular customers are over 45 and visit in person. It has 3,000 email addresses collected with consent, no online store, and two staff members who can each spare about three hours a week for marketing. A large online retailer sells the same books more cheaply.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Discusses benefits and limitations of several forms of e-marketing in depth, linking them to the target market, resources and the rest of the marketing mix; applies the business information provided or a studied business and contemporary issues; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes marketing or e-marketing in general terms, with little application\n1-4 marks: Makes limited relevant points about marketing or e-marketing",
+                    "keywords": [
+                      "e-marketing",
+                      "target market",
+                      "relationship marketing",
+                      "consumer laws",
+                      "positioning"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Staff time is the binding constraint.",
+                      "Spam Act rules apply to email marketing; Privacy Act duties may depend on turnover, and protecting data is good practice either way."
+                    ],
+                    "commonStudentErrors": [
+                      "Recommending every digital channel with no regard to time or target market.",
+                      "Suggesting the shop compete on price alone."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-10-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "E-marketing uses digital channels, such as email, websites, social media and search listings, to carry out marketing. For Paper Lantern it offers an inexpensive way to stay in touch with customers, but its value depends on suiting the people it wants to reach and the few hours available.\n\nEmail is the strongest opportunity. The shop already holds 3,000 addresses given with consent. A fortnightly message with staff recommendations, new titles and events costs little and builds relationship marketing by reminding customers why the shop is different. Older regular customers are likely to read email, and purchases or replies can show which topics interest them. The limitation is that too many or irrelevant messages lead people to unsubscribe. The shop must identify itself, offer a working unsubscribe option as required for commercial messages, and protect personal information, which privacy law may also require depending on the size of the business.\n\nA simple website and an accurate business listing help new customers find opening hours, events and location, and can accept requests to reserve or order a book. This adds convenience to the place element of the mix without the cost of a full online store. A complete store would widen the market and allow sales outside opening hours, but it needs current stock data, secure payment, packing and returns. With six staff hours a week, it could easily be out of date and damage trust. It would also invite direct price comparison with the large retailer.\n\nSocial media can show the personality of the shop, promote author evenings and reach younger readers and families. Posts shared by customers act as word of mouth. It takes regular effort, results are uncertain and public complaints need prompt replies. Paid advertising can target people nearby and can be measured, but spending should be small and tested against enquiries and attendance.\n\nE-marketing should support the rest of the mix and the shop's position. Paper Lantern cannot usually win on price. Its advantage is knowledgeable people, browsing, events and local connection, so messages should promote these and not copy discount offers. Personal selling in the store remains valuable and can feed the email list. Customers who prefer printed notices or conversation should not be neglected.\n\nThere are risks. Digital skills may rest with one person, so both staff should be able to use the tools. Data must be stored securely. Reviews must be genuine, and claims about prices or availability must not mislead.\n\nA sensible use of six hours is one well-prepared email each fortnight, a small accurate website with click and collect requests, and one or two social posts a week drawn from the same material. Measures might include email open and unsubscribe rates, event bookings, requests received and repeat purchases.\n\nKeeping customers also depends on what happens after a message is read. If an email recommends a book that is not on the shelf, or a reservation request is not answered for several days, the digital contact may do more harm than good. The two staff could prepare material in one weekly session, use the same recommendation in email, on the website and in the shop window, and record which messages bring people in. Asking new customers how they heard of the shop costs nothing. Over several months this would show whether social media is reaching the younger people it is meant to attract or simply entertaining existing customers, and time could be moved to whatever works.\n\nIn conclusion, e-marketing is useful mainly for keeping existing customers and bringing them into the shop, and to a lesser extent for reaching new ones. It will not remove the price gap with a large retailer, but used modestly and consistently it can strengthen the service and community that justify choosing Paper Lantern. An online store should wait until demand and staff capacity support it.",
+                        "feedback": "Balanced discussion tied to the target market, resources and the whole mix.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-10-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "E-marketing is marketing using the internet. Paper Lantern could use email, a website and social media.\n\nEmail would be very useful because it already has 3,000 addresses. It could send news about new books and events, which is cheap and keeps customers loyal. It must let people unsubscribe and keep their details private. If it sends too many, people may stop reading.\n\nA website could show opening hours and let people reserve books. An online store would let it sell at any time, but it takes a lot of work and the shop only has about six hours a week. Social media could reach younger people and share events, but someone has to keep posting and answer comments.\n\nThe messages should suit the customers. Regular customers are mostly over 45 and may prefer a clear email to frequent posts. Staff could use the same book recommendations in the email, on the website and in the shop, which saves time. They should measure how many people open emails and come to events, and stop doing things that do not work.\n\nThe shop should not try to beat the online retailer on price. It should use e-marketing to promote its service and events. Overall e-marketing can help keep customers if it is done regularly.",
+                        "feedback": "Covers the main channels with links to the business and a brief position.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-10-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "E-marketing is using websites and social media to advertise. It can reach lots of people and is cheap. Paper Lantern should make a website and post online to get more customers.",
+                        "feedback": "General points with little application.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -33530,6 +33636,58 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "22(c)",
                     "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-practice-11",
+                    "question": "Evaluate debt and equity finance as ways of funding business growth. Refer to Tidewater Boats or a business you have studied.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Tidewater Boats builds small fishing boats and is a private company owned by two shareholders. It needs $600,000 for a second workshop. It has total liabilities of $500,000 and owners' equity of $500,000. Profit before interest has ranged from $90,000 to $260,000 over five years. A bank offers a ten-year loan at 9 per cent interest. An investor offers $600,000 for 45 per cent ownership.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a well-supported judgement comparing debt and equity on cost, risk, control and purpose, using calculations from the information; applies accurate calculations from the information or a studied business; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes finance or sources of funds in general terms, with little application\n1-4 marks: Makes limited relevant points about finance or sources of funds",
+                    "keywords": [
+                      "debt and equity financing",
+                      "debt to equity ratio",
+                      "gearing",
+                      "matching source to purpose",
+                      "financial risk"
+                    ],
+                    "linkedOutcomes": [
+                      "H10"
+                    ],
+                    "markerNotes": [
+                      "Debt to equity is 1:1 now, 2.2:1 with the loan and about 0.45:1 with the investor.",
+                      "First year interest is about $54,000, before principal repayments."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating equity as free.",
+                      "Ignoring the range of past profits."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-11-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Debt finance is borrowed money that must be repaid with interest. Equity finance is money provided by owners in return for a share of the business. A second workshop is a long-lasting asset, so either a ten-year loan or permanent equity matches the term of the purpose far better than an overdraft would. The choice turns on cost, risk and control.\n\nGearing shows the change in risk. Tidewater now has a debt to equity ratio of $500,000 to $500,000, or 1:1. With the loan, liabilities become $1.1 million and the ratio 2.2:1. With the investor, equity becomes $1.1 million and the ratio falls to about 0.45:1.\n\nDebt has clear advantages. The owners keep full ownership and control, and keep all the profit after interest. Interest is generally tax deductible, reducing its effective cost. The cost is known in advance if the rate is fixed, and the obligation ends when the loan is repaid. If the second workshop earns more than 9 per cent on the funds, borrowing raises the return to the owners.\n\nThe weakness is that payments are compulsory. Interest in the first year is about $54,000, and principal repayments over ten years add roughly $40,000 a year or more, depending on the loan's structure. Total payments of around $94,000 exceed the lowest recent profit before interest of $90,000, even before existing debts are considered. In a poor year Tidewater might be unable to pay, and the lender may hold security over business or personal assets. A variable rate would increase the risk. Higher gearing could also make further credit harder to obtain.\n\nEquity reduces this risk. There are no compulsory repayments, the stronger balance sheet improves solvency and dividends can be reduced in a weak year. An investor may also bring skills and contacts. Equity is not free, however. The owners would give up 45 per cent of future profits and value, which could cost far more than interest if the expansion succeeds. Decisions would have to be shared, disagreements are possible and buying the investor out later could be expensive. The offer values the existing business and new funds in a way the owners should check with independent advice.\n\nOther choices can improve either option. Retained profits could fund part of the cost over time, although this would delay growth. A smaller loan with a smaller equity stake would limit both the repayment burden and loss of control. Leasing equipment for the workshop would reduce the amount needed.\n\nFinance also affects other parts of the business. A loan would require tighter cash flow management, faster collection from customers and perhaps caution about hiring until orders are secure. An investor may expect regular reports, a say in major purchases and a plan to receive a return, which changes how management works. The owners should also consider what each option means if the business is sold or a partner leaves. Ethically and legally, they must present accurate financial records to either provider. Sensitivity testing would help: if profit before interest returned to $90,000, the loan could not comfortably be serviced, whereas at $260,000 it could, and the owners would have given away much less by borrowing.\n\nOn the information available, taking the whole $600,000 as debt is too risky, because profit has been volatile and can be close to the likely payments. Selling 45 per cent protects cash flow but gives up a large share. My preference is a mix: negotiate a smaller investment for a smaller stake, borrow the balance and contribute retained profits. If the investor will not change the terms, the decision depends on how reliable the extra sales are. A cash flow forecast that includes a poor year should be prepared before either offer is accepted. Debt is the better source for a business with steady profits and spare borrowing capacity; Tidewater does not yet clearly have both.",
+                        "feedback": "Accurate ratios and payment estimate, balanced comparison and a reasoned judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-11-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Debt is money borrowed and equity is money from owners. Tidewater's debt to equity ratio is 1:1 now. With the loan it would be 2.2:1 and with the investor about 0.45:1.\n\nAn advantage of debt is that the owners keep control and interest is tax deductible. The disadvantage is that it must be repaid. Interest would be $54,000 in the first year, plus repayments, which would be hard in a year when profit is only $90,000.\n\nAn advantage of equity is that there are no repayments and there is less risk. The investor may also have useful skills. The disadvantage is that the owners would lose 45 per cent of the business and share profits and decisions.\n\nRetained profits could also be used but would take longer.\n\nThe purpose of the money matters as well. A workshop will be used for many years, so it should not be funded with an overdraft. The owners should prepare a cash flow forecast to see whether they could make loan payments in a poor year. A smaller loan and a smaller share for the investor might balance risk and control, if the investor agrees.\n\nOverall debt is risky because profits go up and down, so equity or a mix of both would be better, although the owners would have to accept less control.",
+                        "feedback": "Correct ratios and main advantages with a supported but brief judgement.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-11-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Debt is a loan and equity is from investors. A loan has interest and has to be paid back. With an investor you do not pay it back but you lose some ownership. Tidewater should choose the cheaper one.",
+                        "feedback": "Basic definitions with little application.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -43780,6 +43938,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-12",
+                    "question": "Assess how effectively training and development and performance management strategies can improve business performance. Refer to Summit Solar or a business you have studied.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Summit Solar installs rooftop solar systems with 35 installers. New battery systems now make up a third of its orders, but only eight installers are trained to fit them. Customer complaints have doubled in a year. Installers receive a yearly review from a manager who rarely visits job sites.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a well-supported judgement on how effectively both strategies, separately and together, improve performance indicators and business results, applying the information or a studied business; presents a sustained, logical response using business terms accurately\n13-16 marks: Gives a sound judgement on how both strategies affect performance, with clear links to the business or a studied business in a logical response using business terms\n9-12 marks: Explains features of training and performance management with some links\n5-8 marks: Describes training or performance management in general terms\n1-4 marks: Makes limited relevant points",
+                    "keywords": [
+                      "training and development",
+                      "performance management",
+                      "current or future skills",
+                      "developmental or administrative",
+                      "staff performance indicators"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Skills for battery work include safety and licensing requirements.",
+                      "Performance management here is infrequent and not based on observation."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about one strategy only.",
+                      "Assuming complaints are caused only by a lack of training without suggesting how to find out."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-12-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Training and development builds employees' skills and knowledge, while performance management sets expectations, gives feedback and reviews results. They improve performance when they are connected: one finds the gap and the other helps close it.\n\nAt Summit Solar there is a clear gap in current skills. Batteries are a third of orders but only eight of 35 installers can fit them. Those eight are likely to be a bottleneck, causing delays, overtime and dependence on a few people. If one leaves, capacity falls sharply. Training more installers, including the safety, electrical and manufacturer requirements for battery work, would increase capacity and allow sales growth. It may reduce faults and rework, lowering costs and improving customer satisfaction. Training in explaining systems to customers could also reduce complaints caused by misunderstanding.\n\nDevelopment looks further ahead. Solar and storage technology is changing, so preparing experienced installers as site leaders or mentors builds future skills. Opportunities to progress may improve commitment and reduce turnover. These benefits are not automatic. Training costs money and removes people from jobs, and newly trained staff may leave for competitors. The business can reduce this risk with staged training, supervised practice and fair pay and career paths.\n\nPerformance management is currently weak. A yearly review by a manager who rarely sees the work is unlikely to identify faults early or be trusted. Developmental performance management would use site checks, job records, customer feedback and regular conversations to find individual strengths and needs. A supervisor might notice that one crew's complaints concern wiring neatness while another's concern late arrival; the first needs coaching and the second may have a scheduling problem that training cannot solve. Administrative uses, such as linking results to pay or promotion, can motivate, but if based on installation speed alone they may encourage shortcuts and unsafe work. Measures should include quality, safety and teamwork.\n\nTogether the strategies form a cycle. Complaint data should first be analysed by cause. Performance discussions then agree on goals, training or coaching addresses the skill gaps and follow-up site checks show whether behaviour changed. Installers who see that feedback leads to support are more likely to report problems honestly. If training is offered without feedback, poor habits may remain; if reviews occur without training, employees are judged on skills they were never given.\n\nThe effects can be measured through complaints, call-backs, the number of installers qualified for batteries, jobs completed on time, safety incidents and staff turnover. Improvement in these indicators should support reputation, referrals and profit. Other influences, such as faulty products or unrealistic sales promises, also need checking, because employee strategies cannot fix them.\n\nImplementation matters. Supervisors need time and training to give feedback that is specific and fair, and site visits should not feel like surveillance. Employees should know the standards in advance and be able to comment on obstacles such as missing parts or unrealistic travel times. Training could be delivered in small groups, with certified installers paired with learners on real jobs, so that capacity is not lost for long periods. A written plan for which installers train first would help scheduling and show staff that opportunities are shared fairly. Electrical and battery work must be done or supervised by suitably licensed or accredited people. Results should be reviewed after three and six months, since some benefits, such as lower turnover, take longer to appear than fewer call-backs.\n\nOverall, the two strategies are likely to be highly effective for Summit when used together, and only partly effective when either is used alone. Training raises what installers are able to do and performance management directs and checks how they do it. For Summit, immediate battery training and frequent site-based developmental feedback are likely to have the greatest effect. Their success depends on management time, on fair measures and on treating complaints as information about the system as well as about individuals.",
+                        "feedback": "Clear analysis of each strategy and their interaction, with indicators and limits.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-12-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Training is teaching employees skills and performance management is checking how they are going. Both can improve Summit Solar.\n\nOnly eight of 35 installers can fit batteries, which is a third of orders, so more need training. This would mean jobs are done faster and there are fewer mistakes and complaints. It costs money and time, and trained staff might leave.\n\nDevelopment could prepare installers for new technology and to be supervisors, which may keep them in the business.\n\nPerformance management is only once a year and the manager does not visit sites. It should happen more often with site visits and customer feedback. This would show who needs help. If rewards are only for speed, installers might rush.\n\nThe yearly review could be changed to regular discussions with a supervisor who sees the work. Goals could include quality and safety as well as speed. Training should be given first to installers who most need it, with experienced staff helping them on the job. Summit can then compare complaints, call-backs and turnover with last year to judge how effective the changes have been.\n\nTraining and performance management work together because the review shows what training is needed. Summit can check complaints to see if it is working.",
+                        "feedback": "Sound explanation of both strategies and their link.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-12-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Summit should train its workers because training helps them do a better job. It should also review them. This will improve performance and there will be fewer complaints.",
+                        "feedback": "General statements with little development.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
