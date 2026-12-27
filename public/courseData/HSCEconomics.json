@@ -16470,6 +16470,57 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "21(b)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ec-practice-04",
+                    "question": "Analyse why real GDP per person can rise without all households experiencing an improvement in material living standards.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis addressing the question, using precise economic concepts and relevant examples\n5-7 marks: Analyses relevant relationships using accurate economic concepts and examples\n3-4 marks: Describes relevant economic information with limited analysis\n1-2 marks: Makes a basic relevant economic statement",
+                    "keywords": [
+                      "GDP",
+                      "distribution of income"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-10"
+                    ],
+                    "markerNotes": [
+                      "Credit the average-output mechanism and differences in distribution; do not require invented figures.",
+                      "Source: https://www.rba.gov.au/education/resources/explainers/economic-growth.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming an increase in an average means every household gains.",
+                      "Confusing real GDP per person with each individual’s income."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Real GDP per person can rise while some households experience little or no improvement in their material circumstances because it is an average measure of production, not a record of each household's income. It is useful for assessing output relative to population, but it cannot establish how the resulting income is distributed.\n\nReal GDP measures the volume of production after adjusting for price changes. Dividing it by population provides an average amount of output per person. If output grows faster than population, real GDP per person rises. This can indicate greater capacity to produce goods and services for each person on average. The Reserve Bank of Australia explains that productivity, labour and capital influence an economy's capacity to produce.\n\nThe average does not show who receives wages, profits or other income. Suppose, illustratively, that output per person rises as businesses adopt more productive equipment. Some workers and business owners may receive higher incomes while other workers experience reduced hours or displacement. The overall average can increase even though the gains are uneven. This is a possible distribution, not a claim about a particular year or a prediction that technology always reduces employment.\n\nThe measure also does not capture unpaid work, leisure or every environmental cost. A rise in output accompanied by environmental damage may not improve wellbeing as much as the production measure suggests. Conversely, a person may value additional leisure even if it is not counted as market production. Real GDP per person is therefore a useful starting point for examining material capacity, but income distribution and other indicators are needed before concluding that all households are better off.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-04-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Real GDP per person is an average. It can rise when production grows faster than population, but some households may receive little of the additional income. Distribution is needed to see who benefits.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ec-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Real GDP per person is an average measure of output.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17159,6 +17210,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-02",
+                    "question": "Assess the extent to which productivity growth improves material living standards in Australia.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "productivity",
+                      "aggregate supply"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-10"
+                    ],
+                    "markerNotes": [
+                      "Credit the production and income mechanisms as well as distribution, adjustment and environmental qualifications.",
+                      "Sources: https://www.rba.gov.au/education/resources/explainers/economic-growth.html; https://www.pc.gov.au/ongoing/productivity-insights/bulletins"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming productivity gains are automatically shared equally.",
+                      "Interpreting a fall in output per hour as proof total output fell."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-02-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Productivity growth can improve material living standards by allowing an economy to produce more output from a given quantity of inputs. Higher output per hour can create room for higher real incomes and greater consumption without requiring an equivalent increase in hours worked. The benefit is not automatic or evenly shared, however. Distribution, environmental costs, adjustment and the difference between output and wellbeing all affect whether measured productivity gains translate into better lives. Productivity is therefore an important foundation for sustained improvements in material living standards, but it is not a complete measure or guarantee of them.\n\nThe Reserve Bank of Australia describes productivity as the amount that can be produced with a given set of inputs. Labour productivity focuses on output relative to labour input, often measured as output per hour worked. Productivity can improve through better skills, technology, capital equipment, management or ways of organising production. For example, if a business introduces equipment that enables workers to produce more in the same number of hours, output per hour rises. This illustration involves costs: equipment must be financed and workers may need training. An Australian observation illustrates why the measure must be read carefully: the Productivity Commission reported that productivity fell in 2022–23 as hours worked increased faster than output. A fall in output per hour in that period does not by itself show that total output fell or identify how every household was affected.\n\nAt the economy-wide level, greater productive capacity can increase potential output. When the economy can produce more with its available resources, it has greater capacity to meet demand. More output and income can support higher consumption, investment and tax revenue. The additional revenue may assist governments to provide services, depending on tax policy and spending decisions. Higher potential output can also ease some capacity pressures relative to a situation in which demand rises but supply cannot respond. These links are conditional: actual output depends on demand and other economic conditions, while the timing and size of gains vary.\n\nReal income is especially important for material living standards because it reflects purchasing power rather than simply the number of dollars received. If productivity gains support increases in real wages, workers may be able to purchase more goods and services. Businesses may also pass some gains to consumers through lower prices, retain profits for investment or distribute returns to owners. Which outcome occurs depends on competition, bargaining, policy and other circumstances. It is therefore too strong to claim that every increase in labour productivity automatically produces an equal rise in every worker's real wage.\n\nThe distribution of gains affects the assessment. A rise in average output or average income can coexist with unequal outcomes between households. Workers in an expanding activity may gain opportunities while others face displacement or must acquire different skills. Owners of capital may receive some returns, and households have different access to assets and employment. If adjustment costs fall heavily on particular communities, an economy-wide average can conceal those costs. Policies that support education, retraining, income security and access to opportunities may affect how widely benefits are shared, although each involves choices about resources and design.\n\nTime also matters. Investment in a new technology may initially require spending and disruption before the full benefit is realised. Some workers may need time to learn new tasks, and firms may differ in their ability to adopt improvements. In the short run, a productivity-enhancing change can therefore be associated with job losses in particular activities even if it supports higher productive capacity over time. This does not prove that productivity growth causes permanent unemployment across the economy; it shows why transition costs and new opportunities must both be considered.\n\nEnvironmental effects qualify the material gains. An increase in measured output may rely on resource depletion or generate pollution whose costs are not fully reflected in market prices. If present production damages the resources or environmental services available to future generations, current consumption alone overstates the improvement in sustainable wellbeing. Conversely, a more efficient process may reduce resource use per unit of output, although total environmental pressure depends on the scale and nature of production. Productivity and environmental sustainability can support each other, but neither automatically ensures the other.\n\nReal GDP per person is useful for assessing average output, yet it does not directly measure the distribution of income, unpaid work, leisure or all environmental costs. A worker who produces more in fewer hours may value the extra leisure as well as any change in income. Someone experiencing poorer environmental quality may not share fully in the measured gain. These measures should therefore be considered alongside other indicators of living standards.\n\nProductivity growth can thus raise sustainable material living standards by expanding what an economy can produce with available inputs and creating scope for higher purchasing power. Its contribution is strongest when gains are broadly shared, adjustment is supported and environmental costs are considered. The correct judgement is neither that productivity guarantees prosperity for everyone nor that it has no value because averages are incomplete. It is a powerful economic mechanism whose social and environmental outcomes depend on how production and its gains are managed.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ec-practice-02-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Productivity is the amount produced from a given quantity of inputs. If workers produce more per hour, output can rise and there may be more income available. Higher real incomes can allow people to buy more goods and services.\n\nThe gains are not always shared equally. Some workers may need new skills when technology changes, while business owners may receive some of the returns. Average GDP per person does not show how income is distributed. Production can also cause environmental damage that is not fully reflected in GDP.\n\nProductivity can improve material living standards, but the outcome depends on how the gains and costs are shared.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-02-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Productivity can increase output and help people afford more goods and services.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -18534,6 +18637,57 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "22(a)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-ec-practice-05",
+                    "question": "Analyse why cyclical and structural unemployment may require different policy responses.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis addressing the question, using precise economic concepts and relevant examples\n5-7 marks: Analyses relevant relationships using accurate economic concepts and examples\n3-4 marks: Describes relevant economic information with limited analysis\n1-2 marks: Makes a basic relevant economic statement",
+                    "keywords": [
+                      "cyclical unemployment",
+                      "structural unemployment"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-07"
+                    ],
+                    "markerNotes": [
+                      "Reward an explanation of why responses differ and recognition that causes may overlap.",
+                      "Source: https://www.rba.gov.au/education/resources/explainers/unemployment-its-measurement-and-types.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating every unemployed person as unemployed for the same reason.",
+                      "Assuming training creates vacancies when demand is insufficient."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-05-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Cyclical and structural unemployment require different policy responses because they arise through different mechanisms. Both impose costs on people who are without work, but a broad shortage of demand is not the same problem as a mismatch between available jobs and workers' skills or locations.\n\nCyclical unemployment is associated with a downturn in economic activity. When households and businesses reduce spending, firms may sell less output and need fewer hours of labour. Some workers lose their jobs, while others may have their hours reduced. A policy that supports aggregate demand can help if weak spending is the main constraint, although the response takes time and its effects depend on how households and firms react.\n\nStructural unemployment can occur when the pattern of demand or production changes and workers do not have the skills required for available roles, or cannot easily move to where jobs are located. For example, a declining activity may release workers while another industry seeks different skills. Training, information, mobility assistance or other structural measures may help address the mismatch. These measures also take time and may not remove barriers faced by every person.\n\nThe categories can overlap. A worker displaced during a downturn may need retraining if the former job does not return, and a training program cannot create enough vacancies when aggregate demand is weak. The Reserve Bank of Australia identifies both cyclical and structural unemployment in its explanation of labour market conditions. Effective policy therefore depends on diagnosing the main causes and combining responses where appropriate, rather than assuming that more spending or more training alone will solve every form of unemployment.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-05-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Cyclical unemployment is associated with a downturn. Structural unemployment can involve a mismatch between workers and jobs. Governments may use different measures to address these problems.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ec-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Unemployment can be cyclical or structural.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19049,6 +19203,59 @@
                         "band": 2
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-01",
+                    "question": "Assess the value of using participation and underemployment alongside unemployment to understand labour market conditions in Australia.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "unemployment rate",
+                      "underemployment",
+                      "participation rate"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-10"
+                    ],
+                    "markerNotes": [
+                      "Credit the separate roles of participation and underemployment and avoid assuming that changes in either have only one cause.",
+                      "Source: https://www.rba.gov.au/education/resources/explainers/unemployment-its-measurement-and-types.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating all people outside the labour force as unemployed.",
+                      "Assuming a lower unemployment rate always means more people found work."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-01-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "The unemployment rate is an essential indicator of labour market conditions, but it cannot by itself show how fully an economy uses its available labour. Participation and underemployment reveal changes that a single unemployment rate can conceal. A fall in unemployment may reflect more people finding work, yet it can also occur when people stop actively seeking work and leave the labour force. At the same time, someone counted as employed may want and be available for more hours. A sound assessment of Australia's labour market therefore combines these indicators and examines why they have changed, rather than treating a low unemployment rate as a complete measure of employment opportunity.\n\nThe Australian Bureau of Statistics classifies people in the labour force as employed or unemployed according to its survey definitions. The unemployment rate is the number of unemployed people expressed as a proportion of the labour force. The Reserve Bank of Australia explains that unemployed people are not in paid employment and are actively looking for work; availability requirements also matter in the official measure. The rate is valuable because it identifies people who are without work but seeking it. A sustained increase can signal weak labour demand and costs such as lost income and unused productive capacity. Its denominator, however, excludes people who are not participating in the labour force.\n\nParticipation is the labour force expressed as a share of the working-age population. It changes when people's decisions or capacity to work and seek work change. A person who wants a job but becomes discouraged and stops looking may move from unemployment to outside the labour force under the survey definitions. If other things were unchanged, the measured unemployment rate could fall without that person gaining a job. Conversely, when job prospects improve, some people may begin looking for work and enter the labour force. The unemployment rate need not fall immediately if the number searching rises along with employment. Neither movement should be interpreted without examining the accompanying participation and employment data.\n\nChanges in participation are not always evidence of discouragement. Education, retirement, caring responsibilities, health and other circumstances influence whether people seek work. A rise in participation can reflect expanded opportunities, but the rate alone does not establish why it rose or whether every participant found adequate work. Age composition also matters when comparing periods. These qualifications prevent a simple claim that a higher participation rate is always better for every individual. They do not diminish its value as a complement to unemployment: it helps reveal whether changes in joblessness are occurring alongside movement into or out of the labour force.\n\nUnderemployment adds a further dimension. The Reserve Bank describes underemployment as occurring when people are employed but want and are available to work more hours. An employed part-time worker seeking additional hours is not counted as unemployed merely because their preferred hours exceed their actual hours. Consequently, employment can rise while some workers continue to experience insufficient hours and income. Underemployment is important for households that need more paid work and for an economy with labour capacity that could potentially be used. It is not identical to unemployment, so the two rates should not be treated as interchangeable descriptions of the same people. The Reserve Bank notes that underemployment rates are generally higher among groups more likely to work part time, including younger and older workers. This observation supports looking beyond the aggregate rate, while not assuming that every worker in those groups has the same experience.\n\nConsider a qualitative downturn in which firms reduce hours rather than immediately dismissing workers. Some workers remain employed, so the unemployment rate may initially change less than the hardship experienced by those households. If reduced demand persists, firms may later cut jobs; unemployment may then rise. If some unsuccessful jobseekers subsequently stop searching, participation can fall. This is an illustrative mechanism, not a claim that every downturn follows the same sequence. It shows why changes in hours, unemployment and participation can provide different information about the same underlying weakness in labour demand.\n\nThe indicators also matter for policy. If unemployment is driven mainly by a broad shortfall in demand, measures that support spending may help firms sell more output and employ more workers, though effects are uncertain and can take time. If workers' skills do not match available jobs or barriers prevent participation, training, accessible services and other structural responses may be more relevant. A person wanting more hours may need a different opportunity from someone outside the labour force because of caring responsibilities. Classification helps identify these differences but cannot, without further evidence, establish which policy will work best for each group.\n\nA comprehensive judgement should therefore consider unemployment, underemployment, participation, employment and hours together, alongside information about different groups and causes. The unemployment rate remains indispensable: it captures a serious form of unused labour and makes comparisons possible. Its limitation is that the boundary between unemployment, employment and non-participation reflects definitions as well as people's economic circumstances. Additional indicators do not replace the rate; they prevent a misleading conclusion about labour market strength and help explain whose needs remain unmet.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ec-practice-01-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The unemployment rate measures unemployed people as a share of the labour force. It is useful for indicating the proportion of the labour force without work and seeking a job, but it does not include everyone who wants more work.\n\nAn unemployed jobseeker who stops looking for work may leave the labour force under the survey definitions. This can affect the participation rate and may make unemployment fall without the person finding a job. Underemployed people are employed but want and are available for more hours. They are not counted as unemployed.\n\nLooking at unemployment, participation and underemployment together gives a broader picture than the unemployment rate alone. The measures can move for different reasons, so further information is needed to understand changes.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-01-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Unemployment measures people without work who are looking and available for a job. Some employed people want more hours.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -19868,6 +20075,57 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-06",
+                    "question": "Analyse how headline and underlying inflation measures can provide different information after a temporary price shock.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis addressing the question, using precise economic concepts and relevant examples\n5-7 marks: Analyses relevant relationships using accurate economic concepts and examples\n3-4 marks: Describes relevant economic information with limited analysis\n1-2 marks: Makes a basic relevant economic statement",
+                    "keywords": [
+                      "headline inflation",
+                      "underlying inflation"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-10"
+                    ],
+                    "markerNotes": [
+                      "Credit the purpose of underlying measures without suggesting they erase costs actually paid by households.",
+                      "Source: https://www.rba.gov.au/education/resources/explainers/inflation-and-its-measurement.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating underlying inflation as a perfect prediction.",
+                      "Assuming a volatile price does not affect household costs."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-06-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Headline and underlying inflation measures can provide different information after a temporary price shock. Both help assess inflation, but they answer slightly different questions about the movement of consumer prices.\n\nHeadline inflation reflects the change in the consumer price index (CPI), which measures prices for a basket of goods and services purchased by households. If an item in the basket becomes much more expensive because its supply is disrupted, the headline CPI can rise even when many other prices change less. The increase matters to households buying that item, but it does not on its own prove that inflation is broadly persistent across the economy.\n\nThe Reserve Bank of Australia explains that underlying measures seek to reduce the influence of unusually large price changes in order to provide a clearer indication of more persistent price pressures. Such measures do not mean that a volatile price is unimportant or that households do not pay it. They help analysts examine whether changes are widespread rather than dominated by a small number of items.\n\nFor example, the Reserve Bank discusses the temporary rise in banana prices after Tropical Cyclone Larry damaged Queensland crops in 2006. That specific supply disruption affected a consumer price; it would be incorrect to infer from it alone that all prices were persistently rising for the same reason. A comparison of headline and underlying measures can help distinguish a narrow shock from broader pressures, while evidence about demand, costs and expectations remains necessary. Neither measure is a perfect forecast, and the experience of a household depends on what it purchases.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-06-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Headline inflation reflects the change in the CPI. Underlying measures reduce the influence of unusually large price changes, helping show broader pressure. A temporary shock can affect the two measures differently.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ec-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Headline and underlying inflation are different measures.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20087,6 +20345,58 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "22(a)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-ec-practice-03",
+                    "question": "Assess why inflation may persist after a temporary supply shock in the Australian economy.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a sustained, well-reasoned judgement addressing the question, using accurate economic concepts and relevant evidence in a cohesive response\n13-16 marks: Makes a reasoned judgement addressing the question, supported by accurate economic concepts and relevant examples in a logical response\n9-12 marks: Provides a relevant judgement or implied judgement, with some accurate economic knowledge and examples in a structured response\n5-8 marks: Describes relevant economic information with limited analysis or support\n1-4 marks: Makes a general relevant economic statement",
+                    "keywords": [
+                      "cost-push",
+                      "inflationary expectations"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-10"
+                    ],
+                    "markerNotes": [
+                      "Distinguish a one-off relative-price shock from persistent general inflation; credit a supported explanation of demand and expectations.",
+                      "Sources: https://www.rba.gov.au/education/resources/explainers/inflation-and-its-measurement.html; https://www.rba.gov.au/education/unpacking-inflation/; https://www.rba.gov.au/education/resources/explainers/the-transmission-of-monetary-policy.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Treating one price increase as proof that broad inflation will persist.",
+                      "Assuming monetary policy directly repairs a supply disruption."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-03-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "A temporary supply shock can raise inflation by increasing the cost or reducing the availability of particular goods and services. Whether the resulting inflation persists depends on more than the initial disruption. The breadth of the shock, its effect on other costs, aggregate demand, inflation expectations and policy responses can all influence subsequent price changes. A single temporary price increase is not automatically a continuing inflation process. The most convincing assessment distinguishes the original supply disturbance from the mechanisms that may spread or prolong inflation across the economy.\n\nInflation is a sustained increase in the general level of prices, commonly assessed in Australia using changes in the consumer price index (CPI). The CPI measures changes in the prices of a basket of consumer goods and services. A rise in the price of one product is a change in a relative price; it may contribute to the CPI, but it does not by itself establish persistent, economy-wide inflation. This distinction matters after a supply shock because a shortage can cause a sharp movement in a particular price even when other prices are not rising at the same pace.\n\nThe Reserve Bank of Australia uses the example of Tropical Cyclone Larry, which damaged Queensland banana crops in 2006 and led to a temporary sharp increase in banana prices. The event demonstrates how reduced supply can affect a price and the measured CPI. It does not show that all subsequent inflation in Australia was caused by banana prices or that a temporary shortage must create a continuing rise in the general price level. Once supply recovers, the contribution of that item can change. An assessment of persistence must therefore consider whether the shock is isolated or affects a wider set of production costs and prices.\n\nA disruption to an input used across many industries can have broader effects. If transport, energy or imported components become more costly, businesses that use them may face higher production costs. Some may pass part of the increase on to customers, depending on demand, competition and their capacity to absorb costs. Higher input prices can therefore spread through supply chains rather than remaining confined to one product. The extent and timing of pass-through are uncertain: firms do not necessarily increase prices by the full amount, and not all sectors face the same cost change.\n\nAggregate demand influences that pass-through. When demand for goods and services is strong relative to the economy's capacity to supply them, businesses may find it easier to raise prices without losing as many sales. If demand is weak, customers may reduce spending or switch products, limiting some price increases. The supply shock and demand conditions can therefore interact. It would be misleading to classify every price rise following a disruption as purely a supply problem, or to assume that demand alone caused the initial shortage. An economy can experience several pressures at once.\n\nExpectations can also matter. Workers and firms form views about future prices when negotiating wages, setting prices and making contracts. If a temporary shock leads them to expect persistently high inflation, those expectations may influence later decisions and make inflation more persistent. This is a possible mechanism, not a claim that wages or expectations always produce a self-sustaining spiral. The outcome depends on the strength of demand, bargaining conditions, productivity and confidence that inflation will return to a lower rate. Evidence about actual behaviour is needed before attributing a particular episode to expectations.\n\nPolicy choices create another qualification. Monetary policy can influence aggregate demand through interest rates and financial conditions, but it cannot directly restore a damaged crop or immediately repair a disrupted supply chain. Tighter policy may reduce demand pressure and help contain inflation expectations, while also slowing spending and potentially increasing unemployment. Its effects take time and are uncertain. A policy response that ignores the source and likely duration of the shock risks imposing unnecessary costs, while a failure to address broad persistent pressures may allow inflation to remain elevated. The relevant judgement concerns the balance of risks rather than an assumption that one response is costless.\n\nThe distribution of costs matters too. Households spend different proportions of their income on essentials, and firms have different abilities to absorb higher costs. A temporary rise in a necessary expense can create serious hardship even if the overall inflation effect later fades. Conversely, persistent broad inflation makes planning and saving harder and can erode purchasing power when incomes do not keep pace. These effects reinforce the need to distinguish the initial price shock from its duration and spread.\n\nA temporary supply shock can therefore begin a period of inflation without inevitably making it persistent. A narrow disruption may mostly affect relative prices for a limited time, whereas broad cost pass-through, strong demand and changing expectations can extend the pressure. Policy can influence some of these channels but faces lags and trade-offs. A sound assessment uses evidence about the economy's response and avoids treating a single price movement as proof of a continuing general inflation process.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ec-practice-03-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "A supply shock can raise costs or reduce the supply of goods. Businesses may increase prices, especially when the affected input is used by many industries. Strong demand can make it easier for firms to pass on higher costs.\n\nA price rise for one item does not necessarily mean all prices will keep rising. If people expect future inflation to remain high, this can influence wage and price decisions. Interest rate changes can reduce demand, although they cannot immediately repair a disrupted supply.\n\nInflation may persist after a supply shock, but this depends on how widely costs spread and what happens to demand and expectations.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-03-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A supply shock can increase the price of goods and contribute to inflation.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -23159,6 +23469,57 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "23(b)",
                     "hscSection": "Section II 40 marks Attempt Questions 21–24 Allow about 1 hour and 15 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-ec-practice-08",
+                    "question": "Analyse how a negative production externality can lead to an inefficient market outcome.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis addressing the question, using precise economic concepts and relevant examples\n5-7 marks: Analyses relevant relationships using accurate economic concepts and examples\n3-4 marks: Describes relevant economic information with limited analysis\n1-2 marks: Makes a basic relevant economic statement",
+                    "keywords": [
+                      "negative externalities",
+                      "market failure"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-03",
+                      "ECO-12-04"
+                    ],
+                    "markerNotes": [
+                      "Reward the causal chain from unpriced external costs to the difference between private and social costs and inefficient output.",
+                      "Source: https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Externalities"
+                    ],
+                    "commonStudentErrors": [
+                      "Equating private costs with all social costs.",
+                      "Assuming a policy response automatically eliminates all damage."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-08-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "A negative production externality arises when an economic activity imposes a cost on others that is not fully reflected in the producer's private costs. The resulting market price can fail to signal the full cost of production, so an outcome that appears profitable to an individual firm may be costly to society.\n\nConsider a hypothetical factory whose production causes pollution affecting a nearby waterway. The factory considers costs such as materials, wages and equipment when deciding how much to produce. If the cost of the pollution to other water users is not borne by the factory, its private cost is lower than the total social cost. The difference is an external cost imposed on others. This is an illustrative mechanism, not a claim about an identified factory or a measured amount of pollution.\n\nWhen decisions are based on private rather than social costs, too much of the polluting activity may be produced relative to the quantity that would be chosen if the external cost were taken into account. This is a form of market failure: the price does not convey all relevant costs. The affected community may bear reduced water quality or costs of avoiding and repairing damage even though those costs do not appear in the firm's accounts.\n\nA government response such as regulation or a charge on pollution may encourage the producer to consider more of the social cost. Its effectiveness depends on design, information, enforcement and the availability of alternatives; setting a charge does not automatically remove all harm. Assessing the response requires comparison of benefits and costs, including distributional effects. The externality concept explains why private profitability and social desirability can diverge.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-08-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Pollution can impose costs on people other than the producer. This is an external cost and means social costs can be higher than private costs.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ec-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Pollution can impose costs on other people.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27708,6 +28069,57 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "23(c)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–24. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ec-practice-07",
+                    "question": "Analyse why changes in interest rates affect inflation indirectly and with a delay.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Support your response with relevant economic concepts and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Presents a sustained analysis addressing the question, using precise economic concepts and relevant examples\n5-7 marks: Analyses relevant relationships using accurate economic concepts and examples\n3-4 marks: Describes relevant economic information with limited analysis\n1-2 marks: Makes a basic relevant economic statement",
+                    "keywords": [
+                      "policy lags",
+                      "monetary policy"
+                    ],
+                    "linkedOutcomes": [
+                      "ECO-12-01",
+                      "ECO-12-04",
+                      "ECO-12-06"
+                    ],
+                    "markerNotes": [
+                      "Credit at least two transmission mechanisms and explanation of delay and uncertainty.",
+                      "Source: https://www.rba.gov.au/education/resources/explainers/the-transmission-of-monetary-policy.html"
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming every borrower faces an immediate identical repayment change.",
+                      "Treating interest rates as a direct solution to every supply disruption."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-07-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Changes in interest rates can influence inflation through several channels, but their effects are indirect and take time. The Reserve Bank of Australia describes monetary policy as working through spending, saving, asset prices and exchange rates rather than by directly setting the price of every product.\n\nWhen interest rates rise, borrowing generally becomes more expensive and saving may become more attractive. Some households with variable-rate debt face higher repayments and have less income available for other spending. Businesses may reconsider investments whose financing costs have increased. These changes can reduce aggregate demand relative to what it would otherwise have been, easing pressure on firms operating near capacity.\n\nInterest rates can also influence asset prices and the exchange rate. For example, changes in expected returns on Australian assets can affect demand for the Australian dollar, although exchange rates depend on many other domestic and international factors. An appreciation can make some imports cheaper in Australian dollars, affecting costs and consumer prices. It should not be assumed that a rate rise always causes an appreciation or that every price responds immediately.\n\nThe strength of the channels varies between borrowers, savers and firms. A household with a fixed-rate loan may experience the repayment effect later than one with a variable-rate loan. Monetary policy also cannot immediately repair a damaged crop or resolve a supply-chain interruption. Because the full effect on demand and inflation emerges with delays and uncertainty, decision-makers must consider future conditions as well as current inflation. Interest-rate policy can reduce broad demand pressure, but its effects and costs are distributed unevenly.",
+                        "feedback": "A sustained, supported response addressing the full demand of the question.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-07-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Higher interest rates can discourage borrowing and spending. Some borrowers have higher repayments, reducing their spending. These effects take time, and rates cannot directly fix every supply problem.",
+                        "feedback": "Relevant economic understanding is present, but the analysis and supporting evidence need more development.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ec-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Interest rates can influence spending and inflation.",
+                        "feedback": "Makes a relevant statement but needs further explanation and economic evidence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
