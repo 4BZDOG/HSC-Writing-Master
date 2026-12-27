@@ -3257,6 +3257,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-02",
+                    "question": "Analyse how the message uses social engineering to get past the company's technical security.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: An employee of Acme Freight receives this text message on a work phone.\n\n> **Payroll:** Your pay for this fortnight is ON HOLD because your bank details failed a check. Fix before 3 pm today or payment moves to next cycle: acme-payroll-verify.example/login\n\nThe company uses a firewall, antivirus software and email filtering.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses clearly how features of the message work on the reader and why each listed control may not stop it, linking them\n5 marks: Analyses several features and their effect, with some link to the controls\n4 marks: Explains how features of the message persuade the reader\n3 marks: Describes features of the message with a limited explanation\n2 marks: Identifies features of the message or names the threat\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "social engineering",
+                      "smishing",
+                      "urgency",
+                      "impersonation",
+                      "credentials"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-11-03"
+                    ],
+                    "markerNotes": [
+                      "This is smishing: phishing by text message. Antivirus software has no malicious file to detect when a person types their details into a web page.",
+                      "Email filtering does not see a text message, and a firewall on the company network does not protect a phone using mobile data."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing phishing in general without using this message.",
+                      "Assuming antivirus software stops a person typing their password into a fake page."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-02-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "This is smishing that targets the person instead of the company's systems. It claims to come from Payroll, a department the employee trusts and rarely questions. It creates fear by saying pay is on hold, which is personal and urgent, and the 3 pm deadline pushes the reader to act before checking with anyone. The link includes the company-style words payroll and verify, so a quick glance on a small phone screen may accept it as genuine.\n\nThe technical controls mostly miss it. Email filtering never sees a text message. The firewall protects the company network, but the phone may load the page over mobile data. Antivirus software looks for malicious files, while here the employee simply types their login or bank details into a web page, which looks like normal use. The attacker can then sign in with real credentials, so the access appears legitimate.\n\nThe weak point is therefore the decision made under pressure, which training and a way to check payroll messages would address.",
+                        "feedback": "Links each persuasive feature to why the controls do not stop it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-02-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The message pretends to be from Payroll so the employee trusts it. It says pay is on hold, which worries the person, and gives a deadline of 3 pm so they rush and click the link without thinking. The link leads to a fake login page where they would enter their password. This is called phishing and it tricks people.",
+                        "feedback": "Explains the persuasion but barely addresses the controls.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-02-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "It is a phishing text. It has a link and says to fix it before 3 pm.",
+                        "feedback": "Names the threat and identifies features.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -3734,6 +3786,58 @@
                         "answer": "The council's systems were hacked, so residents are unhappy.",
                         "feedback": "Provides some relevant information about the breach or its impacts, which meets the 1-mark row. To reach 2 marks, identify one or two impacts on residents or the council, with a reference to the scenario.",
                         "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-01",
+                    "question": "Evaluate the clinic's response to the breach in terms of its impact on patients, the business and its legal responsibilities.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "Hypothetical: A physiotherapy clinic with several branches found that a staff password had been used from overseas to copy 4,000 patient records, including contact details and injury histories. The clinic holds health information, so the Privacy Act 1988 applies to it. Its response so far was:\n\n| Days after discovery | Action |\n| --- | --- |\n| 1 | Reset the affected password |\n| 2 | Asked an IT contractor to check the logs |\n| 20 | Posted a short notice on its website saying that some data may have been seen |\n\nMulti-factor authentication has not been switched on.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a sustained, well-supported judgement on the response, weighing its strengths and failures against effects on patients, the business and legal duties, with specific improvements\n7 marks: Gives a well-supported judgement across patients, the business and legal duties, with improvements\n5-6 marks: Judges the response with some links to patients, the business or legal duties\n3-4 marks: Explains some effects of the response, with limited judgement\n2 marks: Describes impacts of the breach or actions taken\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "data breach",
+                      "notification",
+                      "Privacy Act",
+                      "multi-factor authentication",
+                      "reputation"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-11-07"
+                    ],
+                    "markerNotes": [
+                      "Under the Notifiable Data Breaches scheme an eligible breach must be assessed quickly (within 30 days at most) and, where serious harm is likely, affected people and the Office of the Australian Information Commissioner must be told as soon as practicable.",
+                      "The 30 days is a limit for assessing, not a delay allowed before notifying. Missing multi-factor authentication bears on the duty to take reasonable steps to protect the data. A website notice alone does not replace telling affected people directly where that is practicable."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing impacts of breaches in general without judging what this clinic did.",
+                      "Saying the law gives exactly 30 days to notify. The 30 days applies to assessing a suspected breach."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-01-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The clinic's response was weak overall, although its first step was sensible.\n\nResetting the password on day 1 probably stopped further copying through that account, which protects patients. It was too narrow, though. Without multi-factor authentication, another stolen password would give the same access, and there is no sign that other accounts or active sessions were checked.\n\nFor patients, the delay is the most serious failure. Injury histories and contact details can be used for convincing scam calls about treatment or insurance. A vague notice posted on day 20 does not tell people whether they are affected or what to watch for, so they could not protect themselves during those weeks.\n\nLegally, health information that has been copied by an unknown party is likely to cause serious harm. Under the Notifiable Data Breaches scheme the clinic should assess quickly and then notify affected patients and the Office of the Australian Information Commissioner as soon as practicable. A website notice on its own is unlikely to meet this when the clinic holds contact details.\n\nFor the business, the slow and unclear response risks a complaint, regulatory action, remediation costs and lost trust, which matters for a clinic that depends on repeat patients.\n\nThe clinic should have contained all accounts, switched on multi-factor authentication, contacted affected patients directly with clear advice, reported the breach and reviewed who can access full records.",
+                        "feedback": "Reaches a clear judgement and supports it across patients, business and law with specific improvements.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ec-practice-01-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The clinic did one good thing by resetting the password quickly, which stops that account being used again. However, it took until day 20 to say anything and the notice only said data may have been seen. Patients could be targeted by scams in that time because they did not know. The business may lose customers and could be in trouble under the Privacy Act because health information is sensitive. Multi-factor authentication should be switched on so a password alone is not enough. Overall the response was too slow.",
+                        "feedback": "Judges the response and links it to patients and the law, with limited depth.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-01-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The clinic reset the password, checked the logs and put a notice on its website. A data breach can make patients upset and damage the clinic's reputation.",
+                        "feedback": "Describes actions and one impact without judging them.",
+                        "band": 2
                       }
                     ]
                   }
@@ -5169,6 +5273,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-04",
+                    "question": "Recommend and justify a type of cloud storage arrangement for the veterinary group.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 8,
+                    "scenario": "Hypothetical: A veterinary group has four clinics. Its requirements are:\n\n| Data | Size | Requirement |\n| --- | --- | --- |\n| Client and patient records | 40 GB | Contains personal details and must be tightly controlled |\n| X-ray and ultrasound images | 2 TB, growing quickly | Needed at whichever clinic the animal visits |\n| Marketing photos and videos | 300 GB | Not sensitive |\n\nThe group has no full-time IT staff. One rural clinic has a slow and unreliable internet connection.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Recommends an arrangement and justifies it against all the data types and constraints, weighing at least one alternative\n6-7 marks: Justifies a suitable arrangement against most requirements\n4-5 marks: Explains features of an arrangement with some link to the scenario\n2-3 marks: Describes types of cloud storage\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "public cloud",
+                      "private cloud",
+                      "hybrid cloud",
+                      "scalability",
+                      "access control"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-11-08"
+                    ],
+                    "markerNotes": [
+                      "A hybrid arrangement, or public cloud with a synchronised local copy (under either label), can earn full marks if justified against the requirements.",
+                      "The rural clinic needs local caching or a synchronised local copy."
+                    ],
+                    "commonStudentErrors": [
+                      "Choosing private cloud for everything without noticing there are no IT staff to run it.",
+                      "Ignoring the slow connection at the rural clinic."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "I recommend a hybrid arrangement built mainly on a managed public cloud, with a small local copy at the rural clinic.\n\nThe images are the largest and fastest-growing data. Public cloud storage can expand as needed and the group pays for what it uses, so it avoids buying new drives every year, and any clinic can open an animal's scans. Marketing files also suit it because they are not sensitive.\n\nClient records need tighter control. A reputable cloud-based practice system with encryption, individual logins, multi-factor authentication, role-based permissions and data stored in Australia gives this without the group having to patch its own servers. That matters because there are no full-time IT staff.\n\nThe rural clinic is the weakness of a purely online design. A local device there should synchronise the day's appointments, records and recent images, then update the cloud when the connection allows, so work can continue during an outage.\n\nA private cloud would give more direct control of records, but the group would need to buy, secure, back up and maintain the hardware at a high cost without the skills to do it. Running everything on premises would also make sharing images between clinics harder. The hybrid arrangement meets access, growth and security needs, provided the contract confirms backups and the local copy is encrypted.",
+                        "feedback": "Justifies the choice against every requirement and weighs an alternative.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ec-practice-04-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The group should use public cloud storage. It is scalable so the images can keep growing and all four clinics can get to them over the internet. It is also cheaper because they do not need IT staff to look after servers. Client records should have passwords so only staff can see them. The rural clinic might have trouble because the internet is slow.",
+                        "feedback": "Explains a choice with some links but does not resolve the rural problem.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-04-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Public cloud is run by a company over the internet and private cloud is used by one organisation. Hybrid is both.",
+                        "feedback": "Describes types without recommending for the scenario.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -5772,6 +5928,58 @@
                         "answer": "Device C has four cables, so it is an important device.",
                         "feedback": "Identifies device C as a central device with four cables, which meets the 2-mark row. To reach 3 marks, describe its role as a connection point in the network.",
                         "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-12",
+                    "question": "Apply network theory to find the shortest route from the depot to the hospital, and explain what the closure of the road between B and C would change.",
+                    "verb": "APPLY",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A courier models its delivery area as a weighted graph. The weights are travel times in minutes, and roads can be used in both directions.\n\n| Road | Time |\n| --- | --- |\n| Depot to A | 4 |\n| Depot to B | 6 |\n| A to C | 7 |\n| B to C | 3 |\n| C to Hospital | 5 |\n| A to Hospital | 14 |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Finds the correct shortest route with working, then recalculates correctly after the closure and explains the effect on the network\n4 marks: Finds both routes with one minor error or limited explanation\n3 marks: Finds the correct shortest route with working\n2 marks: Calculates the times of some routes\n1 mark: Shows some understanding of graphs",
+                    "keywords": [
+                      "weighted graph",
+                      "shortest path",
+                      "nodes",
+                      "edges",
+                      "connectedness"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-11-05"
+                    ],
+                    "markerNotes": [
+                      "Before: Depot, B, C, Hospital = 14 minutes. Other routes: Depot, A, C, Hospital = 16; Depot, A, Hospital = 18; Depot, B, C, A, Hospital = 30.",
+                      "After closure the shortest is Depot, A, C, Hospital at 16 minutes."
+                    ],
+                    "commonStudentErrors": [
+                      "Choosing the route with the fewest roads instead of the smallest total time.",
+                      "Forgetting that the graph stays connected after the closure."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-12-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The routes from the depot to the hospital are:\n\n- Depot, A, Hospital: 4 + 14 = 18 minutes\n- Depot, A, C, Hospital: 4 + 7 + 5 = 16 minutes\n- Depot, B, C, Hospital: 6 + 3 + 5 = 14 minutes\n\nThe shortest is Depot, B, C, Hospital at 14 minutes, even though it uses more roads than the route through A alone.\n\nIf the edge between B and C is removed, the shortest route becomes Depot, A, C, Hospital at 16 minutes, 2 minutes longer. The graph is still connected, so every place can be reached, but B becomes a dead end reachable only from the depot, and more routes now depend on node C or the slow road from A.",
+                        "feedback": "Correct routes, working and effect.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-12-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Depot to B is 6, B to C is 3 and C to Hospital is 5, so the shortest route is 14 minutes. The other way through A is 18 minutes.",
+                        "feedback": "Finds the shortest route but not the effect of the closure.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The graph has places as nodes and roads as edges.",
+                        "feedback": "Basic understanding of graphs.",
+                        "band": 1
                       }
                     ]
                   }
@@ -7086,6 +7294,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-03",
+                    "question": "Assess the suitability of this network for protecting payment data and business files as they are transmitted and stored.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "Hypothetical: A café with a small office uses the network shown. The wireless access point uses one password, printed on the menu, for both customers and staff. The office computers are wired to the switch in the back room. Files on the server are not backed up and any device on the network can open the shared folder. The payment terminal encrypts card data before sending it. Files on the server are sent across the network unencrypted.\n\nStimulus: network diagram of the café.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a well-supported judgement on suitability, weighing what is protected against specific weaknesses in the diagram, with justified changes\n6-7 marks: Judges suitability with sound explanation of strengths, weaknesses and changes\n4-5 marks: Explains some strengths or weaknesses of the network, with limited judgement\n2-3 marks: Identifies or describes features or risks of the network\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "network segmentation",
+                      "encryption",
+                      "wireless access point",
+                      "firewall",
+                      "VLAN"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-11-03"
+                    ],
+                    "markerNotes": [
+                      "Encryption at the terminal protects card data in transit but not the other devices or the file server.",
+                      "Accept a separate guest network, subnet or VLANs for isolating customers (VLANs need a managed switch). A second access point on the same switch does not isolate them."
+                    ],
+                    "commonStudentErrors": [
+                      "Claiming card data is exposed in plain text even though the terminal encrypts it.",
+                      "Recommending only a stronger password while customers still share the network."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-03-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The network is poorly suited to protecting business files, although card data has some protection.\n\nBecause the terminal encrypts card data before sending it, someone capturing traffic on the café network should not be able to read card numbers. This is a real strength. The terminal still shares a flat network with every other device, so it can be probed or disrupted by any of them.\n\nThe main weakness is that customers and staff use one access point and a password printed on the menu. Anyone in or near the café joins the same network as the office computers and file server, because the single unmanaged switch cannot separate traffic. Files cross that network unencrypted, so they could be captured or, if shares are open, copied or encrypted by ransomware from an infected customer device.\n\nThe café should put customers on a separate guest network isolated from business devices, replace the unmanaged switch with a managed one so the terminal and office can sit on separate VLANs, give staff their own wireless password using WPA3, turn on encrypted file sharing and require logins on the server. A firewall rule should block guests from reaching internal addresses, and backups should be kept off the network.\n\nOverall it is suitable only for offering internet access, and these changes are low in cost compared with losing the business's files.",
+                        "feedback": "Weighs the protection of card data against specific weaknesses and justifies changes.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ec-practice-03-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The payment terminal encrypts card data, which is good. The problem is that customers use the same Wi-Fi as staff and the password is on the menu, so a customer could get to the file server. Files are not encrypted so someone could read them. The café should have a separate guest Wi-Fi and encrypt the files. This would make the network safer.",
+                        "feedback": "Explains strengths and weaknesses with some changes but little judgement.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-03-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The network has a router, a switch and Wi-Fi. The password is on the menu so people can hack it.",
+                        "feedback": "Identifies features and a risk.",
+                        "band": 2
+                      }
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-ec-practice-03",
+                      "alt": "Network diagram: an internet connection goes to a router, then to one unmanaged switch. The switch connects a payment terminal, two office computers, a file server and one wireless access point. Customers and staff both use the access point.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ec-practice-network.png"
+                    }
                   }
                 ]
               }
@@ -8851,6 +9117,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-05",
+                    "question": "Analyse how the design of this chart creates bias in the message it gives the audience. Use values from the chart and the information provided.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A lobby group publishes this chart about complaints to a bus company. Over the same four months the number of passenger trips a month rose from 100,000 to 120,000. The chart does not mention passenger numbers and shows only January to April.\n\nStimulus: column chart of monthly complaints.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses clearly how several design choices distort the message, using values from the chart and scenario to show the true picture\n5 marks: Analyses several design choices with some supporting values\n4 marks: Explains how design choices mislead the audience\n3 marks: Describes features of the chart with limited explanation\n2 marks: Identifies features that may mislead\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "bias",
+                      "truncated axis",
+                      "data visualisation",
+                      "context",
+                      "audience"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-07"
+                    ],
+                    "markerNotes": [
+                      "Complaints rose from 490 to 510, about 4 per cent.",
+                      "Complaints per 1,000 trips fell from 4.9 to 4.25."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the values on the chart are false. They are accurate but presented misleadingly.",
+                      "Not using the passenger numbers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-05-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The values are accurate but the design makes a small change look dramatic and hides that the service may have improved.\n\nStarting the vertical axis at 480 means the January column is 10 units tall and the April column is 30, so April looks three times as large. In fact complaints rose from 490 to 510, only about 4 per cent.\n\nThe title, Complaints are exploding, tells readers what to conclude before they read any values and uses emotive language that the data does not support.\n\nLeaving out passenger numbers removes the context needed to compare months. Trips rose 20 per cent, so complaints per 1,000 trips fell from 4.9 to 4.25. The fair message is that complaints grew more slowly than use.\n\nShowing only four months also stops the audience judging whether this is normal seasonal change. Together these choices favour the lobby group's argument. A fairer chart would start at zero, show complaints per 1,000 trips over at least a year and use a neutral title.",
+                        "feedback": "Shows the distortion with calculations and gives the fair reading.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-05-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The chart is biased because the axis starts at 480 and not at zero, which makes the columns look very different when the numbers are close. The title says complaints are exploding, which is emotive and makes people think it is really bad. It also leaves out how many passengers there were, so people do not know if it is a fair comparison.",
+                        "feedback": "Explains three design choices without using the values to show the true picture.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-05-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The axis does not start at zero and the title is exaggerated.",
+                        "feedback": "Identifies two misleading features.",
+                        "band": 2
+                      }
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-ec-practice-05",
+                      "alt": "Column chart titled Complaints are exploding. The vertical axis starts at 480. Columns show January 490, February 495, March 502 and April 510.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/ec-practice-chart.png"
+                    }
                   }
                 ]
               }
@@ -13081,6 +13405,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-08",
+                    "question": "Analyse how the change in data scale affects the storage and processing the utility needs. Use figures from the table in your answer.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A water utility is replacing manual meter readings with smart meters.\n\n| | Now | With smart meters |\n| --- | --- | --- |\n| Meters | 50,000 | 50,000 |\n| Readings per meter | 1 every 3 months | 1 every 15 minutes |\n| Size of one reading | 100 bytes | 100 bytes |\n| Use of data | Quarterly bills | Bills and leak alerts within an hour |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses clearly how the growth in volume and the need for timely alerts change storage and processing, using calculations from the table\n5 marks: Analyses the effect on storage and processing with some figures\n4 marks: Explains effects of more frequent data on storage or processing\n3 marks: Describes some effects with limited support\n2 marks: Identifies changes in the data\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "data volume",
+                      "streaming",
+                      "real-time processing",
+                      "data storage",
+                      "scalability"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-05"
+                    ],
+                    "markerNotes": [
+                      "Now: 200,000 readings a year, about 20 MB. With smart meters: 4.8 million a day, about 480 MB a day or about 175 GB a year, before indexes and backups.",
+                      "The leak alert requires stream, micro-batch or near real-time processing."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the number of meters causes the growth. It does not change.",
+                      "Confusing megabytes and gigabytes."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-08-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The number of meters stays the same, but frequency changes the scale completely. Now there are 200,000 readings a year, about 20 MB. With one reading every 15 minutes there are 96 per meter a day, or 4.8 million readings and about 480 MB a day, roughly 175 GB a year. That is over 8,000 times more data before indexes and backups.\n\nStorage must therefore grow continuously, so scalable storage such as cloud or distributed storage suits it better than a fixed server. The utility needs a retention policy, for example keeping detailed readings for a set period and then summarising them.\n\nProcessing changes in kind as well as size. Quarterly billing can run as a batch job, but a leak alert within an hour means data must be checked as it arrives. The system needs to ingest about 56 readings a second on average, more if meters report together, compare each with the household's usual use and raise alerts. This calls for stream processing alongside the batch billing, plus a reliable network and buffering so readings are not lost.",
+                        "feedback": "Calculates the change and links it to both storage and processing.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-08-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "There will be a lot more data because readings happen every 15 minutes instead of every 3 months. The company will need more storage, probably in the cloud so it can keep growing. It will also need faster processing because leak alerts have to be sent within an hour, so it cannot wait until the end of the quarter.",
+                        "feedback": "Explains both effects without figures.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-08-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Readings change from every 3 months to every 15 minutes, so there is more data.",
+                        "feedback": "Identifies the change.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -14367,6 +14743,58 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-06",
+                    "question": "Construct spreadsheet formulas for cells B10 and B11 to find the number of North region orders over $200 and the total value of all North region orders. Then describe the conditional formatting rule that would highlight every order over $200.",
+                    "verb": "CONSTRUCT",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A wholesaler records its orders in a spreadsheet. The data is in rows 2 to 7.\n\n| | A (Customer) | B (Region) | C (Amount $) |\n| --- | --- | --- | --- |\n| 2 | Ngo | North | 250 |\n| 3 | Patel | South | 310 |\n| 4 | Ryan | North | 180 |\n| 5 | Sato | North | 420 |\n| 6 | Vella | East | 90 |\n| 7 | Ward | North | 200 |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Constructs both formulas correctly and describes a correct formatting rule with its range and condition\n4 marks: Constructs both formulas and a formatting rule with one minor error, or both formulas correctly with a vague or missing rule\n3 marks: Constructs one correct formula and a second formula or rule that is mostly correct\n2 marks: Constructs one correct formula, or partly correct formulas or rule\n1 mark: Shows some relevant spreadsheet knowledge",
+                    "keywords": [
+                      "COUNTIFS",
+                      "SUMIF",
+                      "conditional formatting",
+                      "criteria",
+                      "cell range"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-05"
+                    ],
+                    "markerNotes": [
+                      "B10 should give 2 (Ngo and Sato). An order of exactly $200 is not over $200.",
+                      "B11 should give 1050."
+                    ],
+                    "commonStudentErrors": [
+                      "Using >=200, which counts Ward and gives 3.",
+                      "Using COUNTIF with two conditions."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-06-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "B10: `=COUNTIFS(B2:B7,\"North\",C2:C7,\">200\")`, which gives 2.\n\nB11: `=SUMIF(B2:B7,\"North\",C2:C7)`, which gives 1050.\n\nConditional formatting: select C2:C7 and add a rule that highlights cells where the value is greater than 200, choosing a fill colour. To highlight the whole order row instead, select A2:C7 and use the custom formula `=$C2>200`, where the dollar sign keeps the test on column C for every row. Ward's order of exactly 200 is not highlighted.",
+                        "feedback": "Both formulas and the rule are correct.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-06-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "B10: `=COUNTIFS(B2:B7,\"North\",C2:C7,\">=200\")`\n\nB11: `=SUMIF(B2:B7,\"North\",C2:C7)`\n\nUse conditional formatting to make big orders green.",
+                        "feedback": "One formula is correct; the other includes exactly 200 and the rule is vague.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Use SUM on column C to add up the orders.",
+                        "feedback": "Shows limited spreadsheet knowledge.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15076,6 +15504,58 @@
                         "mark": 1,
                         "answer": "A data dictionary lists the fields in a database.",
                         "feedback": "Provides some relevant information about data dictionaries, with no entries constructed for these fields. Reaches the 1-mark row.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ec-practice-07",
+                    "question": "Construct an SQL query that lists the name of each student enrolled in the Robotics club and their year, ordered by year from highest to lowest and then by name.",
+                    "verb": "CONSTRUCT",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A school stores club enrolments in two tables.\n\n**Student**\n\n| StudentID | Name | Year |\n| --- | --- | --- |\n| 1 | Amara | 11 |\n| 2 | Ben | 12 |\n| 3 | Chen | 12 |\n| 4 | Dana | 12 |\n\n**Enrolment**\n\n| EnrolmentID | StudentID | Club |\n| --- | --- | --- |\n| 10 | 1 | Robotics |\n| 11 | 2 | Debating |\n| 12 | 3 | Robotics |\n| 13 | 4 | Robotics |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Constructs a fully correct query that selects the two fields, joins on StudentID, filters to Robotics and sorts on both fields in the right directions\n4 marks: Constructs a substantially correct query with one minor error\n3 marks: Constructs a query that joins the tables and filters or sorts correctly\n2 marks: Constructs a query that correctly selects and filters from one table or attempts the join\n1 mark: Shows some understanding of SQL",
+                    "keywords": [
+                      "SELECT",
+                      "JOIN",
+                      "WHERE",
+                      "ORDER BY",
+                      "foreign key"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-08"
+                    ],
+                    "markerNotes": [
+                      "The result is Chen (12), Dana (12), then Amara (11). A query with no ORDER BY earns at most 3 marks.",
+                      "Accept either JOIN syntax or a WHERE clause that matches StudentID."
+                    ],
+                    "commonStudentErrors": [
+                      "Leaving out the join condition, which pairs every student with every enrolment.",
+                      "Leaving Robotics without quotation marks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-07-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "```sql\nSELECT Student.Name, Student.Year\nFROM Student\nJOIN Enrolment ON Student.StudentID = Enrolment.StudentID\nWHERE Enrolment.Club = 'Robotics'\nORDER BY Student.Year DESC, Student.Name ASC;\n```",
+                        "feedback": "Meets every requirement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ec-practice-07-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "```sql\nSELECT Name, Year\nFROM Student, Enrolment\nWHERE Student.StudentID = Enrolment.StudentID AND Club = 'Robotics';\n```",
+                        "feedback": "Joins and filters correctly but does not sort.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "```sql\nSELECT * FROM Student\n```",
+                        "feedback": "Basic selection only.",
                         "band": 1
                       }
                     ]
@@ -15819,6 +16299,58 @@
                       }
                     ],
                     "isPastHSC": false
+                  },
+                  {
+                    "id": "prompt-ec-practice-09",
+                    "question": "Explain how the inference engine uses forward chaining to reach a recommendation for the facts given, including why any rule is not used.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: An expert system helps a garden centre give advice. Its knowledge base holds these rules:\n\n| Rule | IF | THEN |\n| --- | --- | --- |\n| R1 | leaves are yellow AND soil is wet | drainage is poor |\n| R2 | leaves are yellow AND soil is dry | plant needs water |\n| R3 | drainage is poor | risk of root rot |\n| R4 | risk of root rot AND plant is in a pot | advise repotting with free-draining mix |\n\nA customer reports that the leaves are yellow, the soil is wet and the plant is in a pot.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how forward chaining starts from the facts and fires rules in turn, adding each new fact, to reach the recommendation, and why R2 does not fire\n5 marks: Explains the chain of rules to the recommendation with one minor gap\n4 marks: Explains most of the chain of rules\n3 marks: Describes forward chaining with a limited link to the rules\n2 marks: Identifies relevant rules or the recommendation\n1 mark: Makes a relevant statement about expert systems",
+                    "keywords": [
+                      "inference engine",
+                      "forward chaining",
+                      "knowledge base",
+                      "rules",
+                      "facts"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-04"
+                    ],
+                    "markerNotes": [
+                      "The order is R1, then R3, then R4.",
+                      "R2 does not fire because the soil is not dry."
+                    ],
+                    "commonStudentErrors": [
+                      "Working backwards from the advice, which is backward chaining.",
+                      "Forgetting that the conclusion of one rule becomes a fact for the next."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-09-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Forward chaining starts with the known facts and applies rules until no new conclusions follow. The working memory first holds three facts: leaves are yellow, soil is wet and the plant is in a pot.\n\nThe inference engine compares these with the conditions of each rule. R1 matches because both of its conditions are true, so it fires and adds the new fact that drainage is poor. R2 does not fire because the soil is wet, not dry.\n\nThe new fact now satisfies R3, which adds risk of root rot. With that fact and the fact that the plant is in a pot, both conditions of R4 are true, so it fires and the system advises repotting with a free-draining mix.\n\nNo other rule can add anything, so the process stops. Each conclusion became a fact that allowed the next rule to fire, moving from data towards a result.",
+                        "feedback": "Traces every step and explains why R2 is not used.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-09-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The system looks at the facts the customer gives. Yellow leaves and wet soil match rule 1 so drainage is poor. Then rule 3 says there is a risk of root rot. Then rule 4 says to repot the plant.",
+                        "feedback": "Gives the chain but says little about how facts are added.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ec-practice-09-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "It uses R1 and R4 to tell the customer to repot.",
+                        "feedback": "Identifies rules and the outcome.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17136,6 +17668,58 @@
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "16(b)"
+                  },
+                  {
+                    "id": "prompt-ec-practice-10",
+                    "question": "Discuss the social and ethical issues the council should consider before using this system to choose which households to inspect.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 8,
+                    "scenario": "Hypothetical: A council plans to use a machine learning system to predict which households are putting the wrong items in recycling bins. It was trained on five years of inspection records. Most past inspections were in three suburbs with many rental properties. Households the system flags will be inspected and may have their recycling service suspended.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Discusses several social and ethical issues in depth, linked to the training data and consequences, considering benefits and ways to manage the risks\n6-7 marks: Discusses relevant issues with sound links to the scenario and some balance\n4-5 marks: Explains some issues with limited development\n2-3 marks: Identifies or describes issues in general terms\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "bias",
+                      "transparency",
+                      "privacy",
+                      "accountability",
+                      "human oversight"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-07"
+                    ],
+                    "markerNotes": [
+                      "The central issue is that past inspection locations, not only behaviour, shape the training data, so the bias can reinforce itself.",
+                      "Points for and against use are both needed for the top band."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about privacy alone.",
+                      "Saying the computer is objective because it uses data."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-10-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The system could save money and reduce contamination by directing inspectors where problems are likely, which benefits the whole community. Whether that is fair depends on how it is built and used.\n\nThe biggest concern is bias. Because most past inspections happened in three suburbs, the records show more offences there partly because people looked there. The model may learn that living in those suburbs, or renting, predicts wrongdoing. It will then send inspectors back, find more problems and appear to confirm itself, while similar households elsewhere are missed. Renters, who may include lower-income residents, would carry an unfair share of suspension.\n\nTransparency and accountability also matter. A household should be told why it was selected, be able to challenge a result and know which officer is responsible. A suspension should never follow from a prediction alone, only from evidence checked by a person.\n\nPrivacy is a further issue if address records are linked with tenancy or other data that residents did not give for this purpose. The council should collect only what it needs and tell residents how it is used.\n\nSocially, people who feel targeted may lose trust in the council, and multi-unit blocks with shared bins could punish residents for others' mistakes.\n\nThe council should test results across suburbs and tenure types, add random inspections everywhere to correct the data, publish how the system is used and offer education before any penalty. With these safeguards it may be reasonable as a guide, but not as the decision maker.",
+                        "feedback": "Develops several linked issues and weighs benefit against risk with safeguards.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ec-practice-10-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The system could be biased because most inspections were in three suburbs, so it will probably keep choosing houses there. That is unfair on renters who live in those places. There are also privacy issues with using household records. People should be able to appeal if they are flagged. The council should check the system is fair before using it.",
+                        "feedback": "Explains relevant issues with limited development.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-10-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "There could be privacy and bias problems with the system, and people might not like being inspected.",
+                        "feedback": "Identifies issues only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -20094,6 +20678,58 @@
                     "isPastHSC": true,
                     "hscYear": 2026,
                     "hscQuestionNumber": "20(b)"
+                  },
+                  {
+                    "id": "prompt-ec-practice-11",
+                    "question": "Recommend and justify a development approach for this project.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 8,
+                    "scenario": "Hypothetical: A regional food bank wants a new system to manage donations and deliveries. Food safety records must meet fixed rules that are already well documented. Volunteers need a phone app for delivery runs, but staff are unsure what it should look like. A grant pays for the project in two stages and the funder wants a written plan before releasing the first payment. One developer and two part-time staff are available for six months.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Recommends an approach and justifies it against the requirements, funding, users and resources, weighing at least one alternative\n6-7 marks: Justifies a suitable approach against most of these factors\n4-5 marks: Explains features of an approach with some link to the project\n2-3 marks: Describes development approaches\n1 mark: Makes a relevant statement",
+                    "keywords": [
+                      "agile",
+                      "waterfall",
+                      "hybrid approach",
+                      "requirements",
+                      "feedback"
+                    ],
+                    "linkedOutcomes": [
+                      "EC-12-09"
+                    ],
+                    "markerNotes": [
+                      "A hybrid (WAgile) approach fits well, but a justified Agile choice with an initial plan can also reach full marks.",
+                      "The funder’s written plan and the two payments should be addressed."
+                    ],
+                    "commonStudentErrors": [
+                      "Choosing Agile and saying it needs no documentation.",
+                      "Describing approaches without applying them."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ec-practice-11-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "I recommend a hybrid approach: a short Waterfall-style planning stage followed by Agile development in short iterations.\n\nThe food safety records follow fixed, documented rules, so their requirements can be specified, signed off and tested against a checklist at the start. That gives the funder the written plan, budget and milestones it needs before the first payment, and the two payments can match two clear stages: the records system first, then the delivery app.\n\nThe app is different because staff are unsure what it should do. Building it in two-week iterations lets volunteers try a simple version on real delivery runs and ask for changes while they are still cheap. With one developer, a prioritised list also means the most important features are finished even if six months is not enough for everything.\n\nPure Waterfall would force the team to guess the app's design early, and volunteers might only see it at the end. Pure Agile would cope with the app but gives the funder less certainty and risks treating safety rules as something to discover later.\n\nThe hybrid approach depends on the part-time staff being available to give feedback, so their time should be written into the plan, along with a fixed date to stop adding features and test the whole system together.",
+                        "feedback": "Justifies against every factor and compares both alternatives.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ec-practice-11-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "They should use Agile because staff do not know what the app should look like, so they can get feedback after each sprint and change it. It works well for a small team. Waterfall would be bad because you cannot go back easily. They would still need to write a plan for the funder.",
+                        "feedback": "Explains a choice with some links but little weighing.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ec-practice-11-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Waterfall goes through stages in order and Agile uses sprints.",
+                        "feedback": "Describes approaches only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
