@@ -15785,6 +15785,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-02",
+                    "question": "You have been engaged as a consultant to Ridgeway Kitchens. Write a business report to the owners in which you:\n\n- analyse the causes of its late and faulty installations using the information provided\n- recommend operations strategies to improve performance\n- explain how the success of these strategies could be measured.",
+                    "verb": "RECOMMEND",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Ridgeway Kitchens makes and installs custom kitchens.\n\n| Measure | Two years ago | Last year |\n| --- | --- | --- |\n| Kitchens installed | 180 | 240 |\n| Installed by the promised date | 88% | 61% |\n| Jobs needing a return visit to fix faults | 7% | 16% |\n| Average days of board stock held | 20 | 45 |\n\nJobs are scheduled on a whiteboard. Board is ordered when a worker notices the rack is low. One saw cuts all panels, and finished parts are checked only on site.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Writes in business report format and analyses the causes using the data, recommends well-integrated operations strategies with implementation issues and specific measures; uses the data throughout; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes operations or the business in general terms, with little application\n1-4 marks: Makes limited relevant points about operations or the business",
+                    "keywords": [
+                      "sequencing and scheduling",
+                      "quality management",
+                      "inventory management",
+                      "transformation processes",
+                      "performance objectives"
+                    ],
+                    "linkedOutcomes": [
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Causes include growth without capacity planning, informal scheduling and ordering, a single-saw bottleneck and inspection only at the end.",
+                      "Accept any sound set of strategies that is tied to these causes."
+                    ],
+                    "commonStudentErrors": [
+                      "Recommending marketing to solve an operations problem.",
+                      "Listing strategies without measures."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-02-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Business report: improving installation performance at Ridgeway Kitchens\n\nExecutive summary\nOutput has grown by a third, from 180 to 240 kitchens, but the operations system has not changed with it. On-time installation has fallen from 88 to 61 per cent and return visits have more than doubled from 7 to 16 per cent. This report recommends planned scheduling, quality checks before despatch and controlled ordering.\n\nAnalysis of causes\nScheduling is informal. A whiteboard cannot show which tasks depend on others, how long each takes or what happens when one job slips. With about five kitchens to be installed each week, promised dates are likely being set without checking capacity.\n\nThe single saw is a probable bottleneck, since every panel for every job passes through it. A breakdown, or one complex job, delays all work behind it.\n\nOrdering is reactive. Board is ordered when someone notices the rack is low, so the right colour may be missing even though average stock has risen from 20 to 45 days. The business appears to be holding more of what it does not need while running out of what it does, which also ties up cash and space.\n\nQuality is checked only on site. A wrongly cut or drilled panel is found when the installer is in the customer's home, causing a return visit that takes time from the next job. Faults and lateness therefore reinforce each other.\n\nRecommended strategies\nFirst, introduce scheduling software with a Gantt chart for each job and a combined view of saw, assembly and installation hours. Critical path analysis should identify the tasks that fix the completion date, such as measuring, design approval, benchtop supply and cabinet assembly. Dates should be promised only when capacity exists. A short daily meeting would update progress and give customers early warning.\n\nSecond, relieve the bottleneck. Group jobs that use the same board to reduce changes at the saw, schedule its maintenance and compare the cost of a second or computer-controlled saw with outsourced cutting for peak weeks.\n\nThird, build quality into the process. Each panel should be labelled against the job drawing and each kitchen checked, and partly dry-assembled where practical, before it leaves. Recording every fault by cause would show whether errors start in measuring, design, cutting or assembly, supporting continuous improvement.\n\nFourth, manage inventory from the schedule. Common white board and hardware should have set reorder points, while special colours should be ordered for particular jobs with agreed supplier lead times. This should reduce stock without causing shortages.\n\nImplementation\nStaff may resist if they see checks as blame or software as extra work. Owners should involve installers and factory staff in designing the checklist, train them and start with scheduling and despatch checks, which cost little. Major equipment should follow only once data shows the saw is still the limit. Owners may need to slow new bookings for a short period, which will reduce revenue but protect reputation.\n\nMeasuring success\nReport monthly: on-time installations, with a target of 90 per cent within a year; return visits, below 7 per cent; days of board stock, about 20 to 25; jobs delayed by missing material; saw hours used against hours available; and customer feedback. Each should be compared with last year's figures.\n\nEffects on other functions\nThese changes reach beyond operations. Finance will need to fund software, training and possibly equipment, while fewer return visits and less excess stock should improve cash flow. Sales staff must promise only dates the schedule can support, and marketing can use a reliable completion date as a point of difference. Human resources will need to train staff, recognise careful work and consider whether extra hours at peak times are safe and properly paid. Customers should be told promptly when a date is at risk, because honest communication reduces complaints and protects the reputation that brought the growth in orders.\n\nRisks\nThe main risk is that staff continue to use the whiteboard and software records fall out of date. One person should own the schedule, with a simple weekly review to confirm that it matches work on the floor. A second risk is that extra checking slows despatch, so the time taken should be recorded and the checklist kept short.\n\nConclusion\nThe problems come from a growing business running on informal methods. Planning, checking and ordering should be fixed before spending heavily on equipment or seeking further growth.",
+                        "feedback": "A clear report that diagnoses causes from the data, integrates strategies and sets measurable targets.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-02-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Business report for Ridgeway Kitchens\n\nProblems\nRidgeway installed 240 kitchens last year instead of 180, but only 61 per cent were on time and 16 per cent needed a return visit. The whiteboard is not a good way to schedule. There is only one saw, which could cause delays. Parts are only checked on site so mistakes are found too late. Stock has gone up to 45 days.\n\nRecommendations\nThe business should use Gantt charts to plan each job so staff know what has to be done and when. It should check the kitchen parts in the factory before delivery, which is part of quality management and will reduce return visits. It should use an inventory system so that board is ordered before it runs out and too much stock is not held. It could also buy a second saw to remove the bottleneck, although this is expensive. Staff would need training.\n\nThe causes are connected to growth. More kitchens are going through the same process, so each delay affects the jobs behind it. Because faults are only found during installation, the installer has to go back another day, which takes time away from the next customer. Holding 45 days of board also uses cash that could be spent on improvements.\n\nThe owners should start with the changes that cost the least, such as the factory check and a schedule that everyone can see, before buying a saw. They should explain the changes to staff and ask for their ideas, because the workers know where the delays happen. This should help the business deliver on the promised date more often and protect its reputation.\n\nMeasuring success\nThe owners can check the percentage of kitchens installed on time, the number of return visits and the days of stock. These should improve if the strategies work.",
+                        "feedback": "Sound report with relevant strategies and measures; the causes are not analysed in depth.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-02-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Ridgeway Kitchens has been late and has faults. It should improve its operations by having better scheduling and better quality. It could get new technology and train the workers. This would make customers happier. They could check if customers are happy.",
+                        "feedback": "General suggestions with almost no use of the data.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -20388,6 +20441,59 @@
                     "hscYear": 2016,
                     "hscQuestionNumber": "23(b)",
                     "hscSection": "Section II (40 marks). Attempt Questions 21–25. Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-practice-01",
+                    "question": "Discuss the use of outsourcing as an operations strategy. In your answer, refer to Harbourline Apparel or a business you have studied.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Harbourline Apparel designs school and work uniforms and sews them in its own workshop in regional New South Wales with 60 employees. Orders peak sharply in December and January, when delivery is often late. A manufacturer overseas has offered to sew all garments at 35 per cent lower unit cost, with a minimum order of 5,000 units and a lead time of 14 weeks.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Discusses advantages and disadvantages of outsourcing in depth, weighing them for the business and reaching a supported position; applies the business information provided or a studied business and contemporary issues; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes outsourcing or operations in general terms, with little application\n1-4 marks: Makes limited relevant points about outsourcing or operations",
+                    "keywords": [
+                      "outsourcing",
+                      "cost leadership",
+                      "quality management",
+                      "supply chain",
+                      "corporate social responsibility"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Stronger responses separate what could be outsourced, such as peak overflow, from what should stay in house.",
+                      "The long lead time and minimum order conflict with a seasonal, school-specific product."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating lower unit cost as the whole saving and ignoring freight, inventory and rework.",
+                      "Writing about outsourcing in general without using the lead time or order size."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-01-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Outsourcing is the use of another business to perform an activity that could be done in house. For Harbourline Apparel it offers a large reduction in sewing cost, but it also changes what the business can promise its customers. The strategy is worthwhile only if it is matched to the performance objectives that matter in the uniform market: dependability, quality and flexibility as well as cost.\n\nThe clearest advantage is cost. A unit cost 35 per cent lower would improve gross profit or allow sharper tenders for school and employer contracts, supporting a cost leadership position. It would also turn some fixed costs, such as wages, machinery and floor space for sewing, into variable costs that rise and fall with orders. A specialist manufacturer may have automated cutting and greater economies of scale that a workshop of 60 people cannot justify. Outsourcing could also relieve the December and January bottleneck, freeing managers to concentrate on design, fitting and customer service, where Harbourline is likely to differentiate itself.\n\nThe saving on the quoted price is not the whole saving, however. Freight, import costs, inspection and the cost of holding stock must be added. The minimum order of 5,000 units suits high volume, standard garments, but uniforms vary by school, colour, logo and size. Large runs risk surplus stock that cannot be sold to anyone else, particularly if a school changes its design.\n\nThe 14 week lead time is the most serious weakness. Current problems occur because demand is concentrated and deliveries are often late. An overseas order would need to be placed by about September on a forecast. If a popular size runs out in January, a replacement batch would not arrive until April. Dependability and speed could therefore become worse even though capacity has increased.\n\nQuality is also harder to control at a distance. Harbourline can currently see a fault on the line and correct it the same day. With a supplier it would need clear specifications, approved samples, inspection before shipping and contract remedies. Rework on a shipment that has already arrived could miss the school year.\n\nThere are social and ethical consequences. Sewing jobs are likely to be lost in a regional town, which may damage morale among remaining staff and the firm's reputation with local schools. Skills that took years to build would be difficult to recover if the supplier failed or raised prices. Management must also check the supplier's working conditions and safety standards, because customers will hold Harbourline responsible for how its uniforms are made. Supply chain disruption, such as port delays or exchange rate movements, adds further risk.\n\nA partial strategy answers most of these concerns. Harbourline could outsource high volume items that change little, such as plain shorts and polo shirts, ordering them well before the peak. Its workshop would then sew school-specific garments, urgent reorders and unusual sizes. This lowers average cost and adds peak capacity while keeping flexibility and some local employment. It would still require the business to meet the minimum order, so demand for the standard items should be checked against past sales first, and a smaller supplier sought if it cannot.\n\nOutsourcing also affects the other key business functions. Finance would have to pay for large orders months before the uniforms are sold, tying up cash in stock and possibly requiring short-term borrowing during the quieter part of the year. Marketing could use the lower cost to reduce prices or win larger contracts, but could no longer promise quick alterations or late additions with the same confidence. Human resources would face redundancy obligations, consultation and the retention of the people who stay. These effects mean the decision cannot be made by operations alone. Management should compare the full cost and cash flow of each option over at least two school years before signing, and should begin with a small trial order to test quality, communication and delivery while the existing workshop is still able to cover any shortfall.\n\nOverall, moving all sewing overseas is unlikely to suit Harbourline. Its advantage rests on supplying particular customers reliably at a fixed time of year, and the minimum order and lead time work directly against that. Selective outsourcing, supported by forecasting, quality checks and an ethical supplier agreement, is a sound operations strategy. Its success should be measured by on-time delivery, defect rates and total cost per garment, not by the quoted unit price alone.",
+                        "feedback": "Sustained discussion that weighs both sides, uses the data and reaches a supported position.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-01-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Outsourcing means getting another business to do some of the work. Harbourline could outsource its sewing to an overseas manufacturer.\n\nAn advantage is that the unit cost is 35 per cent lower. This would increase profit and make Harbourline more competitive on price. The manufacturer would probably be large and have economies of scale. Harbourline could also handle more orders in December and January and managers could focus on design.\n\nThere are also disadvantages. The lead time is 14 weeks, so Harbourline would have to order a long time before it knows what schools need. If it runs out of a size, it cannot get more quickly. The minimum order of 5,000 units means it may be left with stock. Quality could be harder to check because the factory is far away. Workers in the regional town may lose their jobs, which could hurt the business's reputation. It also needs to make sure the overseas workers are treated properly.\n\nOutsourcing is linked to the performance objectives of operations. Cost would improve, and capacity would increase at the busiest time, so Harbourline might accept more contracts. Speed and flexibility would probably get worse, because a school that changes its logo or runs short of a size could not be supplied from overseas in time. Dependability would depend on the supplier and on shipping.\n\nThe other functions would be affected too. Finance would need to pay for large orders in advance and marketing would need to be careful about what delivery dates it promises. Human resources would have to manage redundancies and the concerns of the staff who remain.\n\nHarbourline should consider outsourcing only some products, such as basic items, and keep making special orders itself. This would save some money but still allow it to respond quickly. Overall outsourcing has benefits but also risks, and it should be careful.",
+                        "feedback": "Covers both sides with links to the data, but the analysis of objectives and the judgement are less developed.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-01-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Outsourcing is when a business pays another company to do a job. It can be cheaper and the business can focus on other things. It can also have problems such as lower quality, delays and people losing their jobs. Harbourline could outsource its sewing to save money but it should think about the quality.",
+                        "feedback": "General description with little application.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -25575,6 +25681,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-04",
+                    "question": "You have been engaged as a marketing consultant. Write a report to the owner of Saltbush Outdoor in which you:\n\n- analyse the current situation of the business using a SWOT analysis\n- recommend marketing strategies to achieve the owner's objective\n- explain how the plan should be monitored and controlled.",
+                    "verb": "RECOMMEND",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Saltbush Outdoor hires out kayaks and paddleboards from a riverside shed. The owner's objective is to raise annual revenue by 20 per cent without building a second site.\n\n| | Summer half (October to March) | Winter half (April to September) |\n| --- | --- | --- |\n| Share of annual revenue | 78% | 22% |\n| Weekend equipment in use | 95% | 30% |\n| Weekday equipment in use | 45% | 10% |\n\nCustomer reviews average 4.8 out of 5. Bookings are by phone only. A larger hire chain plans to open 5 km away. The business has $15,000 to spend.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Writes in business report format and analyses the situation accurately, recommends integrated strategies that fit the objective, data and budget, and explains specific monitoring and controls; uses the data throughout; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes marketing or the business in general terms, with little application\n1-4 marks: Makes limited relevant points about marketing or the business",
+                    "keywords": [
+                      "situational analysis",
+                      "SWOT",
+                      "market segmentation",
+                      "e-marketing",
+                      "developing marketing strategies"
+                    ],
+                    "linkedOutcomes": [
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Idle capacity may be accepted as a weakness or as part of an opportunity. Spare capacity is on weekdays and in winter, so extra summer weekend demand cannot add much revenue.",
+                      "The budget should be respected and monitoring should compare actual with forecast results."
+                    ],
+                    "commonStudentErrors": [
+                      "Promoting summer weekends, which are already nearly full.",
+                      "Treating the new competitor as a strength or weakness rather than a threat."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-04-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Marketing report for Saltbush Outdoor\n\nSituation analysis\nStrengths: customer reviews of 4.8 show high satisfaction, and the riverside shed gives direct access to the water. Weaknesses: bookings are by phone only, so customers cannot book outside staffed hours, and revenue depends heavily on summer. Weekday capacity (45 per cent in use in summer and 10 per cent in winter) and winter weekends (30 per cent) are also largely idle, which is an internal weakness. Opportunities: demand from schools, workplaces and fitness paddlers who could use these off-peak times. Threats: a larger chain 5 km away may compete on price, and weather affects demand.\n\nThe key finding is that summer weekends are 95 per cent full. A 20 per cent revenue increase must come mainly from weekdays, winter and higher spending per booking, not from more general advertising.\n\nTarget markets\nTarget three segments that can use off-peak times: schools and youth groups for weekday programs; workplaces for weekday team days; and local fitness paddlers for year-round memberships.\n\nRecommended strategies\nProduct: add guided sunrise and wildlife tours in cooler months, group packages with a qualified guide and a membership for off-peak use. Hire wetsuits to make winter paddling more comfortable.\n\nPrice: keep summer weekend prices, offer lower weekday rates and price group packages per head. A modest premium for guided tours reflects the added value. Avoid a general price cut, which would reduce revenue from customers who already come and could start a price war the chain is better able to win.\n\nPromotion: contact schools and local employers directly, which is personal selling; show reviews and photographs on social media; and use relationship marketing through emails to past customers who agree to receive them. Position Saltbush as the knowledgeable local operator with personal service.\n\nPlace, people and process: introduce online booking and payment with automatic reminders and a clear weather policy. Train casual staff as guides. Good safety procedures are physical evidence of quality for schools.\n\nIndicative budget\nOnline booking setup $3,000; wetsuits and tour equipment $5,000; guide training $3,000; digital promotion and printed material $3,000; reserve $1,000. The total is $15,000. These are planning estimates and should be confirmed with quotes.\n\nImplementation and control\nBuild online booking and contact schools first, ahead of their term planning, then launch winter tours, then memberships. Prepare a monthly revenue forecast that adds to 20 per cent growth over the year.\n\nEach month compare actual and forecast revenue, equipment use by day and season, group bookings, memberships, cost per new booking and review scores. Every booking should record how the customer heard of the business. If weekday use has not risen after three months, shift spending to the channel that is producing enquiries or change the package. If reviews fall, limit group sizes and add training. Watch the chain's prices and services but respond through quality and relationships before price.\n\nFinancial forecast\nTo test the objective, the owner should estimate revenue from each initiative separately, for example the number of school groups a week multiplied by the price per head, winter tours sold and memberships. If last year's revenue is treated as 100, summer provides 78 and winter 22. A 20 per cent increase needs 20 more. Even doubling winter would only just achieve this, so weekday summer business must also contribute. This shows why the plan relies on several strategies.\n\nRisks and ethics\nBad weather should be covered by a fair and clearly stated rescheduling policy. School bookings require risk assessments, suitably qualified staff and required clearances for working with children. Guided wildlife tours should avoid disturbing habitat, which also protects the setting customers come to enjoy. Advertising must describe prices and conditions accurately.\n\nConclusion\nSaltbush can grow without a second site by selling its idle capacity. The strategies protect its strongest asset, its reputation, while reducing dependence on summer weekends. Saltbush should also review these results with its staff at the end of each season, since they see which packages customers ask about and where bookings fail.",
+                        "feedback": "A focused report that finds where growth can come from, fits the budget and sets controls.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-04-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Marketing report for Saltbush Outdoor\n\nSWOT\nStrengths are good reviews and a riverside location. Weaknesses are phone-only bookings and low winter revenue. Opportunities are weekdays and winter when equipment is not used. The threat is the new hire chain.\n\nRecommendations\nThe business should set up online booking so it is easier for customers. It should target schools and workplaces for weekdays, and offer cheaper weekday prices. In winter it could offer guided tours and wetsuits. It should use social media and share its reviews. The $15,000 could be spent on the booking system, equipment and advertising.\n\nThe strategies should be aimed at different groups. Schools and workplaces can book during the week, which is when most equipment is not used. Local people who paddle for fitness could buy a membership and come at quiet times. Summer weekend prices can stay as they are because those times are already nearly full, so cutting prices then would lose money. Guides would need training and the business would need good safety procedures, especially for school groups. To compete with the chain, Saltbush should focus on its local knowledge, its location and its friendly service, which the reviews show customers already value.\n\nMonitoring\nThe owner should check revenue every month and compare it with the target of 20 per cent. If it is not working, the strategies should be changed. Customer feedback should also be checked.",
+                        "feedback": "Relevant SWOT and strategies; monitoring and the link to the data are brief.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-04-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Saltbush is a hire business that is good in summer. It should advertise more on social media and lower its prices to get more customers than the other business. It should check how many customers it gets.",
+                        "feedback": "General suggestions that ignore where spare capacity is.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -26962,6 +27121,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-03",
+                    "question": "Assess the importance of pricing methods and strategies to the success of a marketing plan. Refer to Brightpath Tutoring or a business you have studied.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Brightpath Tutoring is opening in a town with two established tutoring businesses that charge $55 and $75 per student for an hour in a group of about ten. Brightpath offers small groups of four with qualified teachers. Its cost for a one-hour group session is $120, and it wants parents to see it as high quality but affordable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a well-supported judgement on the importance of pricing relative to other parts of the marketing plan, with accurate use of pricing methods and strategies; applies the business information provided or a studied business and contemporary issues; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes pricing or marketing in general terms, with little application\n1-4 marks: Makes limited relevant points about pricing or marketing",
+                    "keywords": [
+                      "pricing methods",
+                      "pricing strategies",
+                      "price and quality interaction",
+                      "positioning",
+                      "marketing mix"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Cost per student with four students is $30, so room exists between cost and competitor prices; with two students it is $60.",
+                      "Price is one part of the mix; the judgement should say how it depends on the others."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing every pricing strategy without choosing between them.",
+                      "Ignoring what happens when groups are not full."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-03-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Pricing is highly important to Brightpath's marketing plan because it is the only part of the marketing mix that directly earns revenue and it strongly signals quality. It is not enough on its own, though. A price succeeds only when it matches the target market, the product and the position the business wants.\n\nPricing methods give the starting point. Cost-based pricing adds a margin to the cost of supply. A group session costs $120, so with four students the cost is $30 each. A price of $45 would earn $180 a session and a $60 margin. The method is essential because it shows the lowest sustainable price, but it hides a risk: with three students revenue is $135, barely above cost, and with two it is $90, a loss of $30. Cost-based pricing is therefore only as good as the enrolment forecast.\n\nMarket-based pricing considers what parents are willing to pay, and competition-based pricing uses the rivals' $55 and $75. Brightpath's groups of four are much smaller than the rivals' groups, so copying a rival would be unwise. A price around $45 to $50 is clearly affordable against both while not so low that parents doubt the teaching.\n\nThis price and quality interaction matters for a service, which cannot be examined before it is bought. A $30 session might attract families quickly but suggest crowded classes or unqualified tutors, and it would leave no margin. A price above $55 would be hard to justify before the business has a reputation.\n\nPricing strategies then affect how the business enters the market. Price skimming suits a novel product with few substitutes, and two established rivals make it inappropriate. Penetration pricing could help, but raising prices later may upset families and set off a price war with established competitors. A loss leader, such as a free or cheap first session, lets parents experience the small group before committing and lowers perceived risk. A prepaid term package at a stated weekly rate makes costs predictable, improve cash flow and keep groups full for ten weeks. A sibling discount may build loyalty, provided the average price still covers cost.\n\nOther elements decide whether the price is accepted. The product, small groups with qualified teachers, must be delivered consistently. Promotion needs to explain that the lower hourly price comes from sharing a teacher, not from lower quality. People and process are central in a service: timetabling that fills groups protects the margin, and teacher skill drives word of mouth. Place matters too, since a venue near schools affects convenience more than a few dollars may. If these are weak, no pricing strategy will retain students.\n\nEthical and legal limits also apply. Advertising a discount against a price never charged, or hiding enrolment fees, would be misleading under consumer law and would damage trust in a small town.\n\nPricing also has to be reviewed as the plan is carried out. Rivals may respond with discounts, parents' household budgets may tighten and costs such as teacher wages are likely to rise. Brightpath should compare actual revenue with its forecast each term and change one element at a time so it can tell what worked. A modest, announced annual increase is usually easier for families to accept than a sudden large one after a very low introductory price. In this sense pricing is not a single launch decision but a continuing control that links the marketing plan to the finance function, because it determines whether there is enough margin to keep paying qualified teachers, which is the source of the quality the business is promising.\n\nOverall, pricing is of very high importance in the launch because it determines both viability and first impressions, but its contribution depends on product quality, promotion and filling places. Brightpath should set about $48 a student, offer a free trial and term packages, and monitor average group size. If groups average fewer than three, it must change promotion or timetabling, or review price, because the plan's financial forecast will not be met.",
+                        "feedback": "Sustained judgement that uses the costs, compares methods and places price within the whole plan.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-03-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Pricing is important because it affects how much money a business makes and what customers think of it. Brightpath could use cost-based pricing. Its cost is $120 for four students, which is $30 each, so it could charge $45 and make a profit. It could also use competition-based pricing by looking at the $55 and $75 charged by other businesses.\n\nFor strategies, penetration pricing means starting low to attract customers. This could work because Brightpath is new, but raising the price later might upset parents. Skimming would not work because there are competitors. A free first lesson would be like a loss leader and let parents try it.\n\nPrice has to suit the target market. Parents want their children to do well but many have limited money, so a price below the other businesses could attract them, as long as it still looks like good quality. Brightpath should also think about what happens if only two or three students join a group, because at $45 it would then earn very little or lose money. This means the price depends on filling places, which depends on promotion and timetabling.\n\nBrightpath could offer a term package so parents pay a set amount and students keep attending. This helps cash flow. It should check enrolments each term and change the price or promotion if the groups are not full. It must also advertise its prices honestly.\n\nPrice also shows quality. If it is too cheap parents may think it is not good. However, price is not the only thing. The teachers and small groups need to be good, and the business needs to promote itself. Overall price is very important for Brightpath's marketing plan but it works with the other parts of the marketing mix.",
+                        "feedback": "Sound, applied treatment with a judgement that is only briefly supported.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-03-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "There are different pricing strategies such as skimming and penetration. Price is how much the customer pays. Brightpath should set a fair price so it gets customers. If the price is too high people will not come. Price is important.",
+                        "feedback": "Names strategies with little application.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -30695,6 +30907,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-06",
+                    "question": "You have been hired as a financial consultant. Write a report to the owners of Fernleigh Cafés in which you:\n\n- analyse the financial performance of the business, using relevant ratios\n- recommend strategies to improve profitability and liquidity\n- explain the limitations of the information you have used.",
+                    "verb": "RECOMMEND",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Fernleigh Cafés runs three cafés.\n\n| | Last year | This year |\n| --- | --- | --- |\n| Sales | $1,200,000 | $1,400,000 |\n| Gross profit | $780,000 | $840,000 |\n| Net profit | $120,000 | $84,000 |\n| Current assets | $150,000 | $120,000 |\n| Current liabilities | $100,000 | $150,000 |\n| Total liabilities | $300,000 | $450,000 |\n| Owners' equity | $300,000 | $300,000 |\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Writes in business report format and calculates and interprets relevant ratios correctly, recommends justified strategies for profitability and liquidity and explains limitations; uses accurate calculations; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes ratios or financial performance in general terms, with little application\n1-4 marks: Makes limited relevant points about ratios or financial performance",
+                    "keywords": [
+                      "gross profit ratio",
+                      "net profit ratio",
+                      "current ratio",
+                      "debt to equity ratio",
+                      "comparative ratio analysis"
+                    ],
+                    "linkedOutcomes": [
+                      "H10"
+                    ],
+                    "markerNotes": [
+                      "Gross profit ratio 65% to 60%; net profit ratio 10% to 6%; current ratio 1.5:1 to 0.8:1; debt to equity 1:1 to 1.5:1.",
+                      "Return on equity fell from 40% to 28%, and equity did not rise despite the profit, which suggests it was drawn out. Expense ratio (total expenses ÷ sales, excluding cost of goods) 55% to 54%: expenses are gross less net profit, 660,000 and 756,000."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying performance improved because sales rose.",
+                      "Blaming the fall in net profit on expenses when the gross profit ratio caused most of it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-06-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Financial report for Fernleigh Cafés\n\nAnalysis\nSales rose by $200,000, or 16.7 per cent, but the business is less profitable and weaker financially.\n\nGross profit ratio (gross profit ÷ sales) fell from 65 to 60 per cent. Each dollar of sales now leaves 5 cents less after cost of goods. At this year's sales, that is $70,000.\n\nNet profit ratio (net profit ÷ sales) fell from 10 to 6 per cent, and net profit fell by $36,000.\n\nExpense ratio (other expenses ÷ sales) improved slightly, from 55 to 54 per cent ($660,000 and $756,000). The main cause of lower profit is therefore cost of goods, not operating expenses.\n\nCurrent ratio (current assets ÷ current liabilities) fell from 1.5:1 to 0.8:1. The business now holds only 80 cents of current assets for each dollar due within a year, a serious liquidity risk.\n\nDebt to equity (total liabilities ÷ equity) rose from 1 to 1 to 1.5 to 1, so creditors now fund more than the owners, and interest and repayment pressure are likely to rise.\n\nRecommendations for profitability\nInvestigate the gross margin first. Compare supplier prices, check portion sizes, waste, stock losses and discounting, and cost each menu item. Renegotiate or change suppliers, remove low-margin dishes and adjust prices where customers will accept it. Restoring a 63 per cent margin would add $42,000 at current sales. Keep expenses controlled through cost centres for each café so a weak site can be identified.\n\nRecommendations for liquidity\nPrepare a monthly cash flow budget and control current liabilities by scheduling supplier payments within terms. Keep perishable stock low. Pause owners' drawings above an agreed amount and retain profit. If short-term debts were used to fit out or buy long-lasting assets, convert them into a longer-term loan so the term of finance matches its purpose. This improves the current ratio but does not reduce total debt and may increase interest. Further expansion should wait until the ratio is above 1 and margins recover. New equity would reduce gearing but dilute control.\n\nTargets for next year\nGross profit ratio of at least 63 per cent, net profit ratio of at least 8 per cent and current ratio of at least 1.2 to 1, reviewed monthly.\n\nLimitations\nOnly two years of totals are given, so seasonal patterns and a longer trend are hidden. There are no industry benchmarks to judge whether 60 per cent is weak for cafés. The balance sheet figures are a snapshot on one day and may not be typical. Figures for the three cafés are combined, so one may be causing the problem. We do not know the accounting methods, how assets are valued or whether there were one-off costs. There is no cash flow statement. These figures should be checked against management records before major decisions.\n\nEffects on other functions\nOperations will carry much of the margin work through purchasing, portion control and waste records, so café managers need clear targets and timely figures. Any price rise or menu change should be tested with customers so that marketing does not lose the trade that produced sales growth. Staff need training in new procedures, and roster changes should respect their entitlements. The owners should also report honestly to lenders, since presenting an overstated position to obtain a longer-term loan would be unethical and could breach the law.\n\nPriority\nThe first month should be spent on cash flow budgeting and finding the cause of the lower margin at each café. Supplier and menu changes can follow within three months. Refinancing should be discussed early, while the business is still profitable and in a stronger position to negotiate with its bank.\n\nConclusion\nGrowth has hidden a fall in margin and a weaker balance sheet. Fernleigh should repair its gross margin and protect cash before growing further. A short written action plan, naming who is responsible for each target and when it will be reviewed, would help the owners act on these findings.",
+                        "feedback": "Accurate ratios, a correct diagnosis, linked strategies and clear limitations.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-06-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Report for Fernleigh Cafés\n\nSales went up from $1,200,000 to $1,400,000 but net profit fell. The gross profit ratio fell from 65 to 60 per cent and the net profit ratio from 10 to 6 per cent. The current ratio fell from 1.5 to 0.8, which means it may not be able to pay its short-term debts. Debt to equity rose from 1 to 1.5.\n\nTo improve profitability Fernleigh should find cheaper suppliers, reduce waste and raise some prices. It should also control expenses. To improve liquidity it should make a cash flow budget, reduce stock and try to get a longer-term loan.\n\nThe main reason for the lower profit appears to be the gross profit ratio, because other expenses grew roughly in line with sales. This means the owners should look first at what they pay for food and drink, how much is wasted and what they charge. A small improvement in this ratio would make a large difference at $1,400,000 of sales.\n\nThe current ratio is a concern because suppliers and lenders may expect payment before the business has the money. The owners should avoid opening another café until this improves. They should look at each café separately so that they can see whether one of them is causing the problem.\n\nA limitation is that there are only two years of figures and no comparison with other cafés.",
+                        "feedback": "Correct ratios and sensible strategies with little diagnosis or development.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-06-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Fernleigh made more sales so it is doing well, but net profit is lower. It should cut costs and increase sales. It should also keep more cash. Ratios can show how a business is going.",
+                        "feedback": "Misreads the result and uses no ratios.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -36137,6 +36402,58 @@
                         "answer": "Sandhurst has more current assets than current liabilities.",
                         "feedback": "A 1-mark response makes a general statement about liquidity and does not apply any measure to the figures.",
                         "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-05",
+                    "question": "Evaluate the strategies a growing business can use to manage its working capital. Refer to Coastline Packaging or a business you have studied.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Coastline Packaging sells boxes to food producers. Sales grew 30 per cent last year and it is profitable, but it regularly reaches its overdraft limit.\n\n| Current assets | $ | Current liabilities | $ |\n| --- | --- | --- | --- |\n| Cash | 10,000 | Overdraft | 150,000 |\n| Accounts receivable | 420,000 | Accounts payable | 110,000 |\n| Inventory | 370,000 | Other short-term debts | 240,000 |\n\nCustomers are given 30 days to pay but take an average of 65. Suppliers are paid in 25 days, although their terms allow 45.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Makes a well-supported judgement on several strategies using ratios and timing from the information, weighing costs and risks; uses calculations from the information; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes working capital or finance in general terms, with little application\n1-4 marks: Makes limited relevant points about working capital or finance",
+                    "keywords": [
+                      "working capital management",
+                      "current ratio",
+                      "accounts receivable",
+                      "factoring",
+                      "cash flow management"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Current ratio is 800,000 to 500,000, or 1.6 to 1. Excluding inventory it is 0.86 to 1.",
+                      "Paying suppliers on time at 45 days, not later, is a free source of funds unless an early payment discount is lost."
+                    ],
+                    "commonStudentErrors": [
+                      "Concluding the business is safe because it is profitable or because the current ratio is above 1.",
+                      "Recommending more long-term debt without addressing collection."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-05-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Working capital is current assets less current liabilities, and managing it means having cash when it is needed without leaving funds idle. Coastline has $800,000 of current assets and $500,000 of current liabilities, giving working capital of $300,000 and a current ratio of 1.6 to 1. This appears adequate, but only $10,000 is cash. Without inventory the ratio is $430,000 to $500,000, or 0.86 to 1, so the business could not meet its short-term debts promptly without selling stock. Its problem is liquidity, caused partly by rapid growth: each new sale must be financed until the customer pays.\n\nControlling receivables is the most valuable strategy. Customers take 65 days against terms of 30, more than twice as long. If $420,000 represents about 65 days of credit sales, each day is worth roughly $6,500, so collecting in 45 days could release about $130,000, enough to repay most of the overdraft. Credit checks, prompt invoicing, reminders, stopping supply to persistent late payers and a small discount for early payment would all help. A discount costs revenue, and strict collection may upset large food producers, so terms should be applied with regard to each customer's value. This strategy is highly effective but takes some months.\n\nFactoring, selling receivables to a finance company for immediate cash, would work faster. It reduces administration and supplies funds as sales grow. However, the factor charges a fee, which cuts profit, and customers may read it as a sign of difficulty. It is a reasonable temporary measure but does not fix weak credit control unless collection is its purpose.\n\nManaging payables is inexpensive and immediate. Paying at 45 days instead of 25 keeps cash for 20 extra days within agreed terms. If $110,000 is about 25 days of purchases, this is worth roughly $88,000. Coastline should first check whether it receives a discount for early payment and should never pay later than agreed, or it risks supply and reputation. This is effective and ethical, though it is a one-off gain unless purchases keep growing.\n\nInventory control can release more cash. Boxes made for particular customers may become obsolete. Sales forecasting, reorder points and clearing slow lines would help, but cutting stock too far could cause shortages that lose customers during growth, so its contribution should be gradual.\n\nLeasing new equipment, or selling and leasing back assets already owned, avoids large cash outlays. Sale and lease back gives cash once but creates ongoing payments and gives up ownership, making it a weak answer to a collection problem. A larger overdraft offers flexibility but adds interest and can be recalled, so it should be a buffer, not the plan. Longer-term debt or new equity may be needed if growth continues, to match long-lasting finance to a lasting increase in working capital.\n\nAll strategies depend on a cash flow budget that forecasts receipts and payments each week, so shortfalls are seen early and growth can be paced.\n\nProfitability management also affects working capital. Coastline's sales grew 30 per cent, but not every sale is equally valuable. A customer who pays very slowly and buys at a low margin may consume more cash than it earns. Comparing margin and payment time by customer would show where to negotiate, ask for deposits on special print runs or decline further orders. Cost controls, such as reviewing expenses by cost centre, would add to retained profit and gradually build a cash buffer. These measures are slower than factoring, but they improve the quality of growth rather than simply finding more money to support it.\n\nOverall, Coastline should act first on receivables and supplier timing, which address the causes at little cost and together could remove its reliance on the overdraft. Factoring is a useful fallback and inventory control a supporting measure. Profit does not guarantee cash, and unless collection improves, further growth is likely to make the shortage worse. Success should be judged by average collection days, the cash balance, overdraft use and the ratio excluding inventory.",
+                        "feedback": "Uses the figures throughout and ranks strategies with reasons.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-05-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Working capital management is about having enough current assets to pay current liabilities. Coastline's current ratio is 800,000 divided by 500,000, which is 1.6 to 1. This looks fine but it has very little cash and keeps reaching its overdraft limit.\n\nOne strategy is controlling accounts receivable. Customers take 65 days when they should take 30. Coastline could send reminders and offer a discount for paying early. This would bring cash in faster, although some customers might be annoyed.\n\nFactoring is another strategy where receivables are sold for cash. It is quick but there is a fee.\n\nIt could also pay suppliers at 45 days and not 25, which keeps cash longer without breaking the terms.\n\nInventory could be reduced so less money is tied up, but it needs enough stock for customers.\n\nThe timing of payments is important. Customers pay after 65 days but suppliers are paid after 25, so Coastline has to find money for about 40 days, plus the time the boxes are in stock. Growth makes this worse because there are more sales to fund. This is why a profitable business can still run out of cash.\n\nA cash flow budget would help the owners see when the overdraft will be needed. They could also check customers' credit before giving them terms. Using a bigger overdraft would give more room but would add interest and would not fix the reason the cash is short.\n\nOverall the best strategy is to collect money from customers faster because that is the main problem.",
+                        "feedback": "Applies the main strategies with a judgement, with little development or calculation.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-05-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Working capital is money a business uses day to day. A business can manage it by controlling cash, debts and stock. Factoring and leasing are strategies. Coastline should try to get more cash.",
+                        "feedback": "Lists terms with little application.",
+                        "band": 2
                       }
                     ]
                   }
@@ -42944,6 +43261,59 @@
                     "hscYear": 2018,
                     "hscQuestionNumber": "22(b)",
                     "hscSection": "Section II (40 marks). Allow about 1 hour and 15 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bs-practice-07",
+                    "question": "Discuss how leadership style and job design affect the performance of employees. Refer to Lumen Contact Centre or a business you have studied.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Lumen Contact Centre handles bookings and complaints for hotels with 80 staff. Team leaders set scripts, listen to calls and make all decisions about refunds. Each employee answers only one type of call. Staff turnover is 45 per cent a year, and new staff take six weeks to train.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Discusses several leadership styles and job design options in depth, weighing benefits and costs and linking them to performance indicators; applies the business information provided or a studied business and contemporary issues; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes leadership or human resources in general terms, with little application\n1-4 marks: Makes limited relevant points about leadership or human resources",
+                    "keywords": [
+                      "leadership style",
+                      "job design",
+                      "staff turnover",
+                      "performance management",
+                      "motivation"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Strong responses note that a directive style and narrow jobs have real benefits, such as consistency and quick training.",
+                      "Turnover may also reflect pay and conditions, which the information does not give."
+                    ],
+                    "commonStudentErrors": [
+                      "Claiming one leadership style is always best.",
+                      "Confusing job design with recruitment."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-07-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Leadership style is the way managers direct and involve employees. Job design is how tasks, responsibility and authority are arranged into jobs. At Lumen both are tightly controlled, which affects the quality, speed and commitment of staff. Neither choice is simply good or bad; each suits some conditions.\n\nLumen's leadership is autocratic: team leaders set scripts, monitor calls and keep all decisions. This has benefits. Clients receive consistent service, new staff know exactly what to do and legal or brand errors are less likely. Close monitoring can identify who needs coaching. For urgent problems, a single decision maker is quick.\n\nThe costs are significant. An employee who must ask a leader to approve a refund cannot resolve a complaint while the caller waits, lengthening calls and frustrating guests. Staff may feel distrusted, contribute few ideas and stop using judgement. Team leaders become a bottleneck and spend time on routine approvals instead of developing their teams.\n\nA participative or democratic style would invite staff to help write scripts and solve recurring problems. Employees hear complaints first hand, so their suggestions may improve service, and involvement can raise commitment. It takes meeting time and works poorly if managers ask for ideas and ignore them. A laissez-faire style, leaving staff largely to decide, is unlikely to suit new employees handling money and complaints.\n\nJob design has a similar effect. Specialised jobs answering one call type can be learned quickly and allow staff to become fast and accurate. Specialisation also makes measuring performance simple. But repeating the same difficult calls, especially complaints, can cause boredom and stress. It also reduces flexibility: one queue may be overloaded while others wait.\n\nBroader jobs, through rotation or enlargement, would let staff handle bookings as well as complaints. This adds variety, spreads the hardest calls and helps cover absences. Enrichment, such as authority to give refunds up to a set limit, adds responsibility and recognition. These changes need training beyond the current six weeks, may raise errors at first and may lead staff to expect higher pay. Clear limits and coaching reduce the risk.\n\nThe 45 per cent turnover suggests the present approach is not working, although pay, rosters or the labour market may also contribute, so exit interviews and surveys should come first. Turnover of about 36 people a year, each needing six weeks of training, is costly and leaves inexperienced staff on calls, lowering quality.\n\nLumen should keep scripts and a directive approach for sensitive wording and for new starters, then move experienced staff to a more participative style with refund limits and rotation between call types. It could trial this with one team and compare turnover, absenteeism, first-call resolution, call quality and client satisfaction with other teams.\n\nThe two also interact. A participative leader is more likely to hear that a narrow job has become frustrating, and an enriched job gives participation real substance because employees have authority to act on what they suggest. If Lumen changed job titles but team leaders still approved every decision, staff would probably see little difference. Team leaders would therefore need training in coaching and may feel their role is being reduced, which senior management should address openly. Performance management should change as well. Measuring only call length would discourage the careful resolution of complaints, so Lumen should also assess whether the problem was solved and how the guest rated the service. Rewards, monetary or non-monetary, should match those aims.\n\nIn conclusion, leadership and job design affect performance through both capability and motivation. Control and specialisation give consistency and quick training, while involvement and enriched jobs support retention and problem solving. Lumen's best result is likely to come from matching the approach to each employee's experience, not from replacing one extreme with another. Staff should be asked for their views before and after the trial, because their experience of the change is itself useful evidence.",
+                        "feedback": "Balanced, developed discussion tied to the data and measurable indicators.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-07-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Lumen has an autocratic leadership style because team leaders make all the decisions. This helps make service consistent and new staff know what to do. However, it can make staff feel they are not trusted and they have to wait for a leader to approve refunds, which slows service.\n\nA participative style would let staff give ideas and make some decisions, which could improve motivation, but it takes more time.\n\nThe job design is specialised because each person does only one type of call. This means they learn quickly but it is boring. Job rotation or job enlargement would give variety. Job enrichment could let them approve small refunds. This would need more training.\n\nThese two factors affect each other. If employees have no authority and do the same task all day, they may feel their work does not matter, which can increase absenteeism and turnover. New employees may prefer clear instructions, while experienced employees may want more responsibility. Lumen could therefore use different approaches for different staff.\n\nAny change would need training for team leaders as well as employees. Lumen could measure turnover, call quality and how often complaints are solved on the first call to see if performance improves.\n\nThe high turnover of 45 per cent shows there is a problem. Lumen should be more participative and give staff more variety, and check whether turnover falls.",
+                        "feedback": "Sound links between styles, job design and performance, with less depth.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-07-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "There are different leadership styles such as autocratic and democratic. Lumen is autocratic. Job design is what the job is. If staff are bored they will leave. Lumen should treat staff well and train them.",
+                        "feedback": "General description with little application.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -44977,6 +45347,59 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-bs-practice-08",
+                    "question": "You have been engaged as a consultant to Willow Bend Aged Care. Write a business report to the manager in which you:\n\n- analyse the effectiveness of human resource management using the indicators provided\n- recommend human resource strategies to address the problems\n- explain the legal and ethical responsibilities the business must meet.",
+                    "verb": "RECOMMEND",
+                    "totalMarks": 20,
+                    "scenario": "Hypothetical: Willow Bend is a regional aged care home with 90 employees.\n\n| Indicator | Two years ago | Last year | Industry figure |\n| --- | --- | --- | --- |\n| Staff turnover | 18% | 32% | 24% |\n| Days absent per employee | 8 | 14 | 10 |\n| Workplace injuries | 6 | 13 | |\n| Formal disputes | 1 | 4 | |\n\nRosters change at short notice, and agency staff fill many shifts.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Writes in business report format and analyses the indicators and their links, recommends justified strategies with ways to measure them and explains legal and ethical responsibilities accurately; uses the indicators throughout; presents a sustained, logical and cohesive response using business terms accurately\n13-16 marks: Gives a sound but less developed treatment with clear links to the business; uses relevant examples and business terms in a logical response\n9-12 marks: Explains relevant features with some links to a business; uses business terms\n5-8 marks: Describes human resource management or the business in general terms, with little application\n1-4 marks: Makes limited relevant points about human resource management or the business",
+                    "keywords": [
+                      "performance indicators",
+                      "staff turnover",
+                      "absenteeism",
+                      "work health and safety",
+                      "workplace disputes"
+                    ],
+                    "linkedOutcomes": [
+                      "H9"
+                    ],
+                    "markerNotes": [
+                      "Indicators are likely to reinforce one another: short-notice roster changes, fatigue, injury, absence, more short-notice changes.",
+                      "Accept relevant reference to aged care law and quality standards. Legal duties include work health and safety, workers compensation, anti-discrimination and the National Employment Standards and any award or agreement."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing each indicator separately without linking them.",
+                      "Comparing injuries with an industry figure that is not given."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bs-practice-08-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Business report: human resource performance at Willow Bend\n\nAnalysis of indicators\nEvery indicator has worsened in one year. Turnover rose from 18 to 32 per cent, above the industry figure of 24 per cent. About 29 employees would need replacing at that rate, adding recruitment, induction and lost experience. Absence rose from 8 to 14 days per employee, above the industry's 10, or about 540 more days across 90 staff. Injuries more than doubled, from 6 to 13, and formal disputes rose from 1 to 4. No industry figure is given for injuries or disputes, so their trend is the evidence.\n\nThese results are likely connected. Departures and absences leave shifts to be filled, rosters change at short notice and agency staff unfamiliar with residents increase the load on regular staff. Fatigue and hurried manual handling can cause injuries, which cause further absence. Frustration over rosters may explain disputes. This is a probable explanation, not proof, so confidential surveys and exit interviews should test it.\n\nRecommended strategies\nAcquisition and rostering: meet the notice periods for rosters in the award or agreement and aim to publish earlier, let staff state availability and agree a process for swaps. Recruit permanent part-time and relief staff to reduce dependence on agencies.\n\nDevelopment: provide paid training in safe manual handling, equipment and managing difficult behaviour, induct agency staff properly and train supervisors in communication and early resolution. Offer pathways to further qualifications.\n\nMaintenance: review staffing levels against resident needs, make sure lifting equipment is available and working, recognise good work and offer flexible arrangements. Consult a staff committee about changes.\n\nDisputes: set out a clear grievance procedure with prompt meetings and access to a support person, using mediation before matters escalate.\n\nThese cost money and managers' time, but may be cheaper than continued agency use, claims and replacement. Safety actions should start immediately; recruitment will take longer in a regional area.\n\nLegal and ethical responsibilities\nThe business has a duty under work health and safety law to ensure, so far as is reasonably practicable, the health and safety of workers, including psychological health, and to consult them. It must hold workers compensation insurance and support return to work. Pay and conditions, including roster change requirements and leave, must meet the National Employment Standards and the relevant award or enterprise agreement. Anti-discrimination law applies to recruitment, rostering and treatment. Staff must not suffer adverse action for raising a complaint.\n\nEthically, Willow Bend should treat staff fairly and recognise that tired or unfamiliar workers may affect the safety and dignity of residents. It should not discourage injury reporting to improve the figures.\n\nMeasuring success\nReview quarterly. Within a year aim for turnover below 24 per cent, absence near 10 days, fewer than 6 injuries, fewer agency shifts and disputes resolved early. Track roster changes made with little notice, since this is a leading sign of trouble.\n\nEffects on the business\nHuman resources affects every other function in an aged care home. Operations depends on experienced staff who know residents' routines. Finance carries the cost of agency shifts, recruitment and compensation premiums, so the manager should record these costs now to show later whether the strategies pay for themselves. The home's reputation with families, which influences demand, depends on consistent carers. Leadership should be visible and consultative while remaining clear about safety rules that are not open to negotiation.\n\nPriorities and risks\nIn the first month the manager should investigate the injuries, check equipment and fix the notice period for rosters. Staff should be told what was heard and what will change, or consultation may increase frustration. Recruitment may be slow, so the manager should set realistic interim limits on overtime to avoid adding fatigue while positions are vacant.\n\nConclusion\nWillow Bend's human resource management is not currently effective. Stable rosters and safer work should come first because they are likely to affect every other indicator. Progress should be shared with employees at each review so that they can see their concerns leading to action.",
+                        "feedback": "Connects the indicators, recommends costed and measurable action and covers responsibilities accurately.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bs-practice-08-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Report for Willow Bend\n\nThe indicators show that human resource management is not effective. Turnover went from 18 to 32 per cent, which is higher than the industry figure of 24 per cent. Absence went from 8 to 14 days, injuries from 6 to 13 and disputes from 1 to 4.\n\nThe home should give staff rosters earlier and hire more permanent staff so fewer agency staff are needed. It should train staff in lifting safely to reduce injuries. It should have a grievance procedure to deal with disputes and reward good staff.\n\nLegally it must follow work health and safety laws, pay staff correctly under the award and not discriminate. Ethically it should look after staff and residents.\n\nThe problems are likely to affect each other. When people are absent or leave, other staff have to work extra or change shifts at short notice. They may become tired, which can lead to injuries and arguments. Residents may also be affected if unfamiliar agency staff look after them.\n\nThe manager should talk to staff to find out why they are leaving before spending money. Some strategies will take time, especially recruiting in a regional area, but rosters and equipment checks can be fixed quickly. Targets should be set for turnover and absence so progress can be measured.\n\nThe manager should check the indicators again next year to see if they have improved.",
+                        "feedback": "Sound use of indicators and relevant strategies; links and responsibilities are brief.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bs-practice-08-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Willow Bend has high turnover and absence. It should train its staff and pay them more so they stay. It has to follow the law about safety. Then the indicators will get better.",
+                        "feedback": "General points with limited use of the information.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
