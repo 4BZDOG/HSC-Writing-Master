@@ -5327,6 +5327,58 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "1",
                     "hscSection": "Section I — Power and Authority in the Modern World 1919−1946"
+                  },
+                  {
+                    "id": "prompt-mh-practice-31",
+                    "question": "Assess the extent to which the peace settlement of 1919 and 1920 created the conditions for dictatorship in interwar Europe.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "Treaty of Versailles",
+                      "reparations",
+                      "nationalism",
+                      "Depression",
+                      "dictatorship"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect the settlement weighed against other causes, with more than one country.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-31-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The peace settlement contributed to conditions that dictators could exploit, but it did not make dictatorship inevitable. Its effects became most dangerous when combined with economic crisis, weak democratic institutions and fear of revolution.\n\nIn Germany the Treaty of Versailles removed territory, restricted the army to 100,000 and assigned responsibility for war damage, which supported claims for reparations. Many Germans regarded it as a dictated peace, and the new republic was linked with its acceptance. The myth that the army had been stabbed in the back gave nationalists, including Hitler, a powerful grievance. Italy, although on the winning side, did not gain all it expected, and talk of a mutilated victory added to discontent before Mussolini came to power in 1922.\n\nThe settlement's influence should not be exaggerated. The Weimar Republic survived the crises of 1923 and enjoyed greater stability later in the decade, when reparations were renegotiated and Germany joined the League of Nations. The Nazis won very little support in 1928. Their rapid rise followed the Depression, when unemployment reached millions and coalition government broke down. President Hindenburg's use of emergency powers and the decision of conservative politicians to bring Hitler into office in 1933 were essential.\n\nRussia shows another limit. The Bolsheviks took power in 1917, before the settlement, and Stalin's dictatorship grew from revolution, civil war and party politics. In Italy, fear of socialism, violence by squads and the choices of the king mattered greatly.\n\nThe other treaties also mattered: Saint-Germain broke up Austria's empire and Trianon took much of Hungary's land and people, feeding demands for revision. Historians such as Margaret MacMillan have warned against blaming the peacemakers for the war that leaders chose to begin twenty years later, and the same caution applies to dictatorship. Still, the treaties left grievances that made nationalist promises attractive.\n\nOverall, the settlement was a significant long-term condition, especially for German politics, but a partial explanation. Dictatorships arose from particular national crises and choices in which the peace was one influence of varying strength.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-31-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The peace settlement helped cause dictatorships.\n\nThe Treaty of Versailles took land from Germany, limited its army and led to reparations. Germans were angry, which Hitler used. Italy was also unhappy.\n\nHowever, the Depression was important too, and Russia had a revolution before the treaty.\n\nOverall, the treaty was one cause.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-31-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "After the war there was a treaty. Dictators came later.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -6061,6 +6113,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/mh-2022-4.png"
                     }
+                  },
+                  {
+                    "id": "prompt-mh-practice-32",
+                    "question": "Assess the responsibility of Germany’s political leaders for the collapse of the Weimar Republic.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "Weimar Republic",
+                      "Article 48",
+                      "Hindenburg",
+                      "Depression",
+                      "coalitions"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect leaders’ choices weighed against structural weaknesses and the Depression.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-32-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Germany's political leaders bear much of the responsibility for the final collapse of the Republic, although they acted within conditions they did not create. The Depression produced the crisis; decisions by leaders determined that it ended in dictatorship.\n\nThe Republic had real weaknesses. It began in defeat, was blamed for the Treaty of Versailles and faced enemies on both the left and right. Proportional representation and divided parties made coalitions difficult. Article 48 allowed the president to rule by emergency decree. Yet the Republic survived hyperinflation and attempted uprisings, so these weaknesses did not by themselves destroy it.\n\nThe Depression changed politics. Unemployment reached about six million and support for the Nazis and Communists grew. In 1930 the coalition led by Hermann Müller broke down over unemployment insurance, partly because parties would not compromise. Brüning then governed through presidential decrees, and his deflationary policies added to hardship. Parliament became increasingly marginal before Hitler held office.\n\nConservative leaders were especially responsible. President Hindenburg allowed authority to move from parliament to his circle. In July 1932 Papen removed the caretaker government of Prussia, led by the Social Democrats. After Schleicher failed to build support, Papen and others persuaded Hindenburg to appoint Hitler on 30 January 1933, expecting that conservatives could control him. The Nazi vote had fallen in November 1932, so the appointment was not forced by an irresistible majority. Henry Ashby Turner has stressed how much depended on the choices of a few people in that month.\n\nPopular choices also mattered, since millions voted for anti-democratic parties. The Communists and Social Democrats failed to cooperate, and Hitler's movement showed great skill in organisation and propaganda.\n\nOverall, leaders were highly responsible. Economic disaster and inherited weaknesses made democracy vulnerable, but those in power repeatedly chose methods that bypassed or undermined it and finally handed office to its most dangerous opponent.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-32-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Leaders were quite responsible for the collapse of the Weimar Republic.\n\nThe Republic had weaknesses such as Article 48 and many parties. The Depression caused high unemployment. Hindenburg used emergency decrees and Papen persuaded him to make Hitler chancellor in 1933.\n\nOverall, both leaders and the Depression were important.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-32-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Weimar Republic ended. Hitler came to power.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -7702,6 +7806,58 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "1",
                     "hscSection": "Section I — Power and Authority in the Modern World 1919−1946"
+                  },
+                  {
+                    "id": "prompt-mh-practice-33",
+                    "question": "Assess the reasons why opposition within Germany was unable to weaken the Nazi regime between 1933 and 1939.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "opposition",
+                      "Gestapo",
+                      "propaganda",
+                      "churches",
+                      "army"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect repression weighed against popular support, divisions and accommodation by institutions.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-33-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Opposition failed to weaken the regime mainly because it was destroyed or isolated early by terror, while many Germans and powerful institutions accepted or supported Nazi rule. Repression was crucial but not the whole explanation.\n\nThe regime moved quickly against organised opponents. After the Reichstag fire of 1933 civil liberties were suspended. Communists were arrested, the trade unions were dissolved in May and other parties were banned or dissolved by July. Camps such as Dachau held political prisoners. The Gestapo relied partly on information from the public, which made people cautious even among neighbours. Underground socialist and communist groups continued, but they were frequently discovered and could reach few people.\n\nInstitutions that might have resisted made accommodations. The Catholic Church agreed to a Concordat in 1933. Some Protestants formed the Confessing Church and challenged Nazi interference, but they mainly defended religious independence and did not seek to overthrow the state. A papal letter of 1937 criticised Nazi ideology, and some army officers discussed a plot in 1938, but neither changed the regime's hold. The army welcomed rearmament and the removal of the SA leadership in 1934, then swore an oath of loyalty to Hitler.\n\nConsent also reduced the space for opposition. Falling unemployment, foreign policy successes such as the remilitarisation of the Rhineland in 1936 and the annexation of Austria in 1938, and constant propaganda increased Hitler's popularity. Many who disliked particular policies still admired him or preferred private life to risk. Robert Gellately has emphasised how far ordinary people knew of and cooperated with coercion, while Detlev Peukert showed that grumbling and nonconformity could exist without becoming political resistance.\n\nDivisions were also important. Socialists and Communists distrusted each other, and youth, church and conservative critics had different aims.\n\nOverall, terror made organised resistance extremely dangerous, and support and accommodation denied it a wider base. Together these explain why dissent survived but could not seriously weaken the regime before war.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-33-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Opposition could not weaken the Nazis for several reasons.\n\nThe Nazis banned other parties and unions and sent opponents to camps. The Gestapo watched people. The churches and army mostly cooperated. Many people liked Hitler because unemployment fell.\n\nOverall, terror and support were the main reasons.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-33-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some people did not like the Nazis. They were afraid.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -15002,6 +15158,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "24(b)",
                     "hscSection": "Section IV — Change in the Modern World"
+                  },
+                  {
+                    "id": "prompt-mh-practice-30",
+                    "question": "Assess the significance of the Bantustan policy in maintaining apartheid.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "Bantustans",
+                      "separate development",
+                      "citizenship",
+                      "forced removals",
+                      "migrant labour"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect the purposes and effects of the homelands weighed against other means of maintaining apartheid.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-30-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The Bantustan policy was very significant as the political justification of apartheid and as a way of controlling African people, but it could not have maintained the system without pass laws, security forces and economic exploitation. It also failed to win the legitimacy its designers wanted.\n\nThe policy developed from the Bantu Authorities Act of 1951 and the Promotion of Bantu Self-Government Act of 1959. Africans were assigned to ethnically defined homelands, presented as the places where each people could govern itself. This separate development was meant to divide African nationalism and to claim that denying votes in South Africa was not discrimination. The Bantu Homelands Citizenship Act of 1970 carried the logic further by giving people citizenship of a homeland even if they had never lived there. When a homeland was declared independent, its assigned citizens lost South African citizenship.\n\nThe homelands helped to control labour and movement. They were crowded, poor and fragmented, so many residents had to work in white areas as migrants without rights of permanent residence. Millions of people were forcibly removed during apartheid, many to these areas. Homeland governments and their police also carried out parts of the work of control, giving some African leaders an interest in the system.\n\nThe policy had clear limits. Transkei was declared independent in 1976, followed by Bophuthatswana, Venda and Ciskei, but no country other than South Africa recognised them. The economy still depended on African workers living near cities, which made complete separation impossible. Resistance continued, shown by the Soweto uprising of 1976 and the Black Consciousness movement's rejection of ethnic divisions. Repression by the state, more than the homeland policy alone, contained these challenges.\n\nOverall, the Bantustans were central to the design of apartheid and did real damage by removing land, rights and citizenship. As a means of preserving white rule they were only partly effective, since they neither ended dependence on African labour nor gained acceptance at home or abroad.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-30-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The Bantustans were important to apartheid.\n\nAfricans were put into homelands and made citizens of them, so they lost rights in South Africa. The homelands were poor, so people had to work in white areas. Transkei became independent in 1976 but other countries did not accept it.\n\nPolice and pass laws were also important.\n\nOverall, the policy was significant but it did not work fully.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-30-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Black people had to live in homelands. This was unfair.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -31829,6 +32037,58 @@
                     "hscQuestionNumber": "22(c)",
                     "hscSection": "Section IV — Change in the Modern World",
                     "hscText": "Option E: The Nuclear Age 1945−2011"
+                  },
+                  {
+                    "id": "prompt-mh-practice-25",
+                    "question": "Evaluate the effectiveness of international treaties in limiting nuclear weapons between 1963 and 2021.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n10-11 marks: Makes a well-developed, reasoned judgement supported by detailed and accurate historical knowledge; presents a logical response using appropriate historical terms\n8-9 marks: Makes a reasoned judgement supported by relevant and accurate historical knowledge; presents a logical response using historical terms\n5-7 marks: Makes some judgement; uses relevant historical knowledge; uses some historical terms\n3-4 marks: Describes some knowledge in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "treaties",
+                      "non-proliferation",
+                      "arms control",
+                      "deterrence",
+                      "verification"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect both proliferation and arsenals considered, with limits of particular treaties.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-25-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Treaties were moderately effective. They slowed the spread of nuclear weapons and helped to reduce superpower arsenals, but they did not remove the weapons or bind every state that mattered.\n\nThe early agreements managed particular dangers. The Partial Test Ban Treaty of 1963 ended testing by its parties in the atmosphere, under water and in outer space, which reduced radioactive fallout. It allowed underground tests, and France and China never joined it. The Nuclear Non-Proliferation Treaty, in force from 1970, was more significant. States without weapons agreed not to acquire them, in return for access to peaceful nuclear technology and a commitment by the recognised nuclear powers to pursue disarmament. Far fewer states developed weapons than had once been feared. India, Pakistan and Israel stayed outside, and North Korea announced its withdrawal in 2003, so the treaty's reach was incomplete.\n\nAgreements between the superpowers limited the arms race. SALT I and the Anti-Ballistic Missile Treaty of 1972 restrained parts of it without greatly reducing weapons. The Intermediate-Range Nuclear Forces Treaty of 1987 removed a whole class of missiles with intrusive inspection, and START reduced deployed strategic forces after 1991. Global stockpiles fell from around 70,000 warheads in the mid-1980s to about 13,000 by 2021. Treaties such as INF and START made the removal of many missiles and launchers verifiable, although other cuts were made without verification and the end of the Cold War created the political will.\n\nThat dependence on politics was a weakness. The United States withdrew from the ABM Treaty in 2002 and from the INF Treaty in 2019, the latter after accusing Russia of violations. The Comprehensive Test Ban Treaty of 1996 had not entered into force. The Treaty on the Prohibition of Nuclear Weapons, in force from 2021, was joined by no nuclear armed state.\n\nOverall, treaties were effective in restraining and regulating, particularly when major powers saw a shared interest and compliance could be checked. They were much less effective in achieving disarmament.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-25-s2",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Treaties were partly effective in limiting nuclear weapons.\n\nThe Partial Test Ban Treaty of 1963 stopped some testing. The Non-Proliferation Treaty tried to stop more countries getting weapons, but India and Pakistan did not join. The INF Treaty of 1987 removed some missiles and START reduced weapons.\n\nHowever, weapons still exist and the United States left some treaties.\n\nOverall, treaties helped but did not solve the problem.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-25-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There were treaties about nuclear weapons. Some countries signed them.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -33150,6 +33410,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(c)",
                     "hscSection": "Section IV — Change in the Modern World"
+                  },
+                  {
+                    "id": "prompt-mh-practice-26",
+                    "question": "Assess the significance of the federal government in achieving civil rights for African Americans between 1954 and 1968.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "Brown decision",
+                      "Civil Rights Act",
+                      "Voting Rights Act",
+                      "activism",
+                      "segregation"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect courts, presidents and Congress weighed against activism and resistance.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-26-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The federal government was essential in turning demands for civil rights into enforceable law, but it usually acted under pressure created by African American activists. Its significance was great, though it was neither consistent nor independent.\n\nThe Supreme Court gave an early lead. Brown v Board of Education in 1954 ruled that segregated public schooling was unconstitutional, removing the legal basis of separate but equal in education. Implementation was slow and met organised resistance. At Little Rock in 1957 Eisenhower sent federal troops to protect nine students, showing that federal authority could override state defiance. He did so reluctantly, and the Civil Rights Acts of 1957 and 1960 had limited effect.\n\nActivists changed the political situation. The Montgomery bus boycott, the sit-ins from 1960, the Freedom Rides of 1961 and the Birmingham campaign of 1963 exposed segregation and violence to national and international audiences. Kennedy had moved cautiously, partly to keep the support of southern Democrats, but proposed major legislation after Birmingham.\n\nCongress and President Johnson then produced decisive change. The Civil Rights Act of 1964 outlawed segregation in public places and discrimination in employment. After marchers were attacked at Selma, the Voting Rights Act of 1965 suspended literacy tests where they had been used to exclude voters and provided federal oversight. Black voter registration in Mississippi rose from under ten per cent to around sixty per cent within a few years. These results could not have been secured by protest alone against hostile state governments.\n\nFederal action also had limits. The FBI monitored and tried to discredit Martin Luther King, protection for activists was often slow, and legal equality did not end poverty or discrimination in northern cities. The Fair Housing Act of 1968 was difficult to enforce.\n\nOverall, federal institutions were highly significant as the means of legal change and enforcement, especially in 1964 and 1965. Activism was the main reason they used those powers. The achievements therefore came from the interaction of pressure from below and authority from above.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-26-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The federal government was important for civil rights.\n\nIn 1954 the Supreme Court ruled in Brown that school segregation was unconstitutional. Eisenhower sent troops to Little Rock. Johnson passed the Civil Rights Act 1964 and the Voting Rights Act 1965.\n\nActivists also mattered, such as in the Montgomery bus boycott and at Birmingham.\n\nOverall, the government was important but activists pushed it.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-26-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The government made some laws. African Americans wanted equal rights.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34017,6 +34329,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "19(b)",
                     "hscSection": "Section IV — Change in the Modern World"
+                  },
+                  {
+                    "id": "prompt-mh-practice-27",
+                    "question": "Assess the significance of the 8888 Uprising for the struggle for democracy in Burma.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "8888 Uprising",
+                      "Aung San Suu Kyi",
+                      "National League for Democracy",
+                      "Tatmadaw",
+                      "1990 election"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect short and long-term significance, including the limits of what the uprising achieved.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-27-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The 8888 Uprising was highly significant because it created a mass democratic movement with national leadership. It failed to remove military rule, so its importance lies more in what it began than in what it immediately achieved.\n\nThe uprising grew from deep grievances. Decades of Ne Win's rule and the Burmese Way to Socialism had produced economic hardship, made worse by the cancellation of banknotes in 1987, which wiped out savings. After clashes and the killing of students in 1988, protests spread. A general strike began on 8 August and drew in students, monks, civil servants and workers. Ne Win had already announced his resignation from the ruling party in July, which showed that the old system was under strain.\n\nThe movement brought Aung San Suu Kyi into politics. As the daughter of Aung San she linked the demand for democracy with the memory of independence, and her speech at the Shwedagon Pagoda attracted a very large crowd. The uprising therefore gave opposition an organisation and a symbol that lasted for decades.\n\nIn the short term the army prevailed. It took power openly on 18 September as the State Law and Order Restoration Council. Troops killed large numbers of protesters before and after the coup; the death toll is disputed, and estimates far above the official figures commonly reach several thousand. The National League for Democracy was formed later that month. Many activists were imprisoned or fled, and Suu Kyi was placed under house arrest in 1989. The regime held an election in 1990, which the NLD won decisively, but it refused to transfer power. This showed that popular support could not by itself defeat a united military.\n\nIn the longer term the events drew international attention, sanctions and exile activism, and created a generation of activists. The reforms after 2010 and the NLD victory of 2015 owed something to this foundation, though they also reflected the military's own planning under the 2008 constitution. The coup of 2021 showed how incomplete the change remained.\n\nOverall, the uprising was a turning point in the organisation and visibility of the struggle, but not in the control of the state.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-27-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The 8888 Uprising was very significant.\n\nPeople protested in 1988 because of economic problems and military rule. Aung San Suu Kyi became a leader and the NLD was formed. The army took power as SLORC and killed many protesters. In 1990 the NLD won an election but the army did not give up power.\n\nOverall, the uprising started the democracy movement but did not succeed at the time.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-27-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People in Burma protested. The army stopped them.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -36018,6 +36382,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "20(c)",
                     "hscSection": "Section IV — Change in the Modern World"
+                  },
+                  {
+                    "id": "prompt-mh-practice-28",
+                    "question": "Evaluate the extent to which economic reform led to demands for political change in China during the 1980s.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n10-11 marks: Makes a well-developed, reasoned judgement supported by detailed and accurate historical knowledge; presents a logical response using appropriate historical terms\n8-9 marks: Makes a reasoned judgement supported by relevant and accurate historical knowledge; presents a logical response using historical terms\n5-7 marks: Makes some judgement; uses relevant historical knowledge; uses some historical terms\n3-4 marks: Describes some knowledge in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "reform and opening",
+                      "inflation",
+                      "corruption",
+                      "Deng Xiaoping",
+                      "Tiananmen"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect economic causes weighed against political, intellectual and contingent factors.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-28-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Economic reform was a major reason for demands for political change, because it raised expectations while creating new grievances. It does not explain them entirely. Earlier political experience, ideas and leadership conflict also mattered.\n\nFrom 1978 Deng Xiaoping's program changed the economy. Household responsibility gave farmers more control over production, private enterprise expanded and Special Economic Zones attracted foreign investment. Living standards rose for many people. Opening also brought students and intellectuals into greater contact with foreign ideas, and a less controlled economy gave people more independence from the party.\n\nReform produced serious problems by the late 1980s. A dual price system allowed well-connected officials to buy goods at low state prices and sell them at market prices, which fed anger at corruption. Inflation rose sharply in 1988 and hurt urban residents on fixed incomes. Students worried about job assignments and favouritism. These grievances help to explain why workers and citizens supported student protests in 1989, when demands included dialogue with leaders, a freer press and action against official corruption.\n\nDemands for political change had other roots as well. The suffering of the Cultural Revolution had led many to want legal safeguards. Wei Jingsheng had called for democracy as a Fifth Modernisation as early as 1978 and was imprisoned. Intellectuals debated reform, while party campaigns against spiritual pollution and bourgeois liberalisation showed the limits the leadership set. Hu Yaobang was forced from office in 1987 after student demonstrations, and his death in April 1989 provided the immediate occasion for protest.\n\nDivisions at the top also shaped events. Zhao Ziyang favoured a more conciliatory response, while others regarded the movement as a threat to party rule. Deng supported martial law, and the army suppressed the protests on 3 and 4 June. This shows that the leadership intended economic reform without surrendering its political monopoly.\n\nOverall, economic reform was very important in widening both hopes and discontent. It acted on political frustrations that already existed, so it was a powerful cause rather than the only one.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-28-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Economic reform was an important reason for demands for change.\n\nDeng's reforms from 1978 allowed private business and foreign investment. By 1988 there was high inflation and corruption, which made people angry. Students also learned foreign ideas.\n\nHu Yaobang's death in 1989 started protests in Tiananmen Square, which the army crushed.\n\nOverall, economic problems were a main cause.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-28-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "China changed its economy. Students protested in 1989.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -37397,6 +37813,58 @@
                     "hscQuestionNumber": "22(a)",
                     "hscSection": "Section IV — Change in the Modern World",
                     "hscText": "Option D: The Changing World Order 1945−2011"
+                  },
+                  {
+                    "id": "prompt-mh-practice-29",
+                    "question": "Assess the influence of non-state actors on international affairs between 1989 and 2016.",
+                    "verb": "ASSESS",
+                    "totalMarks": 12,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "12 marks: Makes a sustained, well-developed and reasoned judgement that directly addresses the question; supports it with precise, detailed and accurate historical knowledge and weighs different factors or views; presents a logical and cohesive response using appropriate historical terms and concepts\n9-11 marks: Makes a reasoned judgement supported by relevant, detailed and accurate historical knowledge; presents a logical response using appropriate historical terms and concepts\n6-8 marks: Makes a judgement that addresses the question; uses relevant historical knowledge; uses historical terms and concepts\n3-5 marks: Describes some knowledge and understanding in relation to the question\n1-2 marks: Makes a general statement in relation to the topic",
+                    "keywords": [
+                      "non-state actors",
+                      "corporations",
+                      "terrorism",
+                      "non-government organisations",
+                      "media"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect at least two kinds of actor, with their influence weighed against the power of states.",
+                      "Credit accurate evidence not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing events without making a judgement.",
+                      "Giving a judgement with little dated or named evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-29-s1",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Non-state actors had considerable influence between 1989 and 2016. They could change agendas, shape economies and provoke wars, but their influence usually worked through or against states, which kept the greatest formal and military power.\n\nViolent groups had a dramatic effect. Al-Qaeda's attacks on the United States on 11 September 2001 killed nearly three thousand people and led to the war in Afghanistan and a broad campaign against terrorism that changed security laws in many countries. The rise of Islamic State, which declared a caliphate in 2014, drew further international intervention. A small organisation could redirect the priorities of powerful states, although those states then determined much of the response.\n\nCorporations and financial institutions were influential in a less visible way. Multinational companies moved investment and production across borders, encouraging governments to compete for them. Global finance spread the crisis of 2008 rapidly from the United States. Yet governments rescued banks and set the rules, and China showed that a strong state could manage foreign business on its own terms.\n\nNon-government organisations shaped law and attention. The International Campaign to Ban Landmines worked with sympathetic governments to secure the Ottawa Treaty of 1997. Humanitarian and environmental groups gathered evidence and pressed for action, though major powers, including the United States, Russia and China, stayed outside the landmines treaty.\n\nMedia and communication also mattered. Continuous television coverage brought conflicts such as Bosnia before wide audiences and added pressure to act. Social media helped protesters organise during the Arab Spring, which began in Tunisia in late 2010. Technology did not guarantee democratic results, as repression and civil war in several countries showed.\n\nOverall, the influence of non-state actors was significant and grew with globalisation. It was greatest in setting agendas, moving money and creating security threats. It was limited where states were united and capable, so the period is better seen as one in which states shared influence than one in which they lost control.",
+                        "feedback": "A reasoned judgement with precise evidence that weighs more than one side.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-29-s2",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Non-state actors had a big influence.\n\nAl-Qaeda attacked the United States in 2001, which led to war in Afghanistan. Corporations invested around the world. The landmines campaign led to the Ottawa Treaty in 1997. Social media was used in the Arab Spring.\n\nStates still had a lot of power.\n\nOverall, non-state actors were important but not as powerful as states.",
+                        "feedback": "A relevant judgement with some accurate detail, but brief and little weighing of evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-29-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some groups are not countries. They can affect the world.",
+                        "feedback": "Makes a general statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
