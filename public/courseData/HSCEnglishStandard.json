@@ -12114,6 +12114,57 @@
                     "hscQuestionNumber": "3(b)",
                     "hscSection": "Paper 2, Section III — Module C: The Craft of Writing (20 marks in all; this part is worth 15). Allow about 40 minutes for the whole question.",
                     "bandCeiling": 5
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-09",
+                    "question": "Compose an imaginative piece in which a character must decide whether to preserve a trace left by someone else. Let the detail from the stimulus change meaning during the piece.",
+                    "verb": "COMPOSE",
+                    "totalMarks": 20,
+                    "scenario": "Original stimulus\n\nA rectangle of pale paint showed where the timetable had hung. Along its bottom edge, someone had pencilled four small arrows.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains an engaging imaginative piece with a developed decision. Transforms the significance of the stimulus through controlled imagery, structure and voice.\n13-16 marks: Develops a coherent imaginative piece in which the character’s decision and the changing significance of the detail are clear.\n9-12 marks: Develops an imaginative situation with a relevant decision and some purposeful use of the stimulus.\n5-8 marks: Presents a simple imaginative sequence with a basic connection between the stimulus and a character’s decision.\n1-4 marks: Attempts an imaginative response with limited use of the stimulus or development of the decision.",
+                    "keywords": [
+                      "motif",
+                      "characterisation",
+                      "perspective",
+                      "imaginative writing"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-04",
+                      "EST-12-05"
+                    ],
+                    "markerNotes": [
+                      "Credit a detail whose meaning changes through context, action or point of view. A decision to remove the trace can be as effective as a decision to preserve it."
+                    ],
+                    "commonStudentErrors": [
+                      "Using the arrows as incidental scenery and resolving the decision through an unrelated event."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-09-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "I was painting the shelter before the first run on Monday. The old bus timetable had been screwed into the wall so long that the grey around it had gone the colour of a school jumper in summer. Under it the wall was almost white. Four pencil arrows ran along the bottom of the rectangle, each pointing towards the hinged end of the bench.\n\nI brushed the dust off the seat. The man from the council had given me a tin of blue paint, a roller and a bag for anything left behind. At the back of the bench I found a button, two receipts and a plastic spoon. The arrows would take half a second.\n\nA girl arrived with a violin case and sat down over my drop sheet. Her fingers were red around the knuckles. She set the case between her feet, with the bow end sticking out into the wind.\n\n‘You waiting for the bus?’ I said.\n\n‘My sister.’\n\nShe pulled her feet onto the bench. At its far end there was a little square of plywood where a side panel had once been glass. She had sat at the other end, where the wind came straight through.\n\nI pointed at the plywood. ‘Better there.’\n\n‘That’s where he sat,’ she said.\n\nI waited. I was getting old enough to know that when a child answered like that, you could learn something by keeping still.\n\n‘The man with the wheeled bag. He used to point people down that end if they were getting wet.’\n\nShe touched the second arrow. Her fingertip almost covered it. ‘He drew another one every time they painted over them.’\n\nI looked for the other paint coats where the pale patch met the grey. There were at least three. Somebody had been coming along with a roller and somebody else had kept bringing a pencil.\n\nA ute turned into the street. The girl stood up, then sat down again. She rubbed the sleeve of her jumper across the top of the violin case. The drops left four dark spots on the wool.\n\n‘If you move your bag first,’ I said, ‘you can still see the road from the other end.’\n\nShe picked up the case. From behind the plywood just her shoes were visible. A little later she stretched one out until the toe bumped mine.\n\nI phoned the depot to ask where the new timetable was going. The man who answered said there wouldn't be one on the wall. The new pole had a code people could scan. I looked through the open end of the shelter. The pole was just far enough away that the girl couldn't touch it without stepping off the concrete. I nearly asked him to send someone out with a printout. Then I pictured a sheet of office paper pasted to the wall, lifting at the corners by the end of the first wet week. I put the phone back in my pocket and carried the tin over to the bench. Its handle left a blue line across my palm.\n\nI painted from the roofline down. The roller made a soft tearing sound where the paint was thin. At the old timetable I stopped and fetched the smallest brush. I painted a strip above the arrows and another below, leaving a narrow seam of the old wall between them. From the street it would look as if I had missed a bit.\n\nWhen her sister came, the girl stepped out and put the case under her arm. Then she went back for the plastic spoon. I held out the rubbish bag. She dropped it in and wiped a bead of rain from the end of the bench before she left. I went back over the new blue where it had run. On Monday, there would still be a way to tell someone where to sit.",
+                        "feedback": "Builds a change in the arrows’ significance through observation, dialogue and the narrator’s final action.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-09-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "I was asked to paint the bus shelter. There was a pale rectangle where the timetable had been. I noticed someone had drawn four arrows underneath it. I thought they had just been drawn by someone waiting for a bus, so I got my roller ready to paint over them.\n\nA girl came to the shelter with her violin and sat down. I asked her if she knew about the arrows. She told me that a man who used to sit there had drawn them to show people where the seat stayed dry. She moved to that end and I saw that her case was out of the rain now.\n\nI did not know whether to paint over the arrows because the council wanted the shelter to look tidy. I thought about how the man had helped people he did not know. I decided to leave a small area around the arrows. The girl’s sister came and they went home. I hoped the marks would help the next person who caught the bus.",
+                        "feedback": "Develops a relevant decision and changes the arrows’ meaning. Use action and selected detail to make the narrator’s discovery less immediate.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-09-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "I saw four arrows on the wall by the timetable. I had to paint the wall blue. Someone told me the arrows were useful to people at the bus stop. I painted around them and left them there. Then I put the paint away.",
+                        "feedback": "Presents a relevant sequence. Develop a scene that lets the reader discover why the marks matter.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 5
                   }
                 ]
               },
@@ -12351,6 +12402,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "8(b)",
                     "hscSection": "Paper 2, Section III — Module C: The Craft of Writing (20 marks in all; this part is worth 8). Allow about 40 minutes for the whole question."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-10",
+                    "question": "Analyse how the revision changes what a reader infers about the relationship. Refer to a specific choice in each draft and explain its effect.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Original drafts from a student’s imagined scene\n\n**Draft 1:** I was worried that Dad would leave before I could tell him about the interview. At breakfast I wanted him to ask me what was wrong, but neither of us spoke.\n\n**Draft 2:** Dad reached for the toast. I slid the envelope across the table until it nudged his plate. He finished buttering the same corner. Then he pushed the jam towards me and turned the envelope over.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses how specific choices in both drafts alter the reader’s inference about the relationship, with precise evidence and attention to ambiguity.\n5-7 marks: Explains how the revised choices change what the reader learns or infers, using evidence from both drafts.\n3-4 marks: Explains a relevant effect of a choice in one draft or describes a relevant difference with basic support.\n1-2 marks: Identifies a relevant detail or difference.",
+                    "keywords": [
+                      "inference",
+                      "gesture",
+                      "narrative pacing",
+                      "revision"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01",
+                      "EST-12-06"
+                    ],
+                    "markerNotes": [
+                      "Accept readings of the father’s gestures as avoidance, care or a mixture when supported by the sequence."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the father’s attitude as certain or identifying a device without discussing what the reader infers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-10-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Draft 1’s direct statement ‘I wanted him to ask’ makes the narrator’s need for reassurance explicit. ‘Neither of us spoke’ leaves Dad’s attitude unreported, but the first-person explanation makes the silence feel like a missed opportunity. Draft 2 uses small actions in sequence. Dad keeps buttering ‘the same corner’ after the envelope reaches him, a delay that could suggest hesitation. He pushes the jam across before turning the envelope over. That ordinary gesture might be his way of caring, or a way to postpone a harder conversation. Because the revision withholds the narrator’s explanation, the reader has to judge the relationship through the way both characters move objects across the table. The silence now contains an exchange.",
+                        "feedback": "Uses evidence from both drafts to explain how the shift from direct explanation to gesture changes the reader’s inference.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-10-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The second draft shows what Dad does instead of telling us what the narrator is worried about. He keeps buttering his toast when he gets the envelope. This makes him seem like he is putting off talking about it.",
+                        "feedback": "Explains a relevant effect. Use specific wording from the first draft and consider what Dad’s later actions might suggest.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Dad turns the envelope over in the second draft.",
+                        "feedback": "Identifies a relevant action. Explain what a reader might infer from it and how that differs from the first draft.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },

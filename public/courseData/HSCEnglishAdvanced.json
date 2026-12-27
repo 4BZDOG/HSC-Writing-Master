@@ -13331,6 +13331,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "3(a)",
                     "hscSection": "Paper 2, Section III — Module C: The Craft of Writing (20 marks). Allow about 40 minutes."
+                  },
+                  {
+                    "id": "prompt-ea-practice-09",
+                    "question": "Compose a discursive piece that explores what a community gains and loses when it gives an unnamed place an official name. Use the stimulus as a point of departure.",
+                    "verb": "COMPOSE",
+                    "totalMarks": 20,
+                    "scenario": "Original stimulus\n\nThe council map called it Reserve 14. On the back of my sister’s hand, in blue pen, it was written as Meet at the Bend.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains an engaging discursive exploration of the gains and losses of naming. Develops perspectives through controlled voice, movement between ideas and purposeful use of the stimulus.\n13-16 marks: Develops a coherent discursive exploration with more than one perspective and purposeful use of the stimulus.\n9-12 marks: Explores relevant ideas with some attention to different perspectives and recognisable features of discursive writing.\n5-8 marks: Presents a basic view about naming with limited development or connection to the stimulus.\n1-4 marks: Attempts a relevant response with minimal development.",
+                    "keywords": [
+                      "discursive writing",
+                      "naming",
+                      "community memory",
+                      "shifts in perspective"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-04",
+                      "EAV-12-05"
+                    ],
+                    "markerNotes": [
+                      "Reward movement between perspectives. A piece can reach a provisional judgement while retaining the complications it has raised."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a one-sided campaign argument or mentioning the stimulus without developing its implications."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-09-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "When my sister had to meet us after school, she wrote the meeting place on the back of her hand: the Bend. I asked why she bothered. There was only one bend in our afternoon. You went past the bins, took the path around the peppercorn tree and stopped when you could see water. She said she had written it down because the friend coming with her was new. Of course, written down without the bins or the tree, the Bend was of very little use to her friend.\n\nOn the council map it was Reserve 14. A number can be quite handy. When a branch came down one winter and blocked the path, we described the tree to a woman on the phone. A peppercorn, we said. She waited. We said it was the one with the low branch that kids could reach. It turned out that the number was the only part of the description she could use to send a crew.\n\nWe have been invited to suggest a name for a new sign. At first I wanted it to say the Bend. Putting those two words on a map might make the place ours in a way that was visible to people who had never been there. It might also make it possible for my sister’s friend to get there alone. Perhaps that is a better test of a public place than how fiercely the regulars defend its name.\n\nBut out walking one morning, I met a man who called it the Pump. His father had worked nearby and used to meet him where the pipe emerged from the bank. I thought he meant another stretch of river. I was already giving him directions to the footbridge when he interrupted. He took me down the path and showed me a circle in the concrete beneath the grass. I had passed it for years without knowing it was there.\n\nNeither of us knew who might have named the riverbank before the pump or the map. The nomination form had a box asking whether the name had ‘local significance’. The box was big enough for two sentences. I could describe the game my sister and I used to play around the tree in two sentences. Asking who was entitled to speak about the place would take a good deal longer, and it probably ought to happen before anyone fills out that form.\n\nThere is also the name the council might choose if we leave the box blank. The draft budget calls the place a ‘riverside recreation precinct’, which makes it sound as if the river were going to get opening hours. The person who wrote that phrase probably needed a category that would fit beside twenty other projects on a spreadsheet. Categories get paths fixed. They can also lead you to expect a path where there is only a line of feet through the grass. A visitor should be able to find us without first being told what to do when they get here.\n\nPeople sometimes say a place should keep its old name. For much of my childhood I thought the Bend was ancient because everybody I knew said it. Everybody I knew, it turns out, was a fairly small group. I would still miss the name if I saw it replaced. That attachment is worth admitting, especially when we are asking other people to admit theirs.\n\nWhat I want now is a sign I can point to when someone needs directions and a way to find out what was there before it. That may be a different job from deciding what the place will be called. Last week my sister sent her daughter down to meet me. The message on my phone said Reserve 14. Her daughter was waiting at the other end of the path. For her, that was where it bent.",
+                        "feedback": "Uses anecdote and successive encounters to test assumptions about access, memory and who can speak for a place.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-practice-09-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "My sister calls the reserve the Bend even though the map calls it Reserve 14. I like the name we use because we have been going there for years. It helps us remember afternoons near the river and makes the place feel familiar. A number on a council map does not give me the same feeling.\n\nAn official name would still be useful. If my friend did not know the area, she could look it up. The council could put signs up and people could find the right place if they needed to report a problem. In that way a name can help people who have not grown up there.\n\nDifferent people might also have their own names. Someone might remember a building that used to be there and think that is more important than the bend. It could be hard to choose a name that everyone likes. I would want the council to ask residents before choosing. A name can have practical uses and still mean different things to different people.",
+                        "feedback": "Explores more than one perspective with a clear connection to the stimulus. Develop the tensions through more specific encounters and shifts in voice.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-09-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The council might give the reserve a name. Then more people could find it. My family calls it the Bend. I would be sad if they changed it because that is what we have always said. Other people might prefer another name.",
+                        "feedback": "Identifies relevant sides of the question. Develop each with an example and consider where the views come into conflict.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -13691,6 +13741,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "3(b)",
                     "hscSection": "Paper 2, Section III — Module C: The Craft of Writing (20 marks). Allow about 40 minutes."
+                  },
+                  {
+                    "id": "prompt-ea-practice-10",
+                    "question": "Analyse how the revised ending changes the balance between authority and uncertainty in the writer’s voice. Support your response with close reference to both endings.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Original endings from a discursive piece on public records\n\n**Draft 1:** A photograph can correct a description. That is why a town must keep a photographic record of its disappearing shops. Without it, we will forget what was there.\n\n**Draft 2:** In our album the grocer’s is still open. On the back, someone has written that it was taken on a Tuesday. My uncle says the shops shut early on Tuesdays. He may be remembering another street. I turn the photograph over again.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses how specific choices in both endings reshape authority and uncertainty, explaining the effects of their interaction.\n5-7 marks: Explains the change in voice using relevant language choices from both endings.\n3-4 marks: Explains a relevant effect in one ending or describes the shift with some textual support.\n1-2 marks: Identifies a relevant detail or difference.",
+                    "keywords": [
+                      "narrative voice",
+                      "modality",
+                      "anecdote",
+                      "open ending"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-06"
+                    ],
+                    "markerNotes": [
+                      "Credit interpretations that consider the photograph’s evidence and the uncertainty of its dating without insisting that one account is correct."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating uncertainty as a lack of control without considering how the final action structures the ending."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-10-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The first ending moves from the measured modal ‘can’ to the obligation ‘must’ and the prediction ‘we will forget’. That escalation makes the speaker sound entitled to draw a rule for the whole town. The inclusive ‘we’ recruits the reader to that certainty. The revision keeps a confident opening claim about what the image shows, then lets the inscription and the uncle’s memory qualify it. The indefinite ‘someone’ makes the dating difficult to verify, while ‘may’ also gives the speaker room to question the uncle. The final present-tense action, ‘I turn the photograph over again’, repeats the act of checking without offering a verdict. Authority shifts from issuing a rule to showing how the speaker tests what different sources can tell us.",
+                        "feedback": "Traces how modality, attribution and the final action redistribute authority across the two endings.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-10-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The second ending sounds more uncertain because the uncle might be remembering a different street. The writer turns the photograph over again because they are trying to work it out. The first ending sounds more confident because it tells the town what it has to do.",
+                        "feedback": "Explains a relevant shift. Analyse the wording of both endings and connect the final action to the speaker’s authority.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ea-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The second draft mentions the writer’s uncle.",
+                        "feedback": "Identifies a relevant detail. Explain how introducing another account changes the voice.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
