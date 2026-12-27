@@ -26775,6 +26775,60 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ls-practice-22",
+                    "question": "Assess how well Australian family law has responded to changing concepts of the family.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "In your response, refer to relevant legislation, cases, documents and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of changing concepts of family and the law; makes an informed judgement about how well the law has responded; integrates relevant legislation, cases, documents, media and other examples; presents a sustained, logical and cohesive response using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of changing concepts of family and the law; makes a sound judgement about how well the law has responded; uses relevant examples; presents a logical and cohesive response using relevant legal terminology\n11-15 marks: Demonstrates sound understanding of changing concepts of family and the law; makes some judgement about how well the law has responded; uses some relevant examples\n6-10 marks: Describes some aspects of changing concepts of family and the law, with limited examples\n1-5 marks: Makes general statements about changing concepts of family and the law",
+                    "keywords": [
+                      "concept of family",
+                      "marriage equality",
+                      "de facto relationships",
+                      "surrogacy",
+                      "law reform"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-04"
+                    ],
+                    "markerNotes": [
+                      "Expect several changes, such as de facto and same-sex relationships, marriage, children born through assisted reproduction and kinship, with a judgement.",
+                      "Credit recognition that law often follows social change.",
+                      "This area of law changes often; credit accurate developments made after the sample answers were written."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating social change without the legal response.",
+                      "Treating all families as equally recognised."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-22-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Australian family law has responded substantially to changing ideas of family, especially in recognising relationships outside traditional marriage. The response has usually followed social change rather than led it, and some family arrangements, particularly those involving kinship and assisted reproduction, are recognised less completely.\n\nThe traditional legal model centred on a married man and woman and their biological children. Social values and family structures have since broadened to include de facto couples, single parents, blended families, same-sex parents and extended kinship networks. A law that ignored these relationships would deny people protection and certainty.\n\nDe facto relationships show a strong response. New South Wales legislated for property claims by opposite-sex de facto couples in 1984 and extended this to same-sex couples in 1999. After most states referred powers to the Commonwealth, from 2009 de facto couples could have property and maintenance matters dealt with under the Family Law Act. This gave them access to broadly similar remedies to married couples. They must still establish that a relationship meeting the legal test existed, which can itself be disputed.\n\nMarriage equality is a clear example. The Marriage Amendment (Definition and Religious Freedoms) Act 2017 changed the definition of marriage to the union of two people, after a national postal survey in which a majority supported change. Parliament had resisted for some years while public opinion moved, which shows both the capacity to respond and its slowness. The amendment also included protections for religious bodies and ministers, reflecting a compromise between competing values.\n\nLaw concerning children has shifted from parental rights to the child's best interests. Because the focus is on parental responsibility and the child's needs, courts can consider the importance of grandparents and other people significant to a child. The 2023 amendments, operating in 2024, expressly address Aboriginal and Torres Strait Islander culture and concepts of family. This is valuable, although judges and services need to understand kinship in practice for the wording to make a difference.\n\nAssisted reproduction has been harder. The Surrogacy Act 2010 (NSW) permits altruistic surrogacy and provides a process for transferring parentage, while prohibiting commercial arrangements. The law protects children and surrogate mothers from exploitation, but it is an offence for New South Wales residents to enter commercial arrangements overseas. Some people still do so, leaving questions about legal parentage. Technology and international movement can change faster than legislation.\n\nCourts have also played a part. In Re Kevin in 2001 the Family Court recognised the marriage of a transgender man to a woman, taking account of his life and identity rather than relying only on a narrow biological test. Such decisions can respond to particular circumstances, but they depend on someone being able to bring a case.\n\nNon-government organisations, law reform inquiries and the media helped to identify gaps and build support. Community views remain divided on some issues, so reform involves choosing between competing interests as well as reflecting change.\n\nA useful test is whether the law protects the people who actually depend on one another. Property and maintenance rules for de facto partners meet this test more clearly than a narrow marriage-based model. Children's rights are also protected regardless of whether their parents were married. By contrast, carers within wider kinship networks may carry daily responsibility without the same automatic legal standing as a parent. Courts can respond through orders, but seeking an order can be costly and unfamiliar.\n\nThe pace of change also reflects the division of powers. The Commonwealth has power over marriage and divorce, while states have responsibility for matters such as surrogacy, adoption and child protection, and have referred some powers. This can allow states to experiment, but it can also produce different rules for families in similar situations. Cooperative legislation and referrals have reduced some inconsistency. The history of de facto property law shows that federal reform may depend on agreement between governments as well as on community support.\n\nThe law has also had to balance competing rights and values. Marriage equality involved equality before the law alongside religious freedom. Surrogacy raises the interests of intended parents, the autonomy and protection of surrogate mothers and the rights of children to know about their origins. A slow response is not always a sign of failure where difficult interests must be weighed. It becomes a problem when families and children are left uncertain or unprotected while governments postpone decisions that affect their daily lives.\n\nOverall, the law has responded well in relationships between adult couples and reasonably well in placing children's needs first. It is less complete where families are formed through surrogacy or understood through wider kinship. Recognition in legislation should be judged by whether people can actually use it, since cost, knowledge and cultural safety affect the justice that changing families receive.",
+                        "feedback": "A sustained assessment across several kinds of family with accurate legislation and a qualified judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-22-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Family law has responded fairly well to changing families, although sometimes slowly.\n\nFamilies now include de facto couples, same-sex couples, blended and single parent families. Since 2009 de facto couples have been able to use the Family Law Act for property matters in most states. This protects them more like married couples.\n\nIn 2017 the Marriage Act was amended to allow same-sex marriage after a postal survey. This responded to changing values but took a long time.\n\nThe law now focuses on the best interests of the child, and the 2023 reforms recognise Aboriginal and Torres Strait Islander culture. In NSW the Surrogacy Act 2010 allows altruistic surrogacy but not commercial surrogacy, so some people go overseas.\n\nRe Kevin in 2001 recognised a transgender man's marriage.\n\nOverall, the law has responded well to many changes, but it often follows society and there are still gaps.",
+                        "feedback": "A reasoned judgement with relevant examples; analysis of gaps is brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-22-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Families are different now than before. The law lets more people get married. This is good.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -28886,6 +28940,60 @@
                       }
                     ],
                     "scenario": "Hypothetical: A parliamentary inquiry is considering a proposal to allow divorce immediately after separation, arguing that the current waiting period delays financial settlement. Opponents argue that the waiting period gives couples time to reconcile."
+                  },
+                  {
+                    "id": "prompt-ls-practice-20",
+                    "question": "Assess the extent to which law reform has improved the resolution of parenting disputes after separation.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "In your response, refer to relevant legislation, cases, documents and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of family law and parenting disputes; makes an informed judgement about the extent to which law reform has improved outcomes; integrates relevant legislation, cases, documents, media and other examples; presents a sustained, logical and cohesive response using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of family law and parenting disputes; makes a sound judgement about the extent to which law reform has improved outcomes; uses relevant examples; presents a logical and cohesive response using relevant legal terminology\n11-15 marks: Demonstrates sound understanding of family law and parenting disputes; makes some judgement about the extent to which law reform has improved outcomes; uses some relevant examples\n6-10 marks: Describes some aspects of family law and parenting disputes, with limited examples\n1-5 marks: Makes general statements about family law and parenting disputes",
+                    "keywords": [
+                      "best interests of the child",
+                      "parental responsibility",
+                      "family dispute resolution",
+                      "law reform",
+                      "compliance"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect reforms of 2006 and 2023 to be considered, with a judgement against criteria such as children’s safety, accessibility, cost and compliance.",
+                      "Reward accurate use of legal and non-legal measures.",
+                      "This area of law changes often; credit accurate developments made after the sample answers were written."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating that there is still a presumption of equal shared parental responsibility.",
+                      "Listing reforms without judging their effect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-20-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Law reform has improved the framework for resolving parenting disputes, particularly by placing the child's best interests and safety more clearly at the centre. Its effect on outcomes in practice is more limited, because cost, delay, family violence and non-compliance continue to affect many families. The improvement is therefore real but partial.\n\nThe Family Law Act 1975 (Cth) replaced fault-based divorce with irretrievable breakdown shown by twelve months' separation. This reduced the need for parties to attack each other in order to end a marriage and supported a less adversarial approach. Later reforms turned attention from parental rights towards parental responsibilities and the rights of children, consistent with the Convention on the Rights of the Child, which Australia ratified in 1990.\n\nThe 2006 amendments sought to increase the involvement of both parents. They introduced a presumption of equal shared parental responsibility, which did not apply where there were reasonable grounds to believe there had been abuse or family violence, and generally required separating parents to attempt family dispute resolution before applying for parenting orders, with exceptions including cases involving family violence or child abuse. Family Relationship Centres made help more accessible. Encouraging agreement can lower cost and conflict and can produce parenting plans that suit a family's circumstances.\n\nThese changes also created problems, which amendments in 2011 began to address by giving greater weight to protecting children from harm. Many people misunderstood the presumption as an entitlement to equal time, although cases such as Goode v Goode in 2006 explained that it concerned responsibility and required time to be considered in the child's best interests. This could encourage disputes about each parent's share rather than the child's needs, and there were concerns that some victims of violence felt pressured to agree to unsafe arrangements. A parenting plan is not enforceable as a court order, and mediation is unsuitable where one party cannot negotiate freely.\n\nThe Family Law Amendment Act 2023, operating from May 2024, responded to these concerns. It removed the presumption of equal shared parental responsibility and simplified the factors for deciding a child's best interests, giving prominence to safety. It also provides for consideration of a child's views and of an Aboriginal or Torres Strait Islander child's connection to culture. This is a significant improvement in clarity, and it allows decisions to be tailored to the particular child. It is still relatively recent, so claims about its long-term results should be cautious.\n\nCourts have also changed. The Family Court and Federal Circuit Court were brought together as two divisions of the Federal Circuit and Family Court of Australia in 2021, with the aim of providing a single point of entry and reducing delay. Programs for identifying risk early help direct serious cases appropriately. Yet legal representation remains expensive, legal aid is restricted, and people without lawyers may struggle to present evidence. These barriers reduce equal access to the reforms.\n\nCompliance is a further test. A court can vary orders, require make-up time or a parenting program, and impose penalties for serious breaches, but returning to court takes time and money, and no law can force parents to cooperate. Children may be affected while a dispute continues.\n\nNon-legal measures therefore matter. Counselling, post-separation parenting courses, children's contact services and support for victims help families carry out arrangements and reduce conflict. Media reporting and inquiries have drawn attention to failures and contributed to pressure for change.\n\nIt is useful to judge the reforms against what different family members need. Children need safety, stability and relationships that benefit them. Parents need a process that is fair, understandable and affordable. Society has an interest in resolving disputes without increasing harm. A rule that encourages quick agreement may serve cost and speed but fail safety, while a detailed court inquiry may protect a child but take many months. No single reform can satisfy every criterion equally, which is why the flexibility to consider individual circumstances is important.\n\nAccess to information is part of the same problem. A change in legislation does not automatically change what parents believe they are entitled to. Misunderstandings about equal time continued for years after 2006, and similar confusion may follow the 2023 amendments. Plain-language material, early legal advice and culturally appropriate services can help parties negotiate on an accurate basis. Aboriginal and Torres Strait Islander families, families from non-English speaking backgrounds and people in rural areas may face additional barriers, so improvement should be measured across different communities and not only in the courts.\n\nThe protection of children also depends on other systems. State child protection agencies, police and federal family courts may each hold relevant information, and gaps between them can leave risks unrecognised. Better information sharing and early screening can improve decisions, although these must be balanced with privacy and procedural fairness. This shows that the resolution of parenting disputes is affected by the structure of the legal system as a whole. Amending the Family Law Act is an important step, but it cannot by itself overcome divided responsibilities or a lack of specialist services.\n\nOverall, reform has improved the law to a considerable extent, especially in moving away from fault and in clarifying that safety and the child's interests come first. It has improved actual resolution more modestly. A just system needs both sound legislation and adequately funded courts, legal assistance and family services that allow people to use it.",
+                        "feedback": "A sustained, well-reasoned assessment with accurate legislation, criteria and both legal and non-legal measures.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-20-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Law reform has improved parenting disputes in some ways, but problems remain.\n\nThe Family Law Act 1975 introduced no-fault divorce, which reduced conflict. In 2006 there was a presumption of equal shared parental responsibility and parents usually had to try family dispute resolution before going to court. Mediation is cheaper and less stressful, but it may not be suitable where there is family violence, and many people thought the law gave each parent equal time.\n\nIn 2023 the Family Law Amendment Act removed the presumption and simplified the best interests factors, with a focus on safety. This came into effect in 2024 and is an improvement. In 2021 the Family Court and Federal Circuit Court were merged to reduce delays.\n\nThere are still problems such as the cost of lawyers, delays and parents not following orders. Services such as counselling and contact centres help.\n\nOverall, law reform has improved the focus on children, but outcomes depend on access and compliance.",
+                        "feedback": "A reasoned judgement with accurate reforms; analysis of effects is brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-20-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "When parents split up they might go to court about the children. The law has changed to help. It can still be hard.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -29802,6 +29910,59 @@
                     "hscQuestionNumber": "28(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 26–32, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ls-practice-21",
+                    "question": "Evaluate the effectiveness of legal and non-legal responses to coercive control and other domestic and family violence.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "In your response, refer to relevant legislation, cases, documents and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of responses to domestic and family violence; makes an informed judgement about the effectiveness of legal and non-legal responses; integrates relevant legislation, cases, documents, media and other examples; presents a sustained, logical and cohesive response using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of responses to domestic and family violence; makes a sound judgement about the effectiveness of legal and non-legal responses; uses relevant examples; presents a logical and cohesive response using relevant legal terminology\n11-15 marks: Demonstrates sound understanding of responses to domestic and family violence; makes some judgement about the effectiveness of legal and non-legal responses; uses some relevant examples\n6-10 marks: Describes some aspects of responses to domestic and family violence, with limited examples\n1-5 marks: Makes general statements about responses to domestic and family violence",
+                    "keywords": [
+                      "coercive control",
+                      "apprehended violence order",
+                      "police powers",
+                      "victim support",
+                      "enforcement"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-05"
+                    ],
+                    "markerNotes": [
+                      "Expect criminal and civil responses and non-legal services, judged for protection, accessibility and enforcement.",
+                      "Coercive control is criminalised in NSW for current and former intimate partners from 1 July 2024.",
+                      "This area of law changes often; credit accurate developments made after the sample answers were written."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying an apprehended violence order is itself a criminal conviction.",
+                      "Listing services without evaluating them."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-21-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Legal responses to domestic and family violence have become broader and more protective, especially in recognising behaviour that is not physical. Their effectiveness is limited by under-reporting, evidence, enforcement and uneven access to support. Non-legal responses are essential to safety, but cannot replace the authority of the law.\n\nThe main protective tool in New South Wales is the apprehended domestic violence order under the Crimes (Domestic and Personal Violence) Act 2007. It can restrict contact, approaches to a home or workplace and intimidating conduct. Police can apply for orders and in some circumstances issue provisional orders quickly. An order is civil in nature, so it can be made on the balance of probabilities without a conviction, while breaching it is a criminal offence. This gives protection before further serious harm and allows conditions to suit the case.\n\nIts weakness is that a document cannot physically prevent violence. Victims may fear retaliation, depend on the other person financially or have children in common. Breaches may be hard to prove, and the response depends on police identifying the person most in need of protection. Misidentification can occur where a victim's defensive behaviour is read as aggression.\n\nCoercive control became a criminal offence in New South Wales from 1 July 2024 for adults abusing a current or former intimate partner. It addresses a course of abusive behaviour, such as isolation, monitoring, threats and financial restriction, intended to coerce or control. Found in section 54D of the Crimes Act 1900, it is important because harm often arises from a pattern that separate offences did not capture. However, the offence requires proof of intention and applies only to intimate partner relationships, not all family relationships. Police, lawyers and courts need training to recognise patterns, and its full effect is still being monitored and assessed.\n\nFederal law also contributes. Courts consider safety in parenting matters, and recent amendments require the effect of family violence to be taken into account in property settlements. The division of responsibility between state and federal courts can force a person to repeat their experience and navigate several processes.\n\nNon-legal responses meet needs that courts cannot. Refuges and housing services give somewhere safe to go, telephone and online services such as 1800RESPECT offer counselling and information, and community legal centres and advocacy services help people use their rights. The National Plan to End Violence against Women and Children 2022–2032 links prevention, early intervention, response and recovery. Effectiveness is restricted where services are full, under-funded or far away, which particularly affects rural communities and people with disability. Aboriginal and Torres Strait Islander community-controlled services can offer culturally safe support that some people will use when they distrust police.\n\nMedia reporting, campaigns and advocacy by families of victims have increased public understanding and influenced reform. Publicity alone does not change behaviour, and it may focus on extreme cases while ongoing control receives less attention.\n\nEffectiveness should be judged from the point of view of the person seeking safety. A response must be available when needed, believed, proportionate and capable of being enforced. It should not require a victim to choose between safety and housing, income or contact with community. Measured in this way, a law may be well drafted but ineffective for a woman who cannot leave a shared home, a person with disability who relies on the abusive carer, or an older person subjected to abuse by an adult child.\n\nThe limits of the coercive control offence illustrate this point. By confining it to current and former intimate partners, the law recognises an important form of harm but leaves other family relationships to different protections. Proof of a pattern may require messages, financial records and accounts from others, and abusers may be careful to leave little evidence. Public education is needed so that victims and bystanders can recognise the behaviour, while safeguards are needed so that the offence is not wrongly used against the person who has been abused.\n\nPerpetrator behaviour also matters. Orders and prosecutions may stop or punish particular conduct, but lasting safety depends partly on changing attitudes and behaviour. Behaviour change programs can form part of the response where they are properly designed and monitored, and they should not be treated as proof that a person is now safe. Prevention in schools and communities takes a longer view. These measures are slower and harder to assess than court orders, yet without them the legal system will continue to respond mainly after harm has occurred.\n\nOverall, legal responses are effective in providing a basis for protection and in naming abuse as unlawful, but only moderately effective in preventing harm. Non-legal services strengthen safety and make legal rights usable. The greatest improvement would come from coordination, early support, consistent enforcement and adequate funding, with victims' safety as the measure of success rather than the number of laws passed.",
+                        "feedback": "A sustained evaluation of legal and non-legal responses with accurate law and clear criteria.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-21-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Both legal and non-legal responses help victims of domestic violence, but they are not fully effective.\n\nIn NSW a person can get an apprehended domestic violence order under the Crimes (Domestic and Personal Violence) Act 2007. It restricts what the other person can do and breaching it is a crime. Police can apply for one. However, some people breach orders and some victims do not report because they are scared or depend on the person.\n\nCoercive control became a crime in NSW on 1 July 2024. It covers patterns such as isolation, monitoring and financial control by a partner. This is a good reform, but intention has to be proved and it is new.\n\nNon-legal responses include refuges, 1800RESPECT, community legal centres and the National Plan. These give safety, advice and support, but services are often full or far away, especially in rural areas.\n\nOverall, legal and non-legal responses work best together. The law is important but cannot prevent all violence.",
+                        "feedback": "A reasoned evaluation with accurate examples; criteria are briefly applied.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-21-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Domestic violence is bad and the police can help. There are also services. Sometimes it does not stop.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -39078,6 +39239,59 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ls-practice-25",
+                    "question": "Evaluate how effectively workplace safety law has responded to new and changing risks to workers.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "In your response, refer to relevant legislation, cases, documents and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of workplace health and safety and changing risks; makes an informed judgement about how effectively the law has responded; integrates relevant legislation, cases, documents, media and other examples; presents a sustained, logical and cohesive response using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of workplace health and safety and changing risks; makes a sound judgement about how effectively the law has responded; uses relevant examples; presents a logical and cohesive response using relevant legal terminology\n11-15 marks: Demonstrates sound understanding of workplace health and safety and changing risks; makes some judgement about how effectively the law has responded; uses some relevant examples\n6-10 marks: Describes some aspects of workplace health and safety and changing risks, with limited examples\n1-5 marks: Makes general statements about workplace health and safety and changing risks",
+                    "keywords": [
+                      "work health and safety",
+                      "psychosocial hazards",
+                      "duty of care",
+                      "gig economy",
+                      "SafeWork"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect new risks such as psychosocial hazards, technology and gig work, judged against enforcement and coverage.",
+                      "Credit accurate use of the NSW Act and regulator.",
+                      "This area of law changes often; credit accurate developments made after the sample answers were written."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Act without discussing change.",
+                      "Assuming every gig worker is an employee."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-25-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Workplace safety law has a flexible foundation that can apply to risks its drafters did not foresee. It has responded increasingly to psychological harm, but more slowly to the organisation of work through digital platforms and new technology. Its effectiveness depends heavily on whether duties are understood and enforced.\n\nThe Work Health and Safety Act 2011 (NSW), based on a national model, places a primary duty on a person conducting a business or undertaking to ensure, so far as is reasonably practicable, the health and safety of workers. Workers is defined broadly and includes contractors. Officers have a duty of due diligence, and workers must take reasonable care. Because the law is framed around managing risk rather than listing every hazard, it can apply to new equipment and work methods.\n\nThis breadth is a strength. The duty must be met by identifying hazards, controlling risks and consulting workers. SafeWork NSW can inspect, issue improvement and prohibition notices and prosecute, and courts can impose substantial penalties. New South Wales also introduced an offence of industrial manslaughter in 2024 for the most serious cases. These tools allow action before injury as well as after it. Workers' compensation provides support after harm, but it is not a substitute for prevention.\n\nPsychosocial hazards such as excessive demands, bullying, harassment, violence and poor support are now recognised more explicitly, through amendments to regulations and a code of practice. This responds to greater understanding that work can harm mental health. Compliance can be harder to measure than for a physical hazard, and workers may fear that reporting stress or harassment will damage their careers. Heavy workloads and remote work also blur the boundary between work and home.\n\nDigital platform work tests the law. Delivery riders may face traffic danger, time pressure and control by algorithms. Some protections apply to workers regardless of employment label, but questions about who controls a risk and what is reasonably practicable can be complicated. Deaths of delivery riders drew public attention to these gaps. Federal reforms in 2024 allowed the Fair Work Commission to set minimum standards for certain regulated workers, which may improve related conditions, although this is not the same as a safety law.\n\nNew technology can also reduce danger, for example by removing people from hazardous tasks, while creating risks from collaborative machines, surveillance or poorly designed automated systems. A general duty covers these risks, and in 2026 New South Wales passed amendments adding specific duties about digital work systems, although their main duties had not yet commenced. Even so, small businesses may need clear guidance, and regulators need technical expertise.\n\nNon-legal measures strengthen the response. Health and safety representatives and unions raise concerns, industry groups share practice and media investigations bring serious failures to public notice. A safety culture in which problems can be reported without blame may prevent more harm than occasional prosecution.\n\nThe standard of what is reasonably practicable allows the law to weigh the likelihood and seriousness of harm, knowledge about the risk, available controls and cost. This helps duties remain proportionate as circumstances change. It also creates uncertainty when evidence about a new risk is still developing. An employer may not know how an automated scheduling system affects fatigue, for example, without consulting workers and monitoring its operation. Waiting for serious injury before acting would be inconsistent with the preventive purpose of the Act.\n\nCoverage across workplaces is uneven. A large organisation may have safety specialists, committees and reporting systems, while a small business may rely on one manager with limited knowledge. Agriculture, transport and construction involve serious physical hazards, and new concerns add to these older problems without replacing them. A law can respond well to new risks and still fail to prevent familiar injuries if inspection and training are weak. The assessment should therefore consider both changes to legal wording and results in ordinary workplaces.\n\nFuture change also requires clear responsibility where several businesses influence the same task. Platforms, labour hire providers, host employers and suppliers may each control part of the work. The duty to consult, cooperate and coordinate is designed to prevent each party from assuming that another will act. It is useful for complex arrangements, but it depends on communication and records. Clear guidance and enforcement can turn overlapping duties into shared protection; without them, workers may bear the cost of uncertainty while organisations dispute who was responsible.\n\nOverall, the law has responded well in principle because its duties are broad and can develop. In practice it is uneven, stronger for visible physical hazards in established workplaces than for psychological harm, insecure work and fast-changing systems. Continued updating of regulations and codes, adequate inspection and real worker consultation are needed if a general duty is to protect people against particular new risks.",
+                        "feedback": "A sustained evaluation linking changing risks to legal duties, enforcement and non-legal measures.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-25-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Workplace safety law has responded to new risks reasonably well, but there are gaps.\n\nThe Work Health and Safety Act 2011 (NSW) requires businesses to ensure workers' health and safety so far as reasonably practicable. It applies broadly, including to contractors. SafeWork NSW can inspect, issue notices and prosecute.\n\nOne new risk is psychological harm, such as bullying, stress and harassment. Regulations and a code of practice now deal with psychosocial hazards. It can be hard to prove and people may not report it.\n\nAnother is the gig economy. Delivery riders face danger and pressure, and it can be unclear who is responsible. Changes in 2024 let the Fair Work Commission set standards for some workers.\n\nNew technology can make work safer but can also create new risks. Unions and safety representatives help.\n\nOverall, the general duty makes the law flexible, but enforcement and coverage could be better.",
+                        "feedback": "A reasoned judgement with relevant risks and law; analysis of responsiveness is brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-25-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Work can be dangerous. There is a safety law. Bosses should look after workers.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -39615,6 +39829,59 @@
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 25–31, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ls-practice-23",
+                    "question": "Evaluate the effectiveness of the law in protecting vulnerable workers from underpayment and exploitation.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "In your response, refer to relevant legislation, cases, documents and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of the protection of vulnerable workers; makes an informed judgement about the effectiveness of the law in protecting them; integrates relevant legislation, cases, documents, media and other examples; presents a sustained, logical and cohesive response using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of the protection of vulnerable workers; makes a sound judgement about the effectiveness of the law in protecting them; uses relevant examples; presents a logical and cohesive response using relevant legal terminology\n11-15 marks: Demonstrates sound understanding of the protection of vulnerable workers; makes some judgement about the effectiveness of the law in protecting them; uses some relevant examples\n6-10 marks: Describes some aspects of the protection of vulnerable workers, with limited examples\n1-5 marks: Makes general statements about the protection of vulnerable workers",
+                    "keywords": [
+                      "wage theft",
+                      "vulnerable workers",
+                      "Fair Work Ombudsman",
+                      "compliance",
+                      "enforcement"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect the standards, enforcement bodies, barriers and non-legal measures, with a judgement.",
+                      "The federal criminal offence for intentional wage underpayment commenced on 1 January 2025.",
+                      "This area of law changes often; credit accurate developments made after the sample answers were written."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating a legal entitlement as the same as receiving it.",
+                      "Stating that every underpayment is a crime."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-23-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The law gives vulnerable workers a strong set of minimum rights and has strengthened penalties for exploitation. It is considerably less effective at ensuring that those rights are received, because many of the workers most at risk are reluctant or unable to enforce them.\n\nThe Fair Work Act 2009 (Cth) provides National Employment Standards, modern awards and minimum wages for employees in the national system. These set a floor that cannot lawfully be removed by an individual contract. Employers must keep records and provide pay slips. The Fair Work Commission sets minimum wages and awards, while the Fair Work Ombudsman provides advice, investigates and can take enforcement action, and courts can order repayment and impose civil penalties.\n\nVulnerability arises from unequal bargaining power. Young workers may not know their entitlements. Temporary visa holders may fear losing work or their right to remain. Workers in cash-based, casual or franchise arrangements may lack secure hours and records, and some are wrongly treated as independent contractors, although a statutory definition introduced in 2024 now directs attention to the real substance of the relationship for employment under the Fair Work Act. A worker who depends on the next shift may accept underpayment rather than complain. Widely reported underpayments, including at 7-Eleven franchises, showed that written standards could be ignored over long periods.\n\nReform has responded. The Protecting Vulnerable Workers amendments of 2017 increased penalties for serious contraventions and made some franchisors and holding companies responsible in certain circumstances. The Closing Loopholes legislation of 2023 and 2024 introduced a criminal offence for intentional wage underpayment from 1 January 2025 and changed rules relating to casual and gig-like work. Criminal liability expresses community disapproval and may deter deliberate conduct. It will not apply to honest mistakes, proof of intention can be difficult, and the value of a new offence depends on investigation and prosecution.\n\nEnforcement is the central weakness. The Ombudsman cannot inspect every workplace and relies partly on complaints, audits and targeted campaigns. Recovery may be slow, and a business may become insolvent before payment is made. Small claims processes reduce cost and formality, but workers still need evidence and confidence. Visa protections and information in community languages can reduce fear, although they help only if workers know and trust them.\n\nNon-legal measures add important protection. Unions can advise, negotiate and identify patterns of abuse, although membership is low in many vulnerable industries. Community legal centres assist people who cannot pay a lawyer. Media investigations have exposed systemic underpayment and created pressure on companies and governments. Consumer and business pressure can also encourage checks on supply chains, but is uneven and voluntary.\n\nInternationally, Australia has ratified a number of International Labour Organization conventions, which support principles of fair and safe work. These standards influence domestic law but do not give most individual workers a direct remedy.\n\nThe effectiveness of enforcement can be judged by deterrence, recovery and access. Penalties deter only if employers expect detection. Recovery is effective only if money is actually paid to the worker within a reasonable time. Access requires a worker to understand the claim and to have the confidence to begin it. A large penalty in a prominent case may influence other businesses, but it does not necessarily help a worker in a small enterprise that keeps poor records or pays partly in cash.\n\nChanging forms of work create another difficulty. A person described as a contractor may in reality work under substantial control, yet may not know how to challenge that description. Labour hire and franchising divide responsibility among several businesses, and long supply chains can hide the people who benefit from low labour costs. Recent reforms recognise some of these arrangements, but coverage still depends on legal definitions. Law therefore has to keep pace with business practices and cannot rely only on the traditional relationship between one employer and one employee.\n\nThe balance between employers and workers also matters to the judgement. Clear obligations and fair enforcement protect businesses that comply from being undercut by those that do not. Small employers may need accessible guidance because awards can be complex. Simpler information and tools can reduce accidental underpayment without weakening penalties for deliberate conduct. A successful system should prevent breaches as well as punish them, particularly because a worker who has already missed rent or food cannot be fully restored by a payment received much later.\n\nOverall, the law is effective in declaring minimum standards and increasingly effective in providing sanctions. It is only moderately effective in protecting the most vulnerable, whose circumstances make enforcement difficult. Better protection depends on proactive inspection, affordable and quick recovery, safety for those who report and cooperation between government, unions and community services, as much as on further penalties.",
+                        "feedback": "A sustained evaluation with accurate law, clear reasons for vulnerability and a qualified judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-23-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The law protects vulnerable workers to some extent, but there are problems with enforcement.\n\nThe Fair Work Act 2009 sets the National Employment Standards, awards and minimum wages. The Fair Work Ombudsman investigates underpayment and the courts can impose penalties.\n\nVulnerable workers include young people and visa holders, who may not know their rights or may be afraid to complain. There have been underpayment scandals such as at 7-Eleven.\n\nIn 2017 penalties were increased and franchisors could be responsible. From 1 January 2025 intentional wage theft is a crime. These are good reforms, but intention can be hard to prove.\n\nThe Ombudsman cannot check every business. Unions, community legal centres and the media also help workers.\n\nOverall, the law gives good rights and penalties, but it is not always effective because workers may not report.",
+                        "feedback": "A reasoned judgement with relevant law; enforcement barriers are briefly analysed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-23-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some workers get paid less than they should. There are laws against it. Young people might not know this.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -40525,6 +40792,60 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section III — Options, 50 marks. Attempt TWO questions from Questions 26–32, each from a different Option. Allow about 1 hour and 30 minutes for this section.",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ls-practice-24",
+                    "question": "Assess the effectiveness of legal measures in addressing discrimination and unfair dismissal at work.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "In your response, refer to relevant legislation, cases, documents and examples.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Demonstrates extensive understanding of discrimination and termination of employment; makes an informed judgement about the effectiveness of legal measures; integrates relevant legislation, cases, documents, media and other examples; presents a sustained, logical and cohesive response using relevant legal terminology and concepts\n16-20 marks: Demonstrates substantial understanding of discrimination and termination of employment; makes a sound judgement about the effectiveness of legal measures; uses relevant examples; presents a logical and cohesive response using relevant legal terminology\n11-15 marks: Demonstrates sound understanding of discrimination and termination of employment; makes some judgement about the effectiveness of legal measures; uses some relevant examples\n6-10 marks: Describes some aspects of discrimination and termination of employment, with limited examples\n1-5 marks: Makes general statements about discrimination and termination of employment",
+                    "keywords": [
+                      "discrimination",
+                      "unfair dismissal",
+                      "positive duty",
+                      "conciliation",
+                      "remedies"
+                    ],
+                    "linkedOutcomes": [
+                      "LST-12-06"
+                    ],
+                    "markerNotes": [
+                      "Expect both discrimination and dismissal, judged for access, remedies and prevention.",
+                      "Credit accurate distinction between state and federal avenues.",
+                      "This area of law changes often; credit accurate developments made after the sample answers were written."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing unfair dismissal with redundancy.",
+                      "Describing legislation with no judgement."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ls-practice-24-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Legal measures provide important rights and accessible remedies for discrimination and unfair dismissal. They are more effective at responding to individual complaints than at preventing unfair treatment, and time limits, eligibility rules, proof and cost restrict who benefits.\n\nDiscrimination is unlawful under several Commonwealth Acts, including the Racial Discrimination Act 1975, the Sex Discrimination Act 1984, the Disability Discrimination Act 1992 and the Age Discrimination Act 2004, and under the Anti-Discrimination Act 1977 (NSW). The Fair Work Act also protects against adverse action for prohibited reasons. These laws cover recruitment, conditions and dismissal and express the principle that people should be judged on relevant qualities.\n\nComplaints are commonly handled first by conciliation through bodies such as the Australian Human Rights Commission or Anti-Discrimination NSW. Conciliation is private, relatively cheap and flexible, and can produce an apology, compensation or policy change. However, parties may have unequal power, confidential settlements may leave a wider problem unchanged, and an unresolved matter may require court proceedings, although costs protections introduced in 2024 reduce the risk to applicants in federal discrimination cases. Overlapping federal and state avenues can also be confusing.\n\nProof is a further problem, because discrimination is often hidden in decisions about hiring or promotion. Under the adverse action provisions the employer must show that a prohibited reason was not a reason for the action, which assists employees. In other discrimination claims the complainant may face a more difficult task. In Purvis v New South Wales (2003), for example, the High Court's approach to the comparison required in a disability discrimination claim showed how technical these tests can be.\n\nUnfair dismissal law allows eligible employees to apply to the Fair Work Commission where a dismissal was harsh, unjust or unreasonable. Applications generally must be made within 21 days. There are minimum employment periods, longer for small business employees, and some higher-income employees not covered by an award or agreement are excluded. The process emphasises conciliation and can order reinstatement or compensation. It is more accessible than ordinary court action, but short time limits can be missed by people under stress, and reinstatement may be impractical when trust has broken down.\n\nReform has increasingly emphasised prevention. After the Respect@Work report, the Sex Discrimination Act was amended in 2022 to impose a positive duty on employers to take reasonable and proportionate measures to eliminate certain unlawful conduct, including sexual harassment, as far as possible. The Australian Human Rights Commission was given power to monitor compliance, which it could enforce from December 2023. This is a significant shift from waiting for a victim to complain, although its value depends on resources and genuine changes in workplace culture.\n\nNon-legal measures support the law. Unions and community legal centres can advise and represent workers, employers' policies and training can prevent disputes, and media reporting can expose conduct that was previously tolerated. These measures may act faster than law but cannot impose binding remedies.\n\nEffectiveness also differs between discrimination and dismissal. Unfair dismissal law has a defined process and a tribunal that can order a remedy after a particular event. Discrimination may consist of repeated conduct, exclusion from opportunities or the effect of an apparently neutral rule. Indirect discrimination can be especially difficult for an individual to recognise. A complaints system may therefore resolve a dismissal more readily than it uncovers a pattern affecting many employees who have remained in the workplace.\n\nRemedies should be judged by whether they return the worker to a fair position and discourage repetition. Compensation can reflect some loss, but it may not repair a damaged career, health or relationships at work. Reinstatement preserves employment, although it is often not practical after a serious dispute. A confidential settlement can give certainty to both parties while preventing others from learning of the conduct. These limits show why prevention, good records and fair internal procedures are important even when formal legal avenues are available.\n\nAccess differs between groups. Migrant workers may face language barriers, people with disability may need adjustments to participate in proceedings and regional employees may have fewer advisers. Casual workers may experience retaliation through reduced hours that is hard to prove. Legal protection exists for many of these situations, but the worker must still connect the change to a prohibited reason or another claim. Free assistance and clear processes therefore affect the practical reach of the law as much as the wording of the rights.\n\nOverall, legal measures are moderately to highly effective where a worker is eligible, informed, able to gather evidence and able to act in time. They are less effective for insecure workers who fear retaliation or lose shifts instead of being formally dismissed. The system would be more just if prevention were matched by accessible advice, timely decisions and practical remedies, so that rights can be exercised without unreasonable personal cost.",
+                        "feedback": "A sustained assessment of both areas with accurate legislation, processes and limits.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ls-practice-24-s2",
+                        "source": "AI",
+                        "mark": 13,
+                        "answer": "Legal measures are fairly effective against discrimination and unfair dismissal, but they have limits.\n\nLaws such as the Sex Discrimination Act 1984, the Disability Discrimination Act 1992 and the Anti-Discrimination Act 1977 (NSW) make discrimination unlawful. People can complain to the Australian Human Rights Commission or Anti-Discrimination NSW, where conciliation is cheap and private. However, it can be hard to prove discrimination.\n\nUnfair dismissal claims go to the Fair Work Commission if the dismissal was harsh, unjust or unreasonable. There is a 21 day time limit and a minimum employment period. Remedies include reinstatement or compensation.\n\nIn 2022 a positive duty was added for employers to prevent sexual harassment, following Respect@Work. This helps prevention.\n\nUnions and community legal centres also help. Some casual workers may not complain because they fear losing shifts.\n\nOverall, the law gives useful remedies but does not always prevent unfair treatment.",
+                        "feedback": "A reasoned judgement with relevant law; comparison of the two areas is brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ls-practice-24-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Workers should not be treated badly. There are laws about being fired. People can complain.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
