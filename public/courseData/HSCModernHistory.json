@@ -17789,6 +17789,59 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option B: China 1927−1949",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-15",
+                    "question": "Assess the extent to which the Nationalist government’s own weaknesses, rather than the pressures it faced, limited its achievements between 1927 and 1937.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "Nanjing decade",
+                      "Guomindang",
+                      "warlords",
+                      "Japan",
+                      "reform"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect internal weaknesses weighed against warlordism, the CCP and Japan, with achievements acknowledged.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-15-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The Nationalist government achieved more in the Nanjing decade than its later defeat suggests, but its own weaknesses seriously limited what it did. External and inherited pressures explain why reform was so difficult. The government's political choices explain why its achievements reached so few people, particularly in the countryside.\n\nThe government did make progress. After the Northern Expedition it gave China a recognised central authority, recovered control over tariffs, expanded roads and modern education, and in 1935 introduced a managed paper currency. These measures strengthened the state and its revenue. They were real gains for a country that had been divided among military rulers.\n\nThat division did not end in 1928. The Northern Expedition had relied partly on bargains with warlords, who kept their own armies. The Central Plains War of 1930 showed that Nanjing's authority was contested by force. The Chinese Communist Party, driven from the cities after the Shanghai massacre of April 1927, built rural bases, and Jiang Jieshi devoted large resources to encirclement campaigns until the Red Army was forced to begin the Long March in 1934. Japan presented the greatest external pressure. It seized Manchuria after the Mukden Incident of 1931, created Manchukuo and pushed further into northern China. No new government could easily reform while facing these three challenges together.\n\nYet the government's weaknesses were not simply produced by these pressures. The party was divided into factions, and Jiang's authority rested heavily on the army and on personal loyalty. Military spending absorbed much of the budget. Power was increasingly concentrated, criticism was suppressed and the promised stage of constitutional government was delayed. These choices narrowed the government's support.\n\nRural policy was the most serious failure. Most Chinese were peasants, and high rents, debt and local taxes remained heavy. Laws to limit rent existed but were weakly enforced, partly because local administration often worked through landlords and local elites. The New Life Movement of 1934 tried to improve public conduct and discipline, but it offered little to people whose main problem was making a living. This left an opening for Communist land policy.\n\nHistorians differ about how to judge the record. Lloyd Eastman argued that the regime was weakened by factionalism and stood largely apart from the interests of social groups, landlords included, so that revolution remained unfinished. Others, including Julia Strauss, have pointed to effective institution building in parts of the state, and Rana Mitter has emphasised the severity of the circumstances, especially Japanese aggression. These views are not fully opposed. Some ministries could be capable while the regime as a whole remained politically narrow.\n\nThe Xi'an Incident of December 1936 showed both sides of the problem. Jiang's insistence on defeating the Communists before confronting Japan had alienated some of his own commanders, who detained him. The resulting move towards a united front increased national support, which suggests that policy choices had an important effect on the government's strength.\n\nThe differences between city and countryside are central to the judgement. The government's strongest base was in the lower Yangzi, where it could draw revenue from commerce and where modern institutions were most visible. In many interior provinces its orders passed through local power holders whose cooperation was uncertain. Flooding, falling rural prices and the effects of the world Depression added hardship that no administration could easily solve. These conditions were serious, but they also required priorities. A government that treated military suppression as more urgent than relief and tenancy reform was making a political choice with lasting consequences.\n\nThe record of foreign policy shows a similar tension. Avoiding full war with Japan in the early 1930s gave time to build the army, industry and administration, and the government's military weakness made this understandable. The Tanggu Truce of 1933 and later concessions also appeared to many Chinese as surrender. The strategy therefore protected resources while damaging the government's claim to defend the nation. It should not be judged only by knowledge of the later war.\n\nOverall, pressures were the main reason the government could not control all of China or plan reform in peace. Its own weaknesses were the main reason its gains did not build deep loyalty, especially among peasants. The balance therefore differs according to the achievement being measured. Judged by state building, the pressures of rival armies and Japan were the greater limit. Judged by social reform and popular support, the government bears much more of the responsibility.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-15-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The Nationalist government had both weaknesses and pressures.\n\nIt did achieve some things, such as tariff control, roads, education and a new currency in 1935. However, warlords still had armies, the Communists had rural bases and Japan took Manchuria in 1931. Jiang spent a lot on the army and on campaigns against the Communists.\n\nThe government also had problems of its own. It had factions, did little for peasants and depended on landlords. The New Life Movement did not help poor people much.\n\nOverall, both pressures and weaknesses limited its achievements.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-15-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "China had a government led by Jiang. It had many problems. There was fighting.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -18847,7 +18900,61 @@
               {
                 "id": "dp-mh-12-national-studies-indonesia-1945-2004-1-2",
                 "description": "The nature and impact of Sukarno’s presidency, including Guided Democracy, challenges to independence and Sukarno’s shaping of Pancasila",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-16",
+                    "question": "Assess the extent to which Guided Democracy created the crisis that ended Sukarno’s rule.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "Guided Democracy",
+                      "Sukarno",
+                      "PKI",
+                      "army",
+                      "Nasakom"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect Guided Democracy weighed against economic, military, international and contingent factors.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-16-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Guided Democracy created the conditions for the crisis of 1965 to a large extent, because it concentrated authority in Sukarno and left the army and the Communist Party competing around him with no accepted way to settle their rivalry. It did not by itself decide how the crisis would unfold. The events of 30 September 1965 and the response of General Suharto turned a dangerous situation into the end of Sukarno's rule.\n\nSukarno introduced Guided Democracy against a background of short-lived cabinets, regional rebellions and disagreement over the constitution. By decree in July 1959 he restored the 1945 constitution, which gave the president strong powers. The elected assembly was later replaced with an appointed one and several opponents were banned. Sukarno presented this as a system suited to Indonesian traditions of consultation. In practice it reduced the peaceful channels through which groups could contest power.\n\nHis balance rested on two main forces. The army had gained authority under martial law and by managing enterprises taken from the Dutch. The Partai Komunis Indonesia grew into a mass movement claiming millions of members, with affiliated organisations for peasants, workers and women. Sukarno's doctrine of Nasakom, uniting nationalism, religion and communism, tried to hold rivals together. It depended on his personal standing and did not remove their distrust. Land reform campaigns by the PKI sharpened conflict with landowners, including many associated with Muslim organisations.\n\nPolicy under Guided Democracy also weakened the economy. The campaign for West Irian, settled in 1962, and then Confrontation with Malaysia from 1963 added military spending. Sukarno gave priority to national unity and prestige, refused some foreign assistance and left the United Nations in early 1965. Inflation became extreme, reaching several hundred per cent by the middle of the decade. Hardship increased political tension and reduced confidence in the government.\n\nEven so, collapse was not inevitable. Uncertainty about Sukarno's health in 1965 raised the question of succession. Rumours of a council of generals added to suspicion. The 30 September Movement, which claimed to be protecting Sukarno, killed six senior generals, and Suharto, who commanded the strategic reserve, quickly crushed it. The army blamed the PKI. The extent of party involvement remains disputed. John Roosa argues that some PKI leaders, especially through a secret bureau, helped organise the action, but that the party as a whole was not prepared for it. Harold Crouch emphasised the army's existing political role. These interpretations show the importance of both long-term structures and the decisions of particular actors.\n\nThe army and allied civilian groups then carried out mass killings in 1965 and 1966, commonly estimated at half a million people or more. This destroyed the PKI and removed the counterweight on which Sukarno's balance depended. In March 1966 he signed an order giving Suharto wide powers to restore security. Suharto became acting president in 1967 and president in 1968. The transfer was therefore not simply the automatic failure of Guided Democracy. Suharto used the crisis to advance his own and the army's position step by step.\n\nThe place of regional and religious groups also matters. Rebellions in the late 1950s had strengthened the army's claim that firm central control was needed. Guided Democracy claimed to protect national unity, but it offered regions and political opponents fewer ways to express grievances. Muslim organisations did not form one bloc: some worked within the system while others opposed the influence of the PKI. The tensions that erupted after 1965 drew on local disputes over land and religion as well as national struggles for power.\n\nThe international setting added urgency. Indonesia's opposition to Malaysia and closer relations with China alarmed Western governments, while the army could present itself as a barrier to communism. Foreign support and information did not create every internal conflict, but they formed part of the context in which the army acted. The crisis therefore joined domestic weaknesses with Cold War rivalry. Sukarno's effort to stand between these pressures relied on his authority as a national leader, which became much harder to use after the violence had changed the balance.\n\nOverall, Guided Democracy was the most important underlying cause. It made the political system rest on one person and on a fragile contest between armed and mass organisations, while its policies worsened economic distress. The events of 30 September were the trigger, and the army's response determined the outcome. A judgement that blames only Sukarno overlooks Suharto's choices, but one that begins only in September 1965 cannot explain why the crisis was so destructive.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-16-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Guided Democracy was an important reason Sukarno lost power.\n\nSukarno restored the 1945 constitution in 1959 and had strong power. He tried to balance the army and the PKI with Nasakom. The economy had very high inflation and Confrontation with Malaysia cost money.\n\nIn 1965 the 30 September Movement killed generals. Suharto crushed it and blamed the PKI. Many people were killed. In 1966 Sukarno gave Suharto wide powers, and Suharto became acting president in 1967 and president in 1968.\n\nOverall, Guided Democracy caused many problems, but the events of 1965 were also important.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-16-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Sukarno was the president of Indonesia. Later Suharto took over. There was trouble.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               }
             ]
           },
@@ -20624,7 +20731,60 @@
               {
                 "id": "dp-mh-12-national-studies-iran-1945-1989-4-1",
                 "description": "Ayatollah Khomeini’s consolidation of power and the creation of the Islamic Republic",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-17",
+                    "question": "Evaluate why Khomeini and his supporters, rather than other opponents of the Shah, gained control of Iran from 1979.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "Khomeini",
+                      "Islamic Republic",
+                      "Revolutionary Guards",
+                      "constitution",
+                      "hostage crisis"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect leadership, organisation, ideology, coercion and circumstances weighed, including the weaknesses of rival groups.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-17-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Khomeini and his supporters gained control because they combined popular authority with organisation and were prepared to use coercion against rivals. International crisis and war then helped them. Religious belief was important, but it does not by itself explain why a broad coalition against the Shah became a state dominated by one part of it.\n\nThe revolution united liberals, nationalists, Marxists, Islamic leftists and clerics. They agreed on removing the Shah more than on what should replace him. Khomeini had opposed the regime since the early 1960s, had been exiled, and had avoided close identification with its compromises. His recorded messages circulated through mosques and informal networks. Many Iranians saw him as a symbol of independence, justice and religious identity. This gave him an authority that rival leaders lacked.\n\nOrganisation turned authority into power. Mehdi Bazargan's provisional government formally took office in February 1979, but revolutionary committees, courts and the new Revolutionary Guard operated beside it. Clerics around the Islamic Republican Party could mobilise supporters and influence these bodies. This division of power allowed Khomeini's followers to act while the government struggled to control events. Revolutionary courts executed officials of the old regime and later targeted other opponents.\n\nThe constitution secured their position. After a referendum approved an Islamic Republic, an assembly dominated by clerics and their allies drafted a constitution that gave a leading jurist supreme authority under the principle of guardianship of the jurist. Elected institutions remained, but clerical bodies could limit them. This made control lasting and legal in the terms of the new state. It was also contested, including by some senior clerics.\n\nEvents strengthened the radicals. The seizure of the United States embassy in November 1979 led Bazargan to resign and placed moderates who sought normal relations in a difficult position. The long hostage crisis encouraged anti-American mobilisation around Khomeini. Iraq's invasion in September 1980 created a national emergency in which dissent could be presented as helping the enemy, and it expanded the role of the Guards.\n\nRivals were also divided. President Abolhassan Bani-Sadr won a large vote in 1980 but lacked a comparable organisation and was removed in 1981. The Mojahedin, whose supporters had already faced attacks and arrests, turned to armed resistance in 1981, and a period of bombings was met with severe repression. The Tudeh party initially supported the government against liberals, then was itself suppressed in 1983. Because opponents did not act together, the leadership could deal with them one at a time.\n\nHistorians stress different parts of this process. Ervand Abrahamian has examined how Khomeini used a populist language that appealed beyond a narrowly traditional religious audience. Nikki Keddie places clerical networks within a longer history of religion, state and opposition. Both help to explain why ideology mattered in connection with social grievances and political organisation. Hindsight should not suggest that the outcome was fixed in January 1979.\n\nThe revolution's social base also helps to explain the outcome. Bazaar merchants, students, urban workers and recent migrants had different experiences of the Shah's modernisation. Religious institutions provided meeting places and leaders that were familiar to many of them. Promises of social justice could be heard in different ways by people who did not share the same political programme. This breadth helped Khomeini before the victory. Once disagreements emerged, groups that lacked local organisation found it difficult to turn sympathy into control of ministries, courts or armed bodies.\n\nThe old regime's collapse created an opening that competitors could not use equally. The army declared neutrality in February 1979, and parts of the state apparatus survived but were purged or supervised by revolutionary bodies. The secular National Front had recognised leaders but limited capacity to mobilise. Ethnic and regional movements sought autonomy and faced military force. These differences show that opposition to the Shah had never meant an agreement about democracy, economic change or the role of religion.\n\nOverall, Khomeini's personal authority was the essential starting point, but organisation and control of coercive institutions were more decisive after the Shah had gone. The constitution turned that advantage into a system, and crises provided opportunities to remove opponents. His movement prevailed through both popular support and repression, and neither should be ignored.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-17-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Khomeini gained control for several reasons.\n\nHe was a popular leader who had opposed the Shah and been exiled. His supporters had networks in mosques, the Islamic Republican Party, revolutionary courts and the Revolutionary Guard. The new constitution gave a supreme leader great power.\n\nThe hostage crisis caused Bazargan to resign, and the war with Iraq helped the government. Bani-Sadr was removed and other groups such as the Mojahedin and Tudeh were suppressed.\n\nOverall, popularity and organisation were the main reasons.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-17-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Khomeini was a religious leader. He took over after the Shah left. People followed him.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-mh-12-national-studies-iran-1945-1989-4-2",
@@ -21794,7 +21954,61 @@
               {
                 "id": "dp-mh-12-national-studies-japan-1904-1937-3-5",
                 "description": "Differing domestic responses to militarism",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-18",
+                    "question": "Assess the extent of opposition to militarism within Japan and why it failed to stop militarism by 1937.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "militarism",
+                      "opposition",
+                      "Peace Preservation Law",
+                      "Diet",
+                      "censorship"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Expect the extent of opposition and the reasons for failure, including repression, support for expansion and divisions.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-18-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "There was more opposition to militarism in Japan than an image of a united nation suggests, but it was scattered and often cautious. It failed to stop militarism because critics faced repression, divided institutions and strong public support for protecting Japanese interests abroad. No single group had both the will and the power to control the army.\n\nOpposition came from several directions. Some journalists and intellectuals questioned expansion or military claims. Ishibashi Tanzan had argued that colonies brought less benefit than trade. Kiryu Yuyu was forced from his newspaper post in 1933 after mocking official air defence exercises. In the Diet, Saito Takao attacked the army's political involvement in 1936, after young officers had attempted a coup. Electors also did not simply endorse military rule. The established parties continued to win many seats, and the Social Mass Party improved its vote in 1937, although its leaders had by then moved towards cooperation with the army. These examples show that public life had not become entirely uniform.\n\nTheir power was limited. The Peace Preservation Law of 1925 and the Special Higher Police were used against communists and others thought to threaten the state. Mass arrests from 1928 weakened the left, and some imprisoned communist leaders publicly renounced their position in 1933. Censorship and pressure on universities narrowed debate. The attack on Minobe Tatsukichi's interpretation of the emperor's constitutional position in 1935 showed that even respected scholarship could be labelled disloyal.\n\nViolence also raised the cost of opposition. Prime Minister Inukai was assassinated in May 1932, ending the practice of party cabinets. In February 1936 rebel officers killed senior figures and occupied central Tokyo. The rebellion was suppressed, partly because the emperor insisted on action, but its defeat strengthened army leaders who claimed that they could restore discipline. A failed radical coup therefore did not mean a victory for civilian government.\n\nCoercion alone cannot explain failure. The seizure of Manchuria from 1931 received considerable newspaper and popular support. Economic hardship during the Depression made claims about resources and security persuasive. Criticising party corruption or links with big business was easier than defending civilian government. Louise Young has shown that enthusiasm for Manchuria involved many parts of society, not merely officers imposing a policy from above. This support reduced the space for opposition.\n\nThe constitutional system was another weakness. The army and navy had direct access to the emperor and could cause difficulty for cabinets through the service ministers, especially after the rule that these ministers be officers on active duty was restored in 1936. Parties did not control the military, while bureaucrats, court advisers and business groups had differing priorities. Andrew Gordon's work highlights both popular political activity and the limits of the institutions through which it operated. A willingness to protest did not guarantee a way to change military decisions.\n\nThe meaning of opposition also needs care. Some critics disliked army interference but accepted empire. Others objected to particular policies without rejecting loyalty to the emperor. This helps to explain why they did not form a common movement. It would be misleading to count every dispute with the army as pacifism.\n\nThe position of the emperor made direct criticism especially difficult. Political actions could be justified as service to him, while critics could be accused of attacking the national polity. This did not mean that Hirohito directed every act of the army. It meant that loyalty language provided a powerful way to narrow legitimate disagreement. Officers, politicians and civilians could compete over what service to the emperor required without openly challenging the institution itself.\n\nThe changing circumstances matter as well. Opposition that was possible during the party governments of the 1920s became more dangerous after political assassinations and military action abroad. Criticism of a war became harder once troops were committed, when appeals to support soldiers and national security carried great force. Economic recovery under government spending could also reduce pressure for an alternative. These developments did not remove responsibility from leaders, but they help to explain why early warnings did not grow into an organised movement able to reverse policy.\n\nOverall, opposition was meaningful but limited. Repression made sustained organisation dangerous, but popular support and divisions among elites were equally important reasons for failure. By 1937 militarism had not removed every independent opinion. It had become strong because those opinions could seldom join together or control the institutions that made war. The war with China then tightened the constraints further.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-18-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "There was some opposition to militarism but it was not strong enough.\n\nSome writers criticised expansion, and Saito Takao criticised the army in the Diet in 1936. Parties still won votes.\n\nHowever, the Peace Preservation Law and police arrested opponents. Inukai was assassinated in 1932 and there was a rebellion in 1936. Many people supported taking Manchuria. The army had a lot of power in the government.\n\nOverall, repression and support for expansion stopped opposition.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-18-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The army in Japan became powerful. Some people did not agree. They could not stop it.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-mh-12-national-studies-japan-1904-1937-3-6",
@@ -23464,7 +23678,61 @@
               {
                 "id": "dp-mh-12-national-studies-united-states-1919-1941-1-2",
                 "description": "Long-term causes of the Great Depression",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-19",
+                    "question": "Assess the extent to which long-term weaknesses in the economy, rather than the 1929 stock market crash, caused the Great Depression in the United States.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "Wall Street crash",
+                      "overproduction",
+                      "banking",
+                      "Federal Reserve",
+                      "tariffs"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect long-term weaknesses, the crash and policy and international factors weighed, distinguishing onset from severity.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-19-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Long-term weaknesses were more important than the stock market crash in making the economy vulnerable. The crash helped to turn weakness into a downturn, but it does not by itself explain why the Depression became so deep and lasted so long. Banking collapse and policy decisions after 1929 are essential to that wider judgement.\n\nThe prosperity of the 1920s was uneven. Agriculture had expanded during the First World War, then faced lower prices when European production recovered. Farmers continued to produce heavily, often with debts that became harder to repay. Some older industries also struggled. A large share of income and wealth went to a small group, limiting the spending power of many households. Instalment credit helped people buy cars and appliances, but future payments reduced their ability to keep buying. Construction had slowed and unsold goods were building up, and the downturn began around August 1929, before the crash.\n\nThe financial system was also weak. There were thousands of small banks with limited reserves, and many depended on local farming or property. Speculators bought shares on margin, borrowing much of the price. This helped to inflate the market and made a fall more damaging. These conditions meant that losses and fear could spread quickly.\n\nThe crash of October 1929 mattered. It destroyed paper wealth, damaged confidence and encouraged households and businesses to delay spending and investment. John Kenneth Galbraith linked the crash to speculation and to deeper faults in the economy. Yet only a minority of Americans owned shares, so the direct loss to investors cannot explain all the unemployment that followed.\n\nThe downturn deepened as banks failed. From 1930 to 1933 about nine thousand banks closed. Depositors lost savings, lending contracted and fear led others to withdraw money. Milton Friedman and Anna Schwartz criticised tight policy in 1928 and 1929 and argued above all that the Federal Reserve then failed to prevent a severe fall in the money supply. Their interpretation gives central weight to these decisions. It helps to explain why an ordinary recession became a disaster, though monetary policy was not the only influence on demand.\n\nInternational weaknesses added to the problem. War debts and reparations were connected with American lending. The gold standard limited the choices of governments and helped spread contraction. Protection, including the Smoot-Hawley Tariff of 1930, provoked retaliation and further damaged trade. It was not the cause of the initial crash, but it worsened difficulties for exporters. Barry Eichengreen has emphasised the importance of the international monetary system.\n\nGovernment responses also affected severity. President Hoover took some action, including lending through the Reconstruction Finance Corporation, but he was cautious about direct relief and sought to protect the budget. It would be wrong to say he did nothing, but the measures did not restore demand and confidence sufficiently. Unemployment reached about a quarter of the workforce in 1933.\n\nThe experience of households connects these weaknesses with the later collapse. When unemployment rose, families cut purchases and struggled to repay loans. Falling prices increased the real burden of debts, especially for farmers. Businesses reduced production because they could not sell goods, which created further unemployment. This cycle cannot be traced to a single stage of the economy. It shows how existing debts and inequality could intensify a shock, while banking failures removed savings that might otherwise have helped families survive.\n\nTiming also matters in comparing explanations. Earlier and later recessions did not produce the same collapse. The exceptional scale of the early 1930s suggests that neither inequality nor speculation was enough on its own. At the same time, a policy account that ignores agricultural distress and fragile banks begins too late. The strongest explanation is layered: weaknesses reduced the ability of the economy to absorb a shock, the crash weakened expectations, and failures to protect credit and demand allowed the contraction to continue.\n\nOverall, long-term weaknesses explain why the economy was exposed, and the crash was an important trigger. Banking failure and monetary contraction explain much of the scale of the Depression. The question is therefore better answered by separating vulnerability, onset and deepening than by choosing one event as the sole cause. On the two factors given, long-term weaknesses were more important than the crash, although economists disagree about how much weight inequality should carry, but neither is sufficient without the decisions and failures that followed.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-19-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Long-term weaknesses were more important than the crash.\n\nIn the 1920s farmers had low prices and debts, wealth was unequal and people used credit. There were many small banks. In October 1929 the stock market crashed and confidence fell.\n\nAfter this about nine thousand banks failed, and the Federal Reserve did not do enough. The Smoot-Hawley Tariff hurt trade. By 1933 about a quarter of workers were unemployed.\n\nOverall, the crash was a trigger but the weaknesses were already there.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-19-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The stock market crashed in 1929. Many people lost jobs. It was a hard time.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               }
             ]
           },
@@ -25114,7 +25382,61 @@
               {
                 "id": "dp-mh-12-peace-and-conflict-conflict-in-the-pacific-1937-1951-3-2",
                 "description": "Collaboration, resistance and the use of slave labour",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-20",
+                    "question": "Assess the significance of collaboration, resistance and forced labour in the Japanese occupation of Asia and the Pacific.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "occupation",
+                      "collaboration",
+                      "resistance",
+                      "romusha",
+                      "prisoners of war"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect all three addressed and their significance judged, with variation between places.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-20-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Collaboration, resistance and forced labour were all significant, but in different ways. Collaboration helped Japan administer large territories, forced labour supported its war economy at terrible human cost, and resistance usually limited Japanese control without being able to end it alone. Together they show that occupation depended on local cooperation and coercion, and that experiences varied greatly.\n\nJapan claimed to be freeing Asia from Western empires and building a Greater East Asia Co-Prosperity Sphere. Some leaders saw an opportunity. In China, Wang Jingwei headed a government sponsored by Japan from 1940. In the Philippines, Jose Laurel led a republic declared in 1943, and Ba Maw headed a Burmese government. In Java, Sukarno and Hatta cooperated, including in mobilisation, while hoping to advance independence. These people did not all have the same motives. Some sought power, some hoped to protect their communities and some used Japan for nationalist ends. The label collaboration should not hide the limits on their choices.\n\nSuch cooperation was important because Japan had limited personnel for its conquests. Local officials, police and organisations helped to collect resources and maintain order. It also had longer effects. Youth and military training in Indonesia and Burma contributed to forces that later opposed the return or continuation of foreign rule.\n\nForced labour was central to the reality behind Japanese promises. On the Burma-Thailand Railway, more than sixty thousand Allied prisoners of war and far larger numbers of Asian labourers were put to work. Around twelve thousand prisoners and many tens of thousands of Asian workers died from disease, hunger, overwork and abuse. Indonesian labourers known as romusha were sent within and beyond Java, and large numbers of Chinese and Koreans were also forced to work. Women were forced into sexual slavery in the military's so-called comfort system. These practices caused immense suffering and damaged support for Japanese rule.\n\nResistance took military, intelligence and everyday forms. The largest was in China, where Nationalist and Communist forces tied down great numbers of Japanese troops. Filipino guerrillas, including the Hukbalahap, fought and gathered information. The mainly Chinese Malayan People's Anti-Japanese Army operated in Malaya. In Portuguese Timor, local people assisted Australian commandos at great risk, and many Timorese suffered in reprisals. Resistance tied down troops and helped Allied operations, particularly when the Allies returned to the Philippines. Its effect was uneven because groups had limited weapons, differing aims and local rivalries.\n\nThe categories were not fixed. Aung San's Burma Independence Army entered with Japan, but the Burma National Army turned against it in March 1945. A person might cooperate publicly while secretly assisting others. Judging every choice from the certainty of Japan's later defeat would overlook the danger and uncertainty of occupation.\n\nThe significance also differs by measure. For Japanese administration, collaboration was especially important. For the lives of people under occupation, forced labour and violence were perhaps the most severe. For Japan's military defeat, resistance helped, but Allied sea, air and land power was more decisive. For postwar politics, nationalist organisation and memories of occupation changed relations with returning colonial powers.\n\nThe effects of occupation varied with time as well as place. In New Guinea and the Pacific islands, local people were drawn into carrying supplies, labouring and gathering information, often for whichever army held their area. Early military success could encourage some people to expect a lasting Japanese victory, while later shortages, demands for labour and Allied advances altered choices. The war damaged trade and food supplies across the region. In parts of Java and French Indochina, severe famine caused enormous loss of life, with requisitioning, transport disruption and other wartime conditions involved. These experiences cannot be reduced to organised resistance, since many people were primarily trying to survive.\n\nHistorians have warned against simple labels, and Timothy Brook's study of collaboration in wartime China shows how local elites negotiated with occupiers. Postwar treatment also shows why categories remain difficult. Some leaders accused of collaboration returned to public life and could present their actions as protecting national interests. Others were prosecuted or rejected. Communities might remember a guerrilla group as liberators, while also remembering violence against suspected informers or rival ethnic groups. A historical judgement therefore needs to consider motives, constraints and consequences. It should not excuse harm, but it should recognise that occupation placed people in unequal positions with different degrees of choice.\n\nOverall, these features were highly significant for the nature of occupation and its legacy, though not equally important to the outcome of the war. Japan could obtain some cooperation, but coercion and exploitation undermined its claim to liberation. Resistance showed that control was incomplete. Their combined effect cannot be understood through a simple division between loyal resisters and disloyal collaborators.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-20-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Collaboration, resistance and forced labour were all important.\n\nSome leaders such as Wang Jingwei, Laurel and Sukarno worked with Japan. This helped Japan run areas.\n\nJapan used forced labour, such as on the Burma-Thailand Railway where many prisoners and Asian workers died. Romusha from Java were also used.\n\nThere was resistance in the Philippines, Malaya and Timor. Aung San's army changed sides in 1945.\n\nOverall, all three affected people in the occupation, especially forced labour.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-20-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Japan took over many places. Some people helped and some fought. It was very hard.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-mh-12-peace-and-conflict-conflict-in-the-pacific-1937-1951-3-3",
@@ -25870,7 +26192,60 @@
               {
                 "id": "dp-mh-12-peace-and-conflict-the-cold-war-1945-1991-2-2",
                 "description": "Soviet policies and strategies, including intervention in Eastern Europe, the creation of the Warsaw Pact, and the emergence of peaceful coexistence",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-21",
+                    "question": "Evaluate the extent to which Soviet intervention in Eastern Europe from 1953 to 1981 strengthened the position of the USSR in the Cold War.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "Warsaw Pact",
+                      "Hungary",
+                      "Czechoslovakia",
+                      "Brezhnev Doctrine",
+                      "satellite states"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect short and long-term effects on security, legitimacy, cost and superpower relations.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-21-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Soviet intervention strengthened the USSR's military control in the short term but weakened the political foundations of that control over time. It preserved a security zone and showed that the West would not challenge it by force. It also revealed that several governments depended on Soviet power, which damaged the appeal of Soviet communism.\n\nStalin's wish for security was understandable in the light of the German invasion of 1941. After 1945 communist parties, supported by the presence and pressure of the Red Army, gained control across much of Eastern Europe. The process differed between countries, but by the late 1940s the region provided a buffer and added to Soviet influence. It also encouraged Western fears, contributing to containment and the formation of NATO. A gain in territorial security therefore came with greater rivalry.\n\nForce protected the arrangement. Soviet troops helped suppress the East German uprising of 1953. The Warsaw Pact, formed in 1955, gave a structure for military coordination, although Soviet leadership dominated it. In 1956 Poland reached a compromise after unrest, while Hungary moved towards political pluralism and announced withdrawal from the pact. Soviet forces crushed the revolution, a step Moscow had decided on just before Hungary announced its withdrawal. The intervention kept Hungary in the bloc and warned others of the limits of reform. Western powers condemned it but did not fight, partly because war with a nuclear state was too dangerous.\n\nThe political cost was considerable. The violence contradicted claims that the alliance rested on equal socialist states and caused disillusionment among some communists in the West. Control was maintained, but consent was not necessarily gained. The building of the Berlin Wall in 1961, an East German measure approved by Moscow, similarly stopped a damaging movement of East Germans, stabilising the state while offering a visible sign that many wished to leave.\n\nThe Prague Spring repeated the problem. Dubcek sought socialism with greater freedom without announcing that Czechoslovakia would leave the pact. Forces from several Warsaw Pact states, though not Romania, invaded in August 1968. The Brezhnev Doctrine asserted that threats to socialism in one state concerned the bloc. In the short term this secured discipline. It also increased resentment, divided the communist movement and worried governments such as Romania and Yugoslavia. Detente with the United States still developed, showing that the propaganda cost did not prevent useful diplomacy.\n\nOver the longer term the need to support allies imposed economic and military burdens. Poland's Solidarity movement revealed continuing opposition. Martial law in 1981 was imposed by the Polish government under Soviet pressure, without a Soviet invasion. When Gorbachev declined to use force to preserve communist governments in 1989, they fell with remarkable speed. This suggests that earlier intervention had delayed change more than it had built lasting support.\n\nHistorians can emphasise different motives. John Lewis Gaddis presents Soviet authoritarian control as a source of weakness compared with more consensual Western alliances. Vladislav Zubok draws attention to the connection of security and revolutionary ideology in Soviet thinking. These ideas help explain why leaders regarded retreat as dangerous even when coercion carried costs.\n\nThe relationship with the West also had two sides. A secure buffer gave Soviet leaders confidence and a position in central Europe from which they could negotiate. Western restraint in 1956 and 1968 showed an informal recognition of the division of Europe, even while condemning repression. Yet each intervention reinforced arguments for military preparedness in the West. It was harder to present the Soviet bloc as a peaceful community when tanks were used against allies, and this affected opinion beyond government.\n\nSatellite states were not simply passive instruments. Their leaders had local interests, and some introduced limited economic or cultural reforms while remaining loyal. Soviet rule relied on these elites as well as on troops. This reduced the need for constant intervention, but created dependence on governments whose popularity was uncertain. Subsidised energy and other economic ties could maintain cooperation while adding costs. The strength of the bloc should therefore be measured not only by its territory or forces but also by the resources needed to keep it together.\n\nOverall, intervention strengthened the Soviet position as a military barrier for several decades, but weakened it as a model and voluntary alliance. The judgement depends on time and type of power. It was effective in preventing immediate loss, but it did not solve the problem of legitimacy. Its strength was therefore substantial but conditional on the willingness to use force.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-21-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Soviet intervention helped the USSR in the short term but not in the long term.\n\nAfter the war the USSR controlled much of Eastern Europe as a buffer. The Warsaw Pact was formed in 1955. In 1956 Hungary was crushed and in 1968 Czechoslovakia was invaded. The Brezhnev Doctrine followed. The Berlin Wall was built in 1961.\n\nThis kept control but caused resentment. Solidarity showed opposition in Poland. In 1989 Gorbachev did not use force and the governments fell.\n\nOverall, intervention gave control but not support.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-21-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The USSR controlled Eastern Europe. It sent in tanks sometimes. Some people did not like it.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-mh-12-peace-and-conflict-the-cold-war-1945-1991-2-3",
@@ -27393,7 +27768,61 @@
               {
                 "id": "dp-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-2",
                 "description": "The formation and significance of Hamas",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-22",
+                    "question": "Assess the significance of the rise of Hamas for the Arab–Israeli conflict between 1987 and 2000.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "Hamas",
+                      "Intifada",
+                      "Oslo Accords",
+                      "PLO",
+                      "peace process"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect effects on Palestinian politics and the peace process weighed against other factors. Reward balanced, evidence-based treatment.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-22-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The rise of Hamas was highly significant because it changed Palestinian politics and presented a sustained challenge to a negotiated settlement. It was not the only reason peace failed. Israeli policies, weaknesses in the Oslo process, Palestinian leadership and violence by other actors also mattered. Its significance is best judged within these conditions.\n\nHamas emerged at the beginning of the First Intifada in December 1987 from the Muslim Brotherhood network in the occupied territories. That network had built support through religious, educational and welfare activity, which Israeli authorities had largely tolerated. Hamas added armed resistance and a political programme to this base. Its charter of 1988 rejected recognition of Israel and contained antisemitic statements. It offered an Islamist alternative to the Palestine Liberation Organisation, whose leading factions were mainly secular nationalist.\n\nThe Intifada gave it an opportunity. Young people and local organisations were already challenging occupation, so Hamas did not create the uprising by itself. It could, however, compete for leadership. Disappointment with the PLO and the social services associated with the Islamist movement increased its appeal. This made it harder for any one organisation to claim to speak for all Palestinians.\n\nIts opposition became especially important after the Oslo Accords. The PLO recognised Israel and agreed to a phased process, while Hamas rejected it. Hamas carried out its first suicide bombing in 1993, and from 1994 bombings inside Israel by Hamas and other militant groups killed many civilians and damaged public confidence. The first major wave followed the killing of Palestinian worshippers in Hebron by an Israeli settler, Baruch Goldstein, but that context does not remove responsibility for attacks on civilians. Bombings in early 1996, which followed Israel's killing of the Hamas bomb maker Yahya Ayyash, came shortly before Netanyahu's narrow election victory and helped make security a central issue.\n\nThe attacks also affected Palestinians. Israel imposed closures that damaged livelihoods, and the Palestinian Authority was pressed to arrest militants. This placed Arafat between negotiation with Israel and support among Palestinians. Hamas boycotted the 1996 Authority elections but remained a force outside its institutions. Its ability to disrupt the process was therefore greater than a measure of formal office would suggest.\n\nOther obstacles were serious. Oslo postponed decisions on Jerusalem, refugees, borders and settlements. Settlement expansion reduced Palestinian trust. An Israeli extremist assassinated Prime Minister Rabin in 1995. The failure of the Camp David Summit in 2000 involved disagreements and mistrust that cannot be explained by Hamas alone. The Second Intifada that followed also arose from accumulated grievances and from events including Ariel Sharon's visit to the Temple Mount, known to Muslims as the Haram al-Sharif, in September 2000.\n\nHistorians place different emphases on responsibility. Avi Shlaim has strongly criticised Israeli policy, including actions that weakened prospects for negotiation. Benny Morris, whose earlier research was often critical of Israel, has in later work placed greater weight on Palestinian refusal and violence. Comparing these views reminds us that the importance assigned to Hamas depends partly on how the wider conflict is interpreted. Claims should be tested against particular events rather than treated as settled by one historian.\n\nThe relationship with other Palestinian groups and states affected how that significance changed. Hamas was one armed Islamist organisation, and Islamic Jihad also carried out attacks. External support and shifting regional relations affected resources available to different groups. The Palestinian Authority's ability to deliver public services, control security and demonstrate gains from negotiation also influenced support. A weak peace process could strengthen critics, while violence by those critics could weaken the process further. This interaction is more persuasive than a one-way account of cause and effect.\n\nIsraeli politics likewise shaped the outcome. Governments faced public demands for security, disagreements about territory and pressure from settlers and opposition parties. A bombing could strengthen arguments for delay, but leaders still made policy choices about withdrawals and settlement construction. Palestinians experiencing restrictions could see those choices as evidence that negotiation would not end occupation. The significance of Hamas was therefore partly its power to affect the decisions and expectations of others, not only the number of its members.\n\nOverall, Hamas was very significant in making Palestinian politics more divided and in undermining the Oslo process, especially through violence in the mid-1990s. Its rise also reflected frustration that existed before and beside it. It was a major obstacle and a consequence of the conflict, rather than a single cause of all later failure. By 2000 its influence could not safely be ignored, even though its support had fallen in the later 1990s and it took no part in the talks.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-22-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Hamas was significant in the conflict.\n\nIt was formed in 1987 during the First Intifada and came from the Muslim Brotherhood. It did not accept Israel and competed with the PLO. It opposed the Oslo Accords and carried out suicide bombings that affected Israel and the peace process.\n\nThere were other problems too, such as settlements, Jerusalem, refugees and Rabin's assassination. Camp David failed in 2000.\n\nOverall, Hamas was an important obstacle but not the only one.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-22-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hamas was a group in the conflict. It did not want peace. There was violence.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-3",
@@ -28725,7 +29154,61 @@
               {
                 "id": "dp-mh-12-peace-and-conflict-conflict-in-vietnam-cambodia-and-laos-3-2",
                 "description": "The impact of the Communist victory on South Vietnam and its people",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-23",
+                    "question": "Assess the extent of change the communist victory brought to South Vietnam and its people.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "reunification",
+                      "re-education camps",
+                      "New Economic Zones",
+                      "refugees",
+                      "Doi Moi"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Expect political, economic and social change and continuity, with differences between groups.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-23-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The communist victory brought profound change to South Vietnam. It ended the war and the southern state, placed political power under the Communist Party and attempted to remake economic life. The effects differed greatly according to people's past roles, class, ethnicity and location, and some southern social and market practices proved more durable than the government intended.\n\nThe most immediate change was the end of large-scale fighting after Saigon fell on 30 April 1975. This removed a major source of death and displacement and created the possibility of rebuilding. Unexploded ordnance, chemical contamination, injuries and bereavement remained. Peace was therefore real, but it did not mean that the consequences of war disappeared. Fighting with Cambodia and China later brought further demands.\n\nPolitical change was extensive. The Republic of Vietnam ceased to exist and the country was formally reunified in 1976 as the Socialist Republic of Vietnam. Party institutions were extended to the south and independent political activity was restricted. For supporters of revolution and national unity, victory could mean liberation from foreign involvement. Many people associated with the former state experienced it as defeat and insecurity.\n\nHundreds of thousands were sent to re-education camps. Some stayed briefly, while others were detained for years under harsh conditions, with forced labour, hunger and illness. Former officers and officials were especially affected. Families could also suffer discrimination in education and employment. These measures show that reconciliation was sharply limited.\n\nEconomic policy sought socialist transformation. Private commerce was restricted, businesses were nationalised, farmers were pressed to join collective arrangements, though with limited success in the Mekong Delta, and some urban residents were moved to New Economic Zones. These changes were intended to redistribute resources and increase production, but poor conditions, weak incentives, war damage and international difficulties contributed to shortages. Southern resistance and informal trade limited full control.\n\nDisplacement was another major consequence. Some people left during the victory, and many more fled later, particularly in the late 1970s. Ethnic Chinese faced heightened pressure as relations with China deteriorated and private trade was targeted. Boat journeys exposed refugees to drowning, violence and piracy. Some eventually settled in Australia, the United States and other countries, where diaspora communities preserved their own memories of the war and its aftermath.\n\nChange was not fixed after 1975. The Doi Moi reforms begun in 1986 allowed more market activity and private enterprise. This did not restore the former southern political system, but it reversed important elements of economic policy. It suggests that the government had to adapt to practical limits. Comparing only the first years with the war would miss this later change.\n\nEvidence must be read with attention to experience. Official accounts emphasise reunification and recovery, while testimonies from prisoners and refugees reveal coercion and loss. Both can show how events were understood, but neither one represents every southerner. Some gained status or a sense of national achievement, while others lost property, freedom or their homeland.\n\nSocial change should also be distinguished from political intentions. The government sought to reshape education and culture around revolutionary and socialist values. Some publications and religious activities were restricted or controlled, while literacy and health campaigns formed part of the new state's aims. Family separation, loss of employment and suspicion of former associations could alter everyday life long after the fighting. These effects were not identical for urban professionals, farmers, ethnic minorities and people who had supported the revolution in the south.\n\nThe role of southern revolutionaries adds another complication. The National Liberation Front, founded in 1960 under Communist Party direction, had drawn in a range of southern opponents of the Saigon government, and how much independence it had is debated. In the unified state northern leadership was dominant. Reunification did not mean that all supporters of victory gained equal influence or received what they expected. This helps to explain why a national success could also create regional and political disappointment. The new government faced real reconstruction problems, but its responses determined how widely the burdens were shared.\n\nOverall, victory transformed the political order and brought major social dislocation. Economic change was also severe, although its socialist form was later modified. Its impact was greatest on those linked with the defeated state or private commerce, but few lives were untouched. The end of one conflict was an important benefit, yet the new order distributed that benefit unequally and often imposed it through coercion.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-23-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The communist victory changed South Vietnam a lot.\n\nSaigon fell in 1975 and the country was reunified in 1976. Many former officials were sent to re-education camps. Businesses were taken over and the government tried to collectivise farms, and some people were moved to New Economic Zones. Many fled by boat. In 1986 Doi Moi allowed more markets.\n\nThe war ended, which was good, but many people suffered.\n\nOverall, there was major political, economic and social change.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-23-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The communists won in Vietnam. Many things changed. Some people left.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               }
             ]
           }
@@ -29281,7 +29764,60 @@
               {
                 "id": "dp-mh-12-peace-and-conflict-conflict-in-the-gulf-1980-2017-2-4",
                 "description": "The aims and outcomes of sanctions against Iraq",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-mh-practice-24",
+                    "question": "Evaluate the effectiveness of sanctions in achieving their aims against Iraq between 1990 and 2003.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Addresses the question with a clear judgement based on a sophisticated and sustained argument showing comprehensive understanding; supports it with extensive and accurate historical evidence and interpretation; presents a well-structured, logical and cohesive response using appropriate historical terms and concepts\n16-20 marks: Addresses the question with a judgement based on a coherent argument showing sound understanding; provides detailed and accurate evidence and interpretation; presents a well-structured response using appropriate historical terms and concepts\n11-15 marks: Addresses the question with a relevant but largely narrative or descriptive response with an implied understanding; provides relevant and accurate knowledge; presents a structured response using some historical terms\n6-10 marks: Provides some historical knowledge and makes general statements in relation to the question\n1-5 marks: Uses some historical terms and/or concepts",
+                    "keywords": [
+                      "sanctions",
+                      "disarmament",
+                      "Oil-for-Food",
+                      "inspections",
+                      "humanitarian impact"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect changing aims, outcomes for disarmament and containment, and humanitarian and political costs.",
+                      "Credit accurate evidence and historical interpretations not used in the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating events without answering the question.",
+                      "Asserting a judgement without weighing other explanations."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-24-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Sanctions were partly effective in restraining Iraq and encouraging disarmament, but they were much less effective as a means of changing its leadership or securing full cooperation. Their humanitarian cost was severe and undermined their support. A judgement therefore depends on which aim is being assessed and on the costs accepted to achieve it.\n\nThe United Nations imposed comprehensive sanctions under Resolution 661 in August 1990 to force Iraq to withdraw from Kuwait. They did not achieve this before the coalition used force in 1991. After the war, Resolution 687 connected sanctions with a new set of requirements, especially the removal of weapons of mass destruction and related programs. Some governments also wished to see Saddam Hussein fall, although that was broader than the formal disarmament terms.\n\nSanctions limited revenue and imports, making it harder to rebuild military strength. Inspections by the UN Special Commission and the International Atomic Energy Agency uncovered and dismantled important capabilities during the 1990s, although Iraq also destroyed some weapons secretly in 1991 and did not document this properly. The combination mattered. Sanctions alone could not inspect a facility or destroy equipment. Iraq obstructed inspections at times, and after the inspectors left in 1998 international knowledge became less certain, and they did not return until November 2002.\n\nThe later findings are significant. The Iraq Survey Group found that Iraq did not have the stockpiles of weapons claimed before the 2003 invasion. It also concluded that Saddam retained an interest in rebuilding capabilities if sanctions were removed. This suggests that sanctions, inspections and military pressure contributed to containment, even though the government had not provided full confidence through transparent cooperation.\n\nThe effects on civilians were grave. War had damaged infrastructure, and restrictions made recovery, health care, water treatment and access to goods more difficult. Malnutrition and disease increased. Estimates of child deaths caused by sanctions are disputed. Later research indicates that widely quoted survey figures were probably manipulated by the Iraqi government, whose policies also affected living conditions. Disagreement about a number should not hide the suffering. Senior UN humanitarian officials, including Denis Halliday, resigned in protest.\n\nThe Oil-for-Food Program, authorised in 1995 and operating from late 1996, allowed oil sales under supervision to fund necessities. It improved supplies but could not remove all the economic damage. The government also manipulated contracts and obtained illicit payments, which strengthened its patronage and weakened the program. Australia's Cole Inquiry later found that the wheat exporter AWB had made payments to the Iraqi government through a trucking company.\n\nPolitically, sanctions did not remove Saddam. Scarcity could increase dependence on government rations, while the leadership protected favoured groups. Smuggling and international divisions reduced enforcement. Countries differed about whether sanctions should be relaxed as Iraq complied or maintained until all questions were resolved. Uncertainty about the route to lifting them also reduced incentives to cooperate.\n\nSanctions ended largely after the invasion, under Resolution 1483 in May 2003. Their removal was therefore not proof that their aims had all been met. War replaced the previous strategy, amid claims about weapons that proved mistaken.\n\nThe historian Joy Gordon has strongly criticised the way the sanctions were administered. The measure of success must also distinguish compliance from certainty. A government can be prevented from rebuilding some forces while still concealing documents or obstructing access. Inspectors reduced capability, but disagreements over cooperation left doubts that political leaders interpreted differently. This mattered in 2002 and 2003. The absence of proof about destruction was not the same as proof that large stockpiles remained. The later findings support the value of verification but should not be projected backwards as though all governments possessed that knowledge at the time.\n\nRegional effects add to the evaluation. Sanctions disrupted Iraqi trade, but smuggling created benefits for some traders and states. The government's opponents did not gain a secure route to power, and ordinary people bore much of the economic burden. International attention to humanitarian harm encouraged proposals for more targeted measures. This experience suggests that restrictions should be judged against clear aims, ways of measuring compliance and protection for civilians. When these differ, apparent success in one area can coexist with serious failure in another.\n\nOverall, sanctions were more successful at weakening and containing Iraq than at changing its political order. Their disarmament effect depended on inspections, and their success came at a heavy human cost. They were consequently limited and ethically troubling tools, rather than a complete solution. A measure that kept a government contained could still be ineffective in protecting the population it affected.",
+                        "feedback": "A sustained, well-supported judgement that weighs competing explanations and uses evidence and interpretation well.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-24-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Sanctions were partly effective against Iraq.\n\nThey began in 1990 after the invasion of Kuwait but did not make Iraq leave before the war. After the war they were linked to weapons. Inspectors destroyed weapons, and no stockpiles were found after 2003.\n\nHowever, civilians suffered from shortages. The Oil-for-Food Program helped but there was corruption. Saddam stayed in power.\n\nOverall, sanctions limited Iraq's weapons but hurt people and did not remove Saddam.",
+                        "feedback": "A relevant answer with accurate detail, but it is brief and mostly describes rather than argues.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-24-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Iraq had sanctions put on it. People had less food. Saddam was still there.",
+                        "feedback": "Makes general statements only.",
+                        "band": 2
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
