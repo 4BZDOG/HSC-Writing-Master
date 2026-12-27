@@ -5129,6 +5129,168 @@
                     "hscQuestionNumber": "6",
                     "hscSection": "Paper 1, Section II — Texts and Human Experiences (20 marks). Allow about 45 minutes.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-practice-01",
+                    "question": "Evaluate how effectively a text you have studied represents the influence of an imagined future on people’s decisions and perceptions. Make close reference to your text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains a perceptive and coherent evaluation of the influence of an imagined future on decisions and perceptions, supported by detailed, well-integrated textual analysis.\n13-16 marks: Develops a clear evaluation of the influence of an imagined future on decisions and perceptions, supported by relevant textual analysis.\n9-12 marks: Explains the influence of an imagined future on decisions and perceptions with some relevant textual evidence.\n5-8 marks: Describes aspects of the text with a general connection to the influence of an imagined future on decisions and perceptions.\n1-4 marks: Makes a limited relevant statement about the text or question.",
+                    "keywords": [
+                      "imagined future",
+                      "aspiration",
+                      "decision making",
+                      "perception",
+                      "symbolism",
+                      "narrative voice"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward a sustained judgement about how effectively the text links imagined futures to decisions and perceptions.",
+                      "Accept any studied text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling a character’s plans without evaluating their influence on decisions and perceptions.",
+                      "Making a judgement without supporting textual analysis."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-01-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "F. Scott Fitzgerald’s *The Great Gatsby* presents an imagined future as a force that organises actions and changes what people are able to see. Gatsby’s vision of reunion with Daisy gives direction to his work of self-invention, but it also encourages him to treat a complex person as the fulfilment of a plan. Nick’s narration makes this double effect compelling: it grants Gatsby’s hope imaginative power while exposing the material and social arrangements that constrain it. The novel’s ending extends that tension beyond one man, although its generalised language can also obscure the unequal consequences borne by other characters.\n\nWhen Nick first sees Gatsby reaching towards the light across the water, the gesture is observed before its meaning is explained. The light is small and distant, and Gatsby disappears before Nick can speak to him. This arrangement makes aspiration visible as movement towards something that remains out of reach. Because Nick does not yet know the full history of Gatsby and Daisy, readers initially share his uncertainty. Fitzgerald allows the image to attract interpretation before the story supplies an object for Gatsby’s longing. The future appears powerful partly because it can be imagined without immediate correction.\n\nGatsby’s life has been arranged around that imagined destination. His house is across the bay from Daisy’s, and the parties bring crowds to a place that might draw her attention. The scale of these preparations contrasts with the private wish behind them. Wealth, hospitality and display become instruments in a plan to be seen again. Fitzgerald makes the future productive in the literal sense that Gatsby acts on it, gathering resources and creating opportunities. At the same time, the crowds know remarkably little about their host. Their rumours suggest that the public spectacle generates stories he cannot fully control, even as he tries to direct how he will be perceived.\n\nThe meeting at Nick’s house complicates the expectation that attaining a desired future will settle uncertainty. Gatsby is anxious and awkward before Daisy arrives. Rain initially reinforces the strain of the encounter, then the characters move towards a renewed intimacy. The change in weather accompanies a change in mood, but it does not demonstrate that their circumstances have been resolved. Nick’s account records excitement and embarrassment together. The gap between Gatsby’s elaborate preparations and his difficulty managing the meeting makes the dream less like a finished design and more like an emotional risk.\n\nThe green light changes meaning after the reunion. Gatsby points it out, but Nick imagines that its extraordinary significance may now have diminished. Earlier, the light seemed almost to join Gatsby to Daisy across the distance; now it is again a light on a dock. This change is effective because Fitzgerald does not need the object itself to change. What changes is the relation between the observer, the object and the future it has carried. The scene suggests that desire can make a distant object seem charged with possibilities that ordinary proximity cannot preserve.\n\nThe imagined future also distorts Gatsby’s understanding of Daisy. In the confrontation at the hotel, he asks her to declare that she never loved Tom. The demand is not satisfied merely by a choice about the present; it seeks to rearrange her past as well. Gatsby’s expectation leaves little room for mixed feelings or experiences that do not fit his account. Daisy’s response reveals the pressure of that simplification. The tragedy is therefore not just that a dream meets an unkind world, but that the dream itself asks another person to conform to an impossible certainty.\n\nNick’s final judgement of Tom and Daisy places Gatsby’s hope beside unequal power. Their money allows them to withdraw after harm, while others must live with its consequences. Myrtle’s death and George Wilson’s loss prevent the novel’s disappointments from belonging only to the wealthy or to Gatsby. Nick’s account is itself selective, however. He has greater access to and fascination with Gatsby than to Myrtle’s interior life. A critical reader can recognise the force of Nick’s admiration while asking whose experiences are made secondary by it.\n\nIn the closing movement, Nick imagines Gatsby’s hope as part of a larger human tendency to pursue a future that recedes. The image of boats moving against a current gives aspiration both dignity and resistance: effort continues, but the past remains active. This ending is effective because it transforms the earlier light without settling it into a single lesson. Gatsby’s future has inspired action, fostered blindness and exposed social barriers. Fitzgerald makes its power persuasive by showing what it enables and what it prevents him from recognising.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-practice-01-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Gatsby imagines a future with Daisy and makes decisions to try to achieve it. He buys a house across the water from hers and gives parties, hoping that she might come. The green light reminds him of her when they are apart. When they meet again, Gatsby is nervous, which shows that the real meeting is more difficult than his plans. At the hotel he asks Daisy to say she never loved Tom, but her feelings are more complicated. The novel is effective because it shows that his dream gives him a purpose while also making it hard for him to accept the past and the people around him.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-01-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Gatsby wants to be with Daisy. He has a large house and gives parties. His dream matters to him, but the story ends sadly.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ea-practice-02",
+                    "question": "Evaluate how effectively a text you have studied represents the conflict between the desire to belong and barriers to social acceptance. Make close reference to your text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains a perceptive and coherent evaluation of the conflict between belonging and barriers to acceptance, supported by detailed, well-integrated textual analysis.\n13-16 marks: Develops a clear evaluation of the conflict between belonging and barriers to acceptance, supported by relevant textual analysis.\n9-12 marks: Explains the conflict between belonging and barriers to acceptance with some relevant textual evidence.\n5-8 marks: Describes aspects of the text with a general connection to the conflict between belonging and barriers to acceptance.\n1-4 marks: Makes a limited relevant statement about the text or question.",
+                    "keywords": [
+                      "belonging",
+                      "social acceptance",
+                      "class",
+                      "identity",
+                      "exclusion",
+                      "narrative voice"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward a sustained judgement about desire for belonging and the barriers to acceptance.",
+                      "Accept any studied text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing wealth without examining the conflict between belonging and acceptance.",
+                      "Assuming all excluded characters face the same barriers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-02-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "In *The Great Gatsby*, F. Scott Fitzgerald represents belonging as something people seek through wealth, performance and relationships, while showing that established social groups can make recognition conditional. Gatsby appears to have acquired the material signs of success, yet his attempts to enter Daisy’s world expose boundaries that money alone cannot erase. Fitzgerald makes this conflict persuasive through Nick’s position as both participant and observer, the contrast between public spectacle and private exclusion, and the treatment of characters whose opportunities differ sharply. The novel invites sympathy for Gatsby without requiring readers to mistake his social performance for a complete account of who is excluded.\n\nNick’s first visits place him close to privileged settings without making him entirely at home in them. At Tom and Daisy’s house he encounters a world of ease, expensive surroundings and conversation whose confidence he observes carefully. His family connection to Daisy gives him access, but his narration retains the capacity to notice the performance of ease. This position matters because Nick is not outside the world he describes. His observations are shaped by proximity and attraction as well as criticism. Readers must judge social belonging through a narrator who benefits from entry while questioning the conduct he sees.\n\nGatsby’s parties seem to offer a more open form of belonging. Cars arrive, guests circulate, music and food fill the grounds, and people enter a household whose owner many barely know. The abundance creates the appearance of a community assembled by pleasure. Yet the rumours about Gatsby show that presence at his parties does not mean knowledge of him or loyalty to him. Guests speculate about his identity while consuming what he provides. Fitzgerald uses the contrast between crowded festivities and uncertainty about the host to expose a fragile form of inclusion: people may enjoy a space without accepting the person who made it possible.\n\nGatsby’s self-presentation is central to his attempt to cross that boundary. His repeated form of address, “old sport”, offers familiarity as though it could be produced through speech. Nick notices the phrase and the effort involved in Gatsby’s manner. The expression can sound warm, but its repetition can also draw attention to the social ease Gatsby wants to claim. It is not simply a false mask. His invented history and chosen manners reveal an active attempt to make a different life, while also showing how closely entry is tied to codes he must learn and perform.\n\nThe distinction between East Egg and West Egg gives that social division a spatial form. Their proximity across the water suggests that Gatsby has come close to Daisy’s world. The continuing distance nevertheless matters because similar wealth does not give him the same established position as Tom and Daisy. During the hotel confrontation, Tom attacks Gatsby’s background and associations. The argument over Daisy is also a contest over who has the authority to define Gatsby. Tom’s confidence rests in part on privileges he did not have to invent for himself. Gatsby can purchase a house and give parties, but he cannot command Tom’s recognition of his place.\n\nMyrtle’s experience expands the novel’s account of attempted entry while revealing a different set of costs. In the apartment associated with her relationship with Tom, she adopts a more elaborate manner and becomes part of a gathering that depends on his wealth. That setting offers temporary movement away from her ordinary circumstances, but it does not place her on equal terms with him. Tom’s violence during the gathering makes the limits of that apparent freedom unmistakable. Her desire for a different life should not be treated as identical to Gatsby’s romantic project; gender and economic dependence alter the risks she faces.\n\nThe aftermath of Gatsby’s death tests the belonging promised by his parties. The crowds that once filled his house do not provide a corresponding community when Nick tries to organise the funeral. The contrast turns the earlier spectacle into evidence of how little obligation the guests felt towards their host. Nick’s own efforts make his loyalty visible, but his account also emphasises the emptiness of the social recognition Gatsby had appeared to gain.\n\nNick’s closing criticism of Tom and Daisy suggests that money protects them from consequences others cannot avoid. Yet Nick also admires Gatsby and gives his dream a grandeur that the narrative does not equally extend to Myrtle. A critical reading can value the novel’s exposure of social exclusion while attending to that uneven sympathy. Fitzgerald’s representation is powerful because belonging is shown in actions and encounters: a form of address, a crowded house, an argument about origins and an almost empty funeral. Together they reveal the distance between appearing to belong and being accepted when recognition carries a cost.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-practice-02-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Gatsby tries to belong in the wealthy world that Daisy and Tom inhabit. He buys a large house and invites many people to parties. The guests enjoy the parties but spread rumours about him, so they do not necessarily know or accept him. Tom also challenges Gatsby about his background. After Gatsby dies, very few people come to the funeral, even though his parties were crowded. Myrtle tries to experience a different life through her relationship with Tom, but he has more power than she does. These examples show that having access to a wealthy setting does not mean a person is fully accepted or treated equally.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-02-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Gatsby is rich and wants to be with Daisy. He invites people to parties, but not many people attend his funeral. The novel is about society.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ea-practice-03",
+                    "question": "Evaluate how effectively a text you have studied represents the influence of memory on identity and the possibility of change. Make close reference to your text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains a perceptive and coherent evaluation of memory, identity and the possibility of change, supported by detailed, well-integrated textual analysis.\n13-16 marks: Develops a clear evaluation of memory, identity and the possibility of change, supported by relevant textual analysis.\n9-12 marks: Explains memory, identity and the possibility of change with some relevant textual evidence.\n5-8 marks: Describes aspects of the text with a general connection to memory, identity and the possibility of change.\n1-4 marks: Makes a limited relevant statement about the text or question.",
+                    "keywords": [
+                      "memory",
+                      "identity",
+                      "change",
+                      "narrative structure",
+                      "time",
+                      "interpretation"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "Look for an evaluation of relationships between memory, identity and the possibility of change.",
+                      "Accept any studied text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Recounting past events without analysing how memory shapes identity or change.",
+                      "Treating a character’s memory as necessarily complete or accurate."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-03-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "F. Scott Fitzgerald’s *The Great Gatsby* represents memory as an active force in the construction of identity, not merely a store of events that characters can recover unchanged. Gatsby draws on an earlier relationship to imagine who he can become, while Nick assembles a narrative of Gatsby’s life after discovering pieces of it at different times. The novel shows memory enabling ambition and attachment, but also questions the desire to make other people and earlier experiences fit a single account. Its power lies in the interaction between Gatsby’s attempt to restore a past and Nick’s retrospective attempt to understand him.\n\nGatsby’s identity is introduced as a puzzle. Nick first encounters rumours, an impressive house and a man whose gestures are not yet explained. Only later does Nick tell the reader about James Gatz, the young man who adopted a new name and imagined a different future. The delayed disclosure changes how the earlier spectacle can be read. His manner and possessions are not simply evidence that he already belongs to the world of wealth; they are parts of a self he has worked to create. Fitzgerald’s arrangement makes identity a process of selection and invention. The reader must revise an initial impression as the narrative revises what it knows.\n\nThe account of Gatsby’s encounter with Dan Cody adds social and material dimensions to this process. The young James Gatz sees an opportunity in the wealthy man’s boat and enters a relationship through which he observes a life of privilege. Nick’s retrospective language gives the encounter a sense of destiny, but readers can also see the practical circumstances of work and dependence. The resulting identity is not made by imagination alone. It develops through unequal access to resources, through observation and through Gatsby’s efforts to present himself differently. That complexity prevents self-invention from being reduced either to pure determination or to a simple deception.\n\nGatsby’s memory of Daisy becomes another organising force. Before their reunion, distance has allowed his image of her and his hopes for their future to grow together. The green light across the water gives that longing a visible focus. When he later points out the light to Daisy, Nick imagines that its extraordinary significance may have diminished now that she is beside him. The object has not changed, but its place in Gatsby’s imaginative life has. Fitzgerald uses the shift to suggest that a remembered or anticipated relationship can carry meanings that an actual meeting cannot simply reproduce.\n\nThe reunion at Nick’s house shows both the energy and the fragility of this attempt to turn memory into a new present. Gatsby’s nervous preparation contrasts with the confidence suggested by his parties and wealth. Rain initially accompanies the awkward encounter, while the later change in mood opens the possibility of renewed intimacy. These details give the reunion emotional force, but the narrative does not establish that two people have returned unchanged to an earlier moment. Daisy’s responses are part of a present situation involving her marriage and family. Gatsby’s memory cannot remove those intervening years.\n\nThis tension becomes explicit during the confrontation with Tom. Gatsby wants Daisy to say that she never loved her husband. His demand attempts to secure the future by simplifying her past. Daisy’s inability to sustain that absolute claim exposes a gap between Gatsby’s account and the complexity of her experience. The scene is effective because the conflict is enacted in dialogue rather than explained only by the narrator. Gatsby’s attachment has inspired years of effort, yet his insistence also denies Daisy the freedom to describe a history that does not fit his desired version.\n\nNick’s later encounter with Gatsby’s father offers another memory of “Jimmy”. The father’s pride in his son and the childhood schedule he preserves show an earlier pattern of self-discipline. This account neither proves that Gatsby was always exactly the man he later claimed to be nor makes his later identity meaningless. Instead, it supplies another perspective on continuity and change. The schedule links his youthful desire to improve himself with the adult life Nick has observed, while the father’s voice reminds readers that Gatsby’s past is held by someone other than Gatsby himself.\n\nThe final image of boats moving against a current turns the tension between future movement and the pull of the past into a collective reflection. Nick’s language gives Gatsby’s struggle a broader resonance, but its “we” also raises a critical question: whose experience can be included in that generalisation? Wealth protects some characters in ways unavailable to others, and Nick’s fascination with Gatsby gives certain lives more interpretive weight. Readers can appreciate the ending’s emotional force while noticing the inequalities its universal language may soften.\n\nFitzgerald’s treatment of memory is effective because it works at several levels. Gatsby remembers, selects and attempts to restore; other characters retain accounts he cannot control; and Nick constructs a retrospective story that readers must assess. The past helps make a new identity imaginable, but it cannot be made to stand still for the person who wants it back.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-practice-03-s2",
+                        "source": "AI",
+                        "mark": 11,
+                        "answer": "Gatsby tries to build a new identity and recover his relationship with Daisy. Nick later explains that Gatsby was once called James Gatz and had imagined a different life for himself. Gatsby remembers Daisy and wants their relationship to be as it was before. At the hotel he asks her to say she never loved Tom, but she cannot give him the simple answer he wants. Gatsby’s father later shows Nick a childhood schedule that suggests Gatsby wanted to improve himself when he was young. These events show that the past influences his identity, although he cannot make everyone else remember it in the same way.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-03-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Gatsby knew Daisy in the past and wants to be with her again. He changed his name. The past matters to him.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -8452,6 +8614,59 @@
                     "hscQuestionNumber": "2(a)–(l)",
                     "hscSection": "Paper 2, Section II — Module B: Critical Study of Literature (20 marks). Allow about 40 minutes.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-practice-06",
+                    "question": "Analyse how a narrator’s selection and withholding of information shape readers’ judgement of a central character in a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses a narrator’s selection of information and readers’ judgement of a character in sustained detail, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses relevant textual choices with clear supporting examples.\n3-4 marks: Identifies relevant details and makes a general connection to a narrator’s selection of information and readers’ judgement of a character.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "narrative perspective",
+                      "judgement",
+                      "characterisation",
+                      "selective narration",
+                      "sympathy",
+                      "reader response"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01"
+                    ],
+                    "markerNotes": [
+                      "Reward analysis of a narrator’s selection or withholding of information and its influence on readers’ judgement.",
+                      "Accept any studied literary text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling events without analysing who narrates them and what is selected.",
+                      "Assuming a narrator’s perspective is complete or neutral."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-06-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Nick’s account of Gatsby in *The Great Gatsby* combines admiration with uncertainty, shaping readers’ sympathy while making his judgement open to examination. At the first party Nick attends, Gatsby is surrounded by rumours. Guests propose explanations for his past, but their claims are inconsistent and often unsupported. Nick’s presentation of these voices makes Gatsby intriguing while showing how little the public spectacle reliably reveals about its host.\n\nNick later supplies an account of James Gatz and the identity he created. Because this information arrives after the parties, readers must reassess the wealth and manners they have already encountered. Gatsby’s performance can appear calculated, but it can also be read as evidence of effort and desire for a different life. Nick’s retrospective ordering gives the reader access to both possibilities rather than presenting a settled biography at the outset.\n\nHis admiration is especially influential after Gatsby’s death. Nick attempts to arrange the funeral and discovers how few people will attend. The contrast between the crowded parties and the sparse funeral encourages sympathy for Gatsby’s isolation and gives Nick’s loyalty emotional weight. Yet Nick’s closeness also affects whose experiences receive attention. He is fascinated by Gatsby’s dream, while Myrtle has far less opportunity to explain her own ambitions from within Nick’s account.\n\nReaders can therefore value Nick’s loyalty without treating him as a neutral witness. His selective narration makes Gatsby’s hope vivid, but its limits invite readers to consider perspectives that his admiration places at the edge of the story.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-06-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Nick tells the story of Gatsby and hears rumours about him at the parties. He later explains that Gatsby was previously called James Gatz. Nick also tries to arrange Gatsby’s funeral when few people come. His account makes Gatsby seem mysterious and encourages sympathy for him.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ea-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Nick narrates a story about Gatsby and his parties.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -9653,6 +9868,164 @@
                     "hscQuestionNumber": "2",
                     "hscSection": "Paper 2, Section II — Module B: Critical Study of Literature (20 marks). Allow about 40 minutes.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-practice-04",
+                    "question": "Analyse how the significance of a recurring symbol changes across a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the changing significance of a recurring symbol in sustained detail, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses relevant textual choices with clear supporting examples.\n3-4 marks: Identifies relevant details and makes a general connection to the changing significance of a recurring symbol.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "symbol",
+                      "recurrence",
+                      "meaning",
+                      "imagery",
+                      "narrative structure",
+                      "reader response"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis of how a recurring symbol acquires or changes significance.",
+                      "Accept any studied literary text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Identifying a symbol without tracing how its significance changes.",
+                      "Treating an interpretation as an unquestionable fact."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In F. Scott Fitzgerald’s *The Great Gatsby*, the green light changes in significance as Gatsby’s relationship with Daisy moves from separation to reunion. Nick first sees Gatsby reaching towards a small light across the water without knowing what it represents. Because the gesture precedes its explanation, the light is introduced as an object of desire whose meaning is not yet stable. Its distance makes Gatsby’s longing visible while preserving the mystery around him.\n\nLater, Gatsby tells Daisy that the light shines at the end of her dock. Nick imagines that its great significance may have disappeared now that Daisy is physically beside Gatsby. The light has not changed, but its relation to the person who looks at it has. When Daisy was distant, it seemed to connect Gatsby to her; after the reunion it can again be seen as an ordinary light. Fitzgerald uses that change to suggest a gap between the possibilities an object acquires in longing and what an actual encounter can sustain.\n\nAt the end, Nick connects the light to Gatsby’s belief in a future that continually recedes. The image now reaches beyond the immediate relationship, becoming part of Nick’s reflection on hope and time. This broader meaning depends on its earlier, particular uses: readers remember both Gatsby’s solitary gesture and the moment when the light’s enchantment seemed to fade. Its changing significance gives the novel an image of desire that remains compelling without being fixed to one simple explanation.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-04-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Gatsby sees a green light across the water and connects it to Daisy. After they meet again, Nick thinks the light may no longer have the same special meaning. At the end Nick connects it to Gatsby’s hopes for the future. The image develops as the story continues.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ea-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There is a green light at the end of Daisy’s dock.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ea-practice-07",
+                    "question": "Analyse how a contrast between public celebration and mourning shapes readers’ understanding of social connection in a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the contrast between celebration and mourning and readers’ understanding of social connection in sustained detail, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses relevant textual choices with clear supporting examples.\n3-4 marks: Identifies relevant details and makes a general connection to the contrast between celebration and mourning and readers’ understanding of social connection.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "tone",
+                      "social connection",
+                      "narrative structure",
+                      "reader response",
+                      "characterisation"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis of the contrast between celebration and mourning and its effect on readers’ understanding of social connection.",
+                      "Accept any studied literary text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming tones without showing how a change shapes understanding of connection.",
+                      "Treating a crowd as proof of genuine mutual obligation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-07-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In *The Great Gatsby*, Fitzgerald’s tonal shift from the energy of Gatsby’s parties to the restraint of his funeral changes the reader’s understanding of social connection. Nick’s accounts of the parties accumulate movement and sensory detail: guests arrive, music carries through the grounds and the house becomes a place of spectacle. This lively tone makes Gatsby’s home appear to be a centre of social life.\n\nEven within the celebration, however, the tone is unsettled by gossip. Guests offer conflicting stories about Gatsby, often with little evidence. Their fascination creates an impression of intimacy without requiring them to know him. The excitement is therefore ambiguous: the gathering is sociable, but its apparent community depends on curiosity and consumption as much as care.\n\nAfter Gatsby’s death, Nick’s efforts to contact people for the funeral produce a much quieter sequence. Those who once enjoyed the parties do not gather in comparable numbers. The restrained account makes absence visible through practical difficulties: Nick tries to find people who will come, and the ceremony proceeds with few attendees. The contrast encourages readers to reconsider the earlier abundance. What looked like belonging has not produced a dependable network of responsibility.\n\nThe tonal change also strengthens sympathy for Nick’s loyalty. His persistence becomes more apparent against the reluctance or absence of others. Fitzgerald does not need to declare that every guest was insincere. By allowing the expansive atmosphere of the parties to give way to a sparse final gathering, the novel shows how quickly public excitement can disappear when hospitality no longer offers a reward.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-07-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The parties have a lively tone because there are many guests and music. At Gatsby’s funeral the tone is quieter and few people attend. This shows that attendance at Gatsby’s gatherings changes over the story.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ea-practice-07-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The parties are lively, but the funeral is sad.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ea-practice-08",
+                    "question": "Analyse how weather shapes the atmosphere and meaning of a significant encounter in a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses weather, atmosphere and the meaning of an encounter in sustained detail, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses relevant textual choices with clear supporting examples.\n3-4 marks: Identifies relevant details and makes a general connection to weather, atmosphere and the meaning of an encounter.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "weather",
+                      "atmosphere",
+                      "encounter",
+                      "imagery",
+                      "narrative structure",
+                      "meaning"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis linking weather to both atmosphere and the meaning of an encounter.",
+                      "Accept any studied literary text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming weather without analysing how it shapes atmosphere and meaning.",
+                      "Treating weather as the only influence on the encounter."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-08-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Fitzgerald uses changing weather during Gatsby and Daisy’s reunion to shape the emotional atmosphere of *The Great Gatsby*. Before Daisy arrives at Nick’s house, rain accompanies Gatsby’s nervous preparations. The weather contributes to a sense of discomfort and uncertainty, but it also becomes part of the practical scene: Gatsby worries about the meeting while Nick tries to host it. The atmosphere reflects tension without replacing the characters’ behaviour as the source of meaning.\n\nThe early conversation is awkward. Gatsby struggles with the reality of encountering Daisy after years of anticipation, and Nick briefly leaves them alone. The rain frames a meeting that cannot immediately fulfil the certainty Gatsby has imagined. When the mood later changes, the weather also clears. The emergence of sunlight accompanies a sense of relief and renewed possibility, helping readers register the movement from embarrassment towards intimacy.\n\nYet the brighter atmosphere does not settle the larger conflict. Later, at Gatsby’s house, mist and rain again affect the view across the water. Gatsby points out the location of Daisy’s green light, although the mist prevents them from seeing her home clearly. Nick considers whether the light’s extraordinary meaning may have faded now that Gatsby and Daisy are together. The obscured view therefore complicates a simple reading of the earlier sunshine as proof that every obstacle has disappeared.\n\nAcross these scenes, weather works with gesture, dialogue and Nick’s observations. Its changes give emotional movement a visible setting while leaving uncertainty about whether Gatsby’s imagined future can be realised.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-08-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "It rains when Gatsby and Daisy are about to meet again, which suits the awkward mood. The weather improves as they become more comfortable. Later, mist makes it hard to see across the water. The weather helps show changes in the atmosphere around their reunion.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ea-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The weather changes while Gatsby and Daisy meet again.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -10959,6 +11332,58 @@
                       }
                     ],
                     "scenario": "Hypothetical: A student is writing a short response on the same invented story, set in a fishing town during a drought. The response must demonstrate, using a specific episode, how one ethical perspective is shaped by economic pressure. The older fisherman refuses to sell his share of the catch, which the town's economy has made a matter of survival. When the boats cannot go out, the owners reduce wages.\n\n**An invented short story set in a fishing town during a long drought**\n\nThe drought had lasted fourteen months when the boats stopped going out. The owners were not troubled. They had savings in the city bank and could wait out the dry season. The labourers could not wait. Their wages came from the catch, so no catch meant no wage and no bread that week.\n\nKell's boy, Danny, was twelve and tall for it. In the hungry months he stole a loaf from the grocer's back step and a tin of peaches from the church hall. Nobody said so to Kell, who had three younger children and a wife with a cough.\n\nOld Morrow refused to sell his share of the catch. When the agent from the city offered cash, Morrow said his crew would eat first and sent the agent back up the wharf. In a drought, a share of the catch was the difference between eating and not. For Morrow it cost a season's pride. For Kell, who had shared his last sack of flour with the crew's wives, it cost his children's supper.\n\nWhen the boats stayed in, the owners cut every wage by a third. They called it fair. Some men said hunger was reason enough for Danny. Others said a hungry boy could still be a thief. Nobody on the wharf could settle it, and nobody stopped arguing."
+                  },
+                  {
+                    "id": "prompt-ea-practice-05",
+                    "question": "Analyse how contrasting settings represent social inequality in a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using F. Scott Fitzgerald’s novel The Great Gatsby (1925), available at https://www.gutenberg.org/ebooks/64317. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses contrasting settings and social inequality in sustained detail, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses relevant textual choices with clear supporting examples.\n3-4 marks: Identifies relevant details and makes a general connection to contrasting settings and social inequality.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "setting",
+                      "social inequality",
+                      "imagery",
+                      "class",
+                      "perspective"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis of the relationship between contrasting settings and social inequality.",
+                      "Accept any studied literary text with accurate and relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing settings without explaining how their contrast represents inequality.",
+                      "Assuming everyone in a setting has the same degree of power."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-practice-05-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Fitzgerald contrasts the settings of the Eggs and the valley of ashes to make social inequality visible in *The Great Gatsby*. Nick describes the prosperous houses and lawns of the Eggs alongside a grey industrial landscape situated between them and New York. The movement between these places makes wealth and deprivation part of the same journey rather than separate worlds.\n\nThe valley is described through an extended image in which ash seems to grow like a crop. This unsettling reversal makes an industrial wasteland resemble an unnatural farm. Figures in the landscape appear covered by the same grey material, so the setting threatens to absorb the people who live and work there. The image challenges the impression that the prosperity displayed elsewhere is the whole social picture.\n\nThe difference between East Egg and West Egg adds another distinction within wealth. Their closeness across the water might suggest easy movement between them, yet Gatsby’s efforts to gain recognition in Daisy and Tom’s world reveal boundaries associated with established status. His elaborate house and parties give him visibility but do not secure the acceptance he seeks. The landscape therefore represents hierarchy at more than one level, distinguishing the wealthy from those with fewer resources and also separating people within privileged society.\n\nMyrtle’s movement from the valley to the apartment Tom keeps in the city further complicates the contrast. A change of setting briefly gives her access to a different social performance, but Tom’s violence there shows that the space does not give her equal power. Fitzgerald’s settings shape the reader’s understanding of inequality through movement as well as location.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-practice-05-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Eggs contain wealthy homes, while the valley of ashes is described as grey and polluted. The contrast shows that people live in different conditions. Gatsby’s house is across the water from Daisy’s, but Tom still challenges his background. Myrtle visits a city apartment with Tom, although he has more power than she does.",
+                        "feedback": "Uses relevant details with a general connection to the question. Develop the analysis of textual choices and their effects.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ea-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The novel has wealthy houses and a valley of ashes.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
