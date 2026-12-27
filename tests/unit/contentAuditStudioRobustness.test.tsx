@@ -204,6 +204,52 @@ describe('Content Audit Studio — the tree keeps the admin’s own state', () =
     expect(screen.queryByText('Audit Topic')).toBeNull();
   });
 
+  it('collapses filtered results without losing the filter, selection or earlier expansion', () => {
+    renderStudio();
+    const question = 'Analyse the reporting pipeline.';
+    const course = 'Audit Course';
+    const flagged = chip('Flagged');
+    fireEvent.click(flagged);
+    expect(screen.getByText(question)).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /collapse all/i }));
+    fireEvent.click(screen.getByRole('button', { name: /select all filtered/i }));
+    expect(screen.queryByText(question)).toBeNull();
+    expect(flagged.getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByRole('button', { name: /clear selection \(1\)/i })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /expand all/i }));
+    expect(screen.getByText(question)).toBeTruthy();
+    fireEvent.click(screen.getByLabelText(`Collapse ${course}`));
+    expect(screen.queryByText(question)).toBeNull();
+    fireEvent.click(screen.getByLabelText(`Expand ${course}`));
+    expect(screen.getByText(question)).toBeTruthy();
+
+    fireEvent.click(flagged);
+    expect(screen.getByText('Audit Topic')).toBeTruthy();
+    expect(screen.queryByText(question)).toBeNull();
+  });
+
+  it('folds search results with the keyboard and opens the matches for a new query', () => {
+    renderStudio();
+    const search = screen.getByRole('searchbox');
+    fireEvent.change(search, { target: { value: 'reporting pipeline' } });
+    const course = screen.getByRole('treeitem', { name: 'Audit Course' });
+    expect(course.getAttribute('aria-expanded')).toBe('true');
+
+    fireEvent.keyDown(course, { key: 'ArrowLeft' });
+    expect(course.getAttribute('aria-expanded')).toBe('false');
+    expect(screen.queryByText('Analyse the reporting pipeline.')).toBeNull();
+
+    fireEvent.keyDown(course, { key: 'ArrowRight' });
+    expect(screen.getByText('Analyse the reporting pipeline.')).toBeTruthy();
+    fireEvent.keyDown(course, { key: 'Enter' });
+    expect(course.getAttribute('aria-expanded')).toBe('false');
+
+    fireEvent.change(search, { target: { value: 'Analyse the reporting' } });
+    expect(screen.getByText('Analyse the reporting pipeline.')).toBeTruthy();
+  });
+
   it('drops selected ids whose nodes no longer exist', () => {
     const { rerender } = renderStudio();
     fireEvent.click(screen.getByLabelText('Select Audit Course'));
@@ -250,19 +296,19 @@ describe('Content Audit Studio — a running batch can be left, and reports back
     const onClose = vi.fn();
     const onReopen = vi.fn();
     const onRunStateChange = vi.fn();
-    render(
-      <ContentAuditModal
-        isOpen={true}
-        onClose={onClose}
-        onReopen={onReopen}
-        onRunStateChange={onRunStateChange}
-        courses={fixture}
-        updateCourses={vi.fn()}
-        showToast={showToast}
-      />
-    );
+    const props = {
+      onClose,
+      onReopen,
+      onRunStateChange,
+      courses: fixture,
+      updateCourses: vi.fn(),
+      showToast,
+    };
+    const { rerender } = render(<ContentAuditModal isOpen {...props} />);
 
     fireEvent.click(screen.getByLabelText('Select Audit Course'));
+    fireEvent.click(chip('Flagged'));
+    fireEvent.click(screen.getByRole('button', { name: /collapse all/i }));
     fireEvent.click(screen.getByText('Check Quality (3)'));
 
     await waitFor(
@@ -294,6 +340,15 @@ describe('Content Audit Studio — a running batch can be left, and reports back
      * notice that ENDS the run, where there is no stream to starve.
      */
     expect(action).toBeUndefined();
+
+    rerender(<ContentAuditModal isOpen={false} {...props} />);
+    expect(screen.queryByRole('dialog', { name: 'Content audit studio' })).toBeNull();
+    expect(onRunStateChange).toHaveBeenLastCalledWith(true);
+
+    rerender(<ContentAuditModal isOpen {...props} />);
+    expect(screen.getByRole('button', { name: /stop process/i })).toBeTruthy();
+    expect(chip('Flagged').getAttribute('aria-pressed')).toBe('true');
+    expect(screen.queryByText('Analyse the reporting pipeline.')).toBeNull();
 
     release?.();
   }, 30000);

@@ -127,6 +127,17 @@ describe('Content Audit Studio — one question in the side panel', () => {
     expect(panel.textContent).toMatch(/goes on to ask the student to explain/);
   });
 
+  it('returns focus to a visible ancestor when the question row is folded away', () => {
+    openStudio(question());
+    const panel = openQuestion(TWO_TASKS);
+    fireEvent.click(screen.getByLabelText('Collapse Panel Course'));
+    const close = within(panel).getByRole('button', { name: 'Close the question' });
+
+    act(() => close.focus());
+    fireEvent.click(close);
+    expect(document.activeElement).toBe(screen.getByRole('treeitem', { name: 'Panel Course' }));
+  });
+
   it('shows a repair beside what it replaces, and changes nothing until it is accepted', async () => {
     openStudio(question());
     const panel = openQuestion(TWO_TASKS);

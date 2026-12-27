@@ -63,3 +63,41 @@ test('audit loading contains focus and the readouts stay under their headings', 
       .toBe(true);
   }
 });
+
+test('audit search results can be folded and the studio can be closed and reopened', async ({
+  page,
+  browserName,
+  isMobile,
+}) => {
+  test.skip(browserName !== 'chromium' || isMobile, 'One desktop browser exercises the studio.');
+  await signIn(page, 'admin');
+  await clearOnboarding(page);
+  const open = () => openHeaderTool(page, /^Content Audit Studio$/);
+  await open();
+
+  const studio = page.getByRole('dialog', { name: 'Content audit studio' });
+  const tree = studio.getByRole('tree');
+  const course = tree.getByRole('treeitem', { name: /Enterprise Computing/, exact: false }).first();
+  await expect(course).toHaveAttribute('aria-expanded', 'true');
+
+  await studio.getByRole('searchbox').fill('Enterprise Computing');
+  const reset = studio.getByRole('button', { name: 'Reset', exact: true });
+  await expect(reset).toBeVisible();
+  await studio.getByRole('button', { name: 'Collapse All' }).click();
+  await expect(tree.getByRole('treeitem', { level: 2 })).toHaveCount(0);
+  await expect(reset).toBeVisible();
+  await studio.getByRole('button', { name: 'Expand All' }).click();
+  await expect(course).toHaveAttribute('aria-expanded', 'true');
+  await course.focus();
+  await page.keyboard.press('ArrowLeft');
+  await expect(course).toHaveAttribute('aria-expanded', 'false');
+  await reset.click();
+  await expect(course).toHaveAttribute('aria-expanded', 'true');
+
+  await studio.getByRole('button', { name: 'Close', exact: true }).click();
+  await expect(studio).toBeHidden();
+  await open();
+  await expect(studio).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(studio).toBeHidden();
+});
