@@ -4341,6 +4341,60 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "6(a)–(n)",
                     "hscSection": "Paper 1, Section II — Texts and Human Experiences (20 marks). Allow about 45 minutes."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-01",
+                    "question": "Evaluate how effectively a text you have studied represents the tension between outward composure and private vulnerability. Make close reference to your text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Sustains a perceptive, coherent argument about outward composure and private vulnerability, supported by detailed, well-integrated textual analysis.\n10-12 marks: Develops a clear argument about outward composure and private vulnerability, supported by relevant textual analysis.\n7-9 marks: Explains outward composure and private vulnerability with some relevant textual evidence.\n4-6 marks: Describes aspects of the text with a general connection to outward composure and private vulnerability.\n1-3 marks: Makes a limited relevant statement about the text or the question.",
+                    "keywords": [
+                      "composure",
+                      "vulnerability",
+                      "actions",
+                      "fear",
+                      "contrasting responses",
+                      "human experience"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01",
+                      "EST-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward a judgement about how effectively the text relates outward composure to private vulnerability.",
+                      "Accept any studied text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling difficult events without examining the contrast between composure and vulnerability.",
+                      "Making a judgement without textual support."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-01-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Lawson’s “The Drover’s Wife” presents composure as a way of protecting a family, while revealing the cost of maintaining it. The woman’s practical response to danger initially makes her appear unshakeable. As the narrative moves between the present watch and memories of earlier hardship, however, her anxiety, grief and laughter complicate that first impression. This contrast effectively makes resilience credible because readers see the fear and loss that controlled behaviour might otherwise conceal.\n\nThe snake establishes an immediate reason for the woman’s self-control. When the children raise the alarm, she gathers the baby and reaches for a stick. Her actions precede any extended account of her feelings. This sequence directs the reader towards what she must do under pressure, and the clipped movement from alarm to response makes decisiveness seem necessary. Her son Tommy also reaches for a weapon, but his excited promises to kill the snake contrast with her instructions to bring him back. She must manage a child’s impulsiveness as well as the threat itself. The household’s apparent order depends on her ability to direct others while the danger remains unseen.\n\nThe makeshift bed on the kitchen table develops this contrast. She cannot simply remove the family from danger, so she rearranges the space she has. The kitchen’s earthen floor, the fire and the table become a temporary refuge rather than a secure home. Sitting beside the children throughout the night makes vigilance part of ordinary care. Lawson’s attention to the practical steps of carrying firewood, preparing supper and collecting bedding gives her composure a physical cost. Each task must be completed despite the possibility that the snake may appear.\n\nThe narrative also makes clear why she is afraid. The recent death of a relative’s child from a snakebite gives the danger a personal history. The narrator describes her nerves as shaken while also stating that she is not a coward. These ideas coexist. Her fear is neither an exaggeration nor a failure of character. It supplies a reason for the care with which she watches, making her outward steadiness a choice performed under pressure.\n\nMemories interrupt the night’s watch and widen the reader’s view of her life. Recalled floods, fire and loss are not arranged as a simple sequence of victories. When she cannot save the dam, she cries and worries about how her husband will react. This moment exposes grief and concern beneath the competent figure introduced in the opening scene. It also questions any easy expectation that resilience guarantees success. Her work can be exhausting and still fail to prevent loss.\n\nThe episode of the broken woodpile gives vulnerability a different expression. Hurt and close to tears, she reaches for a handkerchief but pokes her fingers through its holes. Her laughter at the mishap does not erase the injury or the strain of the night. Instead, the sudden change in tone lets the reader see a person capable of recognising absurdity while distressed. Humour becomes another way of enduring circumstances that cannot be made comfortable by determination alone.\n\nLawson’s representation also has limits. The story’s colonial perspective includes stereotyped representations of Aboriginal people. A response can recognise the woman’s resourcefulness while questioning the narrator’s treatment of those characters. Reading both aspects together avoids treating the account of bush life as a complete or neutral picture.\n\nBy juxtaposing controlled action with fear, tears and humour, the story makes the woman’s resilience more complex. The representation is persuasive because its physical details and shifts in tone let readers infer the strain beneath her composure. Its restricted treatment of Aboriginal characters remains a significant limitation on the wider picture of bush life.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-01-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In The Drover’s Wife, the woman appears calm because she acts quickly when the snake is found. She takes the baby and tells Tommy to come back. She puts the children on the kitchen table and stays awake with a stick. These actions show that she wants to keep them safe. The narrator also explains that another child in the family has died from a snakebite, so there is a reason for her fear. Later, she cries when the dam breaks in a flood. This shows that she can be upset even though she is usually capable. Her laughter when the handkerchief tears also shows that she responds to hardship in different ways.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-01-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The woman is brave because she tries to protect the children from the snake. She also feels sad when things go wrong. This shows people can have more than one feeling.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -5542,6 +5596,114 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "6",
                     "hscSection": "Paper 1, Section II — Texts and Human Experiences (20 marks). Allow about 45 minutes."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-02",
+                    "question": "Evaluate how effectively shifts in time in a text you have studied deepen an audience’s understanding of a person’s experiences. Make close reference to your text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Sustains a perceptive, coherent argument about shifts in time and the person’s experiences, supported by detailed, well-integrated textual analysis.\n10-12 marks: Develops a clear argument about shifts in time and the person’s experiences, supported by relevant textual analysis.\n7-9 marks: Explains shifts in time and the person’s experiences with some relevant textual evidence.\n4-6 marks: Describes aspects of the text with a general connection to shifts in time and the person’s experiences.\n1-3 marks: Makes a limited relevant statement about the text or the question.",
+                    "keywords": [
+                      "narrative frame",
+                      "flashback",
+                      "time shifts",
+                      "vigil",
+                      "memory",
+                      "human experience"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01",
+                      "EST-12-03"
+                    ],
+                    "markerNotes": [
+                      "Look for an evaluation of how shifts between timeframes develop an understanding of experience.",
+                      "Accept any studied text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing events in chronological order without examining how the text arranges time.",
+                      "Naming a flashback without explaining its effect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-02-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "In “The Drover’s Wife”, Henry Lawson uses a night spent watching for a snake as the present frame for memories of earlier hardship. The shifts in time effectively change an isolated incident into a record of repeated work, worry and loss, inviting the reader to reconsider the apparent ease of her first response. They also allow the reader to see the woman’s practical courage alongside its emotional cost. By returning repeatedly to the unfinished vigil, Lawson makes the past shape the meaning of each present action.\n\nThe opening moves quickly from the description of an isolated house to the children’s discovery of the snake. The woman takes up a stick, gathers the baby and directs Tommy away from danger. At this stage, her response is immediate and external. The reader sees what she does before being given a full account of what she feels. This creates a question that the later memories will deepen: what has prepared her to manage danger so matter-of-factly?\n\nOnce the children are settled on the kitchen table, the pace slows. The woman sits beside them and keeps watch. The snake remains hidden, so the immediate plot consists largely of waiting and listening. The storm intensifies this vulnerability. Wind enters through gaps in the wall, threatening the candle, while lightning briefly illuminates the cracks. The house offers shelter but cannot seal the family off from danger. This slowed present creates space for recollection without making the threat disappear.\n\nThe narrative then explains that a relative’s child recently died after a snakebite. That earlier event changes the reader’s understanding of her vigilance. Her anxiety is not simply a response to an imagined danger: it is connected to a loss she knows has occurred. The narrator’s observation that she is not a coward, although her nerves are shaken, resists a simple opposition between courage and fear. The past gives her present restraint an emotional depth that the initial rush of activity could not show on its own.\n\nThe account of her husband’s absences extends the time frame further. The reader learns that he has not been heard from for months and that she has previously lived alone for a long period. Rather than treating the night as exceptional, the narrative places it within an established pattern of separation. References to the loss of their flock and possessions also show that their isolation is shaped by financial circumstances. Her watch is one task among many that arise from a household’s precarious arrangements.\n\nLater memories of bushfire, flood and the death of cattle interrupt the vigil. These episodes show her taking action in different circumstances, but they do not all end in success. She needs help during the fire, cannot save the dam from the flood, and weeps when cattle die. The contrast between action and outcome complicates a heroic reading. Experience has made her resourceful, but experience has also exposed her to events she cannot control.\n\nEach return to the kitchen restores the immediate suspense. The children still sleep, the dog watches the wall and the woman must remain alert. The past has not replaced the present problem; it has changed the significance of her response to it. Her sewing and attention to the fire now sit beside the reader’s knowledge of earlier losses and long absences.\n\nThe story’s colonial perspective also narrows whose experiences receive sustained attention. Its stereotyped treatment of Aboriginal people deserves critical examination, even as the structure develops sympathy for its central figure. The shifts in time invite a nuanced reading of the woman’s endurance without requiring the reader to accept every judgement the narrator makes.\n\nThrough this movement between one night and a longer history, Lawson represents endurance as accumulated labour rather than a single dramatic victory. The structure is effective because each return to the present tests the reader’s revised understanding of the woman’s situation. The account’s selective attention remains a limit on the wider experiences it can illuminate.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-02-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The story moves from the night when the snake is in the house to earlier events in the woman’s life. The narrator says that a relative’s child died from a snakebite, which helps explain why she is worried. The story also describes times when her husband was away and when she fought a fire and a flood. These memories show that the snake is not the first difficulty she has had. Returning to the kitchen reminds the reader that she must still watch for the snake. The shifts give more information about her experiences than the one night could provide by itself.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-02-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The woman faces difficulties while protecting her family from a snake. Caring for others is demanding.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-03",
+                    "question": "Evaluate how effectively a text you have studied uses small, everyday actions to explore human resilience. Make close reference to your text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Sustains a perceptive, coherent argument about the effectiveness of everyday actions in exploring resilience, supported by detailed, well-integrated textual analysis.\n10-12 marks: Develops a clear argument about the effectiveness of everyday actions in exploring resilience, supported by relevant textual analysis.\n7-9 marks: Explains the effectiveness of everyday actions in exploring resilience with some relevant textual evidence.\n4-6 marks: Describes aspects of the text with a general connection to the effectiveness of everyday actions in exploring resilience.\n1-3 marks: Makes a limited relevant statement about the text or the question.",
+                    "keywords": [
+                      "resilience",
+                      "everyday actions",
+                      "care",
+                      "limits",
+                      "narrative detail",
+                      "human experience"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01",
+                      "EST-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward a supported judgement of how everyday actions explore resilience, including qualified judgements.",
+                      "Accept any studied text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling a character resilient without evaluating how specific actions construct that impression.",
+                      "Treating resilience as proof that the character never needs help."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-03-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Henry Lawson’s “The Drover’s Wife” uses ordinary actions to make resilience convincing. Instead of presenting endurance only through a decisive confrontation, the story follows a woman who makes supper, moves bedding, watches a wall and continues her sewing while her children sleep. These actions show how care and alertness are sustained over time. Their effectiveness also depends on the narrative’s willingness to reveal exhaustion, failure and humour. The story’s narrow colonial perspective, however, limits the account of whose resilience is valued.\n\nThe response to the snake begins in practical detail. The woman picks up her baby and reaches for a stick, then makes the children stand together while she watches. These actions have no decorative heroism. Their order shows her attention moving between a threat and the children’s safety. Tommy wants to confront the snake, but she calls him back. Her resilience includes resisting his excitement and organising others, not merely facing danger herself. The restrained account allows readers to infer care from what she does.\n\nPreparing a bed on the kitchen table is similarly effective. The ordinary purpose of the table changes as she collects pillows and bedclothes and makes a sleeping place above the ground. The adaptation conveys both competence and precariousness: the family can rest for the moment, but only because she has turned household furniture into protection. Her work remains unfinished once the children sleep. She stays awake beside them with a club ready. The contrast between their rest and her vigilance shows that her calmness is an active task.\n\nThe fire and candle make this sustained effort visible. As the storm threatens the flame, she moves the candle and shields it with newspaper. This modest adjustment is set against wind, rain and darkness. Its effectiveness lies in scale. She cannot control the weather or make the snake reappear, but she can protect enough light to continue watching. The detail gives the reader a concrete measure of her persistence without suggesting that determination removes the danger.\n\nLawson also avoids making resilience synonymous with constant victory. The memories of fighting fire and flood show both effort and dependence on circumstances. Other people arrive to help with the fire, and she cannot prevent the dam from breaking in the flood. She cries at that loss. These recollections qualify the image of a person who solves every problem alone. They make her endurance more persuasive because the narrative allows her efforts to be insufficient as well as necessary.\n\nThe damaged handkerchief introduces humour into the same pattern. After the woodpile collapses, she is hurt and starts to cry. Trying to wipe her eyes, she puts her fingers through holes in the handkerchief and laughs. The small object carries both the material strain of the household and a sudden recognition of absurdity. Her laughter does not cancel the pain. It shows a change of response within it, allowing readers to see emotional flexibility rather than a fixed expression of toughness.\n\nThe story’s representation should also be read critically. Its colonial narration stereotypes Aboriginal people and gives them much less sustained attention than the central woman. Those choices limit the account of community and assistance. Recognising that limitation matters when evaluating the text’s effectiveness, because sympathy for one character does not make the narrator’s perspective complete.\n\nThe everyday actions are effective because they join care, effort and uncertainty. Carrying bedding, tending light and finding humour in a worn object reveal the work of continuing through hardship. Lawson’s story makes resilience tangible while leaving readers room to question both the cost of that resilience and the limits of the perspective through which it is shown.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-03-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The woman shows resilience by making a bed for the children on the kitchen table and watching while they sleep. These ordinary actions protect them when the snake is under the house. She also moves the candle away from the wind, so she can still see. The story describes earlier times when she faced fire and flood. She could not save the dam and cried, but she still tried. The handkerchief with holes makes her laugh after she is hurt. These details are effective because they show her continuing to care for the family during several difficult situations.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-03-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The woman is resilient. She looks after her children and waits for the snake. She also fights a fire. I think she is very strong.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -5903,6 +6065,59 @@
                       }
                     ],
                     "scenario": "A Year 12 student is writing a short glossary entry for her class on the terms used to describe context in texts. She must clarify the difference between a personal context and a cultural one, and show how each shapes meaning."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-05",
+                    "question": "Analyse how a text you have studied represents a gap between a person’s aspirations and the circumstances available to them.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses aspirations and circumstances in depth, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses several relevant textual choices with clear supporting examples.\n3-4 marks: Explains some relevant details, with a general link to aspirations and circumstances.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "aspirations",
+                      "circumstances",
+                      "metaphor",
+                      "context",
+                      "material constraints",
+                      "identity"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis of choices that connect aspirations with the circumstances available to a person.",
+                      "Accept any studied text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing a character’s situation without identifying their aspirations.",
+                      "Treating an inferred desire as a stated fact."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-05-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In “The Drover’s Wife”, Lawson represents a gap between aspirations and circumstances through the woman’s recollections and her reading. The narrator calls her youthful hopes “castles in the air” and says they have not survived the conditions of her life. The familiar metaphor suggests ambitions once vividly imagined, though the story leaves their exact contents unstated. This backward glance lets readers see that her present routine is not the only future she imagined. The distance between expectation and experience gives her practical behaviour an emotional context.\n\nThe *Young Ladies’ Journal* makes that distance visible in an ordinary object. She reads it during the vigil and enjoys its fashion illustrations. The magazine brings images of another kind of life into the isolated kitchen. It is not evidence that she will obtain that life; instead, it shows that imagination and pleasure remain available within a constrained routine. Its presence beside the sewing basket and the club places aspiration, work and danger in the same scene.\n\nLawson also describes earlier visits to the city when the family had money and the loss of a buggy after their financial position changed. These details complicate the contrast. The city is not merely an impossible fantasy, because she has experienced it, but that experience depends on resources the family can no longer count on. The present watch repeatedly draws the reader back to the demands of caring for the children. Together, these details make the gap between desire and circumstance an ongoing condition rather than a single disappointment.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-05-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The woman had hopes when she was younger, but her life in the bush is difficult. She reads a magazine with fashion pictures, which shows she still enjoys thinking about other things. The family once visited the city but lost money later. Her wishes and her situation are different.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The woman reads a magazine and has a difficult life.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -6285,6 +6500,59 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "1",
                     "hscSection": "Paper 2, Section I — Module A: Language, Identity and Culture (20 marks). Allow about 40 minutes."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-04",
+                    "question": "Analyse how a text you have studied uses dialogue to develop a character’s sense of responsibility.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses dialogue and responsibility in depth, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses several relevant textual choices with clear supporting examples.\n3-4 marks: Explains some relevant details, with a general link to dialogue and responsibility.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "dialogue",
+                      "responsibility",
+                      "care",
+                      "discipline",
+                      "characterisation",
+                      "tone"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis of dialogue and how it develops a character’s responsibility.",
+                      "Accept any studied text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Summarising a conversation without analysing its relationship to responsibility.",
+                      "Attributing a speaker’s words to the wrong character."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In Henry Lawson’s “The Drover’s Wife”, dialogue develops the woman’s responsibility for protecting her family when a snake appears. When the children see a snake, Tommy repeatedly declares that he will kill it. His excited insistence makes bravery sound like an immediate, physical challenge. The woman’s reply is a firm instruction for him to come back. Her authority emerges through the need to protect him, even though his words imitate the confidence of someone taking charge.\n\nHer responsibility continues during the night. Tommy asks whether he will be woken if the snake appears. His mother agrees but tells him to sleep. Her short answer closes the conversation and lets the children rest while she continues watching. The exchange gives her responsibility for the household without requiring her to make a speech about duty. Her restraint is therefore meaningful: the reader understands the work she undertakes from the difference between her few words and her continued action.\n\nAnother exchange shows that her responsibility extends beyond immediate safety. When Tommy’s swearing is echoed by his younger brother, she reminds Tommy that she had warned him he would teach Jacky to swear. Her correction treats the older child as responsible for influencing the younger one. At the same time, the narrator notes that the exchange makes her smile. This detail softens the rebuke and lets readers hear affection alongside discipline. The dialogue presents family care as a continuing negotiation: she limits Tommy’s behaviour, explains its effect on another child, and remains responsive to the humour of the moment. These exchanges develop responsibility through what family members say to one another during the vigil.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-04-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Tommy says he will kill the snake, while his mother tells him to come back. He speaks confidently and she gives an instruction to keep him safe. Later she tells him to go to sleep while she watches. Their words show that she has responsibility for the children.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Tommy talks about the snake and his mother tells him to sleep.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8059,6 +8327,59 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "7",
                     "hscSection": "Paper 2, Section II — Module B: Close Study of Literature (20 marks). Allow about 40 minutes."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-06",
+                    "question": "Analyse how the narrative perspective of a literary text you have studied shapes sympathy for a character.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses narrative perspective and sympathy in depth, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses several relevant textual choices with clear supporting examples.\n3-4 marks: Explains some relevant details, with a general link to narrative perspective and sympathy.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "narrative perspective",
+                      "sympathy",
+                      "selective narration",
+                      "characterisation",
+                      "reader response",
+                      "context"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Reward analysis of narrative perspective and the ways it shapes or limits sympathy.",
+                      "Accept any studied literary text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the plot without examining who narrates and what they reveal.",
+                      "Assuming the narrator’s perspective is complete or neutral."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-06-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The narration in Henry Lawson’s “The Drover’s Wife” shapes sympathy by moving from observable action to knowledge of the woman’s worries and memories. At first, readers see her gather her baby, take a stick and direct the children after a snake appears. The narrator’s attention to these practical actions allows her competence to become evident before it is explicitly praised.\n\nAs she watches through the night, the narration adds that her nerves are shaken after a relative’s child died from a snakebite. This knowledge changes the reader’s response to her silence and persistence. The vigil is not an effortless display of bravery; she continues caring for the children while aware of a possible loss. Sympathy grows from the relationship between what she does and what the narrator reveals she fears.\n\nThe narrator also presents memories of flood and fire, including moments when she needs help or cannot prevent damage. These recollections resist a one-dimensional portrait of a figure who can overcome anything. Her tears after the flood sit alongside her determination to act. The narrative’s shifts therefore invite sympathy for her limits as well as admiration for her resourcefulness.\n\nThat sympathy is shaped by a selective perspective. Aboriginal characters receive less sustained attention and are described through racist colonial stereotypes. Readers can recognise how the narrative directs sympathy towards the woman while questioning the assumptions that restrict its treatment of others. This makes the narrator’s position part of the interpretation rather than a neutral account of every person’s experience.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-06-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The narrator tells readers what the woman does when she finds the snake and explains that she is worried. The story also describes other hard events in her life. This makes readers feel sorry for her and see that she has had to deal with many problems.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The narrator describes a woman with children and a snake in her house.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8800,6 +9121,112 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "2",
                     "hscSection": "Paper 2, Section II — Module B: Close Study of Literature (20 marks). Allow about 40 minutes."
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-07",
+                    "question": "Analyse how setting shapes a character’s experience of isolation and opportunities for connection in a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses setting, isolation and connection in depth, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses several relevant textual choices with clear supporting examples.\n3-4 marks: Explains some relevant details, with a general link to setting, isolation and connection.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "setting",
+                      "isolation",
+                      "connection",
+                      "landscape",
+                      "domestic space",
+                      "reader response"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Look for analysis linking setting to both isolation and opportunities for connection.",
+                      "Accept any studied literary text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing setting details without connecting them to isolation or connection.",
+                      "Treating an open landscape as automatically freeing."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-07-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In Henry Lawson’s “The Drover’s Wife”, setting shapes isolation through distance and the limitations of the house, while a Sunday walk reveals how few opportunities for connection are available. The opening describes flat bush without a visible horizon and a dwelling far from the nearest settlement. The repeated emphasis on sameness makes the landscape feel difficult to escape, even though it is physically open. The absence of obvious boundaries becomes a form of enclosure because travel, company and assistance are so distant.\n\nThe kitchen offers a different kind of connection when a snake enters the dwelling. The woman carries bedding inside and settles the children together on the table, while she sits beside them. The improvised arrangement creates physical closeness and enables her to care for the family through the night. Yet the dwelling’s gaps admit wind and flashes of lightning, reminding readers how exposed the family remains. The scene contrasts the contact the woman creates within her household with the lack of nearby help beyond it. Isolation is therefore not an absence of all connection: the family is together, but its members must rely heavily on one another.\n\nThe Sunday walk reveals a limited opportunity for connection. She dresses the children and pushes a perambulator along the track, preparing for an outing as though other people might see them. There is nobody to meet. That contrast makes the absence of human connection tangible. Lawson presents the walk as a way of retaining dignity and routine within an isolating environment.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-07-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The house is a long way from other people, and the surrounding bush is very flat. The woman takes the children into the kitchen when the snake is under the house. On Sundays she walks along the track, but there is nobody to meet. The setting shows her isolation.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The story is set in a house in the bush.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-en-standard-practice-08",
+                    "question": "Analyse how changes in tone shape an audience’s response to a difficult situation in a literary text you have studied.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Henry Lawson’s short story “The Drover’s Wife” (1892), available in While the Billy Boils at https://www.gutenberg.org/ebooks/7144. Other studied texts are equally acceptable. The story contains racist colonial stereotypes that can be critically examined.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses tone and audience response in depth, with precise evidence and a clear explanation of how textual choices shape meaning.\n5-7 marks: Analyses several relevant textual choices with clear supporting examples.\n3-4 marks: Explains some relevant details, with a general link to tone and audience response.\n1-2 marks: Makes a relevant but general comment about the text or question.",
+                    "keywords": [
+                      "tone",
+                      "humour",
+                      "tension",
+                      "narrative structure",
+                      "reader response",
+                      "characterisation"
+                    ],
+                    "linkedOutcomes": [
+                      "EST-12-01"
+                    ],
+                    "markerNotes": [
+                      "Reward analysis of changes in tone and their effects on the audience.",
+                      "Accept any studied literary text with accurate, relevant textual evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming a tone without tracing how it changes or affects the audience.",
+                      "Describing humour as though it eliminates the seriousness of the situation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-en-standard-practice-08-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In “The Drover’s Wife”, shifts in tone make the danger of the snake serious without reducing the family to a single emotion. The initial alarm is urgent. The children shout, the woman takes up a stick, and the dog rushes towards the snake. The quick movement between their actions creates tension because the threat disappears beneath the house before anyone can deal with it.\n\nDomestic humour interrupts that tension when Tommy’s club accidentally strikes the dog’s nose. Later, the children quarrel about the club under their bedding and Tommy’s swearing. These exchanges do not make the snake harmless. They show children behaving like children within a dangerous situation, and they give the reader a fuller sense of the family’s relationships. The humour makes the long vigil more than a sequence of frightening events.\n\nThe narrative becomes more sombre when it reveals that a relative’s child recently died from a snakebite. That information changes the weight of the woman’s watch. Readers can understand why she remains alert even while her children sleep, and the earlier comedy sits beside a real possibility of loss.\n\nNear morning, the collapse of the woodpile leaves her hurt and close to tears. Her fingers then go through holes in the handkerchief she reaches for, and she laughs. The rapid movement from distress to amusement suggests an ability to recognise absurdity under strain. Lawson’s tonal variation encourages sympathy for a character whose fear, irritation and humour coexist during the same difficult night.",
+                        "feedback": "Sustains an evidence-based response to the question and analyses how the text’s choices shape meaning.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-08-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The snake makes the opening tense because the children call out when they see it. There is humour when Tommy hits the dog’s nose with his stick. Later the woman laughs at her broken handkerchief even though she is upset. The different tones show that there are funny moments during a difficult night.",
+                        "feedback": "Uses relevant details and makes a general connection to the question. Develop the analysis of how the choices create meaning.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-en-standard-practice-08-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The story is serious because there is a snake, but sometimes it is funny.",
+                        "feedback": "Makes a limited relevant comment. Add specific evidence and explain its connection to the question.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
