@@ -14314,6 +14314,57 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "19(b)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-practice-02",
+                    "question": "Analyse how the loss of a cool-water refuge could change the stream’s capacity to recover after short heat events. Use evidence from both reaches.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "A fictional stream has two connected reaches. Both experience the same three-day heat event. A shaded, groundwater-fed side pool is connected to Reach A; Reach B lacks a comparable pool. Survey teams use the same sampling effort for a heat-sensitive aquatic insect. They record water conditions at the hottest time of the event and count larvae before and four weeks after it.\n\n| Site | Water temperature during event | Dissolved oxygen during event | Larvae before | Larvae four weeks later |\n|---|---:|---:|---:|---:|\n| Reach A main channel | 29°C | 5.0 mg/L | 42 | 31 |\n| Reach A side pool | 22°C | 7.8 mg/L | 28 | 26 |\n| Reach B main channel | 29°C | 4.9 mg/L | 40 | 12 |\n\nA landholder proposes diverting the spring that feeds the side pool. No measurements were made of individual movements.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "7-8 marks: Analyses how refuge conditions and connectivity can support survival and recovery, comparing the reaches using evidence and qualifying the inference.\n5-6 marks: Explains how the refuge could affect survival and recovery with relevant data from both reaches.\n3-4 marks: Explains one relevant mechanism or interprets a difference with some link to recovery.\n1-2 marks: Identifies a relevant feature, result or effect.",
+                    "keywords": [
+                      "thermal stress",
+                      "dissolved oxygen",
+                      "ecological refuge",
+                      "recolonisation"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-02",
+                      "GE-12-05",
+                      "GE-12-09"
+                    ],
+                    "markerNotes": [
+                      "Accept both recolonisation and persistence pathways. The surveys indicate different recovery outcomes and do not track movement."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the before and after counts as observations of individual survival."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-02-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Both main channels reached 29°C and had about 5 mg/L oxygen. At higher temperatures water can hold less dissolved oxygen while the larvae’s metabolic demand can rise, increasing stress. The spring-fed pool stayed at 22°C with 7.8 mg/L oxygen, and its larval count changed only from 28 to 26. A connected pool can maintain some larvae through the heat event and supply individuals to the main channel once it cools. Reach A had a higher count four weeks later (31 from 42) than B (12 from 40), despite similar main-channel conditions during the event. If diversion makes the pool warmer or disconnects it, A could lose that source of recovery and suffer larger losses across repeated events. Other reach differences could account for part of the contrast because the survey did not follow movements.",
+                        "feedback": "Links temperature, oxygen and connectivity to the different post-event counts and qualifies the inferred recovery pathway.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-geo-practice-02-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The side pool at Reach A was 22°C while both main channels were 29°C. The cooler pool has more oxygen, so it gives the larvae somewhere to survive during the event. Taking the spring away could make this cool habitat disappear.",
+                        "feedback": "Explains one mechanism. Compare the post-event counts and explain how a connected pool could help the channel recover.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-geo-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The pool is cooler than the stream.",
+                        "feedback": "Identifies a relevant feature. Explain why cool water matters and use the counts from both reaches.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14782,6 +14833,60 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(a)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-practice-01",
+                    "question": "Evaluate whether environmental water releases alone can restore ecological functioning in the wetland described. Recommend how managers should use the evidence to set priorities for a five-year program.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Illustrative case: Bellwater Marsh, a fictional inland floodplain wetland.\n\nAn upstream weir has reduced inundation. Runoff from irrigated farms enters through three drains. Managers can release water from the weir, install vegetated filters on the drains and reconnect a shallow side channel by replacing a perched culvert. Water entitlements and annual budgets limit the size and timing of releases.\n\nA three-year pilot compared two similar wetland cells, both given releases. Only the eastern cell also had a working drain filter and a reconnected channel.\n\n| Indicator | West before | West after | East before | East after |\n|---|---:|---:|---:|---:|\n| Months with shallow inundation per year | 2 | 5 | 2 | 5 |\n| Median spring total phosphorus (mg/L) | 0.17 | 0.15 | 0.16 | 0.08 |\n| Native juvenile fish recorded per standard survey | 4 | 9 | 5 | 24 |\n\nEach cell was sampled using the same protocol. The pilot did not include an untreated cell. One year was wetter than the other two.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains an ecological judgement about releases alone, interprets the comparison accurately, evaluates the limits of the evidence and prioritises a feasible, monitored five-year response.\n13-16 marks: Develops a clear judgement about releases, explains relevant ecological processes and recommends supported priorities with some consideration of the limits of the evidence.\n9-12 marks: Explains the contribution of releases and at least one complementary action using some evidence; proposes a relevant priority.\n5-8 marks: Describes selected results or plausible actions with a basic link to ecological functioning.\n1-4 marks: Makes a limited relevant statement about the wetland or its management.",
+                    "keywords": [
+                      "environmental flows",
+                      "wetland connectivity",
+                      "nutrient retention",
+                      "adaptive management"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-02",
+                      "GE-12-04",
+                      "GE-12-05",
+                      "GE-12-09"
+                    ],
+                    "markerNotes": [
+                      "Credit alternative priorities when the candidate connects them to mechanisms, evidence and constraints.",
+                      "Distinguish an association with the combined eastern treatment from evidence isolating the effect of either additional action."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating five months of inundation as evidence of recovery across all ecological processes.",
+                      "Attributing the eastern result solely to the filter or solely to the channel."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-01-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Releases are a necessary first step at Bellwater Marsh because reducing inundation removed the conditions on which shallow-water habitats depend. The pilot supports continuing them, but it gives little reason to expect releases alone to restore the processes that support native fish. Managers should reserve enough water to maintain a seasonally appropriate wetting pattern and then add treatments for nutrient inputs and fish movement. Monitoring should test which extra measures pay off under the local water and budget constraints.\n\nThe clearest benefit of releases is hydrological. Both cells went from two to five months of shallow inundation. In the west, where releases were the only intervention, the juvenile fish count rose from four to nine per survey. Inundation can expand access to shallow feeding and nursery habitat and stimulate production of food such as aquatic invertebrates. The western response is consistent with some recovery through that pathway. The total number of wet months says little about whether they coincide with spawning or whether the depth and rate of drawdown allow fish to complete early life stages. An entitlement used for repeated small pulses at the wrong time may buy wet months while delivering little recruitment.\n\nWater quality and access can limit how much fish benefit from a longer hydroperiod. In the west, median spring phosphorus fell by only 0.02 mg/L, from 0.17 to 0.15. Nutrient inputs can still promote algal growth, with oxygen declining as excess algal biomass decomposes. A filter can slow drain flow and trap phosphorus bound to sediment; it will be less reliable for dissolved phosphorus and may be bypassed during storms. Replacing a perched culvert addresses a separate constraint. When water levels are suitable, a passable connection can let fish reach the marsh and move out again as it dries. The east reached the same inundation duration as the west but ended at 0.08 mg/L phosphorus and 24 juveniles per survey. Together these contrasts make combining measures more credible than putting the entire budget into bigger releases.\n\nThese results are an indication of where to investigate. The two extra actions were introduced together, so neither the larger fish count nor the reduction in phosphorus identifies the individual contribution of the filter or the channel. The wetter year could have changed both nutrient delivery and natural connectivity, and an untreated comparison would help estimate such background effects. Counts from standard surveys are useful for comparison, but fish moving into the eastern cell could raise the count even if local breeding did not improve. Managers need repeated surveys across seasons and measures of survival and movement before treating the count as evidence of a self-sustaining population.\n\nIn year one, secure a seasonal release schedule and establish baseline monitoring at the three drains, the culvert and a comparable wetland without the new works if one is available. In years two and three, stage filters at drains contributing the highest phosphorus loads and time culvert replacement to allow passage during an ecologically suitable release. Measure flow as well as concentration to estimate loads, and record dissolved oxygen, water levels and juvenile fish at fixed sites before and after works. Where feasible, stagger installations and retain an untreated drain temporarily for comparison. In years four and five, maintain filters and adjust the timing of releases in light of recruitment and passage observations. A run of dry years may require shifting water to the most valuable seasonal events. That approach protects the hydrological gains, addresses the two remaining pressures and gives managers evidence for where the next dollar or water allocation will make the greatest difference.",
+                        "feedback": "Weighs process, comparative evidence and study design, then turns those findings into a staged management program.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-01-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The releases helped both sides of Bellwater Marsh hold shallow water for five months instead of two. That gives fish a longer time to use the shallow area and helps plants and small animals grow. The west had more young fish after the releases, from four to nine per survey. This means water is important, although the result is smaller than the east.\n\nThe east had a filter and a new connection as well. Its phosphorus dropped to 0.08 mg/L while the west still had 0.15. If too much nutrient comes into the marsh it can lead to algae. Slowing runoff in a filter can leave some of the sediment behind. Joining the channel up again can let fish enter the wetland when there is enough water. The east had 24 young fish per standard survey after the pilot, so there is a reason to try both actions.\n\nManagers should keep the releases and install filters and fix the culvert when they can afford it. They could test the water and count the fish every year. It was wetter in one year so the results could be different in a dry year.",
+                        "feedback": "Explains multiple contributions using the figures. Use the comparison to justify the order of works and identify what the pilot cannot isolate.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-geo-practice-01-s3",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The marsh needs water so it is good to let more water into it. The east had 24 fish and the west had nine at the end. The east had a filter and a channel. I think the managers should build more filters and check the fish again.",
+                        "feedback": "Uses relevant results. Explain how each action changes conditions for fish and what the releases achieved on their own.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -18525,6 +18630,57 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "19(b)",
                     "hscSection": "Section II (45 marks). Allow about 1 hour and 20 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-practice-04",
+                    "question": "Analyse how the closure shown in the stimulus exposes two different dependencies between the rural town and the regional centre.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "Fictional case: Warin Vale and the regional centre of Elmridge are normally connected by a 38 km sealed road. Following a bridge closure, light vehicles use a 76 km detour. The detour has a load limit that excludes articulated trucks.\n\nWarin Vale growers normally send packed produce to the refrigerated freight depot in Elmridge. Elmridge’s depot consolidates that produce with goods from other towns for onward delivery. Warin Vale patients normally travel to Elmridge for specialist appointments. A community shuttle can use the detour, but its fixed driver hours allow departures on only two days a week during the closure, down from four.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "7-8 marks: Analyses two distinct dependencies through the flows and network constraints involved, using stimulus evidence and explaining consequences for the places.\n5-6 marks: Explains both dependencies with relevant stimulus evidence and a developed consequence for at least one.\n3-4 marks: Explains one dependency or describes both with a basic link to the closure.\n1-2 marks: Identifies a relevant flow or effect.",
+                    "keywords": [
+                      "rural urban interdependence",
+                      "service accessibility",
+                      "freight",
+                      "network vulnerability"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-01",
+                      "GE-12-03",
+                      "GE-12-05"
+                    ],
+                    "markerNotes": [
+                      "Distinguish the load restriction on freight from the longer trip and reduced shuttle frequency for patients."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming all trips cease or the regional depot relies solely on Warin Vale."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-04-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The freight link is an exchange. Warin Vale growers rely on Elmridge to aggregate and refrigerate their produce before it travels further, and the depot relies on the town as one source of freight. The 76 km detour excludes articulated trucks, so the regular consolidated flow is disrupted even though the two places remain connected. Growers may need smaller vehicles to avoid delays for perishable stock, raising handling costs, while the depot could handle less from Warin Vale. The service link has a different constraint. The detour doubles distance and the shuttle can still use it, but fixed driver hours cut departures from four to two days a week. Specialist services are concentrated in Elmridge, so access in Warin Vale depends on the frequency as well as the physical existence of the link. Patients with limited alternatives may need to reschedule appointments.",
+                        "feedback": "Distinguishes freight exchange from specialist service access and traces how each responds to a different network constraint.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-geo-practice-04-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "People in Warin Vale need to get to Elmridge for specialist health appointments. The shuttle has to go on the long road and it only runs two days a week now, so people will have fewer chances to get there. Some produce also goes from the town to Elmridge.",
+                        "feedback": "Explains the service dependency. Explain how the truck restriction changes the freight flow and affects both places.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-geo-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People go to Elmridge to see specialists.",
+                        "feedback": "Identifies one flow. Explain how the closure changes that flow and identify a second dependency.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19639,6 +19795,60 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "22(c)",
                     "hscSection": "Section III (20 marks). Allow about 35 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-geo-practice-03",
+                    "question": "Evaluate which housing strategy the city should prioritise to reduce flood risk while preserving access to livelihoods. Use the evidence to explain how benefits and costs would be distributed.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Illustrative case: Puerto Cedro, a fictional large city outside Australia. About 4,000 households live in two low-lying districts near the wholesale market. Many residents earn irregular incomes from market work or street vending. The locations of clinics, schools and jobs differ across the city.\n\nOption A upgrades drainage, raises public paths and retrofits houses in place. It can serve 3,200 households on site. The other 800 live on a riverbank strip that modelling classifies as unsafe even after works. Market trips for households staying on site remain about 25 minutes each way.\n\nOption B builds 4,000 dwellings on higher ground. The estate would have a local primary school and clinic. The median market trip is projected at 70 minutes each way by existing services, or 40 with a new bus route. Capital funding covers the estate. Operating funding for the bus is secured for only two years.\n\nNeither option yet sets eligibility rules for tenants or households without formal land records.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains a spatially differentiated judgement weighing safety, access and distributional effects. Integrates evidence and proposes feasible safeguards and measures of success.\n13-16 marks: Develops a supported comparison and judgement about safety and accessibility, with clear attention to who benefits and who may bear costs.\n9-12 marks: Explains strengths and limitations of both options with relevant evidence and reaches a judgement.\n5-8 marks: Describes aspects of the options or their effects with some relevance to the decision.\n1-4 marks: Makes a limited relevant statement about flood risk or housing.",
+                    "keywords": [
+                      "spatial inequality",
+                      "flood exposure",
+                      "transport accessibility",
+                      "resettlement"
+                    ],
+                    "linkedOutcomes": [
+                      "GE-12-01",
+                      "GE-12-03",
+                      "GE-12-04",
+                      "GE-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept either priority or a staged combination with a justified judgement and attention to residual risk.",
+                      "Treat the 25, 70 and 40 minute figures as scenario evidence, and credit meaningful comparisons of travel time and reliability."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating physical relocation as an improvement for all households regardless of employment, tenure or service access.",
+                      "Assuming drainage makes the riverbank strip safe."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-geo-practice-03-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Puerto Cedro should prioritise the in-place package for households on land that can be made acceptably safe, with a funded relocation program for the unsafe riverbank strip. Where two households experience the same hazard reduction, the one that can still reach paid work at a manageable cost is better placed to sustain that gain. Upgrading is therefore preferable for much of the area, provided that the city verifies the expected reduction in risk and prevents improvements from displacing tenants. Relocation remains essential where the river’s behaviour exceeds the capacity of the works.\n\nOption A can reach 3,200 households, or 80% of the target population. Better drainage can shorten shallow inundation and raised paths can preserve access when surrounding streets are wet. Retrofitting can reduce damage and the time spent cleaning up after floods. Keeping market trips near 25 minutes each way preserves access to short shifts and to trading opportunities that depend on arrival times. The value of this access is greatest for workers paid by the shift or day. The construction period can still interrupt trading and access to homes, so work should proceed by blocks with temporary routes to the market and clinics.\n\nThe 800 households on the riverbank face a different problem. A retrofit cannot compensate for a location the model still classifies as unsafe after works. Moving households to higher ground directly reduces exposure and could improve access to basic services through the proposed school and clinic. However, participation in the local labour market depends on connections beyond the estate. With the existing transport service, a market worker faces about 140 minutes of round-trip travel compared with 50 for a household staying on site. The promised bus would cut that to 80 minutes, still half an hour more per day than staying, before allowing for transfers, fares or service frequency. A worker on an early shift could face poorer access than either median suggests. If service is cut after two years, those costs fall on relocated households while the city still retains the investment in housing.\n\nTenure determines who can turn either physical improvement into a gain. If owners alone qualify for upgrades, a retrofitted dwelling may become more valuable while its renters face higher rents or removal. If relocation offers require documentary title, a renter or informal occupant on the highest-risk strip may be left without a credible offer. Eligibility should be based on occupancy verified through multiple records and community checks, with a simple appeal process. The city should agree on affordable terms for replacement dwellings and protect tenants during the upgrading period. It should compare locations for the smaller relocation group, including suitable infill sites closer to the market, and secure operating funds and appropriate service hours before relying on the higher-ground estate.\n\nImplementation should start with surveying households and confirming residual flood risks block by block. While retrofits proceed, the city should offer the riverbank households safe housing and a funded transport option. It should track flood damage and days homes are inaccessible as well as rents, job retention, fares and travel times by district and tenure. An estate that delivers 4,000 dwellings on higher ground can score well on exposure and still shift costs onto people who can least afford them. With risk-based upgrading and targeted relocation, the city can keep more households near employment and concentrate its relocation spending where the safety benefit is greatest.",
+                        "feedback": "Uses spatial and tenure differences to justify a staged decision, with specific measures for judging both safety and access.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-geo-practice-03-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "The city should upgrade the houses that are less at risk and move the people who are still in danger. Improving drainage and paths helps people stay in their area. About 3,200 households could be helped and they keep a 25-minute trip to the market. This matters because a lot of them work there and can lose money if they cannot get to a shift.\n\nA benefit of the new estate is that it is on higher land. The 800 households on the riverbank would be safer because they would be out of the flood zone described in the question. There is also a school and clinic. The market would be further away and it could take 70 minutes each way. A bus improves this but it might stop after two years. People who cannot afford other transport have more trouble keeping a job.\n\nThe city has not decided whether renters qualify. It should help them too so that people on the riverbank have somewhere safe to go. Upgrading works best for most people but the city should fund stronger transport for those who move.",
+                        "feedback": "Compares both options using the scenario. Develop who bears costs within each location and how the city could measure whether those costs are reduced.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-geo-practice-03-s3",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The city could build higher houses away from floods. There would be a school and clinic. It is a long way to the market so some people might have to take a bus. It could also fix drains in places where people live now.",
+                        "feedback": "Describes relevant advantages and disadvantages. Use the figures to justify a priority and identify who would benefit.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               }

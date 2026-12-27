@@ -206,7 +206,7 @@ import {
 // 2.107.0: 8 AI-written Economics practice questions on economic issues and policy.
 // 2.108.0: 12 AI-written Society and Culture depth study long responses.
 // 2.109.0: Economics practice ids renamed; they collided with Enterprise Computing.
-export const DATA_VERSION = '2.109.0';
+export const DATA_VERSION = '2.110.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
