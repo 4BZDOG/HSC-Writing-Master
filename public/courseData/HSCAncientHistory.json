@@ -28393,6 +28393,59 @@
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-practice-13",
+                    "question": "Assess the extent to which Hatshepsut used her building program to legitimise her rule.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about the extent to which the building program was used to legitimise her rule; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about the extent to which the building program was used to legitimise her rule; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about the extent to which the building program was used to legitimise her rule; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "building program",
+                      "legitimacy",
+                      "Deir el-Bahri",
+                      "Amun",
+                      "propaganda"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect legitimacy to be weighed against other purposes, such as piety, maat and the display of prosperity.",
+                      "Credit critical use of reliefs and inscriptions as royal sources."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing monuments without linking them to her claim.",
+                      "Treating royal inscriptions as neutral fact."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-13-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Hatshepsut's building program was a powerful means of legitimising a rule that was unusual, since she was a woman who took the full titles of king alongside the young Thutmose III. Legitimacy was not its only purpose, however. Building for the gods was what any successful Egyptian king was expected to do, and her monuments also expressed piety and displayed the prosperity of the reign.\n\nThe clearest evidence comes from her mortuary temple at Deir el-Bahri, Djeser-Djeseru. The Divine Birth reliefs show the god Amun as her father, visiting Queen Ahmose. This placed her right to rule in the will of the chief god and so above ordinary rules of succession. Coronation scenes also link her to her earthly father, Thutmose I, presenting him as having chosen her. Together these gave her both divine and dynastic claims, while saying little about her husband, Thutmose II.\n\nThe same temple celebrates the expedition to Punt. Its reliefs show ships, incense trees and exotic goods being brought back for Amun. They present her as a ruler who could open distant routes and who enjoyed divine favour. This supports legitimacy indirectly, by showing that the land prospered under her. The position of the temple, beside the much earlier monument of Mentuhotep II and facing Karnak across the river, further connected her with royal tradition.\n\nAt Karnak she raised obelisks, built the Red Chapel and added the Eighth Pylon. These works honoured Amun at the centre of state religion and made her visible during festivals. Obelisks were demanding to quarry and transport, so they advertised royal power and the support of officials who organised the work. At the Speos Artemidos in Middle Egypt, an inscription claims that she restored temples neglected since the time of the Hyksos. By presenting herself as the restorer of maat, or right order, she adopted a traditional royal role.\n\nThese sources must be read with care. They are royal statements intended to show the king as successful and chosen by the gods. Divine birth and restoration were part of the normal language of kingship, as the later birth scenes of Amenhotep III at Luxor show, so they do not prove that her position was under serious threat. Much of the imagery would also have been seen mainly by priests and officials, which suggests that the audience included the elite whose cooperation mattered most, as well as the gods. The role of officials such as Senenmut shows that the program also gave supporters opportunities for status.\n\nThe later removal of many of her images and names under Thutmose III shows that monuments were understood as carrying political memory, although the reasons and timing of this action are debated and it came late in the reign of Thutmose III, around twenty years after her death.\n\nPurpose and success should also be distinguished. Her long reign, with monuments from the delta to Nubia and no securely attested rebellion against her, suggests that her position was accepted by those who mattered. The buildings may have contributed to that acceptance, but they cannot show how ordinary Egyptians judged her claim.\n\nOverall, legitimation was a central purpose of the program, especially at Deir el-Bahri, where divine birth, coronation and achievement were carefully joined. It was closely combined with devotion to Amun and the ordinary duties of kingship. The buildings are best understood as showing that she was a proper king by doing what a proper king did, as well as by claiming a special relationship with the god.",
+                        "feedback": "A sustained, well-supported judgement with accurate detail and critical use of royal evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-13-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Hatshepsut used buildings to support her rule, and this was very important because she was a woman acting as king.\n\nAt Deir el-Bahri the Divine Birth reliefs show that Amun was her father. This made it seem that the god wanted her to rule. Coronation scenes show Thutmose I choosing her. The Punt reliefs show a successful expedition bringing incense and other goods for Amun.\n\nAt Karnak she built obelisks and the Red Chapel, which honoured Amun and showed her power. At Speos Artemidos she claimed to have restored temples neglected since the Hyksos period.\n\nThese buildings were not only about legitimacy. Kings were expected to build for the gods, and the inscriptions are royal propaganda so they need to be treated carefully.\n\nOverall, the building program was a major way of legitimising her rule, but it also showed piety and prosperity.",
+                        "feedback": "A reasoned judgement with sound knowledge and some evaluation of the evidence.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-13-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Hatshepsut built a temple at Deir el-Bahri. It shows that she was the child of a god. She also put up obelisks. This made people think she should rule.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -29827,6 +29880,59 @@
                     "hscQuestionNumber": "14(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option B: Egypt – Akhenaten"
+                  },
+                  {
+                    "id": "prompt-ah-practice-14",
+                    "question": "Assess the impact of Akhenaten's religious policies on Egypt during and after his reign.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about the impact of the religious policies; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about the impact of the religious policies; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about the impact of the religious policies; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "Aten",
+                      "Akhetaten",
+                      "Amun",
+                      "restoration",
+                      "religious reform"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect impact on religion, administration, art and later memory, with a distinction between elite and popular experience.",
+                      "Credit caution about the limits of the evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling the policies simple monotheism without qualification.",
+                      "Assuming every Egyptian abandoned traditional gods."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-14-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Akhenaten's religious policies had a dramatic impact on the state religion and royal ideology during his reign, but their lasting positive influence was very limited. Their most enduring effect may have been the determination of later rulers to restore what had been changed and to remove his memory.\n\nThe change developed early in the reign. Amenhotep IV built temples to the Aten at East Karnak, and around his fifth year he took the name Akhenaten and founded a new capital at Akhetaten. The boundary stelae present the site as chosen for the Aten and belonging to no other god. The Aten, the visible disk of the sun, received worship in open courts. The king and Nefertiti appear as the channel through which its life-giving rays reached the world, which greatly increased the religious importance of the royal family.\n\nThe impact on traditional cults was severe. Resources and royal attention shifted to the Aten, and at some stage the name and images of Amun, and sometimes the plural word for gods, were hacked from monuments. This would have disrupted temples that employed many people and held land, and it reduced the position of the Amun priesthood. Funerary belief was also affected, since the traditional hope centred on Osiris was largely replaced in official imagery by dependence on the Aten and the king.\n\nThe policies are associated with striking artistic change, including elongated royal features and intimate scenes of the royal family under the rays of the disk. The Great Hymn to the Aten, preserved in the tomb of Ay at Amarna, celebrates the sun as the source of all life. Scholars debate how far the religion should be called monotheism and whether motives were mainly theological or political.\n\nImpact should not be overstated. Excavation at Akhetaten has found amulets and images of household deities such as Bes and Taweret, which suggests that many people continued familiar practices. Evidence from elsewhere in Egypt is uneven. Claims that the whole administration collapsed, or that his religious interests alone caused problems abroad, go beyond what the Amarna letters can show.\n\nAfter his death the changes were reversed. Tutankhamun's Restoration Stela describes temples fallen into neglect and gods who no longer answered, and announces the renewal of their cults and priesthoods. This is a royal text that would naturally exaggerate disorder. Akhetaten was abandoned, and under later rulers, including Horemheb and the Ramessides, Amarna monuments were dismantled and the king was left out of official lists or referred to as an enemy.\n\nThe economic and administrative effects are harder to measure than the religious ones. Moving the court required labour, supplies and officials, and offerings to the Aten redirected goods that other institutions had received. The evidence does not allow a reliable total, so the scale of disruption beyond Amarna and the major cult centres remains uncertain.\n\nOverall, the policies had a profound but short-lived impact on official religion, art and the image of kingship. Their effect on private belief was probably much weaker. In the long term the reaction against them was more significant than any continuation of them.",
+                        "feedback": "A sustained assessment with precise evidence, distinguishing levels and duration of impact.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-14-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Akhenaten's religious policies had a big impact while he was king but did not last.\n\nHe promoted the Aten, built a new capital at Akhetaten and changed his name from Amenhotep IV. The name of Amun was removed from monuments and the Amun priesthood lost power. Art also changed, showing the royal family under the sun's rays. The Great Hymn to the Aten praises the sun.\n\nHowever, not everyone changed. Objects showing household gods such as Bes have been found at Amarna, so people probably kept some old beliefs.\n\nAfter his death Tutankhamun's Restoration Stela announced that the old gods and temples would be restored. Akhetaten was abandoned and later kings removed his memory.\n\nOverall, the impact was large on the state religion but short.",
+                        "feedback": "A reasoned judgement with sound evidence; analysis of the evidence is limited.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-14-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Akhenaten worshipped the Aten and built a new city. Many people did not like this. After he died the old gods came back.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -31141,6 +31247,59 @@
                     "hscQuestionNumber": "16(b)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option D: The Near East – Xerxes"
+                  },
+                  {
+                    "id": "prompt-ah-practice-15",
+                    "question": "Assess Xerxes' responsibility for the failure of the Persian invasion of mainland Greece.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about Xerxes' responsibility for the failure of the invasion; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about Xerxes' responsibility for the failure of the invasion; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about Xerxes' responsibility for the failure of the invasion; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "invasion",
+                      "Salamis",
+                      "Plataea",
+                      "Herodotus",
+                      "foreign policy"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect Xerxes’ decisions to be weighed against Greek strategy, geography, logistics and later commanders.",
+                      "Credit critical treatment of Greek sources."
+                    ],
+                    "commonStudentErrors": [
+                      "Accepting Herodotus’ portrait of the king without question.",
+                      "Narrating battles without judging responsibility."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-15-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Xerxes bears significant responsibility for the failure of the invasion, particularly because of the decision to fight at Salamis. He was not solely responsible. Greek choices, geography, problems of supply and the defeats that occurred after his departure were also important, and the hostile Greek tradition makes his faults easy to exaggerate.\n\nThe preparation of the expedition shows considerable ability. Xerxes succeeded Darius in 486 BCE and dealt with revolts before turning to Greece. Herodotus describes bridges across the Hellespont, a canal through the Athos peninsula and stores placed along the route. The army and fleet advanced together, forced the pass at Thermopylae, met the Greek navy at Artemisium and entered Athens in 480 BCE. Many Greek states submitted. Until this point the king's strategy had achieved much.\n\nSalamis was the turning point. The Persian fleet entered narrow waters where its numbers were difficult to use and the Greek triremes could attack to advantage. Herodotus says that Artemisia advised against a battle and that Themistocles sent a message designed to draw the Persians in. Even allowing for later storytelling, the decision to engage was a serious error if the fleet could instead have been used to threaten the Peloponnese. As supreme commander Xerxes must answer for it.\n\nOther factors limit his responsibility. The Greeks, though divided, maintained enough cooperation, and Athens had recently built a large fleet. Storms damaged Persian ships before Salamis. A very large force was hard to supply far from its bases, although Herodotus' figures for its size are not believable. Xerxes' return to Asia can be seen as a sensible response to the need to govern a vast empire and protect communications. He left Mardonius with a strong army, and it was defeated at Plataea in 479 BCE, while Persian forces were also beaten at Mycale. Mardonius' choices at Plataea and Spartan fighting strength therefore mattered greatly.\n\nThe sources shape the judgement. Aeschylus, whose play Persians was produced in 472 BCE, and Herodotus wrote for Greek audiences and often connect defeat with royal arrogance, or hubris. Persian royal inscriptions express Xerxes' authority and devotion to Ahuramazda but give no account of the campaign. This imbalance means that claims about his character are less secure than the sequence of events.\n\nIt is also uncertain whether Persia judged the expedition a complete failure, since Athens had been taken and burned, one of the declared aims. It did fail to bring mainland Greece under Persian control.\n\nResponsibility also depends on the alternatives that were open to him. The expedition continued a policy of extending or securing Persian authority that Darius had followed, and abandoning it may have appeared a sign of weakness. That helps to explain the decision to invade, although it does not remove his responsibility for how the campaign was conducted once it had begun.\n\nOverall, Xerxes was responsible to a considerable but not overwhelming degree. His planning made deep invasion possible, while the choice to fight at Salamis damaged the campaign's chances. Final failure resulted from that decision combined with Greek resistance, difficult conditions and the defeat of the forces he left behind.",
+                        "feedback": "A sustained assessment balancing several causes and using sources critically.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-15-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Xerxes was partly responsible for the failure of the invasion.\n\nHe planned it carefully, with bridges over the Hellespont and a canal at Athos. The Persians won at Thermopylae and took Athens in 480 BCE.\n\nHis biggest mistake was fighting at Salamis. The narrow waters helped the Greek ships. Herodotus says Artemisia advised against it and Themistocles tricked him.\n\nOther factors were also important. The Greeks had a strong fleet, storms damaged Persian ships and it was hard to supply a large army. Xerxes went home and left Mardonius, who was defeated at Plataea in 479 BCE.\n\nGreek writers such as Herodotus and Aeschylus may be biased against Xerxes.\n\nOverall, his decision at Salamis was important but other factors also caused the failure.",
+                        "feedback": "A reasoned judgement with relevant detail and brief source evaluation.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-15-s3",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Xerxes invaded Greece. The Persians lost a sea battle at Salamis. Xerxes went home and later the Persians lost again.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -32456,6 +32615,58 @@
                     "hscQuestionNumber": "17(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option E: China – Qin Shihuangdi"
+                  },
+                  {
+                    "id": "prompt-ah-practice-16",
+                    "question": "Evaluate the effectiveness of Qin Shi Huangdi's organisation and administration in unifying and controlling his empire.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about the effectiveness of the organisation and administration in unifying and controlling the empire; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about the effectiveness of the organisation and administration in unifying and controlling the empire; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about the effectiveness of the organisation and administration in unifying and controlling the empire; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "commanderies",
+                      "counties",
+                      "standardisation",
+                      "Legalism",
+                      "centralisation"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect effectiveness judged in the short and long term, including costs.",
+                      "Credit awareness that the main narrative source was written under the Han."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing standardisations with no judgement.",
+                      "Accepting later moral criticism without question."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-16-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Qin Shi Huangdi's administration was highly effective in creating a centralised framework for a newly conquered empire, but much less effective in winning the lasting acceptance of its people. Its institutions proved more durable than the dynasty that established them.\n\nAfter completing the conquest of the rival states in 221 BCE, the First Emperor did not restore hereditary kingdoms. The empire was divided into commanderies, traditionally numbered at thirty-six, and smaller counties, run by appointed officials who could be removed. Civil, military and supervisory duties were separated. This reduced the ability of local families to build independent power and linked the regions to the court. Members of powerful families were moved to the capital, Xianyang, where they could be watched, and weapons were collected.\n\nStandardisation supported this structure. A common form of writing allowed orders to be understood across regions with different scripts. Uniform weights and measures aided taxation, a standard bronze coin assisted exchange, and regulated axle widths and new roads improved movement. These measures did not remove differences in speech or custom, but they made government more consistent.\n\nControl rested on detailed law associated with Legalism and with ministers such as Li Si. Rewards and punishments were set out, households could be made responsible for one another, and officials were inspected. Bamboo strips found at Shuihudi, buried around 217 BCE and preserving Qin law much of which predates unification, show precise rules for officials and careful record keeping, which suggests that the system was more orderly than the later image of simple cruelty.\n\nThe costs were heavy. Labour was demanded for roads, frontier walls, palaces and the emperor's mausoleum. The burning of books in 213 BCE sought to limit the use of past examples to criticise the government. Such policies could produce resentment among scholars, former elites and ordinary families. Heavy demands were especially dangerous in regions only recently conquered.\n\nThe collapse of the dynasty soon after the emperor's death in 210 BCE tests the claim of effectiveness. Rebellion followed quickly, and Qin rule ended in 206 BCE. The disputed succession, the manipulation associated with Zhao Gao and Li Si, and the weakness of the Second Emperor were important, so administration was not the only cause. Yet a system so dependent on central direction was vulnerable when the centre failed.\n\nEvidence requires care. Sima Qian wrote the Shiji under the Han, which had an interest in showing why Qin lost the right to rule. Archaeological texts give a valuable view of practice but come from particular places.\n\nEffectiveness also differed between regions. Lands close to the old Qin state had long experience of its methods, while former eastern states had to absorb new laws, officials and demands within a few years. Early resistance was concentrated in the east, which suggests that institutions could be imposed more quickly than loyalty could be created.\n\nOverall, the administration was very effective as a means of rapid integration and control during the emperor's lifetime. It was less effective as a basis for stable consent. The Han retained much of the commandery and county system while also granting kingdoms and moderating some demands, which shows both the value of the Qin structure and the need to change how it was applied.",
+                        "feedback": "A sustained evaluation across short and long term with precise, critically used evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-16-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Qin Shi Huangdi's administration was effective in uniting China but it had problems.\n\nAfter 221 BCE he divided the empire into commanderies and counties ruled by appointed officials. Noble families were moved to Xianyang and weapons were collected. He standardised writing, weights, measures and coins and built roads.\n\nHe used strict Legalist laws with help from Li Si. Bamboo strips from Shuihudi show detailed rules.\n\nHowever, people had to do heavy labour on walls, palaces and the tomb, and books were burned in 213 BCE. After he died in 210 BCE there were rebellions and the Qin ended in 206 BCE. Sima Qian wrote under the Han, so he may be critical of Qin.\n\nOverall, the system was effective for control and was used later by the Han, but it was too harsh to last under the Qin.",
+                        "feedback": "A reasoned judgement with sound knowledge; evaluation of long-term effect is brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-16-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Qin Shi Huangdi united China. He made writing and money the same. He had strict laws. Many people did not like him.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -33498,6 +33709,59 @@
                     "hscQuestionNumber": "18(b)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option F: Greece – Pericles"
+                  },
+                  {
+                    "id": "prompt-ah-practice-17",
+                    "question": "Assess the significance of Pericles' reforms and policies for Athenian democracy.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about the significance of the reforms and policies; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about the significance of the reforms and policies; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about the significance of the reforms and policies; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "democracy",
+                      "jury pay",
+                      "citizenship law",
+                      "Ephialtes",
+                      "Ekklesia"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Expect significance for participation and for Pericles’ own influence, and recognition of who was excluded.",
+                      "Credit critical use of Plutarch, the Athenaion Politeia and Thucydides."
+                    ],
+                    "commonStudentErrors": [
+                      "Crediting Pericles with every democratic reform.",
+                      "Ignoring exclusions from citizenship."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-17-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Pericles' reforms and policies were highly significant because they made it more practical for ordinary citizens to take part in government and tied that participation to Athenian power. They built on earlier developments, however, and they did not make Athens democratic in a modern sense.\n\nThe foundations were older. The reforms of Cleisthenes had reorganised the citizen body, and in 462 or 461 BCE Ephialtes moved important powers from the Areopagus to the Council of Five Hundred, the popular courts and the assembly. Pericles is associated with these changes, but Ephialtes should be given the leading role. Admission of the zeugitai to the archonship from 457 BCE further widened access to office.\n\nThe most important Periclean measure was pay for jury service. A modest payment helped men who would lose earnings by attending court, so that juries could draw on a broader group. Since the courts judged officials as well as private disputes, this strengthened popular control. The Athenian Constitution, attributed to Aristotle, connects the measure with competition against the private generosity of Cimon. Plutarch likewise presents such payments as a political device. These accounts suggest that principle and political advantage could go together.\n\nThe citizenship law of 451 or 450 BCE limited citizenship to those with two Athenian parents. It protected the privileges of the citizen body at a time when those privileges were valuable, and it affected marriage and inheritance choices. It shows that widening participation among citizens could be combined with narrowing entry. Women, enslaved people and metics remained outside political decision making.\n\nPolicies of public building and naval activity also provided employment and pay, and they depended partly on the resources of the Athenian empire. Democracy at home was therefore linked with control over allies abroad.\n\nThe reforms also affected leadership. Pericles was repeatedly elected strategos and became especially prominent after the ostracism of his rival Thucydides, son of Melesias, in about 443 BCE. The historian Thucydides judged that Athens was in name a democracy but in practice led by its first citizen. This should not be taken to mean that he ruled alone: he had to persuade the assembly, faced scrutiny and was fined and removed from office in 430 BCE before being chosen again.\n\nThe sources differ in purpose. Thucydides admired Pericles' judgement, the philosophical tradition was often critical of pay and popular power, and Plutarch wrote centuries later. These differences make it risky to rely on one view of his motives.\n\nThe significance of the measures can also be seen in their later life. Pay for public service became an established feature of Athenian democracy and was extended to attendance at the assembly in the early fourth century, after Pericles. This suggests that the principle he introduced had lasting force, even though political conditions and the empire that helped to sustain it changed.\n\nOverall, Pericles' measures were very significant in turning formal rights into more regular participation and in strengthening his own political position. Their importance should be placed alongside the earlier reforms on which they rested, and qualified by the exclusion of most residents and the dependence on imperial power.",
+                        "feedback": "A sustained assessment with accurate detail, limits and critical use of sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-17-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Pericles' reforms were significant because they allowed more citizens to take part in government.\n\nEphialtes had already reduced the power of the Areopagus in 462 BCE. Pericles introduced pay for jurors, so poorer men could serve. The Athenian Constitution says this was to compete with Cimon.\n\nIn 451 BCE his citizenship law said that both parents had to be Athenian. This limited who could be a citizen. Women, slaves and metics could not take part.\n\nPericles was elected strategos many times and Thucydides said Athens was ruled by its first citizen. However, he still had to persuade the assembly and was fined in 430 BCE.\n\nOverall, the reforms were important for democracy but only for male citizens.",
+                        "feedback": "A reasoned judgement with relevant evidence; context and source evaluation are brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-17-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Pericles paid people to be on juries. He made a law about citizens. This helped democracy in Athens.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -35210,6 +35474,58 @@
                     "hscQuestionNumber": "19(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option G: Greece – Alexander the Great"
+                  },
+                  {
+                    "id": "prompt-ah-practice-18",
+                    "question": "Evaluate the effectiveness of Alexander the Great's organisation and administration of his empire.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about the effectiveness of the organisation and administration; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about the effectiveness of the organisation and administration; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about the effectiveness of the organisation and administration; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "satrapies",
+                      "Persian officials",
+                      "city foundations",
+                      "Susa weddings",
+                      "succession"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect effectiveness judged for control, revenue, integration and durability.",
+                      "Credit critical use of Arrian, Plutarch and other later accounts."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing conquests instead of administration.",
+                      "Assuming a policy of universal brotherhood without evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-18-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Alexander's arrangements were effective enough to support rapid conquest and to keep much of the empire functioning while he lived, but they did not create a stable and integrated state. Their greatest weakness was that authority depended heavily on the king himself, with no secure succession.\n\nAlexander made practical use of the Persian system. He retained satrapies and in several cases appointed Iranians as governors, such as Mazaeus at Babylon. Military command and financial collection were often placed in different hands, usually with Macedonians in charge of troops. This allowed local knowledge and continuity while limiting the independence of any one official. Honouring local religious traditions, as in Egypt and Babylon, also helped him to present himself as a legitimate ruler.\n\nCity foundations and garrisons supported control. Alexandria in Egypt, founded in 331 BCE, became a great centre, although its greatest development came after him. Many eastern settlements served military purposes and housed veterans, mercenaries and local people. Their success varied, and some settlers were unwilling to remain.\n\nAlexander also sought to draw elites together. He adopted some Persian royal dress and ceremony, married Roxane and later, at Susa in 324 BCE, married into the Persian royal house while many of his officers took Persian brides. Young Iranians were trained and brought into the army. These measures could widen his base of support. They also provoked resentment among Macedonians, visible in the dispute over proskynesis and unrest in the army. It is doubtful that they show a plan for universal equality; they are more securely understood as means of ruling and securing loyalty.\n\nWeaknesses became clear on his return from India. Some officials had abused their power while the king was far away, and several were removed or executed. The treasurer Harpalus fled with funds. This suggests that supervision had been poor, although it also shows that Alexander could still act against offenders. The Exiles' Decree of 324 BCE interfered in Greek cities and created new tensions.\n\nThe durability of the system is the hardest test. When Alexander died in 323 BCE his half-brother and unborn son could not exercise effective rule, and his generals divided and fought over the territories. Parts of the administrative structure continued in the successor kingdoms, so local arrangements did not simply disappear, but the single empire did.\n\nThe main accounts, including Arrian and Plutarch, were written centuries after the events, drawing on earlier writers with their own loyalties. They give more attention to campaigns and court conflict than to everyday administration, which limits judgement.\n\nRevenue shows both strengths and limits. Existing tribute systems and the capture of Persian treasure provided very large resources, which paid armies and foundations. Money alone did not produce effective government, as the conduct of Harpalus shows, and too little evidence survives to judge how evenly taxation was collected across the provinces.\n\nOverall, the administration was moderately effective. It was flexible and well suited to taking over existing structures, but incomplete, unevenly supervised and dependent on royal authority. It succeeded better as a means of managing conquest than as the foundation of a lasting empire.",
+                        "feedback": "A sustained evaluation with accurate evidence against several criteria.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-18-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Alexander's administration was fairly effective while he was alive but did not last.\n\nHe kept the Persian satrapies and used some Persians as governors, such as Mazaeus in Babylon. He often gave military and money jobs to different people. He founded cities such as Alexandria in 331 BCE.\n\nHe tried to unite people by wearing Persian dress and holding the Susa weddings in 324 BCE. Many Macedonians disliked this.\n\nWhen he returned from India he found that some officials had behaved badly and he punished them. After he died in 323 BCE there was no strong successor and his generals fought each other.\n\nArrian and Plutarch wrote much later, so we need to be careful.\n\nOverall, he ran the empire reasonably well but it depended too much on him.",
+                        "feedback": "A reasoned judgement with sound knowledge; criteria are only briefly developed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-18-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Alexander kept governors in his empire and built cities. He married a Persian. When he died the empire broke up.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -36533,6 +36849,59 @@
                     "hscQuestionNumber": "21(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option I: Rome – Julius Caesar"
+                  },
+                  {
+                    "id": "prompt-ah-practice-19",
+                    "question": "Assess the significance of Julius Caesar's policies and reforms from 49 to 44 BCE.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Support your response using evidence from relevant sources.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Provides a well-developed and reasoned judgement about the significance of the policies and reforms; demonstrates detailed and accurate historical knowledge; integrates evidence from a range of relevant sources; communicates effectively using appropriate historical terms\n10-12 marks: Provides a reasoned judgement about the significance of the policies and reforms; demonstrates sound and detailed historical knowledge; uses evidence from relevant sources; communicates clearly\n7-9 marks: Provides some judgement about the significance of the policies and reforms; demonstrates relevant historical knowledge with some reference to sources\n4-6 marks: Provides relevant historical information with limited judgement\n1-3 marks: Provides some relevant information",
+                    "keywords": [
+                      "dictator",
+                      "calendar",
+                      "colonies",
+                      "citizenship",
+                      "Senate"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Expect short and long term significance and discussion of motives.",
+                      "Credit critical use of Suetonius, Plutarch and Cicero."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing reforms with no judgement.",
+                      "Explaining the assassination only and not the reforms."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-19-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Caesar's policies and reforms were very significant. Several addressed real problems in Rome and the empire, and some lasted far beyond his life. Their political significance was different: the way he held and used power deepened opposition and did not settle how the Republic should be governed.\n\nThe most enduring reform was the calendar. The old calendar had fallen badly out of step with the seasons. Introduced for 45 BCE after a lengthened year, the Julian calendar used 365 days with a regular leap year. It improved public life and remained the basis of western timekeeping for many centuries.\n\nSocial and economic measures were also important. Suetonius reports that the number receiving free grain was reduced from about 320,000 to 150,000. Colonies outside Italy, including those planned at Carthage and Corinth, were to provide land for veterans and poorer citizens. Measures on debt attempted a compromise between debtors and creditors, and employers of herdsmen were required to include a proportion of free men. These policies could reduce pressures that had contributed to instability, although their effects were uneven and some had little time to operate.\n\nCaesar widened the political community. He extended citizenship to people north of the Po and to some others in the provinces, and he enlarged the Senate to about nine hundred, including new men from Italy and some from Gaul. This made the governing class more representative of the empire. To traditional senators it could appear as a way of filling the institution with his supporters and lowering its standing.\n\nHis constitutional position was the most controversial. He held repeated consulships and dictatorships and was named dictator for life early in 44 BCE. He influenced the choice of magistrates and received exceptional honours. These powers allowed rapid action but closed off normal competition among the elite. Fear of permanent domination was central to the conspiracy that killed him on the Ides of March. His clemency towards former enemies did not remove this problem, and could itself emphasise their dependence on him.\n\nThe sources show different concerns. Cicero's letters give a contemporary and politically engaged view. Suetonius and Plutarch wrote more than a century later and include anecdotes that shape a picture of ambition. Claims that Caesar intended to become king, or had a complete plan for a new state, cannot be firmly established.\n\nMany of his measures were confirmed after his death, which shows their practical value, while the struggle that followed led eventually to the rule of Augustus, who proceeded more cautiously in presenting his authority.\n\nMotives were probably mixed. Land for veterans rewarded those whose support Caesar needed, while also meeting a long-standing social problem. New citizens and senators had reason to be loyal to him, yet their inclusion also answered real changes in the Roman world. A reform can therefore be significant for the state even when it served its author.\n\nOverall, Caesar's reforms were of great administrative and social significance, and the calendar and extension of citizenship had lasting effects. Politically they were significant mainly because they showed that one man could direct the state and provoked a violent response. They neither restored nor securely replaced the Republic.",
+                        "feedback": "A sustained assessment distinguishing kinds and duration of significance, with critical use of sources.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-19-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Caesar's reforms were significant, and some lasted a long time.\n\nHe introduced the Julian calendar with 365 days and leap years. He reduced the number receiving free grain from 320,000 to 150,000, planned or founded colonies such as Carthage and Corinth and dealt with debt. He gave citizenship to more people and increased the Senate to about 900.\n\nHe also became dictator for life in 44 BCE. Many senators thought he had too much power and he was killed on the Ides of March.\n\nSuetonius and Plutarch wrote much later, so they need to be treated carefully.\n\nOverall, the reforms were important for Rome, especially the calendar and citizenship, but his power caused opposition.",
+                        "feedback": "A reasoned judgement with relevant detail; distinctions of significance are brief.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-19-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Caesar changed the calendar and gave land to soldiers. He became dictator. Some senators did not like it and killed him.",
+                        "feedback": "Gives relevant information with limited judgement.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
