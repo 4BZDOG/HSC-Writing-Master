@@ -208,7 +208,8 @@ import {
 // 2.109.0: Economics practice ids renamed; they collided with Enterprise Computing.
 // 2.110.0: 6 AI-written Economics long responses (global economy, economic management).
 // 2.111.0: 5 AI-written Geography 20-mark long responses.
-export const DATA_VERSION = '2.111.0';
+// 2.112.0: 6 AI-written Modern History essays (Russia; Conflict in Europe).
+export const DATA_VERSION = '2.112.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
