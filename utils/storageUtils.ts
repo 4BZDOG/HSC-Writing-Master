@@ -211,7 +211,8 @@ import {
 // 2.112.0: 6 AI-written Modern History essays (Russia; Conflict in Europe).
 // 2.113.0: 7 AI-written Ancient History personality essays.
 // 2.114.0: 6 AI-written Legal Studies option essays (family law, workplace law).
-export const DATA_VERSION = '2.114.0';
+// 2.115.0: 6 AI-written Ancient History historical period essays.
+export const DATA_VERSION = '2.115.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
