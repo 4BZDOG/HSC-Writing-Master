@@ -13017,6 +13017,59 @@
                     "hscQuestionNumber": "11(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-01",
+                    "question": "Assess the significance of technology in the development of ONE popular culture from a local to a global level.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the popular culture you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the development of one popular culture from a local to a global level; makes a well-supported judgement about the significance of technology in the development of one popular culture; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the development of one popular culture from a local to a global level; makes a sound judgement about the significance of technology in the development of one popular culture; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the development of one popular culture from a local to a global level; explains some aspects of the significance of technology in the development of one popular culture, with some course concepts and examples\n4-6 marks: Describes some features of the development of one popular culture from a local to a global level, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the development of one popular culture from a local to a global level",
+                    "keywords": [
+                      "popular culture",
+                      "globalisation",
+                      "technology",
+                      "commodification",
+                      "continuity and change"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Better answers weigh technology against other influences, such as industry investment, government policy and audiences, and do not simply list platforms.",
+                      "Look for change over time and explicit use of course concepts."
+                    ],
+                    "commonStudentErrors": [
+                      "Narrating the history of the popular culture without judging significance.",
+                      "Treating social media as the only technology that mattered."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-01-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Technology has been highly significant in taking K-pop from a local youth music scene to a global popular culture, but it has worked together with industry strategy, government support and active audiences. It is best understood as the means that allowed these forces to reach across borders.\n\nK-pop's local origins lie in South Korea in the 1990s, when Seo Taiji and Boys combined rap, rock and dance with Korean lyrics and appealed strongly to young people. At this stage the technologies were largely national: broadcast television, radio and compact discs. They helped create a shared youth identity but limited its reach, so technology was important without yet being global. Companies such as SM, YG and JYP then built a system of recruiting and training performers. This was an organisational change rather than a technological one, and it shows that the product that later travelled was deliberately manufactured.\n\nFrom the late 1990s and 2000s, television exports and then the internet carried Korean dramas and music into China, Japan and South-East Asia, as part of the Korean Wave, or Hallyu. The South Korean government treated cultural exports as economically valuable and supported them. YouTube, launched in 2005, then removed much of the dependence on foreign broadcasters. A music video could be released to the world at once, and its visual style, choreography and fashion suited the platform. Psy's 'Gangnam Style' in 2012 showed how quickly a Korean-language song could circulate globally, although its success as a comic novelty did not by itself build lasting fan communities.\n\nSocial media made the greater long-term difference. BTS, who debuted in 2013 under the then small company Big Hit, used frequent posts, videos and live streams to create a sense of closeness with fans. Fans, known as ARMY, translated content, organised streaming and promoted the group in their own countries. Technology therefore changed consumers into producers and distributors of the culture. This is cultural diffusion occurring through networks of fans as well as through corporations.\n\nHowever, technology does not explain everything. Many artists use the same platforms without becoming global. Training systems, investment, attractive performance and songs that mix Korean and international styles gave audiences something to share. Commodification through albums with collectable photocards, lightsticks and concert tours turned attention into income that funded further expansion. Technology also creates tensions: constant online access increases pressure on performers and allows intense scrutiny of their private lives.\n\nThe significance of technology also changes with location. Within Korea, live performance, television music programs and fan clubs still give the culture a local, face-to-face character. For an overseas fan, a screen may be almost the only point of contact until a tour arrives. Globalisation has therefore not replaced the local form. It has added new layers to it, and groups now produce material with international audiences in mind, including lyrics in English or Japanese. This shows both continuity and change in the culture's development.\n\nOverall, technology was essential to the global stage of K-pop's development and increasingly significant over time. Its influence should not be judged in isolation, because it amplified what the industry produced and what fans chose to do with it. Without it, K-pop could have remained mainly a national and regional culture; with technology alone, it would not have had the content or committed community that sustain it.",
+                        "feedback": "A clear, weighed judgement sustained from local origins to global reach, with precise examples and course concepts.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-01-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Technology was very significant in the development of K-pop. It began in South Korea in the 1990s with groups such as Seo Taiji and Boys, who mixed Western styles with Korean lyrics. At first it was mainly spread through television and CDs, so it was mostly local.\n\nThe internet changed this. YouTube allowed music videos to be seen around the world without needing foreign radio or television to play them. K-pop videos have bright visuals and dance routines, so they are well suited to being watched and shared. Psy's 'Gangnam Style' in 2012 became a global hit and made many people aware of Korean pop music.\n\nSocial media has also been important. BTS used platforms to talk to their fans and show their daily lives. Their fans translated posts and videos and encouraged others to stream songs. This helped globalisation because fans in different countries felt part of one community.\n\nTechnology was not the only factor. Entertainment companies train performers for years and carefully plan each group. The South Korean government also supported cultural exports. Merchandise, albums and tours have commodified the culture and made money, which lets companies promote groups further.\n\nTechnology has also changed over time. Early fans relied on imported CDs or television, while later fans can watch live streams and join online communities instantly. This made the culture grow much faster. It has also meant that companies now plan songs for an international audience, sometimes using English lyrics.\n\nIn conclusion, technology was the most important reason K-pop became global because it connected the music with audiences everywhere, although companies and fans also played a part.",
+                        "feedback": "A sound judgement with relevant examples; the weighing of technology against other influences is brief and concepts are not developed far.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-01-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "K-pop is music from South Korea that is now popular all over the world. It started in the 1990s and has lots of groups with dancing and colourful music videos.\n\nTechnology has helped K-pop a lot. People can watch videos on YouTube and follow singers on social media. BTS is very popular and their fans post about them online, which makes more people listen to them.\n\nBefore the internet people in other countries would not have heard much K-pop. Now they can find it easily on their phones and buy merchandise online. This shows technology is important for popular culture.",
+                        "feedback": "Describes some features and names a relevant example, but gives little development over time, few concepts and only a simple claim of importance.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -13270,6 +13323,58 @@
                     "hscQuestionNumber": "11(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-02",
+                    "question": "Evaluate the extent to which consumers, rather than media industries, control how ONE popular culture is consumed.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the popular culture you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the consumers of one popular culture and the nature of its consumption; makes a well-supported judgement about the influence of consumers compared with media industries; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the consumers of one popular culture and the nature of its consumption; makes a sound judgement about the influence of consumers compared with media industries; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the consumers of one popular culture and the nature of its consumption; explains some aspects of the influence of consumers compared with media industries, with some course concepts and examples\n4-6 marks: Describes some features of the consumers of one popular culture and the nature of its consumption, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the consumers of one popular culture and the nature of its consumption",
+                    "keywords": [
+                      "consumption",
+                      "consumers",
+                      "media",
+                      "globalisation",
+                      "identity"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Credit responses that treat the relationship as interactive and use evidence on both sides.",
+                      "Heroes, mythology and paraphernalia are relevant when linked to consumption."
+                    ],
+                    "commonStudentErrors": [
+                      "Arguing one side only.",
+                      "Describing fans without linking them to the industry."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-02-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Consumption of K-pop is shaped by a relationship in which media industries set most of the conditions, while consumers have considerable power to change how, where and why the culture is consumed. Consumers matter more than in earlier forms of mass popular culture, but they do not act independently of the industry.\n\nEntertainment companies control the central product. They recruit and train performers, form groups, choose concepts, time releases and own recordings and images. Albums are packaged with random photocards, which encourages repeat purchases, and official lightsticks, memberships and concert tours create further layers of consumption. These are clear examples of commodification: identity and belonging are attached to things that can be bought. The industry also builds heroes and mythology. Idols are presented as hard-working, humble and devoted to fans, and stories of struggle make purchasing and streaming feel like loyalty to people rather than to a company.\n\nYet consumers actively shape what that consumption becomes. BTS's fandom, ARMY, translates Korean content, teaches new fans, organises streaming and runs charity projects. These activities were important to the group's growth in markets where mainstream radio gave Korean-language music limited attention. In 2020 fans raised more than one million US dollars for Black Lives Matter organisations, matching a donation by BTS. Here consumers turned a fan community into a social actor, expressing values that were not simply a product on sale. Consumption also differs with location and identity, as fans adapt dance covers, events and meanings to their own cultures.\n\nThe limits of consumer power are significant. Fan labour provides free promotion that increases company income. Competition to support a group can pressure young people to spend more, and companies decide what access is offered and at what price. Fans can criticise decisions and sometimes influence them, for example by campaigning over a performer's treatment, but they do not own the music or sit in control of contracts. Platforms, through their recommendation systems, also guide what consumers see.\n\nIt is therefore too simple to see consumers either as passive victims of marketing or as the true controllers. The industry initiates and profits, while consumers interpret, circulate and sometimes redirect. Each depends on the other: a company cannot create devotion without an audience willing to take part, and that audience is gathered around a commercial product.\n\nThe nature of consumption also shows why neither side fully controls it. Some consumers only stream songs occasionally, while others structure friendships, spending and identity around a group. A company's marketing may reach both, but it cannot decide how deeply each person becomes involved. Parents, peers and cultural background also affect whether someone embraces or rejects the culture, so media industries are not the only source of influence on consumption.\n\nTo a moderate extent, consumers shape the consumption of K-pop. Their influence is strongest over its social meaning and spread, and weakest over ownership, pricing and production. The balance has shifted towards consumers through communication technologies, but power remains unequal.",
+                        "feedback": "Sustained evaluation of both sides with precise evidence, integrated concepts and a qualified final judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-02-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Both consumers and media industries shape how K-pop is consumed, but I think the industry has more power.\n\nThe companies create the groups and decide when songs are released. They sell albums with photocards, lightsticks and concert tickets. Fans often buy several albums to collect different cards, which shows how marketing increases consumption. Idols are also presented as heroes who work hard for their fans, so people want to support them.\n\nConsumers still have influence. Fans of BTS, called ARMY, translate videos and organise streaming. They have also raised money for charities, including a large amount for Black Lives Matter in 2020. This shows fans use the culture to express their identity and values, not just to buy things. Because of social media, fans can reach many people and help a group become popular in new countries.\n\nThe way people consume K-pop is also different. Some just listen to songs for free, while others collect merchandise and join fan events. Friends and family can influence this as well as advertising.\n\nHowever, the companies make money from this activity, and they control what fans can access. So while consumers can shape the meaning and spread of K-pop, the media industry controls the product. Overall, consumers have some power but not as much as the industry.",
+                        "feedback": "A sound judgement with both sides and relevant examples; the interaction between them is stated more than analysed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-02-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Consumers of K-pop are mostly young people who listen to the music and follow their favourite groups. They buy albums, posters and tickets.\n\nThe media also has a big role because it advertises the groups and shows their videos. Fans watch these on YouTube and share them with friends.\n\nI think fans are important because without them K-pop would not be popular. Companies need people to buy their products, so consumers shape it a lot.",
+                        "feedback": "Gives basic features of consumption and a simple view, with no developed evidence or concepts.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -13654,6 +13759,59 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "11(b)",
                     "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-03",
+                    "question": "'Popular culture reflects social change more than it causes it.' Discuss this statement with reference to ONE popular culture.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the popular culture you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the relationship between one popular culture and social change; makes a well-supported judgement about how far popular culture reflects or causes social change; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the relationship between one popular culture and social change; makes a sound judgement about how far popular culture reflects or causes social change; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the relationship between one popular culture and social change; explains some aspects of how far popular culture reflects or causes social change, with some course concepts and examples\n4-6 marks: Describes some features of the relationship between one popular culture and social change, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the relationship between one popular culture and social change",
+                    "keywords": [
+                      "social change",
+                      "social values",
+                      "popular culture",
+                      "continuity",
+                      "globalisation"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Expect arguments for and against, and positive and negative impacts on wider society.",
+                      "Credit awareness that reflection and causation can happen together."
+                    ],
+                    "commonStudentErrors": [
+                      "Agreeing or disagreeing without discussing the other view.",
+                      "Claiming a popular culture caused a change without evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-03-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The statement has considerable force, because popular culture grows out of the values and conditions of its society. It is nevertheless incomplete. K-pop both reflects social change and helps to spread and speed it, although its power to cause change by itself is limited.\n\nK-pop clearly reflects changes already under way. Its emergence in the 1990s followed South Korea's move to democracy from 1987 and a gradual relaxing of censorship, alongside rising incomes and a youth market. Seo Taiji and Boys sang about pressures on students, giving voice to frustrations that existed before the music. The group's later dispute with censors is also often credited with helping to end pre-release censorship of song lyrics in 1996, which shows that the culture could push change as well as express it. Its blend of Korean and international styles reflects globalisation, and its organised training system reflects a competitive society that rewards discipline and educational effort. In these respects the culture expresses contemporary values and also shows continuity, for example in the emphasis placed on respect for seniors and group loyalty.\n\nOn the other hand, popular culture does more than mirror. K-pop has changed how many people outside Korea see the country and has encouraged interest in the Korean language, food and tourism. This affects intercultural understanding in ways that did not follow simply from existing attitudes. Some male idols wear make-up and styles that widen ideas of masculinity for some audiences. Fan communities have become organised networks capable of collective action, as when BTS fans raised more than one million US dollars for Black Lives Matter in 2020. BTS also addressed the United Nations, encouraging young people to speak about themselves.\n\nThese effects should not be overstated or assumed to be positive. A style worn on stage does not necessarily change attitudes in daily life, and idols are often carefully managed, avoiding political positions that might harm sales. Strict beauty standards, restrictions on performers' private lives and intense online abuse can reinforce narrow expectations rather than challenge them. Commodification means that rebellious or socially aware themes may be adopted because they are profitable.\n\nInfluence also runs in both directions over time. Audiences respond to a culture that reflects their concerns, the culture amplifies those concerns, and the response shapes what producers make next. The distinction between reflecting and causing is therefore less clear than the statement suggests.\n\nThe K-pop example also shows that change can be uneven across the micro, meso and macro levels. A young fan may gain friendships and confidence, a school may see a new dance club, and a government may use popular performers to promote the nation abroad. These changes do not all happen together, and some audiences remain indifferent or hostile. Claims about causation should therefore be limited to particular groups and settings.\n\nIn conclusion, K-pop mainly builds upon changes produced by wider political, economic and technological forces, so the statement is partly valid. However, it has been an agent of change in cultural exchange, national image and youth participation. It is more accurate to say that popular culture reflects social change and helps to carry it further than to treat it as either a mirror or a cause.",
+                        "feedback": "Discusses both positions with well-chosen evidence, acknowledges limits and reaches a nuanced judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-03-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Popular culture can reflect social change and also cause it. I will use K-pop as an example.\n\nK-pop reflects change because it developed in the 1990s when South Korea was becoming more democratic and wealthier. Young people had more money and freedom, and groups like Seo Taiji and Boys sang about the pressure of school. It also reflects globalisation because it mixes Korean and Western styles. This supports the statement.\n\nHowever, K-pop has also caused some change. More people around the world now want to learn Korean, try Korean food and visit South Korea. Some male idols wear make-up, which may change ideas about what is masculine. Fans have also worked together on social causes, for example donating to Black Lives Matter in 2020.\n\nThere are limits. Idols usually follow company rules and avoid controversial opinions, and there is pressure to look a certain way. This can keep old expectations in place.\n\nThe changes also happen at different levels. An individual fan may make new friends, while the Korean government uses K-pop to promote the country. Not everyone is affected, so we should not say it has changed all of society.\n\nOverall, I mostly agree that popular culture reflects change, but K-pop shows it can also push change along, especially in how people connect across cultures.",
+                        "feedback": "Both sides are discussed with relevant examples; arguments are brief and concepts such as continuity and commodification are underdeveloped.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-03-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "K-pop shows social change because it uses new technology and mixes different styles of music. Korea has changed a lot and the music shows this.\n\nIt has also changed things because more people like Korean culture now. Fans learn about Korea and make friends online with other fans.\n\nI think popular culture does both. It shows what society is like and it can also change people's ideas.",
+                        "feedback": "States a view on both sides with little evidence or explanation.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
@@ -15862,6 +16020,59 @@
                     "hscQuestionNumber": "12(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-04",
+                    "question": "Assess the importance of symbols and rituals in maintaining collective identity within ONE belief system or ideology.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the belief system or ideology you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the symbols and rituals of one belief system or ideology; makes a well-supported judgement about the importance of symbols and rituals in maintaining collective identity; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the symbols and rituals of one belief system or ideology; makes a sound judgement about the importance of symbols and rituals in maintaining collective identity; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the symbols and rituals of one belief system or ideology; explains some aspects of the importance of symbols and rituals in maintaining collective identity, with some course concepts and examples\n4-6 marks: Describes some features of the symbols and rituals of one belief system or ideology, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the symbols and rituals of one belief system or ideology",
+                    "keywords": [
+                      "symbols",
+                      "rituals",
+                      "customs",
+                      "collective identity",
+                      "ideology"
+                    ],
+                    "linkedOutcomes": [
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "Better answers compare symbols and rituals with other sources of identity, such as shared values, stories and experiences.",
+                      "Credit attention to change in the meaning or use of traditions."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing symbols without linking them to identity.",
+                      "Assuming every adherent attaches the same meaning to a symbol."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-04-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Symbols and rituals are very important in maintaining collective identity in environmentalism, particularly because the ideology has no single founder, sacred text or central authority. They are not sufficient on their own, however, since shared values and action give them meaning.\n\nSymbols allow diverse people to recognise one another and a common cause. The colour green, images of the Earth seen from space and the recycling loop communicate interdependence and responsibility with few words. Some symbols arise from particular struggles. In the campaign against damming Tasmania's Franklin River in the early 1980s, the yellow 'No Dams' triangle was worn and displayed widely, and Peter Dombrovskis's photograph of Rock Island Bend made a remote river familiar to people who had never seen it. These helped supporters in cities and in the blockade see themselves as one movement. The High Court's 1983 decision in the Tasmanian Dam case then made the campaign part of the movement's shared story.\n\nRituals reinforce identity through repeated participation. Earth Day has been observed since 1970, Earth Hour began in Sydney in 2007, and Clean Up Australia Day, which grew from Ian Kiernan's 1989 clean-up of Sydney Harbour, is held each year. Turning off lights or collecting rubbish has a modest direct effect, but doing it at the same time as others turns a private value into a public, collective one. School Strike for Climate rallies, with handmade placards and chants, gave many young people an experience of belonging and a way of passing commitment to a new generation.\n\nTheir importance has limits. Participation can be symbolic only: a person may switch off a light for an hour without changing other behaviour, and businesses can use green symbols in marketing with little substance, known as greenwashing. This can weaken the meaning of symbols and divide committed adherents from casual supporters. Collective identity also rests on shared values such as sustainability and concern for future generations, on knowledge from science, and on experiences of local campaigns. Strong disagreements, for example over nuclear power or how radical protest should be, show that common symbols do not remove differences.\n\nThe importance of symbols and rituals has also grown and changed. Online images and hashtags now spread symbols quickly and allow people far apart to take part, although the connection may be shallower than in face-to-face action.\n\nMeaning also varies between adherents. For a long-term activist, a faded campaign badge may recall risk, friendship and a victory worth defending. For a newer supporter, the same image may simply signal concern for nature. Symbols can hold these people together precisely because they allow different interpretations, but this flexibility also makes them easy to borrow. Collective identity is strongest where older adherents pass on the stories behind symbols and newer members adapt rituals to present concerns, showing continuity and change within the ideology.\n\nOverall, symbols and rituals are of major importance because they make a loose and varied ideology visible, emotional and shared. They maintain identity most effectively when they are tied to values that adherents act upon; separated from those values, they offer recognition without real cohesion.",
+                        "feedback": "A sustained assessment with accurate, well-chosen examples, weighing limits and other sources of identity.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-04-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Symbols and rituals are important in environmentalism because they help people feel they belong to a movement.\n\nSymbols include the colour green, pictures of the Earth and the recycling logo. In Australia, the yellow 'No Dams' triangle was used in the campaign to save the Franklin River in the early 1980s. People wore it to show they supported the cause, which created a collective identity even among people who did not know each other.\n\nRituals are repeated activities. Earth Hour started in Sydney in 2007 and people turn off their lights together. Clean Up Australia Day is another yearly event. School Strike for Climate rallies also brought young people together with signs and chants. These activities let people act on their values with others.\n\nHowever, symbols and rituals are not everything. Some people only take part once a year, and companies sometimes use green images for advertising even when they are not environmentally friendly. Environmentalists also share values such as sustainability, which are important for identity.\n\nSymbols can mean different things to different people. An older activist may remember a campaign, while a young person may just see a general message about nature. Passing on the stories behind symbols helps keep the identity going.\n\nIn conclusion, symbols and rituals are quite important because they unite people, but shared values matter just as much.",
+                        "feedback": "Sound knowledge and judgement with relevant examples; analysis of how identity is maintained over time is limited.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-04-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Environmentalism is about protecting nature. It has symbols like the colour green and the recycling sign.\n\nIt also has events such as Earth Hour where people turn off lights, and Clean Up Australia Day where people pick up rubbish.\n\nThese are important because they remind people to care for the environment and make them feel part of a group.",
+                        "feedback": "Identifies relevant symbols and rituals and gives a simple link to identity, without development or assessment.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -15994,6 +16205,58 @@
                     "hscQuestionNumber": "12(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-05",
+                    "question": "Evaluate the extent to which dissent has driven change within ONE belief system or ideology, including its internal structure.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the belief system or ideology you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the internal structure, power and dissent in one belief system or ideology; makes a well-supported judgement about the influence of dissent on change; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the internal structure, power and dissent in one belief system or ideology; makes a sound judgement about the influence of dissent on change; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the internal structure, power and dissent in one belief system or ideology; explains some aspects of the influence of dissent on change, with some course concepts and examples\n4-6 marks: Describes some features of the internal structure, power and dissent in one belief system or ideology, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the internal structure, power and dissent in one belief system or ideology",
+                    "keywords": [
+                      "dissent",
+                      "change",
+                      "resistance to change",
+                      "power structures",
+                      "ideology"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Answers should weigh dissent against other drivers of change, such as science, technology, events and wider society.",
+                      "Credit discussion of resistance to change."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing disagreements without showing any resulting change.",
+                      "Confusing outside opposition with dissent within the belief system."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-05-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Dissent has been an important driver of change within environmentalism, especially in its organisations and methods. Its effect on the ideology's direction has nonetheless been shaped by scientific knowledge and events in wider society, so it is one major force among several.\n\nEnvironmentalism has no single hierarchy. Influence is held by prominent individuals, large organisations, political parties, scientists and local groups. This loose structure means dissenters can easily break away and form new bodies, which turns disagreement into change.\n\nA clear example concerns methods. Greenpeace, founded in 1971, was based on non-violent direct action. Paul Watson was removed from its board in 1977 after disagreement about tactics and founded what became Sea Shepherd, which confronted whaling vessels more aggressively. This widened the range of environmental action and provoked continuing debate about what was legitimate. More recently, groups such as Extinction Rebellion, formed in 2018, rejected the pace of conventional lobbying and used civil disobedience. Their dissent pushed climate urgency higher in public discussion, although disruptive tactics also alienated some supporters.\n\nDissent has also occurred over values. Supporters of 'deep ecology', following Arne Naess, argued that nature has worth independent of its use to humans and criticised mainstream reform as shallow. This influenced thinking about wilderness and rights of nature, though most environmental policy continues to be justified by human interests and sustainability. Disagreement over nuclear power shows resistance to change: some environmentalists now support it to reduce emissions, while many organisations remain opposed because of waste and safety concerns.\n\nOther forces have been at least as significant. Scientific evidence about the ozone layer and then climate change altered priorities from mainly local pollution and wilderness towards global problems. Rachel Carson's Silent Spring in 1962 drew on research to change public concern. Communication technology allowed movements such as the school strikes to spread quickly from Greta Thunberg's 2018 protest. These changes did not depend only on internal disagreement.\n\nDissent can also slow progress. Divisions use energy, confuse the public and allow opponents to portray the whole movement as extreme. Yet without it, established organisations might have remained cautious and less inclusive of young people or of different views about justice.\n\nResistance to change is visible in this process. Established organisations may hold to tested methods because they depend on members, donors and working relationships with governments. Dissenters see such caution as compromise, while others regard it as the way reforms are actually secured. The result is often not a complete replacement of old approaches. Instead, lobbying, legal action, community projects and protest continue side by side, so change produced by dissent exists alongside considerable continuity. The evaluation therefore depends on what kind of change is meant: new methods can follow quickly from a split, whereas shared priorities usually shift more slowly and with wider support.\n\nTo a considerable extent, dissent has driven change in how environmentalists organise and act, and has tested their values. It has been less decisive than science and social conditions in setting which issues dominate. Its greatest importance lies in keeping a diverse ideology open to revision.",
+                        "feedback": "Well-supported evaluation that distinguishes kinds of change, weighs other drivers and addresses resistance.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-05-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Dissent has caused some important changes in environmentalism.\n\nOne example is Greenpeace. Some members disagreed about how to protest, and Paul Watson was removed from the board and started what became Sea Shepherd, which used more confrontational action against whaling. This changed the movement by adding a different method. Later, Extinction Rebellion was formed because people felt that older groups were not doing enough about climate change. They used civil disobedience, which got a lot of attention.\n\nThere is also disagreement about nuclear power. Some environmentalists think it helps reduce emissions, but others are worried about waste. This shows there is resistance to change.\n\nOther things have also caused change, such as science. Rachel Carson's book Silent Spring made people more aware of pesticides, and evidence about climate change has made it a main issue. Social media has helped new movements spread.\n\nChange does not replace everything. Older organisations still use lobbying and peaceful campaigns, and new groups add other methods. This shows continuity as well as change within environmentalism.\n\nOverall, dissent has been important, especially in changing the ways people protest, but science has probably had a bigger impact on what environmentalists care about.",
+                        "feedback": "Sound examples and a reasonable judgement; the link between dissent and the structure of the ideology is only lightly explored.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-05-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "There is dissent in environmentalism because people do not always agree. Some want peaceful protests and others want stronger action.\n\nFor example, some people left Greenpeace and started other groups. Climate protesters now block roads, which some people do not like.\n\nThis has changed environmentalism because there are more groups and more attention. But science is also important.",
+                        "feedback": "Offers relevant points with minimal development and a brief, unsupported judgement.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -16185,6 +16448,59 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "12(b)",
                     "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-06",
+                    "question": "Assess the extent to which ONE belief system or ideology has gained acceptance in wider society.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the belief system or ideology you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the relationship of one belief system or ideology to wider society; makes a well-supported judgement about the extent of acceptance in wider society; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the relationship of one belief system or ideology to wider society; makes a sound judgement about the extent of acceptance in wider society; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the relationship of one belief system or ideology to wider society; explains some aspects of the extent of acceptance in wider society, with some course concepts and examples\n4-6 marks: Describes some features of the relationship of one belief system or ideology to wider society, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the relationship of one belief system or ideology to wider society",
+                    "keywords": [
+                      "wider society",
+                      "acceptance and rejection",
+                      "micro meso macro",
+                      "social change",
+                      "ideology"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Expect acceptance and rejection at micro, meso and macro levels.",
+                      "Credit distinction between accepting values and changing behaviour."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating all of society as holding one view.",
+                      "Ignoring rejection or conflict."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-06-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Environmentalism has gained broad acceptance of its central idea, that the natural environment should be protected, but much weaker and more contested acceptance of the changes some adherents believe this requires. The extent of acceptance therefore differs between values, behaviour and policy, and between social levels.\n\nAt the micro level, many individuals and families recycle, save water and consider the environmental effects of purchases. These practices have become ordinary and are often taught by parents and reinforced at home. Yet acceptance is selective. People may support conservation while resisting choices that cost more or reduce convenience, and some reject claims about human-caused climate change. Age, location, occupation and political views all influence these responses.\n\nAt the meso level, schools run sustainability programs, councils provide recycling services and many businesses report on environmental performance. Institutional support has helped normalise the ideology through socialisation. However, acceptance can be shallow where businesses advertise green credentials without substantial change. Communities that depend on coal, forestry or irrigation may experience environmental policy as a threat to jobs and identity. Their resistance is not simply ignorance of the ideology; it reflects a conflict between values of sustainability and economic security.\n\nAt the macro level, acceptance is visible in national parks, environmental protection laws, green political parties and international agreements such as the 2015 Paris Agreement. In Australia the 1983 Tasmanian Dam case showed that the Commonwealth could act to protect a World Heritage area. Environmental concerns that were once marginal are now regular election issues. Even so, governments balance them against growth, energy supply and employment, and policy has changed direction between governments, as when the national carbon price was introduced in 2012 and repealed in 2014.\n\nAcceptance has clearly increased over time, helped by scientific evidence, media coverage, school education and experiences of drought, floods and the 2019 to 2020 bushfires. At the same time, greater influence has produced stronger opposition, because proposals now affect real interests. Protest methods that block roads or workplaces are rejected by many people who otherwise share concern for the environment, showing that acceptance of a cause does not mean acceptance of all who act for it.\n\nIt is also important to separate acceptance of environmentalism from concern about particular environmental problems. A farmer may work to protect soil and water yet reject the label of environmentalist, while another person may approve of climate action but take few personal steps. Acceptance can therefore occur through shared values without identification with the ideology. This makes surveys or public statements an incomplete guide, and suggests that practices and policy should also be examined.\n\nOverall, environmentalism has achieved a high degree of acceptance as a general value and a moderate, uneven acceptance as a program for social and economic change. Its success is greatest where action is familiar and affordable, and least where it challenges livelihoods or established ways of life. This pattern suggests continuity and change are occurring together rather than a simple movement towards acceptance.",
+                        "feedback": "A structured, sustained assessment across levels with accurate examples and a clearly qualified judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-06-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Environmentalism is now accepted by many people, but not completely.\n\nAt the micro level, many families recycle and try to save water and electricity. However, some people do not want to pay more for environmentally friendly products, and some do not believe humans are causing climate change.\n\nAt the meso level, schools teach sustainability and councils collect recycling. Many businesses say they care about the environment, although some only do this to look good. Towns that rely on coal mining may oppose environmental policies because people could lose jobs.\n\nAt the macro level, there are national parks, environment laws and the Paris Agreement of 2015. The carbon price in Australia was introduced in 2012 and then removed in 2014, which shows that acceptance by governments can change.\n\nSome people care about land or water but would not call themselves environmentalists. This means people can accept some ideas without accepting the whole ideology.\n\nAcceptance has grown over time because of science, education and events such as the 2019 to 2020 bushfires. In conclusion, environmentalism is widely accepted as a value but there is still rejection when it costs money or jobs.",
+                        "feedback": "Sound coverage of all levels with a fair judgement; points are explained briefly with limited use of concepts.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-06-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Lots of people accept environmentalism today. They recycle and care about pollution and climate change.\n\nSome people do not agree with it, for example if they work in mining or think it costs too much.\n\nGovernments have made laws about the environment. So I think it is mostly accepted but not by everyone.",
+                        "feedback": "Gives simple points about acceptance and rejection with little evidence or explanation.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
@@ -18427,6 +18743,59 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-07",
+                    "question": "Assess the impact of unequal access to socially valued resources on the life chances of ONE group within ONE country.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the group and country you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of access to socially valued resources for one group within one country; makes a well-supported judgement about the impact of unequal access on life chances; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of access to socially valued resources for one group within one country; makes a sound judgement about the impact of unequal access on life chances; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of access to socially valued resources for one group within one country; explains some aspects of the impact of unequal access on life chances, with some course concepts and examples\n4-6 marks: Describes some features of access to socially valued resources for one group within one country, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about access to socially valued resources for one group within one country",
+                    "keywords": [
+                      "access",
+                      "life chances",
+                      "socially valued resources",
+                      "social exclusion",
+                      "equality"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Expect links between access and life chances, not a list of barriers.",
+                      "Credit variation within the group and evidence of change."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing about disadvantage without connecting it to life chances.",
+                      "Treating all members of the group as the same."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-07-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Unequal access to education, employment, transport and accessible housing has a substantial impact on the life chances of many people with disability in Australia. The effect is not uniform, and laws and services have reduced some barriers, but exclusion in one area often produces exclusion in others.\n\nPeople with disability are a large and diverse group. The Australian Bureau of Statistics estimated that about one in five Australians had disability in 2022. Impairments differ, and so do income, location, age, culture and support. Life chances depend on how these interact with barriers in the environment and in attitudes. This reflects the social model of disability, which sees exclusion as produced largely by society rather than by impairment alone.\n\nEducation is central. Inaccessible buildings, inflexible teaching, low expectations and exclusion from mainstream classes can limit achievement and friendships. This affects later qualifications and therefore employment, where people with disability participate at markedly lower rates than people without disability. Discrimination by employers and inaccessible workplaces add to the difficulty. Lower and less secure income then restricts housing choice, health care and participation in social life, so disadvantage accumulates across the life course and limits social mobility.\n\nTransport and housing shape whether other rights can be used. A person may have the legal right to a job or a course but be unable to reach it if stations lack lifts or homes near services are not accessible. Communication technology can widen access through screen readers, captions and remote work, but its benefit depends on cost, skills and accessible design.\n\nSignificant change has occurred. The Disability Discrimination Act 1992 makes much discrimination unlawful, Australia ratified the United Nations Convention on the Rights of Persons with Disabilities in 2008, and the National Disability Insurance Scheme, legislated in 2013, funds individual supports for eligible people. These have increased choice and participation for many. However, the scheme covers only a minority of people with disability, complaints-based law places a burden on individuals, and the Disability Royal Commission, which reported in 2023, documented continuing violence, neglect and segregation.\n\nLife chances are also affected by expectations formed through socialisation. When a young person repeatedly meets exclusion or is assumed to be incapable, their confidence and aspirations may narrow, and families or services may plan around these limits. In contrast, inclusive classrooms and workplaces allow others to see ability and build networks that lead to later opportunities. Social capital of this kind is itself a valued resource. Access therefore matters for relationships and identity as well as income. The extent of the impact is therefore best judged across a whole life, because an early barrier may still be shaping choices many years after it has been removed.\n\nUnequal access therefore has a major and cumulative impact on life chances. It is strongest for those whose disability combines with other forms of disadvantage, such as remoteness or poverty, and weaker where accessible environments, family resources and suitable support are available. This variation shows that the poorer outcomes are not inevitable: they can be changed by changing access.",
+                        "feedback": "A sustained assessment that traces cumulative effects on life chances with accurate evidence and a qualified judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-07-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "Unequal access has a big impact on the life chances of people with disability in Australia.\n\nEducation is one area. Some students with disability are excluded or do not get enough support, and teachers may have low expectations. This can mean they get fewer qualifications. Employment is another area. People with disability are less likely to have a job, partly because of discrimination and workplaces that are not accessible. With less income, it is harder to afford good housing and take part in the community.\n\nTransport is also a barrier. If stations do not have lifts, a person in a wheelchair may not be able to get to work or see friends. This shows social exclusion.\n\nThere have been improvements. The Disability Discrimination Act 1992 makes discrimination against the law and the National Disability Insurance Scheme gives support to many people. But not everyone with disability is on the NDIS, and the Disability Royal Commission found there are still serious problems.\n\nExclusion also affects friendships and confidence. If people are kept out of school or work activities, they have fewer networks, which can make it even harder to find opportunities later in life.\n\nOverall, unequal access has a serious effect on life chances, although some people are affected more than others and things are slowly improving.",
+                        "feedback": "Sound links between access and life chances with relevant evidence; variation and cumulative effects are not analysed in depth.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-07-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "People with disability in Australia can find it hard to get some things. For example, some buildings do not have ramps and some employers will not hire them.\n\nThis affects their lives because they might earn less money and feel left out.\n\nThe government has laws and the NDIS to help. I think access has a big impact on them.",
+                        "feedback": "Identifies a few barriers and a simple effect on life, with limited concepts and no developed assessment.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -19051,6 +19420,58 @@
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-08",
+                    "question": "Evaluate the role of modern technologies and communications in reducing and deepening the social exclusion of ONE group in ONE country.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the group and country you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the effects of access to modern technologies and communications on one group; makes a well-supported judgement about the effect of technology in reducing and deepening exclusion; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the effects of access to modern technologies and communications on one group; makes a sound judgement about the effect of technology in reducing and deepening exclusion; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the effects of access to modern technologies and communications on one group; explains some aspects of the effect of technology in reducing and deepening exclusion, with some course concepts and examples\n4-6 marks: Describes some features of the effects of access to modern technologies and communications on one group, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the effects of access to modern technologies and communications on one group",
+                    "keywords": [
+                      "digital exclusion",
+                      "technology",
+                      "social inclusion",
+                      "access",
+                      "social change"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Either position is acceptable if supported; strongest answers recognise both effects and judge the balance.",
+                      "Emerging forms of exclusion should be considered."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming access to a device guarantees inclusion.",
+                      "Listing technologies with no link to exclusion."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-08-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Modern technologies have considerable capacity to reduce the exclusion of people with disability in Australia, but they deepen it where they are unaffordable, poorly designed or replace human alternatives. On balance, their role is positive for those with suitable access and support, and uneven for the group as a whole.\n\nAssistive and everyday technologies can remove barriers. Screen readers and magnification allow people with vision impairment to study, work and manage money. Captions and video calling support people who are deaf or hard of hearing, including conversations in Auslan. Speech-generating devices can give a person who cannot speak a way to make choices and be heard. Online communication also allows people to form communities and advocate, which challenges the view that they are only recipients of care. Remote work and study, which expanded during the COVID-19 pandemic, showed that some arrangements previously refused could be provided.\n\nYet access to these benefits depends on socially valued resources. People with disability are more likely than others to have low incomes, so the cost of devices, software, data and repairs can exclude them. Training matters too: a device that no one helps a person learn to use offers little. Regional connectivity can be poor. Funding through the National Disability Insurance Scheme assists some eligible participants, but many people with disability are outside it.\n\nDesign can create new forms of exclusion. Websites that cannot be read by screen readers, touchscreen-only service points and videos without captions shut people out of activities that are increasingly conducted only online. As banking, job applications and government services move to digital systems, an inaccessible system can remove independence that a person previously had. Online spaces can also expose people to ridicule and abuse, reinforcing prejudice.\n\nTechnology is therefore not a force that operates on its own. Its effects are determined by laws, design standards, funding and attitudes. The Disability Discrimination Act 1992 can apply to inaccessible services, but relying on complaints often means barriers are addressed after people have been excluded. Involving people with disability in design is more likely to prevent exclusion at the start.\n\nThe balance also differs by type of disability. A person with an intellectual disability may find a simple device easy to hold but the language and passwords of an online service very difficult. A technology praised as accessible for one person can therefore exclude another. Retaining a supported or face-to-face option protects choice while people and services adapt. Inclusion should be judged by whether a person can actually complete the activity with dignity, not merely by whether a digital tool exists.\n\nOverall, technology is a powerful means of inclusion and at the same time a source of emerging exclusion. It reduces exclusion most when access is affordable, design is accessible from the beginning and users choose how it serves them. Without these conditions, technological change can widen the gap between those who can take part in a digital society and those who cannot.",
+                        "feedback": "Weighs both effects with specific examples, identifies emerging exclusion and reaches a conditional judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-08-s2",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Technology can both reduce and deepen the exclusion of people with disability. I think it mostly reduces it.\n\nScreen readers help people who are blind use computers, and captions help people who are deaf. Some people use speech devices to communicate. Social media lets people with disability connect with others and speak up about their rights. Working from home has also helped some people who find travel difficult.\n\nHowever, technology can be expensive. Many people with disability have low incomes, so they may not be able to buy the devices or pay for internet. Some websites do not work with screen readers, and touchscreens can be hard to use. As more services go online, this can exclude people even more. There can also be bullying online.\n\nThe NDIS helps some people pay for equipment, but not everyone is eligible.\n\nDifferent people need different things. Something that helps a person with a hearing impairment may not help a person with an intellectual disability, so keeping face-to-face options is still important.\n\nIn conclusion, technology has made life more inclusive for many people with disability, but only if they can afford it and it is designed properly.",
+                        "feedback": "Sound discussion of both effects and a reasonable judgement; concepts and analysis of emerging exclusion are limited.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-08-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Technology helps people with disability because there are things like screen readers, captions and hearing devices. These let them do more things and talk to people.\n\nBut some technology costs a lot of money and some people cannot use it. This can make them feel more left out.\n\nSo technology can be good and bad, but it mostly helps.",
+                        "feedback": "Gives relevant examples on both sides with very little explanation or evaluation.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               }
@@ -19246,6 +19667,59 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section II — Depth Studies",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-09",
+                    "question": "Assess the likelihood that social inclusion will improve for ONE group in ONE country over the next five to ten years.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the group and country you have studied in your response.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of current trends and probable futures for one group within one country; makes a well-supported judgement about the likelihood of improved inclusion, considering likely changes and probable continuities; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of current trends and probable futures for one group within one country; makes a sound judgement about the likelihood of improved inclusion, considering likely changes and probable continuities; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of current trends and probable futures for one group within one country; explains some aspects of the likelihood of improved inclusion, considering likely changes and probable continuities, with some course concepts and examples\n4-6 marks: Describes some features of current trends and probable futures for one group within one country, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about current trends and probable futures for one group within one country",
+                    "keywords": [
+                      "probable futures",
+                      "continuity",
+                      "change",
+                      "social inclusion",
+                      "trends"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Predictions must be tied to current trends and evidence.",
+                      "Expect both likely change and probable continuity; no particular prediction is required."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating hopes as though they were predictions.",
+                      "Ignoring continuity."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-09-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Social inclusion for people with disability in Australia is likely to improve in some areas over the next five to ten years, but progress will probably be gradual and uneven. Current trends suggest change in rights, expectations and technology alongside strong continuity in employment disadvantage, cost and attitudes.\n\nSeveral trends support improvement. Australia's Disability Strategy 2021 to 2031 sets shared goals across governments and provides for reporting on outcomes. The Disability Royal Commission's final report in 2023 drew public attention to violence, neglect and segregation and made recommendations that give advocates a clear agenda, although the Australian Government's 2024 response did not accept all of them outright. The National Disability Insurance Scheme has established an expectation that many people should have choice and control over their supports. Disabled people's organisations and individuals are also more visible in public debate, which can change perceptions held by others.\n\nTechnology is another likely source of change. Automatic captioning, voice control and remote work are becoming more common and may reduce some barriers. Their benefits will depend on accuracy, price and whether accessibility is built into new systems. Digital services designed without disabled users could create fresh exclusion just as older barriers are removed.\n\nThere are also reasons to expect continuity. Lower employment and income have persisted despite decades of anti-discrimination law, suggesting that legal rights alone change practice slowly. Rebuilding inaccessible transport, housing and schools is expensive and takes many years. Governments are concerned about the rising cost of the insurance scheme, and reforms legislated in 2024 to control it may improve consistency for some participants while reducing support or certainty for others. Support for people outside the scheme remains a particular concern. Recommendations of a royal commission are not automatically carried out, and there is disagreement, for example about the future of segregated schooling and employment.\n\nThe likely pattern therefore differs between members of the group and between social levels. Inclusion may improve noticeably for people with adequate support, income and access in major cities. Those who also experience poverty or remoteness are more likely to see continuity.\n\nAttitudes provide a further test of the prediction. Greater visibility in media, workplaces and public life may gradually reduce stereotypes, especially among young people who learn alongside peers with disability. However, awareness does not automatically lead an employer to make adjustments or a government to fund them. Indicators worth watching include employment participation, accessible housing and transport, and the reported safety of people with disability. Improvement in one indicator should not be taken to show improvement in all. A five-year judgement and a ten-year judgement may also differ, since funding decisions can change quickly while buildings, institutions and public expectations change much more slowly.\n\nOverall, modest improvement is probable, but substantial equality within ten years is unlikely. The judgement depends on whether governments fund and report on their commitments and whether people with disability have real influence over decisions. These are trends that can be observed now, so the prediction should be revised if funding, law or public attitudes move in a different direction.",
+                        "feedback": "A sustained, evidence-based prediction weighing change against continuity, with appropriate caution.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-09-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "I think social inclusion will improve a little for people with disability in Australia over the next five to ten years.\n\nThere are some positive trends. Australia has a Disability Strategy from 2021 to 2031. The Disability Royal Commission reported in 2023 and made recommendations to stop violence and neglect. The NDIS gives many people more choice about their support. Technology such as automatic captions and working from home may also help.\n\nThere will also be continuity. People with disability still have lower employment and income, even though discrimination has been unlawful since the Disability Discrimination Act 1992. It takes a long time and a lot of money to make buildings and transport accessible. The government changed NDIS laws in 2024 partly to control its cost, which could mean some people get less support. Some recommendations may not happen.\n\nPeople in cities with good support will probably see more improvement than people in remote areas.\n\nAttitudes might also improve if people with disability are seen more in schools, work and the media. However, awareness alone does not mean employers will change, so employment figures would need to be watched.\n\nOverall, improvement is likely but slow, and full inclusion will not happen in ten years.",
+                        "feedback": "A sound, balanced prediction drawing on current trends; reasoning about why trends will continue is brief.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-09-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "I think things will get better for people with disability in Australia because people understand more about it now and there is new technology.\n\nThe NDIS also helps people. But there will still be some problems like finding jobs.\n\nSo in ten years they will probably be more included.",
+                        "feedback": "States a simple prediction with a few relevant points and little evidence.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
@@ -21122,6 +21596,59 @@
                     "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-10",
+                    "question": "Assess the influence of the wider social context on the historical development of ONE group.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the group you have studied in your depth study of social conformity and nonconformity.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of the historical and social development of one group; makes a well-supported judgement about the influence of the wider social context on the development of the group; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of the historical and social development of one group; makes a sound judgement about the influence of the wider social context on the development of the group; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of the historical and social development of one group; explains some aspects of the influence of the wider social context on the development of the group, with some course concepts and examples\n4-6 marks: Describes some features of the historical and social development of one group, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about the historical and social development of one group",
+                    "keywords": [
+                      "historical development",
+                      "social context",
+                      "nonconformity",
+                      "subculture",
+                      "continuity and change"
+                    ],
+                    "linkedOutcomes": [
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "Stronger answers weigh context against the agency and choices of members.",
+                      "Expect development over time, not only origins."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling a history without linking events to the social context.",
+                      "Treating the group as unchanged since its beginning."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-10-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The wider social context had a strong influence on the development of punk, shaping what its members rejected and how that rejection was received. It did not determine the subculture by itself, since participants created their own values and practices, which continued to change.\n\nPunk emerged in the mid-1970s, with important scenes in New York and Britain. In Britain, economic difficulty, high inflation, rising youth unemployment and frustration with class divisions gave many young people reason to doubt that conformity would be rewarded. Bands such as the Sex Pistols and the Clash expressed anger at authority and the establishment. In the United States, where the Ramones were influential, the context was somewhat different, including urban decline in New York and boredom with mainstream culture. That similar music and styles appeared in different conditions shows that context was influential without producing one identical movement.\n\nThe music industry was also part of the context. Many young people felt that mainstream rock had become distant and elaborate. Punk valued short, simple songs and a 'do it yourself' ethic: forming bands without formal training, producing fanzines and using small labels. These choices show members' agency. They did not merely react to conditions but built alternative ways of communicating and belonging.\n\nThe response of wider society then shaped the group's identity. After the Sex Pistols swore on British television in 1976, newspapers presented punk as a threat, encouraging a moral panic. Clothing held together with safety pins, unusual hairstyles and provocative slogans became markers of nonconformity. Condemnation and bans could strengthen cohesion by drawing a boundary between members and others, while also attracting new followers who wanted to rebel.\n\nOver time, commercial businesses adopted punk styles and sold them widely. This commodification reduced their power to shock and led some participants to move towards more underground or political forms, such as anarcho-punk and hardcore. Feminist punk in the 1990s, associated with riot grrrl, applied the do it yourself ethic to concerns about gender. These changes respond to new contexts while keeping continuity in independence and opposition to passive consumption.\n\nThe group's development also shows that nonconformity creates its own expectations. Members could be judged by their taste, dress or commitment, and newcomers learned these norms from peers. This produced belonging but also arguments about who was genuine. Differences between cities, generations and political views meant there was never a single punk identity. Such internal variation shaped the subculture's history alongside the economic and media context around it. This also suggests that the wider context should be judged at each stage, because the pressures that produced early punk were not the same as those facing later participants who inherited its style.\n\nOverall, social context was highly influential in creating the conditions for punk, shaping public reaction and prompting later change. However, its development is best explained by the interaction of context with members' decisions, values and relationships. Context supplied the problems and audience; participants decided how to answer them.",
+                        "feedback": "A well-supported assessment over time that balances context with agency and uses concepts precisely.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-10-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The social context had a large influence on the development of punk.\n\nPunk began in the mid-1970s in places such as Britain and New York. In Britain there was inflation and youth unemployment, and many young people felt they had no future. Bands like the Sex Pistols and the Clash sang about being angry with authority. In the United States, the Ramones played fast, simple songs.\n\nMembers also had their own values, especially 'do it yourself'. They formed bands without training and made their own fanzines and clothes. This shows that punk was not only caused by society.\n\nThe media was important too. After the Sex Pistols swore on television in 1976, newspapers treated punk as a danger. This moral panic made punk more famous and made members feel more united. Later, shops sold punk fashion, which made it more mainstream, and new forms such as hardcore developed.\n\nPunk also had its own norms about music and dress, which new members learned from each other. There were differences between places and arguments about who was a real punk.\n\nIn conclusion, the social context was very important in how punk started and changed, but the members' own choices mattered as well.",
+                        "feedback": "Sound knowledge of development with a fair judgement; the influence of context is explained briefly.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-10-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Punk started in the 1970s in England and America. Young people did not like the government and many did not have jobs.\n\nThey wore ripped clothes and had mohawks, and listened to bands like the Sex Pistols.\n\nThe society at the time influenced punk because people were unhappy, so they rebelled.",
+                        "feedback": "Describes some features and origins with a simple link to context.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -21857,6 +22384,59 @@
                     "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-11",
+                    "question": "Discuss how interactions with the wider society can both challenge and strengthen ONE group.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the group you have studied in your depth study of social conformity and nonconformity.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of positive and negative interactions between one group and the wider society; makes a well-supported judgement about how interactions both challenge and strengthen the group; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of positive and negative interactions between one group and the wider society; makes a sound judgement about how interactions both challenge and strengthen the group; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of positive and negative interactions between one group and the wider society; explains some aspects of how interactions both challenge and strengthen the group, with some course concepts and examples\n4-6 marks: Describes some features of positive and negative interactions between one group and the wider society, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about positive and negative interactions between one group and the wider society",
+                    "keywords": [
+                      "positive interactions",
+                      "negative interactions",
+                      "wider society",
+                      "group cohesion",
+                      "nonconformity"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Expect both positive and negative interactions and both effects on the group.",
+                      "Note that a positive interaction can challenge identity and a negative one can strengthen it."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating negative interactions as only harmful.",
+                      "Describing interactions without their effects on the group."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-11-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Interactions between punk and wider society have been complex. Negative treatment has harmed members yet often strengthened cohesion, while positive attention has given the subculture opportunities but challenged its identity.\n\nNegative interactions were prominent from the mid-1970s. In Britain the media portrayed punks as violent and offensive, particularly after the Sex Pistols' television appearance in 1976. Venues cancelled concerts, the BBC banned 'God Save the Queen' from airplay in 1977 and people dressed as punks could face hostility or assault. These reactions restricted opportunities and reinforced stereotypes. Some individuals may have hidden their style or left the group to avoid consequences at work or home.\n\nThe same opposition could strengthen punk. Being labelled deviant drew a clear boundary between members and the mainstream. Shared experiences of rejection encouraged solidarity, and banned or condemned music gained appeal as evidence of resistance. Small venues, independent labels and fanzines allowed participants to support one another outside established institutions. This shows how nonconformity can be reinforced by the reaction intended to control it. The effect was not automatic, however, since violence and notoriety also damaged relationships within some scenes.\n\nPositive interactions included interest from record companies, fashion designers, art institutions and new audiences. These brought income, wider influence and recognition that punk had creative value. Its do it yourself ethic has influenced independent publishing and music well beyond the original group. Many people who do not identify as punks now accept aspects of its style.\n\nAcceptance also posed a challenge. When clothing that once showed rejection of mainstream values could be bought in ordinary shops, its meaning became less distinct. Members debated who was authentic and who had 'sold out'. Commercial success could divide those who wanted their message to reach many people from those who saw mass marketing as a betrayal. In response, some formed more underground scenes, which renewed commitment but narrowed membership.\n\nThe outcomes depend on the kind of interaction and on the group's values. Hostility that is widespread and public can unite members, but sustained exclusion can also cause real harm. Acceptance can support creativity, but absorption can weaken difference.\n\nEveryday interactions also matter. A supportive teacher, family member or local venue could give young punks somewhere to create and be taken seriously, while relationships of this kind might also connect them more closely with mainstream institutions. Such experiences challenge the simple division between the group and society, since members belong to both. They may keep shared values while changing how strongly they display nonconformity at school, work or home. The balance between challenge and strength can also change within one person's life, as obligations to study, employment or family alter how much conflict they are willing to accept for their membership.\n\nIn conclusion, wider society both pressures and helps to define punk. Its identity has been maintained not by avoiding interaction but by members continually deciding which forms of attention to resist, use or reshape.",
+                        "feedback": "Balanced discussion of both kinds of interaction and their differing effects, with accurate detail and concepts.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-11-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "Punk has had both negative and positive interactions with wider society.\n\nA negative interaction was the media's reaction. After the Sex Pistols swore on television in 1976, newspapers described punks as violent. The BBC banned the song 'God Save the Queen' in 1977 and some concerts were cancelled. People who looked like punks could be treated badly. This challenged the group.\n\nHowever, it also made punks closer, because they felt they were against the mainstream together. They made their own fanzines and record labels and went to small venues. The bans even made the music more attractive to young people.\n\nA positive interaction is that fashion designers and record companies became interested. This brought money and more people to punk. But it was also a challenge because punk style was sold in shops and lost some of its meaning. Some members said others had sold out and started more underground scenes.\n\nNot all interactions were dramatic. Some families and local venues supported young punks, while at work or school they might have had to tone down their appearance. Members belonged to society as well as to the group.\n\nOverall, interactions with society have both weakened and strengthened punk, and even acceptance caused problems for its identity.",
+                        "feedback": "Sound discussion of both effects with relevant examples; analysis of why effects differ is limited.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-11-s3",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Punks were often not liked by society. The media said bad things about them and some songs were banned.\n\nThis made it hard for them, but it also made them stick together as a group.\n\nLater some people liked their fashion and it was sold in shops. This was positive for them.",
+                        "feedback": "Identifies some interactions and effects with minimal explanation.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -21926,6 +22506,58 @@
                     "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-12",
+                    "question": "Evaluate the role of the media in shaping wider society's perceptions of ONE group and the implications of these perceptions for the group.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Refer to the group you have studied in your depth study of social conformity and nonconformity.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Demonstrates extensive knowledge and understanding of perceptions of one group by the wider society; makes a well-supported judgement about the role of the media in shaping perceptions and the implications for the group; integrates relevant course concepts and detailed examples; presents a sustained, logical and cohesive response\n10-12 marks: Demonstrates thorough knowledge of perceptions of one group by the wider society; makes a sound judgement about the role of the media in shaping perceptions and the implications for the group; uses relevant course concepts and examples in a cohesive response\n7-9 marks: Demonstrates sound knowledge of perceptions of one group by the wider society; explains some aspects of the role of the media in shaping perceptions and the implications for the group, with some course concepts and examples\n4-6 marks: Describes some features of perceptions of one group by the wider society, with limited use of concepts or examples\n1-3 marks: Provides some relevant information about perceptions of one group by the wider society",
+                    "keywords": [
+                      "media",
+                      "perceptions",
+                      "stereotyping",
+                      "moral panic",
+                      "implications"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Expect both the shaping of perceptions and the implications for the group.",
+                      "Credit comparison of media with other influences such as personal contact and the group’s own behaviour."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming audiences accept every media message.",
+                      "Discussing perceptions without implications."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-12-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The media has played a major role in shaping perceptions of punk, especially among people with no direct contact with its members. Its influence has not been total, because punks' own behaviour and self-presentation, personal experience and changing social values also matter.\n\nIn the mid-1970s, British newspapers gave prominent attention to shocking incidents, most famously the Sex Pistols swearing during a television interview with Bill Grundy in 1976. Selective and dramatic reporting encouraged a stereotype of punks as violent, offensive and a threat to young people. Stanley Cohen's concept of moral panic helps explain the process: a group is defined as a danger, simplified images are repeated and authorities are pressed to respond. Clothing and hairstyles became shortcuts for judging individuals, whatever their actual behaviour.\n\nThe implications were both social and cultural. Concerts were cancelled, a song was banned from BBC airplay and individuals could experience hostility or be judged unfavourably by employers, teachers and family. At the same time, notoriety advertised punk to young people who were attracted by its rejection of convention. The label of deviant could strengthen in-group identity. It could also encourage some members to perform the stereotype, confirming public fears in a cycle of reaction.\n\nThe media's role should not be treated as one-way. Punks deliberately used provocative dress and language, so reporting often responded to choices members had made. Audiences could reject or question coverage, particularly if they knew punks personally. Participants also produced their own media, especially fanzines, which presented values such as creativity and do it yourself independence that sensational accounts neglected.\n\nPerceptions have changed. Later films, exhibitions, advertising and fashion have often presented punk as creative or nostalgic. This has increased acceptance but replaced one simplification with another: an attitude of protest can be reduced to a saleable style. The implications now include less hostility in many settings, and debate within the subculture about authenticity and commercialisation.\n\nPerceptions also differ across society. Those concerned with public order might emphasise conflict, while young musicians may recognise creativity and independence. A person's age, class and previous contact can influence which account seems believable. Today, audiences can find recordings and interviews produced from many viewpoints, giving stereotypes less chance to stand unchallenged, though algorithms and selective searching can still reinforce what someone already believes. The implications therefore cannot be read from media content alone. They depend on who receives it, what else those audiences know, and how members of the group choose to answer it.\n\nOverall, the media was highly influential in establishing the public image of punk, particularly at its height as a new and unfamiliar group. Its importance lay in selecting which features were seen and repeating them. However, it worked in an interaction with the group and audiences rather than simply imposing a view. The lasting implication is that media attention both restricted punks and helped to spread the culture they had created.",
+                        "feedback": "Sustained evaluation linking media processes to implications, weighing other influences and tracing change.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-12-s2",
+                        "source": "AI",
+                        "mark": 9,
+                        "answer": "The media had a big role in how society saw punk.\n\nIn the 1970s, newspapers showed punks as violent and rude, especially after the Sex Pistols swore on television in 1976. This is like a moral panic, where a group is seen as a danger to society. People started to judge anyone with spiky hair, safety pins or ripped clothes.\n\nThis had implications for punks. Some concerts were cancelled and they could be treated badly by others. But it also made punk well known and helped punks feel united against the mainstream.\n\nThe media was not the only influence. Punks chose to dress and act in shocking ways, and some people who knew punks would not believe the stereotypes. Punks also made fanzines to share their own views.\n\nDifferent people saw punk differently depending on their age and experiences. Someone who knew punks might see them as creative, while others relied only on news reports and believed the stereotypes.\n\nToday punk is often shown as fashionable, which has made it more accepted but also more commercial. Overall, the media was very important in shaping perceptions, both negative and positive.",
+                        "feedback": "Sound evaluation with relevant examples; the media processes and longer-term implications are only partly developed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-12-s3",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The media showed punks as troublemakers. People saw this on the news and thought all punks were violent.\n\nThis meant punks were judged and sometimes left out.\n\nNow the media shows punk as a fashion, so people do not mind it as much. The media has a big effect.",
+                        "feedback": "Makes simple, relevant points about perceptions and effects without evidence or evaluation.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
