@@ -514,7 +514,8 @@ export const loadImportDraft = async <T>(key: string): Promise<ImportDraft<T> | 
   try {
     const db = await getDB();
     const stored = (await db.get(STORE_MAIN, `${DRAFT_PREFIX}${key}`)) as
-      ImportDraft<T> | undefined;
+      | ImportDraft<T>
+      | undefined;
     if (!stored || typeof stored.savedAt !== 'number') return null;
     if (Date.now() - stored.savedAt > DRAFT_MAX_AGE_MS) {
       await clearImportDraft(key);
@@ -572,7 +573,8 @@ const readLibrary = async (
   const full = (await store.get(scopedCourseKey(KEY_COURSES, scope))) as Course[] | undefined;
   if (!Array.isArray(full)) return undefined;
   const changes = (await store.get(scopedCourseKey(KEY_COURSES_CHANGED, scope))) as
-    CourseChanges | undefined;
+    | CourseChanges
+    | undefined;
   const courses = withCourseChanges(full, changes, rev);
   const changedAt = courses === full ? [] : (changes?.changed ?? []).map(({ at }) => at);
   return { full, courses, changedAt };
