@@ -3273,7 +3273,7 @@
                       "credentials"
                     ],
                     "linkedOutcomes": [
-                      "EC-12-03"
+                      "EC-11-03"
                     ],
                     "markerNotes": [
                       "This is smishing: phishing by text message. Antivirus software has no malicious file to detect when a person types their details into a web page.",
@@ -3804,7 +3804,7 @@
                       "reputation"
                     ],
                     "linkedOutcomes": [
-                      "EC-12-07"
+                      "EC-11-07"
                     ],
                     "markerNotes": [
                       "Under the Notifiable Data Breaches scheme an eligible breach must be assessed quickly (within 30 days at most) and, where serious harm is likely, affected people and the Office of the Australian Information Commissioner must be told as soon as practicable.",
@@ -5289,7 +5289,7 @@
                       "access control"
                     ],
                     "linkedOutcomes": [
-                      "EC-12-08"
+                      "EC-11-08"
                     ],
                     "markerNotes": [
                       "A hybrid arrangement, or public cloud with a synchronised local copy (under either label), can earn full marks if justified against the requirements.",
@@ -5946,7 +5946,7 @@
                       "connectedness"
                     ],
                     "linkedOutcomes": [
-                      "EC-12-05"
+                      "EC-11-05"
                     ],
                     "markerNotes": [
                       "Before: Depot, B, C, Hospital = 14 minutes. Other routes: Depot, A, C, Hospital = 16; Depot, A, Hospital = 18; Depot, B, C, A, Hospital = 30.",
@@ -7310,7 +7310,7 @@
                       "VLAN"
                     ],
                     "linkedOutcomes": [
-                      "EC-12-03"
+                      "EC-11-03"
                     ],
                     "markerNotes": [
                       "Encryption at the terminal protects card data in transit but not the other devices or the file server.",
