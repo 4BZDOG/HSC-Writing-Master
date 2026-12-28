@@ -8238,6 +8238,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-01",
+                    "question": "Explain the role of Aboriginal and Torres Strait Islander Traditional Custodians before, during and after a mining operation.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains roles at several stages, linking Custodians' rights and knowledge to decisions, protection of Country and benefits\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Traditional Custodians",
+                      "Country",
+                      "native title",
+                      "cultural heritage",
+                      "rehabilitation"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-11-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-01-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Traditional Custodians can contribute from before mining starts until after it ends. Before approval, they may be consulted and, where native title or land rights apply, negotiate agreements, either under the native title right to negotiate or as an Indigenous Land Use Agreement, that sets conditions, employment and payments. They can identify sites of cultural significance so these are protected or avoided. During operation, Custodians may monitor heritage and water, and take up jobs, training and business contracts. At closure, their knowledge of local plants, water and fire can guide rehabilitation and decide what the land should be like for future use. The strength of their role depends on their legal rights and on genuine, early consultation, as consent is not always required and important sites have been destroyed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "They can be consulted before mining, protect sacred sites and help rehabilitate the land. Some get jobs.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Traditional owners can be consulted.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -8399,6 +8449,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "22(c)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-02",
+                    "question": "Analyse the data to show how the economic importance of these resources to Australia may change, and why.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical forecast of Australian export earnings (index, this year = 100). Coal: in ten years 65. Iron ore: in ten years 90. Copper: in ten years 140. Natural gas: in ten years 85.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses the trends for several resources, linking each to causes and to effects on the Australian economy, and notes the limits of a forecast\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "coal",
+                      "iron ore",
+                      "copper",
+                      "natural gas",
+                      "export earnings"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-11-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-02-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The forecast suggests the mix of resource income will change more than any one figure shows. Coal falls the most, to 65, which is consistent with importing countries moving to lower-emission electricity. Gas falls less, to 85, perhaps because it is still used to back up renewable power. Copper rises to 140 because electrification, renewable generation and electric vehicles need large amounts of wiring. Iron ore eases to 90, which could reflect slower steel demand or more recycling.\nThe effects are linked. Lower coal and iron ore earnings would reduce company tax, royalties and jobs in regions that depend on them, and growth in copper may not be in the same places or employ the same workers. So the economy could gain overall in some areas while particular communities lose.\nAn index shows change from today, not the size of each industry, so a large rise in a small industry may not replace a small fall in a large one. Forecasts also depend on prices, policy and technology.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ees-practice-02-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Coal and gas go down because of renewable energy, and copper goes up because of electric cars. This could change jobs and government income.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Copper goes up.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15936,6 +16036,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2022-31.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-practice-03",
+                    "question": "Justify the choice of materials and technology for an investigation into how soil type affects the rate at which water drains through soil.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Justifies several choices of materials and technology, linking each to accuracy, reliability or validity\n4 marks: Justifies the topic with clear links and mostly relevant detail\n3 marks: Justifies parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "independent variable",
+                      "controlled variables",
+                      "accuracy",
+                      "reliability",
+                      "measuring cylinder"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12WS-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-03-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Identical clear cylinders with the same mesh base should hold each soil, so that column width and drainage opening do not affect the results. Each soil should be dried first, so that starting moisture is controlled, then filled to the same marked depth and packed by tapping the same number of times. A measuring cylinder adds the same volume of water each time. A water-collecting cylinder with fine graduations placed underneath, or a data logger with a mass sensor, records the volume draining over set times more accurately than judging by eye. A logger also takes frequent readings without delays in reaction time. At least three columns of each soil allow outliers to be identified and a mean calculated, improving reliability.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ees-practice-03-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Use the same cylinders and amount of water so it is fair, a measuring cylinder to measure drainage, and repeat it.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Use a measuring cylinder.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16165,6 +16315,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "27(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-04",
+                    "question": "Explain how the risks of collecting water samples from a creek can be identified and managed.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains several hazards, each with a matching control measure and why it reduces the risk\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "hazard",
+                      "risk assessment",
+                      "safe work practices",
+                      "contamination",
+                      "fieldwork"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12WS-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-04-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A risk assessment completed before the visit identifies each hazard, how likely and serious it is, and how to control it. Slippery banks and deep water could cause falls or drowning, so students sample from stable ground with a long-handled sampler and do not enter the creek. The water may contain harmful microbes or chemicals, so gloves reduce contact and hands are washed before eating. Sun and heat are managed with hats, sunscreen, water and shade. Checking the weather and upstream rain allows the trip to be changed if flooding is possible.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-04-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Banks can be slippery so stay back, and wear gloves because the water may be dirty.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Wear gloves.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18229,6 +18429,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "30(c)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-05",
+                    "question": "Explain how the outlier should be treated, what conclusion can be drawn from the results and what can be predicted.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Students measured the turbidity of creek water (in NTU) downstream of a construction site after rainfall of different amounts. Rainfall 0 mm: 5, 6, 5. Rainfall 10 mm: 18, 20, 19. Rainfall 20 mm: 34, 36, 90.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Identifies the outlier, explains how to treat it and draws a limited, justified conclusion and prediction\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "outlier",
+                      "turbidity",
+                      "trend",
+                      "prediction",
+                      "conclusion"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-05-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The reading of 90 NTU at 20 mm does not fit the other two readings and is an outlier. The students should check for a cause, such as disturbed sediment or a faulty sensor, and repeat the measurement. It can be left out of the mean if there is a reason, but it should still be recorded and reported.\nWithout it, turbidity rises from about 5 to about 35 NTU as rainfall increases, probably because runoff carries more loose soil into the creek. It could be predicted that 30 mm would give a higher value still, although this is beyond the data and the trend may not continue. The results do not show that the construction site is the cause, because no upstream samples were measured.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-05-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "90 is an outlier and should be repeated. More rain gives more turbid water.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "90 is different.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20636,6 +20886,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2023-27b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-practice-06",
+                    "question": "Explain how relative dating principles can be used to work out the order of events in this rock sequence.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "In a cliff, horizontal layers of sandstone lie on top of tilted layers of shale and limestone, separated by an uneven surface. An igneous dyke cuts the tilted layers but stops at that surface.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the sequence of events using superposition, original horizontality, cross-cutting relationships and unconformity, and does not claim an order for the tilting and the dyke that the evidence cannot show\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "superposition",
+                      "original horizontality",
+                      "cross-cutting relationships",
+                      "unconformity",
+                      "relative dating"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-06-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The shale and limestone formed first. By superposition, the lower of these layers is older, and because sediments are originally deposited roughly horizontally, their tilt shows they were deformed after deposition.\nThe dyke cuts across them, so by cross-cutting relationships it is younger than those layers, although this description does not show whether it came before or after the tilting. It does not continue into the sandstone, so it formed before the sandstone was deposited.\nThe uneven surface is an unconformity. It shows a period of erosion that removed rock, including the top of the dyke, and represents a gap in the record. The horizontal sandstone was deposited last. These principles give the order of events, but not their ages in years.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-06-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The bottom layers are oldest and were tilted. The dyke cuts them, and the sandstone is youngest.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Lower layers are older.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -22131,6 +22431,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "33",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-07",
+                    "question": "Explain how the development of photosynthetic organisms changed Earth's atmosphere, hydrosphere, geosphere and biosphere.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains linked effects on all four spheres\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "cyanobacteria",
+                      "oxygen",
+                      "banded iron formations",
+                      "ozone",
+                      "aerobic organisms"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-07-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Cyanobacteria released oxygen as a product of photosynthesis. At first much of it reacted with dissolved iron in the oceans. This changed the hydrosphere by removing iron and changed the geosphere, as iron oxides settled to form banded iron formations.\nOnce these sinks were used up, oxygen built up in the atmosphere, most clearly about 2.4 billion years ago in the Great Oxidation Event. Oxygen weathered minerals on land, forming red beds and many new oxide minerals. It also reacted with methane, a strong greenhouse gas, which is linked to cooling and glaciation.\nIn the upper atmosphere oxygen formed ozone, which absorbs ultraviolet radiation and later made life on land more possible. In the biosphere, oxygen was toxic to many anaerobic organisms, but it allowed aerobic respiration, which releases more energy and supported larger, more complex life.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-07-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Cyanobacteria made oxygen. This formed banded iron formations in the sea, then built up in the air and made the ozone layer, so new life could evolve.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They made oxygen.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26601,6 +26951,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "27(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–34. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-08",
+                    "question": "Compare the depth, frequency and magnitude of earthquakes at convergent, divergent and transform plate margins.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Compares all three margins across depth, frequency and magnitude, with reasons linked to plate movement\n5 marks: Compares the topic thoroughly, with clear links and relevant examples\n4 marks: Compares the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "convergent margin",
+                      "divergent margin",
+                      "transform margin",
+                      "focus depth",
+                      "subduction"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-08-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Convergent margins with subduction produce earthquakes from shallow to very deep, down to about 700 km, along the sinking slab. They have frequent earthquakes and the most powerful ones, because a large locked surface between the plates can store great strain and rupture over a long distance.\nDivergent margins, such as mid-ocean ridges, have shallow earthquakes because hot, thin rock cannot store much strain. They are frequent but mostly small to moderate.\nTransform margins, such as the San Andreas Fault, also have frequent shallow earthquakes, as plates slide past each other. Locked sections can store strain for long periods and release strong earthquakes, usually not as large as the greatest subduction events.\nSo earthquakes are deep only where cold slabs sink into the mantle, while magnitude depends mainly on the area of fault that can lock and then slip.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-08-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Convergent margins have deep and strong earthquakes. Divergent ones are shallow and weak. Transform ones are shallow and can be strong.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Convergent ones are strongest.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27419,6 +27819,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2025-26.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-practice-09",
+                    "question": "Analyse why ONE tsunami you have studied caused a disaster, referring to its cause, the hazards it produced and human factors.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses the cause, the behaviour of the waves and human factors for a named tsunami, showing how they combined\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "tsunami",
+                      "subduction",
+                      "shoaling",
+                      "inundation",
+                      "vulnerability"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-09-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The 2004 Indian Ocean tsunami became a disaster through a chain of physical and human factors.\nIt was caused by a very large earthquake on the subduction zone off northern Sumatra. A long section of the seafloor was suddenly lifted, displacing the whole depth of water above it. In the open ocean the waves were low but travelled as fast as a jet aircraft. As they reached shallow water they slowed and grew much higher, so large volumes of water surged inland.\nThe hazards included strong currents, flooding, debris that struck people and buildings, erosion and later the contamination of fresh water with salt and sewage.\nThese became a disaster because many people lived and holidayed on low-lying coasts, there was no Indian Ocean warning system, and many did not recognise the sea drawing back as a warning. Places near Sumatra had very little time, while distant coasts such as Sri Lanka had hours that could have been used with a warning. A natural event therefore caused great loss where exposure was high and preparation low.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ees-practice-09-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The 2004 tsunami was caused by an earthquake. The waves got higher near the coast and flooded towns. There was no warning system so many died.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-09-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "An earthquake caused it.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -28163,6 +28613,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2022-33b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-practice-10",
+                    "question": "Evaluate the effectiveness of forecasting and warning technologies in preparing communities for tropical cyclones and east coast lows.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a justified judgement about several technologies for both systems, covering prediction, warnings and limits\n7 marks: Evaluates the topic thoroughly, with a clear judgement and relevant examples\n5-6 marks: Evaluates parts of the topic with some links\n3-4 marks: Describes relevant features with limited judgement\n2 marks: Identifies a relevant point\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "satellites",
+                      "radar",
+                      "numerical modelling",
+                      "tropical cyclone",
+                      "east coast low"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-10-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Forecasting and warning technologies are highly effective at giving notice of tropical cyclones, and less reliable for the local detail of east coast lows.\nSatellites detect cloud patterns and sea surface temperatures over oceans where there are few stations, so forming systems are seen early. Radar shows rain and wind structure near the coast. Buoys, weather stations and balloons supply data to computer models, and running many versions of a model shows the range of likely paths. This allows a track map with an area of uncertainty several days ahead for cyclones, so communities can secure property and evacuate.\nLimits remain. Sudden changes in cyclone intensity are harder to predict than the track. East coast lows can form and strengthen quickly close to the coast, giving less warning, and heavy rain may fall in places the model did not pick.\nPreparation also depends on people. Warnings sent by radio, apps and text messages help only if they are received, understood and acted on. Power failures, remote locations, language and past false alarms can reduce their effect. Building codes and emergency plans make use of the forecast.\nOverall the technologies are very effective in providing time to act, especially for cyclones. Their value is greatest when combined with community education, and uncertainty should be communicated honestly, particularly for rapidly developing lows.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ees-practice-10-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Satellites, radar and models can predict cyclone paths days ahead, so people can prepare. East coast lows form quickly and are harder to predict, so warnings are less effective.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Satellites see cyclones.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29336,6 +29836,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ees-2020-24a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ees-practice-11",
+                    "question": "Explain how the Atlantic meridional overturning circulation helps regulate climate, and the timescales over which changes to it have effects.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the circulation and heat transport, what drives sinking, and effects over different timescales\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "thermohaline circulation",
+                      "AMOC",
+                      "salinity",
+                      "heat transport",
+                      "North Atlantic"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-11-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The AMOC carries warm, salty surface water northwards in the Atlantic. In the far north it releases heat to the atmosphere, which helps keep north-western Europe milder than other places at similar latitudes. The cooled, salty water is dense, so it sinks and flows south at depth. This movement, driven by differences in temperature and salinity and helped by winds, redistributes heat and carries carbon dioxide into the deep ocean.\nMore fresh water from melting ice can make surface water less dense and weaken sinking. Cooling around the North Atlantic and shifts in tropical rainfall could follow within years to decades. Water returning through the deep ocean takes centuries to about a thousand years, so effects on stored heat and carbon last far longer.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-11-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Warm water moves north and cools and sinks, which warms Europe. Fresh water from ice could slow it over decades.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-11-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It moves warm water.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29917,6 +30467,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-12",
+                    "question": "Compare the effects on global climate of the Siberian Traps or Deccan Traps eruptions with the eruption of Mount Pinatubo.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Compares scale, duration, gases and climate effects, explaining why the effects differ\n5 marks: Compares the topic thoroughly, with clear links and relevant examples\n4 marks: Compares the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "flood basalts",
+                      "sulfate aerosols",
+                      "carbon dioxide",
+                      "Pinatubo",
+                      "global climate"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-12-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Both release gases that change climate, but on very different scales. Pinatubo in 1991 was a single explosive eruption that sent sulfur dioxide into the stratosphere. This formed sulfate aerosols that reflected sunlight and cooled global average temperature by about half a degree. The aerosols settled out, so the effect lasted only a year or two.\nThe Siberian Traps, about 252 million years ago, were flood basalt eruptions covering vast areas over hundreds of thousands of years. Repeated releases of sulfur gases would have caused short cooling pulses, but the huge total of carbon dioxide, including from heated coal and carbonate rocks, built up and caused long-lasting warming and ocean acidification. They are linked to the largest known mass extinction.\nThe key differences are scale and duration: Pinatubo was one brief event dominated by aerosol cooling, while the flood basalts released vastly more gas over about a million years, and much added carbon dioxide stays for thousands of years.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-12-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Pinatubo cooled the Earth for a short time with aerosols. The Siberian Traps lasted much longer and released lots of carbon dioxide, causing warming and extinction.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both released gases.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33638,6 +34238,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "28(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–34. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-13",
+                    "question": "Justify TWO strategies that individuals could use to reduce their carbon footprint.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Justifies two strategies with how each reduces emissions, its likely effect and a practical consideration\n4 marks: Justifies the topic with clear links and mostly relevant detail\n3 marks: Justifies parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "carbon footprint",
+                      "greenhouse gas emissions",
+                      "transport",
+                      "energy use",
+                      "mitigation"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-13-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The first strategy is to reduce car travel by walking, cycling or using public transport for regular trips. Petrol and diesel release carbon dioxide each kilometre, so replacing frequent journeys gives a repeated saving, and public transport shares fuel among many people. It suits people with safe routes and services, and less those in remote areas.\nThe second is to cut electricity and gas use at home through insulation, efficient appliances and, where possible, rooftop solar. Much electricity still comes from fossil fuels, so using less or generating renewable power reduces emissions while lowering bills. Renters may be limited to changes such as shorter hot showers and switching off appliances.\nBoth target large, regular sources of household emissions, which makes them worthwhile, although wider changes to industry and energy supply are also needed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ees-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Use public transport instead of cars to burn less fuel, and use solar panels so less coal is used.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ride a bike.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33987,6 +34637,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "34",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-14",
+                    "question": "Evaluate the effectiveness of geoengineering strategies to mitigate anthropogenic climate change.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a justified judgement comparing at least two strategies on effectiveness, risks and feasibility\n5 marks: Evaluates the topic thoroughly, with clear links and relevant examples\n4 marks: Evaluates the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "geoengineering",
+                      "carbon dioxide removal",
+                      "solar radiation management",
+                      "stratospheric aerosols",
+                      "mitigation"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-14-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Geoengineering has some value as a supplement, but it is not yet an effective substitute for cutting emissions.\nCarbon dioxide removal, such as large-scale reforestation, which is often counted as geoengineering, or capturing carbon from air and storing it underground, deals with the cause. Trees are cheap and bring other benefits but need much land and can release carbon again through fire. Direct air capture can store carbon securely but uses a lot of energy and is costly at present, so the amount removed is very small.\nSolar radiation management, such as adding aerosols to the stratosphere, could cool the planet quickly, as large eruptions show. It would not reduce carbon dioxide or ocean acidification, could change rainfall patterns, and temperatures could rise rapidly if it stopped. It also raises the question of who decides.\nOverall removal is the more useful group but is limited in scale, while reflecting sunlight is potentially powerful but high-risk and largely untested.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ees-practice-14-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Planting trees removes carbon dioxide but needs land. Aerosols could cool Earth but are risky and do not fix ocean acidification. So geoengineering only partly works.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Trees absorb carbon dioxide.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34055,6 +34755,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "27",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-15",
+                    "question": "Assess the value of changes to agricultural and land-use practices as mitigation and adaptation strategies.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement using examples of both mitigation and adaptation, with limits\n5 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4 marks: Assesses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "agriculture",
+                      "land use",
+                      "mitigation",
+                      "adaptation",
+                      "soil carbon"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-15-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Changing how land is used is valuable, because it can both lower emissions and help farms cope, but its benefits have limits.\nFor mitigation, keeping native vegetation and replanting trees stores carbon, and reducing tillage and keeping ground covered can help soils hold carbon. Feed supplements may lower methane from cattle. Carbon stored in plants and soil can be lost in drought or fire, and soil can only take up a certain amount.\nFor adaptation, farmers can plant drought- and heat-tolerant crops, change sowing times, use efficient irrigation and provide shade for stock. These protect yields and water but may cost money and cannot offset severe warming.\nSome measures do both, such as tree belts that store carbon and shelter animals. Overall the strategies are worthwhile and often quick to start, but they work best alongside large cuts in fossil fuel emissions and with support for farmers.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ees-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Planting trees stores carbon and drought-resistant crops help farmers adapt. Fires can release the carbon, so it only helps partly.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Plant trees.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34824,6 +35574,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "32(c)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–34. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-16",
+                    "question": "Analyse the factors that affect the sustainability of ONE water resource you have investigated.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses natural and human factors for a named water resource, showing how they interact\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "water resource",
+                      "sustainability",
+                      "extraction",
+                      "water quality",
+                      "Murray-Darling Basin"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-16-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The sustainability of water in the Murray-Darling Basin depends on whether water is used no faster than it is replaced, while its quality and ecosystems are kept.\nThe natural factor is a variable climate. Long droughts reduce inflows, and climate change is expected to add pressure in the south through less cool-season rain and more evaporation.\nThe main human factor is extraction for irrigation, towns and industry. Taking too much lowers river flow, so wetlands flood less often and the river mouth can close. Low flows also let salt and nutrients build up, which can favour algal blooms and fish deaths, especially in hot weather. Land clearing and irrigation can raise water tables and bring salt to the surface.\nManagement changes the balance. Limits on diversions, water returned to the environment and more efficient irrigation improve sustainability, but they are contested because communities and farm incomes depend on water. The factors interact: a limit that works in a wet decade may be too high in a dry one, so allocations need to respond to conditions and be monitored.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ees-practice-16-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Drought and too much irrigation reduce water in the Murray-Darling. This affects wildlife and water quality. Rules limit how much is taken.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Drought affects water.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -35010,6 +35810,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "34",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-ees-practice-17",
+                    "question": "Explain what makes an Aboriginal or Torres Strait Islander food system you have studied sustainable and resilient.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains features of a named food system and links them to sustainability and resilience\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Aboriginal",
+                      "fish traps",
+                      "seasonal knowledge",
+                      "sustainability",
+                      "resilience"
+                    ],
+                    "linkedOutcomes": [
+                      "EES-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ees-practice-17-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Brewarrina fish traps on the Barwon River, known as Baiame's Ngunnhu and cared for by the Ngemba people with other Aboriginal nations of the river system, show a sustainable and resilient food system.\nStone walls and pens guide and hold fish as river levels change, so fish can be caught with little energy and little damage to the river. Cultural law sets out responsibility for different pens and allowed some fish to pass, which supported breeding and gave communities upstream and downstream a share. This limits overharvesting, so the resource can be renewed.\nResilience comes from detailed knowledge of seasons and flows passed between generations, repair of the walls after floods and use of other foods when conditions changed. River regulation and water extraction now affect flows, showing that the system also depends on care for the whole river.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ees-practice-17-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Fish traps let people catch some fish and let others go so numbers stay up. Knowledge of seasons helps.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ees-practice-17-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They used fish traps.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
