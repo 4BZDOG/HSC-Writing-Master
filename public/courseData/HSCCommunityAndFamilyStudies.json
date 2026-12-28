@@ -22691,6 +22691,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-45",
+                    "question": "Explain how community support can assist adults and families experiencing difficulty, referring to TWO forms of support.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains two forms of community support, linking each to the needs and wellbeing of adults and families\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "community support",
+                      "counselling",
+                      "women’s refuges",
+                      "families",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-45-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Counselling assists individuals and families who are under strain from conflict, separation, grief or money worries. A counsellor gives a neutral space to talk, helps people communicate and teaches ways to solve problems. This can support emotional and social wellbeing and may prevent a difficulty from becoming a crisis.\n\nA women's refuge assists women, often with children, who are leaving domestic violence. It provides safe accommodation at short notice, protecting physical safety. Workers can also help with legal protection, income support, health care and schooling for children, which gives the family a base from which to rebuild.\n\nMen and LGBTQIA+ people also experience domestic violence and need suitable services.\n\nThe two meet different needs: counselling helps people manage relationships and feelings, while a refuge answers an urgent need for safety. Both depend on people knowing about them and on places being available, so some families wait or travel long distances.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-45-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Counselling helps families talk about problems. Refuges give women and children a safe place to stay.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-45-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Counselling helps.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23058,6 +23108,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-46",
+                    "question": "Assess how government entitlements and compulsory superannuation can assist people to plan for retirement.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement about how several entitlements assist retirement planning, with limits\n5 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4 marks: Assesses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "government entitlements",
+                      "superannuation",
+                      "Age Pension",
+                      "retirement planning",
+                      "older people"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-46-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Government entitlements and superannuation give people a base for planning retirement, but usually work best with their own saving.\n\nCompulsory superannuation requires employers to pay into a fund for eligible workers, so savings build over a working life without the person having to arrange it. Tax concessions encourage extra contributions. People with broken work histories, often because of caring, tend to have less.\n\nThe Age Pension provides a regular income to people of qualifying age, currently 67, who meet residency, income and assets tests. It gives security if savings run out, although it supports a modest lifestyle and is harder to live on for renters.\n\nConcession cards reduce costs such as medicines, which makes a budget easier to predict.\n\nOverall they assist considerably by providing a safety net and a habit of saving. Their value for planning depends on understanding the rules early, as these can change, and on seeking information well before retiring.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-46-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Superannuation saves money while people work and the Age Pension gives income later. It may not be enough on its own.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-46-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There is a pension.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -23134,6 +23234,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-47",
+                    "question": "Describe technology as hardware, software and the organisation of knowledge, using examples.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes all three forms of technology clearly, each with a relevant example\n3 marks: Describes the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "hardware",
+                      "software",
+                      "organisation of knowledge",
+                      "appliances",
+                      "communication"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-47-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Technology as hardware is the physical equipment people use, such as a washing machine, a smartphone or a toy. Technology as software is the programs and digital services that run on equipment, such as a banking app or a database that stores records. Technology as the organisation of knowledge is the way information and know-how are arranged and used to get things done, such as communication systems like the internet, or the planned routines used to run a household efficiently.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-47-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hardware is things like fridges, software is apps, and knowledge is like the internet.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-47-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A phone is technology.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23198,6 +23348,55 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-48",
+                    "question": "Outline the difference between primitive and complex technologies, using examples.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 3,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Outlines the difference clearly, with a relevant example of each\n2 marks: Outlines the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "primitive technology",
+                      "complex technology",
+                      "hand tools",
+                      "electronic"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-48-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Primitive technologies are simple in design and often rely on human power, such as a hand whisk or a broom. The term describes the simplicity of the design, not the skill or knowledge of the people who use it. Complex technologies combine many parts or processes, need specialised knowledge to produce and often use electricity or computer control, such as a food processor or a robotic vacuum cleaner.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-48-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Primitive technology is simple, like a knife, and complex is like a computer.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-48-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A spoon is simple.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23738,6 +23937,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-49",
+                    "question": "Explain why new technologies are developed, using examples.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains several reasons for technological development, each with a relevant example\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "technological development",
+                      "consumer demand",
+                      "human needs",
+                      "social betterment",
+                      "economic benefit"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-49-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "New technologies are developed to meet needs and wants and to solve problems.\n\nHuman needs drive development, for example hearing implants that help some people who have severe hearing loss to perceive sound and communicate.\n\nConsumer demand encourages improvements to existing technology. People want phones with better cameras and longer battery life, so companies redesign them to attract buyers.\n\nEconomic benefit is closely linked. A business may introduce automated equipment to produce goods faster and at lower cost, increasing profit.\n\nSocial betterment and responses to social problems lead to other developments, such as personal alarms that let an older person living alone call for help.\n\nGlobal issues matter too: concern about climate change encourages better solar panels and batteries. Often several reasons work together, since a product that meets a real need can also earn money.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-49-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Technology is made to meet needs, to make money and because people want better products, like new phones.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-49-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People want new things.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24158,6 +24407,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-50",
+                    "question": "Discuss how TWO factors can affect an individual's access to and acceptance of technology.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses two factors, linking each to both access and acceptance and showing differing effects\n5 marks: Discusses the topic thoroughly, with clear links and relevant examples\n4 marks: Discusses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "access to technology",
+                      "acceptance",
+                      "cost",
+                      "age",
+                      "attitudes"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-50-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Income is a major factor. A person with a higher income can buy current devices, pay for reliable internet and replace them when they fail. Someone on a low income may share one phone or rely on a library, which limits access to services that have moved online. Cost can affect acceptance too, as a person may see a device as not worth the money even when it would help. Subsidies or cheaper models can reduce this gap.\n\nAge and experience also matter. Small screens and buttons can make devices harder to use if eyesight or dexterity has changed, which limits access. People who have grown up with digital devices often learn new ones quickly. Some older people have had less practice and may worry about scams or making mistakes, so they avoid online banking. Age does not decide this on its own: many older people use technology confidently, especially with patient teaching and a clear benefit, such as video calls with grandchildren.\n\nThe factors combine, so a retired person on a pension may face both cost and confidence barriers.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-50-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Money affects whether people can buy technology. Older people may find it hard to learn and may not want to use it.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-50-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Cost matters.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -24633,6 +24932,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-51",
+                    "question": "Analyse the impact of technology on interpersonal relationships within families.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses positive and negative impacts, showing how they depend on the way technology is used\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "interpersonal relationships",
+                      "communication",
+                      "families",
+                      "conflict",
+                      "social media"
+                    ],
+                    "linkedOutcomes": [
+                      "H5.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-51-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Technology can both connect family members and come between them, depending on how it is used.\n\nMessaging and video calls let relatives stay in frequent contact when they live apart, so a child can keep a close bond with a parent working away. Shared calendars and group chats make it easier to organise care and transport, reducing stress.\n\nDevices can also reduce attention. When people check phones during meals, conversation becomes shallow and others may feel ignored. Disagreements about screen time or location tracking can cause conflict, especially with teenagers who want privacy while parents want safety.\n\nThe key link is between use and quality of communication. Technology used to add contact or share activities, such as playing a game together, tends to strengthen relationships. When it replaces face-to-face time, it can weaken them. Agreed rules that apply to adults as well as children help families keep the benefits.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-51-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Phones help families keep in touch but can stop them talking at dinner and cause arguments.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-51-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Phones distract people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24875,6 +25224,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-52",
+                    "question": "Explain how technology can contribute to productive communities.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains several ways technology increases community productivity, with examples\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "productive communities",
+                      "efficiency",
+                      "employment",
+                      "remote work",
+                      "services"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-52-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Technology helps communities produce goods and services more efficiently and take part in work. Machinery and automated systems allow farms and factories to produce more with less time and physical strain, which can support local businesses. Fast internet allows people to work or study remotely, so those in rural areas or with caring duties can contribute without long travel. Online booking and records help health and community services use staff time well. Communication tools also let volunteers organise events and emergency responses quickly. The benefits are greatest where people have access and training, otherwise some are left out.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-52-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Machines make work faster and the internet lets people work from home, so more gets done.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-52-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Machines work faster.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25006,6 +25405,56 @@
                     "hscQuestionNumber": "31(c)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-practice-53",
+                    "question": "Analyse the impact of technology on community health and wellbeing.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses positive and negative impacts on several dimensions of community wellbeing and how access shapes them\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "community health",
+                      "wellbeing",
+                      "telehealth",
+                      "social isolation",
+                      "physical activity"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-53-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Technology affects community health by changing how people receive care, spend time and connect, and the same development can help some people and harm others.\n\nMedical technology and digital services can improve physical wellbeing. Scanning equipment helps find disease, and telehealth lets people in remote areas consult without travelling, which encourages earlier treatment. Online records can help health workers share information, although this raises privacy concerns that affect trust.\n\nSocial and emotional wellbeing can benefit when people who are isolated join online groups or keep in touch with family. Yet online bullying, scams and constant comparison can cause stress, and replacing local contact with screens may weaken community ties.\n\nDaily habits are affected too. Devices and labour-saving machines can lead to long periods of sitting, linked to poorer physical health, while fitness trackers and exercise apps can motivate people to move.\n\nAccess determines who gains. People without reliable internet, money or digital skills may miss out on services that have moved online, widening existing inequities. Overall the impact depends less on the device than on how it is used and whether support is available. Communities benefit most when technology adds to face-to-face services, comes with training and is designed with users in mind.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-53-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Technology helps health through telehealth and medical machines. It can also cause bullying and less exercise. Not everyone has access.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-53-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Telehealth helps people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25426,6 +25875,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-54",
+                    "question": "Explain the rights and responsibilities of employers and employees when technology is adopted in the workplace.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 7,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "7 marks: Explains rights and responsibilities of both employers and employees in relation to new technology\n4-6 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "employers",
+                      "employees",
+                      "work health and safety",
+                      "training",
+                      "privacy"
+                    ],
+                    "linkedOutcomes": [
+                      "H6.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-54-s1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "When new technology is introduced, employers and employees each have rights and duties.\n\nEmployers have the right to choose equipment that improves the business and to set reasonable rules for its use. Under work health and safety law they must, so far as reasonably practicable, protect and consult workers about their health, which includes assessing risks from new machinery or software, providing suitable equipment and giving training and supervision. Awards and agreements commonly require them to consult employees about major changes. They must also handle personal information and workplace monitoring lawfully.\n\nEmployees have the right to a safe workplace, to be consulted and to receive the training needed to do their changed job. They also have a right in many cases to refuse unreasonable contact outside working hours, known as the right to disconnect. Their responsibilities include taking reasonable care, following safe procedures, attending training, using technology for proper purposes and protecting confidential data.\n\nThese are linked: training offered by the employer only reduces risk if employees take part and report problems.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-54-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Employers must train staff and keep them safe. Employees must follow rules and use technology properly. Employees should be consulted about changes.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-54-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Employers should give training.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -26106,6 +26605,56 @@
                     "hscQuestionNumber": "31(c)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-practice-55",
+                    "question": "Assess the impact of ONE technological development on the lifestyle and wellbeing of individuals, referring to why it was developed and factors affecting access.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a justified judgement about one development, covering reasons, access, lifestyle and wellbeing\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "technological development",
+                      "lifestyle",
+                      "wellbeing",
+                      "access",
+                      "smartphone"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-55-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The smartphone has had a very large and mostly useful impact on individuals, though its effect on wellbeing depends on how it is used.\n\nIt was developed by combining the mobile phone, computer and camera, in response to demand for convenient communication and information and because companies could profit from it.\n\nAccess depends on cost, coverage, age, disability and digital skill. Plans and new models are expensive, some rural areas have poor reception and small screens can be hard for some users, although voice control and text enlargement help others.\n\nLifestyle has changed greatly. People bank, shop, study, navigate and work from one device, saving time and travel. This also blurs work and home life because people can be contacted at any hour.\n\nWellbeing is affected both ways. Contact with family, health information and emergency calls support social, emotional and physical wellbeing. Late-night use can disturb sleep, online comparison and bullying can harm emotional wellbeing, and scams threaten economic wellbeing.\n\nOverall the benefit is high for those who have access and can set limits, because it widens independence and connection. It is less positive where it displaces sleep and face-to-face time, or where people without it are shut out of services. Its impact is therefore significant but uneven.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-55-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Smartphones were made so people can communicate easily. They help with banking and keeping in touch but can affect sleep and cost a lot.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-55-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Phones are useful.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26360,6 +26909,55 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "32(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-56",
+                    "question": "Describe the reasons people work.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes several reasons, including economic needs and value or status\n3 marks: Describes the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "reasons for work",
+                      "economic needs",
+                      "specific needs",
+                      "status"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-56-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "People work to earn an income that pays for needs such as food, housing and health care and for wants such as holidays. Work can also meet social needs by providing contact and friendship, and emotional and intellectual needs through purpose, challenge and learning. Some people value the status or identity that comes with a job, such as being known as a nurse or a business owner, or see their work, including unpaid work, as a way to contribute to others.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-56-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "People work for money to buy things and also to make friends.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-56-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "For money.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27799,6 +28397,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "32(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-57",
+                    "question": "Explain how social factors, such as education, technology and views about gender, have led to changing patterns of work.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 7,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "7 marks: Explains several social factors and links each to a specific change in work patterns\n4-6 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "work patterns",
+                      "education",
+                      "technology",
+                      "gender roles",
+                      "casual work"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.4"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-57-s1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Work patterns have become more varied as society has changed.\n\nEducation and retraining mean many young people study for longer and combine it with casual or part-time work. Adults also retrain and change careers more than once, rather than staying in one job.\n\nTechnology such as computers and automation has reduced some routine jobs and created others that need new skills. It also allows many employees to work from home for part of the week.\n\nPerceptions of gender have shifted. More women stay in paid work after having children, and some fathers take parental leave or work part time, although women still do more of the unpaid care.\n\nFamily circumstances, such as single parenting or caring for ageing relatives, increase demand for flexible hours and job sharing.\n\nEmployment conditions matter too. Where secure full-time work is scarce, some people take casual, contract or gig work or hold more than one job. This offers flexibility but less certainty of income.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-57-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "More people study and work casually. Technology lets people work from home. More women work, so there is more part-time work.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-57-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Technology changed jobs.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -28113,6 +28761,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "32(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-58",
+                    "question": "Explain the rights and responsibilities of employees and employers.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains rights and responsibilities of both parties and how they relate to each other\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "rights and responsibilities",
+                      "employees",
+                      "employers",
+                      "safe workplace",
+                      "discrimination"
+                    ],
+                    "linkedOutcomes": [
+                      "H6.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-58-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Rights and responsibilities in the workplace are two sides of the same relationship.\n\nEmployees have the right to at least the minimum wage and conditions that apply to them, such as leave under the National Employment Standards, to a safe workplace and to be free from unlawful discrimination and harassment. They are responsible for doing their work with reasonable care, following lawful and reasonable directions and behaving respectfully and safely.\n\nEmployers have the right to direct work and expect attendance and effort. They are responsible for paying correctly, keeping records, providing safe equipment, training and supervision and taking steps to prevent harassment.\n\nAn employee's right often depends on an employer's responsibility, such as safety training, while employees must also use that training. When both act on their duties there is less injury and conflict.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-58-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Employees have the right to fair pay and safety and must work properly. Employers must pay and keep workers safe.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-58-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Workers have rights.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -28179,6 +28877,55 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "32(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-59",
+                    "question": "Explain why rights and responsibilities are important in the workplace.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains their importance, linking to effects on both people and the workplace\n2 marks: Explains the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "rights and responsibilities",
+                      "safety",
+                      "fair treatment",
+                      "productivity"
+                    ],
+                    "linkedOutcomes": [
+                      "H6.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-59-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Rights and responsibilities set clear expectations for how people are treated and how they behave. They protect workers from unsafe conditions, underpayment and discrimination, and give a way to resolve problems. When employers and employees meet their duties, trust grows, injuries and disputes are less likely and the workplace can be more productive.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-59-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "They keep workers safe and make sure everyone is treated fairly.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-59-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They keep people safe.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -28665,6 +29412,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "32(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-60",
+                    "question": "Examine the extent to which females and males have equal access to work entitlements.",
+                    "verb": "EXAMINE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Examines legal equality and practical differences, reaching a supported judgement about the extent\n5 marks: Examines the topic thoroughly, with clear links and relevant examples\n4 marks: Examines the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "equal access",
+                      "parental leave",
+                      "flexible work",
+                      "pay gap",
+                      "entitlements"
+                    ],
+                    "linkedOutcomes": [
+                      "H6.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-60-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Females and males have largely equal access in law, but less equal access in practice.\n\nLeave such as annual and personal leave applies to permanent employees regardless of sex, and discrimination because of sex, pregnancy or family responsibilities is unlawful. Eligible parents of either sex can receive government Paid Parental Leave and can request flexible work in certain circumstances. The Workplace Gender Equality Act 2012 requires employers with 100 or more employees to report on gender equality.\n\nIn practice, differences remain. Women are more likely to work part time or casually, which can mean less paid leave, fewer promotion chances and lower superannuation. Men may feel that asking for parental or flexible leave will harm their career, so their right is used less. A gender pay gap also continues, which reduces the value of pay-linked entitlements such as superannuation.\n\nAccess is therefore equal to a considerable extent formally, but workplace culture and the sharing of care limit real equality.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-60-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Laws give men and women the same leave, but women often work part time and earn less, and men do not always take parental leave.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-60-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It is mostly equal.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -29089,6 +29886,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "32(a)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-61",
+                    "question": "Explain how individuals can use strategies to manage the demands of multiple roles, using examples.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains several strategies, each linked to how it reduces role conflict or overload\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "multiple roles",
+                      "negotiating roles",
+                      "managing resources",
+                      "support",
+                      "workplace structures"
+                    ],
+                    "linkedOutcomes": [
+                      "H5.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-61-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "A person who is a worker, parent and student can use several strategies to reduce conflict between these roles.\n\nNegotiating and sharing roles, such as agreeing with a partner who cooks or collects children on each day, spreads the load and prevents one person becoming overwhelmed.\n\nManaging resources helps them use limited time, money and energy. A weekly plan that fixes study blocks and preparing meals ahead prevents last-minute pressure.\n\nTechnology can save time through online bill payment and shared calendars.\n\nAccessing support, such as child care or help from grandparents, frees time for work and study.\n\nUsing workplace structures, such as flexible hours, part-time work or leave, fits paid work around family needs.\n\nNo single strategy is enough. The best mix depends on the person's resources and may need to change as their roles change.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-61-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "They can share jobs at home, plan their time and use child care or flexible hours.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-61-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Make a plan.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },

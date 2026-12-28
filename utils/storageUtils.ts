@@ -221,7 +221,8 @@ import {
 // 2.122.0: 16 AI-written Biology questions (disease dot points).
 // 2.123.0: 14 AI-written Biology questions (biodiversity and biotechnology dot points).
 // 2.124.0: 35 AI-written CAFS questions (research, groups, parenting and caring, individuals and families).
-export const DATA_VERSION = '2.124.0';
+// 2.125.0: 17 more AI-written CAFS questions (individuals and families, technology, individuals and work).
+export const DATA_VERSION = '2.125.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
