@@ -5999,6 +5999,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "21(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-46",
+                    "question": "Explain how the structure of DNA allows it to store genetic information and be copied accurately.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how nucleotides, base sequence, complementary pairing and hydrogen bonding relate to both storage and copying\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "double helix",
+                      "nucleotide",
+                      "complementary base pairing",
+                      "hydrogen bonds",
+                      "replication"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-11-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-46-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "DNA is made of two strands of nucleotides, each with a deoxyribose sugar, a phosphate group and one of four bases: adenine, thymine, cytosine or guanine. The sugars and phosphates form a strong backbone, and the order of bases along a strand stores information, much as the order of letters carries meaning.\nThe two strands are held together by hydrogen bonds between complementary bases, A with T and C with G, and are twisted into a double helix, with the bases protected inside. Because hydrogen bonds are individually weak, the strands can be separated without breaking the backbones. Each strand then acts as a template: the complementary base is added at each position and most mistakes are corrected, so two molecules are produced with the same sequence as the original.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-46-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "DNA has a sugar-phosphate backbone and bases. A pairs with T and C with G, so it can be copied.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-46-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "DNA is a double helix.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -6638,6 +6688,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2025-33.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-47",
+                    "question": "Compare the structures and roles of somatic cells and gametes in humans.",
+                    "verb": "COMPARE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Compares chromosome number, structure and role, showing similarities and differences\n4 marks: Compares the topic with clear links and mostly relevant detail\n3 marks: Compares parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "somatic cells",
+                      "gametes",
+                      "diploid",
+                      "haploid",
+                      "fertilisation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-11-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-47-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Both somatic cells and gametes are human cells with a membrane, cytoplasm and genetic material, but they differ in ways that suit their roles.\nSomatic cells are the body cells, such as muscle, skin and nerve cells. Nearly all with a nucleus are diploid, with 46 chromosomes in 23 pairs. Their structures vary with their jobs, and they allow growth, repair and normal body functions. They divide by mitosis, and changes in them are not passed to offspring.\nGametes are sperm and egg cells, produced from germline cells by meiosis. They are haploid, with 23 chromosomes, so that fertilisation restores 46. A sperm is small and streamlined with a tail and many mitochondria for movement, and an egg is large, with cytoplasm that supports early development. Their role is to pass genetic information to the next generation.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-47-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Somatic cells have 46 chromosomes and make up the body. Gametes have 23 chromosomes and are for reproduction.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-47-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gametes are sex cells.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -7173,6 +7273,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2025-33.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-48",
+                    "question": "Evaluate the importance of DNA replication, mitosis, meiosis and cytokinesis in cell division, referring to how they depend on one another.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a justified judgement about the importance of all four processes and how they depend on one another\n5 marks: Evaluates the topic thoroughly, with clear links and relevant examples\n4 marks: Evaluates the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "DNA replication",
+                      "mitosis",
+                      "meiosis",
+                      "cytokinesis",
+                      "genetic variation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-11-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-48-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "All four processes are essential, though they matter in different ways and none achieves cell division alone.\nDNA replication comes first. Without an accurate copy, a daughter cell would lack genetic instructions, and uncorrected errors can cause mutations.\nMitosis separates the copies so that two nuclei are genetically identical to the parent's. It is vital for growth, repair and asexual reproduction, and errors or loss of control can contribute to cancer.\nMeiosis involves two divisions that halve the chromosome number and, through crossing over and independent assortment, create variation. It is essential for sexual reproduction and for a species to adapt, although individuals can grow and survive without their gametes.\nCytokinesis divides the cytoplasm so that separate cells result. Without it, a cell would have extra nuclei, which is normal in a few tissues but usually not.\nOverall replication is the most fundamental, since both kinds of nuclear division depend on it. Mitosis matters most to the individual and meiosis to the continuity and variation of the species.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-48-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Replication copies DNA, mitosis makes identical cells for growth, meiosis makes gametes and cytokinesis splits the cell. All are important.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-48-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mitosis makes new cells.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -10014,6 +10164,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2021-32.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-49",
+                    "question": "Explain how a negative feedback loop returns blood glucose to its normal range after a meal.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the sequence of stimulus, receptor, control, effector and response, and why it is negative feedback\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "negative feedback",
+                      "homeostasis",
+                      "blood glucose",
+                      "insulin",
+                      "effector"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-11-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-49-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "After a meal, glucose is absorbed and its concentration in the blood rises above the normal range. This is the stimulus. Beta cells in the islets of the pancreas detect the rise and act as both receptor and control centre by releasing insulin into the blood.\nThe effectors are mainly the liver, muscles and fat tissue. Insulin increases glucose uptake by muscle and fat cells, and causes liver and muscle to store glucose as glycogen. As a result, blood glucose falls.\nIt is negative feedback because the response reduces the original change. As glucose returns to normal, the beta cells release less insulin, so the response switches down and the level does not keep falling. If it falls too low, the hormone glucagon causes the liver to release glucose.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-49-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Glucose goes up, the pancreas releases insulin and cells take up glucose, so it goes down again.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-49-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Insulin lowers glucose.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -11998,6 +12198,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2021-29.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-50",
+                    "question": "Using ONE plant and ONE animal, explain how structural, physiological and behavioural adaptations help them survive. Your answer as a whole should cover all three types.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains all three types of adaptation across a named plant and a named animal and links each to survival\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "structural adaptations",
+                      "physiological adaptations",
+                      "behavioural adaptations",
+                      "evolution",
+                      "natural selection"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-11-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-50-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "These adaptations arose by natural selection, as individuals with helpful inherited features survived and reproduced more.\nSpinifex of the genus Triodia lives in arid Australia. Structurally, its leaves roll into narrow, stiff tubes that shelter many of the stomata, trapping humid air and reducing water loss. It also has deep roots that reach water far below the surface.\nThe red kangaroo lives in the same hot, dry country. Physiologically, its kidneys produce concentrated urine, which conserves water, and in heat more blood flows through vessels close to the skin of its forearms, where heat is lost. Behaviourally, it licks its forearms so that evaporating saliva cools that blood, rests in shade during the hottest hours and feeds in the cooler evening and night, which reduces heat gain and the water needed for cooling.\nTogether these features help each organism balance water and temperature where both are limiting.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-50-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Spinifex has rolled leaves to save water. Kangaroos make concentrated urine and rest in shade during the day.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-50-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Kangaroos rest in shade.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -12413,6 +12663,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-51",
+                    "question": "Analyse the data to compare how the external environment affects body temperature in an endotherm and an ectotherm.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical measurements from one mammal and one lizard. Air temperature 10 °C: mammal 37 °C, lizard 14 °C. Air temperature 20 °C: mammal 37 °C, lizard 24 °C. Air temperature 30 °C: mammal 37 °C, lizard 32 °C. Air temperature 40 °C: mammal 38 °C, lizard 36 °C.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Analyses both patterns using the data and explains them by how each animal gains and controls heat\n4 marks: Analyses the topic with clear links and mostly relevant detail\n3 marks: Analyses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "endotherms",
+                      "ectotherms",
+                      "body temperature",
+                      "metabolic heat",
+                      "thermoregulation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-11-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-51-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The mammal's body temperature stays between 37 and 38 °C although air temperature changes by 30 degrees, while the lizard's rises with the air, from 14 to 36 °C.\nThe mammal is an endotherm. It produces much of its heat by metabolism and adjusts heat loss and gain, for example by shivering and narrowing skin blood vessels in the cold, and sweating or panting in heat. This keeps enzymes near their working temperature but costs energy and water.\nThe lizard is an ectotherm and relies mainly on heat from its surroundings. It uses less energy but is less active when cold. Its temperature is not simply equal to the air's: it is a few degrees warmer than the air from 10 to 30 °C and cooler than it at 40 °C, perhaps because it basks and then seeks shade. Behaviour therefore gives it some control. The data are for one kind of mammal and one kind of lizard, so they cannot show how all species respond.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-51-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The mammal stays about 37 degrees because it makes its own heat. The lizard changes with the air because it is an ectotherm.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-51-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The lizard changes temperature.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
