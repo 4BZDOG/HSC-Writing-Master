@@ -218,7 +218,8 @@ import {
 // 2.119.0: Four Craft of Writing questions for English Standard and Advanced.
 // 2.120.0: 9 AI-written Modern History questions (core study and Change in the Modern World).
 // 2.121.0: 15 AI-written Biology questions (Heredity and skills).
-export const DATA_VERSION = '2.121.0';
+// 2.122.0: 16 AI-written Biology questions (disease dot points).
+export const DATA_VERSION = '2.122.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
