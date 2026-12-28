@@ -8993,6 +8993,55 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "9",
                     "hscSection": "Section I — Social and Cultural Continuity and Change"
+                  },
+                  {
+                    "id": "prompt-sac-practice-13",
+                    "question": "Assess the value and limitations of social and cultural research in examining contemporary societies and cultures. Support your answer with an example.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement about the value of research, using a contemporary example and recognising limits\n5 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4 marks: Assesses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "social and cultural research",
+                      "contemporary societies",
+                      "validity",
+                      "evidence"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-13-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Social and cultural research is highly valuable for examining contemporary societies, provided its limits are recognised. It moves understanding beyond personal experience and assumption. For example, a study of how young people in Australia use social media can combine questionnaires, which show how widespread habits are, with interviews, which show what those habits mean to people. Since rules limiting social media accounts for under-16s began in December 2025, research can also track whether behaviour is actually changing, instead of relying on opinion.\n\nIts value depends on how it is done. A small or self-selected sample, leading questions or the researcher's own views can distort findings, and fast change means results date quickly. Research is therefore most useful when methods are combined, ethics are followed and conclusions are limited to what the evidence shows.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Research helps us understand societies using evidence, for example surveys on social media use. It can be biased, so it is not always accurate.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Research gives information.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -9302,6 +9351,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/sac-2024-9.png"
                     }
+                  },
+                  {
+                    "id": "prompt-sac-practice-14",
+                    "question": "Explain a strength and a weakness of EACH of TWO research methods for studying social and cultural change in a community.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains a strength and a weakness of two methods, each linked to studying change in a community\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "interview",
+                      "questionnaire",
+                      "secondary research",
+                      "reliability",
+                      "validity"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-14-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Interviews are useful for studying change because older residents can describe how daily life, work or relationships have altered and why it mattered to them. Follow-up questions give depth and valid insight. However, memory can be selective, the sample is usually small and the interviewer may influence answers, so findings are hard to generalise.\n\nSecondary research, such as census data and published local histories, lets the researcher compare the community across many years and check how widespread a change was. It is often reliable and saves time. Its weakness is that it was collected for other purposes, so categories may change between censuses and the voices of some groups may be missing.\n\nUsed together, the figures show what changed and the interviews help explain its meaning.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-14-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Interviews give detail but people may forget things. Secondary research shows earlier data but may be out of date.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Interviews give detail.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -9431,6 +9530,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "9",
                     "hscSection": "Section I — Social and Cultural Continuity and Change"
+                  },
+                  {
+                    "id": "prompt-sac-practice-15",
+                    "question": "Explain why some people resist social and cultural change. Use an example.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains more than one reason for resistance, clearly linked to a relevant example\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "resistance to change",
+                      "values",
+                      "power",
+                      "continuity",
+                      "transformative change"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-15-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "People resist change when it threatens what they value or what they gain from the way things are. Beliefs and tradition give identity, so a change can feel like a loss of who they are. Others fear losing income, status or power, or distrust what they do not understand. For example, the shift from fossil fuels to renewable energy is supported by many, but some workers and towns that depend on coal resist it because jobs, family histories and community identity are tied to mining. Resistance can slow change or lead to it being negotiated, such as through retraining and new local industries.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "People resist change because they like tradition or fear losing jobs, for example in coal towns.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some people dislike change.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -9733,6 +9882,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "9",
                     "hscSection": "Section I — Social and Cultural Continuity and Change"
+                  },
+                  {
+                    "id": "prompt-sac-practice-16",
+                    "question": "Analyse the impact of westernisation on continuity and change in ONE country other than Australia.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses how westernisation has produced both change and continuity in one country, with specific examples and links\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "westernisation",
+                      "continuity and change",
+                      "values",
+                      "globalisation",
+                      "tradition"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-16-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In Japan, westernisation has changed many forms of daily life while older values have continued, often by blending the two.\n\nFrom the Meiji period in the late nineteenth century, the government deliberately adopted Western models of law, schooling, industry and military organisation to strengthen the nation. After 1945, occupation reforms gave women the vote through a change to electoral law, and a new constitution guaranteed equality and changed the legal position of the family. These were deep changes in institutions, driven partly from above and partly by outside power.\n\nIn everyday culture, Western clothing, fast food, popular music and Christmas celebrations are widespread, particularly among young people in cities. Their meaning is often adapted: Christmas is commonly treated as a social and romantic occasion more than a religious one. This shows that borrowing a practice does not mean borrowing all its values.\n\nContinuity is also clear. Festivals such as Obon, the respect many people show elders, the value often placed on group harmony and practices at shrines and temples remain important. Yet they are not untouched, as smaller households and long working hours affect how families carry them out.\n\nThe impact is therefore uneven. Institutions and material life changed most, while values changed more slowly and vary by generation and region. Westernisation has not simply replaced Japanese culture; people and governments have selected, resisted and reshaped what was introduced.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-16-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Japan adopted Western laws, clothes and food. Some traditions like festivals continued. So there is both change and continuity.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Japan uses Western clothes.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -10637,6 +10836,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "10",
                     "hscSection": "Section I — Social and Cultural Continuity and Change"
+                  },
+                  {
+                    "id": "prompt-sac-practice-17",
+                    "question": "Discuss the effects of globalisation on continuity and change in ONE aspect of life in a country you have studied.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Discusses positive and negative effects of globalisation on one aspect in a named country, showing continuity and change\n6-7 marks: Discusses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Discusses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "globalisation",
+                      "continuity and change",
+                      "family life",
+                      "education",
+                      "gender roles"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-17-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In India, globalisation has had a noticeable effect on the status of women and gender roles, although the effects are far from equal.\n\nSince the economic reforms of 1991, foreign investment and technology have expanded industries such as information technology and business services. Many educated young women in cities have gained paid work, income and more say in decisions, including when to marry. Global media, the internet and international organisations have also spread ideas about equal rights and helped campaigns against violence towards women reach a wide audience.\n\nThese benefits are limited by class, caste, religion and location. Many rural women work in agriculture or informal jobs with low pay and little security, and may have no internet access. Global markets can add work without reducing household duties, leaving women with a double burden.\n\nContinuity remains strong. Family expectations, arranged marriage and preferences for sons persist in many places, and some people oppose changes they see as foreign influence.\n\nOverall globalisation has widened opportunities and supported change in attitudes, but it has not transformed gender roles on its own. Its effects depend on education, law and local activism, and they are strongest where women already have some access to resources.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-17-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Globalisation gave some Indian women jobs and new ideas. Rural women have gained less and traditions continue.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-17-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Globalisation brings jobs.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -11236,6 +11485,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "10",
                     "hscSection": "Section I — Social and Cultural Continuity and Change"
+                  },
+                  {
+                    "id": "prompt-sac-practice-18",
+                    "question": "Evaluate the usefulness of ONE social theory in explaining continuity and change in a country you have studied.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a justified judgement about one theory, applying it to specific change and continuity and noting its limits\n7 marks: Evaluates the topic thoroughly, with a clear judgement and relevant examples\n5-6 marks: Evaluates parts of the topic with some links\n3-4 marks: Describes relevant features with limited judgement\n2 marks: Identifies a relevant point\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "social theory",
+                      "functionalism",
+                      "conflict theory",
+                      "modernisation",
+                      "continuity and change"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-18-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Conflict theory is very useful for explaining change in South Africa, but less complete in explaining continuity in culture.\n\nThe theory argues that society is shaped by competition between groups for power and resources. Apartheid, introduced from 1948, fits this well: a white minority controlled land, work, education and politics through law. Change came as the oppressed majority organised, through the African National Congress, unions and protests such as Soweto in 1976, while international pressure raised the cost of keeping the system. The 1994 election transferred political power.\n\nThe theory also explains some continuity. Those with economic advantages kept much of them after political change, so inequality in wealth, housing and schooling persists along racial lines.\n\nIts limits are that it gives less attention to negotiation and shared values. The relatively negotiated transition, the work of the Truth and Reconciliation Commission and efforts to build a common national identity are not explained well by conflict alone. It also says little about continuing languages, religious practices and family ties that are not mainly about power.\n\nOverall it is a strong explanation of why the political system changed and why inequality lasted, but it should be used alongside ideas about integration and culture to explain the whole picture.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-sac-practice-18-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Conflict theory explains apartheid and its end as a struggle for power. It does not explain culture and cooperation well, so it is partly useful.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-18-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Conflict causes change.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -12301,6 +12600,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "11(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-19",
+                    "question": "Explain how content analysis could be used to examine a contemporary issue in popular culture, including its value or limits.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the steps of content analysis applied to a specific issue, with its value or limit\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "content analysis",
+                      "popular culture",
+                      "categories",
+                      "sample",
+                      "representation"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-19-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Content analysis examines media or other material systematically. To study how women are represented in popular video games, a researcher could choose a sample, such as the ten best-selling games in a year, and set clear categories such as playable role, clothing and amount of dialogue. They would record how often each appears on covers and in opening scenes, then compare the results with earlier games. This produces data that others can check and shows patterns. It cannot show how players interpret those images, so interviews or a questionnaire could be added.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-19-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The researcher could count how women appear in video games using categories. It shows patterns but not what players think.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-19-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Count things in games.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -13502,6 +13851,56 @@
                     "hscQuestionNumber": "11(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-20",
+                    "question": "Compare the roles of official and unofficial censorship in controlling ONE popular culture.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Compares both forms for one popular culture, showing similarities and differences with examples\n5 marks: Compares the topic thoroughly, with clear links and relevant examples\n4 marks: Compares the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "official censorship",
+                      "unofficial censorship",
+                      "popular culture",
+                      "classification",
+                      "consumers"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-20-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Both official and unofficial censorship limit what players of video games can access, but they differ in authority and consistency.\n\nOfficial censorship is carried out by government bodies under law. In Australia games are rated under the National Classification Scheme, by the Classification Board or approved rating tools, and a game refused classification cannot legally be sold here. Ratings such as MA15+ and R18+ restrict who can buy some titles. The rules are published and can be reviewed, although they change slowly.\n\nUnofficial censorship comes from groups without that legal role. Publishers may remove content to protect sales, stores or platforms may refuse to list a game, parents set limits at home and online communities may campaign against material. It can act quickly and reflect changing values, but it is uneven and less open to appeal.\n\nThe two interact: a company may change a game to obtain a lower official rating.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-20-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Official censorship is by the government, like game ratings. Unofficial is parents or companies limiting games. Both control access.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-20-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Games get ratings.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -13690,6 +14089,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "11(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-21",
+                    "question": "Explain how ONE popular culture both constructs and challenges ideas about gender.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how one popular culture constructs and also challenges gender, with specific examples\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "gender",
+                      "construction",
+                      "popular culture",
+                      "stereotypes",
+                      "values"
+                    ],
+                    "linkedOutcomes": [
+                      "H5"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-21-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Popular music both builds and questions ideas about gender.\n\nIt constructs gender when lyrics, videos and marketing repeat expectations about how women and men should look and behave. Female performers have often been promoted through appearance and romance, while male performers in some genres are presented as tough, wealthy or dominant. Because fans copy styles and attitudes as they form identity, repetition can make these ideas seem natural.\n\nIt can also challenge them. Artists such as David Bowie and Harry Styles have worn clothing that crosses conventional gender lines, and many women write and control their own work and sing about independence. Audiences debate these choices online, which makes gender a topic of discussion and can widen what is accepted.\n\nBoth happen at once, because the industry may market a challenge to stereotypes in ways that still sell appearance.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-21-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Music videos can show stereotypes of women and men. Some artists wear different clothes and challenge gender ideas.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-21-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Music shows gender.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14907,6 +15356,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-22",
+                    "question": "Assess the impact of communication technologies on ONE belief system or ideology at different levels of society.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a supported judgement about impacts on a named belief system or ideology at more than one level\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "communication technologies",
+                      "belief system",
+                      "adherents",
+                      "environmentalism",
+                      "community"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-22-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Communication technologies have had a major impact on environmentalism, mainly on how it spreads and organises more than on its core values.\n\nAt the micro level, individuals can learn about issues, compare their habits and join others without attending a meeting. This strengthens identity, although short posts can encourage shallow involvement, such as sharing a message without changing behaviour.\n\nAt the meso level, local groups use messaging and social media to arrange clean-ups, petitions and meetings cheaply and quickly, drawing in people from across a school or suburb.\n\nAt the macro level, ideas travel across borders. The school climate strikes linked with Greta Thunberg grew from one protest in Sweden in 2018 into events in many countries, helped by online sharing. This raised public attention and put pressure on governments.\n\nThe same technologies also help opponents spread doubt and misinformation, and algorithms may show people mostly views they already hold, which deepens division. Access is unequal too.\n\nOverall the impact is significant: technologies have widened participation and sped up action. They have not guaranteed agreement or lasting change, which still depend on face-to-face organisation, institutions and decisions by those with power.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-22-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Social media helps environmentalists spread ideas and organise protests like school strikes. It can also spread false information, so the impact is large but mixed.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-22-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People use social media.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14974,6 +15473,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-23",
+                    "question": "Justify the use of interviews to research a contemporary issue in a belief system or ideology, recognising any limitations.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Justifies interviews with clear reasons linked to a specific issue, recognising a limit and how to manage it\n4 marks: Justifies the topic with clear links and mostly relevant detail\n3 marks: Justifies parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "interview",
+                      "qualitative data",
+                      "belief system",
+                      "adherents",
+                      "informed consent"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-23-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Interviews suit research into why young adults attend religious services less or differently. The issue involves personal meaning, so people need space to explain their experiences in their own words, and the researcher can follow up unexpected answers. Interviewing both adherents and a religious leader gives different views of the same change. The results are rich qualitative data, though from few people and possibly shaped by the interviewer. Neutral questions, informed consent, anonymity and comparison with census figures would make the study more ethical and trustworthy.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-23-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Interviews let people explain their beliefs in detail, though the sample is small.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-23-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Interviews give opinions.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -15284,6 +15833,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-24",
+                    "question": "Explain how shared values create meaning and identity for individuals and groups in ONE belief system or ideology.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how specific shared values create both meaning and identity, at individual and group levels\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "shared values",
+                      "meaning",
+                      "identity",
+                      "adherents",
+                      "belief system"
+                    ],
+                    "linkedOutcomes": [
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-24-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "In Buddhism, shared values give adherents a way to understand life and a sense of who they are.\n\nThe Buddha's teaching that life involves suffering, and that there is a path to its end, helps followers make sense of difficulty. The Noble Eightfold Path and values such as compassion and non-harm give purpose to everyday choices about speech, work and treatment of others.\n\nThese values also shape identity. A person who keeps the precepts or meditates may see themselves as someone seeking wisdom and kindness. Practising with a community, supporting monks and nuns and marking festivals such as Vesak connects individuals to a group with a shared history.\n\nHow strongly this works varies between traditions and people, as some identify culturally while others practise closely, but common values link them.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-24-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Buddhists share values like compassion, which give them purpose. Practising together gives them a sense of belonging.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-24-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Buddhists value kindness.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15350,6 +15949,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-25",
+                    "question": "Explain how ONE belief system or ideology expresses its values at the micro and macro levels of society.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains expression at both levels with specific examples linked to values\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "values",
+                      "micro level",
+                      "macro level",
+                      "ideology",
+                      "perceiving the world"
+                    ],
+                    "linkedOutcomes": [
+                      "H2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-25-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Environmentalism values the natural world and responsibility to future generations, and expresses this at different levels.\n\nAt the micro level, it appears in the choices of individuals and families. A household might compost, use public transport or buy less, and talk with children about caring for nature. These actions express a view of people as part of an environment with limits, and can influence friends and neighbours.\n\nAt the macro level, the same values appear in national and international institutions and movements. Parties such as the Greens contest elections, organisations campaign globally, and agreements such as the 2015 Paris Agreement ask member countries to set climate targets. Here the values must compete with economic and political interests, so expression often involves compromise.\n\nThe levels support each other, as public pressure from individuals helps shape wider policy.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-25-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "At the micro level people recycle and at the macro level governments sign climate agreements. Both show care for nature.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-25-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People recycle.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17532,6 +18181,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-26",
+                    "question": "Explain how social differentiation can affect a person's social mobility. Use an example.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains the link between forms of differentiation and upward or downward mobility with a relevant example\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "social differentiation",
+                      "social mobility",
+                      "socioeconomic status",
+                      "equality",
+                      "life course"
+                    ],
+                    "linkedOutcomes": [
+                      "H1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-26-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Social differentiation is the way people are sorted into categories, such as by class, gender, age or ethnicity, which are often valued differently. This can affect social mobility, the movement up or down between social positions.\n\nFor example, a young person from a low socioeconomic background in a remote town may have fewer subject choices, less access to tutoring and no family contacts in professions. University may mean moving and paying rent, so they leave study earlier and have less chance of moving upwards. If they are also treated unfairly because of ethnicity or disability, the barriers add together.\n\nDifferentiation does not decide the outcome. Scholarships, anti-discrimination law, mentoring and strong family support can open pathways, and mobility can change across the life course. Unequal starting points, however, mean some people must overcome far more to reach the same position.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-26-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "People are grouped by class and ethnicity. Poorer people have fewer chances to study, so it is harder to move up.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-26-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Class affects people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -17837,6 +18536,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-27",
+                    "question": "Explain how statistical analysis can be used to examine an issue of social inclusion or exclusion, including its strengths and limits.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how data can be analysed for a specific issue, with a strength and a limit\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "statistical analysis",
+                      "social exclusion",
+                      "percentages",
+                      "employment",
+                      "reliability"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-27-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Statistical analysis organises and compares numerical data to find patterns. To examine exclusion of people with disability from work, a researcher could compare employment rates for people with and without disability using Australian Bureau of Statistics data, then look at differences by age, sex and location and at change over time. Percentages and graphs make gaps easy to see, and a large official sample is usually reliable. The figures cannot show why a gap exists or how exclusion feels, and depend on how disability is defined, so interviews would add meaning.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-27-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A researcher can compare employment statistics for people with and without disability. It shows the gap but not the reasons.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-27-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Use numbers.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -18865,6 +19614,56 @@
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-28",
+                    "question": "Analyse how perceptions held by others influence the prejudice and discrimination experienced by ONE group.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses links between perceptions, attitudes, behaviour and effects for a named group, including what shapes perceptions\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "perceptions",
+                      "prejudice",
+                      "discrimination",
+                      "stereotyping",
+                      "refugees"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-28-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Perceptions of refugees in Australia strongly influence how they are treated, because what people believe about a group shapes their attitudes and then their behaviour.\n\nPerceptions come from family, friends, media, political debate and personal contact. When news and leaders link refugees mainly with danger, illegal arrival or competition for jobs, some people form a stereotype that ignores differences between individuals. Many refugees first arrive as asylum seekers, people whose claim for protection is still being assessed. Seeking asylum is not illegal under international law, so this perception can rest on misunderstanding.\n\nA stereotype can become prejudice, a judgement made in advance, expressed as fear or resentment. Prejudice may then become discrimination, such as refusing to rent a property, not interviewing an applicant with an unfamiliar name or abusing someone in public. Public attitudes can also support strict government policies.\n\nThe effects feed back into perceptions. A person kept out of work and social life may remain isolated or poor, which others may wrongly take as proof of the stereotype.\n\nThe link is not automatic. Positive media stories, sport, schools and everyday contact with neighbours often lead people to see refugees as individuals with skills and families, and laws against racial discrimination limit behaviour even where prejudice remains.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-28-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Some people think refugees are dangerous or take jobs because of the media. This leads to prejudice and discrimination, such as not hiring them.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-28-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some people dislike refugees.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20497,6 +21296,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "14(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-29",
+                    "question": "Justify the use of observation to research a contemporary issue related to nonconformity, referring to limitations and ethics.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Justifies observation with reasons linked to a specific issue, recognising a limit and ethics\n4 marks: Justifies the topic with clear links and mostly relevant detail\n3 marks: Justifies parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "observation",
+                      "nonconformity",
+                      "behaviour",
+                      "informed consent",
+                      "validity"
+                    ],
+                    "linkedOutcomes": [
+                      "H6"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-29-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Observation is suitable for researching whether people ignore rules about phone use in a shared public space such as a library. It records what people actually do, while a survey records what they say, and people may not admit to breaking rules. The researcher can note when the behaviour occurs and how others react, such as by staring or saying nothing, which shows how norms are enforced. It cannot reveal motives and observer judgement can affect results, so clear recording categories are needed. Observing only public behaviour, not identifying anyone and seeking the library's permission reduce the ethical concerns.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-29-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Observation shows what people really do, not what they say, but it cannot show why.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-29-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "You can watch people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -20632,6 +21481,56 @@
                     "hscQuestionNumber": "14(b)",
                     "hscSection": "Section II — Depth Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-sac-practice-30",
+                    "question": "Analyse the factors that influence conformity and obedience in individuals.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses several factors, such as authority, group pressure, environment and personal characteristics, and how they interact\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "conformity",
+                      "obedience",
+                      "authority",
+                      "peer pressure",
+                      "environment"
+                    ],
+                    "linkedOutcomes": [
+                      "H1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-30-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Conformity is changing behaviour to fit a group, while obedience is following the direction of a person with authority. Both depend on the individual and the situation together.\n\nAuthority is central to obedience. In Milgram's studies in the early 1960s, many participants kept giving what they believed were electric shocks when an experimenter told them to continue. Obedience fell when the authority was less close or others refused, which shows that the setting mattered as well as the person.\n\nGroup pressure drives conformity. In Asch's line experiments, about three quarters of participants agreed with an obviously wrong majority answer at least once. They may want to be accepted, or may doubt their own judgement. Having even one ally reduced conformity.\n\nThe environment includes culture, rules and sanctions. A workplace that punishes questions encourages silent compliance, while one that invites them supports independence.\n\nPersonal factors such as age, confidence, values and socialisation affect how pressure is received. An adolescent seeking belonging may follow peers more readily, yet a strongly held value can lead someone to refuse.\n\nThese factors interact rather than act separately, so the same person may conform in one setting and resist in another. The famous studies also used particular samples and raise ethical concerns, so their findings should be applied with care.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-sac-practice-30-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Authority makes people obey, as in Milgram's study. Peer pressure makes people conform, as in Asch's study. Personality matters too.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-30-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Peers affect people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21105,6 +22004,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "14(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-31",
+                    "question": "Explain how nonconformity can shift the boundary between appropriate and inappropriate behaviour. Use an example.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how reactions to nonconformity define and can change boundaries, with a relevant example\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "nonconformity",
+                      "boundaries",
+                      "norms",
+                      "values",
+                      "sanctions"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-31-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Societies show where the boundary lies through the way they react to people who cross it. Ridicule, fines or arrest mark behaviour as inappropriate and remind others of the norm. When many people keep challenging a norm and others come to support their values, the boundary can move. Women who campaigned for the vote were seen by many as behaving improperly, and some were jailed in Britain. Their persistence, with wider social change, led to women voting being accepted as normal. Not all nonconformity does this, and harmful acts may strengthen support for the rule.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-31-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Nonconformity shows where the limit is because people are punished. The suffragettes changed it so women voting became normal.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-sac-practice-31-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Rules can change.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21171,6 +22120,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "14(a)",
                     "hscSection": "Section II — Depth Studies"
+                  },
+                  {
+                    "id": "prompt-sac-practice-32",
+                    "question": "Assess the social costs and benefits of nonconformity for individuals and the wider society.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a supported judgement weighing costs and benefits at both individual and societal levels with examples\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "nonconformity",
+                      "social costs",
+                      "social benefits",
+                      "sanctions",
+                      "wider society"
+                    ],
+                    "linkedOutcomes": [
+                      "H3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-sac-practice-32-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Nonconformity can be very costly for individuals yet valuable for society, but its worth depends on what is being rejected and how.\n\nFor individuals, the costs include criticism, exclusion, loss of work, legal penalties and stress. Rosa Parks was arrested in 1955 for refusing to give up her bus seat and faced hardship afterwards. There are also benefits: acting on one's values can give self-respect, identity and a new community of people who share them.\n\nFor society, nonconformity can expose injustice and bring reform. The Montgomery bus boycott that followed Parks's arrest contributed to ending segregation on the city's buses. Artists and inventors who reject usual ways also bring new ideas.\n\nThere are social costs too. Some nonconformity, such as protest that damages property or refusal to follow health rules, can harm or endanger others. Even peaceful protest can cause disruption and division.\n\nOverall, nonconformity is essential to a society's ability to change, and many gains now taken for granted began as deviance. This does not make every rejection of norms beneficial. It should be judged by its effects on the rights and safety of others, and the individual who leads change often pays the cost long before the benefit is shared.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-sac-practice-32-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Nonconformists can be punished or excluded but may bring change, like Rosa Parks. Some nonconformity harms society.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-sac-practice-32-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It can cause trouble.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
