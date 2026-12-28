@@ -10598,6 +10598,55 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-10",
+                    "question": "Describe the types of data a researcher could collect from families about their use of childcare, using examples.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes quantitative and qualitative data clearly, with a relevant example of each about childcare\n3 marks: Describes the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "quantitative data",
+                      "qualitative data",
+                      "primary data",
+                      "secondary data"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-10-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A researcher could collect quantitative data, which is numerical and can be counted and compared, such as the number of hours each child attends care each week or the weekly fee a family pays. They could also collect qualitative data, which is descriptive and shows opinions and experiences, such as parents explaining in an interview why they chose family day care and how they feel about it. Both are primary data, because they are gathered directly from the families by the researcher.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-10-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "They could collect numbers like hours in care, which is quantitative data, and opinions, which is qualitative.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They could ask how many hours children go to care.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -10724,6 +10773,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-11",
+                    "question": "Examine these two sources to determine the key findings and assess the reliability and validity of each.",
+                    "verb": "EXAMINE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical sources. Source 1: a government report of a random survey of 4000 carers states that 38% reduced their paid work after taking on care. Source 2: a magazine online poll of 120 readers states that 'most carers have to quit their jobs'.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Identifies the key finding of each source and examines their reliability and validity, using sample, method and wording to reach a justified conclusion\n5 marks: Examines the topic thoroughly, with clear links and relevant examples\n4 marks: Examines the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "print sources",
+                      "electronic sources",
+                      "reliability",
+                      "sample size",
+                      "bias"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-11-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Source 1 finds that 38% of carers reduced paid work after taking on care. Source 2 claims that most carers have to quit. Both suggest caring affects employment, but they disagree on how much.\n\nSource 1 is more reliable and valid. It used 4000 carers chosen at random, so each carer had a similar chance of selection and the results are likely to represent carers generally. A government report usually states its method, which lets others check it.\n\nSource 2 is weak. Only 120 people took part and they chose to answer a magazine poll, so those with strong experiences are more likely to respond and readers may not be typical. 'Most' and 'quit' are vague and dramatic, and reducing hours is not the same as leaving work.\n\nThe key finding to rely on is that a large minority of carers reduce paid work. The poll can suggest questions for further research but should not be used as evidence of how common quitting is.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-11-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Source 1 says 38% of carers cut work and Source 2 says most quit. Source 1 is better because it has more people and is from the government.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-11-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Caring affects work.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -10848,6 +10947,55 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-12",
+                    "question": "Discuss the advantages and limitations of using an interview and an online database to research the needs of older people.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Discusses advantages and limitations of both sources, linked to researching older people's needs\n4 marks: Discusses the topic with clear links and mostly relevant detail\n3 marks: Discusses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "primary data",
+                      "secondary data",
+                      "interview",
+                      "database"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-12-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "An interview gives primary data directly from older people. The researcher can ask follow-up questions and hear about needs they had not expected, such as loneliness, and can rephrase a question that is not understood. It takes a long time, only a few people can be included, and the person may give the answer they think is wanted.\n\nAn online database of published studies or statistics is secondary data. It is quick, cheap and can cover thousands of older people across regions and years, which helps show how common a need is. The information was collected for another purpose, may be out of date and may not include the local group being studied.\n\nUsing both is strongest, since the database shows the wider pattern and interviews explain what it means for people.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-12-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Interviews give detailed information but take a long time. Databases are quick but might be old.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Interviews take time.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -11040,6 +11188,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/cafs-2019-21b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-cafs-practice-13",
+                    "question": "Explain how sampling contributes to reliable and valid research, referring to the student's study.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A student wants to know how Year 12 students at a large school manage study and paid work, and surveys 15 friends.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how sample size and method affect reliability and validity, applied to the study with a better sampling approach\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "sampling",
+                      "random sample",
+                      "stratified sample",
+                      "reliability",
+                      "validity",
+                      "bias"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-13-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Sampling means choosing part of a population to study. How it is done affects whether results can be trusted and whether they describe the people the question is about.\n\nSurveying 15 friends is a convenience sample. Friends are likely to share subjects, interests and work patterns, so the results are biased and do not validly represent all Year 12 students. With so few people, one or two unusual answers change the percentages a lot, so a repeat of the study could easily give different results, which lowers reliability.\n\nA larger sample chosen at random from the Year 12 roll would give every student an equal chance and reduce the researcher's influence. A stratified sample could take the same proportion from groups such as students with and without paid work hours or from each house, so that each is represented. This makes the findings more likely to hold for the whole year and to be similar if repeated, although a good sample cannot fix unclear questions.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Sampling is choosing people. Friends are biased so it is not valid. A bigger random sample would be more reliable.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The student should ask more people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -11406,6 +11605,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "27",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-14",
+                    "question": "Assess the importance of ethical behaviour in this research.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A student plans to interview young people who have experienced family breakdown.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a judgement supported by several ethical principles applied to a sensitive topic with young participants\n5 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4 marks: Assesses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "informed consent",
+                      "confidentiality",
+                      "privacy",
+                      "sensitive research",
+                      "respect"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-14-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Ethical behaviour is essential in this study, because the topic is sensitive and the participants are young people who could be hurt by careless research.\n\nInformed consent matters first. Participants need to know the purpose, what will be asked and that they can skip questions or stop at any time, and a parent or carer should also consent for those under 18. Without this they may feel pressured, particularly by someone they know.\n\nConfidentiality and privacy protect them afterwards. Names should be changed, recordings stored securely and details that could identify a family left out, since information shared among classmates could damage relationships.\n\nThe student must also respect wellbeing by wording questions sensitively, avoiding judgement and telling participants where to find support such as a school counsellor. If a young person discloses a risk of harm, the student cannot promise secrecy and must tell a responsible adult.\n\nEthics also improves the findings, as people answer more honestly when they trust the researcher. It should therefore shape the whole study, not just a consent form.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-14-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Ethics is important because it is a sensitive topic. They should get consent and keep names private.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They should be private.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -11830,6 +12079,55 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-15",
+                    "question": "Evaluate the suitability of a questionnaire and a case study for researching what support one family needs after a child is diagnosed with a disability.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a justified judgement about both methods for this topic, weighing strengths and limitations\n5 marks: Evaluates the topic thoroughly, with clear links and relevant examples\n4 marks: Evaluates the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "questionnaire",
+                      "case study",
+                      "qualitative data",
+                      "research methodology"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-15-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "A case study is far more suitable than a questionnaire for this topic.\n\nA case study examines one person or family in depth over time, often using interviews, observation and documents. It can show how routines, finances and relationships changed, what support the family used and why. This detail matches a question about one family's needs. Its limits are that it takes time, the family may find it intrusive and findings cannot be applied to all families.\n\nA questionnaire asks set questions and is quick to analyse. It suits comparing many families, but with one family the numbers mean little, closed questions may miss what matters and there is no chance to follow up an answer. It could still be useful as a short first step to collect basic facts.\n\nOverall the case study gives rich, valid information about the experience being studied. Its lack of generalisation is acceptable because the aim is to understand one family, not to measure how common something is.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A case study is better because it gives detail about one family. A questionnaire is quick but not detailed.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A case study is good.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -12263,6 +12561,55 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "26",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-16",
+                    "question": "Explain why managing resources is an important part of planning research.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains how managing time and materials affects the quality and completion of research, with examples\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "research proposal",
+                      "time management",
+                      "resources",
+                      "data collection"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-16-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Research uses limited time, money, materials and people, so planning them helps the study to be finished and done well. Setting dates for writing the proposal, collecting data and analysing it means the researcher does not run out of time and rush the conclusions. Checking early that printing, recording equipment or internet access is available avoids delays. Planning also shows whether the aim is realistic: interviewing 40 people may be impossible in three weeks, so the researcher can choose fewer interviews or a questionnaire instead of collecting incomplete data.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-16-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "If you manage time and materials you can finish the research on time.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Time is a resource.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -12390,6 +12737,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "25",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-17",
+                    "question": "Justify a sampling method and a way of presenting findings for this research.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A student is researching which leisure facilities people of different age groups in a town would use.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Justifies an appropriate sampling method and presentation, each linked to the research focus\n4 marks: Justifies the topic with clear links and mostly relevant detail\n3 marks: Justifies parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "stratified sample",
+                      "research focus",
+                      "graph",
+                      "age groups",
+                      "findings"
+                    ],
+                    "linkedOutcomes": [
+                      "H4.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-17-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A stratified sample is appropriate because the focus is on differences between age groups. Children under 12 are left out here because surveying them would need a different method. The student can divide residents into groups such as 12 to 17, 18 to 39, 40 to 64 and 65 and over, and survey people from each in proportion to their numbers in the town, taking enough from any small group to compare it. This stops one group, such as students who are easy to reach, from dominating the results.\n\nA clustered column graph would present the findings well. It places each facility side by side for every age group, using percentages so groups of different size can be compared at a glance. A short written summary should explain the main differences and any reasons participants gave, since a graph alone does not show why.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-17-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A random sample is fair. The results can be put in a graph so they are easy to read.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-17-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Use a graph.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -13775,6 +14172,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-18",
+                    "question": "Justify the two most significant needs of a group you have studied and analyse the implications if they are not met.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Justifies two needs for a named group with strong reasons, and analyses implications for wellbeing if unmet\n6-7 marks: Justifies the topic thoroughly, with clear links and relevant examples\n4-5 marks: Justifies parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "specific needs",
+                      "accommodation",
+                      "health care",
+                      "social inclusion",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-18-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "For people experiencing homelessness, the two most significant needs are secure housing and access to health care.\n\nSecure housing is the most significant because so many other needs depend on it. A stable address and a safe place to sleep make it possible to keep identity documents and medicine, attend appointments, apply for work and stay in school. Without it people are exposed to violence and weather, sleep poorly and cannot plan beyond the next night. Short-term shelter helps in a crisis, but insecure arrangements keep the cycle going and can separate families.\n\nHealth care is the second because people who are homeless often live with both physical illness and mental ill health, which can be a cause and a result of losing housing. Without treatment, wounds and chronic disease worsen, medicines are missed and emergency departments become the only contact. Poor mental health can make it harder to deal with services or keep a tenancy.\n\nIf these needs are unmet, the effects spread: economic wellbeing falls as work becomes impossible, social wellbeing suffers through isolation and stigma, and children's education is disrupted. The community also bears higher costs in crisis services. Food is vital too, but secure housing with health support gives a person the base from which the others can be met, which is why these two are the priority.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-18-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Homeless people need housing and health care. Without housing they are not safe and cannot get a job. Without health care they get sicker.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-18-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They need a house.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -13962,6 +14409,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-19",
+                    "question": "Explain why access to services is important for the wellbeing of a group you have studied.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how several types of service meet the needs of a named group and affect dimensions of wellbeing\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "access to services",
+                      "transport",
+                      "health care",
+                      "education",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-19-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "For people living in rural and remote communities, access to services affects wellbeing because distance can put ordinary support out of reach.\n\nHealth care protects physical wellbeing. Regular visits to a doctor or clinic allow illness to be found early, and telehealth can reduce long trips, although it depends on reliable internet and cannot replace every examination.\n\nTransport links people to everything else. Without it a person who cannot drive may miss appointments, shopping and social events, which reduces independence and can lead to isolation.\n\nEducation and training services help young people stay and gain work, supporting economic wellbeing. When they must leave home to study, families face costs and separation.\n\nCounselling supports emotional wellbeing during droughts or floods, especially where people are reluctant to seek help in a small town. When these services are available, affordable and trusted, rural people can take part in community life and manage setbacks; when they are not, one disadvantage adds to another.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-19-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Rural people need services like doctors and transport. Without them they are less healthy and lonely.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-19-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Services help people.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14087,6 +14584,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "24(a)",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-20",
+                    "question": "Explain the factors that can affect a group's access to the services it needs.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 7,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "7 marks: Explains several factors for a named group and how each limits or improves access to particular services\n4-6 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "access to services",
+                      "language barriers",
+                      "cost",
+                      "location",
+                      "discrimination"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-20-s1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "For people from culturally and linguistically diverse backgrounds who have recently arrived, several factors affect access to health, education, employment and housing services.\n\nLanguage is central. A person who cannot understand a form or explain symptoms may avoid a service or misunderstand advice. Interpreters and translated information improve access when they are offered and people know to ask.\n\nKnowledge of the system matters. Visa status and waiting periods can limit what a person can receive. Services that are familiar to long-term residents, such as Medicare or enrolling a child in school, may be new, so people may not know what they are entitled to.\n\nCulture can affect whether services feel appropriate. Some women may prefer a female health worker, and some communities may be reluctant to discuss mental health.\n\nEconomic factors limit access too. Fees, transport costs and overseas qualifications not being recognised reduce what families can afford.\n\nFinally, discrimination or past experiences with authorities can reduce trust. Where services employ bilingual staff, consult communities and hold sessions in familiar places, these barriers are reduced, and people are more likely to get help early.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-20-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Language makes it hard to use services. Cost is another factor. Some people do not know about services or face discrimination.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-20-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Language is a barrier.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -14161,6 +14708,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-21",
+                    "question": "Explain how government policy or legislation and community organisations address an issue of concern for a group you have studied.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how a named policy or law and a community organisation address a specific issue, linked to equity\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "government policy",
+                      "legislation",
+                      "community organisations",
+                      "equity",
+                      "discrimination"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-21-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "A major issue for people with disability is exclusion from employment and community life.\n\nLegislation addresses it by setting rights. The Disability Discrimination Act 1992 makes it unlawful to treat a person less favourably because of disability in areas such as work, education and access to premises, and employers are expected to make reasonable adjustments. This promotes equity by changing conditions, such as providing a ramp or flexible hours, so that a person can take part on fair terms.\n\nPolicy provides support. The National Disability Insurance Scheme funds supports for eligible people, such as therapy, equipment or help to get to work, based on individual goals, although the rules of the scheme are changing.\n\nCommunity organisations work closer to people. An organisation such as People with Disability Australia provides advocacy and speaks up when rights are not met, and local services can help a person with job applications or advise a workplace.\n\nTogether these address both the barrier and the person's needs, although access still depends on knowing about them and being eligible.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-21-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Disability Discrimination Act stops discrimination and the NDIS gives support. Organisations help people find jobs.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-21-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There are laws.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14347,6 +14944,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "24(b)",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-22",
+                    "question": "Assess the role of government policy and legislation in ensuring equity for a group you have studied.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a justified judgement about the effectiveness of several laws or policies in achieving equity for a named group\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "government policy",
+                      "legislation",
+                      "equity",
+                      "discrimination",
+                      "older people"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-22-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Government policy and legislation play a major role in equity for older people, but they are more effective at setting rights and funding support than at changing everyday attitudes.\n\nThe Age Discrimination Act 2004 makes it unlawful to discriminate because of age in areas including employment and the provision of services. This gives an older worker refused a job or training a way to complain. Its limit is that discrimination can be hidden and hard to prove, and complaining takes confidence.\n\nThe Age Pension provides income for eligible people without enough of their own, supporting economic equity. It helps people meet basic needs, although those who rent privately can still struggle.\n\nAged care policy supports older people to stay at home or move into residential care. The Aged Care Act 2024, which began in November 2025, is built around the rights of the older person. This is an important shift, but equity still depends on enough workers and services, particularly in rural areas, and on people being able to work through the assessment process.\n\nOverall, government action is essential because it creates enforceable rights and shares costs that individuals could not meet. It achieves equity only partly. Community education, advocacy and families are needed so that older people know their rights and are treated with respect, and programs need funding that keeps pace with an ageing population.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-22-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Laws like the Age Discrimination Act and the pension help older people be treated fairly. But discrimination still happens, so it is only partly effective.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-22-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The pension helps.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14711,6 +15358,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "24(a)",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-23",
+                    "question": "Explain a current inequity faced by a group you have studied and propose strategies to address it.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 7,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "7 marks: Explains a specific inequity and its causes for a named group and proposes realistic, linked strategies\n4-6 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "inequity",
+                      "Aboriginal and Torres Strait Islander Peoples",
+                      "health care",
+                      "community control",
+                      "strategies"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-23-s1",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Aboriginal and Torres Strait Islander Peoples continue to have lower life expectancy than other Australians. This inequity is linked to the lasting effects of colonisation and removal of children, poorer access to culturally safe health care, especially in remote areas, and disadvantage in income, housing and education, which affect health.\n\nOne strategy is to expand Aboriginal community controlled health services. Because communities govern them, they can offer care that people trust, employ local workers and follow up chronic disease, so illness is treated earlier.\n\nA second is to grow the Aboriginal health workforce through scholarships and paid training, which improves cultural safety and also creates local jobs.\n\nA third is to improve housing, since overcrowding helps infections spread and makes rest and study difficult.\n\nThese strategies work best when Aboriginal and Torres Strait Islander Peoples decide priorities, as set out in the National Agreement on Closing the Gap, and when funding lasts long enough to show results. Health services alone cannot remove an inequity with social and economic causes.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-23-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Aboriginal people have lower life expectancy. More Aboriginal health services and better housing would help.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-23-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Health is unequal.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14839,6 +15536,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-24",
+                    "question": "Analyse how contributions and advocacy by a group you have studied can influence community attitudes.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses links between contributions, advocacy and changing attitudes for a named group, including limits\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "community attitudes",
+                      "advocacy",
+                      "contributions",
+                      "stereotypes",
+                      "older people"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-24-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Older people can shape community attitudes through what they contribute and through speaking up, because both challenge the stereotype that age means dependence.\n\nMany older people volunteer in schools, emergency services and charities, care for grandchildren so parents can work, and pass on skills and history. When community members see this work, they are more likely to view older people as capable and valuable. Caring within families is often less visible, so its influence on public attitudes may be smaller than its real economic value.\n\nAdvocacy works differently. Organisations representing older people, and individuals who write to representatives or speak to the media, draw attention to problems such as age discrimination in hiring or poor care. This can change how an issue is understood, from a private complaint to a matter of rights, and can lead to policy change, which in turn signals what behaviour is acceptable.\n\nThe two reinforce each other: contributions give advocates evidence that older people add to society. The influence is limited when media show older people mainly as frail or as a cost, or when only confident and healthy people are heard. Contact between generations, such as shared programs in schools and care homes, strengthens the effect, since attitudes change most when people know individuals and not just a group.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-24-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Older people volunteer and care for children, which shows they are useful. Advocacy groups speak up about discrimination. This can change attitudes.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-24-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Older people volunteer.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14905,6 +15652,55 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-25",
+                    "question": "Describe one action a group has taken to improve community attitudes and its effect on the group's wellbeing.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes a specific action by a named group and its effect on wellbeing\n3 marks: Describes the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "community attitudes",
+                      "LGBTQIA+ people",
+                      "inclusion",
+                      "social wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-25-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "LGBTQIA+ people and their supporters hold the Sydney Gay and Lesbian Mardi Gras each year. It began in 1978 as a protest and grew into a public festival and parade that many organisations and families attend. By making diverse people and relationships visible and welcomed, it has helped many in the community become more accepting. This supports social wellbeing through connection and belonging, and emotional wellbeing through pride and reduced isolation, although some people still experience discrimination.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-25-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Mardi Gras shows pride and helps people accept LGBTQIA+ people, so they feel they belong.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-25-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They have a parade.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14972,6 +15768,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-26",
+                    "question": "Explain how community organisations advocate for a group you have studied and how this can positively influence community attitudes.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains several forms of advocacy by organisations for a named group and links each to changed attitudes\n4-7 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "advocacy",
+                      "community organisations",
+                      "community attitudes",
+                      "awareness",
+                      "people with disability"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-26-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Community organisations advocate for people with disability by speaking up with and for them, so that barriers are recognised and removed.\n\nThey advocate for individuals, for example helping a person ask a school or employer for an adjustment or make a complaint. When the adjustment works, others in that setting see what the person can do, which challenges low expectations.\n\nThey advocate for the whole group by making submissions to inquiries, meeting with politicians and campaigning for accessible transport and buildings. Policy changes that follow make participation normal, and everyday contact reduces fear and unfamiliarity.\n\nThey raise awareness through media campaigns, speakers in schools and events around the International Day of People with Disability on 3 December. Hearing people describe their own lives presents disability as part of community diversity and focuses attention on barriers, not on pity.\n\nThey also support people to advocate for themselves through training and peer groups, so that people with disability lead the message. This is important because campaigns that speak only about people can reinforce the idea that they cannot speak for themselves.\n\nThe positive influence is greatest when advocacy is sustained, led by the group and linked to practical change. Awareness alone may not change behaviour, but respectful contact and fair rules together can shift what a community regards as normal.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-26-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Organisations speak up for people with disability, run campaigns and lobby government. This raises awareness so people are more accepting.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-26-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They run campaigns.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -15042,6 +15888,55 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "27(a)",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-27",
+                    "question": "Outline the difference between a biological parent and a social parent, using examples.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 3,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Outlines both clearly with a relevant example of each\n2 marks: Outlines the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "biological parents",
+                      "social parents",
+                      "adoption",
+                      "step-parenting"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-27-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A biological parent contributes genetically to a child, such as a mother and father who conceive a child together. A social parent takes on the parenting role without that biological link, for example through adoption, fostering or becoming a step-parent. A social parent may provide the daily care, guidance and support for a child, and in adoption also gains legal parental responsibility.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-27-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Biological parents share genes with the child and social parents do not, like step-parents.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-27-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A step-parent is one.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15341,6 +16236,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "28",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-28",
+                    "question": "Discuss how legal and social change has affected social parents.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Discusses effects of both legal and social change on social parents, including benefits and continuing difficulties\n6-7 marks: Discusses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Discusses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "social parents",
+                      "legislation",
+                      "community attitudes",
+                      "surrogacy",
+                      "adoption"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-28-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Legal and social change has made social parenting more visible and better protected, although not every social parent is treated in the same way.\n\nLegal change has given some social parents clearer rights. The Adoption Act 2000 (NSW) makes the child's best interests central and supports openness, so adoptive parents often help a child keep some connection with their birth family. This can strengthen the child's sense of identity, but it also asks adoptive parents to manage relationships that may be complex. Since 2010, same-sex couples in New South Wales have been able to adopt. The Surrogacy Act 2010 (NSW) allows altruistic surrogacy and lets the intended parents apply to become the legal parents, giving certainty. Commercial surrogacy remains illegal, and the requirements take time and money.\n\nSocial change has altered beliefs about who makes a family. Blended, same-sex and foster families are now widely recognised, which can reduce stigma and make it easier to seek support from schools and services. Some social parents still face the view that they are not the 'real' parent.\n\nThe two kinds of change do not always move together. A step-parent may do most of the daily caring and be accepted by the community, yet not automatically have legal authority to make major decisions without a court order. Overall, change has been largely positive for security and acceptance, but the degree of recognition depends on the type of social parenting.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-28-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Laws now allow adoption by more people and surrogacy. Society accepts different families more. Some step-parents still do not have legal rights, so there are good and bad effects.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-28-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "More people can adopt now.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16324,6 +17269,55 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-29",
+                    "question": "Explain how the characteristics of a dependant can affect the roles of a parent or carer.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how several characteristics of a dependant change roles, with clear examples\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "dependant",
+                      "roles of parents and carers",
+                      "age",
+                      "disability"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-29-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The age of a dependant changes what a parent does. A baby needs feeding, protection and constant supervision, while with a teenager the role shifts towards guidance, setting limits and supporting independence. Health and disability also matter: a parent of a child with a physical disability may need to help with personal care, attend therapy and advocate at school, which adds the roles of carer and advocate. Temperament has an effect too. A very anxious child may need more reassurance and preparation for change. The number of dependants affects how time and money are shared.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-29-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A baby needs more care than a teenager. A child with a disability needs extra help.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-29-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Babies need feeding.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16452,6 +17446,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-30",
+                    "question": "Analyse how TWO influences affect parenting and caring.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses two influences, showing how each shapes parenting and caring and how they can interact\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "multiculturalism",
+                      "media",
+                      "stereotypes",
+                      "parenting and caring",
+                      "cultural values"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-30-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Culture and the media both shape what parents believe good care looks like, and therefore what they do.\n\nCultural background affects expectations about roles, discipline, independence and the care of older relatives. In some families, grandparents share daily care and adult children are expected to care for parents at home. This can provide practical and emotional support and pass on language and identity. It can also create pressure, especially for a carer who is also in paid work. In a multicultural society, parents may combine practices from their own upbringing with those they see around them, and children raised with different peers may question family expectations, leading to negotiation or conflict.\n\nThe media influences parents through advertising, news, programs and social media. It can give useful information and connect carers who feel isolated, for instance a parent of a child with a rare condition who finds an online group. It can also present narrow ideals, such as the always calm mother or the father who only helps, and alarming stories that make parents more restrictive. Comparing oneself with edited images can reduce confidence.\n\nThe two interact. Media portrayals may support or stereotype a family's culture, affecting how accepted a parent feels. Their strength depends on a parent's confidence, education and support networks: someone with strong networks can weigh advice and keep what suits their dependant, while an isolated new parent may follow it uncritically.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-30-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Culture affects how parents discipline and care for relatives. The media shows ideas about parenting and can make parents worry. Both change what parents do.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-30-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The media affects parents.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17269,6 +18313,55 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "24",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-31",
+                    "question": "Explain how a parent or carer can challenge a social influence and the effect this can have on their wellbeing.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains a specific challenge to a social influence and links it to dimensions of wellbeing\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "social influences",
+                      "gender stereotypes",
+                      "wellbeing",
+                      "parental leave"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-31-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A father can challenge the gender stereotype that mothers are the natural carers by taking a long period of parental leave and becoming the main carer. He might also join a playgroup where most parents are women. This can improve his emotional wellbeing through a close bond with his child and pride in his competence, and reduce pressure on his partner. It may also affect social wellbeing: he may feel left out or be questioned by others, and time away from work can affect income. Over time, his example can help others see caring as a shared role.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-31-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A dad can stay home with the baby, which challenges stereotypes. He may feel happy but left out.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-31-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Dads can care too.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17624,6 +18717,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section I Part B 55 marks Attempt Questions 21–29 Allow about 1 hour and 40 minutes for this part"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-32",
+                    "question": "Analyse how two parenting styles affect the roles of parents and carers.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses two styles, linking each to how roles are carried out and to the effects on the dependant\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "authoritative",
+                      "authoritarian",
+                      "permissive",
+                      "parenting styles",
+                      "discipline"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-32-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Parenting style changes how a parent carries out the roles of guiding, protecting and nurturing.\n\nAn authoritative parent sets clear limits, explains them and listens. In the role of guide, they help a child understand why a rule exists and gradually make decisions. This takes time and patience, but tends to build self-control and confidence, which can make later guidance easier because there is trust.\n\nAn authoritarian parent expects obedience and allows little discussion. The protective role may be carried out firmly and predictably, which can matter where there is danger. However, the nurturing role may suffer if the child feels unheard, and they may comply only when watched or rebel as a teenager, so the parent spends more effort enforcing rules.\n\nThe key difference is whether authority is shared through explanation. No style is used perfectly or all the time, and culture, stress and the child's temperament affect which approach is taken and how the child responds.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-32-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Authoritative parents explain rules so children learn. Authoritarian parents are strict and children may rebel. This changes how parents guide.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-32-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some parents are strict.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17802,6 +18945,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "28",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-33",
+                    "question": "Analyse how legal rights in areas such as health and education can affect the wellbeing of parents, carers and dependants.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses legal rights in more than one area, linking effects on the wellbeing of carers and dependants, including tensions\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "legal rights",
+                      "health and medical decisions",
+                      "education",
+                      "wellbeing",
+                      "best interests"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-33-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Legal rights set who may decide things for a dependant and what support must be given, so they affect the wellbeing of everyone in the relationship.\n\nIn health, parents usually consent to treatment for young children. This lets them act quickly to protect physical wellbeing and gives them security that their role is recognised. As young people mature, they can gain the capacity to make some decisions and to expect privacy. That supports their autonomy and may encourage them to seek help, but a parent may feel anxious or excluded. Courts can intervene where a decision puts a child at serious risk.\n\nIn education, a child has a right to schooling and parents have a duty to make sure they are enrolled and attend. Laws against disability discrimination mean schools must make reasonable adjustments. This can improve a child's intellectual and social wellbeing and reduce stress on carers, although families may still have to advocate hard to obtain them.\n\nFor carers of adults, legal tools such as an enduring guardianship and power of attorney, made while a person has capacity, allow chosen people to act later. This protects the dependant's wishes and reduces conflict. Without them, carers may face delay and distress when decisions are needed.\n\nThe effects are greatest when people know their rights. Rights can also compete, since a carer's wish to protect may conflict with a dependant's wish to choose. Wellbeing is best supported when the law is used to involve the dependant as far as they are able, not simply to decide who wins.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-33-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Parents can make medical decisions, which keeps children healthy. Children have a right to education. Older teenagers can make some choices, which can cause worry for parents.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-33-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Parents have rights.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17868,6 +19061,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "27",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-34",
+                    "question": "Discuss how the responsibilities of a parent or carer can affect the relationship with a dependant.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses how several responsibilities build a positive relationship and also how they can strain it\n5 marks: Discusses the topic thoroughly, with clear links and relevant examples\n4 marks: Discusses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "responsibilities",
+                      "positive relationship",
+                      "trust",
+                      "communication",
+                      "respect"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-34-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Meeting responsibilities can build a relationship because it shows the dependant that they can rely on the carer.\n\nProviding food, safety and health care consistently builds trust. A child whose needs are met is likely to feel secure and to turn to the parent when worried.\n\nGuiding behaviour with clear and fair limits can also strengthen respect, especially when the carer explains decisions and listens. Spending time on play, conversation or shared routines supports communication and belonging.\n\nFor an aged dependant, responsibility includes protecting dignity and involving the person in choices. Doing tasks with them rather than for them can keep the relationship equal.\n\nResponsibilities can also strain the relationship. Enforcing rules may cause conflict in the short term, and an exhausted carer may become impatient or have little time for anything beyond tasks. Support such as respite can help. The way a responsibility is carried out therefore matters as much as whether it is done: care given with warmth and respect builds a relationship, while care that only controls may damage it.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-34-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Looking after needs builds trust. Listening and spending time helps. Sometimes rules cause arguments.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-34-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Care builds trust.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -18231,6 +19474,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "26",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-35",
+                    "question": "Explain how informal and formal support can help parents and carers to fulfil their responsibilities and maintain their own wellbeing.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains both informal and formal support, with examples linked to responsibilities and carer wellbeing\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "informal support",
+                      "formal support",
+                      "respite care",
+                      "carers",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-35-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Informal support comes from family, friends and neighbours. A grandparent collecting a child from school helps a parent meet the child's need for supervision while staying in paid work. A friend who listens can ease stress and isolation. It is usually flexible and free, but depends on relationships and others' time.\n\nFormal support is provided by organisations and government. A child and family health nurse can advise a new parent on feeding and sleep, building the skills needed to care safely. Respite care lets a carer of a person with disability rest, attend their own appointments or see friends, which protects physical and emotional health and helps them keep caring. Payments such as Carer Payment or Carer Allowance, for those eligible, reduce financial pressure.\n\nUsed together, the two cover different needs: informal help for everyday gaps and formal services for expertise and longer breaks.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-35-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Family can mind children and services like respite give carers a break. This lowers stress.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-35-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Grandparents help.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18469,6 +19762,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section I, Part B (55 marks). Attempt Questions 21–29. Allow about 1 hour and 40 minutes for this part."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-36",
+                    "question": "Assess the impact that accessing formal support services can have on the wellbeing of young carers.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a justified judgement about impacts on several dimensions of wellbeing of young carers, including limits\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "young carers",
+                      "formal support",
+                      "respite care",
+                      "education",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H2.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-36-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Formal support can greatly improve the wellbeing of young carers, but only if it reaches them and fits their lives.\n\nEducation support is important. Young carers may miss school or be too tired to study. A school that understands their role can offer flexible deadlines or tutoring, and some bursaries help with costs. This protects intellectual wellbeing and later economic opportunity.\n\nRespite and in-home services can take over some care, giving time for sleep, sport and friends. That supports physical and social wellbeing and lets the young person be a young person for a while.\n\nCounselling and peer programs, such as those available through the government's Carer Gateway program, offer a place to talk and to meet others in the same situation. This can reduce isolation, worry and guilt, supporting emotional wellbeing.\n\nThere are limits. Many young people do not see themselves as carers, so they never look for services. Some families fear that asking for help will lead to children being removed, or do not want outsiders at home. Services may have waiting lists, be far away or be designed for adults. A short break has little lasting effect if the household still depends on the young person every day.\n\nOverall the potential impact is high, particularly when support is given to the whole family and reduces the young person's load, rather than only helping them cope with it. Early identification by schools and health workers is what turns available services into real benefits.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-36-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Formal services like respite and counselling help young carers rest and feel less alone. But many do not know about them, so the impact is limited.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-36-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Counselling helps.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -18604,6 +19947,55 @@
                     "hscQuestionNumber": "30(c)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-cafs-practice-37",
+                    "question": "Explain the role of legislation in protecting individuals and families, referring to ONE law.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains how legislation protects, using a named law and its effect\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "legislation",
+                      "protection",
+                      "domestic violence",
+                      "apprehended violence order"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-37-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Legislation sets rules that everyone must follow and gives ways to enforce them, which protects people who may be at risk. For example, the Crimes (Domestic and Personal Violence) Act 2007 (NSW) allows a court to make an apprehended violence order that restricts what a person can do towards someone who fears violence or harassment. Breaking the order is a crime, so police can act. The law also shows that violence in families is not acceptable, which encourages people to seek help and supports a safer community.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-37-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Laws protect people, like apprehended violence orders that stop someone coming near.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-37-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Laws keep people safe.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19017,6 +20409,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-38",
+                    "question": "Analyse how community organisations interact with governments to support and protect individuals and families.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses the two-way relationship between organisations and governments, with examples and effects on families\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "community organisations",
+                      "government",
+                      "funding",
+                      "advocacy",
+                      "families"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-38-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Community organisations and governments depend on each other: governments have money and law-making power, while organisations have local knowledge and relationships.\n\nOne link is funding and delivery. Governments contract non-government organisations to run services such as family support, emergency accommodation and foster care. This lets support reach families through agencies they may trust more than a department. In return the organisation must meet standards and report results, which protects clients, although short funding periods can make services unstable and lead staff to leave.\n\nA second link is information. Organisations see emerging needs first, such as more families seeking food relief as rents rise. Their data and submissions can change policy and direct resources.\n\nA third is protection. Workers in many organisations have obligations to report children at risk of significant harm, and they then work with the Department of Communities and Justice and police. Shared action can keep a child safer than any one body could, provided information moves quickly and roles are clear.\n\nThe fourth is advocacy. Organisations also criticise government when policy harms people. This can cause tension when the same government funds them, yet it is an important check.\n\nOverall the interaction widens what is possible. Families benefit most when services are coordinated and funding is secure, and they can fall through gaps when each body assumes another is acting.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-38-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Governments fund organisations to run services, and organisations tell governments what people need. Together they help families, for example with housing and child protection.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-38-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Governments give money to charities.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -19266,6 +20708,55 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "30(c)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-39",
+                    "question": "Assess how effectively NSW child protection legislation protects children.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement about current NSW child protection law, with strengths and limits\n5 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4 marks: Assesses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Children and Young Persons (Care and Protection) Act 1998",
+                      "mandatory reporting",
+                      "Working With Children Check",
+                      "best interests"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-39-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "NSW child protection law provides a strong framework, but it cannot protect every child by itself.\n\nThe Children and Young Persons (Care and Protection) Act 1998 makes the safety, welfare and wellbeing of the child paramount. It requires some professionals, such as teachers, nurses and police, to report suspected risk of significant harm, so concerns are more likely to reach child protection workers. It also allows care plans and court orders when a child cannot safely stay at home.\n\nPrevention is supported by the Working With Children Check under the Child Protection (Working with Children) Act 2012, which stops people with certain histories from child-related work.\n\nThe limits lie in practice. Abuse is often hidden, a check only reflects known history, and high caseloads and worker shortages can delay responses. Aboriginal children remain over-represented in out-of-home care, which is linked to past removals and ongoing disadvantage and shows that protecting children must also respect family and culture.\n\nOverall the law is effective in setting duties and powers, but its results depend on resources, early family support and people recognising and reporting harm.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-39-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Care and Protection Act and mandatory reporting help protect children, but some abuse is hidden, so it is not fully effective.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-39-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Teachers must report abuse.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19389,6 +20880,55 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-40",
+                    "question": "Describe the community's role in providing for the wellbeing of children.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes several community contributions, each linked to children's wellbeing\n3 marks: Describes the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "children’s services",
+                      "schools",
+                      "leisure activities",
+                      "not-for-profit organisations"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-40-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The community provides many settings that support children. Children's services such as long day care give supervision and early learning while parents work, supporting safety and intellectual development. Schools and out-of-school-hours care provide education, routine and friendships. Leisure activities such as sports clubs and library programs build physical skills, confidence and a sense of belonging. Not-for-profit organisations offer family support, mentoring or help with school costs for children who might otherwise miss out.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-40-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Communities have child care, schools and sport that help children learn and make friends.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-cafs-practice-40-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Schools help children.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19809,6 +21349,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-41",
+                    "question": "Explain the government's role in regulating the rights of young people, such as through school, driving and age laws.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains the reasons for and effects of regulation in several areas\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "young people",
+                      "school attendance",
+                      "driver licensing",
+                      "social media",
+                      "legislation"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-41-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Governments regulate young people's rights to balance protection with growing independence.\n\nSchool attendance laws in New South Wales require young people to complete Year 10 and then stay in school, training or work until they turn 17. This protects their education and future employment, though it limits their choice to leave.\n\nDriver licensing allows a learner licence from 16, followed by provisional stages with conditions. Experience is built gradually to reduce the risk of crashes for drivers and others.\n\nAge limits of 18 for buying alcohol or tobacco and for gambling recognise that these can cause serious harm, and sellers can be penalised.\n\nSince December 2025, federal law has required certain social media platforms to take reasonable steps to stop people under 16 having accounts, aiming to reduce online harm. Rights therefore expand with age as young people are considered able to take on responsibility.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-41-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The government sets age limits for driving, alcohol and school to keep young people safe.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-41-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "You must be 18 to drink.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20043,6 +21633,55 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-42",
+                    "question": "Discuss the meaning and purpose of adolescent rites of passage.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Discusses meaning and purpose with examples, including positive and harmful aspects\n4 marks: Discusses the topic with clear links and mostly relevant detail\n3 marks: Discusses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "rites of passage",
+                      "identity",
+                      "belonging",
+                      "adulthood"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.1"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-42-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A rite of passage is an event or ceremony that marks a move from one stage of life to another. For adolescents it signals growing maturity, as with a bar or bat mitzvah, an 18th birthday, finishing school or getting a driver's licence. These can strengthen identity and belonging, pass on values and show the young person that new responsibilities are expected. They can also create pressure. Some informal rites involve binge drinking, risky driving or hazing, and a young person whose family cannot afford a celebration may feel left out. Their value depends on whether they support the young person's safety and sense of worth.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-cafs-practice-42-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Rites of passage show a young person is growing up, like turning 18. Some can be risky.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-42-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Turning 18 is one.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20288,6 +21927,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II 25 marks Attempt ONE question from Questions 30–32 Allow about 45 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-cafs-practice-43",
+                    "question": "Analyse how differing expectations of young females and young males can affect them as they gain rights and responsibilities.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses effects of gendered expectations on both, with links to opportunities and wellbeing\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "gender expectations",
+                      "young females",
+                      "young males",
+                      "opportunities",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.3"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-43-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Although young women and men usually have the same legal rights, expectations about gender can affect how those rights are used.\n\nSome families give daughters more household and caring tasks and stricter limits on going out, in the name of safety. This may build skills but reduce independence and time for study or leisure.\n\nSome young men are expected to be tough, to earn well and to take risks. This may give them more freedom, yet it can contribute to dangerous driving or reluctance to ask for help with mental health.\n\nAt school and work, ideas about suitable subjects and jobs can narrow choices for both, such as discouraging girls from engineering or boys from childcare, which affects later income.\n\nThe effects vary with culture, family and individual confidence, and expectations are changing. Where young people are given similar responsibilities and encouraged to choose by interest and ability, both gain wider opportunities and better wellbeing.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-cafs-practice-43-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Girls may get more chores and rules, while boys may be expected to be tough. This affects their choices.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-43-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Boys and girls are treated differently.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20469,6 +22158,56 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II (25 marks). Attempt ONE question from Questions 30–32. Allow about 45 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-cafs-practice-44",
+                    "question": "Explain how ONE named community support organisation provides for the wellbeing of young people.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how a named organisation's services meet young people's needs across dimensions of wellbeing\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "community support organisation",
+                      "ReachOut",
+                      "mental health",
+                      "young people",
+                      "wellbeing"
+                    ],
+                    "linkedOutcomes": [
+                      "H3.2"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-cafs-practice-44-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "ReachOut Australia is a not-for-profit organisation that supports young people's mental health mainly online.\n\nIt provides articles and tools about stress, study, relationships and identity. Young people can learn what they are experiencing and try strategies, which supports emotional wellbeing and decision making.\n\nIts PeerChat service offers free, anonymous one-on-one online chat with a peer worker for people aged 16 to 25, at set times. Talking with someone who has had similar experiences can reduce isolation and support social wellbeing.\n\nBecause it is free and its website can be read at any time, it can reach people who are embarrassed, live far from services or are not ready to speak face to face. It also helps them find further support when they need it.\n\nIt does not replace a doctor, psychologist or emergency service, and it relies on internet access, but it is a useful early step that encourages young people to seek help.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-cafs-practice-44-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "ReachOut gives online information and chat so young people feel supported with mental health.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-cafs-practice-44-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "ReachOut is a website.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
