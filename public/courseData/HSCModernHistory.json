@@ -18125,6 +18125,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option B: China 1927−1949",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-34",
+                    "question": "Explain how Mao Zedong's military and political leadership helped the CCP survive and grow between 1927 and 1945.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how both Mao's military and political leadership helped the CCP survive and grow between 1927 and 1945, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Jiangxi Soviet",
+                      "guerrilla warfare",
+                      "Zunyi Conference",
+                      "peasants",
+                      "Mao Zedong Thought"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-34-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Mao's military leadership kept the CCP alive when it was far weaker than the KMT. After the party was crushed in the cities in 1927, Mao took survivors to remote rural bases, which led to the Jiangxi Soviet. There the Red Army used guerrilla warfare, drawing larger KMT forces into hostile country before striking. After heavy losses under other leaders, the Zunyi Conference of January 1935 raised Mao's standing, and mobile tactics helped the remaining troops escape on the Long March.\n\nMao's political leadership then turned survival into growth. Mao argued that peasants, not only urban workers, could drive a revolution in China. Land redistribution in Jiangxi and rent reductions during the war with Japan gave poor villagers a reason to support the party. In Yan'an, the Rectification Movement imposed unity around Mao's ideas, and in 1945 Mao Zedong Thought was written into the party constitution. As a result, a hunted movement became a disciplined party with a mass rural base.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-34-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Mao took the communists into the countryside after 1927 and used guerrilla tactics against the KMT. Mao also won over peasants by giving them land, so more people joined the party.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-34-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mao was the leader of the CCP.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18380,6 +18430,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — National Studies"
+                  },
+                  {
+                    "id": "prompt-mh-practice-35",
+                    "question": "Analyse how and why CCP ideology moved away from the Soviet model of revolution between 1927 and 1945.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses in detail both how CCP ideology moved away from the Soviet model and why this occurred between 1927 and 1945, using specific, accurate evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Marxism-Leninism",
+                      "urban workers",
+                      "peasantry",
+                      "mass line",
+                      "Rectification Movement"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-35-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "In the 1920s the CCP followed Marxism-Leninism as interpreted by Moscow. Revolution was expected to come from urban workers led by a disciplined party, with guidance from the Comintern.\n\nThe first reason for movement away from this model was failure. In 1927 the KMT destroyed much of the party in Shanghai and other cities, and later attempts to seize urban centres also collapsed. China's industrial working class was small, while most people lived in villages. Mao therefore argued that the poor peasantry could be the main force of revolution, with rural bases gradually surrounding the cities. Land reform and guerrilla war became central to communist thinking, not just temporary tactics.\n\nThe second reason was the struggle for leadership. Soviet-trained leaders lost authority after defeat in Jiangxi, which let Mao claim that theory had to fit Chinese conditions. The Japanese invasion strengthened this claim, because the party could present class struggle and national resistance as one cause.\n\nIn Yan'an these ideas became a system. The mass line taught cadres to gather the people's concerns and return them as policy, while the Rectification Movement from 1942 punished dissent and made Mao's writings compulsory study. By 1945 Mao Zedong Thought was in the party constitution. The CCP had not rejected Marxism-Leninism, since it kept one-party discipline and the goal of socialism. However, it had changed who would make the revolution and where it would begin.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-35-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The CCP first followed the Soviet idea that city workers would lead the revolution. After being defeated in the cities in 1927, Mao focused on peasants instead because most Chinese people lived in rural areas.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-35-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The CCP believed in communism.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18515,6 +18615,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option B: China 1927−1949",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-36",
+                    "question": "Explain ONE political consequence and ONE social consequence of the Long March of 1934–1935.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly one political and one social consequence of the Long March, linking each to the event with specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Zunyi Conference",
+                      "Red Army",
+                      "Yan'an",
+                      "peasants",
+                      "Shaanxi"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-36-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "A political consequence of the Long March was the rise of Mao within the CCP. The Red Army suffered terrible losses soon after leaving Jiangxi in October 1934, especially at the Xiang River. At the Zunyi Conference in January 1935, the leaders responsible for military planning, including Bo Gu and the Comintern adviser Otto Braun, were criticised. Mao joined the inner leadership and gained growing control of strategy. When the survivors reached Shaanxi in October 1935, Mao's position was much stronger, although rivals such as Zhang Guotao remained.\n\nA social consequence was a closer relationship between the CCP and rural people. The march crossed many poor provinces, and troops were told to pay for goods and treat peasants with respect. In some places they punished landlords and shared out grain. Contact was not always friendly, but the party used these experiences to present itself as the peasants' army. The survivors' shared hardship also created a tightly bonded group who carried values of sacrifice and equality into the society built at Yan'an.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-36-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Long March made Mao more powerful because other leaders were blamed for losses at Zunyi. It also let the communists meet peasants in many provinces and spread their ideas to them.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-36-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Long March was a long retreat from the KMT.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -18718,6 +18868,56 @@
                     "hscQuestionNumber": "6(a)",
                     "hscSection": "Section II — National Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-37",
+                    "question": "Analyse the differences between the aims and strategies of the KMT/GMD and the CCP in responding to Japanese aggression from 1931 to 1945.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses in detail differences between both the aims and the strategies of the KMT/GMD and the CCP in responding to Japan from 1931 to 1945, using specific, accurate evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Chiang Kai-shek",
+                      "Xi'an Incident",
+                      "Second United Front",
+                      "Chongqing",
+                      "guerrilla warfare"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-37-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The KMT and CCP both claimed to defend China, but each also aimed to outlast the other. After Japan seized Manchuria in 1931, Chiang Kai-shek believed that China was too weak to fight and that the communists had to be defeated first. The KMT's aim was to unify the country under its rule before confronting Japan. The CCP, fighting for survival, called for immediate resistance. This gave it patriotic appeal and pressured the KMT to end its attacks.\n\nThe Xi'an Incident of December 1936, when Chiang was detained by Zhang Xueliang, pushed the two sides towards the Second United Front in 1937. Even then their strategies differed. As the recognised government, the KMT had to defend cities and territory. It committed its best troops to conventional battles such as Shanghai in 1937, suffered huge losses and withdrew to Chongqing. From there it traded space for time and later relied on support from the United States.\n\nThe CCP mostly used guerrilla warfare behind Japanese lines, combined with rent reduction and village organisation. The Hundred Regiments Offensive of 1940 was a rare large campaign, and Japanese reprisals encouraged a return to smaller operations. This strategy built rural bases as well as resisting Japan.\n\nCooperation largely broke down after KMT forces attacked the communist New Fourth Army in January 1941. The KMT therefore carried most of the conventional fighting and was weakened by it, while the CCP used resistance to expand its political reach.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-37-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Chiang wanted to defeat the communists before fighting Japan, while the CCP called for resistance straight away. The KMT fought large battles for cities, but the communists mainly used guerrilla attacks in the countryside.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-37-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both sides fought against Japan.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18790,6 +18990,56 @@
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option B: China 1927−1949"
+                  },
+                  {
+                    "id": "prompt-mh-practice-38",
+                    "question": "Explain how life in the communist base at Yan'an was changed by CCP social reforms and by political control between 1936 and 1945.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how both social reforms and political control changed life at Yan'an between 1936 and 1945, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "rent reduction",
+                      "literacy",
+                      "Rectification Movement",
+                      "self-criticism",
+                      "cadres"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-38-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "CCP social reforms changed the lives of many poor villagers around Yan'an. During the United Front the party limited the seizure of land and instead introduced rent reduction and lower interest on debts, which eased the pressure on peasants. Winter schools and simple reading classes improved literacy, while women's associations encouraged women to take part in production and village affairs. When the KMT blockade caused shortages, soldiers and cadres were ordered to grow food and make cloth, which reduced the burden on farmers and promoted an image of equality.\n\nPolitical control also became much tighter. The Rectification Movement, launched in 1942, required members to study approved texts and take part in self-criticism. Writers were told that art must serve the revolution, and critics such as Wang Shiwei were publicly denounced. Searches for supposed spies led to forced confessions. Life at Yan'an therefore offered many peasants practical improvements, but party members and intellectuals lost much of their freedom to question the leadership.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-38-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The communists lowered rents and taught peasants to read, which made life better for the poor. They also made party members study Mao's writings and criticise themselves, so there was less freedom.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-38-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Yan'an was the communist base.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -18995,6 +19245,56 @@
                     "hscQuestionNumber": "5(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option B: China 1927−1949"
+                  },
+                  {
+                    "id": "prompt-mh-practice-39",
+                    "question": "Assess the importance of military strategy, compared with economic conditions, in the communist victory of 1949.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the importance of military strategy compared with economic conditions in the communist victory, supporting a clear judgement with specific, accurate evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "People's Liberation Army",
+                      "Manchuria",
+                      "Huaihai Campaign",
+                      "hyperinflation",
+                      "land reform"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-39-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Military strategy was the immediate reason for the communist victory, but economic conditions made that strategy far more effective.\n\nIn 1946 the KMT had larger forces and better equipment. It spread them across cities and railway lines, especially in Manchuria, where garrisons became isolated. The People's Liberation Army gave up places it could not hold, including Yan'an in 1947, and concentrated on destroying enemy units. In Manchuria, forces under Lin Biao then moved to large conventional operations. The Liaoshen, Huaihai and Pingjin campaigns of 1948 and 1949 destroyed or absorbed many of Chiang's best armies. Without these victories, the KMT could probably have held much of China.\n\nEconomic conditions explain why KMT resistance collapsed so quickly. Heavy printing of money caused hyperinflation, which ruined salaries and savings. The gold yuan currency introduced in August 1948 soon failed, and people who had handed over gold and foreign currency felt cheated. The urban middle class lost faith in the government, while poorly paid soldiers deserted or surrendered. In the countryside, communist land reform gave many peasants a reason to supply recruits, food and transport. In the Huaihai Campaign, huge numbers of civilian labourers carried supplies for the PLA.\n\nThe two factors were therefore closely connected. Economic failure weakened the KMT, but it did not decide who would replace it. Military strategy was more important because it turned discontent into the capture of territory, although it relied on the support and supplies that economic conditions helped to create.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-39-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The communists used good tactics and won big battles like Huaihai, which destroyed KMT armies. Inflation was also important because people in the cities stopped supporting Chiang's government.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-39-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The communists won the civil war in 1949.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -19239,6 +19539,56 @@
                     "hscQuestionNumber": "7(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option D: Indonesia 1945−2005"
+                  },
+                  {
+                    "id": "prompt-mh-practice-40",
+                    "question": "Explain how tensions under Guided Democracy led to the coup attempt of 1965, and how its failure changed who held power in Indonesia by 1968.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains in detail how tensions under Guided Democracy led to the 1965 coup attempt and how its failure changed who held power by 1968, using specific, accurate detail\n4-7 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "Guided Democracy",
+                      "PKI",
+                      "30 September Movement",
+                      "Suharto",
+                      "Supersemar"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-40-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Under Guided Democracy, Sukarno balanced two powerful rivals, the army and the Indonesian Communist Party (PKI). By 1965 this balance was breaking down. The PKI claimed millions of members, supported land seizures in Java and called for an armed people's force, which alarmed army leaders. The economy was failing, with extreme inflation and shortages made worse by spending on Confrontation with Malaysia. Sukarno's collapse in August 1965 raised fears about who would rule next, while rumours spread that a council of generals planned to seize power.\n\nOn the night of 30 September 1965, a group calling itself the 30 September Movement abducted and killed six senior generals. Its leaders, including Lieutenant Colonel Untung, said they were protecting Sukarno. Historians still debate how far PKI leaders were involved.\n\nThe movement failed within about a day. Major General Suharto, commander of the strategic reserve, took control of Jakarta and the army blamed the whole PKI. Mass killings of communists and suspected supporters followed, with estimates commonly of at least 500,000 deaths. This destroyed the party and removed the force Sukarno had used to balance the army.\n\nOn 11 March 1966 Sukarno signed the order known as Supersemar, which Suharto used to ban the PKI and arrest ministers. Suharto became acting president in 1967 and president in 1968. Power had moved from Sukarno's balancing system to a government dominated by the army.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-40-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The army and the PKI were rivals under Sukarno and the economy was in trouble. After some generals were killed, Suharto blamed the communists, crushed the PKI and then replaced Sukarno as president.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-40-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some generals were killed in 1965.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19430,6 +19780,56 @@
                     "hscQuestionNumber": "8(a)",
                     "hscSection": "Section II — National Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-41",
+                    "question": "Explain why the army and Muslim organisations opposed the PKI, and how they worked together against it in 1965–1966.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly why both the army and Muslim organisations opposed the PKI and how they worked together against it in 1965–1966, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "PKI",
+                      "Nahdlatul Ulama",
+                      "Ansor",
+                      "land reform",
+                      "Suharto"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-41-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The army opposed the PKI because the party threatened its political power. Officers remembered the Madiun uprising of 1948 and feared the PKI's call for an armed people's force that they would not control. The army also managed nationalised businesses, so communist influence in unions challenged its economic interests.\n\nMuslim organisations had different reasons. Many regarded communism as hostile to religion. In East and Central Java, PKI campaigns to enforce land reform affected landowners linked to Nahdlatul Ulama and Islamic schools, causing violent clashes before the coup attempt.\n\nAfter the generals were killed, these groups found a common purpose. Forces under Suharto spread propaganda blaming the PKI, arrested suspects and encouraged civilian action. In many areas soldiers provided weapons, transport or lists of names, while members of Ansor, the Nahdlatul Ulama youth wing, joined in detentions and mass killings. Muslim students also joined protests demanding that the party be banned. This cooperation destroyed the PKI and helped the army take power, although Muslim groups gained less political influence than they had hoped.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-41-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The army saw the PKI as a rival for power, and Muslim groups disliked communism because it seemed against religion. After the coup attempt they both helped to attack and kill communists.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-41-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The army did not like the communists.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -19696,6 +20096,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option D: Indonesia 1945−2005",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-42",
+                    "question": "Analyse how the New Order's emphasis on stability and development shaped Indonesia's politics, economy and foreign policy between 1966 and 1990.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses in detail how the emphasis on stability and development shaped politics, the economy and foreign policy between 1966 and 1990, using specific, accurate evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Pancasila",
+                      "dwifungsi",
+                      "Golkar",
+                      "Repelita",
+                      "ASEAN"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-42-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The New Order claimed that Indonesia needed order before it could prosper. This idea, presented as loyalty to Pancasila, justified authoritarian politics and guided economic and foreign policy.\n\nIn politics, stability meant limiting competition. Under dwifungsi, or dual function, the armed forces held seats in parliament and posts throughout the administration. Golkar, the government's electoral organisation, won every election from 1971 with help from officials and the military. In 1973 the other parties were merged into two, and critics faced censorship or arrest. Elections therefore gave an appearance of consent without real risk to Suharto.\n\nIn the economy, development was the regime's main claim to legitimacy. Western-trained economists controlled inflation, welcomed foreign investment and planned growth through five-year plans called Repelita. Oil income in the 1970s paid for schools, roads and farming programs, and Indonesia announced rice self-sufficiency in the mid-1980s. Poverty fell greatly, but corruption and favours to Suharto's family and associates also grew.\n\nIn foreign policy, the regime sought calm borders and access to aid. It ended Confrontation with Malaysia in 1966, helped found ASEAN in 1967 and improved ties with the United States and Japan. The invasion of East Timor in 1975 also reflected fear of instability and communism, yet it brought violence and lasting criticism.\n\nStability and development supported each other for decades. However, the system depended on continued growth and left few peaceful ways to challenge abuse of power.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-42-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The New Order used the army and Golkar to control politics so the country would be stable. It brought in foreign investment to grow the economy and joined ASEAN to improve relations with neighbours.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-42-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Suharto led the New Order.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19765,6 +20215,56 @@
                     "hscQuestionNumber": "8(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option D: Indonesia 1945−2005"
+                  },
+                  {
+                    "id": "prompt-mh-practice-43",
+                    "question": "Explain why separatist resistance continued under the New Order in TWO of the following: Aceh, East Timor, West Papua (Irian Jaya).",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly why separatist resistance continued under the New Order in two of the listed regions, using specific, accurate detail for each\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Free Aceh Movement",
+                      "natural gas",
+                      "Fretilin",
+                      "Santa Cruz massacre",
+                      "Jakarta"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-43-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "In Aceh, resistance continued because many people felt that Jakarta had broken its promises and taken their wealth. Aceh had a strong Islamic identity and had been promised special status after an earlier rebellion, but the New Order centralised power. Large natural gas exports from the 1970s brought little benefit to most local people. In 1976 Hasan di Tiro founded the Free Aceh Movement. Harsh military operations from about 1990, including killings and torture, weakened the fighters but increased local anger and support for independence.\n\nIn East Timor, resistance continued because Indonesian rule was imposed by force. The former Portuguese colony was invaded in December 1975 and annexed in 1976. Very large numbers died from violence, hunger and disease during the occupation. Fretilin and its armed wing kept fighting from the mountains, while the Church and students sustained civilian protest. The Santa Cruz massacre in Dili in November 1991 was filmed, which strengthened international support. In both regions, repression meant to end separatism gave people further reasons to resist.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-43-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "In Aceh, people were angry that profits from gas went to Jakarta and that the army was violent. In East Timor, people resisted because Indonesia had invaded in 1975 and many people were killed.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-43-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some regions wanted independence from Indonesia.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19957,6 +20457,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "8(b)",
                     "hscSection": "Section II — National Studies"
+                  },
+                  {
+                    "id": "prompt-mh-practice-44",
+                    "question": "Explain how the Asian financial crisis helped to force Suharto's resignation in May 1998, and ONE political consequence of the resignation by 1999.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how the Asian financial crisis helped force Suharto's resignation and one political consequence of it by 1999, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Asian financial crisis",
+                      "rupiah",
+                      "IMF",
+                      "Trisakti",
+                      "B. J. Habibie"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-44-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The Asian financial crisis of 1997 destroyed the New Order's main claim to rule, which was economic growth. The rupiah lost most of its value, companies could not repay foreign loans, and prices and unemployment rose sharply. Suharto accepted IMF assistance but protected businesses connected to family and friends, so corruption became a focus of anger. When fuel prices were raised in May 1998, student protests spread. On 12 May four students were shot dead at Trisakti University in Jakarta. Riots followed in which many people died and Chinese Indonesians were attacked. Ministers resigned, students occupied the parliament building, and political and military leaders withdrew their support. Suharto resigned on 21 May.\n\nOne political consequence was a rapid opening of the political system. The new president, B. J. Habibie, released many political prisoners, eased controls on the press and allowed new parties to form. In June 1999 Indonesia held its first free national election since 1955, with 48 parties competing. Golkar lost its guaranteed control of government.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-44-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The financial crisis made the rupiah collapse and prices rise, so people protested against Suharto until the president resigned. Afterwards Habibie took over and Indonesia held free elections in 1999.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-44-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Suharto resigned in 1998.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20026,6 +20576,56 @@
                     "hscQuestionNumber": "8(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option D: Indonesia 1945−2005"
+                  },
+                  {
+                    "id": "prompt-mh-practice-45",
+                    "question": "Assess how effectively Indonesian governments responded to political, economic and social challenges between 1998 and 2004.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses how effectively governments responded to political, economic and social challenges between 1998 and 2004, supporting a clear judgement with specific, accurate evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Reformasi",
+                      "decentralisation",
+                      "Abdurrahman Wahid",
+                      "Bali bombings",
+                      "Susilo Bambang Yudhoyono"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-45-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Indonesian governments responded most effectively to political challenges, while their economic and social responses were slower and uneven.\n\nThe main political challenge of Reformasi was to replace authoritarian rule without the country breaking apart. Free elections were held in 1999, and decentralisation laws passed that year moved money and authority to local governments. The armed forces lost their reserved seats in parliament by 2004. Conflict between President Abdurrahman Wahid and parliament led to Wahid's removal in 2001, but power passed peacefully to Megawati Sukarnoputri. In 2004 Susilo Bambang Yudhoyono won the first direct presidential election. These were major achievements for a new democracy.\n\nEconomic responses were partly effective. Collapsed banks were rescued or restructured, inflation fell and growth returned. However, the cost left a heavy public debt, many people remained poor and corruption was still widespread. A corruption eradication commission was established only at the end of the period.\n\nSocial conflict was the weakest area. Fighting between Christians and Muslims in Maluku and Central Sulawesi killed thousands, and governments were slow to protect civilians. Peace agreements supported by Jakarta in 2001 and 2002 reduced the violence. After the Bali bombings of October 2002 killed 202 people, police arrested and prosecuted many of those responsible. In Aceh, however, martial law was declared in 2003 and the conflict was unresolved in 2004.\n\nOverall, the responses were moderately effective. They secured democracy and prevented national collapse, but left corruption, poverty and regional conflict only partly addressed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-45-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Governments held free elections in 1999 and 2004, so democracy improved. The economy slowly recovered, but corruption continued and there was still religious violence and terrorism such as the Bali bombings.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-45-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Indonesia had problems after Suharto.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -20101,6 +20701,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option D: Indonesia 1945−2005",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-46",
+                    "question": "Explain how the strategies used in Indonesian foreign policy changed from Sukarno to Suharto. In your answer, refer to the 'free and active' policy that both claimed to follow.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how foreign policy strategies changed from Sukarno to Suharto, with reference to the 'free and active' policy and specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "free and active",
+                      "Bandung Conference",
+                      "Confrontation",
+                      "ASEAN",
+                      "West Irian"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-46-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Both presidents said Indonesia followed a 'free and active' policy, meaning that it would join neither Cold War bloc but would still take part in world affairs. They pursued it in very different ways.\n\nSukarno's strategy was public and increasingly confrontational. Indonesia hosted the Bandung Conference of Asian and African nations in 1955 to promote solidarity against colonialism. Sukarno then used military pressure, along with diplomacy, to gain West Irian from the Dutch, and launched Confrontation against Malaysia in 1963. By 1965 Indonesia had left the United Nations and moved close to China, so it seemed less neutral.\n\nSuharto's strategy was quieter and aimed at regional stability and economic recovery. Confrontation ended in 1966, Indonesia returned to the United Nations and it helped establish ASEAN in 1967. Relations with China were frozen, while Western aid and investment were welcomed. Force was still used in East Timor in 1975, but cooperation generally replaced public challenge. Indonesia was therefore formally non-aligned under Suharto while leaning towards the West in practice.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-46-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Sukarno opposed colonialism and used Confrontation against Malaysia. Suharto ended this conflict, joined ASEAN and became friendlier with Western countries in order to get aid and investment for the economy.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-46-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Indonesia wanted to be independent in world affairs.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20231,6 +20881,56 @@
                     "hscQuestionNumber": "7(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option D: Indonesia 1945−2005"
+                  },
+                  {
+                    "id": "prompt-mh-practice-47",
+                    "question": "Explain how events in East Timor between 1975 and 1999 affected Indonesia's relations with Australia.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains clearly how events in East Timor between 1975 and 1999 affected Indonesia's relations with Australia, using specific, accurate detail\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "East Timor",
+                      "Balibo",
+                      "Timor Gap Treaty",
+                      "INTERFET",
+                      "security agreement"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-47-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "East Timor strained public opinion between the two countries, even while governments tried to cooperate. In October 1975 five journalists working for Australian television were killed at Balibo, shortly before Indonesia's full invasion. This caused lasting anger in Australia. However, Australian governments valued stable relations with Jakarta and formally recognised Indonesian rule. The Timor Gap Treaty of 1989 allowed both countries to share seabed oil and gas, and a security agreement followed in 1995.\n\nThe relationship broke down in 1999. After East Timor voted for independence, militias supported by parts of the Indonesian military killed civilians and destroyed towns. Australia led INTERFET, the United Nations-approved force sent to restore order. Many Indonesians saw this as interference and betrayal, and Jakarta cancelled the 1995 agreement. Years of careful cooperation were therefore replaced by deep mistrust.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-47-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Australians were angry when journalists were killed at Balibo in 1975. In 1999 Australia led troops into East Timor after the independence vote, which upset Indonesia and damaged relations.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-47-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Australia sent troops to East Timor.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -20317,6 +21017,56 @@
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989"
+                  },
+                  {
+                    "id": "prompt-mh-practice-48",
+                    "question": "Explain how early Cold War rivalry affected Iran in the period 1945–1953. In your answer, refer to the Azerbaijan crisis and the 1953 coup.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how early Cold War rivalry affected Iran, referring to both the Azerbaijan crisis and the 1953 coup with specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Azerbaijan crisis",
+                      "Tudeh Party",
+                      "Mohammad Mosaddegh",
+                      "CIA",
+                      "Soviet Union"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-48-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Iran's oil and its long border with the Soviet Union made it an early focus of Cold War rivalry. During the Azerbaijan crisis, Soviet troops stayed in northern Iran after the wartime deadline for withdrawal in March 1946 and protected separatist governments in Azerbaijan and Kurdistan. Iran took the matter to the United Nations with American support. Soviet forces left in May 1946, and Iranian troops retook the provinces in December. The crisis kept Iran united but encouraged its rulers to see the United States as protection against Moscow.\n\nThis rivalry later damaged Iranian democracy. Prime Minister Mohammad Mosaddegh nationalised the British-controlled oil industry in 1951, beginning a dispute with Britain. As the economy weakened, American officials feared that the communist Tudeh Party might gain power. In August 1953 the CIA and British intelligence supported a coup that removed Mosaddegh. The Shah's authority was restored, and Iran became a close Western ally. Many Iranians, however, now linked the monarchy with foreign interference.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-48-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Soviet Union kept troops in northern Iran in 1946 until it was pressured to leave. In 1953 the CIA helped remove Mosaddegh because America was worried about communism, and the Shah became stronger.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-48-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Cold War was between America and Russia.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -20458,6 +21208,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "12(b)",
                     "hscSection": "Section II — National Studies"
+                  },
+                  {
+                    "id": "prompt-mh-practice-49",
+                    "question": "Analyse how the Shah used institutions and royal image to maintain power between 1953 and 1977, and why this power was less secure than it appeared.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses in detail how the Shah used both institutions and royal image to maintain power and why this power was less secure than it appeared, using specific, accurate evidence\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "SAVAK",
+                      "Majlis",
+                      "armed forces",
+                      "Rastakhiz Party",
+                      "Persepolis"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-49-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "After 1953 the Shah relied on institutions that answered to the throne. The armed forces received generous funding and modern weapons, and senior officers owed their promotion to the Shah. SAVAK, established in 1957, watched, imprisoned and tortured opponents. The Majlis continued to meet, but elections were managed so that it rarely challenged royal policy. In 1975 the Rastakhiz Party replaced the existing parties, turning Iran into a one-party state.\n\nRoyal image was used to make this rule seem natural. The lavish celebrations at Persepolis in 1971 linked the Pahlavi dynasty with 2500 years of Persian monarchy, while propaganda presented the Shah as the leader of a modernising nation.\n\nThis power was less secure than it appeared because it rested on fear and oil income more than consent. Closing legal politics pushed critics towards mosques, universities and underground groups. Persepolis offended many religious and poorer Iranians, and links with the United States made the Shah seem dependent on foreigners. Since decisions were centred on one person, blame was too.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-49-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Shah used SAVAK to arrest opponents and gave the army a lot of money. The Shah also held a huge celebration at Persepolis, but many people disliked the cost and the lack of freedom.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-49-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Shah was the king of Iran.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20650,6 +21450,56 @@
                     "hscQuestionNumber": "11(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989"
+                  },
+                  {
+                    "id": "prompt-mh-practice-50",
+                    "question": "Evaluate the extent to which the White Revolution improved the lives of rural Iranians and women between 1963 and 1977.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Evaluates the extent to which the White Revolution improved the lives of both rural Iranians and women, making a clear judgement supported by specific, accurate evidence\n7 marks: Evaluates the topic thoroughly, with a clear judgement and relevant examples\n5-6 marks: Evaluates parts of the topic with some links\n3-4 marks: Describes relevant features with limited judgement\n2 marks: Identifies a relevant point\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "land reform",
+                      "Literacy Corps",
+                      "sharecroppers",
+                      "Family Protection Law",
+                      "women's suffrage"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-50-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The White Revolution brought real but uneven gains. It did more for urban, educated women than for the rural poor, whose lives were often disrupted by it.\n\nFor rural Iranians, land reform was the main promise. Large estates were broken up and many sharecroppers became landowners, which weakened the old landlord class. The Literacy Corps and Health Corps sent young people into villages that had previously received few services. However, many plots were too small to support a family, credit and equipment were limited, and landless labourers were usually excluded. State support increasingly favoured large agricultural businesses. As a result, many villagers moved to crowded areas around Tehran and other cities, and Iran became more dependent on imported food.\n\nFor women, legal change was significant. Women's suffrage was introduced in 1963, and women soon entered the Majlis. The Family Protection Law of 1967, strengthened in 1975, restricted men's power to divorce and take additional wives. Female education and professional employment also expanded. Yet these reforms mainly reached cities. Rural women often remained illiterate, and in a state without free elections the vote had little practical power. Conservative clergy and families also saw the changes as forced Westernisation.\n\nOverall, the White Revolution improved lives to a moderate extent. Its gains in law, literacy and health were genuine, but land reform did not deliver lasting security for many villagers. Because change was imposed from above, those who were disappointed had few peaceful ways to influence it.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-mh-practice-50-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The White Revolution gave some farmers land and gave women the vote, which was an improvement. However, many plots were too small, so farmers moved to cities, and some religious people opposed the changes.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-50-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Shah gave women the vote.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20720,6 +21570,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-51",
+                    "question": "Explain how the oil price rises of 1973–1974 affected both the Shah's relations with the West and conditions inside Iran.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how the oil price rises affected both the Shah's relations with the West and conditions inside Iran, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "OPEC",
+                      "oil revenue",
+                      "arms purchases",
+                      "inflation",
+                      "United States"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-51-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The oil price rises of 1973–1974 gave the Shah more power in dealing with the West. Iran was a leading member of OPEC and supported higher prices, so its oil revenue increased several times over. Western governments complained about the cost of energy, but they also wanted Iran's money and stability. The United States sold Iran advanced aircraft and other weapons, and these arms purchases made Iran the main pro-Western military power in the Persian Gulf. The relationship became one of mutual dependence, although critics in Iran saw it as service to American interests.\n\nInside Iran, the sudden wealth was spent too quickly. Government development plans were greatly expanded, but ports, housing and skilled labour could not keep up. Inflation and rents rose, corruption became more visible, and rural migrants crowded into poor areas of Tehran. In 1975 the regime blamed shopkeepers for high prices and fined or jailed many, which angered the bazaar merchants. Spending cuts later in the decade increased unemployment, so rising expectations turned into resentment.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-51-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Higher oil prices made Iran very rich and the Shah bought many weapons from the United States. Inside Iran the money caused inflation, and the gap between the rich and the poor became bigger.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-51-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Iran made money from selling oil.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -20858,6 +21758,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-52",
+                    "question": "Analyse why different groups in Iranian society opposed the Shah, and the forms their opposition took in 1977–1979.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses in detail why different groups opposed the Shah and the forms their opposition took in 1977–1979, using specific, accurate evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "bazaar merchants",
+                      "National Front",
+                      "Shi'a clergy",
+                      "forty-day mourning",
+                      "oil workers"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-52-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Opposition to the Shah came from groups with different goals, but by 1978 they shared a belief that the monarchy had to be restrained or removed.\n\nMuch of the Shi'a clergy opposed secular reforms, the loss of religious influence and close ties with the United States. Bazaar merchants resented price control campaigns and competition from modern businesses favoured by the state. Liberals in the National Front wanted the constitution respected, while students and left-wing groups opposed dictatorship, inequality and foreign influence. The urban poor suffered from high rents and unemployment.\n\nThese motives produced different forms of protest. In 1977, as the Shah slightly relaxed controls, lawyers and writers circulated open letters and held poetry evenings to demand rights. In January 1978 theology students in Qom protested against a newspaper attack on Ayatollah Khomeini, and some were killed. Shi'a tradition then shaped the movement, because the forty-day mourning ceremonies for the dead became new demonstrations in other cities. Merchants closed their shops and helped fund protesters. After troops fired on crowds in Tehran on 8 September, known as Black Friday, compromise became less likely.\n\nStrikes were the most damaging form. From late 1978 oil workers, public servants and bank employees stopped work, cutting state income and paralysing government. Huge marches in December showed that the opposition crossed class lines.\n\nThe variety of groups gave the movement its strength, since mosques, shops, universities and oilfields could all act together. It also hid serious disagreement about what should replace the Shah.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-52-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Religious leaders opposed the Shah's Western reforms, while students and merchants disliked the dictatorship and economic problems. They showed their opposition through large street marches, closing shops and going on strike.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-52-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "People protested against the Shah.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20927,6 +21877,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-53",
+                    "question": "Explain how Ayatollah Khomeini was able to lead opposition to the Shah from exile before returning to Iran in February 1979.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains clearly how Khomeini led opposition to the Shah while in exile until February 1979, using specific, accurate detail\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "exile",
+                      "Najaf",
+                      "cassette tapes",
+                      "mosque networks",
+                      "Neauphle-le-Château"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-53-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Khomeini was sent into exile in 1964 after criticising the Shah's reforms and legal privileges for American personnel. For most of this time Khomeini lived in Najaf, a Shi'a holy city in Iraq, where contact with Iranian pilgrims and students was possible. Sermons and statements were smuggled into Iran on cassette tapes and leaflets. Mosque networks run by former students then copied and spread them, reaching people whom SAVAK's censorship could not fully control.\n\nIn October 1978 Khomeini moved to Neauphle-le-Château near Paris. This gave easy access to telephones and the world's journalists. The message was simple: the Shah must go. By refusing compromise and saying little about detailed plans for clerical rule, Khomeini kept religious, liberal and left-wing opponents united. When Khomeini returned on 1 February 1979, enormous crowds already recognised this leadership.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-53-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Khomeini recorded speeches in exile and these were smuggled into Iran on cassette tapes. They were shared through mosques, so many people heard the message and supported Khomeini against the Shah.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-53-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Khomeini was a religious leader.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -21183,6 +22183,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-54",
+                    "question": "Explain why the American embassy in Tehran was seized in November 1979, and how the Hostage Crisis changed Iran's relations with the United States.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly why the embassy was seized and how the Hostage Crisis changed Iran's relations with the United States, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "embassy",
+                      "1953 coup",
+                      "444 days",
+                      "sanctions",
+                      "Operation Eagle Claw"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-54-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The embassy was seized on 4 November 1979 by militant students who supported Khomeini. The immediate trigger was the decision to admit the Shah to the United States for medical treatment. Many Iranians remembered the 1953 coup and feared that Washington would again plan to restore the Shah from the embassy. The students demanded that the Shah be returned for trial. Khomeini's approval turned a protest into a national cause and helped radical clerics push aside the moderate prime minister, Mehdi Bazargan, who resigned.\n\nThe crisis turned a former alliance into open hostility. The United States froze Iranian assets, imposed sanctions and broke diplomatic relations in April 1980. Later that month a rescue mission, Operation Eagle Claw, failed in the Iranian desert and eight American military personnel died. The remaining 52 hostages were released in January 1981 after 444 days, under an agreement arranged through Algeria. Diplomatic relations were not restored, and Iran's isolation reduced its access to Western weapons and support during the war with Iraq.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-54-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Students took over the embassy because the Shah was allowed into America for treatment. The hostages were held for 444 days, and the United States cut off relations and put sanctions on Iran.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-54-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Americans were held hostage in Iran.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21250,6 +22300,56 @@
                     "hscQuestionNumber": "12(a)",
                     "hscSection": "Section II — National Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-55",
+                    "question": "Explain why Iraq invaded Iran in September 1980 and why the war then lasted until 1988.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains in detail why Iraq invaded Iran in 1980 and why the war lasted until 1988, using specific, accurate detail\n4-7 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "Saddam Hussein",
+                      "Shatt al-Arab",
+                      "Khorramshahr",
+                      "human wave attacks",
+                      "Resolution 598"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-55-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Iraq invaded Iran on 22 September 1980 because Saddam Hussein saw both danger and opportunity. The danger was that Khomeini called on Iraq's Shi'a majority to reject Saddam's secular Ba'athist government. The opportunity was Iran's weakness, since its army had been purged after the revolution and it was cut off from American support. Saddam also wanted to overturn the 1975 Algiers Agreement, which had divided control of the Shatt al-Arab waterway, and hoped to gain influence over oil-rich Khuzestan.\n\nThe quick victory that Iraq expected did not occur. Iraqi troops captured Khorramshahr, but the invasion united many Iranians behind the new government. Revolutionary Guards and young Basij volunteers joined the regular army, and Khorramshahr was retaken in May 1982.\n\nThe war then continued because Khomeini rejected a settlement while Saddam remained in power. Iran entered Iraqi territory and used human wave attacks near Basra, suffering terrible losses for little ground. Iraq was better equipped, with money from Gulf states and weapons from the Soviet Union and France, and it used chemical weapons. Neither side could win decisively. Both also attacked cities and oil shipping, which drew the United States navy into the Gulf.\n\nBy 1988 Iran was exhausted. Iraq recovered territory, the economy was badly damaged and Iran was isolated. In July Khomeini reluctantly accepted United Nations Resolution 598, and a ceasefire began in August. The borders were largely unchanged despite enormous loss of life.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-55-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Saddam Hussein invaded because Iraq wanted the Shatt al-Arab and feared the spread of the revolution. The war went on for years because Khomeini refused to make peace and neither side could win.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-55-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Iraq attacked Iran in 1980.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21384,6 +22484,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option H: Iran 1945−1989",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-56",
+                    "question": "Describe changes in the lives of women AND in education in Iran under Khomeini between 1979 and 1989.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Describes in detail changes in both the lives of women and education in Iran between 1979 and 1989, using specific, accurate detail\n4 marks: Describes the topic with clear links and mostly relevant detail\n3 marks: Describes parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "hijab",
+                      "Family Protection Law",
+                      "Cultural Revolution",
+                      "gender segregation",
+                      "literacy campaign"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-56-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Women's legal position changed quickly after 1979. The Family Protection Law was set aside, so men regained greater power over divorce and child custody, and the minimum marriage age for girls was lowered. Women were barred from serving as judges. The hijab was required first in government offices and later in all public places, with punishments for those who refused. Gender segregation was introduced at beaches, sporting events and many schools. Women still voted, however, and many worked during the war.\n\nEducation was also reshaped to serve the Islamic Republic. From 1980 the Cultural Revolution closed the universities for over two years, and staff and students considered disloyal were removed. Textbooks were rewritten with more religious content. At the same time a national literacy campaign and new rural schools helped more villagers, including girls, learn to read.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-56-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Women had to wear the hijab and lost some rights in divorce. Universities were closed for a time, and schools taught more about Islam than they had under the Shah.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-mh-practice-56-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Women had to cover their hair.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -21544,6 +22694,56 @@
                     "hscQuestionNumber": "9(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937"
+                  },
+                  {
+                    "id": "prompt-mh-practice-57",
+                    "question": "Explain why party government developed in Japan after 1918, and how the reforms of 1925 both widened and limited democracy.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly why party government developed after 1918 and how the 1925 reforms both widened and limited democracy, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Rice Riots",
+                      "Hara Takashi",
+                      "General Election Law",
+                      "Peace Preservation Law",
+                      "Taishō"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-57-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Party government developed because the old elite could no longer ignore popular demands. World War I expanded industry and cities, but rising prices caused hardship. The Rice Riots of 1918 spread across the country and brought down the Terauchi cabinet. The genrō then accepted Hara Takashi, leader of the Seiyūkai, as the first commoner to head a party cabinet. The victory of the Allied democracies also encouraged students and workers of the Taishō era to demand wider rights.\n\nThe General Election Law of 1925 widened democracy by giving the vote to most men aged 25 and over. This increased the electorate from about three million to more than twelve million, and the first national election under it was held in 1928.\n\nThe Peace Preservation Law, passed in the same year, limited democracy. It made it a crime to join groups seeking to alter the kokutai, or national polity, or to abolish private property. Police used it to arrest communists and other critics. Women also remained without a vote, so participation grew within strict boundaries.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-57-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Party government grew after the Rice Riots because people wanted change, and Hara became prime minister. In 1925 most men gained the vote, but the Peace Preservation Law was used to arrest communists.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-57-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Men aged 25 and over could vote from 1925.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21675,6 +22875,56 @@
                     "hscQuestionNumber": "9(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937"
+                  },
+                  {
+                    "id": "prompt-mh-practice-58",
+                    "question": "Explain how the zaibatsu gained influence over political parties in the 1920s, and why this damaged public trust in party government.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains clearly how the zaibatsu gained influence over political parties and why this damaged public trust, using specific, accurate detail\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Mitsui",
+                      "Mitsubishi",
+                      "Seiyūkai",
+                      "Minseitō",
+                      "election funds"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-58-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The zaibatsu were huge family-owned business groups with interests in banking, mining, trade and industry. They gained influence because political campaigns were expensive, especially after the electorate grew in 1925. Mitsui was closely linked with the Seiyūkai, while Mitsubishi was linked with the Kenseikai and its successor, the Minseitō. Companies supplied election funds, and family and career connections joined business leaders to politicians. In return, they expected favourable policies on taxes, contracts, trade and labour.\n\nThese links damaged public trust because parties seemed to serve wealthy companies instead of voters. Newspapers reported bribery scandals involving both sides. During the 1927 banking crisis many small banks failed, while the largest zaibatsu banks gained deposits and became stronger. Struggling farmers and small business owners therefore associated party government with corruption, which gave nationalist and military critics a powerful argument.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-58-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The zaibatsu gave money to the political parties, for example Mitsui supported the Seiyūkai. People thought the politicians were corrupt because they helped rich companies instead of ordinary people.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-58-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The zaibatsu were big companies.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21743,6 +22993,56 @@
                     "hscQuestionNumber": "9(a)",
                     "hscSection": "Section II — National Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-59",
+                    "question": "Assess the extent to which competition between the Seiyūkai and the Minseitō (and its predecessor, the Kenseikai) strengthened party government in Japan between 1924 and 1932.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the extent to which competition between the two parties strengthened party government between 1924 and 1932, supporting a clear judgement with specific, accurate evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Seiyūkai",
+                      "Minseitō",
+                      "Katō Takaaki",
+                      "Tanaka Giichi",
+                      "London Naval Treaty"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-59-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Competition between the parties strengthened party government at first, but by 1932 it had weakened it by encouraging corruption and undermining civilian authority.\n\nIn 1924 the Kenseikai and the Seiyūkai cooperated with a smaller party to defeat a cabinet drawn mainly from the House of Peers. Katō Takaaki of the Kenseikai became prime minister, and from then until 1932 party leaders normally formed governments. This made cabinets more dependent on the elected House of Representatives. Katō's government introduced universal male suffrage in 1925. Voters also had a choice, since the Seiyūkai under Tanaka Giichi generally favoured a stronger policy in China, while the Minseitō, formed in 1927, supported international cooperation and lower spending.\n\nHowever, rivalry often placed short-term advantage above the system itself. Both parties relied on business donations, bought votes and rewarded local supporters. When in power, each replaced officials and used the police to help its candidates. Changes of government usually came when a cabinet collapsed and the genrō recommended its rival, not because an election had removed it.\n\nThe most harmful example followed the London Naval Treaty of 1930. Seiyūkai politicians joined naval leaders in claiming that the Minseitō prime minister, Hamaguchi Osachi, had violated the emperor's right of supreme command. This encouraged the idea that elected governments should not control the military.\n\nCompetition therefore strengthened party government only to a limited extent. It made party cabinets normal, but it did not build the public respect or civilian control needed to protect them.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-59-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The two parties took turns in government and universal male suffrage was introduced, which made Japan more democratic. However, they were corrupt and attacked each other, so many people lost respect for them.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-59-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There were two main parties in Japan.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21813,6 +23113,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-60",
+                    "question": "Explain how TWO of the following limited the power of party governments in the 1920s: the genrō, the bureaucracy, the army.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how two of the listed groups limited the power of party governments in the 1920s, using specific, accurate detail for each\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "genrō",
+                      "Saionji Kinmochi",
+                      "Meiji Constitution",
+                      "supreme command",
+                      "Zhang Zuolin"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-60-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The genrō limited party power because they, not voters, advised the emperor on who should be prime minister. The Meiji Constitution did not require the leader of the largest party to be chosen. Between 1922 and 1924 three cabinets in a row were led by men from outside the parties. After 1924 Saionji Kinmochi, the last surviving genrō, usually recommended party leaders. This was a custom rather than a right, so party government depended on the judgement of one ageing statesman.\n\nThe army limited party power because it claimed independence from the cabinet. Under the constitution the emperor held supreme command, and the general staff could report directly to the throne. The army minister was a military officer, who could bring down a cabinet by resigning. In 1928 officers of the Kwantung Army murdered the Manchurian warlord Zhang Zuolin without government approval. Prime Minister Tanaka Giichi failed to have them properly punished because the army resisted, and Tanaka resigned in 1929. This showed that civilians could not reliably control officers.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-60-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The genrō chose the prime minister, so the parties could not take power by themselves. The army reported to the emperor instead of the cabinet and sometimes acted without the government's permission.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-60-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The army was powerful in Japan.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -21950,6 +23300,56 @@
                     "hscQuestionNumber": "8(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937"
+                  },
+                  {
+                    "id": "prompt-mh-practice-61",
+                    "question": "Explain how the Great Depression affected rural communities in Japan, and how rural hardship contributed to political extremism in the early 1930s.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how the Depression affected rural communities and how this hardship contributed to political extremism, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "silk",
+                      "Tōhoku",
+                      "tenant farmers",
+                      "young officers",
+                      "League of Blood"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-61-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The Great Depression hit rural Japan especially hard. Many farming families relied on producing silk, but American demand collapsed after 1929 and prices fell sharply. Rice prices also dropped in 1930. Japan's return to the gold standard in January 1930 made exports more expensive at the worst moment. Tenant farmers fell into debt while still owing rent, and disputes with landlords increased. In Tōhoku, crop failure in 1931 and again in 1934 caused severe hunger. Some families sent or sold daughters into factory work or prostitution.\n\nThis hardship encouraged extremism because it seemed to prove that party politicians and big business did not care. Many soldiers came from poor villages, and young officers heard of their families' suffering. Some decided that only violence and direct imperial rule could save the nation. In 1932 members of the League of Blood, a group with strong rural nationalist ideas, murdered former finance minister Inoue Junnosuke and Mitsui leader Dan Takuma. Expansion into Manchuria was also promoted as a solution, offering land and resources.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-61-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Silk and rice prices fell in the Depression, so many farmers became very poor. They blamed politicians and business, and some people supported extreme nationalists and the army instead.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-61-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Farmers became poor in the Depression.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -22087,6 +23487,56 @@
                     "hscQuestionNumber": "9(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937"
+                  },
+                  {
+                    "id": "prompt-mh-practice-62",
+                    "question": "Analyse the differences between the Imperial Way (Kōdōha) and Control (Tōseiha) factions of the army, and how their rivalry increased the army's political power by 1937.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses in detail the differences between the two factions and how their rivalry increased the army's political power by 1937, using specific, accurate evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Kōdōha",
+                      "Tōseiha",
+                      "Araki Sadao",
+                      "Nagata Tetsuzan",
+                      "26 February Incident"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-62-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Both factions wanted a stronger Japan and greater military influence, but they disagreed about how to achieve them.\n\nThe Kōdōha, or Imperial Way faction, was associated with generals Araki Sadao and Mazaki Jinzaburō. It stressed spiritual strength, loyalty to the emperor and hostility to the Soviet Union. Many young officers were drawn to it and believed that corrupt politicians and business leaders should be removed by force in a 'Shōwa Restoration'. The Tōseiha, or Control faction, was linked with Nagata Tetsuzan and later Tōjō Hideki. It wanted disciplined planning, modern weapons and the organisation of the whole economy for total war. It preferred to work through the bureaucracy and cabinet, not through coups.\n\nThe rivalry became violent. After Mazaki was removed from a senior post in 1935, a Kōdōha supporter killed Nagata. On 26 February 1936 about 1400 troops led by young officers occupied central Tokyo and murdered leading figures, including Finance Minister Takahashi Korekiyo. Emperor Hirohito demanded that they be suppressed, and the rebellion collapsed within days.\n\nThe defeat of the Kōdōha did not weaken the army. Its leaders used the 26 February Incident as a warning that discontent would return unless military demands were met. In 1936 the rule that service ministers must be active officers was restored, so the army could prevent or destroy a cabinet by withholding a minister. It did this to block General Ugaki in 1937. The Tōseiha outlook therefore dominated a more united army, which gained through legal pressure what the rebels had failed to win by violence.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-62-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Kōdōha wanted to use violence to restore the emperor's power, while the Tōseiha wanted planning for war. After the Kōdōha rebellion failed in 1936, the army had more control over the government.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-62-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The army had two factions.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -22156,6 +23606,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-63",
+                    "question": "Explain why hostility towards the zaibatsu grew in 1931–1932, and how political violence in 1932 ended party cabinets.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly why hostility towards the zaibatsu grew and how political violence in 1932 ended party cabinets, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Mitsui",
+                      "dollar buying",
+                      "Dan Takuma",
+                      "Inukai Tsuyoshi",
+                      "15 May Incident"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-63-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Hostility towards the zaibatsu grew because they appeared to profit while others suffered. In late 1931 many people expected Japan to leave the gold standard, which would reduce the value of the yen. Mitsui and other financial groups bought large amounts of American currency. When Japan did leave gold in December, this dollar buying brought big gains and was condemned as unpatriotic during the Depression. Because the zaibatsu also funded the main parties, politicians were blamed as well.\n\nThis anger was used to justify murder. In early 1932 the League of Blood killed Inoue Junnosuke, a former finance minister, and Dan Takuma, the head of Mitsui. In the 15 May Incident, young naval officers and army cadets shot Prime Minister Inukai Tsuyoshi. Although the plotters failed to seize power, army leaders made it clear that they would not accept another party cabinet. Saionji recommended Admiral Saitō Makoto, who led a 'national unity' government. The public sympathy shown to the killers at their trials further discouraged politicians from defending party rule.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-63-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "People were angry because the zaibatsu made money from buying dollars during the Depression. In 1932 Prime Minister Inukai was assassinated, and after this an admiral was made prime minister instead of a party leader.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-63-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Prime Minister Inukai was killed.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -22344,6 +23844,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "9(b)",
                     "hscSection": "Section II — National Studies"
+                  },
+                  {
+                    "id": "prompt-mh-practice-64",
+                    "question": "Analyse what Emperor Hirohito's responses to the Manchurian Incident (1931) and the 26 February Incident (1936) reveal about the emperor's political power.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses in detail what Hirohito's responses to both incidents reveal about the emperor's political power, using specific, accurate evidence\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Kwantung Army",
+                      "Manchuria",
+                      "Meiji Constitution",
+                      "26 February Incident",
+                      "court advisers"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-64-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The Meiji Constitution made the emperor sovereign and supreme commander, but custom and court advisers encouraged the throne to approve decisions made by others. Hirohito's two responses reveal power that was real but cautiously used.\n\nIn September 1931 the Kwantung Army staged an explosion near Mukden and began occupying Manchuria without cabinet approval. Hirohito was uneasy about the lack of discipline and wanted the conflict contained. However, the emperor accepted the movement of troops from Korea after it had happened and did not insist on punishment. This suggests that Hirohito would not risk an open clash with the army.\n\nThe response to the 26 February Incident was very different. Rebel officers killed senior officials and claimed to act in the emperor's name. Hirohito refused to recognise their aims and demanded quick suppression. The army obeyed, and the rebels surrendered. This shows that a firm imperial order could be decisive, particularly when government leadership was paralysed. The contrast suggests that Hirohito had more influence than the image of a powerless figurehead implies, but usually chose restraint.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-64-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Hirohito did not stop the army taking Manchuria even though it acted without permission. In 1936 the emperor ordered the rebellion to be put down and the army obeyed, which shows Hirohito had some power.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-64-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hirohito was the emperor of Japan.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -22481,6 +24031,56 @@
                     "hscQuestionNumber": "8(b)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937"
+                  },
+                  {
+                    "id": "prompt-mh-practice-65",
+                    "question": "Analyse how the strategies Japan used to achieve its foreign policy aims changed between the Washington Conference (1921–1922) and the outbreak of war with China in 1937.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses in detail how Japan's strategies for achieving its foreign policy aims changed between 1921 and 1937, using specific, accurate evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Washington Conference",
+                      "Shidehara Kijūrō",
+                      "Manchukuo",
+                      "League of Nations",
+                      "Anti-Comintern Pact"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-65-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Japan's broad aims were fairly constant. It wanted security, recognition as a great power, and access to markets and raw materials, especially in Manchuria. What changed was how these aims were pursued.\n\nIn the 1920s the main strategy was cooperation. At the Washington Conference Japan accepted limits on its battleships and agreed to respect China's territory. Foreign Minister Shidehara Kijūrō believed that trade and diplomacy would protect Japanese interests more cheaply than force. This was never a complete rejection of military pressure. Under Tanaka Giichi, troops were sent to Shandong in 1927 and 1928 to protect Japanese interests as Chinese Nationalist forces moved north.\n\nFrom 1931 force became the leading strategy. The Kwantung Army occupied Manchuria, and in 1932 the puppet state of Manchukuo was created under Puyi. When the League of Nations adopted a report rejecting Japan's position, Japan announced its withdrawal in 1933. The government had largely followed the army's actions, which shows that control of policy was also shifting.\n\nBy the mid-1930s Japan combined military pressure with new alignments. It extended its influence into northern China, abandoned naval limitation and signed the Anti-Comintern Pact with Germany in 1936, partly to balance the Soviet Union. After fighting near the Marco Polo Bridge in July 1937, a local clash grew into full-scale war.\n\nThe change was therefore from working within an international system to acting outside it. Economic crisis, Chinese nationalism and weak civilian control made cooperation seem less useful, but force produced isolation and a war that Japan could not quickly end.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-mh-practice-65-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "In the 1920s Japan cooperated with other countries and signed the Washington treaties. In the 1930s it used force instead, taking Manchuria, leaving the League of Nations and then going to war with China.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-65-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Japan invaded Manchuria in 1931.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -22610,6 +24210,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option E: Japan 1904−1937",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-66",
+                    "question": "Explain how nationalist ideology AND economic needs shaped Japan's decision-making about Manchuria between 1928 and 1933.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains clearly how both nationalist ideology and economic needs shaped decision-making about Manchuria between 1928 and 1933, using specific, accurate detail\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "pan-Asianism",
+                      "Ishiwara Kanji",
+                      "South Manchuria Railway",
+                      "raw materials",
+                      "Manchukuo"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-66-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Nationalist ideology made control of Manchuria seem like a national mission. Many Japanese believed the region had been paid for with lives in the war against Russia. Pan-Asianism claimed that Japan should lead Asia and free it from Western domination. Officers such as Ishiwara Kanji went further, predicting a future war with the United States for which Manchuria would be a base. These beliefs encouraged the Kwantung Army to act without approval in 1931 and made it hard for politicians to order a retreat. Kwantung Army officers had already killed the warlord Zhang Zuolin in 1928, hoping to tighten Japan's hold, and in 1933 Japan left the League of Nations rather than give up Manchukuo.\n\nEconomic needs gave expansion a practical purpose. Japan lacked raw materials, and Manchuria offered coal, iron and farmland. The South Manchuria Railway was already a major Japanese investment, which Chinese nationalism seemed to threaten. The Depression reduced exports and increased this concern. Manchukuo was therefore presented in 1932 as an ideal state and economic lifeline.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-66-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Many nationalists believed Japan should lead Asia, so they supported taking Manchuria. Japan also needed coal, iron and land because it had few resources and the Depression had hurt its trade.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-66-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Japan wanted Manchuria's resources.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -22689,6 +24339,56 @@
                     "hscQuestionNumber": "10(a)",
                     "hscSection": "Section II — National Studies",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-67",
+                    "question": "Explain how Lenin's ideas about revolution, and Trotsky's organisation, contributed to the Bolshevik seizure of power in October 1917.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains clearly how both Lenin's ideas and Trotsky's organisation contributed to the Bolshevik seizure of power, using specific, accurate detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "April Theses",
+                      "vanguard party",
+                      "Military Revolutionary Committee",
+                      "Provisional Government",
+                      "Petrograd"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-67-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Lenin's ideas gave the Bolsheviks a clear purpose. Many Marxists believed Russia needed a long period of capitalism before socialism. Lenin argued that a vanguard party of committed revolutionaries could lead workers and poor peasants to power much sooner. In the April Theses, Lenin rejected cooperation with the Provisional Government and demanded an end to the war, land for the peasants and power for the soviets. As the government continued the war and delayed land reform, these ideas gained support. In October Lenin persuaded the Central Committee to prepare an uprising, despite opposition from Kamenev and Zinoviev.\n\nTrotsky turned this decision into action. As chair of the Petrograd Soviet, Trotsky helped direct its Military Revolutionary Committee, which won influence over the city's garrison. On 24 and 25 October, Red Guards, soldiers and sailors occupied bridges, stations and communication centres with little resistance. The Winter Palace was then taken and ministers were arrested. Because the action was presented as defending the soviets, it appeared to have wider support than a seizure by one party.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-67-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Lenin wanted the Bolsheviks to take power quickly and promised peace, land and bread. Trotsky organised soldiers and Red Guards in Petrograd, and they captured important buildings and removed the government.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-67-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Bolsheviks took power in October 1917.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -22757,6 +24457,56 @@
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option F: Russia and the Soviet Union 1917−1941",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-mh-practice-68",
+                    "question": "Explain why the Bolsheviks replaced War Communism with the New Economic Policy in 1921, and the economic and political effects of this decision by 1924.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains in detail why War Communism was replaced by the New Economic Policy and both the economic and political effects of this by 1924, using specific, accurate detail\n4-7 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "War Communism",
+                      "grain requisitioning",
+                      "Kronstadt",
+                      "Nepmen",
+                      "ban on factions"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-68-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "War Communism helped the Bolsheviks supply the Red Army during the Civil War, but it devastated the economy. Grain requisitioning took food from peasants by force, so many planted less. Industry was nationalised, private trade was banned and hungry workers left the cities. By 1921 industrial production was far below its 1913 level and a terrible famine was beginning.\n\nThe crisis also threatened Bolshevik rule. With the White armies mostly defeated, peasants were less willing to accept seizures, and major revolts broke out in Tambov and elsewhere. In March 1921 sailors at Kronstadt, once strong supporters of the revolution, rebelled and demanded freely elected soviets. The Red Army crushed them, but Lenin concluded that economic concessions were necessary for the regime to survive.\n\nThe New Economic Policy replaced requisitioning with a tax in kind and let peasants sell their surplus. Small businesses and private trade returned, while the state kept heavy industry, banking and foreign trade. Farm production recovered well by 1924, although industry was slower and high prices for manufactured goods caused the 'scissors crisis' of 1923. Private traders known as Nepmen became wealthy, which angered many communists who saw the policy as a retreat towards capitalism.\n\nPolitically, economic freedom was matched by tighter control. The Tenth Party Congress introduced a ban on factions in 1921, and leading Socialist Revolutionaries were put on trial in 1922. The policy therefore helped the Bolsheviks regain stability, but it strengthened one-party rule and left the party divided about how socialism should be built.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-68-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "War Communism took grain from peasants and caused hunger and revolts like Kronstadt. The NEP allowed peasants to sell extra grain, so the economy improved, but some communists disliked the return of private trade.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-mh-practice-68-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The NEP replaced War Communism.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -22896,6 +24646,56 @@
                     "hscQuestionNumber": "9(a)",
                     "hscSection": "Section II — National Studies",
                     "hscText": "Option F: Russia and the Soviet Union 1917−1941"
+                  },
+                  {
+                    "id": "prompt-mh-practice-69",
+                    "question": "Assess the importance of Stalin's control of the party organisation, compared with the mistakes of Trotsky, Kamenev and Zinoviev, in the outcome of the power struggle by 1927.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the importance of Stalin's control of the party organisation compared with the mistakes of Trotsky, Kamenev and Zinoviev, supporting a clear judgement with specific, accurate evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "General Secretary",
+                      "Lenin's Testament",
+                      "socialism in one country",
+                      "United Opposition",
+                      "triumvirate"
+                    ],
+                    "linkedOutcomes": [
+                      "MH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-mh-practice-69-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Stalin's control of the party organisation was the most important factor, but the mistakes of Stalin's rivals gave that control time to become decisive.\n\nStalin became General Secretary in 1922. The position seemed routine, yet it influenced appointments and the choice of delegates to party congresses. Officials who owed their careers to Stalin supported the leadership in votes. The ban on factions also allowed criticism of the majority to be presented as disloyalty. When Kamenev and Zinoviev challenged Stalin at the Fourteenth Party Congress in 1925, they were heavily outvoted, and Zinoviev soon lost control of the Leningrad party.\n\nThe rivals' mistakes were also significant. Trotsky underestimated Stalin, missed Lenin's funeral and seemed arrogant to many older Bolsheviks. Kamenev and Zinoviev joined Stalin in a triumvirate because they feared Trotsky more. In May 1924 they helped to keep Lenin's Testament, which advised removing Stalin as General Secretary, from being widely published. When they finally joined Trotsky in the United Opposition of 1926, their earlier attacks on one another made them look opportunistic.\n\nStalin also used policy skilfully. 'Socialism in one country' sounded practical and patriotic, while Trotsky's permanent revolution was portrayed as risky. Bukharin's support helped Stalin secure a majority.\n\nThe mistakes explain why Stalin was not stopped early, particularly in 1924. By 1926, however, even united opponents could not win votes in an organisation filled with Stalin's supporters. Trotsky and Zinoviev were expelled in November 1927, followed by Kamenev in December. Control of the party was therefore more important, because it turned temporary advantages into lasting power.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-mh-practice-69-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Stalin was General Secretary and could give jobs to supporters, which helped win votes. Trotsky, Kamenev and Zinoviev made mistakes because they did not work together until it was too late.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-mh-practice-69-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Stalin beat Trotsky.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
