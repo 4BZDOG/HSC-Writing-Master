@@ -6614,6 +6614,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2020-32.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-01",
+                    "question": "Calculate the acceleration of the crate. (Take g = 9.8 m s⁻².)",
+                    "verb": "CALCULATE",
+                    "totalMarks": 4,
+                    "scenario": "A 12 kg crate is pulled along a horizontal floor by a rope inclined at 30° above the horizontal. The tension in the rope is 60 N and the coefficient of kinetic friction between the crate and the floor is 0.25.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Calculates the correct acceleration, showing the components of tension, the normal force and friction\n3 marks: Applies Newton's second law to the horizontal forces with one error\n2 marks: Resolves the tension and finds the normal force or friction\n1 mark: Resolves a force or identifies a relevant relationship",
+                    "keywords": [
+                      "Newton’s laws of motion",
+                      "friction",
+                      "normal force",
+                      "tension",
+                      "acceleration"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-11-01"
+                    ],
+                    "markerNotes": [
+                      "Accept 2.5 m s⁻². Award error carried forward for a wrong normal force."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-01-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Horizontal component of tension: 60 cos 30° = 52.0 N.\nVertically there is no acceleration, so N + 60 sin 30° = mg.\nN = 12 × 9.8 − 30 = 87.6 N.\nFriction: f = μN = 0.25 × 87.6 = 21.9 N.\nNewton's second law horizontally: 52.0 − 21.9 = 12a, so a = 2.5 m s⁻² in the direction of the horizontal pull.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-01-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Horizontal force = 60 cos 30 = 52 N. Friction = 0.25 × 12 × 9.8 = 29.4 N. a = (52 − 29.4)/12 = 1.9 m s⁻².",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Horizontal component = 60 cos 30 = 52 N.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -22570,6 +22620,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2025-36.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-02",
+                    "question": "Calculate the escape velocity from the surface of Mars, and the minimum kinetic energy a 250 kg probe needs at the surface to escape. Ignore air resistance and the rotation of Mars.",
+                    "verb": "CALCULATE",
+                    "totalMarks": 4,
+                    "scenario": "Mass of Mars = 6.42 × 10²³ kg. Radius of Mars = 3.39 × 10⁶ m. G = 6.67 × 10⁻¹¹ N m² kg⁻².\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Calculates both the escape velocity and the minimum kinetic energy correctly\n3 marks: Calculates one quantity correctly and makes progress on the other\n2 marks: Calculates the escape velocity, or applies an energy relationship with correct substitution\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "escape velocity",
+                      "gravitational potential energy",
+                      "conservation of energy",
+                      "kinetic energy"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept 5.0 × 10³ m s⁻¹ and 3.2 × 10⁹ J."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-02-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "To escape, the total energy must be at least zero: ½mv² − GMm/r = 0.\nv = √(2GM/r) = √(2 × 6.67 × 10⁻¹¹ × 6.42 × 10²³ / 3.39 × 10⁶) = 5.03 × 10³ m s⁻¹.\nMinimum kinetic energy = ½mv² = ½ × 250 × (5.03 × 10³)² = 3.16 × 10⁹ J, which equals the size of the probe's gravitational potential energy at the surface.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-02-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "v = √(2GM/r) = 5.0 × 10³ m s⁻¹.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Escape needs enough kinetic energy to overcome gravity.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23473,6 +23572,55 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–34 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-03",
+                    "question": "Derive an expression for the orbital speed of a satellite in a circular orbit, and use it to calculate the speed of a satellite 400 km above Earth's surface.",
+                    "verb": "DEMONSTRATE",
+                    "totalMarks": 4,
+                    "scenario": "Mass of Earth = 5.97 × 10²⁴ kg. Radius of Earth = 6.37 × 10⁶ m. G = 6.67 × 10⁻¹¹ N m² kg⁻².\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Derives the expression from equating forces and calculates the correct speed\n3 marks: Derives the expression and substitutes with one error, or calculates correctly with a flawed derivation\n2 marks: Equates gravitational and centripetal force, or calculates using a correct expression with an error\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "orbital velocity",
+                      "law of universal gravitation",
+                      "centripetal force",
+                      "satellite"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "The radius must include Earth's radius."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-03-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Gravity provides the centripetal force: GMm/r² = mv²/r.\nCancelling m and one r gives v = √(GM/r).\nThe orbital radius is measured from Earth's centre: r = 6.37 × 10⁶ + 0.40 × 10⁶ = 6.77 × 10⁶ m.\nv = √(6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / 6.77 × 10⁶) = 7.67 × 10³ m s⁻¹.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-03-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "GMm/r² = mv²/r so v = √(GM/r). v = √(3.98 × 10¹⁴ / 4.0 × 10⁵) = 3.2 × 10⁴ m s⁻¹.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gravity provides the centripetal force.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23678,6 +23826,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2023-34c.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-04",
+                    "question": "Explain why the speed of a comet changes as it travels in an elliptical orbit around the Sun.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains the change in speed using elliptical motion and either the law of equal areas or energy conservation\n2 marks: Explains the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "elliptical orbit",
+                      "law of equal areas",
+                      "law of ellipses",
+                      "gravitational potential energy"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-04-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The comet moves in an ellipse with the Sun at one focus, so its distance from the Sun changes. A line from the Sun to the comet sweeps out equal areas in equal times. Near the Sun this line is short, so the comet must travel further along its path in the same time, and near the far point it travels more slowly. In energy terms, gravitational potential energy is converted to kinetic energy as it approaches.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-04-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "It goes faster when it is close to the Sun and slower when far away because gravity is stronger when close.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It is fastest near the Sun.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23743,6 +23940,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "25(a)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–33 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-05",
+                    "question": "Derive the law of periods, r³/T² = GM/4π², for a circular orbit, and use it to calculate the orbital radius of a geostationary satellite.",
+                    "verb": "DEMONSTRATE",
+                    "totalMarks": 5,
+                    "scenario": "Mass of Earth = 6.0 × 10²⁴ kg. G = 6.67 × 10⁻¹¹ N m² kg⁻². Earth rotates once in 86 164 s.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Derives the law clearly and calculates the correct orbital radius\n4 marks: Derives the law and calculates the radius with a minor error\n3 marks: Derives the law, or calculates the radius from a quoted law\n2 marks: Equates forces and attempts to introduce the period\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "law of periods",
+                      "law of universal gravitation",
+                      "geostationary",
+                      "centripetal force",
+                      "orbital period"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept T = 24 h (86 400 s), giving 4.23 × 10⁷ m."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-05-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Gravity provides the centripetal force: GMm/r² = mv²/r, so v² = GM/r.\nFor a circular orbit v = 2πr/T, so 4π²r²/T² = GM/r.\nRearranging gives r³/T² = GM/4π².\nA geostationary satellite has T = 86 164 s.\nr³ = GMT²/4π² = (6.67 × 10⁻¹¹ × 6.0 × 10²⁴ × 86 164²)/4π² = 7.53 × 10²² m³, so r = 4.22 × 10⁷ m from Earth's centre.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-05-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "GMm/r² = mv²/r and v = 2πr/T, which gives r³/T² = GM/4π².",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gravity is the centripetal force.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24944,6 +25191,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2020-34b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-06",
+                    "question": "Compare the deflections of a proton and an alpha particle as they pass between the plates.",
+                    "verb": "COMPARE",
+                    "totalMarks": 3,
+                    "scenario": "A proton and an alpha particle enter the uniform electric field between two parallel charged plates with the same velocity, parallel to the plates. Both leave the field without hitting a plate.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Compares the paths and the size of the deflections, with reference to charge, mass and time in the field\n2 marks: Compares the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "uniform electric field",
+                      "charged particles",
+                      "trajectory",
+                      "acceleration"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-06-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Both follow parabolic paths towards the negative plate, because each has constant velocity along the plates and constant acceleration across them. They spend the same time between the plates. The acceleration is a = qE/m. An alpha particle has twice the charge of a proton but about four times its mass, so its acceleration is half as great. Its deflection is therefore about half that of the proton.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-06-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Both curve towards the negative plate. The alpha particle curves less because it is heavier.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both move towards the negative plate.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25480,6 +25776,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2022-34.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-07",
+                    "question": "Derive the relationship r = mv/qB, and use it to calculate the radius of the path of the proton.",
+                    "verb": "DEMONSTRATE",
+                    "totalMarks": 4,
+                    "scenario": "A proton travelling at 3.0 × 10⁶ m s⁻¹ enters a uniform magnetic field of 0.50 T at right angles to the field. Mass of proton = 1.673 × 10⁻²⁷ kg. Charge = 1.602 × 10⁻¹⁹ C.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Derives the relationship with reasoning and calculates the correct radius\n3 marks: Derives the relationship and substitutes with one error, or calculates correctly with a flawed derivation\n2 marks: Derives the relationship, or calculates the radius from it\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "magnetic force",
+                      "centripetal force",
+                      "radius of path",
+                      "uniform magnetic field"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-07-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The magnetic force qvB is always at right angles to the velocity, so it acts as the centripetal force: qvB = mv²/r.\nDividing by v and rearranging gives r = mv/qB.\nr = (1.673 × 10⁻²⁷ × 3.0 × 10⁶)/(1.602 × 10⁻¹⁹ × 0.50) = 6.3 × 10⁻² m.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-07-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "qvB = mv²/r so r = mv/qB.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The force is F = qvB.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26564,6 +26909,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-08",
+                    "question": "Calculate the current needed for the magnetic force on the rod to equal its weight. (Take g = 9.8 m s⁻².)",
+                    "verb": "CALCULATE",
+                    "totalMarks": 3,
+                    "scenario": "A horizontal metal rod of mass 0.030 kg has 0.25 m of its length inside a uniform horizontal magnetic field of 0.40 T. The rod is at right angles to the field.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Calculates the correct current with working\n2 marks: Equates the forces and substitutes with one error\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "motor effect",
+                      "magnetic force",
+                      "current",
+                      "weight",
+                      "uniform magnetic field"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-08-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The magnetic force must act upwards and balance the weight: BIl = mg.\nI = mg/Bl = (0.030 × 9.8)/(0.40 × 0.25) = 2.9 A.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-08-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "F = BIl and F = mg = 0.29 N. I = 0.29 × 0.40 × 0.25 = 0.029 A.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "F = BIl.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29168,6 +29563,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2023-28b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-09",
+                    "question": "Calculate the secondary voltage and primary current, and explain how the results are consistent with the law of conservation of energy.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "An ideal transformer has 1200 primary turns and 60 secondary turns. The primary is connected to a 240 V AC supply and the current in the secondary is 3.0 A.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Calculates both quantities correctly and explains the equality of input and output power\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "ideal transformer",
+                      "conservation of energy",
+                      "primary coil",
+                      "secondary coil",
+                      "power"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-09-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Vs/Vp = Ns/Np, so Vs = 240 × 60/1200 = 12 V.\nFor an ideal transformer VpIp = VsIs, so Ip = (12 × 3.0)/240 = 0.15 A.\nThe input power is 240 × 0.15 = 36 W and the output power is 12 × 3.0 = 36 W. A transformer cannot create energy, so when it lowers the voltage the current available in the secondary is larger than the primary current, and the energy supplied each second equals the energy delivered.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-09-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Vs = 12 V. Ip = 0.15 A.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-09-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The voltage goes down to 12 V.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29431,6 +29876,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-10",
+                    "question": "Explain why the power output of a real transformer is less than its power input, and how the losses can be reduced.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains incomplete flux linkage, eddy currents and resistive heating, each linked to a way of reducing it\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "incomplete flux linkage",
+                      "eddy currents",
+                      "resistive heating",
+                      "laminated core",
+                      "real transformer"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-10-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A real transformer transfers some energy to heat and to places other than the load, so output power is less than input power.\nIncomplete flux linkage occurs when some of the changing magnetic flux from the primary does not pass through the secondary, so it induces less emf. A closed soft iron core, with coils wound close together, guides more flux through both.\nEddy currents are induced in the iron core by the changing flux and heat it. Building the core from thin insulated laminations limits the size of the current loops.\nResistive heating occurs because the coil wires have resistance, losing power at the rate I²R. Thick copper wire reduces R, and cooling stops the wire's resistance rising as it warms.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-10-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Energy is lost as eddy currents and heat in the wires. Laminating the core and using thick wire reduces this.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some energy becomes heat.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29939,6 +30434,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2023-31.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-11",
+                    "question": "Explain why the magnet falls more slowly through the copper tube than through the plastic tube.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "A strong magnet is released from rest at the top of a vertical copper tube, and then from rest at the top of a plastic tube of the same length and diameter. Copper is not attracted to magnets.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the braking force using changing flux, induced currents and Lenz's law, and contrasts the two tubes\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "electromagnetic braking",
+                      "eddy currents",
+                      "Lenz’s law",
+                      "magnetic flux",
+                      "induced emf"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-11-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "As the magnet falls, the magnetic flux through each section of the tube changes, inducing an emf. Copper is a conductor, so eddy currents flow around the tube. By Lenz's law their magnetic fields oppose the change that produced them, repelling the magnet from below and attracting it from above. This upward force reduces its acceleration, and its kinetic energy gain is less because some energy heats the copper. Plastic is an insulator, so no significant current flows and the magnet falls almost freely.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-11-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The moving magnet makes eddy currents in the copper which push against it. Plastic does not conduct.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-11-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There are eddy currents.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33447,6 +33992,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2019-34.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-12",
+                    "question": "Calculate the surface temperature of the star, and the peak wavelength of a second star with a surface temperature of 3000 K. Compare their colours.",
+                    "verb": "CALCULATE",
+                    "totalMarks": 4,
+                    "scenario": "The radiation from a star has its peak intensity at a wavelength of 500 nm. Wien's constant b = 2.898 × 10⁻³ m K.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Calculates both values correctly and compares the colours with reference to the spectrum\n3 marks: Calculates both values correctly and gives a limited comparison\n2 marks: Calculates one or both values correctly without a relevant comparison\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "black body",
+                      "Wien’s displacement law",
+                      "peak wavelength",
+                      "surface temperature"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-12-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Using λmax = b/T, T = 2.898 × 10⁻³/(500 × 10⁻⁹) = 5.8 × 10³ K.\nFor the second star λmax = 2.898 × 10⁻³/3000 = 9.66 × 10⁻⁷ m = 966 nm.\nThe cooler star's peak is in the infrared, so more of its visible light is towards the red end and it looks reddish-orange. The hotter star emits strongly across the visible spectrum and looks white or yellowish-white.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-12-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "T = b/λ = 5800 K.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hotter stars have shorter wavelengths.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34234,6 +34828,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2021-26b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-13",
+                    "question": "Analyse the data to determine a value for Planck's constant and the work function of the metal.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 5,
+                    "scenario": "Results from a photoelectric experiment:\nFrequency (× 10¹⁴ Hz): 6.0, 7.0, 8.0, 9.0, 10.0\nStopping voltage (V): 0.40, 0.81, 1.23, 1.64, 2.06\nCharge on an electron = 1.602 × 10⁻¹⁹ C.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Determines both values correctly and explains what the gradient and intercept represent\n4 marks: Determines both values correctly with a limited explanation\n3 marks: Determines one value correctly using the gradient or intercept\n2 marks: Relates the data to the photoelectric equation or finds the gradient\n1 mark: Identifies a relevant relationship or trend",
+                    "keywords": [
+                      "photoelectric effect",
+                      "work function",
+                      "stopping voltage",
+                      "Planck’s constant",
+                      "threshold frequency"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept values from a line of best fit: h about 6.6 × 10⁻³⁴ J s and φ about 2.1 eV."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-13-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The maximum kinetic energy is qV₀ = hf − φ, so V₀ = (h/q)f − φ/q. A graph of stopping voltage against frequency is a straight line with gradient h/q.\nGradient = (2.06 − 0.40)/((10.0 − 6.0) × 10¹⁴) = 4.15 × 10⁻¹⁵ V s.\nh = 4.15 × 10⁻¹⁵ × 1.602 × 10⁻¹⁹ = 6.6 × 10⁻³⁴ J s.\nSubstituting the first point: φ/q = 4.15 × 10⁻¹⁵ × 6.0 × 10¹⁴ − 0.40 = 2.09 V, so φ = 2.09 eV = 3.35 × 10⁻¹⁹ J.\nThe points lie very close to one straight line, so a line of best fit gives the same gradient, which is more reliable than a value from one reading. The intercept on the voltage axis is −φ/q, the line extended back to zero frequency.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-phy-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Gradient = 4.15 × 10⁻¹⁵, so h = 4.15 × 10⁻¹⁵ × 1.6 × 10⁻¹⁹ = 6.6 × 10⁻³⁴ J s.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The stopping voltage increases with frequency.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -35366,6 +36010,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "30(b)(ii)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–34 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-14",
+                    "question": "Analyse how muons produced in the atmosphere are able to reach Earth's surface. Include calculations from the frame of an observer on Earth and describe the situation in the muon's frame.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "A muon is detected 3.0 km above the ground, travelling straight down at 0.98c. In its own rest frame its average lifetime is 2.2 µs. c = 3.00 × 10⁸ m s⁻¹.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses both frames with correct calculations and links them to the observation\n5 marks: Analyses both frames with a minor error or omission\n4 marks: Calculates the dilated lifetime or contracted length and explains its effect\n3 marks: Explains time dilation or length contraction with limited calculation\n2 marks: Describes a relevant relativistic effect\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "time dilation",
+                      "length contraction",
+                      "special relativity",
+                      "frame of reference",
+                      "muons"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-14-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Without relativity an average muon would travel 0.98 × 3.00 × 10⁸ × 2.2 × 10⁻⁶ = 647 m, far less than 3.0 km.\nThe Lorentz factor is γ = 1/√(1 − 0.98²) = 5.03.\nFor the Earth observer the moving muon's lifetime is dilated to 5.03 × 2.2 = 11 µs, so on average it travels about 0.98 × 3.00 × 10⁸ × 11.1 × 10⁻⁶ = 3.3 km, enough to reach the ground.\nIn the muon's frame its lifetime is still 2.2 µs, but the atmosphere moving towards it is contracted to 3.0/5.03 = 0.60 km. The ground can cover this in 2.0 µs, within the average lifetime.\nBoth frames agree that the muon reaches the surface, although they disagree about the times and lengths. Detecting many more muons at ground level than classical physics predicts is experimental support for special relativity.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-phy-practice-14-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Normally muons would only travel 647 m. Because of time dilation their lifetime is γ × 2.2 = 11 µs so they reach the ground.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Time slows down for the muon.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -36208,6 +36902,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "31",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-phy-practice-15",
+                    "question": "Assess how well observations of cathode rays showed that they are particles with mass and charge.",
+                    "verb": "ASSESS",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Makes a judgement using several observations, explaining what each does and does not show, including charge-to-mass ratio\n4 marks: Assesses the topic with clear links and mostly relevant detail\n3 marks: Assesses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "cathode rays",
+                      "charge-to-mass ratio",
+                      "electric field",
+                      "magnetic field",
+                      "particles"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-15-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The evidence became very strong, but no single early observation was enough.\nCathode rays travel in straight lines and cast sharp shadows, which could be explained by waves or particles. Deflection by a magnetic field, towards the direction expected for negative charge, supported charged particles. Early attempts found no deflection by electric fields, which supported a wave view. Thomson showed in 1897 that with a better vacuum the rays were deflected towards the positive plate, confirming negative charge.\nBy balancing electric and magnetic forces he found their speed, much less than light, and then their charge-to-mass ratio. It was the same for different cathode materials and about 1800 times that of a hydrogen ion, indicating a very small particle present in all atoms. This gave a ratio, not the mass itself; Millikan's measurement of charge later allowed the mass to be found.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-phy-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "They are deflected by magnetic and electric fields so they are charged. Thomson measured the charge-to-mass ratio, which shows they are particles.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Magnets can bend cathode rays.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -38623,6 +39367,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "23(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–33 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-16",
+                    "question": "Explain how treating the electron as a wave addresses a limitation of the Bohr model of the atom.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the limitation and links de Broglie standing waves to quantised orbits\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "de Broglie",
+                      "standing waves",
+                      "stationary states",
+                      "quantised",
+                      "wavelength"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-16-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Bohr proposed that electrons could occupy only certain stationary states without radiating, but he did not explain why only these orbits are allowed. De Broglie proposed that an electron has a wavelength λ = h/mv. A stable orbit can then be treated as a standing wave, which needs a whole number of wavelengths around the circumference: 2πr = nλ. Other radii would give waves that interfere destructively. Substituting for λ gives mvr = nh/2π, which is Bohr's quantisation condition, so it follows from the wave nature of the electron rather than being assumed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-16-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Bohr did not explain why orbits are fixed. De Broglie said electrons are waves that form standing waves in the orbits.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Electrons have a wavelength.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -39216,6 +40010,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "35(c)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-17",
+                    "question": "Explain how particle accelerators and collision experiments have been used to discover and study fundamental particles.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how acceleration and collisions work and links specific experiments to particles in the Standard Model\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "particle accelerators",
+                      "collision experiments",
+                      "quarks",
+                      "bosons",
+                      "Standard Model"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-17-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Accelerators use electric fields to give charged particles very high energies, and magnetic fields to steer and focus them. When they collide with a target or with another beam, two things can be learnt.\nFirst, fast particles have very short de Broglie wavelengths, so they can probe tiny structures. Electrons fired at protons at Stanford in the late 1960s scattered in a way that showed protons contain point-like parts, evidence for quarks.\nSecond, collision energy can become the mass of new particles, following E = mc². More energy allows heavier particles to be made. The W and Z bosons, which carry the weak force, were found at CERN in 1983, and the Higgs boson in 2012 using the Large Hadron Collider.\nMany of these particles decay almost immediately, so detectors record the tracks and energies of their products. Conservation of energy, momentum and charge is used to work out what was formed, and very large numbers of collisions are needed to show a signal is not chance. Results are then compared with predictions of the Standard Model.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-17-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Accelerators speed particles with electric fields and smash them together. The energy makes new particles like the Higgs boson, which detectors record.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-17-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They smash particles together.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -39990,6 +40834,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-phy-practice-18",
+                    "question": "Compare alpha, beta-minus and gamma radiation in terms of composition, charge, ionising ability and penetration.",
+                    "verb": "COMPARE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Compares all three across the four properties and links ionising ability to penetration\n3 marks: Compares the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "alpha radiation",
+                      "beta radiation",
+                      "gamma radiation",
+                      "ionising ability",
+                      "penetration"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-18-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Alpha radiation is a helium-4 nucleus with charge +2e. Beta-minus radiation is a fast electron with charge −e. Gamma radiation is a high-energy photon with no charge or mass.\nAlpha is the most strongly ionising, beta is intermediate and gamma is the weakest. Penetration follows the reverse order: alpha is stopped by paper or a few centimetres of air, beta by a few millimetres of aluminium, while gamma is only reduced by thick lead or concrete. Particles that ionise strongly lose their energy over a short distance, so they penetrate less.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-18-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Alpha is a helium nucleus with +2 charge, beta is an electron and gamma is a wave. Gamma penetrates most.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-18-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gamma penetrates most.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -42519,6 +43413,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "36",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–36 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-19",
+                    "question": "Calculate the energy released in this decay in MeV, and explain why the alpha particle receives most of it.",
+                    "verb": "CALCULATE",
+                    "totalMarks": 5,
+                    "scenario": "A polonium-210 nucleus at rest undergoes alpha decay to lead-206.\nAtomic masses: Po-210 = 209.98287 u; Pb-206 = 205.97447 u; He-4 = 4.00260 u. 1 u = 931.5 MeV/c².\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Calculates the energy correctly and explains the sharing using conservation of momentum and kinetic energy\n4 marks: Calculates the energy correctly and explains the sharing with a minor gap\n3 marks: Calculates the energy correctly with a limited explanation\n2 marks: Calculates the mass defect or gives a relevant explanation\n1 mark: Identifies a relevant relationship",
+                    "keywords": [
+                      "mass defect",
+                      "alpha decay",
+                      "conservation of momentum",
+                      "kinetic energy",
+                      "binding energy"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-19-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Mass defect: Δm = 209.98287 − 205.97447 − 4.00260 = 0.00580 u.\nEnergy released = 0.00580 × 931.5 = 5.40 MeV, mostly as kinetic energy of the two products.\nThe parent is at rest, so the alpha particle and lead nucleus have equal and opposite momenta. Since kinetic energy is p²/2m, the lighter particle has more. The alpha particle receives about 206/210 of the total, roughly 5.30 MeV, and the much heavier lead nucleus recoils with about 0.10 MeV.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-19-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Δm = 0.00580 u so E = 5.40 MeV. The alpha is lighter so it moves faster.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-phy-practice-19-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mass is converted to energy.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
