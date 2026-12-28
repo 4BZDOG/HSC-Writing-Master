@@ -6617,11 +6617,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-01",
-                    "question": "Calculate the acceleration of the crate. (Take g = 9.8 m s⁻².)",
-                    "verb": "CALCULATE",
-                    "totalMarks": 4,
-                    "scenario": "A 12 kg crate is pulled along a horizontal floor by a rope inclined at 30° above the horizontal. The tension in the rope is 60 N and the coefficient of kinetic friction between the crate and the floor is 0.25.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "4 marks: Calculates the correct acceleration, showing the components of tension, the normal force and friction\n3 marks: Applies Newton's second law to the horizontal forces with one error\n2 marks: Resolves the tension and finds the normal force or friction\n1 mark: Resolves a force or identifies a relevant relationship",
+                    "question": "Explain why changing the angle of the rope affects the acceleration of the crate.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A crate that stays in contact with a rough horizontal floor is pulled along by a rope with a constant tension. The rope is first horizontal and then angled at 30° above the horizontal.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the effect of the angle on both the forward force and friction, using Newton's laws, and notes that the net result depends on the balance of the two\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "Newton’s laws of motion",
                       "friction",
@@ -6633,7 +6633,7 @@
                       "PY-11-01"
                     ],
                     "markerNotes": [
-                      "Accept 2.5 m s⁻². Award error carried forward for a wrong normal force."
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
                     ],
                     "commonStudentErrors": [
                       "Lists points without linking them to what the question asks."
@@ -6642,24 +6642,24 @@
                       {
                         "id": "prompt-phy-practice-01-s1",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "Horizontal component of tension: 60 cos 30° = 52.0 N.\nVertically there is no acceleration, so N + 60 sin 30° = mg.\nN = 12 × 9.8 − 30 = 87.6 N.\nFriction: f = μN = 0.25 × 87.6 = 21.9 N.\nNewton's second law horizontally: 52.0 − 21.9 = 12a, so a = 2.5 m s⁻² in the direction of the horizontal pull.",
+                        "mark": 5,
+                        "answer": "By Newton's second law the crate's acceleration depends on the net horizontal force. When the rope is angled upwards, only the horizontal component of the tension pulls the crate forward, and this is smaller than the full tension, which on its own would reduce the acceleration.\nThe rope now also has a vertical component. There is no vertical acceleration, so the upward forces balance the weight and the floor needs to push up less. The normal force is smaller, and because friction is proportional to the normal force, friction also decreases.\nThe acceleration can therefore increase or decrease. It increases if the reduction in friction is greater than the loss of forward force, as can happen on a rough floor, and decreases on a very smooth floor.",
                         "feedback": "Meets the top row with accurate, linked detail.",
-                        "band": 1
+                        "band": 3
                       },
                       {
                         "id": "prompt-phy-practice-01-s2",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "Horizontal force = 60 cos 30 = 52 N. Friction = 0.25 × 12 × 9.8 = 29.4 N. a = (52 − 29.4)/12 = 1.9 m s⁻².",
+                        "mark": 3,
+                        "answer": "Angling the rope means less force goes forwards, but it also lifts the crate so there is less friction.",
                         "feedback": "Relevant, but points are brief and links are limited.",
-                        "band": 1
+                        "band": 2
                       },
                       {
                         "id": "prompt-phy-practice-01-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Horizontal component = 60 cos 30 = 52 N.",
+                        "answer": "Friction slows the crate.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -22623,11 +22623,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-02",
-                    "question": "Calculate the escape velocity from the surface of Mars, and the minimum kinetic energy a 250 kg probe needs at the surface to escape. Ignore air resistance and the rotation of Mars.",
-                    "verb": "CALCULATE",
-                    "totalMarks": 4,
-                    "scenario": "Mass of Mars = 6.42 × 10²³ kg. Radius of Mars = 3.39 × 10⁶ m. G = 6.67 × 10⁻¹¹ N m² kg⁻².\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "4 marks: Calculates both the escape velocity and the minimum kinetic energy correctly\n3 marks: Calculates one quantity correctly and makes progress on the other\n2 marks: Calculates the escape velocity, or applies an energy relationship with correct substitution\n1 mark: Identifies a relevant relationship",
+                    "question": "Explain why escape velocity depends on the planet but not on the mass of the probe.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains escape in terms of energy, linking the planet's mass and radius and why the probe's mass has no effect\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "escape velocity",
                       "gravitational potential energy",
@@ -22638,7 +22638,7 @@
                       "PY-12-01"
                     ],
                     "markerNotes": [
-                      "Accept 5.0 × 10³ m s⁻¹ and 3.2 × 10⁹ J."
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
                     ],
                     "commonStudentErrors": [
                       "Lists points without linking them to what the question asks."
@@ -22647,24 +22647,24 @@
                       {
                         "id": "prompt-phy-practice-02-s1",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "To escape, the total energy must be at least zero: ½mv² − GMm/r = 0.\nv = √(2GM/r) = √(2 × 6.67 × 10⁻¹¹ × 6.42 × 10²³ / 3.39 × 10⁶) = 5.03 × 10³ m s⁻¹.\nMinimum kinetic energy = ½mv² = ½ × 250 × (5.03 × 10³)² = 3.16 × 10⁹ J, which equals the size of the probe's gravitational potential energy at the surface.",
+                        "mark": 5,
+                        "answer": "An object bound to a planet has negative gravitational potential energy, taken as zero infinitely far away. To escape, it needs at least enough kinetic energy to make its total energy zero, so that it can just reach a very great distance.\nThe size of the potential energy at the surface is greater for a more massive planet, and greater for a smaller radius because the probe starts closer to the centre. Either change means more kinetic energy, and so a higher speed, is needed.\nBoth the potential energy and the kinetic energy are proportional to the probe's mass. A heavier probe needs more energy to escape, but has proportionally more kinetic energy at any given speed, so the mass cancels and the escape velocity is the same.",
                         "feedback": "Meets the top row with accurate, linked detail.",
-                        "band": 1
+                        "band": 3
                       },
                       {
                         "id": "prompt-phy-practice-02-s2",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "v = √(2GM/r) = 5.0 × 10³ m s⁻¹.",
+                        "mark": 3,
+                        "answer": "A bigger planet has stronger gravity so more speed is needed. The probe's mass cancels out in the equations.",
                         "feedback": "Relevant, but points are brief and links are limited.",
-                        "band": 1
+                        "band": 2
                       },
                       {
                         "id": "prompt-phy-practice-02-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Escape needs enough kinetic energy to overcome gravity.",
+                        "answer": "Gravity must be overcome.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -23575,11 +23575,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-03",
-                    "question": "Derive an expression for the orbital speed of a satellite in a circular orbit, and use it to calculate the speed of a satellite 400 km above Earth's surface.",
-                    "verb": "DEMONSTRATE",
+                    "question": "Explain why a satellite in a lower circular orbit must travel faster than one in a higher orbit, and why its mass does not matter.",
+                    "verb": "EXPLAIN",
                     "totalMarks": 4,
-                    "scenario": "Mass of Earth = 5.97 × 10²⁴ kg. Radius of Earth = 6.37 × 10⁶ m. G = 6.67 × 10⁻¹¹ N m² kg⁻².\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "4 marks: Derives the expression from equating forces and calculates the correct speed\n3 marks: Derives the expression and substitutes with one error, or calculates correctly with a flawed derivation\n2 marks: Equates gravitational and centripetal force, or calculates using a correct expression with an error\n1 mark: Identifies a relevant relationship",
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the link between gravity and centripetal force for both orbit height and satellite mass\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
                     "keywords": [
                       "orbital velocity",
                       "law of universal gravitation",
@@ -23590,7 +23590,7 @@
                       "PY-12-01"
                     ],
                     "markerNotes": [
-                      "The radius must include Earth's radius."
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
                     ],
                     "commonStudentErrors": [
                       "Lists points without linking them to what the question asks."
@@ -23600,7 +23600,7 @@
                         "id": "prompt-phy-practice-03-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Gravity provides the centripetal force: GMm/r² = mv²/r.\nCancelling m and one r gives v = √(GM/r).\nThe orbital radius is measured from Earth's centre: r = 6.37 × 10⁶ + 0.40 × 10⁶ = 6.77 × 10⁶ m.\nv = √(6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / 6.77 × 10⁶) = 7.67 × 10³ m s⁻¹.",
+                        "answer": "In a circular orbit, gravity is the only significant force and provides exactly the centripetal force needed. The gravitational field follows an inverse square law, g = GM/r². Setting this equal to the centripetal acceleration v²/r gives v² = GM/r, so a smaller radius requires a greater orbital speed.\nThe satellite's mass does not matter because both the gravitational force and the force needed for circular motion are proportional to it. Doubling the mass doubles both, so the required speed is unchanged.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 3
                       },
@@ -23608,7 +23608,7 @@
                         "id": "prompt-phy-practice-03-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "GMm/r² = mv²/r so v = √(GM/r). v = √(3.98 × 10¹⁴ / 4.0 × 10⁵) = 3.2 × 10⁴ m s⁻¹.",
+                        "answer": "Gravity is stronger closer to Earth so the satellite has to go faster to stay in orbit.",
                         "feedback": "Relevant, but points are brief and links are limited.",
                         "band": 2
                       },
@@ -23616,7 +23616,7 @@
                         "id": "prompt-phy-practice-03-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Gravity provides the centripetal force.",
+                        "answer": "Gravity keeps satellites in orbit.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -23943,23 +23943,23 @@
                   },
                   {
                     "id": "prompt-phy-practice-05",
-                    "question": "Derive the law of periods, r³/T² = GM/4π², for a circular orbit, and use it to calculate the orbital radius of a geostationary satellite.",
-                    "verb": "DEMONSTRATE",
+                    "question": "Explain how Newton's law of universal gravitation accounts for the law of periods, and why this allows astronomers to find the mass of a planet from its moons.",
+                    "verb": "EXPLAIN",
                     "totalMarks": 5,
-                    "scenario": "Mass of Earth = 6.0 × 10²⁴ kg. G = 6.67 × 10⁻¹¹ N m² kg⁻². Earth rotates once in 86 164 s.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "5 marks: Derives the law clearly and calculates the correct orbital radius\n4 marks: Derives the law and calculates the radius with a minor error\n3 marks: Derives the law, or calculates the radius from a quoted law\n2 marks: Equates forces and attempts to introduce the period\n1 mark: Identifies a relevant relationship",
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how combining gravity with circular motion gives r³ proportional to T², and how measuring a moon's orbit gives the central mass\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "law of periods",
                       "law of universal gravitation",
-                      "geostationary",
                       "centripetal force",
-                      "orbital period"
+                      "orbital period",
+                      "orbital radius"
                     ],
                     "linkedOutcomes": [
                       "PY-12-01"
                     ],
                     "markerNotes": [
-                      "Accept T = 24 h (86 400 s), giving 4.23 × 10⁷ m."
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
                     ],
                     "commonStudentErrors": [
                       "Lists points without linking them to what the question asks."
@@ -23969,7 +23969,7 @@
                         "id": "prompt-phy-practice-05-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Gravity provides the centripetal force: GMm/r² = mv²/r, so v² = GM/r.\nFor a circular orbit v = 2πr/T, so 4π²r²/T² = GM/r.\nRearranging gives r³/T² = GM/4π².\nA geostationary satellite has T = 86 164 s.\nr³ = GMT²/4π² = (6.67 × 10⁻¹¹ × 6.0 × 10²⁴ × 86 164²)/4π² = 7.53 × 10²² m³, so r = 4.22 × 10⁷ m from Earth's centre.",
+                        "answer": "For a moon in a circular orbit, the planet's gravity provides the centripetal force. Gravity weakens with the square of the distance, so a more distant moon has a much smaller acceleration. It moves more slowly and also has a longer path, so its period increases faster than its radius.\nSetting the gravitational force equal to the centripetal force and writing speed in terms of period shows that r³/T² equals GM/4π². The moon's mass cancels, so every moon of the same planet has the same ratio, which depends only on the planet's mass.\nBecause G is known, astronomers can measure the orbital radius and period of any one moon and use the ratio to find the planet's mass, without visiting it or knowing the moon's mass.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 3
                       },
@@ -23977,7 +23977,7 @@
                         "id": "prompt-phy-practice-05-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "GMm/r² = mv²/r and v = 2πr/T, which gives r³/T² = GM/4π².",
+                        "answer": "Gravity provides the centripetal force, which gives r³/T² = GM/4π². So a moon's orbit tells us the planet's mass.",
                         "feedback": "Relevant, but points are brief and links are limited.",
                         "band": 2
                       },
@@ -23985,7 +23985,7 @@
                         "id": "prompt-phy-practice-05-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Gravity is the centripetal force.",
+                        "answer": "Moons orbit because of gravity.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -25779,11 +25779,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-07",
-                    "question": "Derive the relationship r = mv/qB, and use it to calculate the radius of the path of the proton.",
-                    "verb": "DEMONSTRATE",
-                    "totalMarks": 4,
-                    "scenario": "A proton travelling at 3.0 × 10⁶ m s⁻¹ enters a uniform magnetic field of 0.50 T at right angles to the field. Mass of proton = 1.673 × 10⁻²⁷ kg. Charge = 1.602 × 10⁻¹⁹ C.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "4 marks: Derives the relationship with reasoning and calculates the correct radius\n3 marks: Derives the relationship and substitutes with one error, or calculates correctly with a flawed derivation\n2 marks: Derives the relationship, or calculates the radius from it\n1 mark: Identifies a relevant relationship",
+                    "question": "Explain why the proton moves in a circle, and how the radius changes if its speed is doubled or the field strength is doubled.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A proton enters a uniform magnetic field at right angles to the field lines.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains circular motion from the direction of the magnetic force and predicts both changes in radius with reasons\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "magnetic force",
                       "centripetal force",
@@ -25803,16 +25803,16 @@
                       {
                         "id": "prompt-phy-practice-07-s1",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "The magnetic force qvB is always at right angles to the velocity, so it acts as the centripetal force: qvB = mv²/r.\nDividing by v and rearranging gives r = mv/qB.\nr = (1.673 × 10⁻²⁷ × 3.0 × 10⁶)/(1.602 × 10⁻¹⁹ × 0.50) = 6.3 × 10⁻² m.",
+                        "mark": 5,
+                        "answer": "The magnetic force on a moving charge is at right angles to both its velocity and the field. It therefore changes the direction of the proton's motion without changing its speed. The force has a constant size and always points towards one centre, so it acts as a centripetal force and the path is a circle.\nThe radius is r = mv/qB. Doubling the speed doubles the magnetic force, but the centripetal force needed grows with the square of the speed, so the radius doubles.\nDoubling the field doubles the force on the proton at the same speed. A larger force turns it more sharply, so the radius halves.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 3
                       },
                       {
                         "id": "prompt-phy-practice-07-s2",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "qvB = mv²/r so r = mv/qB.",
+                        "mark": 3,
+                        "answer": "The force is at right angles to the motion so it goes in a circle. Faster means a bigger radius and a stronger field means a smaller one.",
                         "feedback": "Relevant, but points are brief and links are limited.",
                         "band": 2
                       },
@@ -25820,7 +25820,7 @@
                         "id": "prompt-phy-practice-07-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The force is F = qvB.",
+                        "answer": "The force bends its path.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -26912,11 +26912,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-08",
-                    "question": "Calculate the current needed for the magnetic force on the rod to equal its weight. (Take g = 9.8 m s⁻².)",
-                    "verb": "CALCULATE",
-                    "totalMarks": 3,
-                    "scenario": "A horizontal metal rod of mass 0.030 kg has 0.25 m of its length inside a uniform horizontal magnetic field of 0.40 T. The rod is at right angles to the field.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "3 marks: Calculates the correct current with working\n2 marks: Equates the forces and substitutes with one error\n1 mark: Identifies a relevant relationship",
+                    "question": "Explain how the rod can be held in mid-air by a magnetic field, and what happens if the current is then increased.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "A horizontal metal rod carrying a current sits at right angles to a uniform horizontal magnetic field and is at rest without support.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the balance of forces using the motor effect and predicts the effect of more current with a reason\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
                     "keywords": [
                       "motor effect",
                       "magnetic force",
@@ -26937,24 +26937,24 @@
                       {
                         "id": "prompt-phy-practice-08-s1",
                         "source": "AI",
-                        "mark": 3,
-                        "answer": "The magnetic force must act upwards and balance the weight: BIl = mg.\nI = mg/Bl = (0.030 × 9.8)/(0.40 × 0.25) = 2.9 A.",
+                        "mark": 4,
+                        "answer": "A current-carrying conductor in a magnetic field experiences a force at right angles to both the current and the field. With the current in the correct direction this force is upwards. The rod stays at rest because the magnetic force equals its weight, so the net force is zero.\nThe force is proportional to the current. If the current is increased, the upward force becomes greater than the weight, so the rod accelerates upwards until it leaves the region of the field or something stops it.",
                         "feedback": "Meets the top row with accurate, linked detail.",
-                        "band": 1
+                        "band": 3
                       },
                       {
                         "id": "prompt-phy-practice-08-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "F = BIl and F = mg = 0.29 N. I = 0.29 × 0.40 × 0.25 = 0.029 A.",
+                        "answer": "The magnetic force pushes up and balances the weight. More current pushes it up.",
                         "feedback": "Relevant, but points are brief and links are limited.",
-                        "band": 1
+                        "band": 2
                       },
                       {
                         "id": "prompt-phy-practice-08-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "F = BIl.",
+                        "answer": "There is a force on the rod.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -29566,11 +29566,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-09",
-                    "question": "Calculate the secondary voltage and primary current, and explain how the results are consistent with the law of conservation of energy.",
+                    "question": "Explain why the current in the primary coil changes when the switch is closed, referring to the law of conservation of energy.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
-                    "scenario": "An ideal transformer has 1200 primary turns and 60 secondary turns. The primary is connected to a 240 V AC supply and the current in the secondary is 3.0 A.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "4 marks: Calculates both quantities correctly and explains the equality of input and output power\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "scenario": "An ideal transformer is connected to an AC supply. Its secondary coil is connected to a lamp through a switch, which is open at first.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the change in primary current by linking output power to input power\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
                     "keywords": [
                       "ideal transformer",
                       "conservation of energy",
@@ -29592,7 +29592,7 @@
                         "id": "prompt-phy-practice-09-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Vs/Vp = Ns/Np, so Vs = 240 × 60/1200 = 12 V.\nFor an ideal transformer VpIp = VsIs, so Ip = (12 × 3.0)/240 = 0.15 A.\nThe input power is 240 × 0.15 = 36 W and the output power is 12 × 3.0 = 36 W. A transformer cannot create energy, so when it lowers the voltage the current available in the secondary is larger than the primary current, and the energy supplied each second equals the energy delivered.",
+                        "answer": "With the switch open no current flows in the secondary, so no power is delivered to the lamp. An ideal transformer has no losses, so it draws no power from the supply, and the primary current is effectively zero.\nWhen the switch is closed, current flows in the secondary and the lamp receives energy. A transformer cannot create energy, so the same energy each second must enter through the primary. The supply voltage is unchanged, so the primary current must increase until the input power equals the output power.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 3
                       },
@@ -29600,7 +29600,7 @@
                         "id": "prompt-phy-practice-09-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Vs = 12 V. Ip = 0.15 A.",
+                        "answer": "When the switch is closed the lamp uses power, so the primary must draw more current.",
                         "feedback": "Relevant, but points are brief and links are limited.",
                         "band": 2
                       },
@@ -29608,7 +29608,7 @@
                         "id": "prompt-phy-practice-09-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The voltage goes down to 12 V.",
+                        "answer": "The lamp turns on.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -29879,7 +29879,7 @@
                   },
                   {
                     "id": "prompt-phy-practice-10",
-                    "question": "Explain why the power output of a real transformer is less than its power input, and how the losses can be reduced.",
+                    "question": "Explain why the power output of a real transformer is less than that of an ideal transformer, referring to flux linkage, eddy currents and resistive heating, and how each effect can be reduced.",
                     "verb": "EXPLAIN",
                     "totalMarks": 5,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
@@ -29905,7 +29905,7 @@
                         "id": "prompt-phy-practice-10-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "A real transformer transfers some energy to heat and to places other than the load, so output power is less than input power.\nIncomplete flux linkage occurs when some of the changing magnetic flux from the primary does not pass through the secondary, so it induces less emf. A closed soft iron core, with coils wound close together, guides more flux through both.\nEddy currents are induced in the iron core by the changing flux and heat it. Building the core from thin insulated laminations limits the size of the current loops.\nResistive heating occurs because the coil wires have resistance, losing power at the rate I²R. Thick copper wire reduces R, and cooling stops the wire's resistance rising as it warms.",
+                        "answer": "A real transformer delivers less power to the load than an ideal one, because some energy becomes heat and the coils are not perfectly linked.\nIncomplete flux linkage occurs when some of the changing magnetic flux from the primary does not pass through the secondary, so it induces less emf. A closed soft iron core, with coils wound close together, guides more flux through both.\nEddy currents are induced in the iron core by the changing flux and heat it. Building the core from thin insulated laminations limits the size of the current loops.\nResistive heating occurs because the coil wires have resistance, losing power at the rate I²R. Thick copper wire reduces R, and cooling stops the wire's resistance rising as it warms.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 3
                       },
@@ -33995,11 +33995,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-12",
-                    "question": "Calculate the surface temperature of the star, and the peak wavelength of a second star with a surface temperature of 3000 K. Compare their colours.",
-                    "verb": "CALCULATE",
+                    "question": "Explain what the spectra of the two stars show about their surface temperatures and colours.",
+                    "verb": "EXPLAIN",
                     "totalMarks": 4,
-                    "scenario": "The radiation from a star has its peak intensity at a wavelength of 500 nm. Wien's constant b = 2.898 × 10⁻³ m K.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "4 marks: Calculates both values correctly and compares the colours with reference to the spectrum\n3 marks: Calculates both values correctly and gives a limited comparison\n2 marks: Calculates one or both values correctly without a relevant comparison\n1 mark: Identifies a relevant relationship",
+                    "scenario": "Two stars behave as black bodies. The radiation from Star X peaks in the ultraviolet part of the spectrum, and the radiation from Star Y peaks in the infrared.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the link between peak wavelength, temperature and colour for both stars\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
                     "keywords": [
                       "black body",
                       "Wien’s displacement law",
@@ -34020,23 +34020,23 @@
                         "id": "prompt-phy-practice-12-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Using λmax = b/T, T = 2.898 × 10⁻³/(500 × 10⁻⁹) = 5.8 × 10³ K.\nFor the second star λmax = 2.898 × 10⁻³/3000 = 9.66 × 10⁻⁷ m = 966 nm.\nThe cooler star's peak is in the infrared, so more of its visible light is towards the red end and it looks reddish-orange. The hotter star emits strongly across the visible spectrum and looks white or yellowish-white.",
+                        "answer": "Wien's displacement law states that the peak wavelength of a black body is inversely proportional to its surface temperature. Star X peaks at a much shorter wavelength than Star Y, so Star X is hotter.\nEach star emits a range of wavelengths. Of its visible light, Star X gives out more at the blue end than the red, so it looks bluish-white. Star Y peaks beyond red, so of its visible light more is red than blue and it looks orange or red. A hotter black body also emits more power from each square metre at every wavelength.",
                         "feedback": "Meets the top row with accurate, linked detail.",
-                        "band": 1
+                        "band": 3
                       },
                       {
                         "id": "prompt-phy-practice-12-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "T = b/λ = 5800 K.",
+                        "answer": "Star X is hotter because it has a shorter peak wavelength. It looks bluish and Y looks red.",
                         "feedback": "Relevant, but points are brief and links are limited.",
-                        "band": 1
+                        "band": 2
                       },
                       {
                         "id": "prompt-phy-practice-12-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Hotter stars have shorter wavelengths.",
+                        "answer": "Hot stars are blue.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -34831,11 +34831,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-13",
-                    "question": "Analyse the data to determine a value for Planck's constant and the work function of the metal.",
+                    "question": "Analyse what the graph shows about light and the metal surface.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
-                    "scenario": "Results from a photoelectric experiment:\nFrequency (× 10¹⁴ Hz): 6.0, 7.0, 8.0, 9.0, 10.0\nStopping voltage (V): 0.40, 0.81, 1.23, 1.64, 2.06\nCharge on an electron = 1.602 × 10⁻¹⁹ C.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "5 marks: Determines both values correctly and explains what the gradient and intercept represent\n4 marks: Determines both values correctly with a limited explanation\n3 marks: Determines one value correctly using the gradient or intercept\n2 marks: Relates the data to the photoelectric equation or finds the gradient\n1 mark: Identifies a relevant relationship or trend",
+                    "scenario": "In a photoelectric experiment, a graph of stopping voltage against frequency is a straight line with a positive gradient. It meets the frequency axis at a frequency f₀. A second metal gives a parallel line that meets the axis at a higher frequency.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Analyses the gradient, the intercept and the second line using the photon model and the work function\n4 marks: Analyses the topic with clear links and mostly relevant detail\n3 marks: Analyses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "photoelectric effect",
                       "work function",
@@ -34847,7 +34847,7 @@
                       "PY-12-03"
                     ],
                     "markerNotes": [
-                      "Accept values from a line of best fit: h about 6.6 × 10⁻³⁴ J s and φ about 2.1 eV."
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
                     ],
                     "commonStudentErrors": [
                       "Lists points without linking them to what the question asks."
@@ -34857,7 +34857,7 @@
                         "id": "prompt-phy-practice-13-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "The maximum kinetic energy is qV₀ = hf − φ, so V₀ = (h/q)f − φ/q. A graph of stopping voltage against frequency is a straight line with gradient h/q.\nGradient = (2.06 − 0.40)/((10.0 − 6.0) × 10¹⁴) = 4.15 × 10⁻¹⁵ V s.\nh = 4.15 × 10⁻¹⁵ × 1.602 × 10⁻¹⁹ = 6.6 × 10⁻³⁴ J s.\nSubstituting the first point: φ/q = 4.15 × 10⁻¹⁵ × 6.0 × 10¹⁴ − 0.40 = 2.09 V, so φ = 2.09 eV = 3.35 × 10⁻¹⁹ J.\nThe points lie very close to one straight line, so a line of best fit gives the same gradient, which is more reliable than a value from one reading. The intercept on the voltage axis is −φ/q, the line extended back to zero frequency.",
+                        "answer": "Stopping voltage measures the maximum kinetic energy of the emitted electrons. The straight line shows that this energy rises evenly with frequency, as expected if light arrives in photons of energy hf and one photon gives its energy to one electron.\nThe gradient is h divided by the electron's charge. It does not depend on the metal, which is why the two lines are parallel and why the experiment can give Planck's constant.\nThe frequency f₀ is the threshold. A photon of this frequency has just enough energy to equal the work function, so no electrons leave below it, however bright the light. This conflicts with a wave model, in which enough intensity should eventually free electrons.\nThe second metal has a higher threshold, so it has a larger work function and holds its electrons more tightly. At the same frequency its electrons leave with less kinetic energy.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 4
                       },
@@ -34865,7 +34865,7 @@
                         "id": "prompt-phy-practice-13-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Gradient = 4.15 × 10⁻¹⁵, so h = 4.15 × 10⁻¹⁵ × 1.6 × 10⁻¹⁹ = 6.6 × 10⁻³⁴ J s.",
+                        "answer": "The gradient relates to Planck's constant and the intercept is the threshold frequency. The second metal has a bigger work function.",
                         "feedback": "Relevant, but points are brief and links are limited.",
                         "band": 3
                       },
@@ -34873,7 +34873,7 @@
                         "id": "prompt-phy-practice-13-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The stopping voltage increases with frequency.",
+                        "answer": "The voltage goes up with frequency.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -36013,11 +36013,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-14",
-                    "question": "Analyse how muons produced in the atmosphere are able to reach Earth's surface. Include calculations from the frame of an observer on Earth and describe the situation in the muon's frame.",
+                    "question": "Analyse how muons produced high in the atmosphere are able to reach Earth's surface, from the frame of an observer on Earth and from the frame of the muon.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "scenario": "A muon is detected 3.0 km above the ground, travelling straight down at 0.98c. In its own rest frame its average lifetime is 2.2 µs. c = 3.00 × 10⁸ m s⁻¹.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "6 marks: Analyses both frames with correct calculations and links them to the observation\n5 marks: Analyses both frames with a minor error or omission\n4 marks: Calculates the dilated lifetime or contracted length and explains its effect\n3 marks: Explains time dilation or length contraction with limited calculation\n2 marks: Describes a relevant relativistic effect\n1 mark: Provides some relevant information",
+                    "scenario": "Muons travel towards the ground at close to the speed of light. They decay so quickly at rest that very few should survive the journey, yet many are detected at ground level.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses both frames using time dilation and length contraction and links them to the observation as evidence\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "time dilation",
                       "length contraction",
@@ -36039,7 +36039,7 @@
                         "id": "prompt-phy-practice-14-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Without relativity an average muon would travel 0.98 × 3.00 × 10⁸ × 2.2 × 10⁻⁶ = 647 m, far less than 3.0 km.\nThe Lorentz factor is γ = 1/√(1 − 0.98²) = 5.03.\nFor the Earth observer the moving muon's lifetime is dilated to 5.03 × 2.2 = 11 µs, so on average it travels about 0.98 × 3.00 × 10⁸ × 11.1 × 10⁻⁶ = 3.3 km, enough to reach the ground.\nIn the muon's frame its lifetime is still 2.2 µs, but the atmosphere moving towards it is contracted to 3.0/5.03 = 0.60 km. The ground can cover this in 2.0 µs, within the average lifetime.\nBoth frames agree that the muon reaches the surface, although they disagree about the times and lengths. Detecting many more muons at ground level than classical physics predicts is experimental support for special relativity.",
+                        "answer": "Using the lifetime measured for muons at rest, classical physics predicts that even at nearly the speed of light most would decay long before reaching the ground.\nFor an observer on Earth, the muon is moving very fast, so its clock runs slowly. Its lifetime is dilated, giving it far more time in the observer's frame, and it can cover the whole distance.\nIn the muon's own frame its lifetime is unchanged, because it is at rest. Instead the atmosphere and the ground move towards it, and the distance is contracted in the direction of motion. The shorter distance can pass within its lifetime.\nThe two observers disagree about times and lengths but agree on the outcome, that the muon arrives. Detecting far more muons than classical physics predicts is experimental support for special relativity.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 4
                       },
@@ -36047,7 +36047,7 @@
                         "id": "prompt-phy-practice-14-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Normally muons would only travel 647 m. Because of time dilation their lifetime is γ × 2.2 = 11 µs so they reach the ground.",
+                        "answer": "For us the muon's time slows down so it lives longer. For the muon the distance is shorter.",
                         "feedback": "Relevant, but points are brief and links are limited.",
                         "band": 2
                       },
@@ -36055,7 +36055,7 @@
                         "id": "prompt-phy-practice-14-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Time slows down for the muon.",
+                        "answer": "Time slows down for moving muons.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
@@ -36931,7 +36931,7 @@
                         "id": "prompt-phy-practice-15-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "The evidence became very strong, but no single early observation was enough.\nCathode rays travel in straight lines and cast sharp shadows, which could be explained by waves or particles. Deflection by a magnetic field, towards the direction expected for negative charge, supported charged particles. Early attempts found no deflection by electric fields, which supported a wave view. Thomson showed in 1897 that with a better vacuum the rays were deflected towards the positive plate, confirming negative charge.\nBy balancing electric and magnetic forces he found their speed, much less than light, and then their charge-to-mass ratio. It was the same for different cathode materials and about 1800 times that of a hydrogen ion, indicating a very small particle present in all atoms. This gave a ratio, not the mass itself; Millikan's measurement of charge later allowed the mass to be found.",
+                        "answer": "The evidence became very strong, but no single early observation was enough.\nCathode rays travel in straight lines and cast sharp shadows, which could be explained by waves or particles. Deflection by a magnetic field, towards the direction expected for negative charge, supported charged particles. Early attempts found no deflection by electric fields, which supported a wave view. Thomson showed in 1897 that with a better vacuum the rays were deflected towards the positive plate, confirming negative charge.\nBy balancing electric and magnetic forces he found their speed, much less than light, and then their charge-to-mass ratio. It was the same for different cathode materials and about 1800 times that of a hydrogen ion, suggesting, if the charge is similar to that of an ion, a very small particle present in all atoms. This gave a ratio, not the mass itself; Millikan's measurement of charge later allowed the mass to be found.",
                         "feedback": "Meets the top row with accurate, linked detail.",
                         "band": 5
                       },
@@ -39370,7 +39370,7 @@
                   },
                   {
                     "id": "prompt-phy-practice-16",
-                    "question": "Explain how treating the electron as a wave addresses a limitation of the Bohr model of the atom.",
+                    "question": "Explain how treating the electron as a wave addresses the Bohr model's failure to explain why only certain orbits are allowed.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
@@ -43416,11 +43416,11 @@
                   },
                   {
                     "id": "prompt-phy-practice-19",
-                    "question": "Calculate the energy released in this decay in MeV, and explain why the alpha particle receives most of it.",
-                    "verb": "CALCULATE",
+                    "question": "Explain where the energy released in this decay comes from, and why the alpha particle receives most of it.",
+                    "verb": "EXPLAIN",
                     "totalMarks": 5,
-                    "scenario": "A polonium-210 nucleus at rest undergoes alpha decay to lead-206.\nAtomic masses: Po-210 = 209.98287 u; Pb-206 = 205.97447 u; He-4 = 4.00260 u. 1 u = 931.5 MeV/c².\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
-                    "markingCriteria": "5 marks: Calculates the energy correctly and explains the sharing using conservation of momentum and kinetic energy\n4 marks: Calculates the energy correctly and explains the sharing with a minor gap\n3 marks: Calculates the energy correctly with a limited explanation\n2 marks: Calculates the mass defect or gives a relevant explanation\n1 mark: Identifies a relevant relationship",
+                    "scenario": "A polonium-210 nucleus at rest undergoes alpha decay to lead-206. The total mass of the products is slightly less than the mass of the polonium nucleus.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the energy source using mass defect and binding energy, and the sharing using conservation of momentum\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "mass defect",
                       "alpha decay",
@@ -43442,23 +43442,23 @@
                         "id": "prompt-phy-practice-19-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Mass defect: Δm = 209.98287 − 205.97447 − 4.00260 = 0.00580 u.\nEnergy released = 0.00580 × 931.5 = 5.40 MeV, mostly as kinetic energy of the two products.\nThe parent is at rest, so the alpha particle and lead nucleus have equal and opposite momenta. Since kinetic energy is p²/2m, the lighter particle has more. The alpha particle receives about 206/210 of the total, roughly 5.30 MeV, and the much heavier lead nucleus recoils with about 0.10 MeV.",
+                        "answer": "The products have less mass than the original nucleus. This mass defect appears as energy according to E = mc². It is also seen as an increase in total binding energy: the lead nucleus and alpha particle together are more tightly bound than polonium, so energy is released, mainly as kinetic energy.\nThe polonium nucleus is at rest, so the total momentum is zero before and after. The alpha particle and lead nucleus move in opposite directions with momenta of equal size. For the same momentum, kinetic energy is larger for a smaller mass. The lead nucleus is about fifty times more massive than the alpha particle, so the alpha particle carries nearly all the energy while the lead nucleus recoils slowly.",
                         "feedback": "Meets the top row with accurate, linked detail.",
-                        "band": 1
+                        "band": 3
                       },
                       {
                         "id": "prompt-phy-practice-19-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Δm = 0.00580 u so E = 5.40 MeV. The alpha is lighter so it moves faster.",
+                        "answer": "Some mass turns into energy. The alpha particle is lighter so it moves faster and gets more energy.",
                         "feedback": "Relevant, but points are brief and links are limited.",
-                        "band": 1
+                        "band": 2
                       },
                       {
                         "id": "prompt-phy-practice-19-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Mass is converted to energy.",
+                        "answer": "Mass changes into energy.",
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
