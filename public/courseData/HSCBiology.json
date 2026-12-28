@@ -29539,6 +29539,57 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "25",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-32",
+                    "question": "Analyse how the two ways this plant reproduces affect the variation in its populations and their survival.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A grass spreads by underground stems (rhizomes) and also produces seeds after wind pollination. A new fungal disease arrives in the area.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses both reproductive methods, linking meiosis, fertilisation or mitosis to variation and survival under the disease, with advantages of each\n5 marks: Analyses both methods with links to variation and survival\n4 marks: Explains variation from both methods\n3 marks: Describes one method and its effect on variation\n2 marks: Identifies a type of reproduction\n1 mark: Provides some relevant information about plants",
+                    "keywords": [
+                      "asexual",
+                      "sexual",
+                      "rhizomes",
+                      "variation",
+                      "meiosis",
+                      "selection"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Wind cross-pollination gives more variation than self-pollination."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying asexual offspring can never differ, ignoring mutation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-32-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Spreading by rhizomes is a form of asexual reproduction. New plants are produced by mitosis, so they are genetically identical to the parent apart from any mutation. This spreads a successful genotype quickly without needing pollen or a second parent, which is useful in stable conditions. It also means that if that genotype is susceptible to the new fungus, a whole patch could be lost.\n\nSeeds come from sexual reproduction. Meiosis with crossing over and independent assortment, followed by random fertilisation with pollen carried from other plants, gives offspring with new combinations of alleles. Some may carry combinations that resist the fungus, survive and reproduce, so the frequency of those alleles can rise. It is slower and depends on pollination.\n\nHaving both is an advantage: rhizomes let well-suited plants cover ground fast, while seeds maintain the variation that gives the population a chance of surviving change. Resistance is not guaranteed, because selection can only act on alleles that are present.",
+                        "feedback": "Both methods linked to variation and survival.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-32-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Rhizomes make identical plants so they could all die from the disease. Seeds are sexual and give variation so some might survive.",
+                        "feedback": "Correct link with little mechanism.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-32-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Rhizomes make new plants.",
+                        "feedback": "One method only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29661,6 +29712,57 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "25(c)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-33",
+                    "question": "Analyse how the method of fertilisation in each animal affects the number of offspring, their survival and genetic variation.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Coral colonies release eggs and sperm into the sea, where fertilisation takes place. A female kangaroo is fertilised internally.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses external and internal fertilisation with both examples, linking gamete numbers, survival, parental investment and variation\n5 marks: Analyses both methods with most of these links\n4 marks: Compares both methods, or describes one in detail\n3 marks: Describes one method\n2 marks: Identifies a feature of fertilisation\n1 mark: Provides some relevant information about reproduction",
+                    "keywords": [
+                      "external fertilisation",
+                      "internal fertilisation",
+                      "gametes",
+                      "parental care",
+                      "survival",
+                      "variation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Both methods are sexual and produce variation through meiosis and fertilisation."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying external fertilisation is asexual."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-33-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Coral uses external fertilisation. Eggs and sperm meet in open water, where many are diluted, eaten or never fertilised, so huge numbers of gametes are needed, often released at the same time. This can produce very many offspring, but each receives little or no care and most die. Mixing gametes from many colonies gives many different allele combinations, and larvae can disperse widely.\n\nThe kangaroo uses internal fertilisation. Sperm are placed inside the female, so they are protected from drying out and far fewer eggs are needed. The young develops briefly in the uterus and then in the pouch, where it is fed and protected. Few offspring are produced, but each has a much better chance of surviving.\n\nBoth methods produce variation through meiosis and the random joining of gametes. The coral's large numbers give selection many combinations to act on at once, while the kangaroo trades numbers for survival of each individual.",
+                        "feedback": "Links method to numbers, survival and variation.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-33-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Coral releases many gametes and most offspring die. Kangaroos have few offspring but they look after them so they survive. Both have variation.",
+                        "feedback": "Comparison with limited analysis.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-33-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Coral has many eggs.",
+                        "feedback": "One feature only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29837,6 +29939,57 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "27(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-34",
+                    "question": "Distinguish between budding, spore formation, parthenogenesis and binary fission using examples.",
+                    "verb": "DISTINGUISH",
+                    "totalMarks": 5,
+                    "scenario": "Some organisms reproduce without fertilisation.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Distinguishes all four clearly with a correct example of each\n4 marks: Distinguishes all four with most examples\n3 marks: Describes three with examples\n2 marks: Describes two\n1 mark: Identifies one method",
+                    "keywords": [
+                      "budding",
+                      "spores",
+                      "parthenogenesis",
+                      "binary fission",
+                      "asexual",
+                      "example"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept yeast or hydra for budding; fungi or ferns for spores; aphids or some lizards for parthenogenesis; bacteria for binary fission."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying parthenogenesis involves fertilisation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-34-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In binary fission a single cell copies its genetic material and splits into two similar cells, as in the bacterium Escherichia coli. In budding, a small outgrowth forms on the parent, grows and often separates, as in yeast or Hydra. Unlike fission, the parent and offspring start very different in size. In spore formation, many small cells are produced that can spread and each grow into a new organism without joining another cell, as when a mould such as Penicillium releases spores. In parthenogenesis an unfertilised egg develops into a new individual, as in some aphids. It differs from the others because it starts from an egg, a cell that in many species needs fertilisation.",
+                        "feedback": "Four methods distinguished with examples.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-34-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Binary fission is bacteria splitting. Budding is a new yeast growing off the side. Spores are released by fungi.",
+                        "feedback": "Three methods with examples.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-34-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Bacteria split in two.",
+                        "feedback": "One method only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -30200,6 +30353,57 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-35",
+                    "question": "Analyse how genetic drift, gene flow and selection could change allele frequencies in this population.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A storm carries 12 beetles to an island where there are no beetles. Colour is inherited, and the allele for brown is dominant to the allele for green. Birds hunt on the island, which is mostly brown soil. Occasionally a few beetles arrive from the mainland.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses all three processes applied to the scenario, including founder effect, direction of change and their interaction\n5 marks: Analyses all three with application\n4 marks: Explains two or three with some application\n3 marks: Describes one process applied\n2 marks: Identifies a process\n1 mark: Provides some relevant information about populations",
+                    "keywords": [
+                      "allele frequency",
+                      "genetic drift",
+                      "founder effect",
+                      "gene flow",
+                      "selection pressure",
+                      "population"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-03"
+                    ],
+                    "markerNotes": [
+                      "Drift is random; selection is directional."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying beetles change colour to survive."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-35-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The 12 founders are a small sample of the mainland population, so their allele frequencies may differ from it by chance. This founder effect is a form of genetic drift. While the population stays small, chance events such as which beetles happen to breed can raise or lower the frequency of either colour allele, and one could even be lost.\n\nSelection is not random. On brown soil, birds are likely to see green beetles more easily, so brown beetles are more likely to survive and pass on the brown allele, and its frequency would be expected to rise.\n\nGene flow from mainland arrivals can bring in alleles, including green ones, which makes the island more like the mainland and can restore variation lost by drift.\n\nThe outcome depends on their relative strength. Strong predation with few arrivals should make brown common, although drift could override it early on, and frequent arrivals would keep green alleles in the population.",
+                        "feedback": "All three processes applied and combined.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-35-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Because only 12 beetles arrive, the alleles may be different by chance. Birds eat green beetles so brown increases. New beetles bring alleles.",
+                        "feedback": "Processes applied briefly.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-35-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Birds eat some beetles.",
+                        "feedback": "One idea only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -30637,6 +30841,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2019-26.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-36",
+                    "question": "Assess the relative importance of mutation, natural selection and genetic drift in this change.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: In a large insect population sprayed each year with the same insecticide, the proportion of resistant insects rose from 1% to 70% over ten years.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a judgement weighing all three with reference to population size and data\n5 marks: Makes a judgement with reasons for all three\n4 marks: Explains selection and one other process, or mentions a second\n3 marks: Explains selection\n2 marks: Identifies a process\n1 mark: Provides some relevant information about resistance",
+                    "keywords": [
+                      "mutation",
+                      "natural selection",
+                      "genetic drift",
+                      "resistance",
+                      "allele frequency",
+                      "selection pressure"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-03"
+                    ],
+                    "markerNotes": [
+                      "Resistance alleles arise by random mutation, not because of spraying."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the insecticide causes insects to adapt on purpose."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-36-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Natural selection is the most important cause of the rise, although it depends on mutation.\n\nA resistance allele must first exist. It would have arisen by random mutation, probably before spraying began, since 1% were already resistant. Spraying did not create it to meet a need. Without that variation selection could not act.\n\nEach year susceptible insects were more likely to die, so resistant insects produced a larger share of the next generation. Repeated over many generations, this explains a large and consistent rise from 1% to 70%.\n\nGenetic drift is a change in frequency by chance. It has little effect in a large population and would not be expected to push one allele so strongly in the same direction, so it is a minor factor unless spraying caused severe drops in numbers.\n\nOverall, mutation supplied the allele, selection drove the change and drift was least important. Migration could also matter, but the question's three processes account for the pattern well.",
+                        "feedback": "Judgement weighing each process against the data.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-36-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The insecticide kills insects that are not resistant so resistant ones breed. This is natural selection. Mutation made the resistance.",
+                        "feedback": "Selection and mutation explained without weighing.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-36-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Resistant insects survive.",
+                        "feedback": "One idea only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -31103,6 +31358,57 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "26",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-37",
+                    "question": "Explain how a named plant disease affects plants and also affects ecosystems or people.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Plant pathogens can damage crops and natural ecosystems.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains effects of a named disease on the plant and on the ecosystem or people\n3 marks: Explains effects on the plant with a brief wider effect\n2 marks: Describes an effect of a plant disease\n1 mark: Names a plant disease",
+                    "keywords": [
+                      "pathogen",
+                      "plant disease",
+                      "yield",
+                      "dieback",
+                      "ecosystem",
+                      "spread"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept Phytophthora cinnamomi, myrtle rust, wheat stem rust, Panama disease and others."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing a human disease."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-37-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Phytophthora dieback is caused by Phytophthora cinnamomi, a water mould that infects the roots of many Australian native plants. It rots the roots so the plant cannot take up enough water and nutrients, causing yellowing, dieback and often death. Because it spreads in soil and water, including on boots and vehicles, whole areas of susceptible species can be lost. Animals that depend on those plants for food and shelter decline, the structure of the community changes, and land managers must spend money on hygiene and closing tracks.",
+                        "feedback": "Effects on plant, ecosystem and people.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-37-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Panama disease attacks banana plants and they die, so farmers lose money.",
+                        "feedback": "Effects identified with little explanation.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-37-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Myrtle rust.",
+                        "feedback": "Names a disease only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -31684,6 +31990,57 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-38",
+                    "question": "Using a named disease, explain how procedures used in Australia limit its transmission between animals or plants.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Australia uses biosecurity procedures to protect agriculture and wildlife.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains several procedures for a named disease or threat, linked to breaking transmission\n3 marks: Explains two procedures with links\n2 marks: Describes a procedure\n1 mark: Identifies a procedure",
+                    "keywords": [
+                      "biosecurity",
+                      "quarantine",
+                      "inspection",
+                      "surveillance",
+                      "transmission",
+                      "disease"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept foot and mouth disease, avian influenza, Panama disease and others."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing procedures without saying how they stop spread."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-38-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "To keep foot and mouth disease out, or limit it if it arrives, imports of animals and animal products are restricted and passengers' bags and footwear are checked, which reduces the chance of the virus entering. Livestock identification records movements, so animals that may have been in contact can be traced quickly. Farmers and vets report suspicious signs, allowing early detection. In an outbreak, movement bans, quarantine of properties, disinfection and culling of infected and exposed animals remove sources of virus and stop it passing to healthy herds.",
+                        "feedback": "Each procedure linked to stopping spread.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-38-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Quarantine and checking bags at airports helps stop diseases coming in.",
+                        "feedback": "A procedure with a brief link.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-38-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Quarantine.",
+                        "feedback": "Names a procedure only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -32992,6 +33349,57 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "30",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-39",
+                    "question": "Discuss the benefits and risks of one current use of biotechnology in Australian agriculture.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Biotechnology is used in Australian agriculture, medicine and research.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses benefits and risks of a named use, with how it works and a balanced view\n5 marks: Discusses benefits and risks with a named use\n4 marks: Describes a use with benefits or risks\n3 marks: Describes a use\n2 marks: Identifies a use\n1 mark: Provides some relevant information about biotechnology",
+                    "keywords": [
+                      "biotechnology",
+                      "Bt cotton",
+                      "gene",
+                      "yield",
+                      "resistance",
+                      "risk"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "Bt cotton is a common example; accept others."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Bt cotton is resistant to all pests or to herbicide because of the Bt gene."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-39-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Bt cotton is widely grown in Australia. Genes from the bacterium Bacillus thuringiensis were inserted into cotton so that the plant makes proteins that are toxic to certain caterpillars, including Helicoverpa, a major pest.\n\nThe main benefit is that growers need far fewer insecticide sprays for these caterpillars. This lowers costs and reduces harm to other organisms and farm workers, and protects yield. Because the toxins act on particular insect groups, many beneficial insects survive.\n\nThere are also risks. Pests exposed season after season may evolve resistance, so growers must follow plans such as planting refuge crops where susceptible moths breed. Other pests that the toxins do not affect can increase. Seed costs more and depends on companies that own the technology, and some people are concerned about genes moving to other plants.\n\nOverall the benefits have been large, but they will last only if resistance is managed and effects are monitored.",
+                        "feedback": "Balanced discussion of a named use.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-39-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Bt cotton has a gene from bacteria so it kills caterpillars. Farmers spray less, but insects could become resistant.",
+                        "feedback": "Use with a benefit and risk, briefly.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-39-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Farmers use GM cotton.",
+                        "feedback": "Identifies a use.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33232,6 +33640,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2026-26a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-40",
+                    "question": "Discuss the differences between germline and somatic gene editing and their implications.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Gene editing could be used to correct a disease-causing variant either in an adult's blood stem cells or in an early embryo.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses both, linking cells changed to inheritance, with scientific and ethical implications\n5 marks: Discusses both with implications\n4 marks: Describes both and inheritance\n3 marks: Describes one type\n2 marks: Identifies a difference\n1 mark: Provides some relevant information about gene editing",
+                    "keywords": [
+                      "somatic",
+                      "germline",
+                      "gene editing",
+                      "embryo",
+                      "inheritance",
+                      "consent"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "Heritable human genome editing is prohibited in Australia."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying changes to blood stem cells are inherited by children."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-40-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Editing an adult's blood stem cells is a somatic change. The corrected cells can make healthy blood cells for that person, but eggs and sperm are unchanged, so children could still inherit the variant. The adult can weigh the risks and consent, and any harm is limited to the patient. Risks include unintended edits and the demanding treatment needed to return the cells, and high cost limits who can have it.\n\nEditing an early embryo is a germline change. The change could be in every cell, including gametes, and passed to later generations. It might prevent a disease in a family line, but mistakes, or a mixture of edited and unedited cells, could be passed on as well. The future person cannot consent, and there are concerns about using editing to select traits.\n\nBecause of these differences, somatic therapy is being used for some conditions, while heritable editing of human embryos is prohibited in Australia.",
+                        "feedback": "Both types linked to inheritance and ethics.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-40-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Somatic changes only affect the person. Germline changes are in the embryo and can be passed on. This raises ethical issues.",
+                        "feedback": "Difference with limited discussion.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-40-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Germline changes are inherited.",
+                        "feedback": "One point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33995,6 +34454,57 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-41",
+                    "question": "Construct a flow of steps showing how bacteria can be used to produce human insulin, explaining each, including how the gene is expressed.",
+                    "verb": "CONSTRUCT",
+                    "totalMarks": 5,
+                    "scenario": "Human insulin can be made using recombinant DNA technology.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Sets out correct ordered steps with the role of restriction enzymes, ligase, plasmid, transformation and selection\n4 marks: Sets out most steps correctly with roles\n3 marks: Sets out the main steps\n2 marks: Describes some steps\n1 mark: Identifies a part of the process",
+                    "keywords": [
+                      "recombinant DNA",
+                      "plasmid",
+                      "restriction enzyme",
+                      "ligase",
+                      "transformation",
+                      "selection"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "Commercial processes make the two chains or a precursor and then process them; accept a simplified account using a gene without introns."
+                    ],
+                    "commonStudentErrors": [
+                      "Inserting a gene with introns into bacteria without comment."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-41-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "1. Obtain the coding sequence for human insulin without introns, for example as DNA made from mRNA or synthesised, because bacteria cannot splice.\n2. Cut a bacterial plasmid and prepare the ends of the gene with the same restriction enzyme so they are complementary.\n3. Mix them and use DNA ligase to join the sugar-phosphate backbones, giving a recombinant plasmid. The gene is placed next to a bacterial promoter so that the bacteria will express it.\n4. Introduce the plasmid into bacteria such as E. coli (transformation).\n5. Select the bacteria that took up the plasmid, for example using an antibiotic resistance gene on it, and check that they carry the insulin sequence.\n6. Grow them in fermenters, then extract the protein, process it into active insulin and purify it.",
+                        "feedback": "Ordered steps with the role of each tool.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-41-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Cut the plasmid and insulin gene with restriction enzymes, join with ligase, put into bacteria, grow them and collect insulin.",
+                        "feedback": "Main steps in order with little explanation.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-41-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Put the insulin gene into bacteria.",
+                        "feedback": "One step only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34301,6 +34811,57 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "30(b)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-42",
+                    "question": "Using a named disease, evaluate the potential societal benefits of genetic technologies in managing it, including their limitations.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 6,
+                    "scenario": "Genetic technologies include rapid DNA or RNA testing, genome sequencing and new kinds of vaccines.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement about several technologies for a named disease, weighing benefits against limitations\n5 marks: Makes a judgement with benefits and a limitation\n4 marks: Explains benefits of one or two technologies\n3 marks: Describes a technology\n2 marks: Identifies a benefit\n1 mark: Provides some relevant information about disease",
+                    "keywords": [
+                      "genome sequencing",
+                      "PCR",
+                      "mRNA vaccine",
+                      "surveillance",
+                      "access",
+                      "benefit"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "COVID-19 is a suitable example."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying mRNA vaccines change a person's DNA."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-42-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "For COVID-19, genetic technologies brought large benefits, though not equally to everyone.\n\nPCR tests detect viral genetic material, so infected people could be found and isolate before spreading the virus further. Genome sequencing tracked how variants arose and moved, which guided public health decisions and vaccine updates. mRNA vaccines, which instruct cells to make a viral protein for a time without changing DNA, could be designed quickly once the sequence was known, and helped reduce severe illness and death.\n\nThe benefits had limits. Laboratories, cold storage and cost made access unequal between and within countries. Protection against infection waned and new variants appeared, so vaccines did not end transmission alone. Genetic data also raise questions about privacy and public trust.\n\nOn balance the potential benefit is very high, especially for speed of response, but it is realised only with fair access, trusted information and ordinary measures such as ventilation and staying home when sick.",
+                        "feedback": "Judgement with benefits weighed against limits.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-42-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "PCR tests find the virus quickly and mRNA vaccines were made fast. But they are expensive and not everyone gets them.",
+                        "feedback": "Benefits and a limitation, briefly.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-42-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Vaccines help people.",
+                        "feedback": "One benefit only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -34476,6 +35037,57 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "23(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-43",
+                    "question": "Discuss why growers may use artificial pollination and what limits its use, including its effect on genetic variation.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: An orchard grower hand pollinates trees of one variety with pollen collected from another chosen variety.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Discusses method, benefits and limitations, including effect on variation\n4 marks: Discusses benefits and limitations with the method\n3 marks: Describes the method and a benefit\n2 marks: Describes the method\n1 mark: Identifies a feature of pollination",
+                    "keywords": [
+                      "artificial pollination",
+                      "pollen",
+                      "stigma",
+                      "cross",
+                      "yield",
+                      "variation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "Bagging flowers prevents unwanted pollen."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing pollination with cloning."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-43-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Pollen is collected from the chosen variety and brushed onto the stigma of flowers on the other, often in breeding work often after removing their anthers and covering them so no other pollen arrives. The grower therefore controls both parents. This can combine wanted traits, such as fruit quality and disease resistance, in the seed for breeding, and can improve fruit set when bees are few or the weather is poor or when a variety cannot pollinate itself.\n\nIt is slow and labour intensive, so it is expensive over large areas, and timing must match when flowers are receptive. Offspring from seed still vary, so many may be needed to find a good one. Repeatedly using a few parents can narrow genetic diversity, which leaves crops more open to new diseases.",
+                        "feedback": "Method, benefits and limits.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-43-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "They put pollen from one tree onto another to get better fruit and more fruit. It takes a long time.",
+                        "feedback": "Method and benefit with little discussion.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-43-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Pollen is moved by hand.",
+                        "feedback": "Method identified only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34561,6 +35173,58 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "33(c)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-44",
+                    "question": "Evaluate the proposal to release this organism, including its possible effects on natural ecosystems.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Researchers propose releasing genetically modified male mosquitoes whose female offspring die before adulthood, to reduce numbers of an introduced mosquito species that spreads dengue.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a justified judgement weighing health benefits, ecological effects and uncertainties, with conditions\n5 marks: Makes a judgement with benefits and risks\n4 marks: Describes benefits and risks\n3 marks: Describes one effect\n2 marks: Identifies an effect\n1 mark: Provides some relevant information about mosquitoes",
+                    "keywords": [
+                      "genetically modified",
+                      "dengue",
+                      "population",
+                      "food web",
+                      "monitoring",
+                      "risk"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "Male mosquitoes do not bite."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the released males will bite people.",
+                      "Claiming no effects are possible."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-44-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "I would support a limited, monitored trial rather than an immediate wide release.\n\nThe benefit could be large. Only females bite, and the released males do not. If their daughters die, the number of biting females should fall and with it the spread of dengue, with less need for broad insecticides that also kill other insects. Because males seek females of their own species, the effect is targeted.\n\nBecause the mosquito is introduced, native species are less likely to depend on it, though some predators may eat it and a related mosquito could move into the gap. Sons can carry the gene for some generations, so its spread needs checking. The effect may fade without repeated releases, and the population could recover or change. Communities may also object if not consulted.\n\nA limited field trial, licensed by the Gene Technology Regulator, with measurement of mosquito numbers, disease cases, food webs and gene persistence would test these points. Release on a larger scale would be justified if dengue risk falls without serious ecological effects.",
+                        "feedback": "Judgement weighing benefit, ecology and uncertainty.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-44-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "It could reduce dengue because there are fewer females. It might affect food chains because animals eat mosquitoes.",
+                        "feedback": "Benefit and risk without judgement.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-44-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There would be fewer mosquitoes.",
+                        "feedback": "One effect only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34624,6 +35288,57 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "26(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-45",
+                    "question": "Using a named biotechnology, assess how social, economic and cultural factors influence its use in agriculture.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Farmers, consumers and governments do not all accept genetically modified crops in the same way.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a judgement about the relative influence of social, economic and cultural factors on a named biotechnology\n5 marks: Makes a judgement with all three factors\n4 marks: Explains two or three factors\n3 marks: Describes one factor\n2 marks: Identifies a factor\n1 mark: Provides some relevant information about agriculture",
+                    "keywords": [
+                      "GM crops",
+                      "consumers",
+                      "regulation",
+                      "cost",
+                      "markets",
+                      "values"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "Australian states and territories have differed on allowing GM canola; Tasmania still bans it."
+                    ],
+                    "commonStudentErrors": [
+                      "Giving only scientific arguments."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-45-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "All three influence genetically modified canola, but economics is often decisive for growers while social and cultural attitudes shape the rules they work under.\n\nEconomically, herbicide tolerant canola can simplify weed control and improve yields where weeds are a problem. Against this, seed costs more, and some buyers pay more for non-GM grain, so protecting that market and keeping the two separate matters.\n\nSocially, public concern about health, the environment and company control of seed has affected labelling rules and government policy. Some Australian states delayed or restricted planting; most later lifted their bans, but Tasmania has kept its ban.\n\nCulturally, organic growers and some communities value food and land managed without genetic modification, and Aboriginal and Torres Strait Islander peoples may have concerns about changes to culturally significant plants and control of knowledge.\n\nOverall, profit explains why a farmer chooses it once allowed, but social and cultural values influence whether it is allowed and how it is sold, so none can be judged alone.",
+                        "feedback": "Judgement across the three factors.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-45-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Farmers use GM crops to make money. Some people do not want to eat them. Some cultures also disagree.",
+                        "feedback": "Factors listed with little assessment.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-45-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some people do not like GM food.",
+                        "feedback": "One factor only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
