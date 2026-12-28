@@ -8894,6 +8894,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2025-28.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-01",
+                    "question": "Explain why the melting points and electrical conductivities of sodium chloride, silicon dioxide and iodine differ.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains melting point and conductivity for all three substances using bonding and structure\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "ionic bonding",
+                      "covalent network",
+                      "intermolecular forces",
+                      "melting point",
+                      "electrical conductivity"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-11-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-01-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Sodium chloride is an ionic lattice. Strong electrostatic forces between oppositely charged ions in all directions give it a high melting point. The solid does not conduct because the ions are fixed, but when molten or dissolved the ions can move and carry charge.\nSilicon dioxide is a covalent network in which strong covalent bonds join every atom. Melting requires many of these bonds to break, so its melting point is very high. It has no free ions or delocalised electrons, so it does not conduct.\nIodine consists of I2 molecules. The covalent bond within each molecule is strong, but only weak dispersion forces act between molecules. These are easily overcome, so it has a low melting point, and its neutral molecules cannot carry charge.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Sodium chloride and silicon dioxide have high melting points because of strong bonds, and iodine is low because of weak forces. Only molten or dissolved sodium chloride conducts.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Iodine has weak forces.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15563,6 +15613,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "30(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–37. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-02",
+                    "question": "Explain how the risks of preparing an ester by heating under reflux can be managed.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "A student prepares an ester by heating a mixture of an alkanol and an alkanoic acid with a small amount of concentrated sulfuric acid.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains several hazards of this preparation, each with a matching control and why it works\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "reflux",
+                      "hazard",
+                      "flammable",
+                      "concentrated sulfuric acid",
+                      "safe work practices"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12WS-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-02-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The alkanol, and often the ester, are volatile and flammable, so the mixture is heated with a heating mantle or water bath and not a naked flame. Refluxing with a vertical condenser cools the vapours so they return to the flask instead of escaping and igniting. The top of the condenser is left open so that pressure cannot build up. Boiling chips added before heating prevent sudden violent boiling. Concentrated sulfuric acid is very corrosive, so it is added slowly in small amounts while wearing safety glasses and gloves. Small bench spills are neutralised with sodium hydrogencarbonate, and skin is flushed with water. Working in a well-ventilated area or fume cupboard limits breathing in vapours.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-02-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Do not use a flame because the alcohol is flammable, and wear goggles because of the acid.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Wear goggles.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17248,6 +17348,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2021-27b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-03",
+                    "question": "Justify TWO changes to the procedure that would give a more accurate value.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 5,
+                    "scenario": "A student found the enthalpy of combustion of ethanol by burning it in a spirit burner under an open glass beaker of water. The result was much smaller in magnitude than the accepted value.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Justifies two changes, linking each to the source of error it reduces and its effect on the result\n4 marks: Justifies the topic with clear links and mostly relevant detail\n3 marks: Justifies parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "enthalpy of combustion",
+                      "heat loss",
+                      "accuracy",
+                      "calorimeter",
+                      "incomplete combustion"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-03-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "First, place a draught shield around the burner and vessel, use a metal calorimeter with a lid and set it just above the flame. Much of the heat released now warms the air and apparatus, so the water receives less than the fuel releases. Reducing this loss gives a larger temperature rise per gram of ethanol, closer to the true value, and a metal vessel conducts heat to the water better than glass.\nSecond, supply enough oxygen, for example by adjusting the wick to give a clean blue flame and leaving a gap under the shield for air. A yellow flame and soot show incomplete combustion, which releases less energy per mole than complete combustion. Also capping the burner when it is not alight and weighing it immediately would reduce error from ethanol evaporating, which makes the measured mass burnt too large.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-chem-practice-03-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Use a lid and shield so less heat is lost, and make sure there is enough oxygen.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Repeat the experiment.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19866,6 +20016,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–37. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-04",
+                    "question": "Using collision theory, explain the effect of decreasing the volume of this system.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A sealed syringe holds a mixture at equilibrium: N2O4(g) ⇌ 2NO2(g). N2O4 is colourless and NO2 is brown. The plunger is pushed in and held at constant temperature.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the changes in concentration, collision rates, the shift in equilibrium and the observed colour\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "collision theory",
+                      "pressure",
+                      "equilibrium position",
+                      "reaction rate",
+                      "concentration"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-04-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Pushing the plunger in raises the concentration of both gases, so the mixture immediately looks darker brown when viewed across the syringe. Particles are closer together. The reverse reaction needs two NO2 molecules to collide, so its collision frequency, and rate, increase by more than the rate of the forward reaction, which involves only N2O4. For a time the reverse reaction is faster, so there is a net formation of N2O4 and the brown colour fades somewhat. As NO2 concentration falls and N2O4 rises, the two rates become equal again at a new equilibrium with more N2O4. The mixture is still darker than at the start because NO2 has not returned to its original concentration.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-04-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The pressure increases so the equilibrium shifts to the side with fewer gas molecules, N2O4, and the colour fades.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The pressure goes up.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20116,6 +20316,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2023-26a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-05",
+                    "question": "Explain how this system could be used to show whether a room is humid or dry, and why warming restores a used indicator.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Cobalt chloride paper is blue when dry and pink when wet: CoCl4²⁻(blue) + 6H2O ⇌ Co(H2O)6²⁺(pink) + 4Cl⁻. The forward reaction is exothermic.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains both the effect of water and of heating using Le Chatelier's principle, with the colour changes\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Le Chatelier’s principle",
+                      "equilibrium system",
+                      "exothermic",
+                      "humidity",
+                      "hydrated"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-05-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In humid air the paper absorbs water vapour. Water is a reactant here, so by Le Chatelier's principle the system shifts to the right to use some of the added water, forming the hydrated ion, and the paper turns pink. In dry air water leaves the paper, the system shifts left to replace it and the paper stays or turns blue. The colour therefore indicates how much water is present.\nWarming a used strip drives water off as vapour, which shifts the system left. Heating also favours the endothermic direction, which is the reverse reaction, to absorb some of the added heat. Both effects form the blue ion, so the indicator can be used again.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-05-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Water shifts the equilibrium to the pink side, and heating shifts it back to blue because it is exothermic.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Water makes it pink.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20491,6 +20741,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2023-26b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-06",
+                    "question": "Analyse why the conditions used in the Haber process are a compromise.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "N2(g) + 3H2(g) ⇌ 2NH3(g). The forward reaction is exothermic. Typical conditions are about 400–500 °C, about 200 atmospheres and an iron catalyst.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses temperature, pressure, catalyst and recycling in terms of both yield and rate, with economic considerations\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Haber process",
+                      "yield",
+                      "reaction rate",
+                      "catalyst",
+                      "economical production"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-06-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The aim is to make ammonia quickly and cheaply, and the conditions that give the best yield do not give these.\nBecause the forward reaction is exothermic, a low temperature favours ammonia, but the reaction would then be very slow. A moderately high temperature lowers the equilibrium yield but reaches it much faster, so more ammonia is made each hour.\nThere are fewer gas molecules in the products, so high pressure favours ammonia and also increases the rate through more frequent collisions. Very high pressure needs thicker vessels and more energy for compression and raises safety risks, so about 200 atmospheres balances benefit and cost.\nThe iron catalyst lowers the activation energy, speeding both reactions equally. It does not change the yield but allows a lower temperature than would otherwise be needed.\nFinally, ammonia is cooled and removed as a liquid and unreacted gases are recycled. This offsets the low yield of one pass and reduces waste.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-chem-practice-06-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "High temperature makes it fast but lowers yield. High pressure gives more ammonia but costs more. A catalyst speeds it up.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It uses a catalyst.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -22106,6 +22406,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "31(a)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-07",
+                    "question": "Explain how the solubility product is used to predict whether a precipitate will form when two solutions are mixed, and why adding sodium chloride lowers the solubility of silver chloride.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the comparison of the ionic product with Ksp and the common ion effect\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "solubility product",
+                      "ionic product",
+                      "precipitate",
+                      "common ion",
+                      "saturated solution"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-07-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The solubility product, Ksp, is the value of the product of the ion concentrations, each raised to the power of its coefficient in the dissolving equation, in a saturated solution at a given temperature. When two solutions are mixed, the ionic product is found in the same way from the concentrations of the ions after mixing, allowing for dilution. If it is greater than Ksp, the solution holds more ions than it can at equilibrium, so a precipitate forms until the product falls to Ksp. If it is less, no precipitate forms.\nFor AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq), adding sodium chloride increases the concentration of chloride ions, an ion already in the equilibrium. The system shifts left to remove some of them, so more silver chloride precipitates. Ksp is unchanged, so a higher chloride concentration means a lower silver ion concentration and lower solubility.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-07-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "If the ionic product is bigger than Ksp a precipitate forms. Adding chloride shifts the equilibrium to make more solid.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ksp is about solubility.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24586,6 +24936,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2023-35b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-08",
+                    "question": "Explain the relative strengths of these acids and their conjugate bases, with reference to the data and the structure of the acids.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "At 25 °C: ethanoic acid has pKa 4.76, chloroethanoic acid has pKa 2.86 and trichloroethanoic acid has pKa 0.66.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the order of acid strength from pKa, its structural cause and the effect on conjugate bases\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "pKa",
+                      "dissociation constant",
+                      "acid strength",
+                      "conjugate base",
+                      "electronegative"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-08-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A lower pKa means a larger Ka, so the acid ionises to a greater extent. Trichloroethanoic acid is therefore the strongest, then chloroethanoic acid, and ethanoic acid is the weakest. Chlorine atoms are electronegative and draw electron density away from the carboxylate group. This spreads out the negative charge and stabilises the anion, so the proton is more readily lost, and three chlorine atoms do this more than one. A more stable anion has less tendency to accept a proton, so the conjugate base strength runs in the opposite order, with ethanoate the strongest.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-08-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Trichloroethanoic acid is strongest because it has the lowest pKa. Chlorine pulls electrons.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Lower pKa is stronger.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25849,6 +26249,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2024-34.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-09",
+                    "question": "Compare the conductivity graphs obtained when sodium hydroxide is added to hydrochloric acid and to ethanoic acid of the same concentration, referring to the ions present.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Compares the shape of both graphs before and after the equivalence point and explains them using ions\n5 marks: Compares the topic thoroughly, with clear links and relevant examples\n4 marks: Compares the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "conductivity graph",
+                      "equivalence point",
+                      "monoprotic",
+                      "hydrogen ions",
+                      "strong acid"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-09-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "With hydrochloric acid, conductivity starts high because the strong acid is fully ionised and hydrogen ions conduct very well. As sodium hydroxide is added, hydrogen ions are removed to form water and replaced by less mobile sodium ions, so conductivity falls steeply. The minimum is the equivalence point. After it, excess hydroxide ions, which are also very mobile, make conductivity rise.\nWith ethanoic acid, conductivity starts low because the weak acid is only slightly ionised. Added sodium hydroxide converts the molecules into sodium ions and ethanoate ions, so after a small initial change conductivity rises gradually. After the equivalence point it rises more steeply as excess hydroxide builds up.\nSo both rise steeply at the end, but before equivalence one falls sharply and the other rises gently. In each case the change in slope locates the equivalence point, without an indicator.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-09-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "For HCl conductivity goes down then up. For ethanoic acid it starts low and goes up, then up faster, because it is weak.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-09-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Conductivity changes.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25914,6 +26364,56 @@
                     "hscYear": 2022,
                     "hscQuestionNumber": "32(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-10",
+                    "question": "Explain how the titration curve shows that the acid is weak, and why this affects the choice of indicator.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A titration curve for a 0.1 mol/L solution of an unknown monoprotic acid with sodium hydroxide starts at pH 2.9, has a gently sloping region around pH 4.8 and has a steep rise with its midpoint near pH 8.8.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains several features of the curve and links the equivalence point pH to a suitable indicator\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "titration curve",
+                      "weak acid",
+                      "equivalence point",
+                      "indicator",
+                      "buffer"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-10-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A strong acid of ordinary laboratory concentration would start at a much lower pH. A starting pH of 2.9 suggests only partial ionisation. The gently sloping region is a buffer: the solution contains both the weak acid and its conjugate base, which resist changes in pH. Its pH, about 4.8 halfway to equivalence, equals the acid's pKa. At equivalence the solution contains the conjugate base, which accepts protons from water and forms some hydroxide, so the pH is above 7. An indicator must change colour within the steep rise, so phenolphthalein is suitable, while methyl orange would change too early and give a volume that is too small.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-10-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The pH at equivalence is above 7 and there is a buffer region, so it is weak. Phenolphthalein should be used.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It starts at pH 2.9.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27683,6 +28183,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "37",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–37. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-11",
+                    "question": "Explain what happens to the carbon–carbon double bond when ethene reacts with bromine, hydrogen chloride and water, naming the products and conditions.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the addition process for all three reagents, with correct products and conditions\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "addition reaction",
+                      "alkenes",
+                      "double bond",
+                      "hydrogen halides",
+                      "hydration"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-11-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In each case one of the two bonds in the double bond breaks while the other remains, and each carbon forms a new single bond. Two reactants make one product, so these are addition reactions.\nWith bromine, one bromine atom joins each carbon to give 1,2-dibromoethane, which happens readily at room temperature and removes the colour of bromine.\nWith hydrogen chloride gas at room temperature, a hydrogen atom joins one carbon and chlorine the other, giving chloroethane.\nWith water, H joins one carbon and OH the other, giving ethanol. This needs heat and an acid catalyst such as dilute sulfuric or phosphoric acid. The products are saturated because no double bond is left.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-11-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The double bond breaks and atoms add on, giving 1,2-dibromoethane, chloroethane and ethanol.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-11-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It is an addition reaction.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27741,6 +28291,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–37. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-12",
+                    "question": "Compare the reactions of ethane and ethene with bromine.",
+                    "verb": "COMPARE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Compares conditions, type of reaction, products and observations, linked to bonding\n4 marks: Compares the topic with clear links and mostly relevant detail\n3 marks: Compares parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "substitution reaction",
+                      "addition reaction",
+                      "haloalkanes",
+                      "ultraviolet light",
+                      "alkanes"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-12-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Both reactions form carbon–bromine bonds, but in different ways. Ethane has only single bonds, so bromine can join only by replacing a hydrogen atom. This substitution needs ultraviolet light or heat to break the Br–Br bond, is slow, and gives bromoethane and hydrogen bromide. Further substitution can produce a mixture of haloalkanes.\nEthene has a double bond, a region of high electron density that reacts with bromine without ultraviolet light. One bond opens and both bromine atoms add, giving a single product, 1,2-dibromoethane.\nAs a result, ethene decolourises bromine water quickly in the dark, while ethane does not, which can be used to tell them apart.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-12-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Ethane does substitution with UV light and ethene does addition without it.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ethene reacts faster.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -32828,6 +33428,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–37. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-chem-practice-13",
+                    "question": "Explain how mass spectrometry can be used both to identify a pollutant in a water sample and to find how much is present.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains identification from the molecular ion and fragments, and quantity from signal compared with standards\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "mass spectrometry",
+                      "molecular ion",
+                      "fragmentation",
+                      "calibration curve",
+                      "pollutants"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-13-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A mass spectrometer ionises molecules and separates the ions by their mass-to-charge ratio. For identification, the molecular ion peak indicates the relative molecular mass, and the pattern of fragment peaks shows which pieces the molecule breaks into. Isotope patterns, such as those from chlorine, give further clues. The spectrum can be matched with a library of known compounds, often after gas chromatography has separated the mixture.\nFor quantity, the size of the signal for a chosen ion increases with the amount of the substance. The instrument is first run with standards of known concentration to make a calibration curve, and the sample's signal is read from it. Adding a known internal standard corrects for losses or instrument variation. This allows very small concentrations to be monitored over time.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The peaks show the molecular mass and fragments to identify it. The height of the peak compared with standards gives the amount.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It measures mass.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33288,6 +33938,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2026-25.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-14",
+                    "question": "Discuss the applications and environmental impacts of products obtained from refining petroleum.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses several applications with their benefits and environmental impacts, including ways to reduce harm\n5 marks: Discusses the topic thoroughly, with clear links and relevant examples\n4 marks: Discusses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "petroleum",
+                      "refining",
+                      "fuels",
+                      "polymers",
+                      "environmental impact"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-14-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Refining separates crude oil by fractional distillation, and cracking and other processes turn the fractions into useful products. Their value is large, but each use has costs.\nPetrol, diesel and jet fuel are energy dense and easy to transport, so much transport depends on them. Burning them releases carbon dioxide, which contributes to climate change, and can produce carbon monoxide, particulates and nitrogen oxides that harm health. Cleaner engines and catalytic converters reduce some pollutants but not carbon dioxide, and biofuel blends or electric vehicles can lessen dependence.\nSmaller alkenes from cracking are used to make polymers such as polyethylene, giving light, cheap, durable packaging and medical goods. The same durability means plastics persist and break into microplastics. Reuse and recycling help, though not all plastics are recycled.\nOther fractions give lubricants and bitumen for roads, which have few easy substitutes but can leak or release fumes. Extraction and transport also risk oil spills. Overall the benefits are substantial, so the aim is to reduce avoidable use and manage impacts.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-chem-practice-14-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Petroleum gives fuels and plastics which are very useful but cause carbon dioxide and plastic pollution.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Petrol causes pollution.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34641,6 +35341,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2026-26b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-15",
+                    "question": "Explain how infrared, carbon-13 NMR and proton NMR spectroscopy could be used together to tell propan-1-ol, propan-2-ol and propanoic acid apart.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains what each technique shows and how the features distinguish all three compounds\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "infrared spectroscopy",
+                      "carbon-13 NMR",
+                      "proton NMR",
+                      "functional group",
+                      "chemical environments"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-15-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Infrared spectroscopy identifies functional groups. Propanoic acid shows a strong C=O absorption near 1700 cm⁻¹ and a very broad O–H band overlapping the C–H region. Both alcohols show a broad O–H band but no C=O, so infrared separates the acid but not the two alcohols.\nCarbon-13 NMR shows the number of carbon environments. Propan-1-ol has three signals, whereas propan-2-ol has only two because its two methyl groups are equivalent. The acid has three, including one far downfield for the carbonyl carbon.\nProton NMR adds detail from the number of signals, their relative areas and splitting. Propan-2-ol gives a large doublet for six equivalent methyl protons and a multiplet for the single CH. Propan-1-ol gives a triplet for CH3 and separate signals for two CH2 groups, and each alcohol also has an O–H signal. The acid has a quartet and a triplet for its ethyl group and a signal very far downfield for its COOH proton. Using the three together gives a consistent identification.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "IR shows the acid has C=O. Carbon NMR shows propan-2-ol has two signals and propan-1-ol has three.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "IR finds the acid.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -35551,6 +36301,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/chem-2022-28a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-chem-practice-16",
+                    "question": "Explain how atomic absorption spectroscopy can be used to monitor lead in drinking water, and why it is more suitable than a gravimetric method.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how AAS identifies and measures lead and why its sensitivity and selectivity suit this purpose\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "atomic absorption spectroscopy",
+                      "gravimetric analysis",
+                      "calibration curve",
+                      "heavy metals",
+                      "sensitivity"
+                    ],
+                    "linkedOutcomes": [
+                      "CH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-chem-practice-16-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In AAS, the sample is vaporised into free atoms, and light from a lead hollow cathode lamp is passed through them. Lead atoms absorb the particular wavelengths that lead emits, so the measurement is selective for lead even when other metals are present. The amount of light absorbed increases with concentration. A calibration curve is made from standard solutions, and the unknown's concentration is read from it, diluting the sample if it falls outside the range.\nA gravimetric method would precipitate lead, then filter, dry and weigh it. Harmful levels in drinking water are extremely small, so the precipitate would be too little to form or weigh accurately, and some would stay dissolved. Other ions might also precipitate. AAS is sensitive, fast and needs little sample, so it suits regular monitoring. For the lowest lead levels, a graphite furnace version or concentrating the sample first may be needed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-chem-practice-16-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "AAS uses a lead lamp and the absorption is compared with standards. It is better because it can measure very small amounts.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-chem-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "AAS measures metals.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },

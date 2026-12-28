@@ -225,7 +225,8 @@ import {
 // 2.126.0: 20 AI-written Society and Culture questions for dot points left empty by hiding past HSC questions.
 // 2.127.0: 19 AI-written Physics questions for dot points left empty by hiding past HSC questions.
 // 2.128.0: 17 AI-written Earth and Environmental Science questions for dot points left empty by hiding past HSC questions.
-export const DATA_VERSION = '2.128.0';
+// 2.129.0: 16 AI-written Chemistry questions for dot points left empty by hiding past HSC questions.
+export const DATA_VERSION = '2.129.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
