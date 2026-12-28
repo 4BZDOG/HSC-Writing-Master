@@ -13927,6 +13927,56 @@
                     "hscQuestionNumber": "5(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-30",
+                    "question": "Explain how images of the pharaoh in statues, reliefs and royal names presented him as the upholder of Ma’at in the period to the death of Amenhotep III. Use specific evidence.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how statues, reliefs and royal names each presented the pharaoh as the upholder of Ma’at, using specific evidence\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Ma’at",
+                      "smiting scene",
+                      "Hatshepsut",
+                      "Thutmose III",
+                      "Nebmaatre"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-30-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Ma’at was the divine order of truth, justice and balance. The pharaoh had to protect it against chaos (isfet), and royal images showed him doing so.\n\nReliefs showed him defeating disorder. On the seventh pylon at Karnak, Thutmose III is shown at huge scale striking a mass of foreign captives. Foreign enemies stood for chaos, so the smiting scene presents victory as the restoration of order.\n\nStatues showed the correct, unchanging form of kingship. Many of Hatshepsut’s statues from Deir el-Bahri give her the royal kilt, nemes headdress and false beard. This placed a female ruler within the traditional office, so that order appeared unbroken.\n\nRoyal names made the same claim in words. Hatshepsut’s throne name, Maatkare, and Amenhotep III’s, Nebmaatre (‘Re is lord of Ma’at’), both contain the word Ma’at. Because names were carved in cartouches on temples, statues and scarabs, they constantly linked the ruler to cosmic order and justified obedience to him.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-30-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The pharaoh had to keep Ma’at, which meant order and justice. Temple reliefs showed him striking foreign enemies, and this made him look like a strong king who kept chaos away from Egypt.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-30-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ma’at meant order, truth and justice.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -13996,6 +14046,56 @@
                     "hscQuestionNumber": "23(a)",
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option A: New Kingdom Egypt to the Death of Thutmose IV"
+                  },
+                  {
+                    "id": "prompt-ah-practice-31",
+                    "question": "Explain how the vizier, the High Priest of Amun and military officers each helped the pharaoh to govern Egypt in the period to the death of Amenhotep III. Refer to named officials.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how the vizier, the High Priest of Amun and military officers each helped the pharaoh to govern, referring to named officials\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Rekhmire",
+                      "Duties of the Vizier",
+                      "Hapuseneb",
+                      "Ahmose son of Ebana",
+                      "Amun"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-31-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The pharaoh held all authority in theory, but he governed by delegating it to trusted elites.\n\nThe vizier was his chief administrator. The texts in the Theban tomb of Rekhmire, vizier under Thutmose III and Amenhotep II, include the Duties of the Vizier. They show him hearing legal cases, supervising officials and receiving revenue, so royal decisions were carried out across the country.\n\nThe High Priest of Amun managed the god’s cult and its large estates at Thebes. Hapuseneb, who held the office under Hatshepsut, also supervised royal building projects. His support joined the wealth and religious authority of Amun to a ruler whose position was unusual.\n\nMilitary officers won and held territory. Ahmose son of Ebana, whose biography is in his tomb at el-Kab, fought at Avaris and in Nubia and was rewarded with gold, land and captives. Such rewards tied fighting men to the king’s service, which helped to keep the state secure and loyal.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-31-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The vizier was the king’s main official and ran the administration and courts. Rekhmire was a vizier under Thutmose III. Priests looked after the temples and army officers led soldiers in war.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-31-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The vizier was the pharaoh’s chief official.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14132,6 +14232,56 @@
                     "hscQuestionNumber": "5(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-32",
+                    "question": "Analyse the similarities and differences between the status of royal women and non-royal women in Egypt in the period to the death of Amenhotep III. In your answer, refer to religious roles, public influence and property.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses similarities and differences between the status of royal and non-royal women in religious roles, public influence and property, using specific evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Ahmose-Nefertari",
+                      "God’s Wife of Amun",
+                      "Tiye",
+                      "mistress of the house",
+                      "chantress"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-32-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Royal and non-royal women both had recognised religious and legal standing, but only royal women could turn this into political influence.\n\nReligious roles existed at both levels but differed in power. Ahmose-Nefertari held the office of God’s Wife of Amun, and a stela of Ahmose at Karnak records the endowment that supported it. The office gave her an income, staff and a place in the cult of the leading state god. Elite non-royal women could serve as chantresses, making music for a deity. This brought honour to a family but not control of a major institution.\n\nThe gap was widest in public influence. Tiye, who was not born into the royal family, was named beside Amenhotep III on commemorative scarabs, and a temple was dedicated to her at Sedeinga in Nubia. Hatshepsut went further and ruled as pharaoh. Non-royal women did not normally hold government office. The usual title for a married woman, ‘mistress of the house’, shows that her authority centred on the household.\n\nProperty reveals the greatest similarity. Egyptian women could own, inherit and pass on property in their own right. The scale differed greatly, however, since royal women received estates from the king.\n\nTherefore gender limited all women’s access to office, but closeness to the king mattered most. Evidence for poorer women is thin, as most of it comes from elite tombs.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-32-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Royal women such as Tiye had high status because they were close to the king and appeared with him. Non-royal women mostly ran the household, although some were chantresses in temples and women could own property.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-32-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Queen Tiye was the wife of Amenhotep III.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14201,6 +14351,56 @@
                     "hscQuestionNumber": "5(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-33",
+                    "question": "Explain why royal tomb artisans had a higher status than agricultural workers in the period to the death of Amenhotep III. Refer to their work and living conditions, and to burials as evidence of status.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains why royal tomb artisans had higher status than agricultural workers, referring to their work, living conditions and burials\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Deir el-Medina",
+                      "Kha",
+                      "Tomb of Menna",
+                      "corvée",
+                      "rations"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-33-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Artisans and farmers both supported the state, but the artisans’ rare skills and closeness to the king raised their status.\n\nThe artisans who cut and decorated royal tombs did specialised work essential to the king’s afterlife. Agricultural workers did the labour that fed Egypt, but it needed less rare skill and was performed by most of the population. They could also be called up for corvée labour.\n\nLiving conditions reflected this. The tomb workers lived in a planned state village at Deir el-Medina and were paid in rations. Farm workers depended on the harvest. Scenes in the Tomb of Menna at Thebes show grain being measured and workers being beaten, which suggests strict control by officials.\n\nBurials show the clearest gap. Kha, an overseer of works at Deir el-Medina, was buried with his wife Merit among furniture, linen and food now in Turin. He was a senior figure, so he was not typical, but most farmers had simple graves and left no written record of their own.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-33-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Artisans were skilled and worked on the royal tombs, so the state gave them houses at Deir el-Medina and rations. Farmers did hard work in the fields and had to give up part of the harvest.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-33-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Artisans lived at Deir el-Medina.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14332,6 +14532,56 @@
                     "hscQuestionNumber": "5(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-34",
+                    "question": "Assess the importance of the army in making Egypt wealthy and secure in the period to the death of Amenhotep III.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the importance of the army to both Egypt’s wealth and its security, making a clear judgement supported by specific evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Avaris",
+                      "Megiddo",
+                      "Annals of Thutmose III",
+                      "chariotry",
+                      "Nubia"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-34-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The army was the most important factor in creating Egypt’s wealth and security in this period, although diplomacy and administration became more important in keeping them.\n\nThe army first restored security. The biography of Ahmose son of Ebana describes fighting at Avaris, the Hyksos capital, and the siege of Sharuhen in southern Palestine. These victories ended Hyksos power in the Delta and began the push beyond Egypt’s borders. Chariotry and the composite bow, both adopted before or during the wars with the Hyksos, made the army more mobile and effective.\n\nIt then built an empire. The Annals of Thutmose III at Karnak record his victory at Megiddo and repeated campaigns in Syria-Palestine. This created a buffer zone against rivals such as Mitanni.\n\nConquest also brought wealth. The Annals list captured horses, chariots, people and grain, and later deliveries from subject rulers. Campaigns in Nubia secured access to gold, which paid for temples and foreign alliances.\n\nHowever, the army did not act alone. The Viceroy of Kush governed Nubia and organised its resources. Amenhotep III fought little, with a Nubian campaign early in his reign, yet Egypt was at its richest. The Amarna letters show that he relied on marriages and gifts of gold to keep peace with Mitanni and Babylon.\n\nOverall, the army was essential in winning the empire, but by Amenhotep III’s reign its importance lay mainly in the threat behind diplomacy.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-34-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The army was important because it drove out the Hyksos and won battles such as Megiddo under Thutmose III. It brought back booty that made Egypt richer, and it protected the borders from enemies.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-34-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The army fought the Hyksos.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -14406,6 +14656,56 @@
                     "hscQuestionNumber": "5(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-35",
+                    "question": "Explain how the Nile organised the farming year and made large royal building projects possible in the period to the death of Amenhotep III.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how the Nile organised the farming year and made large royal building projects possible, using specific evidence\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "akhet",
+                      "peret",
+                      "shemu",
+                      "Aswan",
+                      "obelisks"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-35-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Nile set the pattern of farm work. Egyptians divided the year into three seasons: akhet, the flood; peret, when the water fell and crops were sown in fresh silt; and shemu, the harvest. Fields could not be worked while they were flooded, so the state could call on some farmers for other labour, and the harvest that followed supplied the grain used as rations.\n\nThe river also carried heavy stone that could not easily be moved far by land. Granite was quarried at Aswan and floated north to Thebes. Reliefs in Hatshepsut’s temple at Deir el-Bahri show a huge barge carrying two obelisks for Amun’s temple at Karnak. High water allowed boats to come closer to building sites. The Nile therefore supplied both the food and the transport behind royal monuments.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-35-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Nile flooded every year and left silt, which was good for growing crops. Boats on the river could also carry stone from Aswan to Thebes for temples and obelisks.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-35-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Nile flooded each year.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14598,6 +14898,56 @@
                     "hscQuestionNumber": "5(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-36",
+                    "question": "Analyse how the growth of the Egyptian empire changed the sources of Egypt’s wealth in the period to the death of Amenhotep III. In your answer, refer to taxation, booty, tribute and trade.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses how imperial growth changed the sources of Egypt’s wealth, referring to taxation, booty, tribute and trade with specific evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Annals of Thutmose III",
+                      "Tomb of Rekhmire",
+                      "Punt",
+                      "Amarna letters",
+                      "Nubian gold"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-36-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Egypt’s wealth always rested on farming, but empire added new income and changed how the state gained luxury goods.\n\nTaxation remained the base. Grain and other goods were collected from Egyptian land and stored in state and temple granaries. The Tomb of Rekhmire shows local officials delivering produce to the vizier. This income was regular and continued whatever happened abroad.\n\nConquest added booty. The Annals of Thutmose III list horses, chariots, cattle and captives taken after Megiddo. Booty was large but irregular, as it depended on campaigns.\n\nAs control was established, irregular plunder was increasingly joined by repeated deliveries. The Annals record goods from Syria-Palestine and Nubia year after year, and Nubian gold became especially important. Egyptian texts often call foreign goods inu, a word that can cover tribute or gifts, so the sources may present equals as subjects. Rekhmire’s tomb, for example, shows people from the Aegean bringing goods, though Egypt did not rule them.\n\nTrade and exchange also widened. Hatshepsut’s expedition to Punt, shown at Deir el-Bahri, brought incense, myrrh trees and ebony. By Amenhotep III’s reign, the Amarna letters show foreign kings asking for Egyptian gold and sending goods such as lapis lazuli in return.\n\nEmpire therefore did not replace taxation. It supplied the gold and prestige goods that let pharaohs reward officials, enrich Amun and conduct diplomacy.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-36-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Egypt collected taxes in grain, but the empire brought in more wealth. Thutmose III took booty after Megiddo and foreign lands sent tribute. Hatshepsut also sent a trading expedition to Punt to get incense.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-36-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Egyptians paid taxes in grain.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14730,6 +15080,56 @@
                     "hscQuestionNumber": "5(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-37",
+                    "question": "Describe the main crafts practised in state and temple workshops in the period to the death of Amenhotep III and how the work was supervised. Refer to evidence from tombs.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Describes a range of crafts practised in state and temple workshops and how the work was supervised, referring to evidence from tombs\n4 marks: Describes the topic with clear links and mostly relevant detail\n3 marks: Describes parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Tomb of Rekhmire",
+                      "metalworking",
+                      "faience",
+                      "carpentry",
+                      "temple of Amun"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-37-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "State and temple workshops produced goods for the king, the gods and the elite. The best-known evidence is the Tomb of Rekhmire at Thebes, which shows craftsmen attached to the temple of Amun.\n\nIts scenes include metalworkers heating metal with foot bellows and casting bronze doors, carpenters making furniture with saws, adzes and bow drills, and leatherworkers cutting hides. Other men make stone vessels, beads and statues, or mould mud bricks. Workshops in this period also produced faience and glass.\n\nThe work was closely supervised. Precious metal was weighed and recorded by scribes before it was issued, which helped to prevent theft. Overseers directed teams of men, and Rekhmire himself is shown inspecting the work as vizier. Craftsmen were usually paid in rations. Because tomb scenes celebrate the owner, they probably present an orderly and ideal picture.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-37-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "There were many crafts, such as metalworking, carpentry and leatherwork. The Tomb of Rekhmire shows craftsmen working for the temple of Amun, and officials checked what they were doing.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-practice-37-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some craftsmen made furniture and jewellery.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14926,6 +15326,56 @@
                     "hscQuestionNumber": "5(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-38",
+                    "question": "Assess the importance of royal support to the rise of the cult and priesthood of Amun in the period to the death of Amenhotep III.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the importance of royal support to the rise of both the cult and the priesthood of Amun, making a clear judgement supported by specific evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Amun-Re",
+                      "Karnak",
+                      "Hapuseneb",
+                      "Luxor Temple",
+                      "Hatshepsut"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-38-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Royal support was the main reason for the rise of Amun, although his close links with Thebes and wide religious appeal made him the natural choice.\n\nAmun was the god of Thebes, the home of the kings who defeated the Hyksos. Pharaohs credited him with their victories and repaid him. Thutmose III’s Annals, carved at Karnak, present his campaigns as fought for Amun and record gifts of captives, land and precious goods. Booty therefore flowed directly into the cult.\n\nRulers also enlarged the god’s temples. Hatshepsut raised obelisks at Karnak, and Amenhotep III built much of Luxor Temple. In return Amun gave legitimacy. Hatshepsut’s reliefs at Deir el-Bahri show him as her divine father, so both sides gained.\n\nThis wealth strengthened the priesthood. Estates, herds and workshops needed a large staff, and the High Priest became a major figure. Yet he was a royal appointee. Hapuseneb, High Priest under Hatshepsut, served as her official and builder, which suggests that priestly power depended on the crown.\n\nOther factors mattered too. Amun was linked with the sun god as Amun-Re, which gave a local god national and universal importance. Festivals such as Opet brought him before the people.\n\nHowever, kings could support other gods. Amenhotep III promoted solar worship, including the Aten, and set up many Sekhmet statues. Royal support was therefore decisive, because kings could increase Amun’s position and later, under Akhenaten, remove it.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-38-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Royal support was important because pharaohs gave Amun land and booty from their wars. Hatshepsut put up obelisks at Karnak and Amenhotep III built at Luxor. This made the priests of Amun rich and powerful.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-38-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Amun was worshipped at Karnak.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15072,6 +15522,56 @@
                       "src": "courseData/images/ah-2019-4c.png"
                     },
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-practice-39",
+                    "question": "Describe how the body of a wealthy Egyptian was prepared for burial in the period to the death of Amenhotep III and the afterlife beliefs behind these steps.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Describes the main steps in preparing a wealthy person’s body for burial and the afterlife beliefs behind them\n4 marks: Describes the topic with clear links and mostly relevant detail\n3 marks: Describes parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "natron",
+                      "canopic jars",
+                      "Opening of the Mouth",
+                      "Osiris",
+                      "Yuya and Thuyu"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-39-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Wealthy Egyptians were mummified because the ba and ka, parts of the person that survived death, needed a preserved body.\n\nEmbalmers usually removed the brain and took out the lungs, liver, stomach and intestines. These organs were dried and stored in canopic jars protected by the Four Sons of Horus. The heart was normally left in place, as it would be weighed against the feather of Ma’at before Osiris. The body was dried with natron, treated with oils and resins, then wrapped in linen with protective amulets. The whole process traditionally took about 70 days.\n\nAt the tomb, priests performed the Opening of the Mouth so that the dead person could breathe, eat and speak again.\n\nThe well-preserved mummies of Yuya and Thuyu, the parents of Queen Tiye, show the high standard available to the elite by Amenhotep III’s reign.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-39-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The organs were taken out and put in canopic jars, and the body was dried with natron and wrapped in linen. Egyptians did this because they believed a person needed the body after death.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-practice-39-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Bodies were wrapped in linen.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15276,6 +15776,56 @@
                     "hscQuestionNumber": "5(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-40",
+                    "question": "Explain why the design and decoration of royal tombs in the Valley of the Kings differed from those of officials’ tombs at Thebes in the period to the death of Amenhotep III. Refer to named tombs.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains why the design and decoration of royal tombs differed from those of officials’ tombs, referring to named tombs\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Valley of the Kings",
+                      "Amduat",
+                      "KV34",
+                      "Tomb of Nakht",
+                      "tomb chapel"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-40-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Royal and official tombs differed because kings and officials needed different things after death.\n\nIn design, royal tombs were hidden. The tomb of Thutmose III (KV34) has a high entrance, descending passages, a deep shaft and an oval burial chamber. Secrecy was meant to protect the burial, so the king’s cult was carried out in a separate mortuary temple nearer the river. Officials’ tombs, such as those of Nakht and Menna, combined burial and cult. Many had a T-shaped chapel, open to visitors, above a sealed burial shaft, because relatives needed to bring offerings.\n\nDecoration followed purpose. KV34 has the Amduat, which describes the sun god’s journey through the twelve hours of the night, because the king was expected to join Re and be reborn. The Tomb of Nakht shows farming, fowling and a banquet. These scenes provided for the dead man and displayed his status to visitors. Officials were not normally entitled to the royal underworld books, although the vizier Useramun was a rare exception.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-40-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Royal tombs were hidden in the Valley of the Kings to stop robbers and had texts such as the Amduat. Officials’ tombs had chapels with scenes of daily life where families could visit.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-40-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Kings were buried in the Valley of the Kings.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -15411,6 +15961,56 @@
                     "hscQuestionNumber": "5(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option A: New Kingdom Egypt society to the death of Amenhotep III"
+                  },
+                  {
+                    "id": "prompt-ah-practice-41",
+                    "question": "Explain what the Papyrus Ebers and Egyptian wisdom literature reveal about medical knowledge and social values in the period to the death of Amenhotep III.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains what the Papyrus Ebers reveals about medical knowledge and what wisdom literature reveals about social values, using specific detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Papyrus Ebers",
+                      "Instruction of Any",
+                      "Instruction of Ptahhotep",
+                      "hieratic",
+                      "scribes"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-41-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The Papyrus Ebers, a long medical scroll in hieratic from the start of the Eighteenth Dynasty, shows that healing combined observation with religion. It contains hundreds of remedies for complaints of the stomach, eyes and skin, among others, using ingredients such as honey and plant products. It also has a section on the heart and the vessels leading from it. Alongside these are spells to be spoken with treatments, so Egyptians did not separate medicine from magic. Some of its material was probably copied from older works, which shows respect for inherited knowledge.\n\nWisdom literature gave advice from a father to a son. The older Instruction of Ptahhotep was still being copied, and the Instruction of Any is usually dated to the Eighteenth Dynasty, although surviving copies are later. These works praise self-control, respect for parents, honesty and proper treatment of a wife. Such conduct matched Ma’at.\n\nBoth kinds of text were written by and for educated men, so they reveal elite ideals more clearly than the lives of ordinary people.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-41-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Papyrus Ebers has many remedies and also magic spells, so doctors used both. Wisdom literature gave advice on how to behave, such as respecting your parents and being honest.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-41-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Papyrus Ebers is a medical text.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -15650,6 +16250,56 @@
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-42",
+                    "question": "Analyse how Ramesses II used temples, battle scenes and images of himself with the gods to show that he was upholding Ma’at.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses how Ramesses II used temples, battle scenes and images of himself with the gods to show that he upheld Ma’at, using specific evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Ramesses II",
+                      "Abu Simbel",
+                      "Battle of Kadesh",
+                      "Ma’at",
+                      "Ramesseum"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-42-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Ma’at was the order given by the gods, which the pharaoh had to maintain through piety, victory and just rule. Ramesses II used monuments on a great scale to claim that he did all of this.\n\nTemple building showed piety. He completed the great hypostyle hall at Karnak, added a court and pylon at Luxor, and built the Ramesseum. Reliefs in Ramesside temples show the king making offerings to the gods, sometimes presenting a small figure of Ma’at. This suggested that the gods would protect Egypt because the king served them.\n\nBattle scenes showed the defeat of chaos. The Battle of Kadesh appears at Abu Simbel, Luxor, the Ramesseum and Abydos. The accompanying poem claims that the king fought almost alone after calling on Amun. Hittite evidence and the later peace treaty show that the battle was not a clear Egyptian victory. The reliefs therefore represent what a pharaoh should be, not simply what happened.\n\nImages with the gods went further. In the sanctuary at Abu Simbel, Ramesses sits beside Ptah, Amun-Re and Re-Horakhty as an equal. His colossal statues also carried names and could receive worship. This moved the image of the king from servant of the gods towards living god.\n\nTogether these images joined religion and politics. If the king embodied Ma’at, opposing him meant opposing divine order. Their size and number also made sure that this message reached Nubia as well as Egypt.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-42-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Ramesses II built many temples, such as Abu Simbel, to honour the gods. His scenes of Kadesh show him defeating enemies, which made it look as if he was protecting Egypt and keeping Ma’at.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-42-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ramesses II built Abu Simbel.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15786,6 +16436,56 @@
                     "hscQuestionNumber": "6(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-43",
+                    "question": "Analyse how the relationship between the pharaoh and his leading officials changed during the Ramesside period. In your answer, refer to the vizier, the High Priest of Amun and military leaders.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses how the relationship between the pharaoh and his vizier, High Priest of Amun and military leaders changed during the Ramesside period, using specific evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Paser",
+                      "Amenhotep",
+                      "Herihor",
+                      "Panehsy",
+                      "Ramesses XI"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-43-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Early in the period leading officials depended on a strong pharaoh. By its end, some held power that kings could no longer control.\n\nUnder Seti I and Ramesses II, office depended on royal favour. The vizier Paser served both kings and oversaw justice, administration and the royal tomb workers. He later became High Priest of Amun, which shows that the king could move a trusted man between the civil and religious elites.\n\nIn the Twentieth Dynasty this balance shifted. The family of Ramessesnakht held the high priesthood of Amun for much of the later period, so the office became close to hereditary. At Karnak, his son Amenhotep was shown on the same scale as Ramesses IX. This broke the usual artistic rule and suggests exceptional status, although the scene still shows the king rewarding him.\n\nThe vizier remained important but could not solve every problem. During the strikes under Ramesses III, the vizier To was unable to supply full rations, which reveals the state’s economic weakness.\n\nMilitary leaders became decisive under Ramesses XI. Panehsy, Viceroy of Kush, brought troops into Thebes and was later treated as an enemy. Herihor then combined army command with the high priesthood and even used royal titles at Karnak. The order of these events is debated.\n\nOverall, authority moved from the king to men who controlled temple wealth and troops. Weak kings and economic trouble helped to cause this, not priestly ambition alone.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-43-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "At first the pharaoh controlled his officials, such as the vizier Paser under Ramesses II. Later the High Priests of Amun became very powerful, and Herihor also led the army while Ramesses XI was king.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-43-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Paser was a vizier.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15859,6 +16559,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ah-2020-6b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ah-practice-44",
+                    "question": "Explain what evidence about Nefertari and Naunakhte reveals about the status of royal and non-royal women in Ramesside Egypt.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains what evidence about Nefertari and Naunakhte reveals about the status of both royal and non-royal women\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Nefertari",
+                      "Abu Simbel",
+                      "QV66",
+                      "Naunakhte",
+                      "Deir el-Medina"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-44-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Evidence about Nefertari, chief wife of Ramesses II, shows that a queen could have great religious and diplomatic status. In the small temple at Abu Simbel, dedicated to Hathor and the queen, her façade statues are about the same height as the king’s. Her richly painted tomb, QV66, shows her meeting the gods directly. She also wrote to the Hittite queen Puduhepa after the peace treaty. However, this honour came through her husband, who commissioned the monuments.\n\nNaunakhte was a non-royal woman of Deir el-Medina. In her will, made before the local court in the reign of Ramesses V, she disinherited some of her children because they had not cared for her in old age. This reveals that a non-royal woman could own property, decide who received it and have her wishes legally recorded.\n\nBoth women therefore had recognised standing, but of different kinds. Nefertari’s was public and linked to kingship, while Naunakhte’s was legal and local. Deir el-Medina was an unusually literate community, so Naunakhte may not represent all village women.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-44-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Nefertari was important because Ramesses II gave her a temple at Abu Simbel and a beautiful tomb. Naunakhte’s will shows that ordinary women could own property and leave it to their children.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-44-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Nefertari was the wife of Ramesses II.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15931,6 +16681,56 @@
                     "hscQuestionNumber": "6(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-45",
+                    "question": "Assess the importance of the army in protecting Egypt from foreign threats during the Ramesside period.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the importance of the army in protecting Egypt from foreign threats, making a clear judgement supported by specific evidence from the period\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Kadesh",
+                      "Sea Peoples",
+                      "Medinet Habu",
+                      "Sherden",
+                      "Hittites"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-45-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The army was vital to Egypt’s survival in this period, but it could not protect Egypt without diplomacy and a strong economy.\n\nIt was a large and organised force. At Kadesh, Ramesses II led divisions named after the gods Amun, Re, Ptah and Seth, made up of infantry and chariotry. Foreign fighters such as the Sherden also served. Even so, Kadesh showed the army’s limits. It escaped disaster but did not take the city. Lasting security in the north came from the peace treaty with the Hittites and a later royal marriage.\n\nThe army was more decisive when Egypt itself was threatened. Merenptah defeated a Libyan invasion joined by groups of Sea Peoples. The reliefs at Medinet Habu show Ramesses III defeating Libyans and then the Sea Peoples on land and in a battle at the river mouths, where archers fired on enemy ships. Other states in the eastern Mediterranean collapsed at about this time, so Egypt’s survival was a real achievement, even though the reliefs exaggerate royal glory.\n\nForts also protected the western approaches and the road to Canaan.\n\nThe army’s importance declined when resources failed. After Ramesses III Egypt lost its territory in Canaan, and Libyan groups troubled Thebes in later reigns. Under Ramesses XI, troops led by Panehsy became part of the internal conflict.\n\nOverall, the army was the most important defence against invasion, but it depended on a wealthy state and firm royal control.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-45-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The army was important because it fought the Hittites at Kadesh and stopped the Sea Peoples under Ramesses III. The scenes at Medinet Habu show this battle. Without the army Egypt could have been invaded.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-45-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The army fought at Kadesh.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -16005,6 +16805,56 @@
                     "hscQuestionNumber": "5(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-46",
+                    "question": "Explain how the Nile supported grain transport, the capital at Pi-Ramesses and religious belief during the Ramesside period.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how the Nile supported grain transport, the capital at Pi-Ramesses and religious belief, using specific evidence\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Pi-Ramesses",
+                      "Hapy",
+                      "Gebel el-Silsila",
+                      "Turin Taxation Papyrus",
+                      "Delta"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-46-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Nile was Egypt’s main highway for bulk goods. Grain grown on flooded land was moved by boat to state and temple granaries. The Turin Taxation Papyrus, from the reign of Ramesses XI, records grain collected south of Thebes and shipped to the city, where it helped to feed the royal tomb workers.\n\nThe river also made Pi-Ramesses possible. This capital in the eastern Delta stood on a branch of the Nile, which gave it water, fertile land and a harbour. From there, ships and armies could move towards Syria-Palestine.\n\nThe flood was also understood in religious terms. It was personified as Hapy, and Ramesside kings, including Ramesses II and Merenptah, had stelae carved at Gebel el-Silsila recording offerings to the river. A good flood was seen as a sign that the king was maintaining Ma’at.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-46-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Grain was moved by boat along the Nile to feed people in cities such as Thebes. The capital Pi-Ramesses was built on a branch of the river, and Egyptians worshipped the flood as Hapy.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-46-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Boats carried grain on the Nile.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16198,6 +17048,56 @@
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-47",
+                    "question": "Explain what documents from the Ramesside period reveal about local barter, the collection of grain taxes and foreign trade. Refer to named evidence.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains what Ramesside documents reveal about local barter, the collection of grain taxes and foreign trade, referring to named evidence\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "deben",
+                      "Deir el-Medina",
+                      "Turin Taxation Papyrus",
+                      "Report of Wenamun",
+                      "Byblos"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-47-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Egypt had no coinage, and documents show how exchange worked without it. Ostraca from Deir el-Medina record villagers trading items such as donkeys, beds and clothing. Each item was given a value, often in deben of copper, and the goods exchanged were meant to balance. This reveals a barter system with agreed prices.\n\nGrain taxes were managed in writing. The Turin Taxation Papyrus, from the reign of Ramesses XI, lists grain collected from places south of Thebes, the officials involved and its delivery to the city. The Wilbour Papyrus, a large land survey under Ramesses V, shows how carefully plots and expected yields were recorded.\n\nForeign trade supplied timber that Egypt lacked. In the Report of Wenamun, an official goes to Byblos for cedar for the barque of Amun, and its ruler demands payment before cutting the trees. Although scholars debate whether the story is a real report or fiction, and the surviving copy may be later than the period, it suggests that Egypt could no longer expect such goods as tribute by the end of the period.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-47-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Egyptians did not use coins, so at Deir el-Medina they swapped goods using values in deben. Taxes were paid in grain. Egypt also traded with Byblos to get cedar wood.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-47-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Egyptians swapped goods and did not use coins.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16270,6 +17170,56 @@
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-48",
+                    "question": "Explain how building techniques helped Ramesside pharaohs to construct large monuments and how irrigation methods helped farmers to water their land.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how building techniques helped pharaohs to construct large monuments and how irrigation methods helped farmers, using specific examples\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "sandstone",
+                      "Karnak hypostyle hall",
+                      "Abu Simbel",
+                      "shaduf",
+                      "basin irrigation"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-48-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Ramesside builders used proven techniques on a very large scale. Sandstone from quarries such as Gebel el-Silsila was strong enough to span wide gaps and could be moved by river. It was used in the great hypostyle hall at Karnak, with its 134 columns. Stone was dragged on sledges and raised with ramps of earth and mud brick, so cranes were not needed. At Abu Simbel, workers instead cut the temple into the cliff, which made colossal statues possible without transporting blocks.\n\nFarmers relied on basin irrigation. Banks and channels held floodwater on the fields until it soaked in and dropped its silt. The shaduf, a pole with a bucket and a counterweight, lifted water to higher ground. It is shown in the garden scene in the Theban tomb of Ipuy. It watered gardens after the flood.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-48-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Builders used ramps and sledges to move large stones for temples such as Karnak. Farmers used the shaduf to lift water from the river or canals onto their gardens and fields.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-48-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The shaduf was used to lift water.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16400,6 +17350,56 @@
                     "hscQuestionNumber": "6(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-49",
+                    "question": "Assess the extent to which workers’ strikes, tomb robberies and official corruption show that royal authority was weakening in the Twentieth Dynasty.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the extent to which strikes, tomb robberies and official corruption each show weakening royal authority, making a clear judgement supported by specific evidence\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Turin Strike Papyrus",
+                      "Ramesses III",
+                      "Papyrus Abbott",
+                      "Paweraa",
+                      "Deir el-Medina"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-49-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "These events show to a large extent that royal authority was weakening, although the state could still investigate and punish.\n\nThe strikes reveal economic failure. The Turin Strike Papyrus records that in year 29 of Ramesses III the tomb workers of Deir el-Medina left their work because their rations were late. They sat down at the mortuary temples and appealed to the vizier and pharaoh. Supplying these workers was a basic royal duty, so failure to do so suggests that the king could not control distribution. Yet the workers still believed that the king could help them.\n\nThe tomb robberies are stronger evidence. Papyrus Abbott describes an inspection of royal tombs in year 16 of Ramesses IX, after claims by Paser, mayor of eastern Thebes, against Paweraa, mayor of the west. Another record, the Leopold II-Amherst Papyrus, contains a stonemason’s confession to robbing the tomb of King Sobekemsaf II. Stealing from a dead king attacked the sacred basis of kingship.\n\nCorruption made this possible. The confession claims that a bribe secured the robber’s release. The Turin Indictment Papyrus also accuses priests and a ship’s captain at Elephantine of crimes including the theft of temple grain over several years.\n\nHowever, trials and written inquiries show that administration still worked. Low grain supplies and Libyan raids also contributed to hardship.\n\nOverall, royal authority was seriously weakened, especially at Thebes, but it declined gradually and had not yet collapsed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-49-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The workers at Deir el-Medina went on strike because they did not get their rations under Ramesses III. Later people robbed royal tombs and some officials took bribes. This shows the pharaoh was losing control.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-49-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Workers went on strike over rations.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -16526,6 +17526,56 @@
                     "hscQuestionNumber": "6(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-50",
+                    "question": "Explain why Ramesside pharaohs promoted several major gods and how temples and priests supported their worship. Refer to named gods and temples.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains why Ramesside pharaohs promoted several major gods and how temples and priests supported their worship, referring to named gods and temples\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Amun-Re",
+                      "Ptah",
+                      "Seth",
+                      "Abydos",
+                      "Papyrus Harris I"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-50-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Ramesside pharaohs promoted several gods to restore tradition, unite regions and strengthen a new royal family. After the Amarna period, Seti I showed his respect for the old gods in his temple at Abydos, which has chapels for Osiris, Isis, Horus, Amun-Re, Re-Horakhty, Ptah and the king himself. The dynasty came from the eastern Delta, where Seth was important, and Seti’s name honours this god. Raising Ptah of Memphis and Re of Heliopolis beside Amun-Re of Thebes linked the king to each main centre and may have limited the influence of any one priesthood.\n\nTemples made this worship possible. Each was the god’s house, supported by land, herds and workers. Papyrus Harris I lists the huge gifts of Ramesses III, with the largest share going to Amun.\n\nPriests carried out the daily ritual on the king’s behalf. They purified themselves, then washed, clothed and fed the god’s statue. They also managed temple estates and carried the god’s image in processions, when ordinary people could approach it.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-50-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The pharaohs wanted support from many gods, so they built temples to Amun-Re, Ptah and others. Priests looked after the god’s statue every day by washing it and giving it food offerings.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-50-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Amun-Re was a major god.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16594,6 +17644,56 @@
                     "hscQuestionNumber": "6(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-51",
+                    "question": "Explain why people at Deir el-Medina used prayers, household cults and magic in their personal religion during the Ramesside period. Use specific evidence.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains why people at Deir el-Medina used prayers, household cults and magic, supporting each with specific evidence\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Deir el-Medina",
+                      "Meretseger",
+                      "stela of Neferabu",
+                      "Bes",
+                      "ancestor busts"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-51-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Ordinary people could not enter the inner parts of state temples, so they needed their own ways to reach the gods.\n\nPrayers dealt with guilt and illness. On his stelae the workman Neferabu says that he wronged Ptah and also Meretseger, the goddess of the peak above the village, and was punished. He then praises the goddess for her mercy. This suggests that people saw suffering as a god’s response to wrongdoing and hoped that confession would bring healing. Stelae decorated with ears encouraged a god to listen.\n\nHousehold cults protected the family. Houses had niches and altars, and ancestor busts and stelae honoured dead relatives, who were thought able to help or harm the living. Images of Bes and Taweret were used because childbirth and infancy were dangerous.\n\nMagic gave people a means of defence against threats they could not control, such as scorpions, snakes and disease. The scribe Qenherkhepshef, for example, owned a papyrus amulet with a spell against a demon. Such magic was used beside practical medicine. Magic, or heka, was not opposed to religion but was seen as a power given by the gods.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-51-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "People could not go into the main temples, so they prayed at home. At Deir el-Medina they made stelae to gods such as Meretseger and used images of Bes to protect their families.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-51-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Bes was believed to protect the home.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16668,6 +17768,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/ah-2021-6d.png"
                     }
+                  },
+                  {
+                    "id": "prompt-ah-practice-52",
+                    "question": "Explain how the Opet Festival, the Beautiful Feast of the Valley and the Heb-Sed each strengthened the links between the gods, the pharaoh and the people in Ramesside Egypt.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how the Opet Festival, the Beautiful Feast of the Valley and the Heb-Sed each strengthened links between the gods, the pharaoh and the people\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Opet",
+                      "Beautiful Feast of the Valley",
+                      "Heb-Sed",
+                      "Luxor Temple",
+                      "Medinet Habu"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-52-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Festivals took religion outside the closed temples and showed the king and gods acting together.\n\nAt Opet, statues of Amun, Mut and Khonsu travelled from Karnak to Luxor Temple in sacred barques. Rituals there renewed the king’s divine power, or royal ka. Crowds watched, received food and could put questions to the god’s oracle. The calendar at Medinet Habu shows that by the reign of Ramesses III the festival lasted more than three weeks.\n\nIn the Beautiful Feast of the Valley, Amun crossed the Nile to visit the mortuary temples on the west bank. This honoured dead kings. At the same time families visited the tombs of their relatives with food and flowers, so royal and personal remembrance were joined.\n\nThe Heb-Sed, or jubilee, was usually first held after thirty years of rule. It ritually renewed the king’s strength and his right to govern. Ramesses II held an unusually large number, and his son Khaemwaset announced several of them across Egypt. This spread the message that the gods still favoured the ageing king.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-52-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "In the Opet Festival the statue of Amun was carried from Karnak to Luxor and people came to watch. The Heb-Sed was held after thirty years to renew the king’s power.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-52-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Opet was a festival for Amun.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16735,6 +17885,56 @@
                     "hscQuestionNumber": "6(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-53",
+                    "question": "Describe the main events of a wealthy person’s funeral in the Ramesside period, from the procession to the sealing of the tomb, and the goods placed in the burial.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Describes the main events of a wealthy person’s funeral from the procession to the sealing of the tomb and the goods placed in the burial\n4 marks: Describes the topic with clear links and mostly relevant detail\n3 marks: Describes parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Opening of the Mouth",
+                      "shabtis",
+                      "sem priest",
+                      "Sennedjem",
+                      "Book of the Dead"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-53-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "After mummification, a procession took the coffin to the tomb on the west bank, the land of the setting sun. It was pulled on a sledge, while servants carried furniture and offerings. Mourning women wailed and threw dust on their heads, and priests burned incense and recited spells.\n\nAt the tomb entrance the mummy was stood upright. A sem priest, wearing a leopard skin, touched its face with ritual tools in the Opening of the Mouth, which restored the senses. Food was offered and relatives shared a meal. The coffin was then lowered into the burial chamber and the entrance was blocked and sealed.\n\nGoods provided for the next life. The tomb of Sennedjem at Deir el-Medina contained coffins, furniture and shabtis, the figures expected to work for the dead. Many wealthy burials also included a Book of the Dead papyrus and amulets for protection.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-53-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The coffin was taken to the tomb in a procession with mourners. A priest did the Opening of the Mouth ceremony. Shabtis, food and furniture were put in the tomb for the afterlife.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-practice-53-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Shabtis were placed in tombs.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16802,6 +18002,56 @@
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-54",
+                    "question": "Explain how the Book of the Dead, the Amduat and the Book of Gates were each intended to help the dead in the afterlife during the Ramesside period.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how the Book of the Dead, the Amduat and the Book of Gates were each intended to help the dead, using specific detail\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Spell 125",
+                      "Papyrus of Ani",
+                      "Amduat",
+                      "Book of Gates",
+                      "Seti I"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-54-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The three texts shared the aim of a safe rebirth but helped in different ways.\n\nThe Book of the Dead was a collection of spells chosen for its owner, mostly on papyrus, and was available to those who could afford it. In the Papyrus of Ani, the heart is weighed against the feather of Ma’at. Spell 125 gave the dead person the words to deny wrongdoing before Osiris and his judges, so its owner could pass the judgement.\n\nThe Amduat was mainly a royal text. It describes the sun god’s journey through the twelve hours of the night. By naming the beings in each hour, it gave the king the knowledge to travel with Re and rise again at dawn. It appears in the tomb of Seti I.\n\nThe Book of Gates also follows the sun’s night journey, but each hour is divided from the next by a gate with a guardian serpent. Knowing the guardians’ names allowed safe passage. It is carved on Seti I’s alabaster sarcophagus, placing this protection directly around the body.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-54-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The Book of the Dead had spells to help a person pass the weighing of the heart. The Amduat and the Book of Gates described the sun god’s journey through the underworld at night.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-54-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Book of the Dead contained spells.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17059,6 +18309,56 @@
                     "hscQuestionNumber": "6(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-55",
+                    "question": "Explain how the architecture and wall paintings of the tombs of Nefertari and Sennedjem expressed their hopes for the afterlife.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how both the architecture and the wall paintings of the tombs of Nefertari and Sennedjem expressed hopes for the afterlife\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "QV66",
+                      "Sennedjem",
+                      "Field of Reeds",
+                      "Osiris",
+                      "Valley of the Queens"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-55-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The tomb of Nefertari (QV66) in the Valley of the Queens has stairs that lead from an upper chamber down to a pillared burial chamber. This descent represented entry into the realm of Osiris, where she would be reborn. The ceilings are painted as a night sky with gold stars. Wall paintings show Isis leading her by the hand, and Nefertari making offerings to deities such as Hathor and Ptah. Texts from the Book of the Dead give her the knowledge she needs. Her fine white robes and crown show that she expected to remain a queen after death.\n\nSennedjem, a workman at Deir el-Medina, had a much smaller tomb. Above ground were chapels topped by small pyramids, a shape linked to the sun and rebirth. A shaft led to a vaulted burial room. Its paintings show Anubis tending the mummy, and Sennedjem and his wife Iyneferti ploughing and harvesting in the Field of Reeds.\n\nThe tombs differ in size and status, but both express trust in divine protection and a perfected life after death.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-55-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Nefertari’s tomb has colourful paintings of her with gods such as Isis, who would help her after death. Sennedjem’s tomb shows him and his wife farming in the afterlife, in a perfect land.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-55-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Nefertari’s tomb has colourful paintings.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -17195,6 +18495,56 @@
                     "hscQuestionNumber": "6(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option B: New Kingdom Egypt society during the Ramesside period"
+                  },
+                  {
+                    "id": "prompt-ah-practice-56",
+                    "question": "Evaluate the usefulness of The Tale of Two Brothers and The Report of Wenamun as evidence for Egyptian values and Egypt’s position in the world in the Ramesside period.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Evaluates the usefulness of both texts as evidence for Egyptian values and Egypt’s position in the world, making a clear judgement that considers the strengths and limits of each text, which need not be equally useful for both\n7 marks: Evaluates the topic thoroughly, with a clear judgement and relevant examples\n5-6 marks: Evaluates parts of the topic with some links\n3-4 marks: Describes relevant features with limited judgement\n2 marks: Identifies a relevant point\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Papyrus D’Orbiney",
+                      "Bata",
+                      "Wenamun",
+                      "Byblos",
+                      "Zakarbaal"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-56-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Both texts are very useful for attitudes and values, but they are less reliable as records of events.\n\nThe Tale of Two Brothers survives on Papyrus D’Orbiney, copied by the scribe Ennana late in the Nineteenth Dynasty. Bata works for his older brother Anubis and is falsely accused by Anubis’ wife after he rejects her. The story shows that loyalty within the family, honesty and marital faithfulness were valued. Its details of ploughing and herding give a believable rural setting. When Bata is reborn in several forms and becomes king, it also reflects beliefs about rebirth and divine kingship. However, it is a tale with mythical elements, told from a male view. Its hostile picture of women should not be taken as normal behaviour, since other evidence shows women with legal rights. It says little about Egypt’s real position abroad, although Bata’s stay in a distant valley, often placed in the Lebanon region, shows awareness of foreign lands.\n\nThe Report of Wenamun is more useful for Egypt’s position abroad. Wenamun is sent for cedar for the barque of Amun, is robbed at Dor and is treated coldly at Byblos. Its ruler, Zakarbaal, demands payment and says he is not Egypt’s servant. This fits other evidence that Egypt had lost its empire by the end of the Twentieth Dynasty. Wenamun’s pride in Amun also shows continuing religious confidence. Yet scholars disagree about whether it is a real report or literature, and the surviving copy may be later than its setting.\n\nOverall, each text is strongest when used for ideas and checked against other sources such as legal documents and archaeology.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-56-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Tale of Two Brothers is useful because it shows that Egyptians valued loyalty and honesty. The Report of Wenamun shows that Egypt was weaker, as the ruler of Byblos made him pay for wood.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-56-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Wenamun went to Byblos for wood.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -17274,6 +18624,56 @@
                     "hscQuestionNumber": "7(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-57",
+                    "question": "Explain how the location, landforms and natural resources of ancient Israel created both advantages and problems for its people between the reign of Solomon and the fall of Samaria.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how the location, landforms and natural resources of Israel created both advantages and problems, using specific places\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Jezreel Valley",
+                      "Megiddo",
+                      "Samaria",
+                      "Via Maris",
+                      "central highlands"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-57-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Israel’s location was valuable but dangerous. It lay on the land bridge between Egypt and Mesopotamia, and the coastal route often called the Via Maris passed through the Jezreel Valley near Megiddo. This brought trade and allowed the state to control movement. It also attracted stronger powers, including Aram-Damascus and Assyria, which wanted the same routes.\n\nLandforms varied. The central highlands gave protection, and Omri’s capital, Samaria, stood on a steep hill that was easy to defend. However, the hills made farming and travel harder and encouraged separate regional loyalties. The open Jezreel Valley was fertile and suited chariots, but it was exposed to invasion.\n\nNatural resources supported farming more than industry. Valleys grew grain, while hill slopes suited vines and olives, which produced goods for trade. Limestone was plentiful for building. Yet farming relied mainly on rainfall, so drought could cause famine, as in the biblical stories of Elijah. Israel also lacked fine timber, and the Bible describes Solomon obtaining cedar from Tyre.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-57-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Israel was between Egypt and Mesopotamia, so trade routes went through it, but this also meant that armies invaded. The Jezreel Valley had good soil for farming, and the hills were easier to defend.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-57-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Jezreel Valley was fertile.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17491,6 +18891,56 @@
                     "hscQuestionNumber": "7(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-58",
+                    "question": "Analyse the similarities and differences between kingship in the northern kingdom of Israel and the Davidic dynasty in Judah after the division of the kingdom. Refer to the roles of kings and the way they gained power.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Analyses similarities and differences between kingship in Israel and the Davidic dynasty in Judah, referring to the roles of kings and the way they gained power, using specific evidence\n5-7 marks: Analyses the topic soundly, with some links and examples\n3-4 marks: Describes relevant features with few links\n1-2 marks: Provides some relevant information",
+                    "keywords": [
+                      "Davidic dynasty",
+                      "Omri",
+                      "Jehu",
+                      "Tel Dan Stele",
+                      "Jeroboam I"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-58-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Kings in Israel and Judah had similar duties, but they based their right to rule on different claims.\n\nTheir roles were alike. Kings in both states led armies, judged disputes, collected revenue, built cities and supported religious centres. In Israel, Omri founded a new capital at Samaria, and the Mesha Stele names him as the king who oppressed Moab. Jeroboam I set up shrines at Bethel and Dan, which shows that a king was expected to organise worship as well as government.\n\nThe main difference was succession. In Judah, power stayed within one family that claimed descent from David, apart from about six years when Athaliah, a queen from Israel's royal house, ruled. The Bible presents this as a promise from Yahweh to David, which gave the dynasty religious legitimacy. The Tel Dan Stele, an Aramaic victory inscription, is usually read as mentioning the ‘House of David’, which supports the existence of a dynasty known by that name.\n\nIn Israel no family held power throughout. Omri was an army commander before he became king, and Jehu, another commander, destroyed Omri’s dynasty. The Bible says that a prophet had Jehu anointed, so divine choice could justify replacing a king. Royal power therefore depended more on military support, and coups were common, especially in the final decades before Samaria fell.\n\nStability in the north was still possible, as Jehu’s family ruled for about a century. The main written source, the Books of Kings, was shaped by writers sympathetic to Judah, so it judges northern kings harshly.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-58-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Kings in both kingdoms led the army and supported religion. In Judah the kings all came from the family of David, but in Israel different families took power, such as when Jehu killed the old royal family.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-58-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The kings of Judah were descended from David.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17612,6 +19062,56 @@
                     "hscQuestionNumber": "7(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-59",
+                    "question": "Explain why prophets such as Elijah, Elisha, Amos and Hosea criticised kings, the wealthy and religious practice in Israel. Refer to at least TWO prophets.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains why prophets criticised kings, the wealthy and religious practice in Israel, referring accurately to at least TWO prophets\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Elijah",
+                      "Naboth’s vineyard",
+                      "Amos",
+                      "Hosea",
+                      "covenant"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-59-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Prophets claimed to speak for Yahweh. They criticised Israelites who, in their view, had broken the covenant that required loyalty and justice.\n\nKings were criticised because their power had to stay within Yahweh’s law. In the Books of Kings, Elijah condemns Ahab after Naboth is killed so that the king can take his vineyard. Elijah also opposes the worship of Ba’al supported by Ahab and Jezebel, and Elisha has Jehu anointed to replace Ahab’s family.\n\nThe wealthy were attacked because they grew rich at the expense of the poor. Amos, active in the reign of Jeroboam II, condemns dishonest scales, luxury and people sold into slavery for small debts.\n\nReligious practice was criticised when it was false or empty. Amos says that sacrifices are worthless without justice, and he speaks out at the royal shrine of Bethel. Hosea compares the worship of Ba’al to an unfaithful marriage, because Israel had turned from Yahweh.\n\nThese accounts were edited later by writers who agreed with the prophets, so kings and rival worshippers may be treated unfairly.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-59-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Elijah criticised Ahab for letting people worship Ba’al and for taking Naboth’s vineyard. Amos criticised the rich because they treated the poor badly. They believed people should obey Yahweh.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-59-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Elijah was a prophet of Yahweh.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17679,6 +19179,56 @@
                     "hscQuestionNumber": "7(d)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-60",
+                    "question": "Explain how wealth, work and freedom shaped the status of royal officials, landowners, merchants, artisans, workers and enslaved people in ancient Israel in this period. Use specific evidence.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains how wealth, work and freedom shaped the status of most of the groups named, using specific evidence\n4-7 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "Samaria ostraca",
+                      "seal of Shema",
+                      "corvée",
+                      "debt slavery",
+                      "Amos"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-60-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Status in Israel depended on closeness to the king, ownership of land and personal freedom.\n\nRoyal officials stood high because they acted for the king. A seal found at Megiddo names Shema as ‘servant of Jeroboam’, a title that shows honour through royal service. The Samaria ostraca record wine and oil sent to the capital from surrounding districts and name the people involved. They reveal an organised bureaucracy that managed goods.\n\nLandowners gained wealth from vines, olives and grain. Land was also family inheritance, which is why Naboth refuses to sell his vineyard to Ahab in the Bible. Carved ivories from Samaria point to luxury among the elite, and Amos condemns rich people who owned large houses.\n\nMerchants could profit from exchange, but Amos accuses traders of using false scales, which suggests that their reputation was mixed. Artisans such as potters, metalworkers and builders were valued for skill, yet they depended on customers or the palace.\n\nMost people were farmers and labourers. They were free but could be required to work for the state. The Bible links Solomon’s forced labour, or corvée, with the northern tribes’ revolt.\n\nEnslaved people had the lowest status because they lacked freedom. Some were war captives, while others entered slavery through debt. In a story about Elisha, a creditor threatens to take a widow’s two sons.\n\nThe poor left few records, so their lives are mostly known through elite or religious texts.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-60-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Royal officials and landowners had high status because they had wealth and worked with the king. Farmers and workers were free but poorer and had to do forced labour. Enslaved people had the lowest status.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-60-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Enslaved people had the lowest status.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17746,6 +19296,56 @@
                     "hscQuestionNumber": "7(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-61",
+                    "question": "Explain how Jezebel’s position allowed her to have more influence than non-royal women in ancient Israel, and why the biblical account of her needs to be used carefully.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how Jezebel’s position gave her more influence than non-royal women and why the biblical account of her needs to be used carefully, using specific evidence\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Jezebel",
+                      "Ahab",
+                      "Phoenicia",
+                      "Naboth",
+                      "Ba’al"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-61-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Jezebel’s influence came from her birth and marriage. She was the daughter of a Phoenician king and the wife of Ahab, so she represented an alliance that was valuable for trade. The Books of Kings say that she supported prophets of Ba’al and Asherah, and that she wrote letters in Ahab’s name, using his seal, to have Naboth killed. This suggests access to royal wealth, officials and authority.\n\nNon-royal women had less public power. Most worked within the household, grinding grain, baking, weaving and raising children. A woman’s security usually depended on her father, husband or sons, so widows were vulnerable. Exceptions included the wealthy woman of Shunem, who supports Elisha.\n\nThe account of Jezebel needs care because its writers opposed Ba’al worship and Ahab’s dynasty. They blame a foreign queen for Israel’s religious failings, so her actions may be exaggerated. No certain contemporary inscription describes her career. Her story therefore shows what later writers feared about powerful royal women as well as what a queen could do.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-61-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Jezebel was powerful because she was the wife of King Ahab and came from a Phoenician royal family. Ordinary women mostly worked in the home. The Bible is biased against her because she worshipped Ba’al.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-61-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Jezebel was married to Ahab.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -17878,6 +19478,56 @@
                     "hscQuestionNumber": "7(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-62",
+                    "question": "Assess the importance of the army to the power of the kings of Israel from the reign of Omri to the fall of Samaria.",
+                    "verb": "ASSESS",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Assesses the importance of the army to the power of the kings of Israel, making a clear judgement supported by specific evidence from the period\n6-7 marks: Assesses the topic thoroughly, with clear links and relevant examples\n4-5 marks: Assesses parts of the topic with some links\n2-3 marks: Describes relevant features with limited links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Kurkh Monolith",
+                      "Qarqar",
+                      "Ahab",
+                      "Jehu",
+                      "Mesha Stele"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-62-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The army was very important to royal power, because it helped kings to gain the throne and control territory. However, it could also remove them, and it could not hold back Assyria.\n\nMilitary command could make a king. Omri was an army commander when his troops proclaimed him king. This gave him the force to defeat rivals and found a dynasty.\n\nThe army then extended his family’s power. The Mesha Stele, set up by the king of Moab, admits that Omri had dominated Moab. The Kurkh Monolith of Shalmaneser III lists Ahab among the kings who fought Assyria at Qarqar in 853 BCE and gives him 2000 chariots and 10,000 soldiers. Scholars question the chariot number, which may be an error or exaggeration, but the text shows that an enemy regarded Israel as a serious power.\n\nThe army was also a threat to kings. The Bible says that Jehu, a commander, killed Joram and wiped out Ahab’s family, although the Tel Dan Stele appears to credit an Aramean king with Joram’s death. Later rulers were also overthrown by officers, including Pekah.\n\nOther supports mattered. Marriage ties with Phoenicia, fortified cities and trade income strengthened Omri’s dynasty. When Assyria was too strong, kings used payment instead. The Black Obelisk shows Jehu’s submission to Shalmaneser III, and Menahem paid heavy tribute.\n\nFinally, Samaria fell to Assyria in about 722 BCE after a long siege. Overall, the army was essential to royal power inside Israel and against its neighbours, but it was never enough against a much larger empire.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-practice-62-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The army was important because it helped kings like Omri and Jehu take power. Ahab had many chariots at the Battle of Qarqar against Assyria. However, the army could not stop the Assyrians from taking Samaria.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-62-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Ahab’s army fought at Qarqar.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -17953,6 +19603,56 @@
                     "hscQuestionNumber": "7(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-63",
+                    "question": "Describe the main crops, industries and crafts of ancient Israel in this period and the occupations linked to them. Refer to archaeological evidence.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Describes the main crops, industries and crafts and the occupations linked to them, referring to archaeological evidence\n4 marks: Describes the topic with clear links and mostly relevant detail\n3 marks: Describes parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Gezer Calendar",
+                      "Samaria ostraca",
+                      "olive presses",
+                      "loom weights",
+                      "ivories"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-63-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Most Israelites were farmers. They grew wheat and barley in the valleys and vines and olives on hill terraces, and kept sheep and goats. The Gezer Calendar, a small limestone inscription, lists the farming year by tasks such as sowing, harvesting and picking summer fruit.\n\nFarm produce supported industries. Workers crushed olives in stone basins, pressed out the oil and trod grapes in rock-cut winepresses. The Samaria ostraca record jars of wine and fine oil delivered to the capital, which required potters and scribes.\n\nCrafts were carried out in homes and workshops. Loom weights show that weaving was common household work, often done by women. Potters made storage jars, cooking pots and burnished bowls, smiths made iron tools and weapons, and stonemasons cut ashlar blocks at Samaria. Carved ivories found there decorated elite furniture, although many were probably the work of Phoenician craftsmen.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-63-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Farmers grew wheat, barley, olives and grapes. Olives were pressed for oil and grapes were made into wine. Other people worked as potters, weavers and metalworkers who made goods for daily life.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-practice-63-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Farmers grew olives and grapes.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18151,6 +19851,56 @@
                     "hscQuestionNumber": "7(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-64",
+                    "question": "Analyse how Israel’s political relationships with Judah and Assyria affected its trade and economic exchange in this period.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses how Israel’s political relationships with both Judah and Assyria affected its trade and economic exchange, using specific evidence\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Black Obelisk",
+                      "Jehu",
+                      "Menahem",
+                      "Kuntillet Ajrud",
+                      "tribute"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-64-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Israel’s exchange with its neighbours depended on whether relations were friendly or unequal.\n\nWith Judah, relations moved between war and alliance. Early conflict over the border made exchange less secure. Under Omri’s dynasty the royal families were joined by marriage, and peace favoured the movement of goods such as oil, wine and grain. Kuntillet Ajrud, a remote site in north-eastern Sinai, has inscriptions that mention ‘Yahweh of Samaria’. This suggests that northerners used southern desert routes, perhaps with Judah’s cooperation or because Israel was the stronger kingdom. Later fighting, such as Jehoash’s defeat of Amaziah of Judah, turned exchange into plunder.\n\nWith Assyria, exchange was mostly forced. The Black Obelisk shows Jehu, or his representative, bringing silver and gold to Shalmaneser III. The Bible says that Menahem paid Tiglath-Pileser III a thousand talents of silver, raised from wealthy men. Tribute bought protection, but it drained wealth and could weaken support for the king.\n\nWhen Assyria was weaker in the west, under Jeroboam II, Israel prospered. Politics therefore largely decided whether exchange brought profit or loss.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ah-practice-64-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "When Israel and Judah were at peace they could trade goods such as oil and wine. Assyria was much stronger, so kings such as Jehu and Menahem had to pay it tribute, which cost Israel wealth.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-64-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Jehu paid tribute to Assyria.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18344,6 +20094,56 @@
                     "hscQuestionNumber": "7(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-65",
+                    "question": "Explain how the features of fortified cities such as Megiddo and Hazor served defence, storage and royal administration, and why the purpose and date of the Megiddo ‘stables’ are debated.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Explains how features of fortified cities served defence, storage and royal administration, and why the purpose and date of the Megiddo ‘stables’ are debated, using specific evidence\n4-7 marks: Explains the topic soundly, with some links and examples\n1-3 marks: Describes relevant features or provides some relevant information",
+                    "keywords": [
+                      "Megiddo",
+                      "Hazor",
+                      "chambered gate",
+                      "water system",
+                      "pillared buildings"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-06"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-65-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Fortified cities protected key places and displayed royal control.\n\nDefence began with strong walls and gates. Megiddo and Hazor both have large gates with chambers on either side of the entrance. These narrowed the approach and gave guards space to work. Both cities also had water systems with shafts and tunnels cut through rock, which allowed people to reach water safely during a siege.\n\nStorage was also essential. Megiddo has a large round stone-lined silo with two sets of steps, often dated to the eighth century BCE, although some place it under Assyrian rule, and Hazor has a pillared building usually identified as a storehouse. Stored grain could feed soldiers and officials or be kept as tax.\n\nAdministration is shown by palaces and large public buildings, which took up space that might have held houses. This suggests that such cities were centres for royal officials, not only refuges for local people.\n\nThe Megiddo ‘stables’ are long buildings divided by rows of pillars, with stone troughs between some pillars. Early excavators linked them to Solomon because the Bible mentions his chariot cities. Supporters of the stable theory point to the troughs and to holes in the pillars that could have been used to tie horses. Others argue that they were storehouses, barracks or markets, as similar buildings elsewhere contained many pottery vessels.\n\nTheir date is also disputed. Many archaeologists now place them in the ninth century or later, after Solomon, because of their position in the city’s layers and pottery. The evidence is therefore open to more than one reading.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-65-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Fortified cities had walls and gates for defence and silos to store grain. Megiddo also had a water tunnel. Some historians think the long buildings were stables for horses, but others think they were storehouses.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-65-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Megiddo had strong walls and gates.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -18480,6 +20280,56 @@
                     "hscQuestionNumber": "7(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-66",
+                    "question": "Evaluate the view that the people of Israel worshipped only Yahweh between the reign of Solomon and the fall of Samaria. Refer to biblical and archaeological evidence.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Evaluates the view that the people of Israel worshipped only Yahweh, making a clear judgement supported by both biblical and archaeological evidence\n7 marks: Evaluates the topic thoroughly, with a clear judgement and relevant examples\n5-6 marks: Evaluates parts of the topic with some links\n3-4 marks: Describes relevant features with limited judgement\n2 marks: Identifies a relevant point\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Yahweh",
+                      "Ba’al",
+                      "Asherah",
+                      "Kuntillet Ajrud",
+                      "Taanach cult stand"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-06"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-66-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "The view is not convincing. Yahweh was the main god of the kingdom, but the evidence shows that many people also honoured other deities.\n\nThere is support for Yahweh’s leading place. Kings such as Ahaziah and Joram, sons of Ahab, had names containing a form of Yahweh, even though the Bible calls Ahab a follower of Ba’al. The Mesha Stele mentions the vessels of Yahweh, which shows that Moabites linked this god with Israel. The golden calves set up at Bethel and Dan may also have been part of Yahweh’s worship and not images of other gods.\n\nHowever, the Bible itself records other worship. It says that Solomon built shrines for the gods of his foreign wives, and that Ahab built a temple of Ba’al at Samaria. Elijah’s contest on Mount Carmel and Hosea’s attacks on Ba’al suggest that such worship was common enough to worry the writers.\n\nArchaeology supports this. Inscriptions from Kuntillet Ajrud ask for blessing by ‘Yahweh of Samaria and his Asherah’. Scholars disagree about whether this means a goddess or a sacred object. The Taanach cult stand carries images that may represent a goddess, and some personal names on the Samaria ostraca contain Ba’al.\n\nThe biblical writers wanted Yahweh alone to be worshipped, so they describe other practices as betrayal. For many Israelites these may have been normal.\n\nOverall, worship of Yahweh alone was the ideal of some prophets and later writers, not the general practice of the period.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-practice-66-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "This view is mostly wrong. Yahweh was the main god, but the Bible says that Ahab and Jezebel supported Ba’al. Elijah also fought against the prophets of Ba’al, so some people must have worshipped him.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-66-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some Israelites worshipped Ba’al.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18549,6 +20399,56 @@
                     "hscQuestionNumber": "6(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-practice-67",
+                    "question": "Explain the differences between the roles of priests and prophets in Israelite religion in this period, and why the two groups could come into conflict. Refer to named individuals or places.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains the differences between the roles of priests and prophets and why they could come into conflict, referring to named individuals or places\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Bethel",
+                      "Dan",
+                      "Amaziah",
+                      "Amos",
+                      "sacrifice"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-practice-67-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Priests and prophets both linked people with Yahweh, but in different ways.\n\nPriests served at shrines and temples. They performed sacrifices, burned incense, kept ritual purity and led worship at festivals. Under Solomon, Zadok was priest in Jerusalem. After the kingdom divided, Jeroboam I appointed priests for his shrines at Bethel and Dan. Priests therefore held a regular office that was often supported by the king.\n\nProphets claimed to receive messages directly from Yahweh. Their authority came from this call, not from a shrine. Some, such as Elisha, advised kings, while Amos spoke as an outsider. They gave warnings, interpreted events and demanded loyalty and justice.\n\nConflict arose because priests at royal shrines depended on the state that prophets criticised. The Book of Amos says that Amaziah, priest of Bethel, reported Amos to Jeroboam II and told him to go back to Judah, because Bethel was the king’s sanctuary. Amos had attacked worship without justice and predicted disaster for the royal house. To Amaziah this was disloyalty, but to Amos it was obedience to Yahweh.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-practice-67-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Priests worked at shrines such as Bethel and made sacrifices. Prophets gave messages from Yahweh and criticised people who did wrong. Amos had a conflict with the priest Amaziah at Bethel.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-practice-67-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Priests made sacrifices to Yahweh.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
