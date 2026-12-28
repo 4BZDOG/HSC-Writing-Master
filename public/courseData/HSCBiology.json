@@ -23016,6 +23016,58 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "33(d)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-16",
+                    "question": "Analyse how genetics, environment and nutrition may have contributed to the difference between the two sisters.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Two adult sisters, who are not twins, have a parent and a grandparent with type 2 diabetes. One sister has a desk job, rarely exercises and eats mostly energy-dense processed food. The other is physically active and eats mostly vegetables, whole grains and lean protein. Only the first sister has developed type 2 diabetes.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses the roles of genetics, environment and nutrition and how they interact, linking to insulin and blood glucose, and notes the limits of comparing two people\n5 marks: Analyses all three factors with some interaction\n4 marks: Explains how two or three factors contribute\n3 marks: Identifies several factors, or describes one in relation to diabetes\n2 marks: Identifies a contributing factor\n1 mark: Provides some relevant information about non-infectious disease",
+                    "keywords": [
+                      "type 2 diabetes",
+                      "genetic predisposition",
+                      "environment",
+                      "nutrition",
+                      "insulin",
+                      "blood glucose"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Environment includes physical activity and daily routine. Sisters who are not twins share only some alleles."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying diabetes is caused by eating sugar alone.",
+                      "Assuming the sisters have identical genes."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-16-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Type 2 diabetes is a non-infectious disease in which cells respond poorly to insulin and the pancreas cannot produce enough to compensate, so blood glucose stays high.\n\nThe family history shows that both sisters may have inherited alleles that raise their risk. This predisposition does not by itself cause the disease, and as they are not twins they may not carry the same alleles.\n\nEnvironment and nutrition can explain much of the difference. A diet high in energy-dense food and little exercise tend to cause weight gain, especially around the abdomen, which increases insulin resistance. Active muscles take up more glucose and respond better to insulin, and a diet rich in fibre slows the rise in blood glucose after meals.\n\nThese factors interact. A person with a high genetic risk is more affected by an unhealthy lifestyle, while a healthy lifestyle can delay or prevent disease. Two people cannot show how much each factor contributed, and the second sister may still develop it later.",
+                        "feedback": "Integrates all three factors and their interaction with a sensible limit.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-16-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The sisters have diabetes in the family so genetics is a factor. The first sister eats unhealthy food and does not exercise, so she got diabetes. The other sister is healthy.",
+                        "feedback": "Factors are identified with little analysis of how they act.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Poor diet can cause diabetes.",
+                        "feedback": "One factor only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23571,6 +23623,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2026-34.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-17",
+                    "question": "Assess the effectiveness of the campaign using these data.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A town ran a sun safety campaign for five years. Before the campaign, 30% of surveyed adults said they used sunscreen most days; afterwards 48% said they did. Over the same period, recorded melanoma cases were 52 in the first year and 55 in the last. A neighbouring town without a campaign was not surveyed.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a judgement supported by both data sets, considering time lag, self-reporting, the missing comparison town and what further evidence is needed\n5 marks: Makes a supported judgement considering two or three limitations\n4 marks: Makes a judgement using the data with one limitation\n3 marks: Describes the data with a simple judgement\n2 marks: Identifies a change in the data\n1 mark: Provides some relevant information about campaigns",
+                    "keywords": [
+                      "campaign",
+                      "melanoma",
+                      "incidence",
+                      "self-report",
+                      "comparison",
+                      "latency"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Melanoma can develop many years after exposure, so five years is short."
+                    ],
+                    "commonStudentErrors": [
+                      "Concluding the campaign failed because cases rose slightly.",
+                      "Treating self-reported behaviour as measured behaviour."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-17-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The campaign appears to have been partly successful in changing reported behaviour, but the data cannot show that it reduced melanoma.\n\nSunscreen use rose from 30% to 48%, a substantial increase in the behaviour the campaign aimed to change. This rests on self-reports, and people who have seen the campaign may overstate their use. Without survey data from a similar town without a campaign, the rise could also be due to national media or other changes.\n\nRecorded cases changed little, from 52 to 55. This should not be read as failure. Melanoma often develops many years after ultraviolet damage, so five years is too short. The figures are counts rather than rates, so population growth or an older population could raise them, as could more skin checks prompted by the campaign.\n\nOverall, it is a promising result for behaviour and inconclusive for disease. A stronger assessment would compare age-adjusted rates with a similar town over a longer period and observe behaviour as well as asking about it.",
+                        "feedback": "A clear judgement that weighs both measures and their limits.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-17-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Sunscreen use went up from 30% to 48% so the campaign worked. But melanoma cases did not go down. People might not tell the truth in surveys.",
+                        "feedback": "A judgement with one limitation.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-17-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "More people used sunscreen.",
+                        "feedback": "Restates one change.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -23699,6 +23803,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-32bi.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-18",
+                    "question": "Classify each agent by type and as a macroorganism, microorganism or non-cellular agent.",
+                    "verb": "CLASSIFY",
+                    "totalMarks": 4,
+                    "scenario": "Four agents of disease: a tapeworm; Salmonella enterica; the agent of influenza; the agent of Creutzfeldt–Jakob disease.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Classifies all four correctly by type and group\n3 marks: Classifies three correctly by type and group, or all four by type or group only\n2 marks: Classifies two correctly by type or group\n1 mark: Classifies one correctly",
+                    "keywords": [
+                      "macroorganism",
+                      "bacterium",
+                      "virus",
+                      "prion",
+                      "non-cellular",
+                      "parasite"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept protein for the nature of a prion with the term prion."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling a virus a cell.",
+                      "Calling a prion a virus."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-18-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The tapeworm is a parasitic flatworm, an animal and a multicellular macroorganism. Salmonella enterica is a bacterium, a single-celled prokaryotic microorganism. The influenza virus is a virus, a non-cellular agent made of genetic material in a protein coat that reproduces only inside host cells. The agent of Creutzfeldt–Jakob disease is a prion, a non-cellular misfolded protein with no nucleic acid.",
+                        "feedback": "All four correct with type and group.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-18-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The tapeworm is a macroorganism and Salmonella is a bacterium. The others are germs.",
+                        "feedback": "Two correct classifications.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-practice-18-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Influenza is a virus.",
+                        "feedback": "One correct classification.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23914,6 +24070,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-32a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-19",
+                    "question": "Distinguish between the adaptive features of a named bacterium and a named virus that help each cause disease.",
+                    "verb": "DISTINGUISH",
+                    "totalMarks": 5,
+                    "scenario": "Pathogens have features that help them enter a host, survive and spread.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Distinguishes clearly using named examples, linking several features of each to entry, survival or spread\n4 marks: Distinguishes using named examples with features linked to function\n3 marks: Describes features of each with some contrast\n2 marks: Describes features of one pathogen\n1 mark: Identifies a feature of a pathogen",
+                    "keywords": [
+                      "adaptation",
+                      "capsule",
+                      "toxin",
+                      "host cell",
+                      "surface proteins",
+                      "replication"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept other correct named examples."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying antibiotics work on viruses.",
+                      "Giving features without saying how they help."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-19-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A bacterium such as Streptococcus pneumoniae is a living cell that can reproduce outside host cells by binary fission. It has a capsule that makes it harder for phagocytes to engulf it, surface molecules that help it attach to the lining of the airway and a toxin that damages host cells.\n\nThe influenza virus is not a cell and can reproduce only inside one. Its haemagglutinin binds to receptors on respiratory cells so that the virus can enter, and neuraminidase helps new particles leave. Errors in copying its RNA change the surface proteins, so memory cells may not recognise later strains.\n\nThe main difference is that the bacterium's features help it survive as an independent cell near host tissue, while the virus's features are for getting into cells, using them and escaping recognition.",
+                        "feedback": "Named examples, linked features and a clear contrast.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-19-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Bacteria have a capsule to stop white blood cells and can make toxins. Viruses use proteins to get into cells and reproduce there.",
+                        "feedback": "Contrast is present with limited detail and no named examples.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-19-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some bacteria make toxins.",
+                        "feedback": "One feature only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24029,6 +24237,58 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–33. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-20",
+                    "question": "Analyse how the mode of transmission of each disease affects the methods used to limit its spread.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Three diseases: influenza, malaria and tinea (a fungal skin infection).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Identifies each mode of transmission and analyses how specific control methods interrupt it, comparing the three\n5 marks: Analyses all three with appropriate methods\n4 marks: Explains transmission and control for two or three\n3 marks: Describes transmission or control for one or two\n2 marks: Identifies a mode of transmission\n1 mark: Provides some relevant information about the diseases",
+                    "keywords": [
+                      "transmission",
+                      "direct contact",
+                      "indirect contact",
+                      "vector",
+                      "droplets",
+                      "control"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Influenza spreads mainly by respiratory droplets and aerosols and also by contaminated surfaces."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying mosquitoes spread influenza.",
+                      "Saying malaria spreads by touching."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-20-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Each method of control works by breaking the particular route a pathogen uses.\n\nInfluenza passes mainly in respiratory droplets and aerosols from an infected person, and also by hands and surfaces. Staying home when sick, covering coughs, ventilation, masks and hand washing reduce the dose that reaches others, while vaccination reduces the number of susceptible people.\n\nMalaria is caused by a protozoan carried by female Anopheles mosquitoes, which are vectors. It is not normally passed by ordinary contact, so isolating patients does little. Control targets the mosquito with insecticide-treated nets, spraying and removing breeding water, and treating patients so mosquitoes cannot pick up the parasite.\n\nTinea spreads by direct skin contact or indirectly through towels, floors and shoes. Not sharing towels, keeping feet dry, wearing footwear in change rooms and treating infections are effective.\n\nTherefore the mode of transmission decides whether effort goes into people, animals or objects, and a method that works for one disease may be useless for another.",
+                        "feedback": "Links method to route for all three and compares.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-20-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Influenza spreads by coughing so people wear masks. Malaria spreads by mosquitoes so use nets. Tinea spreads by towels so do not share them.",
+                        "feedback": "Correct links with little analysis.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-20-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Malaria is spread by mosquitoes.",
+                        "feedback": "One mode only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24207,6 +24467,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "29",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-21",
+                    "question": "Interpret these results to draw a conclusion about the antimicrobials, including any limitations.",
+                    "verb": "INTERPRET",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: Paper discs, each soaked in one of three substances or in sterile water, were placed on a lawn of the same harmless bacterium. After incubation the diameters of the clear zones (mm, mean of three plates) were: antibiotic A 22, disinfectant B 14, honey C 9, sterile water gave no clear zone. Each diameter includes the disc, which was 6 mm wide.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Interprets all results, uses the control and disc width, ranks the effects and states limitations on what can be concluded\n4 marks: Interprets the results with the control and one limitation\n3 marks: Ranks the substances using the data\n2 marks: Identifies the most effective substance\n1 mark: Provides some relevant information about the test",
+                    "keywords": [
+                      "zone of inhibition",
+                      "control",
+                      "antimicrobial",
+                      "diffusion",
+                      "concentration",
+                      "limitation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Zone size also depends on diffusion rate and concentration."
+                    ],
+                    "commonStudentErrors": [
+                      "Concluding A is the best treatment for infections in people.",
+                      "Ignoring the water control."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-21-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "All three substances inhibited this bacterium, since each clear zone is wider than the 6 mm disc, while the sterile water control gave no clear zone, showing that the disc and water had no effect. Under these conditions antibiotic A had the greatest effect at 22 mm, then disinfectant B at 14 mm and honey C at 9 mm.\n\nThe conclusion is limited. Zone size depends on how fast a substance diffuses through agar as well as how strongly it acts, and the concentrations may not be comparable. The results apply to one bacterium and do not show whether it was killed or only stopped from growing. They also cannot show that any substance is safe or effective for treating a person. Testing several concentrations and more bacteria would strengthen the comparison.",
+                        "feedback": "Uses control and disc width and states limits.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-21-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A was best with 22 mm, then B, then C. Water gave no zone so it is a control.",
+                        "feedback": "Correct ranking and control, no limitations.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-21-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A worked best.",
+                        "feedback": "Most effective substance only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24280,6 +24592,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2024-32.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-22",
+                    "question": "Distinguish between the innate and adaptive immune responses to this injury.",
+                    "verb": "DISTINGUISH",
+                    "totalMarks": 5,
+                    "scenario": "A person gets a splinter that carries bacteria deep into a finger.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Distinguishes clearly in speed, specificity and memory, with the cells involved in this example\n4 marks: Distinguishes using two or three features applied to the example\n3 marks: Describes both responses with limited contrast\n2 marks: Describes one response\n1 mark: Identifies a part of the immune response",
+                    "keywords": [
+                      "innate",
+                      "adaptive",
+                      "inflammation",
+                      "phagocytes",
+                      "lymphocytes",
+                      "memory"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Antigen presentation by phagocytes links the two."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the innate response makes antibodies."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-22-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The innate response starts within minutes to hours. Damaged tissue triggers inflammation, so blood vessels widen and leak, the finger becomes red, warm and swollen, and neutrophils and macrophages move in and engulf bacteria. It responds in much the same way to many kinds of pathogen and does not improve on a second exposure.\n\nThe adaptive response takes several days the first time. Macrophages and dendritic cells present antigens to helper T cells, which activate specific B and T lymphocytes. B cells become plasma cells that make antibodies matching antigens on these bacteria. Memory cells remain, so a later infection by the same bacteria is met faster and more strongly.\n\nSo the difference is that innate defence is immediate and general, while adaptive defence is slower, specific and remembered, though the first helps to start the second.",
+                        "feedback": "Clear contrast in speed, specificity and memory.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-22-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The innate response is fast and causes swelling with white blood cells. The adaptive response is slower and makes antibodies.",
+                        "feedback": "Two contrasts with limited detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-22-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The finger swells.",
+                        "feedback": "One feature only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24336,6 +24699,57 @@
                     "hscYear": 2023,
                     "hscQuestionNumber": "22(a)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-23",
+                    "question": "Describe how the body's barriers and phagocytes protect against pathogens that enter through the nose.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "Air carrying bacteria is breathed in through the nose.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes physical and chemical barriers and phagocytosis accurately\n3 marks: Describes barriers and phagocytes with minor omission\n2 marks: Describes a barrier or phagocytosis\n1 mark: Identifies a defence",
+                    "keywords": [
+                      "mucus",
+                      "cilia",
+                      "lysozyme",
+                      "phagocyte",
+                      "barrier",
+                      "phagocytosis"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Hairs, mucus, cilia and lysozyme are all relevant."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying antibodies are the first barrier."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-23-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Hairs in the nose trap larger particles. Sticky mucus on the airway lining catches bacteria, and cilia beat to carry the mucus towards the throat, where it is swallowed and stomach acid destroys many microorganisms. Mucus also contains lysozyme, an enzyme that damages bacterial cell walls. Bacteria that get through the lining are met by phagocytes such as macrophages, which surround them, take them into a vesicle and digest them with enzymes from lysosomes.",
+                        "feedback": "Barriers and phagocytosis described in sequence.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-23-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Mucus traps bacteria and white blood cells eat them.",
+                        "feedback": "Barrier and phagocytosis identified briefly.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-practice-23-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mucus helps.",
+                        "feedback": "One defence only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24880,6 +25294,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2025-28c.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-24",
+                    "question": "Describe the roles of plasma cells, memory B cells and antibodies when a person meets the same antigen twice.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "A person is infected by a virus, recovers, and is exposed to the same virus a year later.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes all three roles and applies them to both exposures\n3 marks: Describes all three with limited or no application to both exposures\n2 marks: Describes two of the roles\n1 mark: Identifies one role",
+                    "keywords": [
+                      "plasma cells",
+                      "memory B cells",
+                      "antibodies",
+                      "antigen",
+                      "secondary response",
+                      "neutralise"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Activation of B cells usually needs helper T cells."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying antibodies are cells.",
+                      "Saying antibodies enter infected cells to kill the virus."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-24-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "At the first exposure, B cells with receptors matching a viral antigen are activated, usually with help from helper T cells. Many become plasma cells, which secrete large amounts of antibody. The antibodies bind to the virus, block it from entering cells and mark it for destruction by phagocytes. Some activated B cells become long-lived memory B cells. A year later these memory cells recognise the antigen and quickly divide and differentiate into plasma cells, so antibody is produced faster and in greater amounts, often clearing the virus before symptoms appear.",
+                        "feedback": "All three roles across both exposures.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-24-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Plasma cells make antibodies that bind to the virus. Memory cells remember it.",
+                        "feedback": "Roles identified with little application.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-practice-24-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Antibodies fight the virus.",
+                        "feedback": "One role only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24943,6 +25409,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2025-28b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-25",
+                    "question": "Analyse why a very low number of helper T cells would affect both arms of the adaptive immune response.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Blood tests show that a patient has very few helper T cells but normal numbers of B cells and cytotoxic T cells.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses the interrelationship of helper T cells with B cells and cytotoxic T cells, including cytokines and memory, and links to infection risk\n5 marks: Analyses effects on both arms with mechanism\n4 marks: Explains effects on one arm in detail and the other briefly\n3 marks: Describes the role of helper T cells\n2 marks: Identifies an effect\n1 mark: Provides some relevant information about lymphocytes",
+                    "keywords": [
+                      "helper T cells",
+                      "cytokines",
+                      "B cells",
+                      "cytotoxic T cells",
+                      "antibodies",
+                      "cell-mediated"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Some antibody responses can occur without T cell help, but they are limited."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying helper T cells make antibodies.",
+                      "Saying helper T cells kill infected cells."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-25-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Helper T cells coordinate the adaptive response. After an antigen-presenting cell shows them a matching antigen, they multiply and release cytokines, such as interleukins, and make contact with other lymphocytes.\n\nIn the humoral arm, most B cells need this help to divide, become plasma cells, change to more effective antibody classes and form memory cells. With few helper T cells, B cells may be present in normal numbers yet produce weak and short-lived antibody responses.\n\nIn the cell-mediated arm, cytotoxic T cells kill infected and cancerous cells. Full activation and lasting memory depend heavily on help, so their numbers being normal does not mean they can respond well.\n\nThe patient would therefore be at higher risk of infections, including ones a healthy person controls easily, and vaccines might give little protection. The results show that the parts of the immune system depend on each other, so the loss of one coordinating cell weakens both arms. HIV infection is an example of this.",
+                        "feedback": "Explains dependence in both arms and consequences.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-25-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Helper T cells help B cells make antibodies and help cytotoxic T cells. Without them the person gets sick more often.",
+                        "feedback": "Both arms mentioned with little mechanism.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-25-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The patient would get more infections.",
+                        "feedback": "One effect only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25330,6 +25848,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2021-30.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-26",
+                    "question": "Assess what these data show about the effect of vaccination on measles.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical data for a region. Vaccine coverage and measles cases per year: year 1, 60% and 900 cases; year 4, 85% and 210 cases; year 7, 95% and 8 cases; year 10, 88% and 95 cases.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement using the data, explains active and herd immunity, and considers correlation and other factors\n5 marks: Makes a supported judgement with immunity explained\n4 marks: Describes the trend with some explanation\n3 marks: Describes the trend\n2 marks: Identifies one feature of the data\n1 mark: Provides some relevant information about vaccines",
+                    "keywords": [
+                      "vaccination",
+                      "coverage",
+                      "active immunity",
+                      "herd immunity",
+                      "memory cells",
+                      "correlation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Coverage of about 95% is commonly cited for measles herd immunity."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the vaccine gives passive immunity.",
+                      "Ignoring the rise in year 10."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-26-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The data give strong support, though not proof on their own, that higher vaccination coverage reduces measles.\n\nAs coverage rose from 60% to 95%, cases fell from 900 to 8. When coverage then dropped to 88%, cases rose to 95. A change in both directions makes a coincidental trend less likely.\n\nThe explanation is that vaccination gives active immunity: the immune system responds to a weakened virus and keeps memory cells that act quickly on later exposure. When enough people are immune, the virus rarely reaches a susceptible person, so herd immunity also protects those who cannot be vaccinated. Measles spreads very easily, so about 95% coverage is needed, which fits the lowest case number and the rise when coverage fell.\n\nThere are only four points from one region, and imported cases, outbreaks or reporting changes could also matter. Even so, with what is known about immunity, the data support maintaining high coverage.",
+                        "feedback": "Judgement built on the data, immunity and limits.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-26-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "When more people were vaccinated, there were fewer cases. The vaccine makes memory cells. Cases went up again when coverage fell.",
+                        "feedback": "Trend and a brief explanation.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-26-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Cases went down.",
+                        "feedback": "Trend only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26167,6 +26737,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2025-32.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-27",
+                    "question": "Discuss the suitability of a cohort study and a case-control study for investigating this question.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Researchers want to know whether working with a particular solvent increases the risk of a rare kidney cancer that takes many years to develop.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses strengths and limitations of both designs for a rare disease with long latency and gives a reasoned preference\n5 marks: Discusses both designs with links to this question\n4 marks: Describes both designs with some strengths or limitations\n3 marks: Describes one design\n2 marks: Identifies a feature of a study\n1 mark: Provides some relevant information about epidemiology",
+                    "keywords": [
+                      "cohort",
+                      "case-control",
+                      "exposure",
+                      "recall bias",
+                      "rare disease",
+                      "latency"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Either preference is acceptable if justified. A retrospective cohort using employment records may suit better if few people use the solvent."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling either design an experiment.",
+                      "Saying either design proves causation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-27-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "A cohort study would follow workers exposed to the solvent and similar unexposed people and compare how many develop the cancer. Exposure is recorded before disease appears, which helps show the order of events, and risk can be calculated directly. However, the cancer is rare and slow to develop, so a very large group would need to be followed for decades at high cost, and people may drop out.\n\nA case-control study would start with people who have the cancer and similar people without it, then compare their past exposure. It needs far fewer people and gives results quickly, which suits a rare disease with a long delay. Its weakness is that patients may remember exposures more carefully than controls, and choosing a poorly matched control group can bias the result.\n\nFor this question a case-control study is the better first step, especially if job records can replace memory. If it finds an association, a cohort built from past employment records could test it. Neither design is an experiment, so other causes such as smoking must be considered.",
+                        "feedback": "Balanced discussion with a justified preference.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-27-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A cohort study follows people over time and a case-control compares people with and without cancer. A case-control is faster.",
+                        "feedback": "Designs described with one comparison.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-27-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "A cohort study follows people.",
+                        "feedback": "One feature only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26535,6 +27157,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2019-32b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-28",
+                    "question": "Analyse these data, distinguishing between the patterns for the two diseases.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical yearly figures for a city of 100,000 people. Type 2 diabetes: new cases 500; people living with it at year's end 7,000; deaths caused by it 80. Influenza: new cases 9,000; people ill at year's end 100; deaths caused by it 9.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Analyses incidence, prevalence and mortality for both, explains the difference using duration and calculates at least one rate\n4 marks: Analyses the measures with correct terms and some explanation\n3 marks: Describes the measures for both diseases\n2 marks: Uses one measure correctly\n1 mark: Provides some relevant information about the data",
+                    "keywords": [
+                      "incidence",
+                      "prevalence",
+                      "mortality",
+                      "chronic",
+                      "acute",
+                      "rate"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Diabetes: incidence 0.5%, prevalence 7%. Influenza: incidence 9%, prevalence at year end 0.1%. Incidence should ideally use the population at risk; accept the city population."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing incidence with prevalence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-28-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Influenza has a much higher incidence: 9,000 new cases per 100,000 people, or 9%, compared with 500, or 0.5%, for type 2 diabetes. Yet its prevalence at the end of the year is only 100, or 0.1%, while diabetes affects 7,000, or 7%.\n\nThe difference is duration. Influenza is acute, so people recover or die within weeks and do not accumulate. Diabetes is chronic, so new cases add to those from earlier years. A single end-of-year count will also miss most influenza illness, especially if it was taken outside the winter peak.\n\nMortality is 80 per 100,000 for diabetes and 9 for influenza, so diabetes places the larger long-term burden on health services, although influenza can strain them for short periods. Deaths linked to either disease may be under-recorded.",
+                        "feedback": "Correct rates and an explanation based on duration.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-28-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Influenza has more new cases, which is its incidence. Diabetes has more people living with it, which is prevalence, and more deaths.",
+                        "feedback": "Correct measures with no explanation.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-28-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Influenza had more cases.",
+                        "feedback": "One comparison only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26721,6 +27394,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2024-27.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-29",
+                    "question": "Describe how the work of Louis Pasteur and Robert Koch affects the way disease is managed today.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "Current methods of controlling infectious disease draw on research from the nineteenth century.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes contributions of both and links each to a current practice\n3 marks: Describes both with limited links\n2 marks: Identifies contributions of both, or describes one with a link\n1 mark: Identifies a contribution",
+                    "keywords": [
+                      "germ theory",
+                      "Koch's postulates",
+                      "vaccination",
+                      "pasteurisation",
+                      "pathogen",
+                      "culture"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "Pasteur: evidence against spontaneous generation, pasteurisation, vaccines. Koch: pure culture and postulates, identified anthrax, tuberculosis and cholera organisms."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Pasteur discovered antibiotics."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-29-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Pasteur's experiments showed that microorganisms come from other microorganisms, supporting germ theory. This underlies sterilising equipment, food safety and hand hygiene, and pasteurisation is still used to kill pathogens in milk. His vaccines using weakened pathogens helped lead to modern immunisation. Koch developed ways to grow bacteria in pure culture and set out steps for showing that a particular organism causes a particular disease. Laboratories still culture and identify pathogens so that the right treatment and control measures can be chosen.",
+                        "feedback": "Both scientists linked to present practice.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-29-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Pasteur made pasteurisation and Koch found bacteria that cause diseases.",
+                        "feedback": "Contributions named with little link to current management.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-practice-29-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Pasteur made vaccines.",
+                        "feedback": "One contribution only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27210,6 +27934,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-27b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-30",
+                    "question": "Apply criteria for causation to judge whether these data show that asbestos causes this disease.",
+                    "verb": "APPLY",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical data: deaths from mesothelioma per 100,000 workers per year were 0.2 in those with no asbestos exposure, 8 with low exposure, 25 with medium exposure and 70 with high exposure. Exposure came 20 to 40 years before death.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Applies several criteria such as strength, dose response, time order, consistency and mechanism to the data and reaches a justified judgement\n4 marks: Applies several criteria with a judgement\n3 marks: Describes the trend and applies one criterion\n2 marks: Describes the trend\n1 mark: Provides some relevant information about the data",
+                    "keywords": [
+                      "causal",
+                      "correlation",
+                      "dose response",
+                      "temporality",
+                      "mechanism",
+                      "mesothelioma"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Asbestos is an established cause of mesothelioma; the data alone show some criteria only."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying correlation alone proves cause."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-30-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The data strongly support a causal link. The association is very strong: the death rate with high exposure, 70 per 100,000, is 350 times the rate without exposure. There is a dose response, since the rate rises from 8 to 25 to 70 as exposure increases. The order is right, because exposure came 20 to 40 years before death, which also fits a disease that develops slowly.\n\nData from one study cannot show consistency, so similar results in other workplaces and countries are needed. A biological mechanism strengthens the case: inhaled asbestos fibres can lodge in the lining of the lungs and cause long-term inflammation and DNA damage. Confounding should be checked, although it is unlikely to explain so large a difference. With these other lines of evidence, the judgement that asbestos causes mesothelioma is well justified.",
+                        "feedback": "Criteria applied to the figures with a justified judgement.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-30-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Death rates go up with more exposure, which is a dose response. So asbestos probably causes the disease.",
+                        "feedback": "One criterion applied.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-30-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "More exposure had more deaths.",
+                        "feedback": "Trend only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -27475,6 +28250,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2021-31.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-31",
+                    "question": "Assess the method of this study, including how selection error and confounding factors could be reduced.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: To test whether drinking coffee affects heart disease, researchers advertised in a fitness magazine for volunteers. They compared 40 coffee drinkers with 40 non-drinkers and recorded who had heart disease.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a judgement and analyses selection bias, sample size and confounders, proposing specific improvements linked to each\n5 marks: Makes a judgement with several flaws and improvements\n4 marks: Identifies flaws with some improvements\n3 marks: Identifies flaws\n2 marks: Identifies one flaw\n1 mark: Provides some relevant information about the study",
+                    "keywords": [
+                      "selection bias",
+                      "confounding",
+                      "random sampling",
+                      "sample size",
+                      "matching",
+                      "validity"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Confounders include age, smoking, exercise and diet, which may be linked to both coffee drinking and heart disease."
+                    ],
+                    "commonStudentErrors": [
+                      "Suggesting only more repetition of the same method."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-31-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The method is too weak to answer the question reliably.\n\nRecruiting through a fitness magazine creates selection bias. Readers are likely to be fitter and healthier than the general population, and volunteers may differ from people who do not respond. Participants should be chosen at random from a wide population, such as health or electoral records, and the response rate reported.\n\nForty in each group is very small for a disease that many people will not have, so chance differences could be large. Thousands of participants would be better.\n\nAge, smoking, exercise and diet may each be linked to both coffee drinking and heart disease. These should be recorded and either matched between groups or adjusted for in the analysis.\n\nThe study also does not say how much coffee people drink or for how long, or how disease was confirmed. Using measured intake and medical records, ideally following people who are healthy at the start, would reduce error and show the order of events. Even then an observational study could not prove cause.",
+                        "feedback": "Judgement with each flaw matched to a remedy.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-31-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The study is not good because it only used fitness magazine readers and only 40 people in each group. They should use more people and random people.",
+                        "feedback": "Two flaws with simple improvements.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-31-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The sample is small.",
+                        "feedback": "One flaw only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
