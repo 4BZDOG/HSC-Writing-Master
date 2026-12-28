@@ -14763,6 +14763,57 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2023-26a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-11",
+                    "question": "Justify a choice of independent variable, dependent variable, controlled variables and experimental control for this investigation.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 6,
+                    "scenario": "A student wants to find out whether temperature affects the rate of respiration in yeast supplied with glucose.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Justifies all the variables and a suitable control, explaining how each helps the test be valid and how the rate would be measured\n5 marks: Justifies most variables and a control with reasons\n4 marks: Identifies the variables and a control with some justification\n3 marks: Identifies some variables correctly\n2 marks: Identifies one variable\n1 mark: Provides some relevant information about investigations",
+                    "keywords": [
+                      "independent variable",
+                      "dependent variable",
+                      "controlled variables",
+                      "control",
+                      "validity",
+                      "rate"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-02"
+                    ],
+                    "markerNotes": [
+                      "Accept a control with no yeast or with killed yeast, if justified."
+                    ],
+                    "commonStudentErrors": [
+                      "Confusing controlled variables with the experimental control."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-11-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The independent variable should be water bath temperature, for example 10, 20, 30, 40 and 50 °C, because it is the factor being tested and a range is needed to see a pattern.\n\nThe dependent variable should be the volume of carbon dioxide collected per minute. It is a product of respiration in yeast, so it shows the rate, and a measured volume is more objective than counting bubbles of different sizes.\n\nThe mass of yeast, the concentration and volume of glucose and the time allowed should be kept the same, because each could change the amount of gas produced. Letting each mixture reach the set temperature before timing also stops the starting temperature from distorting the result.\n\nA control at each temperature with glucose but boiled, cooled yeast should be included. If no gas forms in it, the gas in the other tubes can be attributed to living yeast and not to warming of the air or liquid. These choices allow a change in rate to be linked to temperature.",
+                        "feedback": "Each choice is justified by its effect on validity.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-11-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Independent variable is temperature, dependent is carbon dioxide produced, controlled are amount of yeast and glucose. A control would have no yeast.",
+                        "feedback": "Correct variables with almost no justification.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-11-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Temperature is changed.",
+                        "feedback": "One variable identified.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -14820,6 +14871,57 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "22(b)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-12",
+                    "question": "Explain how the student could obtain reliable data in this investigation.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "A student times how long the enzyme amylase takes to break down starch, sampling the mixture onto iodine at intervals.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains several ways to improve reliability, including repetition, consistent method and treatment of outliers, linking each to consistent results\n3 marks: Explains two ways with links to reliability\n2 marks: Describes ways to improve the method with limited link to reliability\n1 mark: Identifies that the experiment should be repeated",
+                    "keywords": [
+                      "reliability",
+                      "repetition",
+                      "mean",
+                      "outlier",
+                      "consistent",
+                      "controlled"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-03"
+                    ],
+                    "markerNotes": [
+                      "Do not credit accuracy alone as reliability."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating one careful trial as reliable."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-12-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The student should carry out several trials of the timing, at least three, and compare them. Similar times show the results are reliable, and a mean reduces the effect of random error in any one trial. The method should be the same each time: equal volumes measured with the same syringe, the same temperature from a water bath and samples taken every 30 seconds or less. A standard colour for the end point, such as a reference drop of iodine, helps the student judge it consistently. Any result far from the others should be checked and repeated, with the reason recorded if it is left out of the mean.",
+                        "feedback": "Several measures, each tied to consistency.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-12-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Repeat the experiment three times and take an average. Use the same amounts.",
+                        "feedback": "Two sound measures with little explanation.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Do it again.",
+                        "feedback": "Identifies repetition only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -15293,6 +15395,58 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "34",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-13",
+                    "question": "Discuss the ethical issues raised by this proposed study.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A research team asks to collect cheek swabs from students at a school and store the DNA for future studies of inherited disease.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses several ethical issues from more than one viewpoint, including consent, privacy, future use and possible benefits and harms, with ways to manage them\n5 marks: Discusses several issues with some viewpoints and safeguards\n4 marks: Describes issues such as consent and privacy\n3 marks: Identifies two issues\n2 marks: Identifies one issue\n1 mark: Provides some relevant information about the study",
+                    "keywords": [
+                      "informed consent",
+                      "privacy",
+                      "storage",
+                      "withdrawal",
+                      "benefit",
+                      "ethics"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-06"
+                    ],
+                    "markerNotes": [
+                      "Students under 18 generally need parent or carer consent as well as their own agreement."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing issues with no discussion.",
+                      "Ignoring possible benefits."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-13-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Consent is the first issue. Students need to understand what is collected, how it will be used and that they may refuse without any penalty. Those under 18 would usually need consent from a parent or carer and should also agree themselves. Because future studies are not yet known, broad consent gives researchers flexibility but gives participants less control, so asking again for new uses may be fairer.\n\nPrivacy is also important. DNA can identify a person and reveals information about relatives who never agreed. Samples should be coded, stored securely and not shared with the school or insurers, and students should be able to withdraw their sample.\n\nThe team must decide what happens if it finds a serious risk. Telling a participant may allow early care, but could cause distress or reveal family relationships.\n\nThe study may benefit people with inherited disease, which supports doing it. It is acceptable only if the safeguards are strong enough that participants, especially young people, carry little risk and keep a real choice. Independent ethics approval should be required.",
+                        "feedback": "Weighs benefits and harms from several viewpoints with safeguards.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Students need to give consent and their DNA must be kept private. Parents should agree. The research could help people with diseases.",
+                        "feedback": "Relevant issues with little discussion.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Privacy is an issue.",
+                        "feedback": "One issue identified.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -15356,6 +15510,58 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "22(a)",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-14",
+                    "question": "Describe safe work practices the class should follow during this investigation.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "A class grows microorganisms collected from classroom surfaces on agar plates.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes several relevant practices covering collection, incubation, handling and disposal, linked to the risk of growing harmful organisms\n3 marks: Describes several practices with some link to risk\n2 marks: Describes one or two practices\n1 mark: Identifies a safety measure",
+                    "keywords": [
+                      "aseptic technique",
+                      "sealed plates",
+                      "incubation",
+                      "disposal",
+                      "hygiene",
+                      "risk"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-03"
+                    ],
+                    "markerNotes": [
+                      "School practice is to incubate well below human body temperature, commonly 25 to 30 °C."
+                    ],
+                    "commonStudentErrors": [
+                      "Suggesting plates be opened to examine colonies.",
+                      "Incubating at 37 °C."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-14-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Students should wash their hands before and after, disinfect benches and cover any cuts. Swabs should be taken only from surfaces, not from people, body fluids or toilets, to lower the chance of collecting pathogens. After inoculation each plate should be labelled and taped closed, leaving a way for some air to enter, and incubated upside down at about 25 °C rather than body temperature, which would favour human pathogens. Once growth appears the plates should be sealed completely and viewed without opening. At the end they should be sterilised, for example in an autoclave, before being thrown away, and any spill reported at once to the teacher, who should deal with spills and sterilising.",
+                        "feedback": "Practices across the whole investigation, linked to risk.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-14-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Wash hands and do not open the plates. Throw them out safely.",
+                        "feedback": "Some correct practices with little detail.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Wear gloves.",
+                        "feedback": "One measure only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -16745,6 +16951,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-25a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-15",
+                    "question": "Interpret these data, including any outlier, to draw a conclusion and make a prediction.",
+                    "verb": "INTERPRET",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical results for an aquatic plant. Light intensity (arbitrary units): 1, 2, 3, 4, 5, 6, 7. Oxygen bubbles per minute: 5, 10, 15, 7, 24, 25, 25.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Identifies the outlier, describes the trend and plateau with data, explains the plateau, and makes a justified prediction\n4 marks: Identifies the outlier, describes the trend with data and makes a prediction\n3 marks: Describes the trend and identifies the outlier\n2 marks: Identifies the outlier or the general trend\n1 mark: Provides some relevant information about the data",
+                    "keywords": [
+                      "outlier",
+                      "trend",
+                      "plateau",
+                      "limiting factor",
+                      "prediction",
+                      "photosynthesis"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "The expected value at 4 units is about 20. Accept a predicted value of about 25 at 8 units."
+                    ],
+                    "commonStudentErrors": [
+                      "Including the outlier in the trend.",
+                      "Saying the rate rises for all light intensities."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-15-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The value of 7 bubbles per minute at 4 units is an outlier. It falls far below the pattern, which suggests about 20, and may be from a timing or counting error or a disturbance, so that trial should be repeated.\n\nLeaving it aside, the rate rises steadily from 5 at 1 unit to 15 at 3 units, about 5 bubbles for each extra unit, reaches 24 at 5 units and then levels at about 25. The conclusion is that increasing light raises the rate of photosynthesis up to a point. Beyond about 5 units something else limits the rate, such as carbon dioxide or temperature.\n\nAt 8 units I would predict about 25 bubbles per minute, provided the other conditions stay the same. Bubble counts are only an estimate of oxygen volume, so measuring the volume would give a firmer conclusion.",
+                        "feedback": "Uses the data for trend, outlier, explanation and prediction.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The result at 4 is an outlier. The rate goes up as light increases and then stays about the same. At 8 it would be 25.",
+                        "feedback": "Correct reading with no explanation of the plateau.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The bubbles go up.",
+                        "feedback": "General trend only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18409,6 +18667,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "28",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-01",
+                    "question": "Analyse how each drug would affect the production of polypeptides in the cell, including how quickly each would take effect.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Drug X binds to RNA polymerase and stops it from working. Drug Y stops transfer RNA (tRNA) from binding to ribosomes. Each drug is added separately to a sample of actively growing eukaryotic cells.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses the effect of both drugs, linking each to the stage it blocks and the roles of mRNA and tRNA, and compares how quickly polypeptide production would fall\n5 marks: Analyses the effect of both drugs with correct reference to transcription, translation, mRNA and tRNA\n4 marks: Explains the effect of both drugs with some reference to transcription or translation\n3 marks: Explains the effect of one drug, or describes both in general terms\n2 marks: Identifies the stage affected by one drug\n1 mark: Provides some relevant information about protein synthesis",
+                    "keywords": [
+                      "transcription",
+                      "translation",
+                      "mRNA",
+                      "tRNA",
+                      "ribosome",
+                      "codon"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Credit the point that mRNA already made can still be translated after drug X, until it is broken down."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying drug X stops translation at once.",
+                      "Confusing the roles of mRNA and tRNA."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-01-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Drug X blocks RNA polymerase, so transcription stops and no new mRNA is made from the DNA. Translation is not blocked directly. mRNA molecules already in the cytoplasm can still be read by ribosomes, with tRNA bringing amino acids, so polypeptide production would continue for a while and then fall as the existing mRNA is broken down. Proteins coded by short-lived mRNA would be affected first.\n\nDrug Y acts on translation. tRNA molecules carry specific amino acids and have anticodons that pair with mRNA codons at the ribosome. If tRNA cannot bind, amino acids cannot be added to a growing chain, so polypeptide production would stop almost immediately even though mRNA is still being transcribed. Both drugs would eventually prevent new polypeptides being made, but drug Y would act faster because it blocks the final stage, while the effect of drug X is delayed by the supply of existing mRNA.",
+                        "feedback": "Links each drug to its stage, explains the roles of mRNA and tRNA and compares the timing.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Drug X stops transcription so mRNA is not made. Drug Y stops translation because tRNA brings amino acids to the ribosome. Both mean proteins cannot be made.",
+                        "feedback": "Correct stages for both drugs, with little analysis of how or when production falls.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Drug X affects transcription.",
+                        "feedback": "Identifies one stage only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18579,6 +18889,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2023-25b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-02",
+                    "question": "Apply base pairing rules and the codon table to determine the original polypeptide and the effect of the mutation.",
+                    "verb": "APPLY",
+                    "totalMarks": 5,
+                    "scenario": "A template strand of DNA reads 3′ TAC GGA CTT AAG ATT 5′. A mutation changes the eighth base from T to A.\n\nCodon table extract (mRNA): AUG methionine (start); CAA glutamine; CCU proline; GAA glutamic acid; GUA valine; UUC phenylalanine; UAA stop.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Determines the original mRNA and amino acid sequence, the mutated codon and amino acid, and states a possible effect on the protein\n4 marks: Determines both sequences correctly with minor omission in the effect\n3 marks: Determines the original amino acid sequence and part of the effect of the mutation\n2 marks: Determines the original mRNA correctly, or part of the sequence\n1 mark: Provides some relevant information about base pairing",
+                    "keywords": [
+                      "template strand",
+                      "mRNA",
+                      "codon",
+                      "amino acid",
+                      "substitution",
+                      "mutation"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Expected: AUG CCU GAA UUC UAA giving Met–Pro–Glu–Phe; mutated third codon GUA gives valine."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing T in mRNA.",
+                      "Changing the wrong base."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-02-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The mRNA is complementary to the template, with U instead of T: 5′ AUG CCU GAA UUC UAA 3′. Using the table, the polypeptide is methionine, proline, glutamic acid, phenylalanine, then translation stops.\n\nThe eighth base of the template is the T in CTT, so the triplet becomes CAT and the mRNA codon changes from GAA to GUA. Valine replaces glutamic acid. This base substitution changes one amino acid. Because valine has different properties from glutamic acid, the folding of the protein and therefore its function could be altered, although the effect depends on where the amino acid sits.",
+                        "feedback": "Correct sequences, codon change and a suitably qualified effect.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-02-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "mRNA: AUG CCU GAA UUC UAA. The protein is Met, Pro, Glu, Phe. The mutation changes an amino acid so the protein may not work.",
+                        "feedback": "Correct original sequence; the mutated codon is not determined.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "DNA pairs A with T and C with G.",
+                        "feedback": "Gives a general pairing rule only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -18875,6 +19237,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2023-25c.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-03",
+                    "question": "Analyse how this change in DNA sequence could affect the phenotype of a plant.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A gene in a flowering plant codes for an enzyme in petal cells that converts a colourless compound into a red pigment. A mutation introduces a stop codon near the start of the coding sequence in one allele.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Analyses the chain from DNA to mRNA to a shortened polypeptide to lost enzyme activity to flower colour, considering plants with one and with two mutated alleles\n4 marks: Analyses the chain from DNA to phenotype and considers the number of mutated alleles briefly\n3 marks: Explains how the stop codon affects the enzyme and flower colour\n2 marks: Identifies that the protein is shortened or that colour may change\n1 mark: Provides some relevant information about genes or proteins",
+                    "keywords": [
+                      "stop codon",
+                      "polypeptide",
+                      "enzyme",
+                      "phenotype",
+                      "allele",
+                      "pigment"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept incomplete dominance as a possibility for heterozygotes if reasoned."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the DNA itself makes the pigment.",
+                      "Assuming one mutated allele must give white flowers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-03-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The mutated allele is transcribed into mRNA that contains a premature stop codon. Translation ends early, producing a much shorter polypeptide that is unlikely to fold into a working enzyme. The DNA change therefore alters the protein, and the protein determines whether the colourless compound is converted to red pigment.\n\nThe effect on phenotype depends on the other allele. A plant with two mutated alleles would make no working enzyme and would be expected to have colourless or white flowers. A plant with one normal allele still makes some working enzyme. If that amount is enough, the flowers will be red and the mutation is recessive; if it is not enough, the flowers may be paler. The same DNA change can therefore have different effects on phenotype in different genotypes.",
+                        "feedback": "Follows the full pathway and considers genotype.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-03-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The stop codon makes translation stop early so the enzyme is short and does not work. Then the red pigment is not made and the flower is white.",
+                        "feedback": "Explains the pathway but does not consider the second allele.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The flower could change colour.",
+                        "feedback": "States a possible outcome only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -19765,6 +20179,58 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "28(b)",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–32. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-04",
+                    "question": "Analyse how meiosis and fertilisation produce genetic variation among the offspring of this species.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: An animal species has a diploid number of 6. Both parents are heterozygous for genes on each of their three pairs of chromosomes.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses independent assortment, crossing over and random fertilisation, using the chromosome number to show the scale of variation and linking each process to new combinations of alleles\n5 marks: Analyses the three processes with some use of the chromosome number\n4 marks: Explains two or three processes with limited link to new allele combinations\n3 marks: Describes one process correctly and names another\n2 marks: Identifies a source of variation\n1 mark: Provides some relevant information about meiosis",
+                    "keywords": [
+                      "meiosis",
+                      "independent assortment",
+                      "crossing over",
+                      "random fertilisation",
+                      "alleles",
+                      "gametes"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Without crossing over, each parent can make 2³ = 8 chromosome combinations, giving 64 combinations at fertilisation."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying crossing over happens between non-homologous chromosomes.",
+                      "Saying meiosis creates new alleles."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-04-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Meiosis halves the chromosome number, so each gamete receives one chromosome from each of the three pairs. During metaphase I each homologous pair lines up independently of the others. With three pairs, independent assortment alone allows 2³ = 8 different combinations of maternal and paternal chromosomes in the gametes of each parent.\n\nDuring prophase I, homologous chromosomes can exchange corresponding segments by crossing over. This separates alleles that were on the same chromosome and makes recombinant chromosomes, so the number of possible gametes is greater than eight.\n\nFertilisation then combines one gamete from each parent at random. Even without crossing over there are 8 × 8 = 64 possible chromosome combinations in a zygote. These processes reshuffle existing alleles into new combinations, rather than creating new alleles, which comes from mutation. Crossing over makes the variation far greater than the chromosome number alone would suggest.",
+                        "feedback": "Analyses all three processes and quantifies their effect.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-04-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "In meiosis there is crossing over and independent assortment, which mix up chromosomes. Fertilisation is random. This gives offspring different genes.",
+                        "feedback": "Names the processes with little explanation of how each produces combinations.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Offspring get genes from both parents.",
+                        "feedback": "Identifies inheritance only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20488,6 +20954,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-26a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-05",
+                    "question": "Analyse this information to determine the most likely pattern of inheritance of the trait.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical pedigree of a rare trait. Generation I: an affected man and an unaffected woman. Their children (generation II) are two daughters and one son, all unaffected. One of these daughters has two children (generation III) with an unaffected, unrelated man: an affected son and an unaffected daughter.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Determines that X-linked recessive inheritance is most likely, using individuals and genotypes as evidence, rules out dominance and explains why autosomal recessive cannot be excluded\n5 marks: Determines X-linked recessive or recessive inheritance with genotype evidence and considers one alternative\n4 marks: Determines the trait is recessive with some evidence\n3 marks: Identifies a pattern with limited evidence\n2 marks: Identifies one relevant feature of the pedigree\n1 mark: Provides some relevant information about inheritance",
+                    "keywords": [
+                      "pedigree",
+                      "recessive",
+                      "X-linked",
+                      "carrier",
+                      "genotype",
+                      "affected"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Autosomal recessive is possible if the unrelated man is a carrier, which is unlikely for a rare trait."
+                    ],
+                    "commonStudentErrors": [
+                      "Claiming the pedigree proves X-linkage.",
+                      "Saying a skipped generation shows a dominant trait."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-05-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The affected son in generation III has two unaffected parents, so the trait is not dominant, assuming everyone with a dominant allele shows it. It is recessive.\n\nX-linked recessive inheritance fits well. The affected man in generation I has the genotype XᵃY and passes his X chromosome to every daughter, so his unaffected daughters are carriers, XᴬXᵃ. A carrier daughter has a one in two chance of giving Xᵃ to each son, which explains the affected grandson. His father contributes only a Y chromosome, so the father's genotype does not affect this. Y-linked inheritance is ruled out because the unaffected son in generation II received the affected man's Y chromosome.\n\nAutosomal recessive inheritance cannot be excluded. The daughter would be Aa because her father is aa, and an affected son would be possible if her partner were also Aa. Since the trait is rare and the man is unrelated, this is much less likely. X-linked recessive is therefore the most likely pattern, but a single family cannot prove it. More generations or a genetic test would strengthen the conclusion.",
+                        "feedback": "Reaches a qualified conclusion with genotype evidence for each step.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-05-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "It is recessive because two unaffected people have an affected child. It is probably sex-linked because it is a boy who is affected.",
+                        "feedback": "Correct pattern with thin evidence.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The trait skips a generation.",
+                        "feedback": "Identifies one feature only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -20550,6 +21068,57 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "23",
                     "hscSection": "Section II (80 marks). Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-06",
+                    "question": "Explain how ultraviolet radiation and a named chemical mutagen can each cause a mutation.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Cells can acquire mutations after exposure to environmental agents.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the mechanism for both ultraviolet radiation and a named chemical, linking DNA damage to a change in base sequence\n3 marks: Explains one mechanism well and the other in part\n2 marks: Describes that both damage DNA, with limited mechanism\n1 mark: Identifies a mutagen or states that mutagens change DNA",
+                    "keywords": [
+                      "mutagen",
+                      "ultraviolet",
+                      "thymine dimer",
+                      "base",
+                      "replication",
+                      "DNA"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept other correct chemicals and mechanisms, such as base analogues or intercalating agents."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying ultraviolet radiation breaks chromosomes as its usual effect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-06-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Ultraviolet radiation is absorbed by DNA and can bond two neighbouring thymine bases on the same strand, forming a thymine dimer. This distorts the helix. If it is not repaired correctly, DNA polymerase may insert the wrong base when the strand is copied, so the change in sequence is passed to daughter cells.\n\nNitrous acid is a chemical mutagen that removes an amino group from cytosine, turning it into uracil. Uracil pairs with adenine instead of guanine, so after further rounds of replication a C–G base pair can become a T–A pair.",
+                        "feedback": "Both mechanisms lead clearly to a change in sequence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-06-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "UV light and chemicals such as nitrous acid can damage the DNA in cells, which causes mutations.",
+                        "feedback": "Correct agents, but the mechanism is not explained.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mutagens change DNA.",
+                        "feedback": "General statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20803,6 +21372,58 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "35",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–35. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-bio-practice-07",
+                    "question": "Analyse the likely effects of the two mutations on the function of the enzyme.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: An enzyme is a polypeptide of 300 amino acids. Its active site includes the amino acid at position 85. Mutation 1 replaces the amino acid at position 85 with one that has a very different charge. Mutation 2 changes the codon for position 20 into a stop codon.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses both mutations, linking sequence to structure, the active site and function, and compares their likely severity with suitable qualification\n5 marks: Analyses both mutations with reference to structure and function\n4 marks: Explains the effect of both with limited link to structure\n3 marks: Explains the effect of one mutation\n2 marks: Identifies that a mutation changes the protein\n1 mark: Provides some relevant information about enzymes",
+                    "keywords": [
+                      "active site",
+                      "primary structure",
+                      "tertiary structure",
+                      "substrate",
+                      "stop codon",
+                      "polypeptide"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Mutation 2 leaves at most 19 amino acids and no position 85."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying every substitution destroys function.",
+                      "Saying the stop codon removes only one amino acid."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-07-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "An enzyme's function depends on its shape, which comes from the order of amino acids. Mutation 1 is a substitution that changes one amino acid within the active site. A very different charge is likely to change how the site binds the substrate, or how the polypeptide folds around it, so catalysis would probably be reduced or lost. The rest of the chain is unchanged, so the enzyme is still full length and some activity might remain.\n\nMutation 2 stops translation at codon 20, leaving a chain of no more than 19 amino acids. It lacks position 85 and most of the sequence needed to form the tertiary structure and active site, so it would almost certainly have no enzyme activity and may be broken down quickly.\n\nMutation 2 is therefore likely to be more severe than mutation 1. In a diploid organism the effect on the phenotype would also depend on whether a second, normal allele produces enough working enzyme.",
+                        "feedback": "Connects each change to structure and function and compares severity.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-07-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Mutation 1 changes an amino acid in the active site so the substrate may not fit. Mutation 2 makes a stop codon so the protein is short and will not work.",
+                        "feedback": "Correct effects, briefly linked to structure.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The mutations change the enzyme.",
+                        "feedback": "General statement only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -20979,6 +21600,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2020-23a.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-08",
+                    "question": "Distinguish between base substitution, insertion and deletion mutations using these sequences.",
+                    "verb": "DISTINGUISH",
+                    "totalMarks": 5,
+                    "scenario": "mRNA transcribed from the original gene and from three separately mutated copies of it.\nOriginal: AUG AAA GGC UAU UGA\nSequence P: AUG AGA GGC UAU UGA\nSequence Q: AUG AAA GGG CUA UUG A\nSequence R: AUG AAG GCU AUU GA\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Identifies each mutation correctly with the base changed and distinguishes their effects on the reading frame\n4 marks: Identifies all three correctly with some effect on the reading frame\n3 marks: Identifies all three mutations correctly\n2 marks: Identifies two mutations correctly\n1 mark: Identifies one mutation type or describes a point mutation",
+                    "keywords": [
+                      "substitution",
+                      "insertion",
+                      "deletion",
+                      "frameshift",
+                      "reading frame",
+                      "codon"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "P: A to G in the second codon. Q: an extra G in or after the third codon. R: loss of one A from the second codon."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling any change a substitution.",
+                      "Not noticing the shift in later codons."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-08-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "P is a base substitution: the second base of the second codon changes from A to G, so AAA becomes AGA. The number of bases is unchanged and only that codon is affected.\n\nQ is an insertion: an extra G has been added within the third codon, making the sequence one base longer. The reading frame shifts, so the codons after the insertion are read differently.\n\nR is a deletion: one A has been removed from the second codon, making the sequence one base shorter. This also shifts the reading frame, in the opposite direction.\n\nThe key difference is that a substitution replaces a base without moving the frame, while an insertion or deletion of one base changes how every later codon is grouped, and the original stop codon may no longer be read.",
+                        "feedback": "All three identified and compared through the reading frame.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-08-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "P is a substitution, Q is an insertion and R is a deletion.",
+                        "feedback": "Correct identification without distinguishing their effects.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "P is a substitution.",
+                        "feedback": "One type identified.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21564,6 +22237,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2019-25b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-09",
+                    "question": "Apply your understanding of meiosis to explain how this karyotype could have arisen.",
+                    "verb": "APPLY",
+                    "totalMarks": 5,
+                    "scenario": "Hypothetical: A karyotype of a human embryo shows 47 chromosomes: three copies of chromosome 21, pairs of all the other autosomes, and one X and one Y chromosome.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains non-disjunction at meiosis I or II leading to a gamete with two copies of chromosome 21, then fertilisation giving trisomy, and notes the karyotype cannot show which parent or stage\n4 marks: Explains non-disjunction and fertilisation correctly\n3 marks: Describes non-disjunction with limited link to the karyotype\n2 marks: Identifies trisomy 21 or non-disjunction\n1 mark: Provides some relevant information about karyotypes",
+                    "keywords": [
+                      "karyotype",
+                      "non-disjunction",
+                      "meiosis",
+                      "gamete",
+                      "trisomy",
+                      "homologous"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "Trisomy 21 causes Down syndrome. A karyotype of this kind does not show parental origin."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the error occurred in mitosis of the embryo as the only explanation without reasoning.",
+                      "Saying the embryo is female."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-09-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The karyotype shows trisomy 21, the usual cause of Down syndrome, in a male embryo. The most likely explanation is non-disjunction during meiosis in one parent. In meiosis I the two homologous copies of chromosome 21 may fail to separate, or in meiosis II the two sister chromatids may fail to separate. Either error can produce a gamete with 24 chromosomes, including two copies of chromosome 21. When it is fertilised by a normal gamete with 23 chromosomes, the zygote has 47, with three copies of chromosome 21, and mitosis copies this into the cells of the embryo. The karyotype alone cannot show which parent the extra chromosome came from or at which division the error happened.",
+                        "feedback": "Complete pathway with its limits.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-practice-09-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "There are three chromosome 21s because of non-disjunction in meiosis, so one gamete had an extra chromosome.",
+                        "feedback": "Correct cause with little explanation of the stages.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-09-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The embryo has trisomy 21.",
+                        "feedback": "Identifies the condition only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -21814,6 +22539,58 @@
                       "updatedAt": 0,
                       "src": "courseData/images/bio-2021-24b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-bio-practice-10",
+                    "question": "Discuss the implications of these two variants for the individuals and their families.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Alex has a mutation found only in the cells of a skin tumour. Sam, a woman, has inherited one copy of a harmful variant of the BRCA1 gene that is present in her body cells.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses somatic and germline variants for both individual and family, including cancer risk, inheritance probability and at least one benefit and one difficulty of knowing\n5 marks: Discusses both variants for individuals and families\n4 marks: Explains the difference between somatic and germline with some implications\n3 marks: Describes one variant's implications\n2 marks: Identifies that one variant can be inherited\n1 mark: Provides some relevant information about mutations or cancer",
+                    "keywords": [
+                      "somatic",
+                      "germline",
+                      "tumour",
+                      "BRCA1",
+                      "inherited",
+                      "risk"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "A harmful BRCA1 variant raises the risk of breast and ovarian cancer but does not make cancer certain."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Sam will definitely get cancer.",
+                      "Saying Alex's tumour mutation can be passed to children."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-practice-10-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Alex's variant is somatic. It arose in a body cell, perhaps from ultraviolet exposure, and is found only in the tumour. It may affect Alex's treatment and shows a need for skin checks and sun protection, but because it is not in the gametes it will not be passed to children.\n\nSam's variant is germline. It is in her body cells and in about half of her eggs, so each child has a one in two chance of inheriting it. It raises Sam's lifetime risk of cancers, particularly breast and ovarian cancer, although cancer is not certain because further changes in a cell are usually needed. Knowing allows earlier and more frequent screening or preventive surgery, and relatives can choose to be tested.\n\nThe knowledge also has difficulties. It can cause anxiety, some relatives may not want to know, and there may be concerns about privacy, although Australia now bans life insurers from using adverse genetic test results. Sam's result therefore has wider and longer-lasting implications than Alex's, though both matter for health care, and genetic counselling would help Sam's family make informed choices.",
+                        "feedback": "Balanced discussion of both variants for person and family.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-practice-10-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Alex's mutation is somatic so it cannot be passed on. Sam's is germline so children could get it and Sam has a higher risk of cancer.",
+                        "feedback": "Correct distinction with limited discussion.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Sam's gene can be inherited.",
+                        "feedback": "One point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
