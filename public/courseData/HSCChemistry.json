@@ -8897,7 +8897,7 @@
                   },
                   {
                     "id": "prompt-chem-practice-01",
-                    "question": "Explain why the melting points and electrical conductivities of sodium chloride, silicon dioxide and iodine differ.",
+                    "question": "Explain why the melting points of sodium chloride, silicon dioxide and iodine differ, and whether each conducts electricity as a solid or when molten.",
                     "verb": "EXPLAIN",
                     "totalMarks": 5,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
@@ -33941,7 +33941,7 @@
                   },
                   {
                     "id": "prompt-chem-practice-14",
-                    "question": "Discuss the applications and environmental impacts of products obtained from refining petroleum.",
+                    "question": "Discuss the applications and environmental impacts of products obtained from refining petroleum, including how the impacts can be reduced.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
