@@ -6614,6 +6614,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2020-32.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-01",
+                    "question": "Explain why changing the angle of the rope affects the acceleration of the crate.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A crate that stays in contact with a rough horizontal floor is pulled along by a rope with a constant tension. The rope is first horizontal and then angled at 30° above the horizontal.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the effect of the angle on both the forward force and friction, using Newton's laws, and notes that the net result depends on the balance of the two\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "Newton’s laws of motion",
+                      "friction",
+                      "normal force",
+                      "tension",
+                      "acceleration"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-11-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-01-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "By Newton's second law the crate's acceleration depends on the net horizontal force. When the rope is angled upwards, only the horizontal component of the tension pulls the crate forward, and this is smaller than the full tension, which on its own would reduce the acceleration.\nThe rope now also has a vertical component. There is no vertical acceleration, so the upward forces balance the weight and the floor needs to push up less. The normal force is smaller, and because friction is proportional to the normal force, friction also decreases.\nThe acceleration can therefore increase or decrease. It increases if the reduction in friction is greater than the loss of forward force, as can happen on a rough floor, and decreases on a very smooth floor.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-01-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Angling the rope means less force goes forwards, but it also lifts the crate so there is less friction.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-01-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Friction slows the crate.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -22570,6 +22620,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2025-36.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-02",
+                    "question": "Explain why escape velocity depends on the planet but not on the mass of the probe.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains escape in terms of energy, linking the planet's mass and radius and why the probe's mass has no effect\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "escape velocity",
+                      "gravitational potential energy",
+                      "conservation of energy",
+                      "kinetic energy"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-02-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "An object bound to a planet has negative gravitational potential energy, taken as zero infinitely far away. To escape, it needs at least enough kinetic energy to make its total energy zero, so that it can just reach a very great distance.\nThe size of the potential energy at the surface is greater for a more massive planet, and greater for a smaller radius because the probe starts closer to the centre. Either change means more kinetic energy, and so a higher speed, is needed.\nBoth the potential energy and the kinetic energy are proportional to the probe's mass. A heavier probe needs more energy to escape, but has proportionally more kinetic energy at any given speed, so the mass cancels and the escape velocity is the same.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-02-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A bigger planet has stronger gravity so more speed is needed. The probe's mass cancels out in the equations.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-02-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gravity must be overcome.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23473,6 +23572,55 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "31(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–34 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-03",
+                    "question": "Explain why a satellite in a lower circular orbit must travel faster than one in a higher orbit, and why its mass does not matter.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the link between gravity and centripetal force for both orbit height and satellite mass\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "orbital velocity",
+                      "law of universal gravitation",
+                      "centripetal force",
+                      "satellite"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-03-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "In a circular orbit, gravity is the only significant force and provides exactly the centripetal force needed. The gravitational field follows an inverse square law, g = GM/r². Setting this equal to the centripetal acceleration v²/r gives v² = GM/r, so a smaller radius requires a greater orbital speed.\nThe satellite's mass does not matter because both the gravitational force and the force needed for circular motion are proportional to it. Doubling the mass doubles both, so the required speed is unchanged.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-03-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Gravity is stronger closer to Earth so the satellite has to go faster to stay in orbit.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-03-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gravity keeps satellites in orbit.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23678,6 +23826,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2023-34c.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-04",
+                    "question": "Explain why the speed of a comet changes as it travels in an elliptical orbit around the Sun.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains the change in speed using elliptical motion and either the law of equal areas or energy conservation\n2 marks: Explains the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "elliptical orbit",
+                      "law of equal areas",
+                      "law of ellipses",
+                      "gravitational potential energy"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-04-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The comet moves in an ellipse with the Sun at one focus, so its distance from the Sun changes. A line from the Sun to the comet sweeps out equal areas in equal times. Near the Sun this line is short, so the comet must travel further along its path in the same time, and near the far point it travels more slowly. In energy terms, gravitational potential energy is converted to kinetic energy as it approaches.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-04-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "It goes faster when it is close to the Sun and slower when far away because gravity is stronger when close.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-04-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "It is fastest near the Sun.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -23743,6 +23940,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "25(a)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–33 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-05",
+                    "question": "Explain how Newton's law of universal gravitation accounts for the law of periods, and why this allows astronomers to find the mass of a planet from its moons.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains how combining gravity with circular motion gives r³ proportional to T², and how measuring a moon's orbit gives the central mass\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "law of periods",
+                      "law of universal gravitation",
+                      "centripetal force",
+                      "orbital period",
+                      "orbital radius"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-01"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-05-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "For a moon in a circular orbit, the planet's gravity provides the centripetal force. Gravity weakens with the square of the distance, so a more distant moon has a much smaller acceleration. It moves more slowly and also has a longer path, so its period increases faster than its radius.\nSetting the gravitational force equal to the centripetal force and writing speed in terms of period shows that r³/T² equals GM/4π². The moon's mass cancels, so every moon of the same planet has the same ratio, which depends only on the planet's mass.\nBecause G is known, astronomers can measure the orbital radius and period of any one moon and use the ratio to find the planet's mass, without visiting it or knowing the moon's mass.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-05-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Gravity provides the centripetal force, which gives r³/T² = GM/4π². So a moon's orbit tells us the planet's mass.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-05-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Moons orbit because of gravity.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -24944,6 +25191,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2020-34b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-06",
+                    "question": "Compare the deflections of a proton and an alpha particle as they pass between the plates.",
+                    "verb": "COMPARE",
+                    "totalMarks": 3,
+                    "scenario": "A proton and an alpha particle enter the uniform electric field between two parallel charged plates with the same velocity, parallel to the plates. Both leave the field without hitting a plate.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Compares the paths and the size of the deflections, with reference to charge, mass and time in the field\n2 marks: Compares the topic with limited detail\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "uniform electric field",
+                      "charged particles",
+                      "trajectory",
+                      "acceleration"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-06-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Both follow parabolic paths towards the negative plate, because each has constant velocity along the plates and constant acceleration across them. They spend the same time between the plates. The acceleration is a = qE/m. An alpha particle has twice the charge of a proton but about four times its mass, so its acceleration is half as great. Its deflection is therefore about half that of the proton.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-06-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Both curve towards the negative plate. The alpha particle curves less because it is heavier.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-06-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Both move towards the negative plate.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -25480,6 +25776,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2022-34.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-07",
+                    "question": "Explain why the proton moves in a circle, and how the radius changes if its speed is doubled or the field strength is doubled.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A proton enters a uniform magnetic field at right angles to the field lines.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains circular motion from the direction of the magnetic force and predicts both changes in radius with reasons\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "magnetic force",
+                      "centripetal force",
+                      "radius of path",
+                      "uniform magnetic field"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-07-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The magnetic force on a moving charge is at right angles to both its velocity and the field. It therefore changes the direction of the proton's motion without changing its speed. The force has a constant size and always points towards one centre, so it acts as a centripetal force and the path is a circle.\nThe radius is r = mv/qB. Doubling the speed doubles the magnetic force, but the centripetal force needed grows with the square of the speed, so the radius doubles.\nDoubling the field doubles the force on the proton at the same speed. A larger force turns it more sharply, so the radius halves.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-07-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The force is at right angles to the motion so it goes in a circle. Faster means a bigger radius and a stronger field means a smaller one.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-07-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The force bends its path.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -26564,6 +26909,56 @@
                     "hscYear": 2021,
                     "hscQuestionNumber": "27(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-08",
+                    "question": "Explain how the rod can be held in mid-air by a magnetic field, and what happens if the current is then increased.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "A horizontal metal rod carrying a current sits at right angles to a uniform horizontal magnetic field and is at rest without support.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the balance of forces using the motor effect and predicts the effect of more current with a reason\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "motor effect",
+                      "magnetic force",
+                      "current",
+                      "weight",
+                      "uniform magnetic field"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-08-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A current-carrying conductor in a magnetic field experiences a force at right angles to both the current and the field. With the current in the correct direction this force is upwards. The rod stays at rest because the magnetic force equals its weight, so the net force is zero.\nThe force is proportional to the current. If the current is increased, the upward force becomes greater than the weight, so the rod accelerates upwards until it leaves the region of the field or something stops it.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-08-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The magnetic force pushes up and balances the weight. More current pushes it up.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-08-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There is a force on the rod.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29168,6 +29563,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2023-28b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-09",
+                    "question": "Explain why the current in the primary coil changes when the switch is closed, referring to the law of conservation of energy.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "An ideal transformer is connected to an AC supply. Its secondary coil is connected to a lamp through a switch, which is open at first.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the change in primary current by linking output power to input power\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "ideal transformer",
+                      "conservation of energy",
+                      "primary coil",
+                      "secondary coil",
+                      "power"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-09-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "With the switch open no current flows in the secondary, so no power is delivered to the lamp. An ideal transformer has no losses, so it draws no power from the supply, and the primary current is effectively zero.\nWhen the switch is closed, current flows in the secondary and the lamp receives energy. A transformer cannot create energy, so the same energy each second must enter through the primary. The supply voltage is unchanged, so the primary current must increase until the input power equals the output power.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-09-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "When the switch is closed the lamp uses power, so the primary must draw more current.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-09-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The lamp turns on.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29431,6 +29876,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "22",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-10",
+                    "question": "Explain why the power output of a real transformer is less than that of an ideal transformer, referring to flux linkage, eddy currents and resistive heating, and how each effect can be reduced.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains incomplete flux linkage, eddy currents and resistive heating, each linked to a way of reducing it\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "incomplete flux linkage",
+                      "eddy currents",
+                      "resistive heating",
+                      "laminated core",
+                      "real transformer"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-10-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "A real transformer delivers less power to the load than an ideal one, because some energy becomes heat and the coils are not perfectly linked.\nIncomplete flux linkage occurs when some of the changing magnetic flux from the primary does not pass through the secondary, so it induces less emf. A closed soft iron core, with coils wound close together, guides more flux through both.\nEddy currents are induced in the iron core by the changing flux and heat it. Building the core from thin insulated laminations limits the size of the current loops.\nResistive heating occurs because the coil wires have resistance, losing power at the rate I²R. Thick copper wire reduces R, and cooling stops the wire's resistance rising as it warms.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-10-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Energy is lost as eddy currents and heat in the wires. Laminating the core and using thick wire reduces this.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-10-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some energy becomes heat.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -29939,6 +30434,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2023-31.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-11",
+                    "question": "Explain why the magnet falls more slowly through the copper tube than through the plastic tube.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "A strong magnet is released from rest at the top of a vertical copper tube, and then from rest at the top of a plastic tube of the same length and diameter. Copper is not attracted to magnets.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the braking force using changing flux, induced currents and Lenz's law, and contrasts the two tubes\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "electromagnetic braking",
+                      "eddy currents",
+                      "Lenz’s law",
+                      "magnetic flux",
+                      "induced emf"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-02"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-11-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "As the magnet falls, the magnetic flux through each section of the tube changes, inducing an emf. Copper is a conductor, so eddy currents flow around the tube. By Lenz's law their magnetic fields oppose the change that produced them, repelling the magnet from below and attracting it from above. This upward force reduces its acceleration, and its kinetic energy gain is less because some energy heats the copper. Plastic is an insulator, so no significant current flows and the magnet falls almost freely.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-11-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The moving magnet makes eddy currents in the copper which push against it. Plastic does not conduct.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-11-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There are eddy currents.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -33447,6 +33992,55 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2019-34.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-12",
+                    "question": "Explain what the spectra of the two stars show about their surface temperatures and colours.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "Two stars behave as black bodies. The radiation from Star X peaks in the ultraviolet part of the spectrum, and the radiation from Star Y peaks in the infrared.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the link between peak wavelength, temperature and colour for both stars\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "black body",
+                      "Wien’s displacement law",
+                      "peak wavelength",
+                      "surface temperature"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-12-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Wien's displacement law states that the peak wavelength of a black body is inversely proportional to its surface temperature. Star X peaks at a much shorter wavelength than Star Y, so Star X is hotter.\nEach star emits a range of wavelengths. Of its visible light, Star X gives out more at the blue end than the red, so it looks bluish-white. Star Y peaks beyond red, so of its visible light more is red than blue and it looks orange or red. A hotter black body also emits more power from each square metre at every wavelength.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-12-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Star X is hotter because it has a shorter peak wavelength. It looks bluish and Y looks red.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-12-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hot stars are blue.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -34234,6 +34828,56 @@
                       "updatedAt": 0,
                       "src": "courseData/images/phy-2021-26b.png"
                     }
+                  },
+                  {
+                    "id": "prompt-phy-practice-13",
+                    "question": "Analyse what the graph shows about light and the metal surface.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 5,
+                    "scenario": "In a photoelectric experiment, a graph of stopping voltage against frequency is a straight line with a positive gradient. It meets the frequency axis at a frequency f₀. A second metal gives a parallel line that meets the axis at a higher frequency.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Analyses the gradient, the intercept and the second line using the photon model and the work function\n4 marks: Analyses the topic with clear links and mostly relevant detail\n3 marks: Analyses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "photoelectric effect",
+                      "work function",
+                      "stopping voltage",
+                      "Planck’s constant",
+                      "threshold frequency"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-13-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Stopping voltage measures the maximum kinetic energy of the emitted electrons. The straight line shows that this energy rises evenly with frequency, as expected if light arrives in photons of energy hf and one photon gives its energy to one electron.\nThe gradient is h divided by the electron's charge. It does not depend on the metal, which is why the two lines are parallel and why the experiment can give Planck's constant.\nThe frequency f₀ is the threshold. A photon of this frequency has just enough energy to equal the work function, so no electrons leave below it, however bright the light. This conflicts with a wave model, in which enough intensity should eventually free electrons.\nThe second metal has a higher threshold, so it has a larger work function and holds its electrons more tightly. At the same frequency its electrons leave with less kinetic energy.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-phy-practice-13-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The gradient relates to Planck's constant and the intercept is the threshold frequency. The second metal has a bigger work function.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-13-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The voltage goes up with frequency.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -35366,6 +36010,56 @@
                     "hscYear": 2020,
                     "hscQuestionNumber": "30(b)(ii)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–34 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-14",
+                    "question": "Analyse how muons produced high in the atmosphere are able to reach Earth's surface, from the frame of an observer on Earth and from the frame of the muon.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "Muons travel towards the ground at close to the speed of light. They decay so quickly at rest that very few should survive the journey, yet many are detected at ground level.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses both frames using time dilation and length contraction and links them to the observation as evidence\n5 marks: Analyses the topic thoroughly, with clear links and relevant examples\n4 marks: Analyses the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "time dilation",
+                      "length contraction",
+                      "special relativity",
+                      "frame of reference",
+                      "muons"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-03"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-14-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Using the lifetime measured for muons at rest, classical physics predicts that even at nearly the speed of light most would decay long before reaching the ground.\nFor an observer on Earth, the muon is moving very fast, so its clock runs slowly. Its lifetime is dilated, giving it far more time in the observer's frame, and it can cover the whole distance.\nIn the muon's own frame its lifetime is unchanged, because it is at rest. Instead the atmosphere and the ground move towards it, and the distance is contracted in the direction of motion. The shorter distance can pass within its lifetime.\nThe two observers disagree about times and lengths but agree on the outcome, that the muon arrives. Detecting far more muons than classical physics predicts is experimental support for special relativity.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-phy-practice-14-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "For us the muon's time slows down so it lives longer. For the muon the distance is shorter.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-14-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Time slows down for moving muons.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -36208,6 +36902,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "31",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-phy-practice-15",
+                    "question": "Assess how well observations of cathode rays showed that they are particles with mass and charge.",
+                    "verb": "ASSESS",
+                    "totalMarks": 5,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Makes a judgement using several observations, explaining what each does and does not show, including charge-to-mass ratio\n4 marks: Assesses the topic with clear links and mostly relevant detail\n3 marks: Assesses parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "cathode rays",
+                      "charge-to-mass ratio",
+                      "electric field",
+                      "magnetic field",
+                      "particles"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-15-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The evidence became very strong, but no single early observation was enough.\nCathode rays travel in straight lines and cast sharp shadows, which could be explained by waves or particles. Deflection by a magnetic field, towards the direction expected for negative charge, supported charged particles. Early attempts found no deflection by electric fields, which supported a wave view. Thomson showed in 1897 that with a better vacuum the rays were deflected towards the positive plate, confirming negative charge.\nBy balancing electric and magnetic forces he found their speed, much less than light, and then their charge-to-mass ratio. It was the same for different cathode materials and about 1800 times that of a hydrogen ion, suggesting, if the charge is similar to that of an ion, a very small particle present in all atoms. This gave a ratio, not the mass itself; Millikan's measurement of charge later allowed the mass to be found.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-phy-practice-15-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "They are deflected by magnetic and electric fields so they are charged. Thomson measured the charge-to-mass ratio, which shows they are particles.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-15-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Magnets can bend cathode rays.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -38623,6 +39367,56 @@
                     "hscYear": 2024,
                     "hscQuestionNumber": "23(b)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–33 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-16",
+                    "question": "Explain how treating the electron as a wave addresses the Bohr model's failure to explain why only certain orbits are allowed.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the limitation and links de Broglie standing waves to quantised orbits\n3 marks: Explains the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "de Broglie",
+                      "standing waves",
+                      "stationary states",
+                      "quantised",
+                      "wavelength"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-16-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Bohr proposed that electrons could occupy only certain stationary states without radiating, but he did not explain why only these orbits are allowed. De Broglie proposed that an electron has a wavelength λ = h/mv. A stable orbit can then be treated as a standing wave, which needs a whole number of wavelengths around the circumference: 2πr = nλ. Other radii would give waves that interfere destructively. Substituting for λ gives mvr = nh/2π, which is Bohr's quantisation condition, so it follows from the wave nature of the electron rather than being assumed.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-16-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Bohr did not explain why orbits are fixed. De Broglie said electrons are waves that form standing waves in the orbits.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-16-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Electrons have a wavelength.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -39216,6 +40010,56 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "35(c)",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–35 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-17",
+                    "question": "Explain how particle accelerators and collision experiments have been used to discover and study fundamental particles.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains how acceleration and collisions work and links specific experiments to particles in the Standard Model\n5 marks: Explains the topic thoroughly, with clear links and relevant examples\n4 marks: Explains the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "particle accelerators",
+                      "collision experiments",
+                      "quarks",
+                      "bosons",
+                      "Standard Model"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-17-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Accelerators use electric fields to give charged particles very high energies, and magnetic fields to steer and focus them. When they collide with a target or with another beam, two things can be learnt.\nFirst, fast particles have very short de Broglie wavelengths, so they can probe tiny structures. Electrons fired at protons at Stanford in the late 1960s scattered in a way that showed protons contain point-like parts, evidence for quarks.\nSecond, collision energy can become the mass of new particles, following E = mc². More energy allows heavier particles to be made. The W and Z bosons, which carry the weak force, were found at CERN in 1983, and the Higgs boson in 2012 using the Large Hadron Collider.\nMany of these particles decay almost immediately, so detectors record the tracks and energies of their products. Conservation of energy, momentum and charge is used to work out what was formed, and very large numbers of collisions are needed to show a signal is not chance. Results are then compared with predictions of the Standard Model.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-17-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Accelerators speed particles with electric fields and smash them together. The energy makes new particles like the Higgs boson, which detectors record.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-17-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "They smash particles together.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -39990,6 +40834,56 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "21",
                     "hscSection": "Section II (80 marks). Attempt Questions 21–36. Allow about 2 hours and 25 minutes for this section."
+                  },
+                  {
+                    "id": "prompt-phy-practice-18",
+                    "question": "Compare alpha, beta-minus and gamma radiation in terms of composition, charge, ionising ability and penetration.",
+                    "verb": "COMPARE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Compares all three across the four properties and links ionising ability to penetration\n3 marks: Compares the topic soundly with some linked detail\n2 marks: Describes relevant features with few links\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "alpha radiation",
+                      "beta radiation",
+                      "gamma radiation",
+                      "ionising ability",
+                      "penetration"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-18-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Alpha radiation is a helium-4 nucleus with charge +2e. Beta-minus radiation is a fast electron with charge −e. Gamma radiation is a high-energy photon with no charge or mass.\nAlpha is the most strongly ionising, beta is intermediate and gamma is the weakest. Penetration follows the reverse order: alpha is stopped by paper or a few centimetres of air, beta by a few millimetres of aluminium, while gamma is only reduced by thick lead or concrete. Particles that ionise strongly lose their energy over a short distance, so they penetrate less.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-18-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Alpha is a helium nucleus with +2 charge, beta is an electron and gamma is a wave. Gamma penetrates most.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-18-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gamma penetrates most.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -42519,6 +43413,56 @@
                     "hscYear": 2019,
                     "hscQuestionNumber": "36",
                     "hscSection": "Section II Answer Booklet 80 marks Attempt Questions 21–36 Allow about 2 hours and 25 minutes for this section"
+                  },
+                  {
+                    "id": "prompt-phy-practice-19",
+                    "question": "Explain where the energy released in this decay comes from, and why the alpha particle receives most of it.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "A polonium-210 nucleus at rest undergoes alpha decay to lead-206. The total mass of the products is slightly less than the mass of the polonium nucleus.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "5 marks: Explains the energy source using mass defect and binding energy, and the sharing using conservation of momentum\n4 marks: Explains the topic with clear links and mostly relevant detail\n3 marks: Explains parts of the topic with some links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "mass defect",
+                      "alpha decay",
+                      "conservation of momentum",
+                      "kinetic energy",
+                      "binding energy"
+                    ],
+                    "linkedOutcomes": [
+                      "PY-12-04"
+                    ],
+                    "markerNotes": [
+                      "Accept any accurate, relevant examples, including a different group or case from the sample answers."
+                    ],
+                    "commonStudentErrors": [
+                      "Lists points without linking them to what the question asks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-phy-practice-19-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The products have less mass than the original nucleus. This mass defect appears as energy according to E = mc². It is also seen as an increase in total binding energy: the lead nucleus and alpha particle together are more tightly bound than polonium, so energy is released, mainly as kinetic energy.\nThe polonium nucleus is at rest, so the total momentum is zero before and after. The alpha particle and lead nucleus move in opposite directions with momenta of equal size. For the same momentum, kinetic energy is larger for a smaller mass. The lead nucleus is about fifty times more massive than the alpha particle, so the alpha particle carries nearly all the energy while the lead nucleus recoils slowly.",
+                        "feedback": "Meets the top row with accurate, linked detail.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-phy-practice-19-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Some mass turns into energy. The alpha particle is lighter so it moves faster and gets more energy.",
+                        "feedback": "Relevant, but points are brief and links are limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-phy-practice-19-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mass changes into energy.",
+                        "feedback": "Gives one relevant point only.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
