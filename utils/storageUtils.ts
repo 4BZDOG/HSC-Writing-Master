@@ -241,7 +241,8 @@ import {
 // 2.142.0: English Advanced, Standard and EAL/D questions corrected after a web fact-check of their stimuli, quotations and details.
 // 2.143.0: Gave Studies of Religion I and II dot points visible questions and corrected a Soto Zen origin sentence after a web fact-check.
 // 2.144.0: Ancient History questions checked against web pages: dates that sources dispute reworded by reign, and unsupported claims corrected, generalised or removed in the 118 Minoan Crete, Han China and Athens questions.
-export const DATA_VERSION = '2.144.0';
+// 2.145.0: English questions reworded where a detail could not be confirmed against a source, and the Commissioner's line in the Things Fall Apart question corrected to the novel's wording.
+export const DATA_VERSION = '2.145.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
