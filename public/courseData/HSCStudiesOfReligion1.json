@@ -7142,7 +7142,7 @@
                         "id": "prompt-sr1-11-christianity-1-4-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Catholicism developed in the Western Church, centred on the bishop of Rome, and separated from the East in the Great Schism of 1054. Orthodoxy developed in the Eastern Church and separated from Rome in the same schism. Anglicanism began with the English Reformation, when Henry VIII broke with Rome in 1534. Protestantism arose from the sixteenth-century Reformation, beginning with Martin Luther's challenge to Church practices in 1517. Pentecostalism originated in the early twentieth century, with the Azusa Street revival in Los Angeles, and emphasises baptism in the Holy Spirit. Each tradition therefore has a distinct origin within the history of Christianity.",
+                        "answer": "Catholicism developed in the Western Church, the Roman Catholic branch, and separated from the East in the Great Schism of 1054. Orthodoxy developed in the Eastern Church and separated from Rome in the same schism. Anglicanism began with the English Reformation, when Henry VIII broke with Rome in 1534. Protestantism arose from the sixteenth-century Reformation, beginning with Martin Luther's challenge to Church practices in 1517. Pentecostalism originated in the early twentieth century, with the Azusa Street revival in Los Angeles, and emphasises baptism in the Holy Spirit. Each tradition therefore has a distinct origin within the history of Christianity.",
                         "feedback": "Meets the 4-mark row: it outlines the historical origin of all five traditions accurately, with dates and events for each.",
                         "band": 2
                       },
@@ -9792,7 +9792,7 @@
                         "id": "prompt-sr1-11-christianity-2-18-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "In the Bible, John 3:16 demonstrates one of the principal beliefs of Christianity: that God loved the world so deeply that he gave his Son, so that those who believe in him may have eternal life. Christians see this as showing God's initiative in salvation, a divine love expressed through the sacrifice of Jesus rather than earned by human effort.",
+                        "answer": "In the Bible, John 3:16 demonstrates one of the principal beliefs of Christianity: that God loved the world so deeply that he gave his Son, so that those who believe in him may have eternal life. Many Christians see this as showing God's initiative in salvation, a divine love expressed in the gift of his Son.",
                         "feedback": "Names the belief and explains how the wording shows it, linking it to salvation and the sacrifice of Jesus.",
                         "band": 2
                       },
@@ -9808,7 +9808,7 @@
                         "id": "prompt-sr1-11-christianity-2-18-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Bible is the holy book of Christianity.",
+                        "answer": "The Bible contains many passages.",
                         "feedback": "A general statement about the Bible with no belief identified.",
                         "band": 1
                       }
@@ -9846,7 +9846,7 @@
                         "id": "prompt-sr1-11-christianity-2-18-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The Bible passage John 1:1-14 demonstrates one of the principal beliefs of Christianity, the incarnation: the eternal Word, who was with God and was God, became flesh in Jesus. For Christians, this shows that God chose to enter human life, so Jesus is understood as fully God and fully human, a belief defined at the Council of Chalcedon in 451. The second passage, John 3:16, demonstrates the principal belief in salvation: God loved the world so much that he gave his Son, so that those who believe in him receive eternal life. The two passages show different aspects of one faith, since the incarnation makes the offer of salvation possible. Both are read within the Trinity, the belief that Father, Son and Holy Spirit are one God. Many churches read both passages in worship, and this shapes how Christians understand God, Jesus and the purpose of life, as well as how the Bible is read in daily devotion.",
+                        "answer": "The Bible passage John 1:1-14 demonstrates one of the principal beliefs of Christianity, the incarnation: the Word, who was with God and was God, became flesh in Jesus. For Christians, this shows that God chose to enter human life, so Jesus is understood as fully God and fully human, a belief defined at the Council of Chalcedon in 451. The second passage, John 3:16, demonstrates the principal belief in salvation: God loved the world so much that he gave his Son, so that those who believe in him receive eternal life. The two passages show different aspects of one faith, the incarnation and salvation. Each passage uses its own key words: John 1 speaks of the Word and of flesh, while John 3 speaks of the Son and of eternal life, so each supports a different belief. Read together, the passages show that the belief about who Jesus is and the belief about what he offers are distinct principal beliefs, which is why they can be examined separately.",
                         "feedback": "Examines two passages in detail, explains a distinct belief from each and links them. Terms are accurate and used in context.",
                         "band": 4
                       },
@@ -9862,7 +9862,7 @@
                         "id": "prompt-sr1-11-christianity-2-18-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Bible has many passages about God.",
+                        "answer": "The Bible contains many passages.",
                         "feedback": "A general statement about the Bible with no passage examined and no belief explained.",
                         "band": 1
                       }
@@ -9947,7 +9947,7 @@
                     ],
                     "markerNotes": [
                       "Analyse asks students to identify the parts of the relationship and draw out what follows. A description of the Commandments followed by a description of the commandment of love earns the 3-mark row.",
-                      "Relevant evidence includes Jesus' summary of the law (Mark 12:28-31) and his statement that he came to fulfil the law (Matthew 5:17).",
+                      "Relevant evidence includes Jesus' answer about the greatest commandments (Mark 12:28-31) and his statement that he came to fulfil the law (Matthew 5:17).",
                       "Credit recognition that some Christians read the Commandments as a binding code and others read love as their purpose, without presenting either view as the only one."
                     ],
                     "commonStudentErrors": [
@@ -9959,7 +9959,7 @@
                         "id": "prompt-sr1-11-christianity-2-19-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Jesus' commandment of love is drawn from two commandments of the Hebrew Bible. Asked which commandment is greatest, Jesus names love of God with all heart, soul, mind and strength, and love of one's neighbour as oneself (Mark 12:28-31). The Ten Commandments set out specific obligations, including those concerning God, such as having no other gods, and those concerning neighbours, such as not stealing or bearing false witness. Christians analyse the two together: the commandment of love summarises the purpose behind the Ten Commandments, so that the rules are kept out of love rather than only obedience. Jesus said he came to fulfil the law rather than abolish it, which many Christians read as confirming that the Ten Commandments remain important. Some Christians stress the Ten Commandments as a binding moral code, while others see the commandment of love as the motive that gives the rules meaning.",
+                        "answer": "Jesus' commandment of love is drawn from two commandments of the Hebrew Bible. Asked which commandment is greatest, Jesus names love of God with all heart, soul, mind and strength, and love of one's neighbour as oneself (Mark 12:28-31). The Ten Commandments set out specific obligations, including those concerning God, such as having no other gods, and those concerning neighbours, such as not stealing or bearing false witness. Christians may analyse the two together: the commandment of love can be read as the purpose behind the Ten Commandments, so that the rules are kept out of love rather than only obedience. Jesus said he came to fulfil the law rather than abolish it, which many Christians read as confirming that the Ten Commandments remain important. Some Christians stress the Ten Commandments as a binding moral code, while others see the commandment of love as the motive that gives the rules meaning.",
                         "feedback": "Identifies the parts of each teaching, shows how the commandment of love summarises the Commandments and weighs two readings. The analysis is developed throughout.",
                         "band": 4
                       },
@@ -9967,7 +9967,7 @@
                         "id": "prompt-sr1-11-christianity-2-19-n0-n1-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Jesus' commandment of love summarises the Ten Commandments, since love of God and love of neighbour cover them. The Ten Commandments give specific rules for living.",
+                        "answer": "Jesus' commandment of love names love of God and love of neighbour as the two greatest commandments (Mark 12:28-31), which can be linked to the Ten Commandments. The Ten Commandments give specific rules for living.",
                         "feedback": "Describes the link in one direction without analysing its effect or considering different readings, so it sits in the 3-mark row.",
                         "band": 2
                       },
@@ -10469,20 +10469,20 @@
                     ],
                     "markerNotes": [
                       "Outline needs a short, organised account: the Vedas as the earliest sacred texts, their oral origin, and the layers within each collection, with one accurate feature of each.",
-                      "Strong answers separate the Samhitas (hymns) from the Brahmanas (ritual commentary) and the Upanishads (later philosophical texts) rather than treating Vedic literature as one book.",
+                      "Strong answers separate the Samhitas (benedictions and prayers) from the Brahmanas (commentaries on rituals) and the Upanishads (philosophical narratives and dialogues) rather than treating Vedic literature as one book.",
                       "Naming the Rig Veda with no account of what the Vedas contain stays in the 1-2 mark rows."
                     ],
                     "commonStudentErrors": [
                       "Treating the Vedas as a single short book rather than several collections in layers.",
                       "Describing the Vedas as written scripture from the start, without noting that they were transmitted orally first.",
-                      "Presenting the Upanishads as the earliest hymns, when they come from a later stage of the Vedic tradition."
+                      "Presenting the Upanishads as hymns, when they are philosophical narratives and dialogues."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-11-hinduism-1-3-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Vedas were the main sacred sources of religious knowledge in the Vedic period, which is commonly dated to about 1500 to 500 BCE. They are regarded as shruti, meaning what is heard, because they were received rather than composed by humans. The earliest collection, the Rig Veda, contains hymns praising gods such as Indra and Agni. Each Veda is arranged in layers: Samhitas (hymns), Brahmanas (ritual commentary), Aranyakas and Upanishads. Together these texts guided the rituals and knowledge of priests.",
+                        "answer": "The Vedas were the main sacred sources of religious knowledge in the Vedic period, which is dated to about 1500 to 500 BCE. They are regarded as shruti, meaning what is heard. The oldest collection, the Rig Veda, contains hymns to gods such as Indra and Agni. The Vedas existed in oral form and were passed down from master to student for generations. Each Veda contains subdivisions: Samhitas (benedictions and prayers), Brahmanas (commentaries on rituals), Aranyakas (rituals and observances) and Upanishads (philosophical narratives and dialogues).",
                         "feedback": "Meets the 4-mark row: outlines the Vedas as shruti, the layered structure of each collection and a named example, placed within the Vedic period.",
                         "band": 2
                       },
@@ -10498,7 +10498,7 @@
                         "id": "prompt-sr1-11-hinduism-1-3-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Vedas are old Indian religious texts.",
+                        "answer": "The Vedas are old religious texts.",
                         "feedback": "Meets the 1-mark row: a general statement with no account of the Vedas' content or status.",
                         "band": 1
                       }
@@ -15255,7 +15255,7 @@
                     ],
                     "markerNotes": [
                       "The top row explains the purpose of each pillar, not only its name, and uses the terms Shahadah and Zakat accurately.",
-                      "Zakat is a fixed proportion of wealth, generally 2.5 per cent of savings held above a set minimum; strong answers describe this accurately.",
+                      "Zakat is almsgiving or charity, and its name means purification; strong answers describe this accurately.",
                       "Name the pillars in the course’s terms and avoid calling them rituals only."
                     ],
                     "commonStudentErrors": [
@@ -15267,7 +15267,7 @@
                         "id": "prompt-sr1-11-islam-2-12-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Shahadah is the declaration of faith that there is no god but Allah and that Muhammad is the messenger of Allah. It is the first of the Five Pillars and the statement through which a person enters Islam. Zakat is the obligation to give a fixed proportion of wealth, generally 2.5 per cent of savings held above a set minimum, to those in need. It is a form of almsgiving and an act of worship, purifying the giver’s wealth. Together the Shahadah and Zakat express belief and care for the community, which are central to Islam.",
+                        "answer": "The Shahadah is the assertion of faith: there is no god but God, and Muhammad is the messenger of God. It is the first of the Five Pillars of Islam. Zakat is almsgiving or charity, the third of the Five Pillars of Islam, and its name means purification. Together the Shahadah, the first pillar, and Zakat, the third, are both part of the Five Pillars of Islam, so each shows a different side of Muslim practice: the Shahadah expresses belief, and Zakat expresses care for others.",
                         "feedback": "Meets the 4-mark row: explains the meaning and purpose of both pillars with accurate terminology.",
                         "band": 2
                       },
@@ -15275,7 +15275,7 @@
                         "id": "prompt-sr1-11-islam-2-12-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Shahadah is a statement Muslims make, and Zakat is a payment to poor people.",
+                        "answer": "The Shahadah is a statement Muslims make, and Zakat is a form of charity.",
                         "feedback": "Meets the 2-mark row: identifies both pillars with a brief but vague description. It gives no purpose or meaning for either.",
                         "band": 1
                       },
@@ -16555,7 +16555,7 @@
                         "id": "prompt-sr1-11-judaism-2-1-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The Shema, found in the Hebrew Bible in Deuteronomy 6:4, is a central declaration of Jewish belief that God is one, a single God who has no equal. It affirms that the Lord is the only God, rejecting belief in other gods, and so expresses Jewish monotheism. Jewish teaching holds that God is the creator and ruler of the universe, and this authority is understood to belong to the one God whom the Shema declares.",
+                        "answer": "The Shema, found in the Hebrew Bible in Deuteronomy 6:4, is a central declaration of Jewish belief that God is one, a single God. It affirms that the Lord is the only God, rejecting belief in other gods, and so expresses Jewish monotheism. Jewish monotheism is the belief in a single God who is the creator and ruler of the universe, and the Shema expresses that belief.",
                         "feedback": "Meets the 3-mark row: it describes how the Shema expresses the unity of God and connects it to God as creator and ruler of the universe.",
                         "band": 2
                       },
@@ -17716,7 +17716,7 @@
                         "id": "prompt-sr1-11-judaism-2-11-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Shema, from Deuteronomy 6:4, declares that the LORD is one, and it is recited in prayer twice daily, morning and evening. It is central to the Jewish belief in one God because it rejects the worship of other gods, which makes monotheism the basis of Jewish worship. The Shema also shapes the attributes of God that Jews describe, such as God's unity and mercy, with mercy drawn from Exodus 34:6-7, all understood as attributes of the one God. For this reason many Jews treat the Shema as the core statement of their faith.",
+                        "answer": "The Shema, from Deuteronomy 6:4, declares that the LORD is one, and it is recited in prayer twice daily, morning and evening. It is central to the Jewish belief in one God because it rejects the worship of other gods, so monotheism is expressed in exclusive worship. Attributes of God, such as mercy, may also be described in Jewish teaching: Exodus 34:6 calls the LORD 'merciful and gracious', and these attributes can be understood as belonging to the one God the Shema declares. For this reason the Shema is often described as the core statement of Jewish monotheism.",
                         "feedback": "Meets the 4-mark row: explains why the Shema is central, linking it to exclusive worship, daily prayer and the attributes of God, with accurate terms.",
                         "band": 3
                       },
@@ -18174,12 +18174,12 @@
                       "P8"
                     ],
                     "markerNotes": [
-                      "Accept any named passage the student has studied, such as the Shema, the creation account or the giving of the Torah, if it is accurately cited.",
+                      "Accept any named passage the student has studied, such as the Shema, if it is accurately cited.",
                       "Expect the answer to say what the passage teaches and which belief of Judaism that teaching expresses, rather than only a summary of the passage."
                     ],
                     "commonStudentErrors": [
                       "Retelling the passage without saying what it teaches about a principal belief of Judaism.",
-                      "Citing a passage from the New Testament, which is not part of the Hebrew Scriptures.",
+                      "Citing a passage without saying which book of the Hebrew Scriptures it comes from.",
                       "Naming a belief without referring to what the passage says."
                     ],
                     "sampleAnswers": [
@@ -18187,7 +18187,7 @@
                         "id": "prompt-sr1-11-judaism-2-15-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Shema, found in Deuteronomy 6:4 of the Hebrew Scriptures, teaches that God is one. This teaches monotheism, which is one of the principal beliefs of Judaism, so the passage describes the nature of God and not only a rule for worship. The passage also calls the people to love God with their whole heart, which links the belief in one God to the covenant relationship. Adherents recite the Shema in morning and evening prayer, so the belief is repeated in daily life.",
+                        "answer": "The Shema, found in Deuteronomy 6:4 of the Hebrew Scriptures, teaches that God is one. This teaches monotheism, which is one of the principal beliefs of Judaism, so the passage describes the nature of God and not only a rule for worship. The following verse, Deuteronomy 6:5, calls the people to love God with all their heart, soul and might, which links the belief in one God to love for God. Adherents recite the Shema in morning and evening prayer, so the belief is repeated in daily life.",
                         "feedback": "Meets the 4-mark row: explains how a named passage expresses a principal belief, with accurate citation and terms.",
                         "band": 2
                       },
@@ -18203,7 +18203,7 @@
                         "id": "prompt-sr1-11-judaism-2-15-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Hebrew Scriptures are the holy books of Judaism.",
+                        "answer": "The Hebrew Scriptures contain many passages.",
                         "feedback": "Meets the 1-mark row: a general statement about the Hebrew Scriptures with no passage or belief.",
                         "band": 1
                       }
@@ -18229,7 +18229,7 @@
                       "P8"
                     ],
                     "markerNotes": [
-                      "Two named passages are needed, each linked to a belief. Genesis 1 and Deuteronomy 6:4 are a common pair, but any accurate pair is credited.",
+                      "Two named passages are needed, each linked to a belief. Genesis 1 and Deuteronomy 6:4 are one possible pair, and any accurate pair is credited.",
                       "Look for an explanation of how each passage demonstrates the belief, not only a summary of its content.",
                       "Do not accept passages from outside the Hebrew Scriptures, such as the New Testament."
                     ],
@@ -18243,7 +18243,7 @@
                         "id": "prompt-sr1-11-judaism-2-15-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The creation account in Genesis 1 demonstrates the principal belief that God is the creator of the universe. God speaks to bring creation into being, the world is described as good, and humans are created in the image of God, which shows that creation is ordered and purposeful. The Shema in Deuteronomy 6:4 demonstrates the principal belief that God is one, and it calls the people to love God with their whole heart. Together, the passages show that the principal beliefs of Judaism, as expressed in the Hebrew Scriptures, include a single, creating God who is in relationship with the people. That relationship is developed in the covenant, where the commandments give love of God a practical form. Jewish teachers have built on these passages for centuries, so the beliefs are both a foundation and a living part of religious life.",
+                        "answer": "The creation account in Genesis 1 demonstrates the principal belief that God is the creator. Genesis 1:27 states that God created man in His own image, which shows that humans stand in a special relationship to their Creator. The passage presents creation as the work of God, so the belief is shown through narrative rather than stated as a rule. The Shema in Deuteronomy 6:4 demonstrates the principal belief that God is one, and it calls the people to love God with all their heart, soul and strength (Deuteronomy 6:5). Its call to love is a direct statement of belief in action, so the Shema demonstrates the belief through declaration rather than narrative. Together, the passages show that the principal beliefs of Judaism, as expressed in the Hebrew Scriptures, include belief in one God who creates and whom the people are called to love. Read side by side, they show how a belief about God's nature shapes an expectation about how humans should respond.",
                         "feedback": "Meets the 6-mark row: examines two named passages, explains how each demonstrates a principal belief, and uses accurate references and terms.",
                         "band": 4
                       },
@@ -18251,7 +18251,7 @@
                         "id": "prompt-sr1-11-judaism-2-15-n0-n1-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Genesis 1 shows God creating the world, which demonstrates the belief that God is the creator. The Shema shows that God is one, which is another principal belief.",
+                        "answer": "Genesis 1:27 shows God creating man in His own image, which demonstrates the belief that God is the creator. The Shema shows that God is one, which is another principal belief.",
                         "feedback": "Meets the 3-mark row: describes two passages and beliefs with little explanation of how each demonstrates its belief.",
                         "band": 2
                       },
@@ -18259,8 +18259,8 @@
                         "id": "prompt-sr1-11-judaism-2-15-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Genesis and Deuteronomy are books of the Hebrew Scriptures.",
-                        "feedback": "Meets the 1-mark row: a general statement about the Hebrew Scriptures with no belief linked.",
+                        "answer": "Genesis and Deuteronomy are passages you have studied.",
+                        "feedback": "Meets the 1-mark row: a general statement that names passages but links no belief.",
                         "band": 1
                       }
                     ]
@@ -19067,7 +19067,7 @@
                     ],
                     "markerNotes": [
                       "The top band connects specific responses, such as legal recognition, to the spiritual issues they address, such as access to Country and sacred sites.",
-                      "Strong answers judge what remains unresolved, for example the proof required for native title and the protection of some sites.",
+                      "Strong answers judge what remains unresolved, for example the evidence needed to establish native title.",
                       "Give dates and legal names accurately, and do not say that Mabo returned land by itself."
                     ],
                     "commonStudentErrors": [
@@ -19080,7 +19080,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Dispossession separated many Aboriginal people from Country, and the sacred sites that anchor ceremony and law were lost or restricted. The Land Rights movement responded in stages. Early protests, such as the 1963 Yirrkala bark petitions against bauxite mining and the 1966 Gurindji walk-off from Wave Hill station, asserted Aboriginal claims to land and drew attention to the spiritual stakes of land loss. Legislation followed. The Aboriginal Land Rights (Northern Territory) Act 1976 allowed Aboriginal Land Trusts to hold land for traditional owners, and the High Court's Mabo decision in 1992 recognised Native Title in Australian law.\n\nThe response is incomplete. Claimants must prove a continuing connection to traditional laws and customs, and some sacred sites remain unprotected. Because claims rest on traditional laws and customs, which include spiritual obligations to Country, these measures gave some legal weight to the spiritual dimension of land. The movement has won legal recognition, but it has only partly repaired the effect of dispossession on Aboriginal spiritualities.",
+                        "answer": "Dispossession separated many Aboriginal people from their land, and the Land Rights movement responded in stages. Early protests, such as the 1963 Yirrkala bark petitions against bauxite mining on Yolngu land and the 1966 Gurindji walk-off from Wave Hill station, asserted Yolngu and Gurindji interests in their land. Legislation followed. The Aboriginal Land Rights (Northern Territory) Act 1976 allowed Aboriginal Land Trusts to hold title to land for the benefit of the Aboriginal groups concerned, and the High Court's Mabo decision in 1992 recognised Native Title in Australian law.\n\nThe response is incomplete. Native title exists in any land where it has not been legally extinguished, which limits the legal recognition the movement has won. The movement has won legal recognition, but it has only partly repaired the effect of dispossession on Aboriginal spiritualities. Whether these gains are enough depends on how far legal recognition answers the spiritual concerns that dispossession created.",
                         "feedback": "Meets the 6-mark row: it analyses specific responses and connects them to the spiritual issues, and it weighs the gains against the remaining limits.",
                         "band": 4
                       },
@@ -19128,13 +19128,13 @@
                       "H1"
                     ],
                     "markerNotes": [
-                      "The top band links migration to specific changes, such as the growth of Catholic, Orthodox, Buddhist and Muslim communities, rather than listing groups.",
-                      "Credit the general trend that the proportion of Australians reporting no religion has grown; precise census figures are not required.",
+                      "The top band links migration to specific changes in the religious landscape, rather than listing groups.",
+                      "Credit accurate general trends; precise census figures are not required.",
                       "Strong answers set out the chain of cause and effect: communities arrive, congregations grow and the landscape becomes more diverse."
                     ],
                     "commonStudentErrors": [
                       "Listing religions without explaining how migration caused the changes.",
-                      "Describing Australia as religiously uniform before 1945, which overlooks earlier religious diversity.",
+                      "Treating the religious landscape as fixed, with no account of change over time.",
                       "Quoting precise census figures from memory rather than describing the general trend."
                     ],
                     "sampleAnswers": [
@@ -19142,7 +19142,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-3-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Post-war migration changed the religious landscape of Australia. Migrants from Southern and Eastern Europe brought Catholic and Orthodox communities that expanded the Christian presence, and later migration from Asia and the Middle East added Buddhist, Hindu and Muslim communities. These changing patterns of religious adherence helped create multi-faith Australia. The proportion of people reporting no religion has also grown over this period, so the landscape now includes both greater diversity and less formal affiliation. Migrants also established their own churches, temples and mosques, which gave these traditions a lasting presence in suburbs and cities across the country.",
+                        "answer": "Post-war migration changed the religious landscape of multi-faith Australia. When new migrant communities arrive, the traditions they bring add to the religious life already present, so these changing patterns of religious adherence reshape the landscape. Migrant communities may also establish their own places of worship, which gives their traditions a visible presence in Australian communities. Each new community changes the mix of religions that Australians encounter, so multi-faith Australia is shaped by the people who arrive as well as by those already here.",
                         "feedback": "Meets the 4-mark row: it explains the link between migration, new communities and changing patterns of religious adherence, with accurate terms.",
                         "band": 3
                       },
@@ -19150,7 +19150,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-3-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Post-war migration brought more Catholic and Orthodox Christians and, later, Buddhists and Muslims to Australia. This changed the religious landscape.",
+                        "answer": "Post-war migration brought new religious communities to Australia. This changed the religious landscape.",
                         "feedback": "Meets the 2-mark row: it describes the arrival of new communities and a changed landscape, but it does not explain how this changed patterns of adherence.",
                         "band": 2
                       },
@@ -19158,7 +19158,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-3-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Religion in Australia has changed since 1945 because of migration.",
+                        "answer": "Religion in Australia has changed since 1945.",
                         "feedback": "Meets the 1-mark row: a general statement with no description of a specific change.",
                         "band": 1
                       }
@@ -19198,7 +19198,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Ecumenical movements within Christianity have sought unity among churches once divided by doctrine and history. In Australia, the Uniting Church, formed in 1977, brought together most Methodist congregations, nearly all Congregational churches and about two-thirds of Presbyterian congregations, showing that Christian institutions could reshape themselves. Interfaith dialogue extends this aim to other religions. Councils, shared events and conversations between leaders of different faiths give adherents of Buddhism, Hinduism, Islam, Judaism and Christianity chances to understand one another.\n\nThese approaches respond to religious diversity in multi-faith Australia, but their reach is limited. Ecumenism depends largely on church leaders and members who choose to take part, and interfaith dialogue often involves selected representatives who may not speak for their whole tradition. Many adherents never take part, so religious dialogue can build understanding among some communities while leaving tensions elsewhere. Overall, these movements are effective in building religious understanding, but they change the wider religious landscape only slowly.",
+                        "answer": "Ecumenical movements within Christianity aim at unity among churches. In Australia, the Uniting Church, formed in 1977, brought together most congregations of the Methodist Church of Australasia, almost all Congregational churches and about two-thirds of the Presbyterian Church of Australia, showing that Christian institutions could reshape themselves. Interfaith dialogue extends this aim to other religions. Conversations between leaders of different faiths can give adherents of different religions chances to understand one another.\n\nThese approaches respond to religious diversity in multi-faith Australia, but their reach is limited. Ecumenism can depend on church leaders and members who choose to take part, and interfaith dialogue may involve selected representatives who do not speak for their whole tradition. Adherents who do not take part are not reached, so religious dialogue may build understanding among some communities while leaving tensions elsewhere. Overall, these movements are effective in building religious understanding, but they change the wider religious landscape only slowly.",
                         "feedback": "Meets the 6-mark row: it sustains a discussion of both approaches, uses accurate examples and weighs their achievements against their limits.",
                         "band": 5
                       },
@@ -19302,10 +19302,10 @@
                     "markerNotes": [
                       "The top band weighs progress against limits and asks whose voices are included in dialogue and whose are left out.",
                       "Strong answers separate reconciliation as a national process from religious dialogue, which is one contributing part of it.",
-                      "Use accurate examples, such as church apologies or the Uluru Statement from the Heart (2017), and do not attribute views to groups that did not hold them."
+                      "Use accurate examples, such as the Uluru Statement from the Heart, and do not attribute views to groups that did not hold them."
                     ],
                     "commonStudentErrors": [
-                      "Describing church apologies without judging whether they advanced reconciliation.",
+                      "Describing examples of dialogue without judging whether they advanced reconciliation.",
                       "Treating reconciliation as only a political process, with no religious dimension.",
                       "Assuming all Aboriginal people share one view of Christianity or of religious dialogue."
                     ],
@@ -19314,7 +19314,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-4-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Dialogue has advanced reconciliation in some respects, but its extent is limited and uneven. Several churches apologised in 1997 and 1998 for their part in the removal of Aboriginal children and for their past silence, and some Aboriginal Christian theologians have applied the spirituality of Country and kinship to their reading of Scripture. These developments show religious traditions recognising Aboriginal spiritualities as valid, and they have helped build trust in some communities.\n\nThe gains are partial, however. Dialogue often involves church leaders and selected community representatives, so many Aboriginal people may feel their spiritual concerns are not heard. Reconciliation is also a political and legal process. Local partnerships between churches and Aboriginal communities can build relationships that formal statements alone do not. The Uluru Statement from the Heart (2017) called for a First Nations Voice enshrined in the Constitution and a Makarrata Commission to supervise agreement-making and truth-telling, which go beyond church and interfaith dialogue. Religious dialogue is therefore a real contributor to reconciliation but not a substitute for structural change. On balance, its contribution is genuine but modest.",
+                        "answer": "Dialogue has advanced reconciliation in some respects, but its extent is limited and uneven. Dialogue between Aboriginal spiritualities and religious traditions can build trust and mutual respect, which are part of reconciliation. The gains are partial, however. Dialogue may involve church leaders and selected community representatives, so many Aboriginal people may feel their spiritual concerns are not heard.\n\nReconciliation is also a political and legal process. Local partnerships between churches and Aboriginal communities can build relationships that formal statements alone do not. The Uluru Statement from the Heart called for a First Nations Voice to be permanently included in the Constitution and for a Makarrata Commission to supervise agreement-making and truth-telling about our history, which goes beyond church and interfaith dialogue. Religious dialogue is therefore a real contributor to reconciliation but not a substitute for structural change. On balance, its contribution is genuine but modest.",
                         "feedback": "Meets the 6-mark row: it makes a sustained assessment, weighs the achievements of dialogue against its limits, and uses accurate examples.",
                         "band": 5
                       },
@@ -19322,7 +19322,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-4-n0-n1-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Some churches have apologised for their part in removing Aboriginal children, which helped reconciliation. Religious dialogue has also included Aboriginal spiritualities, though this is only one part of the process.",
+                        "answer": "Religious dialogue has included Aboriginal spiritualities, which contributes to reconciliation, though this is only one part of the process.",
                         "feedback": "Meets the 3-mark row: it describes dialogue and its connection to reconciliation. It makes no judgement about how far the dialogue advanced reconciliation.",
                         "band": 3
                       },
@@ -19330,7 +19330,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-4-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Dialogue between churches and Aboriginal people has helped reconciliation.",
+                        "answer": "Dialogue between churches and Aboriginal people is linked to reconciliation.",
                         "feedback": "Meets the 1-mark row: a general statement with no description of the dialogue or its link to Aboriginal spiritualities.",
                         "band": 1
                       }
@@ -20022,7 +20022,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-10-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Wik decision of 1996 concerned whether pastoral leases extinguished Native Title over the same land. The High Court found that they did not necessarily do so, so Native Title could coexist with pastoral leases wherever the two were not inconsistent. For the Land Rights movement, this built on the principle in Mabo, which had recognised Native Title in Australian law in 1992, and extended its reach to large areas of pastoral land. This mattered because a pastoral lease could no longer be assumed to end Aboriginal connection to the land.",
+                        "answer": "The Wik decision of 1996 concerned whether pastoral leases extinguished Native Title over the same land. The High Court found that they did not necessarily do so, so Native Title and pastoral lease rights could coexist, with pastoral rights prevailing where the two were inconsistent. For the Land Rights movement, this built on the principle in Mabo, which had recognised Native Title in Australian law in 1992. This mattered because a pastoral lease did not automatically end Native Title over the land, and whether native title survived depended on the terms of each lease.",
                         "feedback": "Meets the 4-mark row: it outlines what Wik decided, links it to Mabo and Native Title, and explains its importance for the Land Rights movement.",
                         "band": 2
                       },
@@ -20182,7 +20182,7 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band makes a judgement on how far the Dreaming shaped outcomes, supported by named legal or political examples, rather than only describing the Dreaming.",
+                      "Outcomes depend on many factors, including political activism and the legal tests courts apply, and views on the Dreaming's role may differ. Responses should say so.",
                       "Outcomes depend on many factors, including political activism and the legal tests courts apply, and Aboriginal views of the Dreaming's role are not uniform. Responses should say so.",
                       "Mabo (1992) and the Native Title Act 1993 are accurate reference points. Naming them without linking them to the Dreaming's influence stays in the 3-mark row."
                     ],
@@ -20196,7 +20196,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-11-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The Dreaming has been central to the Land Rights movement because it grounds Aboriginal claims to Country in ancestral law, kinship and sacred sites, rather than in ownership alone. Its influence on outcomes, however, has been filtered through the legal and political systems the movement must work within. Claims under Australian law have generally required evidence of a continuing traditional connection to land. Spiritual knowledge about Country, maintained through ceremony and oral tradition, has been important evidence, but courts assess that connection against their own legal tests. The High Court's recognition of native title in Mabo (1992) showed that traditional owners' connection to land could be recognised in law, while the Native Title Act 1993 also showed the limits of that legal recognition. Many Aboriginal people would argue that the Dreaming's influence is greater than formal outcomes suggest. Overall, the Dreaming has substantially shaped the movement's moral and political claims, though its effect on legal outcomes depends on context and on the strength of the evidence presented.",
+                        "answer": "The Dreaming has been central to the Land Rights movement because it grounds Aboriginal claims to Country. Its influence on outcomes, however, has been filtered through the legal and political systems the movement must work within. In Mabo, the evidence proved the continuity of custom on Mer, so claims depended on evidence the courts could assess. Spiritual knowledge about Country can be important evidence, but courts assess that connection against their own legal tests. The High Court's recognition of native title in Mabo (1992) showed that traditional owners' connection to land could be recognised in law, while the Native Title Act 1993 then set up a claims process. Views on the Dreaming's influence may differ, and some Aboriginal people may argue that its influence is greater than formal outcomes suggest. Overall, the Dreaming has substantially shaped the movement's moral and political claims, though its effect on legal outcomes depends on context and on the strength of the evidence presented.",
                         "feedback": "Meets the 6-mark row: it makes a sustained judgement on how far the Dreaming shaped outcomes, weighing spiritual and legal factors and naming differing views. The terminology is integrated throughout.",
                         "band": 5
                       },
@@ -20204,7 +20204,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-11-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Dreaming shaped the Land Rights movement because it linked Aboriginal peoples to Country through ancestral law. Courts also need evidence of traditional connection, so spiritual knowledge helped claims succeed. The High Court's Mabo decision in 1992 recognised native title, a major outcome of the movement.",
+                        "answer": "The Dreaming shaped the Land Rights movement because it linked Aboriginal peoples to Country. Courts also need evidence of connection, so spiritual knowledge may help claims succeed. The High Court's Mabo decision in 1992 recognised native title, a major outcome of the movement.",
                         "feedback": "Describes the Dreaming's role and a legal outcome but makes little judgement about how far the Dreaming shaped outcomes, so it sits in the 4-mark row.",
                         "band": 3
                       },
@@ -20212,7 +20212,7 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-11-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Dreaming is important to Aboriginal people, and the Land Rights movement wanted land back. Native title was recognised in 1992.",
+                        "answer": "The Land Rights movement wanted land back. Native title was recognised in 1992.",
                         "feedback": "Makes general statements and a single date, with no assessment of the Dreaming's influence, so it sits in the 2-mark row.",
                         "band": 2
                       }
@@ -20244,12 +20244,12 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band describes two distinct trends, such as the decline in Christianity's share and the growth in no religion, and says what each shows about religious adherence over time.",
+                      "The top band describes two distinct trends, such as a change in Christianity's share and a change in the no-religion category, and says what each shows about religious adherence over time.",
                       "Use general trends only. Specific census figures should be avoided unless they can be stated with certainty.",
                       "Naming a trend without any indication of change over time stays in the 2-mark row."
                     ],
                     "commonStudentErrors": [
-                      "Describing one static fact, such as that Christianity is the largest affiliation, as if it were a change over time.",
+                      "Describing one static fact, such as that Christianity is recorded as an affiliation, as if it were a change over time.",
                       "Quoting census percentages or years from memory that may be wrong.",
                       "Confusing religious adherence with attendance at worship or with religious belief."
                     ],
@@ -20258,15 +20258,15 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Census data shows that Christianity has remained the largest single religious affiliation in Australia since 1945, although its share of the population has declined. A second trend is the growth in the proportion of Australians reporting no religion, which is often linked to secularisation. Immigration has also changed patterns of religious adherence, with the number of Australians affiliated with traditions such as Islam, Buddhism and Hinduism increasing over the period. Together, these trends show a more diverse and less overwhelmingly Christian religious landscape.",
-                        "feedback": "Meets the 4-mark row: it describes two trends accurately, one of them a change in share and the other a growth in affiliation, and relates them to census data.",
+                        "answer": "Census data can show how religious adherence in Australia has changed since 1945. One trend to describe is a change in the share of the population affiliated with Christianity. A second is a change in the proportion of people who report no religion, which may be linked to secularisation. Immigration may also have changed patterns of religious adherence by adding new traditions. Describing each trend with its direction and the period over which it occurred shows how religious adherence has changed. Naming the trends without their direction would leave the answer purely descriptive.",
+                        "feedback": "Meets the 4-mark row: it describes two trends, a change in the share of Christianity and a change in the no-religion category, and relates them to census data.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "According to census data, Christianity is still the largest affiliation in Australia.",
+                        "answer": "According to census data, Christianity is recorded as a religious affiliation in Australia.",
                         "feedback": "Names one trend, and a static one, with no account of change over time, so it sits in the 2-mark row.",
                         "band": 1
                       },
@@ -20274,8 +20274,8 @@
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Australia has many religions now and some people have no religion.",
-                        "feedback": "A general statement that does not refer to census data or to a trend since 1945, so it is a 1-mark response.",
+                        "answer": "Religion in Australia has changed since 1945.",
+                        "feedback": "A general statement that refers to no census data and describes no specific trend, so it is a 1-mark response.",
                         "band": 1
                       }
                     ]
@@ -20360,22 +20360,22 @@
                       "H3"
                     ],
                     "markerNotes": [
-                      "The top band explains the mechanism of change for each factor, such as migrants bringing their traditions or people moving between denominations, and links each to the present landscape.",
-                      "Explaining why Christianity remains the major religious tradition despite change shows a sustained understanding of the landscape.",
+                      "The top band explains the mechanism of change for each factor, such as migrants bringing their traditions, and links each to the present landscape.",
+                      "Explaining why Christianity remains a major religious tradition despite change shows a sustained understanding of the landscape.",
                       "Listing features of the present landscape without giving causes stays in the lower rows."
                     ],
                     "commonStudentErrors": [
                       "Listing immigration without saying which traditions arrived or how they changed the landscape.",
-                      "Confusing denominational switching (moving between Christian denominations) with leaving religion altogether.",
-                      "Saying Christianity is no longer important, when it remains the largest religious grouping."
+                      "Describing the present landscape without naming any cause, such as migration.",
+                      "Saying Christianity is no longer important, when 43.9% of Australians still reported it in the 2021 census."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-12-religion-and-belief-systems-in-australia-post-1945-1-13-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Immigration has contributed to religious diversity by bringing traditions such as Islam, Buddhism and Hinduism to Australia alongside established Christian communities. Denominational switching, in which people move between Christian denominations, has altered the relative sizes of churches and encouraged a more fluid religious landscape. Christianity remains the major religious tradition, but its share has declined since 1966, as more people in census data report no religion. Together, these processes have made the present religious landscape more varied than it was after 1945.",
-                        "feedback": "Meets the 4-mark row: each factor is explained with its mechanism of change and linked to the present landscape. The terms are used accurately.",
+                        "answer": "Immigration has contributed to religious diversity by bringing traditions such as Islam, Buddhism and Hinduism to Australia, and the growth of these religions has largely come through migration. Christianity remains a major religious tradition, with 43.9% of Australians reporting it in 2021, but its share has steadily declined over the past fifty years as the proportion reporting no religion has grown. Together, these changes have made the present religious landscape more varied. Denominational switching is a further factor in the question, and this answer explains immigration and the decline in Christian affiliation.",
+                        "feedback": "Explains how immigration has added traditions and how the decline of Christian affiliation has changed the landscape, using accurate terms. It does not explain denominational switching, so it is not a complete 4-mark response.",
                         "band": 3
                       },
                       {
@@ -21193,13 +21193,13 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band explains cause and effect: exile and leadership led to preservation and global spread, and links to recognition such as the Nobel Peace Prize.",
+                      "The top band explains cause and effect, linking the 1959 exile and the Dalai Lama's leadership to specific effects on Buddhism, and links these to recognition such as the Nobel Peace Prize.",
                       "Effects should be stated as effects on Buddhism, not only as facts about the Dalai Lama's life.",
                       "A list of biographical facts with no link to Buddhism stays in the lower rows."
                     ],
                     "commonStudentErrors": [
                       "Retelling the Dalai Lama's biography without saying what effect he had on Buddhism.",
-                      "Describing the Dalai Lama as the leader of all Buddhists, when he leads the Tibetan tradition and the Gelug school.",
+                      "Describing the Dalai Lama as the leader of all Buddhists, when he is one of the main lineage holders of the Gelug school.",
                       "Stating the 1959 exile without explaining its consequences for Tibetan Buddhism."
                     ],
                     "sampleAnswers": [
@@ -21207,8 +21207,8 @@
                         "id": "prompt-sr1-12-buddhism-1-3-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The XIVth Dalai Lama has had a major effect on Buddhism by leading Tibetan Buddhism, particularly the Gelug tradition, after leaving Tibet in 1959. His leadership of the Tibetan community in exile has helped preserve Tibetan teachings and monastic institutions. Through his teaching travels, ideas such as compassion and meditation from Tibetan Buddhism have reached audiences in many countries, which has contributed to Buddhism's global spread. His Nobel Peace Prize in 1989 gave wide recognition to his work for peace, which rests on Buddhist values such as compassion, and his promotion of interfaith dialogue has encouraged respect between Buddhists and adherents of other traditions.",
-                        "feedback": "Meets the 4-mark row: it explains the effect of exile and leadership on the preservation and spread of Tibetan Buddhism, and links his recognition to his work for peace. The terms are used accurately.",
+                        "answer": "The XIVth Dalai Lama has had an effect on Buddhism as one of the main lineage holders of the Gelug school of Tibetan Buddhism. After the Chinese military occupation of Tibet, he was forced into exile in India in 1959, and he has lived in Dharamsala since 1960, the seat of the Tibetan Government-in-Exile. In 1989 he was awarded the Nobel Peace Prize. The Nobel Committee said that he has consistently opposed the use of violence and has advocated peaceful solutions based upon tolerance and mutual respect, and it cited his philosophy's \"great reverence for all things living\" and \"the concept of universal responsibility\".",
+                        "feedback": "Explains the effect of his exile and leadership on Buddhism, names the Gelug lineage accurately, and links the 1989 Nobel Peace Prize to the committee's citation.",
                         "band": 3
                       },
                       {
@@ -23085,7 +23085,7 @@
                         "id": "prompt-sr1-hsc-2026-12c-n3-s1",
                         "source": "AI",
                         "mark": 20,
-                        "answer": "Wesak is one of the most significant practices in Buddhism because it brings together the personal spiritual life of the individual and the shared life of the Buddhist community. Usually held on a full moon in April or May, Wesak commemorates the birth, enlightenment and death (parinirvana) of the Buddha, Siddhartha Gautama. Traditions differ in how they observe the day, but the practice consistently expresses the Three Jewels, the Four Noble Truths and the Noble Eightfold Path. This response argues that the significance of Wesak is greatest when ritual and ethical practice are joined.\n\nWesak expresses the central beliefs of Buddhism. Honouring the Buddha reflects the belief that he attained awakening and showed others the way to freedom from dukkha. Rituals such as offering flowers, lamps and incense before a Buddha image, and reciting the Three Jewels, affirm the refuge that adherents take in the Buddha, the Dharma and the Sangha. The day also draws on the Noble Eightfold Path, because generosity, moral conduct and mindfulness are expected in how adherents prepare for it. For many adherents, Wesak is therefore a reminder of the teachings rather than only a festival.\n\nFor the individual, Wesak offers a focused opportunity for reflection and personal practice. Some adherents keep the Five Precepts more carefully on the day, and others spend time in meditation or quiet reflection on impermanence (anicca) and non-self (anatta). The practice also encourages dana, the generosity that Buddhists regard as a source of merit. Merit is understood as a positive force that supports spiritual development and the hope of a more favourable rebirth, so an individual's giving on Wesak is seen as a personal investment in the path towards nirvana. Because the day links the individual to the story of the Buddha's own life, it can deepen commitment and gratitude, and it may give a devotee renewed direction when daily life feels distracted. Such a moment matters most when it is followed by ordinary acts of kindness and restraint, since the value of giving is judged by how it shapes a person's conduct over time.\n\nFor the Buddhist community, Wesak strengthens shared identity and social bonds. Temples become places of gathering where families, monastics and lay people take part together in chanting, offerings and teaching. The Sangha has a central role, since monks and nuns lead many of the ceremonies, and the lay community supports them with material gifts, which is itself an act of dana. This reciprocal relationship between the Sangha and the laity sustains the community across generations. Children learn the story of the Buddha and the customs of their tradition through participation, so Wesak also carries the Dharma and cultural practice forward, especially for communities far from their homelands, where the temple can provide continuity and a sense of belonging.\n\nA balanced assessment must also acknowledge limits. Some adherents may regard Wesak mainly as a cultural celebration, and its religious meaning can be diluted when it becomes primarily a social occasion. Traditions also differ. Theravada, Mahayana and Vajrayana communities may emphasise different rituals and texts, so the significance of Wesak cannot be assumed to be identical for every Buddhist. Some Buddhists, drawing on the teachings' emphasis on ethical conduct and meditation, may regard ritual offerings as secondary to inner practice. These views show that the significance of the practice depends on how adherents understand its purpose, and that some would judge its value by the quality of ethical living that follows the day.\n\nOn balance, Wesak is highly significant for both the individual and the Buddhist community, but its influence is strongest when the ceremony is connected to daily ethical conduct. For individuals, it renews commitment to the Five Precepts, generosity and the Noble Eightfold Path. For the community, it draws adherents into a shared expression of the Three Jewels and reinforces the bond between the Sangha and the laity. The practice therefore links personal transformation with collective life, and it is most effective when the meaning of the day is carried beyond the temple into ordinary decisions.",
+                        "answer": "Wesak is one of the most significant practices in Buddhism because it brings together the personal spiritual life of the individual and the shared life of the Buddhist community. Usually held on a full moon in April, May or June, Wesak commemorates the birth, enlightenment and death (parinirvana) of the Buddha, Siddhartha Gautama. Traditions differ in how they observe the day, but the practice consistently expresses the Three Jewels, the Four Noble Truths and the Noble Eightfold Path. This response argues that the significance of Wesak is greatest when ritual and ethical practice are joined.\n\nWesak expresses the central beliefs of Buddhism. Honouring the Buddha reflects the belief that he attained awakening and showed others the way to freedom from dukkha. Rituals such as offering flowers, lamps and incense before a Buddha image, and reciting the Three Jewels, affirm the refuge that adherents take in the Buddha, the Dharma and the Sangha. The day also draws on the Noble Eightfold Path, because generosity, moral conduct and mindfulness are expected in how adherents prepare for it. For many adherents, Wesak is therefore a reminder of the teachings rather than only a festival.\n\nFor the individual, Wesak offers a focused opportunity for reflection and personal practice. Some adherents keep the Five Precepts more carefully on the day, and others spend time in meditation or quiet reflection on impermanence (anicca) and non-self (anatta). The practice also encourages dana, the generosity that Buddhists regard as a source of merit. Merit is understood as a positive force that supports spiritual development and the hope of a more favourable rebirth, so an individual's giving on Wesak is seen as a personal investment in the path towards nirvana. Because the day links the individual to the story of the Buddha's own life, it can deepen commitment and gratitude, and it may give a devotee renewed direction when daily life feels distracted. Such a moment matters most when it is followed by ordinary acts of kindness and restraint, since the value of giving is judged by how it shapes a person's conduct over time.\n\nFor the Buddhist community, Wesak strengthens shared identity and social bonds. Temples become places of gathering where families, monastics and lay people take part together in chanting, offerings and teaching. The Sangha has a central role as one of the Three Jewels, and the lay community supports monks and nuns with material gifts, which is itself an act of dana. This reciprocal relationship between the Sangha and the laity sustains the community across generations. Children learn the story of the Buddha and the customs of their tradition through participation, so Wesak also carries the Dharma and cultural practice forward, especially for communities far from their homelands, where the temple can provide continuity and a sense of belonging.\n\nA balanced assessment must also acknowledge limits. Some adherents may regard Wesak mainly as a cultural celebration, and its religious meaning can be diluted when it becomes primarily a social occasion. Traditions also differ. Theravada, Mahayana and Vajrayana communities may emphasise different rituals and texts, so the significance of Wesak cannot be assumed to be identical for every Buddhist. Some Buddhists, drawing on the teachings' emphasis on ethical conduct and meditation, may regard ritual offerings as secondary to inner practice. These views show that the significance of the practice depends on how adherents understand its purpose, and that some would judge its value by the quality of ethical living that follows the day.\n\nOn balance, Wesak is highly significant for both the individual and the Buddhist community, but its influence is strongest when the ceremony is connected to daily ethical conduct. For individuals, it renews commitment to the Five Precepts, generosity and the Noble Eightfold Path. For the community, it draws adherents into a shared expression of the Three Jewels and reinforces the bond between the Sangha and the laity. The practice therefore links personal transformation with collective life, and it is most effective when the meaning of the day is carried beyond the temple into ordinary decisions.",
                         "feedback": "Sustained and balanced: the answer names significance for both the individual and the community, ties the practice to specific Buddhist beliefs, and reaches a judgement that weighs limits.",
                         "band": 6
                       },
@@ -23093,7 +23093,7 @@
                         "id": "prompt-sr1-hsc-2026-12c-n3-s2",
                         "source": "AI",
                         "mark": 11,
-                        "answer": "Wesak is an important Buddhist practice. It is celebrated on a full moon in April or May and commemorates the birth, enlightenment and death of the Buddha. Adherents go to the temple, where they offer flowers, lights and incense to the Buddha image and chant. Many people also keep the Five Precepts on the day.\n\nFor the individual, Wesak is significant because it helps people think about the Buddha's teachings. A person may reflect on the Four Noble Truths and try to be more generous. Giving is called dana, and it creates merit, which helps the person progress on the path. Wesak can also help someone feel closer to the Buddha because they remember his life. This means that the day affects how individuals live, although for some it may only be a short time of focus.\n\nFor the Buddhist community, Wesak brings Buddhists together. Families go to the temple and monks lead the ceremonies. The lay people give gifts to the monks and nuns, and this helps the Sangha to continue. The celebration passes the traditions on to children, who learn about the Buddha. Because of this, Wesak helps keep Buddhist identity strong, especially in places where Buddhists are a minority, and it gives the community a shared calendar of religious life.\n\nThe practice expresses the beliefs of Buddhism, particularly the Three Jewels, which adherents recite on the day. Wesak shows that the Buddha, the Dharma and the Sangha are important in the lives of Buddhists. Different traditions celebrate it in different ways, so there is not one single way of doing it, and this variety is part of what makes the practice meaningful in different settings. A Buddhist in one country may attend a temple lantern procession, while another may spend the day in quiet meditation at home.\n\nSome people may feel that Wesak is just a cultural event, and that its religious meaning is lost in celebrations. Others may think that ritual is less important than meditation and ethical behaviour. The significance of Wesak therefore depends partly on how the individual understands it.\n\nIn conclusion, Wesak is significant for both the individual and the Buddhist community because it encourages generosity, reflection and shared worship. Its importance is greater when adherents connect the day with their everyday behaviour.",
+                        "answer": "Wesak is an important Buddhist practice. It is usually celebrated on a full moon in April, May or June and commemorates the birth, enlightenment and death of the Buddha. Adherents go to the temple, where they offer flowers, lights and incense to the Buddha image and chant. Many people also keep the Five Precepts on the day.\n\nFor the individual, Wesak is significant because it helps people think about the Buddha's teachings. A person may reflect on the Four Noble Truths and try to be more generous. Giving is called dana, and it creates merit, which helps the person progress on the path. Wesak can also help someone feel closer to the Buddha because they remember his life. This means that the day affects how individuals live, although for some it may only be a short time of focus.\n\nFor the Buddhist community, Wesak brings Buddhists together. Families go to the temple to take part in the ceremonies. The lay people give gifts to the monks and nuns, and this helps the Sangha to continue. The celebration passes the traditions on to children, who learn about the Buddha. Because of this, Wesak helps keep Buddhist identity strong, especially in places where Buddhists are a minority, and it gives the community a shared calendar of religious life.\n\nThe practice expresses the beliefs of Buddhism, particularly the Three Jewels, which adherents recite on the day. Wesak shows that the Buddha, the Dharma and the Sangha are important in the lives of Buddhists. Different traditions celebrate it in different ways, so there is not one single way of doing it, and this variety is part of what makes the practice meaningful in different settings. A Buddhist in one country may attend a temple lantern procession, while another may spend the day in quiet meditation at home.\n\nSome people may feel that Wesak is just a cultural event, and that its religious meaning is lost in celebrations. Others may think that ritual is less important than meditation and ethical behaviour. The significance of Wesak therefore depends partly on how the individual understands it.\n\nIn conclusion, Wesak is significant for both the individual and the Buddhist community because it encourages generosity, reflection and shared worship. Its importance is greater when adherents connect the day with their everyday behaviour.",
                         "feedback": "Relevant and descriptive: the significance for the individual and community is named, but the judgement is partly supported and the belief links are general.",
                         "band": 4
                       },
@@ -23101,7 +23101,7 @@
                         "id": "prompt-sr1-hsc-2026-12c-n3-s3",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Wesak is a Buddhist festival usually held in April or May. It celebrates the Buddha's birth, enlightenment and death. On this day Buddhists visit temples, bring flowers and light candles. Monks chant and teach people about the Dharma. Many Buddhists also give money or food to the temple as an offering, and some people keep the Five Precepts for the day.\n\nFor individuals, Wesak is important because they can make merit by giving. This helps them in their spiritual journey. Many think of this as a way of practising generosity, one of the central qualities of the Buddhist path. Some people also think about the Buddha and his life on the day, and this can make them feel calm and focused.\n\nFor the community, Wesak brings people together at the temple. Families attend and children learn about the festival from older members. It helps Buddhists feel part of their group and shows that the community is connected.\n\nWesak is significant because it is an important day in the Buddhist calendar and people enjoy it.",
+                        "answer": "Wesak is a Buddhist festival usually held in April, May or June. It celebrates the Buddha's birth, enlightenment and death. On this day Buddhists visit temples, bring flowers and light candles. Monks chant and teach people about the Dharma. Many Buddhists also give money or food to the temple as an offering, and some people keep the Five Precepts for the day.\n\nFor individuals, Wesak is important because they can make merit by giving. This helps them in their spiritual journey. Many think of this as a way of practising generosity, one of the central qualities of the Buddhist path. Some people also think about the Buddha and his life on the day, and this can make them feel calm and focused.\n\nFor the community, Wesak brings people together at the temple. Families attend and children learn about the festival from older members. It helps Buddhists feel part of their group and shows that the community is connected.\n\nWesak is significant because it is an important day in the Buddhist calendar and people enjoy it.",
                         "feedback": "Limited response: the practice is described with little explanation of significance and no real judgement.",
                         "band": 3
                       }
@@ -23151,7 +23151,7 @@
                     ],
                     "commonStudentErrors": [
                       "Giving biographical details without stating what the person contributed to Christian thought or practice.",
-                      "Attributing ideas to the wrong figure, such as linking Paul's letters with the Reformation.",
+                      "Attributing ideas to the wrong figure or blending several figures into one answer.",
                       "Calling a figure important without naming any idea or change."
                     ],
                     "sampleAnswers": [
@@ -23159,7 +23159,7 @@
                         "id": "prompt-sr1-12-christianity-1-1-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Martin Luther's contribution to Christianity was the Reformation, which began in 1517 when he published the 95 Theses in protest against the sale of indulgences. He taught sola scriptura, that Scripture alone is the final authority for Christian belief, and justification by faith alone. Luther also argued for the priesthood of all believers, so that every baptised person could approach God without needing a priest as mediator. By translating the Bible into German, the vernacular, he made Scripture accessible to ordinary people. These ideas led to the growth of Protestant churches across Europe.",
+                        "answer": "Martin Luther's contribution to Christianity was the Reformation. In 1517 he protested against the sale of indulgences, in what became known as the Ninety-five Theses. He taught sola scriptura, that the Bible is the only source of divinely revealed knowledge on the Gospel, and justification by faith alone, which he held is not earned by any human acts or merit. Luther also argued for the priesthood of all believers, under which he considered all baptised Christians to be a holy priesthood. By translating the Bible into German, the vernacular, he made it vastly more accessible to the laity, with the New Testament published in 1522 and the complete Bible in 1534.",
                         "feedback": "Meets the 4-mark row: a sound outline that names three key ideas and shows how they changed Christianity, using accurate terms such as sola scriptura.",
                         "band": 2
                       },
@@ -23167,7 +23167,7 @@
                         "id": "prompt-sr1-12-christianity-1-1-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Martin Luther began the Protestant Reformation. He believed the Bible was the main authority for Christians rather than the teaching of the Pope alone.",
+                        "answer": "Martin Luther protested against the sale of indulgences in 1517. He taught that the Bible is the only source of divinely revealed knowledge on the Gospel, which challenged the pope and bishops.",
                         "feedback": "Meets the 2-mark row: identifies Luther and one idea, but does not outline a specific contribution or its effect on Christianity.",
                         "band": 1
                       },
@@ -23175,7 +23175,7 @@
                         "id": "prompt-sr1-12-christianity-1-1-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Martin Luther was a German monk who wanted to change the church.",
+                        "answer": "Martin Luther was an Augustinian friar who criticised some church practices.",
                         "feedback": "Meets the 1-mark row: a general statement about Luther, with no named idea or contribution.",
                         "band": 1
                       }
@@ -23432,35 +23432,35 @@
                     "markerNotes": [
                       "The top row traces a chain from John XXIII's call for the council to its reforms and then to their continuing effect, rather than giving a list of changes.",
                       "The question names the Second Vatican Council, so an answer must use it; a general history of the Catholic Church is capped at the 2-mark row.",
-                      "Effects on other churches and religions, through ecumenism and dialogue, show a wider effect on Christianity and should be credited."
+                      "Any effects on other churches and religions that a student can source, such as through ecumenism and dialogue, show a wider effect on Christianity and should be credited."
                     ],
                     "commonStudentErrors": [
                       "Stating that the Pope was influential without describing what the council changed.",
-                      "Confusing the Second Vatican Council with the Council of Trent or the Protestant Reformation.",
-                      "Presenting the reforms as universally welcomed, without noting that some Catholics opposed them."
+                      "Confusing the Second Vatican Council with a different council or movement.",
+                      "Presenting the reforms as universally welcomed, without weighing any counter-views."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-12-christianity-1-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Pope John XXIII's effect on Christianity was felt most strongly through the Second Vatican Council, which he called in 1959 and which met from 1962 to 1965. He sought aggiornamento, an updating of the Catholic Church so that it could engage the modern world. The council allowed vernacular languages to be used in parts of the Mass, so that worshippers could follow the liturgy. Its decrees encouraged ecumenism, cooperation with other Christian churches, and dialogue with other religions. Its document on religious freedom and its teaching on the Church's relationship with the modern world shaped Catholic thinking in the decades that followed. Parish life changed as congregations adapted to new forms of participation, and the council's emphasis on Scripture encouraged wider Bible reading among ordinary believers. Many Catholics welcomed these changes as a renewal of the Church. Traditionalists, however, argued that some reforms weakened established practice, so the long-term effect remains contested within the Church.",
-                        "feedback": "Meets the 6-mark row: traces John XXIII's call for the council to its reforms and their wider effect on ecumenism, while weighing the continuing debate.",
+                        "answer": "Pope John XXIII's effect on Christianity was felt most directly through the Second Vatican Council. He announced the council in 1959 with a project for the aggiornamento of the Church. The council opened on 11 October 1962 and closed on 8 December 1965. Its Constitution on the Sacred Liturgy, Sacrosanctum Concilium, allowed the mother tongue to be used in parts of the Mass, and kept Latin for the Latin rites. This change shows the link between John XXIII's aim of aggiornamento and the practice of worship. The council was declared closed by Pope Paul VI on 8 December 1965. The council was the setting in which his aim became concrete reform. Analysing the effect of John XXIII therefore means tracing a chain from his announcement, through the council's liturgical reform, to its close in 1965, and showing how each stage led to the next.",
+                        "feedback": "Traces John XXIII's announcement and aggiornamento to the council's liturgical change and its close in 1965, with accurate evidence. It does not analyse wider effects or continuing debate, so it falls short of the full-mark row.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-12-christianity-1-3-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Pope John XXIII called the Second Vatican Council, which allowed local languages to be used in parts of the Mass. This made worship more accessible to ordinary Catholics, although some traditionalists disagreed with the changes.",
-                        "feedback": "Meets the 4-mark row: explains one change and its effect, with a brief note on opposition, but the analysis of continuing effects is undeveloped.",
+                        "answer": "Pope John XXIII announced the Second Vatican Council in 1959, and its Constitution on the Sacred Liturgy allowed the mother tongue to be used in parts of the Mass. This change meant that parts of the Mass could be heard in the language people spoke, although Latin was kept for the Latin rites.",
+                        "feedback": "Explains one verified change and its effect on worshippers, with accurate terms, but does not analyse wider effects on Christianity, so it sits below the full-mark row.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr1-12-christianity-1-3-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Pope John XXIII called the Second Vatican Council. This council changed how Catholics worship.",
+                        "answer": "Pope John XXIII announced the Second Vatican Council in 1959. This council changed how Catholics worship.",
                         "feedback": "Meets the 2-mark row: names the Pope and the council, with a general statement about change and no specific effect analysed.",
                         "band": 2
                       }
@@ -24195,7 +24195,7 @@
                     ],
                     "markerNotes": [
                       "Strong answers name a specific change, such as the vernacular being used in parts of the Mass, and explain how it affected worshippers.",
-                      "Accept any accurate change to worship linked to the Council, such as greater lay participation, if it is described rather than only named."
+                      "Accept any accurate change to worship linked to the Council, if it is described rather than only named."
                     ],
                     "commonStudentErrors": [
                       "Writing about Pope John XXIII's life without describing any change to worship.",
@@ -24207,7 +24207,7 @@
                         "id": "prompt-sr1-hsc-2026-13b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Pope John XXIII convened the Second Vatican Council, which met from 1962 to 1965, and its reforms changed the worship of Christianity. The Council's document on the liturgy allowed the vernacular, the language spoken by the people, to be used in parts of the Mass rather than Latin alone. As a result, congregations could follow the prayers and readings and take a more active part in worship. Many Catholics came to see the liturgy as a shared action of the whole community, not a rite performed by the clergy alone. This emphasis continues to shape Catholic worship today.",
+                        "answer": "Pope John XXIII announced the Second Vatican Council in 1959. The council opened in 1962 and closed in 1965, and its reforms changed the worship of Christianity. Its Constitution on the Sacred Liturgy allowed the vernacular, the language spoken by the people, to be used in parts of the Mass rather than Latin alone. Latin was kept for the Latin rites, so the change applied to parts of the liturgy rather than the whole. As a result, worshippers could hear those parts of the liturgy in their own language.",
                         "feedback": "Meets the 4-mark row: describes a specific change, the vernacular Mass, and explains its effect on worshippers, using liturgy and vernacular accurately.",
                         "band": 2
                       },
@@ -24215,7 +24215,7 @@
                         "id": "prompt-sr1-hsc-2026-13b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Second Vatican Council, called by Pope John XXIII, allowed some parts of the Mass to be said in local languages instead of Latin.",
+                        "answer": "The Second Vatican Council, announced by Pope John XXIII, allowed some parts of the Mass to be said in the mother tongue, not only in Latin.",
                         "feedback": "Meets the 2-mark row: outlines a change to worship linked to the Council. It does not describe how this affected worshippers or why it mattered.",
                         "band": 1
                       },
@@ -24223,7 +24223,7 @@
                         "id": "prompt-sr1-hsc-2026-13b-n3-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Pope John XXIII was an important Catholic leader who helped the Church during the 1960s.",
+                        "answer": "Pope John XXIII was a Catholic leader who announced the Second Vatican Council.",
                         "feedback": "Meets the 1-mark row: makes a general statement about a Church leader without describing a change to Christian worship.",
                         "band": 1
                       }
@@ -24602,12 +24602,12 @@
                       "H4"
                     ],
                     "markerNotes": [
-                      "Strong answers explain why the teaching holds, usually by referring to humans being entrusted with creation, and then show how it guides action.",
+                      "Strong answers explain the reasons a teaching is held, and then show how it guides action.",
                       "A named source such as Laudato Si, the 2015 papal encyclical, is a useful example if it is linked to the teaching."
                     ],
                     "commonStudentErrors": [
                       "Describing environmental action in general without a Christian teaching as its basis.",
-                      "Treating stewardship as ownership of nature, which reverses its meaning.",
+                      "Treating stewardship as ownership of nature.",
                       "Writing about bioethics or sexual ethics instead of environmental ethics."
                     ],
                     "sampleAnswers": [
@@ -24615,15 +24615,15 @@
                         "id": "prompt-sr1-hsc-2026-18-n5-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Christian environmental ethics is grounded in the belief that God created the natural world and entrusted humans with its care. Many Christians understand this as stewardship of creation: humans manage the Earth on God's behalf rather than owning it. Christian ethical teachings therefore encourage responsible use of resources, care for other creatures and concern for future generations. Some Christians link this to justice for the poor, who are often most affected by environmental damage. Pope Francis's encyclical Laudato Si' (2015) developed these ideas, calling for an integral ecology that connects care for nature with care for people.",
-                        "feedback": "Meets the 4-mark row: describes stewardship of creation as a Christian ethical teaching and explains its basis in God's creation, with a relevant source.",
+                        "answer": "Pope Francis's encyclical Laudato Si', dated 24 May 2015, is one of the Christian ethical teachings on environmental ethics. It calls for an integral ecology and states that a true ecological approach always becomes a social approach, because the poorest people suffer the worst effects of environmental harm. The Christian idea of stewardship of creation shapes this ethical thinking about the environment, and the encyclical links care for nature with justice for people. The encyclical is dated 24 May 2015 and is written by Pope Francis.",
+                        "feedback": "Names Laudato Si' and its integral ecology, but explains stewardship only as a premise, so it does not yet reach the 4-mark row.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2026-18-n5-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Christians believe God created nature and so should look after the environment.",
+                        "answer": "Some Christians think people should look after the environment.",
                         "feedback": "Meets the 2-mark row: outlines a belief linked to the environment, but does not explain stewardship or how it guides behaviour.",
                         "band": 1
                       },
@@ -24631,7 +24631,7 @@
                         "id": "prompt-sr1-hsc-2026-18-n5-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Christians care about the environment and try to recycle.",
+                        "answer": "Christians care about the environment.",
                         "feedback": "Meets the 1-mark row: a general statement about caring for nature with no Christian teaching identified.",
                         "band": 1
                       }
@@ -25244,7 +25244,7 @@
                         "id": "prompt-sr1-hsc-2026-13c-n3-s1",
                         "source": "AI",
                         "mark": 20,
-                        "answer": "Baptism is one of the most significant practices in Christianity because it marks entry into the faith and links each believer with the wider Christian community. Across the churches, Baptism is performed with water in the name of the Father, the Son and the Holy Spirit, and it is understood as a sacrament in traditions such as Catholicism, Orthodoxy and Anglicanism. This response assesses the extent to which Baptism sustains the faith of the individual and strengthens the Christian community. It argues that its significance is real for both, although its meaning depends on how each church understands the rite.\n\nBaptism expresses several core Christian beliefs. It reflects the belief in salvation through Jesus Christ, and it symbolises forgiveness of sin and new life. Many Christians connect Baptism with the death and resurrection of Jesus, drawing on the teaching of Paul that believers are baptised into Christ's death and raised to new life. The practice also reflects belief in the Trinity, since the rite invokes the Father, the Son and the Holy Spirit. Through Baptism, the believer becomes a member of the Body of Christ, the church understood as a community united in Christ. In this sense, the practice expresses what Christians believe about God, sin and grace in an action that can be seen and remembered.\n\nFor the individual, Baptism is significant as a moment of identity and commitment. For adult believers, especially in Baptist churches and many Pentecostal churches where believer's baptism by immersion is practised, it is a personal and public declaration of faith. For infants, in traditions such as Catholicism, Orthodoxy, Anglicanism and Lutheranism, the parents and godparents make promises to raise the child in the faith. Baptism therefore gives the individual a sense of belonging to God and a foundation for a life of prayer and ethical conduct. Some believers recall their baptism as a turning point, and some return to its promises at Easter or in renewal services to reaffirm their faith. For such believers, the rite is less a single event than a continuing reference point for their identity and their relationship with God.\n\nFor the Christian community, Baptism strengthens shared identity and responsibility. The congregation witnesses the rite, welcomes the new member and accepts responsibility for supporting that person's growth in faith. In Catholic practice, Baptism is the first of the sacraments of initiation, followed by Confirmation and the Eucharist, which places the new Christian within the community's worship. Baptism also creates a bond that extends across denominations: many churches recognise one another's baptisms when the Trinitarian formula is used, which allows Christians of different traditions to share a common identity. The rite therefore carries the community's memory of Jesus and its hope in his promises into each generation.\n\nA balanced assessment must also acknowledge limits. Churches disagree on whether Baptism effects salvation, is a sign of God's grace received through faith, or is a symbol of a decision already made. This disagreement shapes the meaning of the rite for the individual. Some believers who were baptised as infants may feel that the rite was their parents' choice rather than their own, and may seek a later baptism by immersion. The community may also be divided over infant or believer's baptism, and some churches do not recognise baptisms performed in other traditions. For some people, Baptism may therefore be an important family ritual rather than a practice that deeply shapes faith.\n\nOn balance, Baptism is highly significant for both the individual and the Christian community, because it expresses belief in salvation and new life while binding the believer to the body of the church. Its significance for the individual is strongest when the rite is followed by a life of prayer, worship and service, and its significance for the community is strongest when the congregation supports the newly baptised person. The limits of the practice do not remove its significance, but they show that Baptism sustains faith most effectively when its meaning is renewed through teaching, participation and the ongoing commitment of believers.",
+                        "answer": "Baptism is one of the most significant practices in Christianity because it marks entry into the faith and links each believer with the wider Christian community. Across the churches, Baptism is performed with water in the name of the Father, the Son and the Holy Spirit, and it is understood as a sacrament in traditions such as Catholicism, Orthodoxy and Anglicanism. This response assesses the extent to which Baptism sustains the faith of the individual and strengthens the Christian community. It argues that its significance is real for both, although its meaning depends on how each church understands the rite.\n\nBaptism expresses several core Christian beliefs. It reflects the belief in salvation through Jesus Christ, and it symbolises forgiveness of sin and new life. Many Christians connect Baptism with the death and resurrection of Jesus, drawing on the teaching of Paul that believers are baptised into Christ's death and may live a new life. The practice also reflects belief in the Trinity, since the rite invokes the Father, the Son and the Holy Spirit. Through Baptism, the believer enters the church; Catholic teaching says the Church is entered by Baptism. In this sense, the practice expresses what Christians believe about God, sin and grace in an action that can be seen and remembered.\n\nFor the individual, Baptism is significant as a moment of identity and commitment. For adult believers, especially in Baptist churches where believer's baptism by immersion is practised, it is a personal and public declaration of faith. For infants, in traditions such as Catholicism, Orthodoxy, Anglicanism and Lutheranism, the parents make promises to raise the child in the faith. Baptism therefore gives the individual a sense of belonging to God and a foundation for a life of prayer and ethical conduct. Some believers recall their baptism as a turning point, and some return to its promises at Easter to reaffirm their faith. For such believers, the rite is less a single event than a continuing reference point for their identity and their relationship with God.\n\nFor the Christian community, Baptism strengthens shared identity and responsibility. The congregation witnesses the rite, welcomes the new member and accepts responsibility for supporting that person's growth in faith. In Catholic teaching, Baptism is one of three sacraments of Christian initiation, together with Confirmation and the Eucharist, which places the new Christian within the community's worship. Baptism also creates a bond that extends across denominations: many churches recognise one another's baptisms when the Trinitarian formula is used, which allows Christians of different traditions to share a common identity. The rite therefore carries the community's memory of Jesus and its hope in his promises into each generation.\n\nA balanced assessment must also acknowledge limits. Churches disagree on whether Baptism effects salvation, is a sign of God's grace received through faith, or is a symbol of a decision already made. This disagreement shapes the meaning of the rite for the individual. Some believers who were baptised as infants may feel that the rite was their parents' choice rather than their own, and may seek a later baptism by immersion. The community may also be divided over infant or believer's baptism, and some churches accept only baptisms performed with the Trinitarian formula. For some people, Baptism may therefore be an important family ritual rather than a practice that deeply shapes faith.\n\nOn balance, Baptism is highly significant for both the individual and the Christian community, because it expresses belief in salvation and new life while binding the believer to the body of the church. Its significance for the individual is strongest when the rite is followed by a life of prayer, worship and service, and its significance for the community is strongest when the congregation supports the newly baptised person. The limits of the practice do not remove its significance, but they show that Baptism sustains faith most effectively when its meaning is renewed through teaching, participation and the ongoing commitment of believers.",
                         "feedback": "Sustained and balanced: significance for the individual and the community is weighed separately, the rite is tied to salvation and the Trinity, and the judgement acknowledges denominational limits.",
                         "band": 6
                       },
@@ -25252,7 +25252,7 @@
                         "id": "prompt-sr1-hsc-2026-13c-n3-s2",
                         "source": "AI",
                         "mark": 11,
-                        "answer": "Baptism is an important practice in Christianity. It involves using water and saying the words of the Trinitarian formula, the Father, the Son and the Holy Spirit. Churches differ in how they perform it, with infants baptised in Catholic and Anglican churches and adults often baptised by immersion in Baptist churches.\n\nFor the individual, Baptism is significant because it shows that a person has become a Christian. It is understood as washing away sin and giving the person new life in Christ. Parents and godparents make promises for infants, and adults make their own declaration of faith. Baptism helps people feel that they belong to God and that they have a purpose in life. Some Christians remember their baptism as the most important day of their lives, and this memory can encourage them when they struggle with faith.\n\nFor the Christian community, Baptism is significant because the church welcomes the new member. The congregation sees the ceremony and the person joins the church, which helps the church grow. Baptism gives Christians a shared identity and links them to Jesus and to the early church. It also shows that Christians are part of one body, so the community takes some responsibility for the new member.\n\nBaptism expresses several Christian beliefs, especially about salvation and the Trinity. The rite reminds believers of the death and resurrection of Jesus. Christians see it as a sign of God's grace, and it is an action that people can remember and talk about with others.\n\nHowever, Christians do not all agree about the meaning of Baptism. Some see it as a symbol, while others believe it has a real effect on salvation. Some people who were baptised as babies may later choose baptism as adults, which shows that the practice is understood differently. Because of these differences, the significance of Baptism varies between churches.\n\nOverall, Baptism is important for individuals and for the Christian community because it marks membership and expresses belief. Its meaning depends on how each church understands it, and the practice is most meaningful when it is connected to a life of worship. Christians who see Baptism in this way often link it to a commitment to service within the congregation and to the wider world.",
+                        "answer": "Baptism is an important practice in Christianity. It involves using water and saying the words of the Trinitarian formula, the Father, the Son and the Holy Spirit. Churches differ in how they perform it, with infants baptised in Catholic and Anglican churches and adults often baptised by immersion in Baptist churches.\n\nFor the individual, Baptism is significant because it shows that a person has become a Christian. It is understood as washing away sin and giving the person new life in Christ. Parents make promises for infants, and adults make their own declaration of faith. Baptism helps people feel that they belong to God and that they have a purpose in life. Some Christians remember their baptism as the most important day of their lives, and this memory can encourage them when they struggle with faith.\n\nFor the Christian community, Baptism is significant because the church welcomes the new member. The congregation sees the ceremony and the person joins the church, which helps the church grow. Baptism gives Christians a shared identity and links them to Jesus and to the early church. It also shows that Christians are part of one body, so the community takes some responsibility for the new member.\n\nBaptism expresses several Christian beliefs, especially about salvation and the Trinity. The rite reminds believers of the death and resurrection of Jesus. Christians see it as a sign of God's grace, and it is an action that people can remember and talk about with others.\n\nHowever, Christians do not all agree about the meaning of Baptism. Some see it as a symbol, while others believe it has a real effect on salvation. Some people who were baptised as babies may later choose baptism as adults, which shows that the practice is understood differently. Because of these differences, the significance of Baptism varies between churches.\n\nOverall, Baptism is important for individuals and for the Christian community because it marks membership and expresses belief. Its meaning depends on how each church understands it, and the practice is most meaningful when it is connected to a life of worship. Christians who see Baptism in this way often link it to a commitment to service within the congregation and to the wider world.",
                         "feedback": "Relevant but partly descriptive: significance is named for both individual and community, though the judgement is only partly supported.",
                         "band": 4
                       },
@@ -25307,28 +25307,28 @@
                     ],
                     "markerNotes": [
                       "A strong outline names a specific body or campaign, such as the Brahmo Sabha or the campaign against sati, and gives the date or the issue addressed.",
-                      "Roy argued from the Upanishads, so top answers explain that he drew on Hindu scripture to reform practice, and may note that some Hindus rejected his reforms.",
+                      "Roy argued from the Upanishads, so top answers explain that he drew on Hindu scripture to reform practice.",
                       "Accept a dated, specific contribution even if the answer does not name every reform."
                     ],
                     "commonStudentErrors": [
                       "Stating that Ram Mohan Roy invented monotheism rather than drawing on the Upanishads.",
                       "Describing his life story without naming any contribution to Hinduism.",
-                      "Confusing Ram Mohan Roy with Ramakrishna, who was a different figure."
+                      "Confusing Ram Mohan Roy with Ramakrishna."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-12-hinduism-1-1-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Ram Mohan Roy (1772–1833) contributed to Hinduism through reform. In 1828 he founded the Brahmo Sabha, a monotheistic body, and he argued that the Upanishads taught monotheism rather than image worship. He also campaigned against sati, the practice of widow immolation, which was outlawed in 1829.",
-                        "feedback": "Outlines two specific contributions, the Brahmo Sabha and the campaign against sati, each with accurate dates and a link to the Upanishads.",
+                        "answer": "Ram Mohan Roy (1772–1833) contributed to Hinduism through reform. In 1828 he launched the Brahmo Sabha, and he drew on the Upanishads to preach the unity of God. He also campaigned against sati, the practice of burning widows on their husband's funeral pyre, and the Bengal Sati Regulation of 1829 banned it.",
+                        "feedback": "Outlines two specific contributions, the Brahmo Sabha and the campaign against sati, each with dates and a link to the Upanishads.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-12-hinduism-1-1-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Ram Mohan Roy founded the Brahmo Sabha, a monotheistic body that rejected image worship.",
+                        "answer": "Ram Mohan Roy launched the Brahmo Sabha, a religious body.",
                         "feedback": "Identifies one contribution correctly, but gives no date, detail of its aims or link to the Upanishads.",
                         "band": 1
                       },
@@ -25363,12 +25363,12 @@
                     ],
                     "markerNotes": [
                       "The stem asks how a contribution happened, so link Gandhi's reading of the Gita and ahimsa to his method of nonviolent action rather than only listing his campaigns.",
-                      "Credit satyagraha as Gandhi's term for a method built on truth and ahimsa, and accept reference to his commentary on the Gita without quoting it.",
+                      "Credit satyagraha as Gandhi's method of nonviolent action, launched in South Africa in 1906, and accept reference to his commentary on the Gita without quoting it.",
                       "Top answers note that the Gita is set on a battlefield, so other readings of it are possible."
                     ],
                     "commonStudentErrors": [
-                      "Listing Gandhi's campaigns, such as the Salt March, without connecting them to Hindu teaching.",
-                      "Claiming Gandhi invented ahimsa, which predates him in Hindu and Jain teaching.",
+                      "Listing Gandhi's campaigns without connecting them to Hindu teaching.",
+                      "Claiming Gandhi invented ahimsa, which was part of Hindu teaching long before him.",
                       "Describing the Bhagavad Gita as a simple text about pacifism without considering its battlefield setting."
                     ],
                     "sampleAnswers": [
@@ -25376,7 +25376,7 @@
                         "id": "prompt-sr1-12-hinduism-1-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Mohandas Gandhi contributed to Hindu thought by reinterpreting the Bhagavad Gita, which he called the Gospel of Selfless Action, as a guide to public conduct. He read its teaching of action without attachment to the fruits of action as a companion to his nonviolent movement for social justice. He combined ahimsa with satya, or truth, to develop satyagraha, a method of nonviolent action that he launched in South Africa in 1906. This gave Hindu ethical teaching a practical form in public life. Critics noted that the Gita is set on a battlefield and allows other readings, so Gandhi's interpretation was one among several. His reading also made the Gita a text that could support public, nonviolent resistance.",
+                        "answer": "Mohandas Gandhi contributed to Hindu thought by reinterpreting the Bhagavad Gita, which he called the Gospel of Selfless Action. He read its teaching of action without attachment to the fruits of action as a companion to his nonviolent movement for social justice. Ahimsa was an accepted and primary duty even before the Gita age, and Gandhi applied it through satyagraha, a method of nonviolent action that he launched in South Africa in 1906. This gave Hindu ethical teaching a practical form in public life. The Gita is set on a battlefield at the onset of the Kurukshetra War, so Gandhi's reading is one among several possible interpretations. His reading also made the Gita a text that could support public, nonviolent resistance.",
                         "feedback": "Analyses how Gandhi's reading of the Gita and ahimsa shaped satyagraha, and notes that other readings of the Gita exist.",
                         "band": 4
                       },
@@ -25392,7 +25392,7 @@
                         "id": "prompt-sr1-12-hinduism-1-1-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Gandhi used nonviolence in his campaigns against British rule.",
+                        "answer": "Gandhi used nonviolence in his campaigns against colonial rule.",
                         "feedback": "Describes a fact about Gandhi without connecting it to the Gita or ahimsa.",
                         "band": 1
                       }
@@ -26364,8 +26364,8 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "Strong answers connect a reform, such as the rejection of idol worship or the campaign against sati, to a visible change in Hindu practice or belief.",
-                      "Credit awareness that the reform was contested, and that many Hindus rejected Ram Mohan Roy's views."
+                      "Strong answers connect a reform, such as the rejection of idol worship or the 1829 ban on sati, to a visible change in Hindu practice or belief.",
+                      "Credit awareness that the reform was debated, and that adherents may hold differing views about Ram Mohan Roy's reforms."
                     ],
                     "commonStudentErrors": [
                       "Listing Ram Mohan Roy's reforms without describing their impact on Hindus.",
@@ -26377,7 +26377,7 @@
                         "id": "prompt-sr1-hsc-2026-14b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The reform movement led by Ram Mohan Roy had a lasting impact on Hinduism by challenging practices that he saw as departures from its scriptures. Drawing on the Upanishads, he preached the unity of God and opposed idol worship. Through the Brahmo Sabha, which he helped to found in Calcutta in 1828, he opposed image worship. He also campaigned against sati, the burning or burying alive of Hindu widows, which the British banned in 1829 through the Bengal Sati Regulation, making it illegal across British India.",
+                        "answer": "The reform movement led by Ram Mohan Roy had a lasting impact on Hinduism by challenging practices that he saw as departures from its scriptures. Drawing on the Upanishads, he revived the pure and ethical principles of the Vedanta school, and he campaigned against idolatry, or idol worship. He helped to found the Brahmo Sabha in 1828, the precursor of the Brahmo Samaj. The Bengal Sati Regulation of 1829 then declared sati, the burning or burying alive of Hindu widows, illegal and punishable by the criminal courts.",
                         "feedback": "Meets the 4-mark row: describes specific reforms and links them to changes in Hindu belief and practice, using Upanishads and sati accurately.",
                         "band": 2
                       },
@@ -26385,7 +26385,7 @@
                         "id": "prompt-sr1-hsc-2026-14b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Ram Mohan Roy opposed idol worship and sati, which changed some Hindu practices.",
+                        "answer": "Ram Mohan Roy opposed idol worship, and the British banned sati in 1829, which changed some Hindu practices.",
                         "feedback": "Meets the 2-mark row: outlines two reforms but does not explain how they affected Hindu belief or practice in detail.",
                         "band": 1
                       },
@@ -27408,7 +27408,7 @@
                     ],
                     "markerNotes": [
                       "Explain darshan, puja and prasad in terms of devotion, not only as ritual steps.",
-                      "Assess the community role of the practice, such as festivals, priests and seva, with specific evidence.",
+                      "Assess the community role of the practice, such as festivals and priests, with specific evidence.",
                       "Make a judgement about how central the practice is, recognising diversity within Hinduism."
                     ],
                     "commonStudentErrors": [
@@ -27421,7 +27421,7 @@
                         "id": "prompt-sr1-hsc-2026-14c-n3-s1",
                         "source": "AI",
                         "mark": 20,
-                        "answer": "Temple worship is one of the most significant practices in Hinduism because it brings together personal devotion and the shared life of the Hindu community. Hindu temples, known as mandirs, are regarded by many Hindus as places where the divine is present in the murti, the image of a deity, and where devotees can encounter that presence through puja. This response evaluates the extent to which temple worship supports the devotion of the individual and sustains the Hindu community. It concludes that its significance is substantial, but that it depends on the tradition, the region and the sincerity with which the rites are approached.\n\nTemple worship expresses central Hindu beliefs. Hinduism teaches that Brahman, the ultimate reality, is present in many forms, and that many Hindus understand deities such as Vishnu, Shiva and the Goddess as manifestations of that reality. Devotion (bhakti) is a central path to spiritual fulfilment, and worship in the temple gives it concrete form. The offerings of flowers, water, fruit, incense and lamps made during puja reflect the belief that the deity receives the devotee's gifts. Rituals such as arati, the waving of lamps before the image, express reverence and light, and link worship to the wider Hindu understanding of dharma and moksha. Temple worship therefore makes abstract beliefs visible and personal.\n\nFor the individual, the temple offers a space for personal devotion. Darshan, the act of seeing and being seen by the deity, is a central experience: devotees believe that gazing upon the image brings blessing and a sense of the divine's presence. Prasad, the food that has been offered and is then shared, gives a tangible sign of divine grace. Many Hindus also perform puja at home, but the temple allows a more intense encounter with the deity and a moment of reflection away from daily responsibilities. Through regular worship, the individual may cultivate humility, gratitude and self-discipline, which Hindus associate with dharma and progress towards moksha. For many devotees, the temple becomes a place to return to at key moments of life, such as the start of a new venture or a time of grief, which gives the practice a lasting personal meaning.\n\nFor the Hindu community, temple worship is a centre of social and cultural life. Temples host festivals such as Diwali and Janmashtami, bringing families and neighbours together for shared celebrations, and they support seva, voluntary service offered to the divine, that helps those in need. Priests, known as pujaris, maintain the rituals and teach the next generation the forms of worship, stories and language of their tradition. Because many temples are built and supported by the community, they also express collective identity, particularly for Hindus living outside India, where the temple may be the main place where shared rites, music and language are preserved. In this way, the practice sustains the community as much as the individual.\n\nYet the significance of temple worship has limits. Hindu practice is diverse: Vaishnava, Shaiva and Shakta traditions emphasise different deities and rites, and many Hindus worship mainly at home or at domestic shrines rather than at temples. Some Hindus may regard external rites as secondary to inner knowledge (jnana) or disciplined meditation, which can lead them to see temple attendance as less central to spiritual life. Access may also be uneven, since some families live far from a temple or face costs that make regular worship difficult. These factors suggest that temple worship is highly significant for many, but not uniformly so.\n\nIn evaluation, temple worship is a deeply significant practice that expresses core beliefs and nurtures both individual devotion and communal identity. Its strongest influence occurs when the devotee's darshan and bhakti are carried into daily conduct and service, and when the temple community passes its rites and values to younger generations. Its limits do not diminish its importance, but they show that the practice's meaning depends on the devotee's understanding and the community's capacity to sustain it. On balance, temple worship is a vital practice that connects the individual to the divine and binds the Hindu community together.",
+                        "answer": "Temple worship is one of the most significant practices in Hinduism because it brings together personal devotion and the shared life of the Hindu community. Hindu temples, known as mandirs, are regarded by many Hindus as places where the divine is present in the murti, the image of a deity, and where devotees can encounter that presence through puja. This response evaluates the extent to which temple worship supports the devotion of the individual and sustains the Hindu community. It concludes that its significance is substantial, but that it depends on the tradition, the region and the sincerity with which the rites are approached.\n\nTemple worship expresses central Hindu beliefs. Hinduism teaches that Brahman, the ultimate reality, is present in many forms, and that many Hindus understand deities such as Vishnu, Shiva and the Goddess as manifestations of that reality. Devotion (bhakti) is a central path to spiritual fulfilment, and worship in the temple gives it concrete form. The offerings of water, flowers and incense made during puja reflect the belief that the deity receives the devotee's gifts. Rituals such as arati, in which a lamp is circulated around the deity, express reverence and light, and link worship to the wider Hindu understanding of dharma and moksha. Temple worship therefore makes abstract beliefs visible and personal.\n\nFor the individual, the temple offers a space for personal devotion. Darshan, the act of seeing and being seen by the deity, is a central experience: devotees believe that gazing upon the image brings blessing and a sense of the divine's presence. Prasad, the food that has been offered and is then shared, gives a tangible sign of divine grace. Many Hindus also perform puja at home, but the temple allows a more intense encounter with the deity and a moment of reflection away from daily responsibilities. Through regular worship, the individual may cultivate humility, gratitude and self-discipline, which Hindus associate with dharma and progress towards moksha. For many devotees, the temple becomes a place to return to at key moments of life, such as the start of a new venture or a time of grief, which gives the practice a lasting personal meaning.\n\nFor the Hindu community, temple worship is a centre of social and cultural life. Temples host festivals such as Diwali, bringing families and neighbours together for shared celebrations. Priests, known as pujaris, serve in the temple. Because many temples are built and supported by the community, they also express collective identity, particularly for Hindus living outside India, where the temple may be the main place where shared rites, music and language are preserved. In this way, the practice sustains the community as much as the individual.\n\nYet the significance of temple worship has limits. Hindu practice is diverse: Vaishnava, Shaiva and Shakta traditions emphasise different deities and rites, and many Hindus worship mainly at home or at domestic shrines rather than at temples. Some Hindus may regard external rites as secondary to inner knowledge (jnana) or disciplined meditation, which can lead them to see temple attendance as less central to spiritual life. Access may also be uneven, since some families live far from a temple or face costs that make regular worship difficult. These factors suggest that temple worship is highly significant for many, but not uniformly so.\n\nIn evaluation, temple worship is a deeply significant practice that expresses core beliefs and nurtures both individual devotion and communal identity. Its strongest influence occurs when the devotee's darshan and bhakti are carried into daily conduct and service, and when the temple community passes its rites and values to younger generations. Its limits do not diminish its importance, but they show that the practice's meaning depends on the devotee's understanding and the community's capacity to sustain it. On balance, temple worship is a vital practice that connects the individual to the divine and binds the Hindu community together.",
                         "feedback": "Sustained and balanced: the answer evaluates the practice for the devotee and the community, uses Hindu terms accurately, and weighs its limits in a supported conclusion.",
                         "band": 6
                       },
@@ -27429,7 +27429,7 @@
                         "id": "prompt-sr1-hsc-2026-14c-n3-s2",
                         "source": "AI",
                         "mark": 11,
-                        "answer": "Temple worship is an important practice in Hinduism. Hindus go to the mandir to worship the deities, and in the temple they make offerings of flowers, fruit and lamps during puja. The image of the god or goddess is the focus of worship, and the devotee may receive prasad after the puja.\n\nFor the individual, temple worship is significant because it allows personal devotion to the deity. When people go to the temple, they perform darshan, which means seeing the god and being seen by the god. This can give them peace and help them feel close to God. Many people visit the temple on special days, and they may pray for their families. Temple worship also helps individuals develop good qualities such as humility and gratitude, which connect to dharma.\n\nFor the Hindu community, temple worship is significant because it brings people together. Families and neighbours attend festivals such as Diwali at the temple, and the temple provides a place for children to learn stories and customs. Priests look after the temple and teach the traditions. Temples also help Hindus living overseas keep their culture alive, because the temple is a place where language and music are shared. Festival days often bring together people of different ages, so older members can pass on stories and customs to the young.\n\nTemple worship expresses beliefs such as devotion, the presence of the divine and the belief that the gods accept offerings. It makes these beliefs visible in an action that people can share with others, and this is part of why it is significant.\n\nBut not all Hindus worship at temples. Some people worship mainly at home, and some traditions focus more on meditation or knowledge. This means that temple worship is important for many people but not for everyone, and its meaning may vary with the tradition a person follows. Hindus who practise at home often describe their daily puja as the core of their devotion, with temple visits seen as special occasions.\n\nOverall, temple worship is significant for individual devotees and the Hindu community because it expresses belief and brings people together, although it is not the only way Hindus practise their faith.",
+                        "answer": "Temple worship is an important practice in Hinduism. Hindus go to the mandir to worship the deities, and in the temple they make offerings of flowers, water and incense during puja. The image of the god or goddess is the focus of worship, and the devotee may receive prasad after the puja.\n\nFor the individual, temple worship is significant because it allows personal devotion to the deity. When people go to the temple, they perform darshan, which means seeing the god and being seen by the god. This can give them peace and help them feel close to God. Many people visit the temple on special days, and they may pray for their families. Temple worship also helps individuals develop good qualities such as humility and gratitude, which connect to dharma.\n\nFor the Hindu community, temple worship is significant because it brings people together. Families and neighbours attend festivals such as Diwali at the temple, and the temple provides a place for children to learn stories and customs. Priests look after the temple. Temples also help Hindus living overseas keep their culture alive, because the temple is a place where language and music are shared. Festival days often bring together people of different ages, so older members can pass on stories and customs to the young.\n\nTemple worship expresses beliefs such as devotion, the presence of the divine and the belief that the gods accept offerings. It makes these beliefs visible in an action that people can share with others, and this is part of why it is significant.\n\nBut not all Hindus worship at temples. Some people worship mainly at home, and some traditions focus more on meditation or knowledge. This means that temple worship is important for many people but not for everyone, and its meaning may vary with the tradition a person follows. Hindus who practise at home often describe their daily puja as the core of their devotion, with temple visits seen as special occasions.\n\nOverall, temple worship is significant for individual devotees and the Hindu community because it expresses belief and brings people together, although it is not the only way Hindus practise their faith.",
                         "feedback": "Relevant but partly descriptive: individual and community significance are both named, with a partly supported judgement and some general statements.",
                         "band": 4
                       },
@@ -28189,7 +28189,7 @@
                         "id": "prompt-sr1-hsc-2026-15a-n2-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Al-Ghazali (c. 1056 to 1111) made two distinct contributions. His contribution to the development of Islam was intellectual. In Ihya' 'Ulum al-Din (The Revival of the Religious Sciences), he brought Sufism together with Sunni theology, so mystical practice could be discussed within mainstream Islam. His critique of the philosophers in Tahafut al-Falasifa (The Incoherence of the Philosophers) refuted twenty positions of falsafa. He also accepted demonstration (burhan) as a method of reasoning, which encouraged later work in logic and metaphysics. His contribution to the expression of Islam by adherents was practical and personal. Through the Ihya' he offered a comprehensive guide to ethical behaviour in the everyday life of Muslims, which shaped how ordinary believers practise their faith. Its ethics move close to Sufi attitudes, so the mystical path shaped everyday conduct. The first contribution shaped scholars and ideas; the second shaped the daily lives of believers.",
+                        "answer": "Al-Ghazali (c. 1056 to 1111) made two distinct contributions. His contribution to the development of Islam was intellectual. In Ihya' 'Ulum al-Din (The Revival of the Religious Sciences), he fused Sufi ethics with the ethics of the philosophers, criticised a Sunni ethics confined to sharia compliance, and added the discipline of the soul. In Tahafut al-Falasifa (The Incoherence of the Philosophers) he examined twenty key teachings of the falasifa, condemning three as religiously dangerous. He also accepted demonstration (burhan) as a method of reasoning, which led to a more refined epistemology and to a flowering of Aristotelian logic and metaphysics. His contribution to the expression of Islam by adherents was practical and personal. Through the Ihya' he offered a comprehensive guide to ethical behaviour in the everyday life of Muslims, which shaped how ordinary believers practise their faith. Its ethics move close to Sufi attitudes, so the mystical path shaped everyday conduct. The first contribution shaped scholars and ideas; the second shaped the daily lives of believers.",
                         "feedback": "Meets the 6-mark row: it separates the development contribution from the expression contribution, explains each with accurate detail and terms, and draws the difference clearly.",
                         "band": 4
                       },
@@ -28197,7 +28197,7 @@
                         "id": "prompt-sr1-hsc-2026-15a-n2-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Al-Ghazali's Ihya' 'Ulum al-Din combined Sufi spirituality with Sunni theology, which shaped the development of Islamic thought. His guide to ethical behaviour in everyday Muslim life affected how ordinary Muslims practise their faith. The first contribution concerns scholars and ideas, and the second concerns the worship of believers, although the two overlap.",
+                        "answer": "Al-Ghazali's Ihya' 'Ulum al-Din merged Sufi ethics with the ethics of the philosophers, which shaped the development of Islamic thought. His guide to ethical behaviour in everyday Muslim life affected how ordinary Muslims practise their faith. The first contribution concerns scholars and ideas, and the second concerns the worship of believers, although the two overlap.",
                         "feedback": "Meets the 4-mark row: it differentiates the two contributions and gives some detail on each. It could sharpen the distinction and give a specific example of the everyday conduct he encouraged.",
                         "band": 3
                       },
@@ -28205,7 +28205,7 @@
                         "id": "prompt-sr1-hsc-2026-15a-n2-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Al-Ghazali was a Muslim scholar who wrote books about Islam and Sufism. Many Muslims read his work and tried to live a good life.",
+                        "answer": "Al-Ghazali was a Muslim scholar who wrote Ihya' 'Ulum al-Din and Tahafut al-Falasifa. His writings influenced how Muslims lived their faith.",
                         "feedback": "Meets the 2-mark row: general statements about al-Ghazali's work, with no separation of development from expression.",
                         "band": 2
                       }
@@ -28547,7 +28547,7 @@
                         "id": "prompt-sr1-hsc-2026-15b-n3-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Sayyid Maududi (1903 to 1979) had a major impact on Islam through his founding of the Jamaat-e-Islami movement. His writings, including his commentary on the Qur'an, presented Islam as a complete way of life that includes government and law. This encouraged many Muslims to see their faith as a guide for political action, and his idea of an Islamic state influenced later political Islam. Many Muslim scholars, however, have disagreed with his views.",
+                        "answer": "Sayyid Maududi (1903 to 1979) had a major impact on Islam through his founding of the Jamaat-e-Islami movement in August 1941. His six-volume translation and commentary of the Qur'an, Tafhim al-Qur'an, took him many years to write. He also set out the idea of an Islamic state, which recognises the sovereignty of God as the source of all law. Many Muslim scholars, however, have disagreed with his views.",
                         "feedback": "Meets the 3-mark row: it outlines the impact through a named movement and named ideas, and notes that the impact was contested.",
                         "band": 2
                       },
@@ -28555,7 +28555,7 @@
                         "id": "prompt-sr1-hsc-2026-15b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Maududi founded the Jamaat-e-Islami and wrote that Islam covers government as well as personal worship. This influenced some Muslims to become politically active.",
+                        "answer": "Maududi founded the Jamaat-e-Islami in 1941 and wrote about an Islamic state in which God is the source of all law. His views were disputed by many Muslim scholars.",
                         "feedback": "Meets the 2-mark row: it identifies a relevant impact with limited detail and does not say who was affected or how far.",
                         "band": 1
                       },
@@ -28563,7 +28563,7 @@
                         "id": "prompt-sr1-hsc-2026-15b-n3-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Maududi was a Muslim writer who wrote many books about Islam.",
+                        "answer": "Maududi was a Muslim scholar who wrote a commentary on the Qur'an.",
                         "feedback": "Meets the 1-mark row: a general statement about Maududi's work with no impact on Islam stated.",
                         "band": 1
                       }
@@ -29537,7 +29537,7 @@
                         "id": "prompt-sr1-12-islam-1-12-n0-n2-s1",
                         "source": "AI",
                         "mark": 20,
-                        "answer": "Hajj is one of the most significant practices in Islam. It is the pilgrimage to Mecca that Muslims who are able are required to undertake at least once in their lives, and it is one of the Five Pillars of Islam. Performed in the month of Dhu al-Hijjah, Hajj draws large numbers of Muslims from many nations to the holy city each year. This response discusses the extent to which Hajj shapes the faith of the individual and strengthens the Muslim community. It argues that its significance for both is substantial, though it is not equally available to every believer.\n\nHajj expresses the central beliefs of Islam. It affirms tawhid, the oneness of God, since all pilgrims perform the same rites regardless of status. The rites recall the story of Ibrahim (Abraham), his wife Hajar and their son Isma'il, and the pilgrim's circling of the Kaaba reflects the belief that God is at the centre of life. The state of ihram, in which men wear two plain, unstitched white garments and women wear their ordinary clothing, without a special garment, expresses submission (islam) to God's will. Hajj thus makes the Islamic teaching of submission, devotion and unity visible in bodily action, and links the practice to the wider faith that God guides believers through revelation.\n\nFor the individual, Hajj is a profound act of repentance and renewal. Pilgrims seek forgiveness, reflect on their conduct and commit to a more faithful life afterwards. The rites demand patience and humility: pilgrims endure crowds, heat and physical effort, and many describe the experience as a turning point. Because all male pilgrims wear the same simple garments, wealth and status are set aside, and the pilgrim stands before God as an equal. Hajj also strengthens personal discipline, since pilgrims must refrain from certain behaviours during the pilgrimage. For many believers, completing Hajj is the fulfilment of a lifelong duty and a source of spiritual confidence. Many Muslims describe the completed pilgrimage as a memory that continues to guide their prayers and conduct long after they return home.\n\nFor the Muslim community, Hajj is a powerful expression of the ummah, the worldwide community of believers. Pilgrims from many countries, speaking different languages and coming from different social backgrounds, perform identical rites side by side, and this shared experience reinforces the sense that Muslims are one community. Eid al-Adha, which follows the Hajj, is celebrated by Muslims around the world, including those who are not on pilgrimage, and the sacrifice associated with it is shared with family, friends and the poor. The pilgrimage also sustains local communities, as those who have returned from it may share their experience and encourage others in their faith.\n\nA balanced evaluation must also acknowledge limits. Hajj is not available to all: cost, health, age and visa quotas mean that many believers cannot go, and some may feel that the practice is a privilege of the wealthy. Some Muslims also question whether the spiritual purpose of Hajj can be overshadowed by tourism or by the crowds. Scholars and believers differ on how the rites should be interpreted, and some Muslims may focus instead on the ethical teachings of the Qur'an and Sunnah, regarding these as more central to daily faith than a single journey. These views suggest that the significance of Hajj is shaped by access and by interpretation.\n\nOn balance, Hajj is highly significant for both the individual and the Muslim community. For the individual, it offers repentance, submission and renewed commitment to God; for the community, it expresses the unity of the ummah and reinforces the shared beliefs of tawhid and submission across national boundaries. Its significance is greatest when pilgrims carry the humility and equality of the pilgrimage into their everyday conduct. Its limits, particularly the question of access, do not remove its importance, but they show that the practice sustains faith most fully when it is understood as a spiritual duty and not only as a journey.",
+                        "answer": "Hajj is one of the most significant practices in Islam. It is the pilgrimage to Mecca that Muslims who are able are required to undertake at least once in their lives, and it is one of the Five Pillars of Islam. Performed in the month of Dhu al-Hijjah, Hajj draws large numbers of Muslims from many nations to the holy city each year. This response discusses the extent to which Hajj shapes the faith of the individual and strengthens the Muslim community. It argues that its significance for both is substantial, though it is not equally available to every believer.\n\nHajj expresses the central beliefs of Islam. It affirms tawhid, the oneness of God, since all pilgrims perform the same rites regardless of status. The rites recall the story of Ibrahim (Abraham), his wife Hajar and their son Isma'il, and the pilgrim's circling of the Kaaba reflects the belief that God is at the centre of life. The state of ihram, in which men wear two plain, unstitched white garments and women wear their ordinary clothing, without a special garment, expresses submission (islam) to God's will. Hajj thus makes the Islamic teaching of submission, devotion and unity visible in bodily action, and links the practice to the wider faith that God guides believers through revelation.\n\nFor the individual, Hajj is a profound act of repentance and renewal. Pilgrims seek forgiveness, reflect on their conduct and commit to a more faithful life afterwards. The rites demand patience and humility: pilgrims endure crowds, heat and physical effort, and many describe the experience as a turning point. Because all male pilgrims wear the same simple garments, wealth and status are set aside, and the pilgrim stands before God as an equal. Hajj also strengthens personal discipline. For many believers, completing Hajj is the fulfilment of a lifelong duty and a source of spiritual confidence. Many Muslims describe the completed pilgrimage as a memory that continues to guide their prayers and conduct long after they return home.\n\nFor the Muslim community, Hajj is a powerful expression of the ummah, the community of believers. Pilgrims from many countries, speaking different languages and coming from different social backgrounds, perform identical rites side by side, and this shared experience reinforces the sense that Muslims are one community. Eid al-Adha, which follows the Hajj, is celebrated by Muslims around the world, including those who are not on pilgrimage, and the sacrifice associated with it is shared with family, friends and the poor. The pilgrimage also sustains local communities, as those who have returned from it may share their experience and encourage others in their faith.\n\nA balanced evaluation must also acknowledge limits. Hajj is not available to all: cost, health and visa quotas mean that many believers cannot go, and some may feel that the practice is a privilege of the wealthy. Some Muslims also question whether the spiritual purpose of Hajj can be overshadowed by tourism or by the crowds. Scholars and believers differ on how the rites should be interpreted, and some Muslims may focus instead on the ethical teachings of the Qur'an and Sunnah, regarding these as more central to daily faith than a single journey. These views suggest that the significance of Hajj is shaped by access and by interpretation.\n\nOn balance, Hajj is highly significant for both the individual and the Muslim community. For the individual, it offers repentance, submission and renewed commitment to God; for the community, it expresses the unity of the ummah and reinforces the shared beliefs of tawhid and submission across national boundaries. Its significance is greatest when pilgrims carry the humility and equality of the pilgrimage into their everyday conduct. Its limits, particularly the question of access, do not remove its importance, but they show that the practice sustains faith most fully when it is understood as a spiritual duty and not only as a journey.",
                         "feedback": "Sustained and balanced: significance for the individual and the community is linked to tawhid, submission and the ummah, and the judgement weighs access and interpretation.",
                         "band": 6
                       },
@@ -29958,7 +29958,7 @@
                         "id": "prompt-sr1-12-judaism-1-4-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Maimonides (1138–1204) is a person whose school of thought shaped Judaism through reason and law. His key ideas include the Mishneh Torah, a fourteen-volume compendium of Jewish law that systematised the commandments. He also listed the Thirteen Principles of Faith, including belief in God's existence and unity. In the Guide for the Perplexed, he used reason to interpret Torah passages about God.",
+                        "answer": "Maimonides (1138–1204) is a person whose school of thought shaped Judaism through reason and law. His key ideas include the Mishneh Torah, a fourteen-volume compendium of Jewish law. He also listed thirteen principles that he considered binding on every Jew. In the Guide for the Perplexed, completed in 1190, he offered a philosophical treatment of Jewish thought and practice.",
                         "feedback": "Names a person and outlines three accurate ideas with specific works, which meets the top row.",
                         "band": 2
                       },
@@ -30186,7 +30186,7 @@
                         "id": "prompt-sr1-12-judaism-1-6-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "In Judaism, bal tashchit, the prohibition against wanton destruction, is one of the sources of ethical teaching on the environment. Its Torah basis is Deuteronomy 20:19, which forbids destroying fruit trees during a siege, and rabbinic writers extended the principle to other wasteful acts. A further source is Psalm 24:1, which states that the earth belongs to God, so humans act as its stewards.",
+                        "answer": "In Judaism, bal tashchit, the prohibition against wanton destruction, is one of the sources of ethical teaching on the environment. Its Torah basis is Deuteronomy 20:19, which forbids destroying fruit trees during a siege, and rabbinic writers extended the principle to other wasteful acts. Maimonides applied it not only to trees but also to whoever breaks vessels, tears clothing or wastes food in a destructive manner.",
                         "feedback": "Outlines specific sources and links each one to the teaching on the environment.",
                         "band": 2
                       },
@@ -30202,7 +30202,7 @@
                         "id": "prompt-sr1-12-judaism-1-6-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Judaism teaches people to care for the environment.",
+                        "answer": "Judaism teaches people to avoid wasteful destruction.",
                         "feedback": "General statement with no source named.",
                         "band": 1
                       }
@@ -32181,7 +32181,7 @@
                         "id": "prompt-sr1-hsc-2026-16c-n3-s1",
                         "source": "AI",
                         "mark": 20,
-                        "answer": "Synagogue services are one of the most significant practices in Judaism because they bring together personal prayer, the study of Torah and the life of the Jewish community. The synagogue, known in Hebrew as beit knesset or house of assembly, is a place of worship, study and gathering, and services are held especially on Shabbat, the weekly day of rest, and on festivals. This response assesses the extent to which synagogue services sustain the faith of the individual and strengthen the Jewish community. It argues that their significance is substantial, although it is shaped by the tradition in which a Jew participates.\n\nSynagogue services express central Jewish beliefs. They affirm the covenant between God and the people of Israel, a relationship that Jews understand as established at Mount Sinai, where the Torah was given. The reading of the Torah scroll, which follows a set cycle of weekly portions, expresses the belief that Torah is God's revelation and that it guides daily life. Prayers such as the Shema, which affirms the oneness of God, and the Amidah, the central standing prayer, express devotion and dependence on God. Services also reflect the rabbinic principle that prayer took the place of the sacrifices of the ancient Temple after its destruction in 70 CE. Through these actions, the synagogue makes the covenant and the Torah present in communal worship.\n\nFor the individual, synagogue services provide a regular structure for prayer, reflection and study. The congregation recites the Shema and the Amidah, and the individual follows the Torah reading, which makes the words personal. Many Jews find that the services help them focus on God and on ethical responsibility, and the study that accompanies them, often through a sermon or discussion, can deepen understanding. The services also mark the rhythm of the week and the year, so that the individual is drawn back to the same texts and prayers. For many, attendance is an expression of personal identity and commitment to the mitzvot. For some, the weekly rhythm of Shabbat services gives structure to their lives and a sense of continuity with earlier generations.\n\nFor the Jewish community, the synagogue is a centre of belonging. Public prayer requires a minyan, a quorum of ten adults in most traditions, which means that individual worship becomes communal and that members depend on one another. The rabbi teaches and guides the congregation, and the hazzan, or cantor, leads much of the singing. Services bring together families, young people and elders, and reinforce shared language and tradition. Synagogues also serve as places of social support and education, and they provide a setting for life-cycle events such as naming ceremonies, bar and bat mitzvah and marriage. The practice therefore sustains the community's identity across generations.\n\nA balanced assessment must also acknowledge limits. Judaism is diverse, and Orthodox, Conservative and Reform synagogues differ in language, in the seating of men and women and in the roles given to members. Some Jews may find that a particular service does not express their beliefs, and may stop attending. Others may regard the synagogue mainly as a community institution rather than a place of personal devotion, and attend mostly for festivals. Attendance can also be affected by distance, work commitments and family circumstances. These differences show that the significance of synagogue services is real, but is not uniform across the Jewish community.\n\nOn balance, synagogue services are highly significant for both the individual and the Jewish community. For individuals, they provide structured prayer, study and a sense of identity under the covenant; for the community, they create the minyan, teach the Torah and sustain shared belonging across generations. Their significance is greatest when personal prayer and communal participation reinforce one another, and when the services are understood as an expression of the Torah's guidance for daily life. Differences between traditions and barriers to attendance limit their reach, but they do not remove the practice's central role in sustaining Jewish faith.",
+                        "answer": "Synagogue services are one of the most significant practices in Judaism because they bring together personal prayer, the study of Torah and the life of the Jewish community. The synagogue, known in Hebrew as beit knesset or house of assembly, is a place of worship, study and gathering, and services are held especially on Shabbat, the weekly day of rest. This response assesses the extent to which synagogue services sustain the faith of the individual and strengthen the Jewish community. It argues that their significance is substantial, although it is shaped by the tradition in which a Jew participates.\n\nSynagogue services express central Jewish beliefs. They affirm the Mosaic covenant between God and the Jewish people, and the Torah that God gave to Moses on Mount Sinai. The reading of the Torah scroll, which follows a set cycle of weekly portions, expresses the belief that Torah is God's revelation and that it guides daily life. Prayers such as the Shema, which affirms the oneness of God, and the Amidah, an important prayer said standing, express devotion and dependence on God. Services also reflect the teaching that prayer took the place of sacrifice after the ancient Temple was destroyed, roughly 70 CE. Through these actions, the synagogue makes the covenant and the Torah present in communal worship.\n\nFor the individual, synagogue services provide a regular structure for prayer, reflection and study. The congregation recites the Shema and the Amidah, and the individual follows the Torah reading, which makes the words personal. Many Jews find that the services help them focus on God and on ethical responsibility, and the study that accompanies them, often through a sermon or discussion, can deepen understanding. The services also mark the rhythm of the week and the year, so that the individual is drawn back to the same texts and prayers. For many, attendance is an expression of personal identity and commitment to the mitzvot. For some, the weekly rhythm of Shabbat services gives structure to their lives and a sense of continuity with earlier generations.\n\nFor the Jewish community, the synagogue is a centre of belonging. Public prayer requires a minyan, a quorum of ten adults, which means that individual worship becomes communal and that members depend on one another. The hazzan, or cantor, leads the prayer service. Services bring together families, young people and elders, and reinforce shared language and tradition. Synagogues also serve as places of social support and education. The practice therefore sustains the community's identity across generations.\n\nA balanced assessment must also acknowledge limits. Judaism is diverse, and Orthodox, Conservative and Reform synagogues differ in practice, including in the seating of men and women. Some Jews may find that a particular service does not express their beliefs, and may stop attending. Others may regard the synagogue mainly as a community institution rather than a place of personal devotion, and attend mostly for festivals. Attendance can also be affected by distance, work commitments and family circumstances. These differences show that the significance of synagogue services is real, but is not uniform across the Jewish community.\n\nOn balance, synagogue services are highly significant for both the individual and the Jewish community. For individuals, they provide structured prayer, study and a sense of identity under the covenant; for the community, they create the minyan, teach the Torah and sustain shared belonging across generations. Their significance is greatest when personal prayer and communal participation reinforce one another, and when the services are understood as an expression of the Torah's guidance for daily life. Differences between traditions and barriers to attendance limit their reach, but they do not remove the practice's central role in sustaining Jewish faith. A judgement of the practice therefore needs to weigh both the quality of personal prayer and the strength of the congregation, since a service attended only occasionally may still matter greatly to the individual who returns to it.",
                         "feedback": "Sustained and balanced: significance for individuals and the community is distinguished, linked to the covenant and Torah, and the judgement weighs differences between traditions.",
                         "band": 6
                       },
@@ -32189,7 +32189,7 @@
                         "id": "prompt-sr1-hsc-2026-16c-n3-s2",
                         "source": "AI",
                         "mark": 11,
-                        "answer": "Synagogue services are a central practice in Judaism. The synagogue is a place for prayer, Torah reading and study, and the main services are held on Shabbat and on festivals. In services, the congregation recites prayers such as the Shema and the Amidah, and the Torah scroll is read aloud.\n\nFor the individual, synagogue services are significant because they provide a regular time for prayer and reflection. A person can pray with others and learn from the Torah reading. This helps the individual feel connected to God and to Jewish history. Attending services can also show commitment to Judaism and to the mitzvot, and it can give a sense of structure to the week. Many Jews also see attendance as a way of showing solidarity with other members of the congregation, especially at life-cycle events and festivals.\n\nFor the Jewish community, synagogue services are significant because they require a minyan, which is a group of ten adults. This means that worship is shared and people need each other to pray together. The rabbi teaches the congregation and the cantor leads the singing. Synagogue services bring families together and help children learn the traditions. They also connect Jews to the covenant between God and Israel, which gives the community a common purpose.\n\nThe practice expresses Jewish beliefs in the covenant and in the Torah as God's guidance. The regular reading of the Torah shows that the teachings are still part of daily life for Jews today. The services also give members a chance to hear the same texts that Jews have read for many generations.\n\nHowever, Jews are not all the same. Orthodox, Conservative and Reform synagogues have different practices, so the experience of services varies. Some people may not attend regularly because of distance or work, and some may not feel that services are meaningful for them personally.\n\nOverall, synagogue services are significant for the individual and the Jewish community because they encourage prayer, study and belonging, although the meaning depends on the tradition a person follows.",
+                        "answer": "Synagogue services are a central practice in Judaism. The synagogue is a place for prayer, Torah reading and study, and the main services are held on Shabbat. In services, the congregation recites prayers such as the Shema and the Amidah, and the Torah scroll is read aloud.\n\nFor the individual, synagogue services are significant because they provide a regular time for prayer and reflection. A person can pray with others and learn from the Torah reading. This helps the individual feel connected to God and to Jewish history. Attending services can also show commitment to Judaism and to the mitzvot, and it can give a sense of structure to the week. Many Jews also see attendance as a way of showing solidarity with other members of the congregation.\n\nFor the Jewish community, synagogue services are significant because they require a minyan, which is a group of ten adults. This means that worship is shared and people need each other to pray together. The hazzan, or cantor, leads the prayer service. Synagogue services bring families together and help children learn the traditions. They also connect Jews to the covenant between God and Israel, which gives the community a common purpose.\n\nThe practice expresses Jewish beliefs in the covenant and in the Torah as God's guidance. The regular reading of the Torah shows that the teachings are still part of daily life for Jews today. The services also give members a chance to hear the same texts that Jews have read for many generations.\n\nHowever, Jews are not all the same. Orthodox, Conservative and Reform synagogues have different practices, so the experience of services varies. Some people may not attend regularly because of distance or work, and some may not feel that services are meaningful for them personally.\n\nOverall, synagogue services are significant for the individual and the Jewish community because they encourage prayer, study and belonging, although the meaning depends on the tradition a person follows.",
                         "feedback": "Relevant but partly descriptive: individual and community significance are both named, with a partly supported judgement and general statements about traditions.",
                         "band": 4
                       },
@@ -32197,7 +32197,7 @@
                         "id": "prompt-sr1-hsc-2026-16c-n3-s3",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Synagogue services are the main form of public worship in Judaism. The synagogue is called a beit knesset, which means house of assembly. Services are held on Shabbat and festivals, and the Torah scroll is read during them. Prayers are recited together.\n\nFor the individual, synagogue services are important because they allow people to pray and learn about the Torah. Jews may feel closer to God when they attend. Services also remind people of their identity as Jews. Some people also feel that attending services connects them to Jews around the world.\n\nFor the community, synagogue services bring people together. A minyan of ten is needed for communal prayer, so Jews depend on each other. Families attend and children learn traditions from their parents and the rabbi.\n\nSynagogue services express the belief in the covenant and in the Torah. They are a practice that is significant to Jewish life.\n\nIn conclusion, synagogue services are significant for the individual and the Jewish community because they support prayer, learning and belonging. Their importance is greatest for those who attend regularly and take part in the life of the congregation.",
+                        "answer": "Synagogue services are the main form of public worship in Judaism. The synagogue is called a beit knesset, which means house of assembly. Services are held on Shabbat, and the Torah scroll is read during them. Prayers are recited together.\n\nFor the individual, synagogue services are important because they allow people to pray and learn about the Torah. Jews may feel closer to God when they attend. Services also remind people of their identity as Jews. Some people also feel that attending services connects them to Jews around the world.\n\nFor the community, synagogue services bring people together. A minyan of ten is needed for communal prayer, so Jews depend on each other. Families attend and children learn traditions from their parents and the rabbi.\n\nSynagogue services express the belief in the covenant and in the Torah. They are a practice that is significant to Jewish life.\n\nIn conclusion, synagogue services are significant for the individual and the Jewish community because they support prayer, learning and belonging. Their importance is greatest for those who attend regularly and take part in the life of the congregation.",
                         "feedback": "Limited: the synagogue and services are described with little explanation of significance and no real judgement.",
                         "band": 3
                       }
