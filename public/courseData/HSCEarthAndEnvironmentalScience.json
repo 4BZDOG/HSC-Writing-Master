@@ -8756,7 +8756,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-2-6-n0",
-                    "question": "Describe what the magnetometer readings across the grid show about the buried magnet, and how that pattern locates the magnetic ore in the model.",
+                    "question": "Describe the pattern that magnetometer readings across the grid would be expected to show about the buried magnet, and how that pattern locates the magnetic ore in the model.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Students bury a bar magnet at one hidden point in a tray of sand. They walk a grid of marked stations over the sand with a handheld magnetometer, record the field strength at each station and then plot the readings on a map.",
@@ -9607,7 +9607,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-4-n0",
-                    "question": "Classify each of the five power sources in the scenario by the kind of location it needs, using the environmental, topographic and population data shown on the map.",
+                    "question": "Classify each of the five power sources in the scenario by the kind of location it needs, using the environmental, topographic and population factors in the scenario.",
                     "verb": "CLASSIFY",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A map shows the locations of a coal-fired station, a natural gas plant, a wind farm, a solar farm and a hydro-electric station in one region. Overlays show land elevation, rainfall, sunshine hours and population density across the same region.",
