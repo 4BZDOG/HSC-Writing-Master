@@ -234,8 +234,9 @@ import {
 // 2.135.0: 118 AI-written Ancient History questions (a 4-mark revision question and a 15-mark extended response) for the 59 dot points of Minoan Crete, Han China and Athens under Pericles left empty by hiding past HSC questions.
 // 2.136.0: 8 AI-written EAL/D questions (a 20-mark and a 5-mark question) for four dot points left without a visible question.
 // 2.137.0: HSC-style figures for app-written questions in Biology, Chemistry, Physics, Earth and Environmental Science, Geography and Economics (57 figures, scripts/figures).
-// 2.138.0: 444 AI-written Modern History questions (a 25-mark extended response and a 4-mark revision question) for the Year 12 dot points left without a visible question.
-export const DATA_VERSION = '2.138.0';
+// 2.138.0: Corrected app-written questions that pointed to a table, diagram or data the scenario did not give (17 prompts in Biology, Chemistry, Economics and Geography).
+// 2.139.0: 444 AI-written Modern History questions (a 25-mark extended response and a 4-mark revision question) for the Year 12 dot points left without a visible question.
+export const DATA_VERSION = '2.139.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

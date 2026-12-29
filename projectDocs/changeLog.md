@@ -2,9 +2,13 @@
 
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
 
-- **Added (Modern History, DATA_VERSION 2.138.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
+- **Added (Modern History, DATA_VERSION 2.139.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
 - **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
 - **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
+
+## [Unreleased] - 2026-12-29 (Text gaps: questions that pointed to a missing table, diagram or data)
+
+- **Fixed (questions, DATA_VERSION 2.138.0).** 17 app-written questions referred to a table, a diagram, a graph or "the data" that their scenario never gave, or asked for a number it did not supply. The scenarios now give the values in words, or the question now uses only what the scenario gives. Changed: boiling points for the alkanes and enthalpies of combustion for the alcohols (both marked hypothetical); the Biology leaf question (no diagram); the Biology seed-soaking and biodiversity questions; the Economics sector and public-transport questions (the market quantity was dropped, as the figure does not show it); and a Geography nitrate question (three sites, values given). Marking criteria and samples were checked against the changed values. Past HSC questions are unchanged.
 
 ## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
 
