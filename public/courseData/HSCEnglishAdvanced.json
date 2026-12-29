@@ -6211,6 +6211,61 @@
                     "hscSection": "Paper 2, Section I — Module A: Textual Conversations (20 marks). Allow about 40 minutes.",
                     "hscText": "Poetry and Poetry — Sylvia Plath, Ariel and Ted Hughes, Birthday Letters",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-21-n7",
+                    "question": "Choose a pair of texts you have studied. Evaluate how far the context and values of each author determine the perspectives and ideas presented in the two texts.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "The sample answers use Joseph Conrad's Heart of Darkness and Chinua Achebe's Things Fall Apart. Any other pair of texts you have studied is equally acceptable. _AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Evaluates with sustained precision how context and values shape the perspectives and ideas in two texts, judging the extent of that influence and whether context determines or only shapes values\n13-16 marks: Evaluates detailed relationships between context, values and ideas in both texts, with sound judgement about the limits of context as an explanation\n9-12 marks: Discusses the influence of context on values and ideas in both texts, with some analysis of language or form and relevant reference to perspectives\n5-8 marks: Identifies context and values in the texts, with some basic reference to perspectives and ideas and limited evaluation\n1-4 marks: Makes minimal reference to context or values, with basic or descriptive comment on the texts",
+                    "keywords": [
+                      "context and values",
+                      "perspectives and ideas",
+                      "influence of context",
+                      "reception of ideas",
+                      "authorial intention"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-02",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "Strong answers treat context as one force among several, testing whether it determines values or only shapes them through narrative authority and form",
+                      "Sustained comparison of the two texts' contexts is essential, not two separate summaries joined by a conclusion",
+                      "The reception of ideas is tied to a specific readership and its values, not asserted for readers in general"
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the historical background of each text without linking it to a specific value or idea in the text",
+                      "Treating context as a fixed cause, so that every value is explained away rather than evaluated",
+                      "Writing about the reception of ideas in general terms such as readers today without naming which readership and why"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-21-n7-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Context shapes values by determining what a composer can take for granted, what they are able to imagine, and whom they write to persuade. Joseph Conrad's Heart of Darkness and Chinua Achebe's Things Fall Apart are two texts that share a subject, the encounter between Europe and Africa, yet they present opposed perspectives and ideas about civilisation. The influence of context is most visible in the narrative authority each text grants its narrator, although each writer's formal choices also expose where that authority is partial. The context and values of each composer set the limits of the perspectives and ideas that text can present, so the influence of context is the first thing to test.\n\nConrad wrote Heart of Darkness at the height of European imperial expansion, drawing on his own service as a steamer captain on the Congo River. His values are those of a European who believed in the civilising mission yet was unsettled by what it had become. The novella is framed by Marlow, who tells his story to companions aboard a vessel on the Thames. This frame holds two sets of values in tension: the settled confidence of the listeners in their own order, and Marlow's recognition of the Company's brutality and the hollowness of its purpose. The Company's accountant keeps his immaculate appearance at a station where workers are dying, and the manager cares chiefly for the ivory trade. Yet Conrad locates the darkness mainly in the European mind, and the African figures remain largely silent and indistinct, so the critique is still shaped by the perspectives of a European readership.\n\nAchebe's context differs in kind. Things Fall Apart appeared in 1958, shortly before Nigeria's independence, and was written by an Igbo writer educated within the colonial system who set out to restore the complexity of Igbo society to readers taught to see it as primitive. Its values are those of a community with its own law, religion, proverbs and ancestral obligations. The narration moves between Okonkwo's personal ambition and the communal voice of Umuofia, so that a coherent world exists before the missionaries and the District Commissioner arrive. Achebe does not idealise that world. Okonkwo's rigidity, most painfully shown in his killing of Ikemefuna at the Oracle's decree despite an elder's warning, shows that tradition can be as destructive as colonial rule. This refusal to swap one simplified portrait for another is itself a product of Achebe's position as a writer between two worlds.\n\nThe most telling formal choice is the final chapter, in which the District Commissioner considers writing a book about pacifying the primitive tribes of the Lower Niger. The administrator's values become the lens through which Okonkwo's suicide will be understood, and Achebe's irony falls on that reduction. Where Conrad's frame lets Marlow qualify the imperial values of his listeners, Achebe turns colonial values back on themselves, showing that the official story distorts the world it claims to explain. Achebe's later essay, which faults Conrad for treating Africa largely as a setting for European self-examination, supports this reading.\n\nBoth novels also use a death to expose the values surrounding the protagonist. Kurtz dies at the Inner Station, and Marlow reports his last words to the reader while telling the Intended that his last word was her name, a lie that protects her idealised picture of him. Okonkwo hangs himself, and because his clan regards suicide as an abomination, his kinsmen will not touch his body, so the colonial messengers cut him down. In each case the death is interpreted by a community whose values differ from the dead man's, and the reader is invited to see the limits of that interpretation.\n\nContext also governs how each text's ideas are received, and this is where its influence becomes most sharply visible. Conrad's first readers belonged to an imperial culture, so the novella's doubts could be absorbed as a refined reflection on the moral cost of empire rather than a challenge to its legitimacy. For readers after decolonisation, the same text appears complicit in the racism it depicts, its African figures seen as the product of a European gaze. Achebe's novel, appearing as Nigeria moved towards independence, made its claim to dignity and communal coherence a statement about the future as well as the past. Audience values therefore filter a text's ideas as firmly as the author's values do.\n\nThe view that context determines values is convincing in its basic form. Conrad could not have written Achebe's novel, and Achebe's Igbo world could not have been imagined from within Conrad's frame. However, the view overstates the case if it implies that values are simply fixed by context. Heart of Darkness is itself a self-critical document in which Marlow's unease reveals values in tension with the world that produced them. Things Fall Apart, though rooted in Igbo tradition, is also formed in dialogue with the literary tradition it resists. The most sustained judgement is that context shapes values through relationships: the narrative authority a text grants, the forms it chooses and the audiences it anticipates, rather than acting as one determining force.",
+                        "feedback": "Sustained evaluation of how context shapes values through narrative authority and form, with a clear judgement that context works through relationships rather than as a single cause. Comparison is integrated throughout, and the reception of each text's ideas is analysed as shaped by the values of its readership.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-21-n7-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Context has a major influence on the values and ideas in texts. Joseph Conrad's Heart of Darkness and Chinua Achebe's Things Fall Apart both deal with contact between Europe and Africa, but they present very different ideas because each was written in a different context.\n\nConrad wrote Heart of Darkness during the period of European empire building, and he drew on his own experience working on a steamer on the Congo River. The story is told by Marlow, an Englishman who describes his journey up the river to find Kurtz, an ivory trader who has become a figure of awe to the people around him. Marlow sees the greed of the trading company and the way the European staff at the station show little concern for the sick workers. Marlow's own unease shows that a few Europeans question the Company, though none can change its methods. Conrad's values are critical of imperialism, but the African characters are given little voice, so the story is still seen from a European point of view. This shows how the author's background shapes the ideas in the book.\n\nAchebe wrote Things Fall Apart in 1958, when Nigeria was close to becoming independent from Britain. As an Igbo writer, he wanted to show that the Igbo people had their own laws, religion and history. The novel follows Okonkwo, a strong and proud man in the village of Umuofia, who fears being weak like his father. Okonkwo's values prize strength above all else, which reflects a village where status is earned through achievement. When Christian missionaries and the colonial government arrive, the village begins to break apart. Achebe's values are about respect for his own culture, and his book answers the way Africa had been portrayed in European writing.\n\nBoth texts show that context influences values. However, the texts differ in how far context limits their ideas. Conrad's European readers might have found the story disturbing while still accepting imperial ideas. Achebe's novel, by contrast, would have been read by readers living through decolonisation as a challenge to colonial views. So context shapes the ideas of each text, although the effect is not the same for each.",
+                        "feedback": "Identifies the context of both texts and links it to some values and ideas, supported by basic detail. The judgement is brief, and the final comparison is asserted rather than analysed, with little attention to language or narrative form.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-21-n7-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Heart of Darkness and Things Fall Apart are both about European contact with Africa. Conrad was a European writer who worked on a ship in the Congo, and his story shows the greed of a trading company. Achebe was a Nigerian writer, and his novel is set in an Igbo village where Okonkwo lives. Missionaries and the government come to the village and Okonkwo's life falls apart. Achebe's book was written before Nigeria became independent, so it shows the values of his culture. Conrad's book was written during the age of empire, so his values reflect the time he lived in. Context affects what writers think about and the perspectives they can present. Okonkwo fears weakness, while Conrad's Marlow is uneasy about what he sees. Both texts therefore show how context affects values and ideas.",
+                        "feedback": "Describes the contexts and plots of the texts with limited links to values or ideas. There is no real evaluation, and the closing comment on perspectives is generic.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -7120,6 +7175,65 @@
                     "hscYear": 2026,
                     "hscQuestionNumber": "1",
                     "hscSection": "Paper 2, Section I — Module A: Textual Conversations (20 marks). Allow about 40 minutes."
+                  },
+                  {
+                    "id": "prompt-ea-27-n8",
+                    "question": "Discuss how a comparative study reveals what each text leaves unsaid and how this changes your appreciation of each. In your response, make close reference to both texts you have studied.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "Choose a pair of texts you have studied. The sample responses illustrate one possible choice using Charlotte Brontë's Jane Eyre (1847) and Jean Rhys's Wide Sargasso Sea (1966). Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Discusses with sustained insight how a comparative study creates new understanding of each text by exposing what each leaves unsaid, supported by detailed, integrated reference to both texts\n13-16 marks: Discusses how the comparison changes understanding and appreciation of each text, with sound reference to both texts and some analysis of language, form or context\n9-12 marks: Discusses the relationship between the two texts, with relevant reference to both and some links to appreciation, although analysis of language or context is partly descriptive\n5-8 marks: Describes features of both texts, with some reference to the comparison and limited links to new understanding or appreciation\n1-4 marks: Identifies a feature of one text or a difference between the texts, with basic or limited reference to the question",
+                    "keywords": [
+                      "comparative study",
+                      "new understanding",
+                      "appreciation",
+                      "textual conversation",
+                      "context",
+                      "perspective",
+                      "language",
+                      "form"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-02",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "The strongest answers treat the comparison as two-way: the earlier text changes how the later is read, and the later text changes how the earlier is read.",
+                      "Argue what each text leaves unsaid from its narration and gaps, including what a narrator withholds, shapes or cannot see, rather than from plot events alone.",
+                      "Judge the change in appreciation, not just the difference in content: say what the reader now admires, questions or values in each text."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the plot of both texts and then adding a closing sentence about appreciation.",
+                      "Treating the second text as a simple correction of the first, without showing what the first text gains from the reading.",
+                      "Calling a character a victim without showing how the language and narration of each novel position the reader."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-27-n8-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "A comparative study creates new understanding of each text when one work exposes what the other leaves unsaid. Charlotte Brontë's Jane Eyre and Jean Rhys's Wide Sargasso Sea show this with unusual force. Brontë's novel gives its readers a governess's account of her own moral growth, and the first wife who stands in the way of Jane's marriage is confined to an attic and seen only through Jane's fear. Rhys takes that silent figure, names her Antoinette and gives her a voice. Read as a textual conversation, the two novels reveal that each depends on what the other withholds, and that the appreciation of each deepens as the gaps become visible.\n\nThe central silence of Jane Eyre is the inner life of Bertha Mason. Brontë never gives her a point of view. She is first heard as a strange laugh from upstairs, then glimpsed as a figure whose face Jane describes in animal terms, and finally reduced to a fire that destroys Thornfield and a body in the courtyard below. The plot depends on this. Jane's progress from dependent governess to a woman who refuses a bigamous marriage is measured against a figure whose fate reads as a warning. The language enforces the silence: Jane's retrospective first-person narration places the reader inside her fear and her rectitude, and Bertha remains an object of horror, never a subject. Rhys's Part One reverses the angle. The childhood of Antoinette Cosway unfolds on Coulibri, a Jamaican estate in decline after emancipation, where the overgrown garden, the heat and the hostility of the people around the family are not Gothic props but the material conditions of a life shaped by the context of emancipation. Antoinette's mother is losing her mind, her childhood friend Tia turns on her with a stone, and she belongs to a landscape she cannot claim. The comparison therefore changes how Bertha's madness can be understood. It is no longer a mysterious inheritance but the product of a colonial household, a family's disgrace and a marriage negotiated by others.\n\nThe reverse is equally true. Read alone, the second part of Rhys's novel, in which the English husband narrates his bewilderment on the island, can seem a study of one man's alienation. Read after Jane Eyre, it becomes a study of how a narrator's perspective on a woman is shaped by what he has been told. The warnings the husband receives about Antoinette's family, and his reading of Antoinette's family through rumour, echo Rochester's account of his own marriage, which was shaped by a father's arrangement and by his sense of having been deceived. Christophine, who speaks to the husband with a directness he cannot answer, exposes the limits of his understanding. Rhys's technique makes this exposure a matter of form as well as theme. Her lush sensory description, shifting narrators and unsettled, repetitive sentences keep the reader from settling into one account of Antoinette, just as the husband cannot settle into one account of his wife.\n\nThis is where appreciation of each text deepens. Once the silence of Brontë's novel is seen, Jane Eyre is revealed as more morally complicated than a story of a plain heroine's triumph over temptation. Jane's refusal of Rochester at the altar is an act of principle, but it is also the point at which the novel's sympathy is most secure. The first wife is removed rather than heard, and Jane's suffering is felt in full while Bertha's is only ever the threat that makes Jane's virtue visible. Appreciation of Brontë's craft grows as the reader sees how carefully the Gothic machinery keeps that threat at a distance. Rhys's novel, in turn, gains a different power when read against Jane Eyre. Its final section, in which Antoinette is kept in an English upper room, is charged with what the reader has already seen from outside: the locked attic, the fire, and the woman who is only a shape in another novel. Rhys's decision to give that figure a childhood, a language and a claim on the island is a deliberate act of rewriting, and it is most effective because the reader already knows what the earlier text did with her.\n\nBoth texts, then, are most fully understood in their silences. Brontë's silence about Bertha's inner life exposes how a narrative of self-improvement depends on a woman's exclusion. Rhys's account of the English house, seen only through a woman who is confined and disoriented, exposes how colonial wealth shapes the marriage plot. The comparative study does not simply add a second opinion to the first. It turns the Gothic voice into one account among others, and in doing so gives each text a fuller claim on the reader's attention. Jane Eyre reads as a more troubling novel once its Caribbean counterpart has been heard, and Wide Sargasso Sea reads as a more deliberate work once the reader recognises what it answers. That, rather than a verdict on which novel is better, is the new understanding the study creates.",
+                        "feedback": "Sustained, two-directional argument: each novel's silence is identified and shown to change the reader's understanding and appreciation of the other. Language and narration are analysed as shaping that effect, and the textual detail is precise and integrated.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-27-n8-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Reading Jane Eyre and Wide Sargasso Sea together gives the reader a new understanding of both novels, because each one tells a story that the other leaves out. In Jane Eyre, Bertha Mason is the first wife hidden in the attic at Thornfield. She laughs in the night, sets fire to the bed hangings and eventually dies after leaping from the roof of Thornfield. The reader sees her only through Jane's eyes, so she seems frightening and mysterious. Wide Sargasso Sea gives Bertha a name, Antoinette, and a childhood in Jamaica, so the reader can understand why she behaves the way she does.\n\nThis comparison changes the appreciation of Jane Eyre. Jane is a sympathetic narrator who wants to be independent, and it is easy to admire her decision to leave Rochester. However, when the reader sees Bertha's side in Rhys's novel, Jane's decision looks less heroic, because Bertha has been locked away and her story was never told. The reader can also appreciate the way Brontë builds suspense around the secret and the way the Gothic elements create a sense of danger.\n\nWide Sargasso Sea is also appreciated differently after reading Jane Eyre. Rhys's second part is narrated by the English husband, who is confused by Jamaica and suspicious of his wife. Knowing how Rochester treats Bertha in Jane Eyre makes the reader see that the husband's suspicion is a familiar pattern. Christophine speaks to him directly, and the reader sees that he does not understand the island. This shows how the characters' perspectives limit what they know.\n\nRhys's style also becomes clearer through the comparison. Her descriptions of the garden and the heat are vivid, and her narrative shifts between voices. Jane Eyre is more controlled and reflective. The difference in language between the two texts helps show how each writer creates a different kind of meaning.\n\nOverall, studying the two texts together helps the reader understand that Jane Eyre tells one side of a story while Wide Sargasso Sea gives the other side. Both texts become richer when they are read in relation to each other, and the reader gains a deeper appreciation of the way each writer handles silence, identity and the position of women in marriage.",
+                        "feedback": "Both texts are addressed and the comparison produces a clear change in understanding, but the second half is more descriptive, with plot detail outweighing analysis of language and form. The claims about perspective are sound but not developed into a sustained judgement of appreciation.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-27-n8-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Comparing Jane Eyre with Wide Sargasso Sea helps the reader understand Bertha Mason better. In Jane Eyre she is a mad woman in the attic who causes trouble and dies at the end, and Jane is frightened of her. In Wide Sargasso Sea, the reader learns that Bertha was called Antoinette and grew up in Jamaica, where her family's fortune was in decline and her mother was unwell. This makes Bertha seem more sympathetic. The reader can see that Jane Eyre does not tell her story. The comparison also helps the reader appreciate Wide Sargasso Sea because it answers the earlier novel. Both texts are about women who are treated badly by men, so the reader can see how the two writers present a similar idea in different ways.",
+                        "feedback": "Identifies the difference between the two texts and gives some sense of what the comparison reveals, but the links to appreciation are brief and the analysis of language and form is absent. The conclusion about both texts is general rather than argued.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -7780,6 +7894,63 @@
                     "hscSection": "Paper 2, Section I — Module A: Textual Conversations (20 marks). Allow about 40 minutes.",
                     "hscText": "Poetry and Poetry — Sylvia Plath, Ariel and Ted Hughes, Birthday Letters",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-31-n8",
+                    "question": "Evaluate how the textual form and language features of each text shape a reader's judgement of its narrator's authority, making close reference to both texts.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a pair of texts you have studied. The sample responses illustrate one possible choice using Mary Shelley's novel Frankenstein (1818) and George Orwell's novel Nineteen Eighty-Four (1949). Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Critically evaluates how the textual form and language features of the pair of texts distribute narrator authority, with sustained comparison across criteria, a reasoned judgement and precise evidence from each text\n13-16 marks: Evaluates in detail how the textual form and language features shape narrator authority in both texts, with a clear comparison and a sound judgement supported by relevant evidence\n9-12 marks: Compares the textual form and language features of the pair of texts in relation to narrator authority, with some evaluation and relevant but general evidence\n5-8 marks: Identifies some textual form and language features of each text and makes a basic comparison, with limited judgement and little evidence\n1-4 marks: Describes features of one or both texts with minimal reference to narrator authority, comparison or evaluation",
+                    "keywords": [
+                      "textual form",
+                      "language features",
+                      "pair of texts",
+                      "narrator",
+                      "authority",
+                      "embedded narrative",
+                      "epistolary frame"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-02"
+                    ],
+                    "markerNotes": [
+                      "Evaluate needs explicit criteria. Strong answers name the criteria first, such as how each form manages the reader's trust, then judge the pair against them.",
+                      "Look for the forms that carry authority: the epistolary frame, the embedded narrative, the diary and the appendix. Say which narrator the reader is asked to trust, and what the form does to earn or withhold that trust.",
+                      "A verdict must be tied to a reader and a purpose. Say which reader the judgement serves and what that reader values."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing each text's narrative structure without saying how it shapes the reader's view of the narrator.",
+                      "Treating the embedded narrative as plot summary rather than as a formal choice that moves authority from one voice to another.",
+                      "Asserting that one text is more effective without naming criteria or testing the claim against the other text."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-31-n8-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Mary Shelley's Frankenstein and George Orwell's Nineteen Eighty-Four form a pair of texts that both make narration a problem for the reader. In each, the textual form and language features decide who speaks, who is heard only through another voice, and which account the reader is invited to believe. Shelley distributes narrative authority across a chain of narrators, so the reader must weigh competing testimonies. Orwell erodes authority by showing that every apparently trustworthy form can be controlled. Judged on trust, moral judgement and the closing of the frame, Orwell's text is more effective at exposing how truth is produced, while Shelley's generates more sympathy for a figure his creator disowns.\n\nThe first criterion is how each form manages trust. Frankenstein opens with the letters of Robert Walton to his sister, Margaret Saville. This epistolary frame seems private and unperformed, yet Walton is an ardent explorer who admires Victor Frankenstein, and his admiration colours what he records. Victor's retrospective narrative asks the reader to trust a man who confesses guilt while withholding how he gave life to his creation, a silence that denies the reader the knowledge needed to settle blame. The Creature's embedded narrative then reverses this trust. Its language is measured and analytic, describing how he learned speech by listening to the De Lacy family through a hovel wall. Yet his account reaches us only through Victor's retelling, so the monster's authority is always mediated by the man who fears him.\n\nOrwell's form works on a different axis. Winston Smith's first-person diary, addressed to an imagined future reader, seems the most intimate record in the novel. The surrounding close third-person narrative, however, never steps outside Winston's consciousness to test his memory. This matters because his work at the Ministry of Truth is to alter records to match the Party's current version of events. The diary, the most convincing document in the book, is therefore the least secure: the form that appears to resist the state is produced by a mind the state has shaped. Goldstein's book, which Winston reads in secret, is a second embedded text presented as the work of the Party's enemy. In a state that rewrites its own records, the reader cannot assume the most subversive document is the most trustworthy.\n\nThe second criterion is how language positions moral judgement. Victor's language of horror and grandeur invites the reader to share his suffering, while the Creature's argumentative prose persuades us to recognise moral intelligence in the being Victor abandoned. Shelley leaves this double response unresolved, which gives the novel much of its power. Orwell's language is more controlled. The Appendix, titled 'The Principles of Newspeak', is the decisive device. It presents the language as a scholarly exposition written in the past tense, as though Newspeak has already triumphed over the older language Winston still speaks. The Appendix is the calmest and most authoritative voice in the book, and that authority is produced by the regime it describes. The reader is positioned to accept a detached historian's tone and, in doing so, the world it celebrates.\n\nContext explains these choices. Shelley published in 1818, amid debate about the powers of science, and her concern is the responsibility of a creator who abandons what he has made, so her layers ask the reader to weigh guilt. Orwell wrote in 1949, after the Second World War and in the shadow of totalitarian states, and his concern is the state's control over language and records, so his layers ask the reader to doubt documents themselves.\n\nThe third criterion is how each text closes its frame. Shelley returns to Walton's letters after the Creature has spoken over Victor's body and disappeared onto the ice. Walton yields to his crew and turns back, so the frame ends with the explorer's chastened voice rather than the monster's. Orwell's final sentence, 'He loved Big Brother', is a flat statement in the narrator's voice that ends the last private authority the novel allowed, Winston's inner judgement. Shelley's closure leaves the reader to judge; Orwell's closure judges on the reader's behalf.\n\nMy evaluation is that the texts suit different readers. Shelley's layered narration suits a reader who values moral responsibility, because every voice shows the cost of judgement. Orwell's form suits a reader concerned with how truth is manufactured, because it removes the safe refuge of any single document, including the diary. Measured against the criteria, Orwell's pairing of diary and Appendix is the more effective instrument for exposing the workings of power, while Shelley's is more effective at sustaining sympathy for the outsider.",
+                        "feedback": "Full marks: the answer sets three explicit criteria, tests both texts against each, and reaches a reasoned, conditional verdict tied to different readers. Its evidence, from the epistolary frame to the diary and the Appendix, is precise and context is used to explain the difference in form.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-31-n8-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Frankenstein and Nineteen Eighty-Four both use layered narration to make the reader question who is telling the story. Together they form a pair of texts that ask a reader to decide whom to trust, and both do this through their textual form and language features.\n\nShelley builds her narrative in layers. The novel begins with letters from Robert Walton to his sister, and inside them Victor Frankenstein tells his story, and inside Victor's story the Creature tells his own. Each narrator is filtered by the one above. Walton admires Victor, so his letters seem honest but are also biased. Victor is a guilty narrator who tries to explain himself, and the reader can feel some sympathy for him. The Creature is the most sympathetic voice. He has learned to speak by listening to a family and reading books, and his language is thoughtful and controlled. However, the reader hears him only through Victor, so the reader has to think about how much Victor has changed what the Creature says.\n\nOrwell uses a different structure. Winston keeps a diary written in the first person, which seems like a private and honest record. However, the main narration is in the third person and stays close to Winston, so the reader cannot see outside his thoughts. Winston works in the Ministry of Truth, where records are changed, so his diary is not safe from the Party. The book by Goldstein that Winston reads is another document the reader cannot trust completely. At the end of the novel, the narrator states Winston's feelings directly, so the private voice is overruled.\n\nWhen the two are compared, Shelley's layers build sympathy for a figure rejected by his creator, while Orwell's layers make the reader distrust all documents. Orwell's form is more effective in showing how power controls truth, because the diary, which should be the most honest text, is still shaped by the state. Shelley's form is effective in making the reader feel the consequences of Victor's abandonment, but it depends on Victor's own words, so it is less direct about the reader's responsibility. Both texts therefore use form to influence how a reader responds, for different purposes. Overall, Orwell's novel is more effective because its structure makes the reader doubt every voice, and that is a useful lesson about power.",
+                        "feedback": "Twelve marks: the answer explains how layered narration and the diary shape the reader's view of each narrator and reaches a judgement. The evaluation rests on general claims rather than explicit criteria, and the Appendix and the texts' contexts are not used.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-31-n8-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Frankenstein and Nineteen Eighty-Four both have narrators that the reader has to think about. In Frankenstein, the story is told in letters by Walton, and Victor tells his own story inside these letters. The Creature also tells part of the story, so the reader hears several voices. In Nineteen Eighty-Four, Winston writes a diary in the first person, and the rest of the novel is told in the third person. There is also an appendix about Newspeak. Both texts use form to shape how the reader understands the narrator, and both make the reader question what is true. I think Orwell's text is more effective because the diary is interesting and the appendix is strange. Frankenstein is also interesting because it has lots of narrators, and the reader gets to hear different people talk about the same events.",
+                        "feedback": "Five marks: the answer identifies the forms of the two texts and makes a basic comparison, but it gives little analysis of language and its judgement is asserted rather than reasoned. The texts are described rather than evaluated.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -8667,6 +8838,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ea-39-n4",
+                    "question": "Discuss how the meaning of a text is shaped by the position its author occupied in their world and by the position from which its readers approach it. Choose a pair of texts you have studied.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "A text is produced at one moment by a person working under particular pressures, and it is then received by readers whose assumptions, values and historical distance may differ from the author’s. Some approaches treat the author’s intention as the key to meaning; others locate meaning in the act of reading. The sample answers use Chinua Achebe’s Things Fall Apart and George Orwell’s Nineteen Eighty-Four, and other studied texts are equally acceptable. _AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Analyses the relationship between author, text, reader and context as an interdependent system, with a sustained argument that evaluates how each shapes meaning, supported by detailed and precise reference to both studied texts\n13-16 marks: Explains how the author’s and the reader’s contexts shape the texts and their interpretation, with sound reference to both texts and a clear thesis, though the role of form is underdeveloped\n9-12 marks: Describes the roles of author and reader with some relevant reference to the texts, but the argument is largely descriptive or one-sided\n5-8 marks: Makes basic statements about context or readers with limited reference to the texts and little analysis\n1-4 marks: Presents minimal or irrelevant comment on author, reader or context, with little or no reference to the texts",
+                    "keywords": [
+                      "reader",
+                      "author",
+                      "text",
+                      "context",
+                      "relationship",
+                      "meaning",
+                      "audience"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-03",
+                      "EAV-12-01"
+                    ],
+                    "markerNotes": [
+                      "Strong answers treat the relationship as a system: the author's position, the reader's position and the text's form each limit and reshape the others",
+                      "Reward a reading of form (shifting perspective, Winston's diary, closing sentence) as the place where the reader's response is directed",
+                      "Context must be used analytically, not as background; the question is how it changes meaning, not what it was"
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a biography of the author or a plot summary of each text, with context stated but not connected to meaning",
+                      "Treating the reader as a single fixed audience rather than readers whose contexts differ",
+                      "Asserting that either the author or the reader alone determines meaning, without testing the claim against the texts"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-39-n4-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Meaning is not simply deposited in a text by its author and then recovered intact by a reader. It emerges from a relationship among three things: the author who made the text under particular pressures, the text whose form decides what can be said and how, and the reader who arrives with a historical position and a set of values. Chinua Achebe’s Things Fall Apart and George Orwell’s Nineteen Eighty-Four make this relationship unusually visible, because each was written to answer a context its author found intolerable and each has been read in ways its author could not control. The author’s position sets the terms within which a text means, the reader’s position decides which of those terms matter, and the text’s form limits how far either can reshape them.\n\nAchebe’s novel is the clearest case of an author writing against a prevailing account. Written in the 1950s, as British colonial rule in Nigeria was nearing its end, Things Fall Apart answered a European tradition that had represented Africa as a place without history. Achebe made this purpose explicit in his 1975 lecture “An Image of Africa”, which criticised Joseph Conrad’s portrayal of Africa in Heart of Darkness. The title also establishes a relationship with another text. It is taken from Yeats’s “The Second Coming”, and the line “the centre cannot hold” is a European image of collapse that Achebe places within an Igbo world. The context thus determines the material: the detailed rendering of Umuofia’s customs, its titled men and its Oracle makes the society appear coherent before the colonial arrival.\n\nThe reader’s position shapes how that material is taken. A reader who approaches Okonkwo through the conventions of European tragedy finds a proud man undone by a tragic flaw, his fear of weakness, and may judge his suicide as a failure of character. A reader attentive to the novel’s shifting perspective sees the colonial administration as the pressure that actually breaks him. Its form moves from the inner life of Umuofia to the District Commissioner’s view of the same events, which lets the reader notice the gap between the two accounts. The final scene is decisive: the Commissioner plans a book on the “pacification” of the tribes of the Lower Niger and imagines reducing Okonkwo’s death to a short paragraph. The reader, close to Okonkwo’s world when the outsider’s account takes over, supplies the judgement that Achebe leaves unstated.\n\nOrwell’s novel shows a different relationship between author and context. Nineteen Eighty-Four was written in the late 1940s, largely on the Scottish island of Jura while Orwell was seriously ill, after years of watching political language bend to serve power. His experience in Spain, where Communist-aligned forces turned on the anti-Stalinist militia he had fought with, lies behind its concerns. The central image is the Ministry of Truth, where Winston Smith rewrites archived newspaper reports so that the past matches the Party’s current claims. The text therefore takes up the mechanism of its own making as its subject: a novel about the manipulation of records is itself a record that the reader must weigh against the official version.\n\nThe reader’s context reorients the book further. In the early Cold War, Nineteen Eighty-Four was often read as an attack on the Soviet Union. Orwell’s own statements stressed totalitarianism in general rather than one regime, and its world, with three rival superstates locked in perpetual war, is not confined to any single regime. A reader who knows Orwell’s democratic socialism will see criticism of the left as well as the right, while a reader who has lived under surveillance may find a book about private memory and speech before anything else. The text stays open to these readings because its world is structurally general, even though the author’s experience was specific.\n\nForm is again the limiting factor. Winston’s diary is the clearest space in which the reader hears an uncensored voice, and the novel makes that voice fragile. We know it is written in a world where the Party can alter any record, including the one we are reading. The Newspeak appendix, written in the past tense as though Newspeak belongs to a finished past, invites a reader to stand outside the regime. Yet the novel closes with “He loved Big Brother”, and the form denies the reader any consolation of reversal. The sentence does not change with the reader’s context, but its meaning does: one reader sees the triumph of power, another a warning about what unchecked power does to memory.\n\nTaken together, the two texts show that author, reader and form are parts of one structure rather than separate influences. Readers’ histories decide which of its truths seem most pressing, and formal choices, the shifting perspective in one and the trapped diary in the other, decide how far a reader can go beyond the frame the author supplies. Meaning is therefore relational rather than fixed. A text can be made in one context and understood in another, but it cannot be fully understood apart from the form that holds its argument together.",
+                        "feedback": "A sustained, relational thesis carried through both texts, with precise contextual reasoning and a clear account of how form directs the reader's judgement. The final synthesis develops the argument rather than restating it.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-39-n4-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Authors shape the meaning of their texts by writing from a particular position, and readers shape meaning by bringing their own. Chinua Achebe wrote Things Fall Apart in the 1950s, when colonial rule in Nigeria was ending, and his novel responds to European writing that presented Africa as backward. The novel shows Umuofia as an organised society with its own laws, religion and titles before the missionaries and British administrators arrive. Okonkwo is a respected wrestler and leader whose fear of weakness drives him, and his story shows how the colonial arrival divides the clan. When the clan fails to rise against the administration, Okonkwo kills himself, and this ending shows how the community has been changed by outside forces.\n\nGeorge Orwell’s Nineteen Eighty-Four was also written in a particular context. Orwell wrote it after the Second World War, when he had seen totalitarian governments misuse language. In the novel Winston Smith works in the Ministry of Truth, where he changes old newspaper articles so that they match the Party’s claims. This shows the author’s concern with how the past can be rewritten. The reader is also important, because a reader during the Cold War might have taken the novel as an attack on the Soviet Union, while another reader might see it as a warning about any government that controls information.\n\nBoth texts show that context matters to meaning. The author’s experience gives each book its subject, and the reader’s historical position affects which ideas seem important. Achebe’s novel was written to correct a story told by others, while Orwell’s book warns about what might happen when a state controls the record. Readers today may have different experiences from the first readers, so they may find different messages in these books. Because of this, meaning is not completely fixed by the author, and the reader’s context affects how the text is understood. A reader who knows that Achebe was answering Conrad’s Heart of Darkness will read Okonkwo’s story as a reply to that novel, whereas a reader without this knowledge may treat the colonial administration as background.",
+                        "feedback": "Competent description of both texts and their contexts with a broadly relevant thesis, but the link between reader and text is asserted rather than analysed, and form is almost absent. The conclusion repeats the introduction.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-39-n4-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The author and the reader both affect what a text means. Achebe wrote Things Fall Apart about Nigeria during the period of colonial rule. The book is about Okonkwo, a strong man in his village who is proud and does not want to be like his father. The missionaries come, the village changes, and Okonkwo kills himself at the end. Orwell wrote Nineteen Eighty-Four after the war. It is about a man called Winston who works changing old records and lives under a government called the Party. Readers at different times might understand these books differently because they have different experiences. For example, people during the Cold War might connect the novel with the Soviet Union. So the context of the author and the reader is important for meaning, and both books show this. Authors write from their own times and readers read from theirs.",
+                        "feedback": "Mostly plot summary with a general statement that context matters. Reference to the texts is basic, the reader's role is one example, and there is no analysis of how language or form shapes meaning.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -10026,6 +10255,64 @@
                         "band": 1
                       }
                     ]
+                  },
+                  {
+                    "id": "prompt-ea-41-n21",
+                    "question": "Evaluate the claim that a text's lasting value lies less in the ideas it explores than in how its text structures, language features and stylistic elements are crafted. Make close reference to your studied text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. The sample responses illustrate one possible choice using Mary Shelley's Frankenstein (1818) and F. Scott Fitzgerald's The Great Gatsby (1925). Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Sustains a perceptive evaluation of whether the aesthetic qualities of a text outweigh its ideas, supported by detailed and well-integrated analysis of text structures, language features and stylistic elements\n13-16 marks: Develops a clear evaluation of the claim about lasting value, supported by relevant analysis of text structures, language features and stylistic elements\n9-12 marks: Explains how text structures, language features and stylistic elements contribute to a text's value, with some relevant textual evidence\n5-8 marks: Describes aspects of a text's structure, language or style with a general connection to the question of value\n1-4 marks: Makes a limited relevant statement about the text or question",
+                    "keywords": [
+                      "aesthetic qualities",
+                      "text structures",
+                      "language features",
+                      "stylistic elements",
+                      "value",
+                      "audience response",
+                      "form",
+                      "context"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward a verdict that tests the claim against stated criteria rather than one that simply agrees or disagrees.",
+                      "Reward analysis of why a feature produces an effect on the reader, not only identification of the feature.",
+                      "Accept any studied text, provided its evidence is accurate and tied to the question."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating aesthetic qualities and ideas as separate categories without showing how each shapes the other.",
+                      "Describing a frame, image or narrator without explaining its effect on the reader.",
+                      "Declaring a text valuable without setting out the criteria used to judge it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-41-n21-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "The claim that a text's lasting value lies less in its ideas than in how it is crafted is persuasive, but it cannot be sustained in its strongest form. I will test it against two criteria: whether the aesthetic qualities of a text can be separated from what it says, and whether the craft of a text explains why readers keep returning to it. Mary Shelley's Frankenstein and F. Scott Fitzgerald's The Great Gatsby show that form and style carry real weight, but they also show that these features matter because they shape how ideas reach the reader.\n\nBegin with text structures, because they are the easiest to isolate. Frankenstein is built as nested narratives. Robert Walton writes letters to his sister, Victor Frankenstein tells his story within those letters, and the creature tells his own story within Victor's account. The arrangement is not decorative. Each layer adds distance, so the creature's account of loneliness reaches the reader filtered through two narrators, and the reader must decide how far to trust each of them. The frame produces the moral uncertainty that keeps readers debating whether Victor's horror is justified or merely excuses his abandonment of his creation. This is the strongest support for the claim, since the structure itself generates much of the novel's power.\n\nThe Great Gatsby makes a similar case through its narrative voice and language features. Nick Carraway narrates in retrospect, so his admiration for Gatsby carries a judgement he reached only after the events he describes. His narration holds together the glamour of the parties and the moral clarity that the reader gradually recognises. The imagery is equally deliberate. The green light at the end of Daisy's dock, the valley of ashes between West Egg and New York, and the eyes of Doctor T. J. Eckleburg on a faded billboard carry the novel's concern with wealth and emptiness without stating it. A reader who notices the eyes watching the valley is responding to a stylistic choice, and that choice makes the critique felt rather than merely asserted.\n\nThis is where the claim begins to fail. The aesthetic qualities of these texts are inseparable from their ideas, because each feature produces a particular response to them. The Arctic settings of Frankenstein, where Walton's ship is trapped in ice, are not simply atmosphere. They mirror the isolation of Victor and the creature and the danger of an ambition that goes beyond human limits. Without that setting, the theme of responsibility would lose much of its force. Gatsby's closing image, in which the boats are borne back ceaselessly into the past, draws its emotional weight from the rhythm and imagery of the pages before it. Form and idea cannot be ranked against each other, because the stylistic elements are the means by which the ideas reach the reader.\n\nAudience response complicates the claim further. Frankenstein has been valued for its Gothic atmosphere, for its questions about scientific responsibility and for its treatment of the creature as an outsider, and different readers have emphasised different aspects. Gatsby was received modestly on publication and was later reread as a critique of wealth and the American dream. These shifts suggest that value is not fixed by form alone. It emerges from the interaction between form, ideas and context, and the texts keep their value because readers' circumstances change while the craft remains open to new readings.\n\nThere is a qualified version of the claim that is convincing. Some texts depend on technique more than on original subject matter, and a reader may admire a novel's architecture while finding its themes familiar. Frankenstein draws on the Gothic tradition, so its subject would have been familiar to many readers. Its nested frame is what makes the familiar unsettling. In that sense, artistry does much of the work of valuing the text, and the ideas gain their importance through the form that presents them.\n\nThe claim identifies a real source of value but mistakes one part of a text's power for the whole. The text structures, language features and stylistic elements of both novels explain why they reward careful reading. Yet these features derive their force from what they make readers feel and think about ambition, wealth and responsibility. A text is valued for its aesthetic qualities because they give its ideas a form that cannot be reduced to a summary, and that is why the ideas and the craft cannot be separated.",
+                        "feedback": "Sustains a perceptive evaluation of the claim, testing it against two stated criteria and reaching a qualified verdict. The analysis links text structures, language features and stylistic elements to the ideas they shape, and the audience response paragraph extends the discussion.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-41-n21-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Mary Shelley's Frankenstein suggests that its value lies partly in its text structures. The novel is told through three nested narratives. Robert Walton writes letters to his sister, Victor Frankenstein narrates his story within those letters, and the creature gives his own account inside Victor's. The reader hears the creature's loneliness only after it has passed through two other narrators, and this distance makes the reader question how far to trust each voice. Within the creature's account, the reader also follows how he learns language by observing the De Lacey family, so the structure lets the reader see the same events from several positions. Shelley could have told the story from one viewpoint, but that would have removed the tension between these accounts. In this sense the structure is a major reason the novel rewards rereading.\n\nThe language features also contribute to the novel's value. Shelley's descriptions of Victor's laboratory and his dread at the creature's waking create a Gothic atmosphere that builds horror gradually. The Arctic setting at the end of the novel, where Walton's ship is trapped in ice, provides a bleak landscape that mirrors Victor's isolation and his pursuit of knowledge beyond ordinary limits. These stylistic elements help readers feel the consequences of Victor's ambition rather than simply knowing that he acted irresponsibly.\n\nThe claim that the novel's value rests on form alone is too strong, however. The ideas of responsibility and rejection give the descriptions their meaning. Victor's failure to care for his creation is the moral centre of the book, and the imagery of cold and isolation matters because it reflects that failure. Readers have valued the novel for its ideas about scientific responsibility as well as for its Gothic effects. A reader who concentrates only on the descriptions of the laboratory would miss why Victor's choices matter so much to the people around him, including his family and Elizabeth.\n\nFrankenstein's structure and style are therefore important sources of its value, because they shape how the reader responds to its ideas. The novel's enduring worth, though, comes from the combination of its aesthetic features and the questions it raises about ambition and responsibility.",
+                        "feedback": "Explains how structure and language contribute to value, with relevant evidence. The argument is sound, but the response needs to test the claim more directly and integrate its evidence more closely.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-41-n21-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Great Gatsby is valued for its language and its structure as well as for its story. Fitzgerald uses images such as the green light at the end of Daisy's dock and the eyes of Doctor T. J. Eckleburg on a billboard, and readers remember these after they finish the novel. Nick Carraway tells the story in the first person, so the reader sees Gatsby through Nick's eyes and has to think about how reliable Nick is. The novel has nine chapters and moves between East Egg, West Egg and New York. Fitzgerald also sets the story in the 1920s, which gives it a clear social background. These features make the book interesting to read, and many people think it is one of the great American novels. The novel is therefore valued for how it is written as well as for what happens in it.",
+                        "feedback": "Describes features of the text with a general connection to how it is valued. The evidence is brief, and the response does not test the claim or weigh its strength.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -10984,6 +11271,67 @@
                     "hscQuestionNumber": "2(k)",
                     "hscSection": "Paper 2, Section II — Module B: Critical Study of Literature (20 marks). Allow about 40 minutes.",
                     "hscText": "Media — Gillian Armstrong, Unfolding Florence",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-45-n13",
+                    "question": "Discuss how the shift from one mode and medium to another reshapes a story’s meaning and the response it invites from its audience.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 20,
+                    "scenario": "Choose a pair of texts you have studied. A pair that presents one story in two different modes and mediums, such as a novel and its film adaptation, suits this question. The sample responses illustrate one possible choice using Mary Shelley’s novel *Frankenstein* (1818) and James Whale’s film *Frankenstein* (1931). Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Critically analyses how mode, medium and form shape and inform audience responses across both texts, with sustained evaluation of the relationships between the texts and of the influence of context and values, supported by precise evidence of language, form and structure\n13-16 marks: Analyses with sound detail how mode, medium and form shape and inform responses, evaluating the relationships between the texts and the influence of context, with relevant and well-selected evidence\n9-12 marks: Discusses some ways mode, medium and form shape responses, with some evidence and a basic comparison of the texts and their contexts\n5-8 marks: Identifies limited features of mode, medium or form and makes general comments about responses, with minimal comparison of the texts\n1-4 marks: Makes a relevant but minimal comment about the texts, mode, medium or form",
+                    "keywords": [
+                      "mode",
+                      "medium",
+                      "form",
+                      "shape",
+                      "inform",
+                      "responses",
+                      "text",
+                      "adaptation",
+                      "audience"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-01",
+                      "EAV-12-02",
+                      "EAV-12-03"
+                    ],
+                    "markerNotes": [
+                      "Reward analysis of how the shift between mode, medium and form changes meaning and the response invited, rather than a list of differences between the two texts.",
+                      "Credit precise evidence of each medium’s techniques, such as narration, voice, image, sound, performance or editing, linked to a specific effect on audience response.",
+                      "Accept any pair of studied texts that differ in mode or medium, provided the evidence is accurate and the comparison is sustained."
+                    ],
+                    "commonStudentErrors": [
+                      "Summarising the plot of each text without analysing how its mode or medium shapes the response.",
+                      "Using mode and medium as if they were interchangeable, without distinguishing the two.",
+                      "Declaring one text a simpler or lesser version of the other without evaluating what its medium achieves."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-45-n13-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Mary Shelley’s novel *Frankenstein* (1818) and James Whale’s film *Frankenstein* (1931) share a plot, yet the move from a printed novel to a sound film changes what the story means and what it asks of its audience. The novel works through retrospective narration in print, which lets readers pause, reread and weigh competing accounts. The film works through image, performance and sound, which places the audience inside a shared, present experience before reflection can intervene. Both texts shape the central moral question about responsibility for the creature, but their forms inform audience responses in different ways: the novel invites judgement over time, while the film invites immediate feeling.\n\nThe novel’s form is built from nested narratives. Robert Walton writes letters to his sister, within which Victor Frankenstein tells his own history, and within that the creature gives an account of how he learned language by watching the De Lacy family and reading *Paradise Lost*, Plutarch’s *Lives* and Goethe’s *The Sorrows of Young Werther*. This layering keeps the reader between perspectives. When the creature explains that misery has turned him monstrous, the claim arrives through a voice the reader has been asked both to trust and to doubt. Sympathy for the creature therefore grows from his own articulate testimony, and Victor’s abandonment of his creation is judged from a distance that the written form makes possible. The reader can return to passages, compare the creature’s reading with his later conduct, and reach a verdict that is the product of reflection rather than sensation.\n\nWhale’s film abandons this architecture for a linear, visual form. It opens with a prologue in which a speaker addresses the audience directly, framing the story as a warning before the main action begins. The creature, played by Boris Karloff and given a flat head, heavy brow and neck bolts, is mute. The novel’s most powerful means of persuasion, the creature’s articulate grievance, is replaced by grunts, gestures and a face that the camera holds in close view. The medium does the persuading. Lightning, the laboratory tower and the villagers carrying torches translate the novel’s Romantic science into a visual vocabulary of threat, so that the audience reads the creature’s humanity from his face and posture rather than from his reasoning.\n\nThe film’s most affecting sequences, including the one in which the creature drowns a young girl named Maria, produce an emotional response that the novel’s written account cannot match. Because the audience sees the scene and hears its sound, horror and pity arrive together, and the response is shared with the people in the cinema rather than cultivated in private. The novel’s murder of William, Victor’s young brother, reaches the reader through Victor’s grief and the creature’s later admission, so the reader weighs it as a moral act. The film asks the audience to feel its violence as spectacle.\n\nContext and values shape both compositions and their responses. Shelley wrote in 1818, in a Romantic culture fascinated by science, galvanism and the creator’s duties, and her novel directs its moral concern towards the reader’s conscience. Whale’s film was made in 1931, in the early sound era of Hollywood, where the horror cycle sold spectacle to mass audiences. Its values favour a clearer division between monster and victim, and the moral complexity generated by the novel’s voices is reduced to a creature who must be feared and destroyed. Yet the creature’s silence is not simply a loss. Because the creature cannot explain himself, the audience must read his body and gestures, and pity arises from watching rather than reasoning.\n\nThe adaptation therefore relocates the response from mind to body. The novel’s audience is invited to become an interpreter of contradictory testimony, whereas the film’s audience becomes a witness to a sequence of spectacles. Neither text is a neutral copy of the other: the film is a new text whose meaning depends on the mode and medium that carry it. Its shift of emphasis from the creature’s argument to his appearance shows how form can narrow a story’s moral range while intensifying its emotional force.\n\nMode, medium and form therefore shape meaning in ways that cannot be separated from the response they invite. The novel asks whether the creature is a monster or a wronged being, and it leaves that question open through retrospection and nested voices. The film answers part of that question through image and sound, making the audience feel the creature’s threat before it considers his claim. The pair of texts shows that an audience’s judgement of a story is shaped as much by how the story arrives as by what it contains.",
+                        "feedback": "Sustains a critical analysis of how the shift in mode, medium and form reshapes meaning and responses, with evaluation of context and values and precise evidence from both texts.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-45-n13-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Mary Shelley’s *Frankenstein* (1818) and James Whale’s 1931 film of the same title present the story in different modes and mediums, and this changes how audiences respond to the creature. The novel is a written text with a layered form. Walton’s letters frame Victor Frankenstein’s account, and the creature tells his own story within it. Readers therefore hear the creature’s side and can judge Victor’s abandonment of him. The creature learns to speak by listening to the De Lacy family and reads books including *Paradise Lost*, so his eloquence makes him a figure of sympathy as well as fear. Victor’s own narration, which is often defensive, also colours how the creature appears to readers. Because readers can reread passages, they can take time over these judgements.\n\nThe film is a visual and aural medium. It begins with a prologue that addresses the audience directly, which signals that the story is a warning. The creature is played by Boris Karloff and is mute, so his feelings must be conveyed through his face, gestures and the way the camera frames him. Lightning and the laboratory tower create a sense of danger, and the crowd with torches makes the threat of the creature clear. Audiences in a cinema respond together and quickly. A scene in which the creature drowns a young girl produces strong fear and pity straight away, rather than through reflection. The film then closes with the creature trapped in a burning windmill, so the ending is a spectacle of destruction rather than a question about responsibility.\n\nThe two texts affect audiences differently. The novel invites readers to think about responsibility over a long time, whereas the film makes the creature a figure of spectacle. The change of medium shapes meaning because the film cannot use the novel’s long internal argument, and the film’s form reduces the moral questions. Some audiences may find the film more frightening, while others find the novel more thoughtful. Both texts show that form and medium influence how a story is received, although the response to the film is mainly emotional.",
+                        "feedback": "Discusses how mode and medium influence responses with some relevant evidence. Analyse the language and techniques more closely, and evaluate their effect on audiences and context.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-45-n13-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The novel and the film of *Frankenstein* are different texts, and their mode and medium change how audiences respond. In the novel, the creature tells his own story, so readers hear his feelings and may feel sympathy for him. Walton’s letters also frame the story, so the reader is given more than one voice. In the 1931 film, the creature is mute and is shown with heavy makeup and bolts in his neck. Audiences see him rather than hear him, so they are more likely to feel afraid of him. The film also uses lightning and a crowd with torches to create tension and suspense. Both texts shape responses in different ways, and the audience's reaction to each is different, but the effect of each medium is described only in general terms.",
+                        "feedback": "Identifies features of both texts with a general comment on responses. Add specific evidence of a technique and explain its effect on the audience.",
+                        "band": 3
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
@@ -11982,6 +12330,64 @@
                     "hscQuestionNumber": "2–8",
                     "hscSection": "Paper 2, Section II — Module B: Critical Study of Literature (20 marks). Allow about 40 minutes.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ea-55-n3",
+                    "question": "Choose a text you have studied. Compose a critical letter to the editor that responds to the stimulus and argues whether the values your chosen text asks readers to accept should be affirmed or challenged today.",
+                    "verb": "COMPOSE",
+                    "totalMarks": 20,
+                    "scenario": "Original stimulus\n\nLetter to the editor, submitted to a regional newspaper:\n\n“Each year our schools ask students to defend books whose values were already old when they were written. We are told that a novel’s power lies in its complexity, but complexity is often just a polite word for excusing cruelty, ambition and cowardice. Literature should be judged by whether it helps us live decently now. Any book that cannot pass that test should be read as a warning and set aside.”\n\nThe sample answers respond to Mary Shelley’s Frankenstein and George Orwell’s Nineteen Eighty-Four. Other texts you have studied are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Composes a sustained critical letter that affirms and challenges the ideas, values and perspectives represented in a complex text, with perceptive control of language, form and audience throughout\n13-16 marks: Composes a detailed critical letter that responds to the stimulus and evaluates the ideas, values and perspectives represented in a studied text, with controlled choices of language and form\n9-12 marks: Composes a critical letter that responds to the stimulus and comments on the ideas or values represented in a studied text, with some control of form and audience\n5-8 marks: Composes a piece that refers to the stimulus and a studied text, with basic features of a letter and limited control of audience\n1-4 marks: Composes a piece with some relevant reference to the stimulus or a studied text, with minimal control of form",
+                    "keywords": [
+                      "affirm or challenge",
+                      "critical texts",
+                      "complex text",
+                      "ideas, values and perspectives",
+                      "letter to the editor"
+                    ],
+                    "linkedOutcomes": [
+                      "EAV-12-03",
+                      "EAV-12-04",
+                      "EAV-12-05"
+                    ],
+                    "markerNotes": [
+                      "Strong answers take a clear position on the stimulus and on the studied text, then argue that position through specific scenes and language rather than summarising the plot.",
+                      "The letter form should be controlled: the address, tone and sign-off should suit a newspaper reader, and the voice should stay consistent from first line to last.",
+                      "The best responses show how the studied text's structure or language invites the reader to accept or reject its values, not only what the text says.",
+                      "A challenge to the text is as valid as an affirmation, provided the response engages with the text's own values rather than only with the stimulus."
+                    ],
+                    "commonStudentErrors": [
+                      "Writing a plot summary inside a letter greeting, with no argument about the ideas or values of the text.",
+                      "Responding only to the stimulus and never returning to the studied text.",
+                      "Stating an opinion about the text without showing how language, form or structure produces that response.",
+                      "Shifting from a conversational letter voice to an academic essay halfway through."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ea-55-n3-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Dear Editor,\n\nThis letter to the editor takes up your correspondent’s challenge. Your correspondent is right that a book should be judged by whether it helps us live decently, but I think the judgement has been made too quickly and in the wrong direction. I have spent this year with Mary Shelley's Frankenstein, and the novel I came to know is not a relic whose values have expired. In some respects it affirms the view your correspondent holds, yet in others it challenges the ideas your letter takes for granted. A critical reader owes a text both kinds of response, and I want to offer both. The stimulus is right that complexity can be misused, so the real question is what a text's complexity is for.\n\nBegin with the claim that complexity is a polite word for excusing cruelty. Shelley's complex narrative does not excuse Victor Frankenstein; it implicates him. The creature's violence follows from the scientist's desertion. Victor abandons what he has made on the night it wakes, and the rest of the novel is the price of that refusal, paid by William, Justine, Henry Clerval and Elizabeth. His pursuit of the secret of life is presented with a self-regard that the narrative patiently takes apart, so a reader who finishes the book with less sympathy for the scientist than they began with has been taught accountability, not given excuses. In this sense the novel affirms the values of responsibility and care, and it does so through the consequences of their absence.\n\nThe form strengthens this point. Walton's letters to his sister frame Victor's account, and within that account the creature tells its own story. Each layer lets a listener turn away from what the next layer says, and Shelley makes the reader feel that turning away from the inside. The subtitle, The Modern Prometheus, reinforces the perspectives the book offers. Prometheus gave humanity fire and was punished for it, and Victor is punished for giving life without accepting what that life demands. These ideas remain sharp in an age of new technologies, and they are a large part of why the book still matters.\n\nYet I want to challenge the novel's own assumptions, which your correspondent does not examine. The cottage where the creature learns language and tenderness, with the De Lacy family labouring together and reading aloud, is presented as the setting of human goodness. The creature learns virtue there by watching, and it secretly helps the family with their work. Its measured eloquence, shaped by the books it reads, makes its loneliness persuasive. The domestic values represented in that cottage are affectionate and attractive, but the same scene exposes their limits. The blind old father talks with the creature without seeing its form. The younger members of the household do see it, and when Felix finds it there, he beats it and the family abandons the cottage. The novel treats this as a failure of love, yet it also presents the creature's appearance as proof of its monstrousness. A modern reader should recognise that judgement on looks as prejudice dressed as moral insight, and the text lets us feel that prejudice without fully overcoming it.\n\nThis tension is where the text is most useful to us. Shelley lets the reader rest in neither position: the creature is pitiable and dangerous, and Victor is culpable yet also a man who suffers. It does not offer the comfortable lesson that goodness can be recognised by shape or household. It shows how thin the line is between the family that welcomes a stranger and the family that flees him, and it asks the reader whether their own judgement of others is any more reliable.\n\nSo I agree with your correspondent that literature must be judged by its effect on readers, but the test should be harder than whether a book is comfortable. A text that challenges its own values, as Frankenstein does, is more useful to a community than one we agree with from the start. A community that reads only what it already believes will never discover that its own judgement of strangers needs testing. Set it aside, and we lose the chance to see where we ourselves would have fled. Whether we affirm or challenge the ideas, values and perspectives of a complex text is itself a critical choice, and critical texts ask us to make that choice openly.\n\nYours faithfully,\nA Year 12 student",
+                        "feedback": "A sustained, perceptive letter that engages the stimulus and then challenges Frankenstein's own values through close attention to the cottage scene and the nested narrative. The form and register are controlled throughout and the argument develops to a clear position.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ea-55-n3-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Dear Editor,\n\nI disagree with your correspondent, and my reason is Orwell's Nineteen Eighty-Four. The novel is not about values that were old when it was written. It is about how a state can control what people believe, and that danger has not gone away.\n\nWinston Smith works in the Ministry of Truth, rewriting old newspaper articles so that the past matches what the Party says today. His flat has a telescreen that cannot be switched off, so privacy itself becomes a physical struggle. Orwell shows that the lie is more frightening than the violence. The slogans, War is Peace, Freedom is Slavery and Ignorance is Strength, are presented as absurd, but Winston slowly sees that people accept them. The novel's concern with truth, memory and private thought is still under pressure in our own world, so I do not think the book should be set aside.\n\nYour correspondent says complexity excuses cruelty. In Nineteen Eighty-Four, I think the opposite happens. O'Brien is the most complex character in the novel, and he is also one of the most cruel. His long conversation with Winston shows how the Party uses reasoning to break people, and the threat of Room 101 and its rats shows that Party power depends on fear. The complexity makes the reader feel the horror more deeply, not less.\n\nOrwell's narrative also has a clear perspective. Winston's secret diary is a small act of resistance, and the reader is positioned to sympathise with him. However, the novel also challenges the reader. The ending, where Winston comes to love Big Brother, is the sharpest point in the book. It asks us how far we would bend under pressure. I think this is a value worth keeping, not one that has expired. Those who call the book dated overlook how its account of ordinary people accepting lies still describes the way propaganda works.\n\nSo I agree that books should help us live decently. Nineteen Eighty-Four does this by showing what happens when a society stops asking questions. The book is uncomfortable, and that is its purpose.\n\nYours faithfully,\nA reader",
+                        "feedback": "A clear position and a reasonable grasp of Nineteen Eighty-Four, but the analysis of language and structure is thin and several points restate the stimulus. The letter form is consistent, and the ending gestures at the text's effect on readers without fully developing it.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ea-55-n3-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Dear Editor,\n\nI do not agree that books should be set aside because their values are old. I have studied George Orwell's Nineteen Eighty-Four, and I think it is still useful to readers today. In the novel, Winston works at the Ministry of Truth and changes old records so the Party can control what people believe. This shows that the Party's ideas are dangerous, because people can lose their own memory of what happened. The book warns us to think for ourselves and to protect the truth. Winston writes in a secret diary, which shows that he wants to think for himself. Because of this, I think the novel should still be read in schools. I also found the ending upsetting, because Winston ends up loving Big Brother. The values in the book are important today.\n\nYours faithfully,\nA student",
+                        "feedback": "The response identifies a relevant idea from the text and a basic letter structure, but the argument is largely descriptive and the evidence is general. There is little analysis of how the text's language or form shapes the reader's response.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
