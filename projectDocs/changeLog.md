@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Ancient History: Persia in the time of Darius and Xerxes questions)
+
+- **Added (questions, DATA_VERSION 2.150.0).** The 16 Persia dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form (a labelled hypothetical stimulus, then "Support your answer with reference to the following interpretation and other relevant sources"). Before merge, 186 claims were read against opened web pages: 48 and 38 were confirmed in the two batches, and about 42 changed. Unconfirmed claims were removed or made general.
+- **Not yet covered.** The remaining Ancient History options: Sparta, Israel, Egypt personalities and periods, Rome, and the case studies.
+
 ## [Unreleased] - 2026-12-29 (Studies of Religion: Isaiah and Amos sample lengthened)
 
 - **Fixed (questions, DATA_VERSION 2.149.0).** A 4-mark Judaism sample on Isaiah and Amos was 51 words, below the 80-word minimum. It is rewritten on Amos 5:21 to 24 and Isaiah 1:11 to 17, both checked against the ESV text, at 98 words.
