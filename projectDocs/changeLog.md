@@ -1,7 +1,12 @@
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 2)
 
-- **Checked (questions, DATA_VERSION 2.151.0).** The next 50 of the 353 Year 12 questions from #758 that #764 did not replace (25-mark essays in jobs 6 to 10) were checked against web pages opened with WebFetch. Unconfirmed dates, figures, names and attributed views were corrected to what the page says, or removed.
+- **Checked (questions, DATA_VERSION 2.152.0).** The next 50 of the 353 Year 12 questions from #758 that #764 did not replace (25-mark essays in jobs 6 to 10) were checked against web pages opened with WebFetch. Unconfirmed dates, figures, names and attributed views were corrected to what the page says, or removed.
 - **Not yet checked.** Batches 3 to 7 of the 353 questions, and the Year 11 questions (on hold).
+
+## [Unreleased] - 2026-12-29 (Ancient History: Persia in the time of Darius and Xerxes questions)
+
+- **Added (questions, DATA_VERSION 2.151.0).** The 16 Persia dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form (a labelled hypothetical stimulus, then "Support your answer with reference to the following interpretation and other relevant sources"). Before merge, 186 claims were read against opened web pages: 48 and 38 were confirmed in the two batches, and about 42 changed. Unconfirmed claims were removed or made general.
+- **Not yet covered.** The remaining Ancient History options: Sparta, Israel, Egypt personalities and periods, Rome, and the case studies.
 
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 1)
 
