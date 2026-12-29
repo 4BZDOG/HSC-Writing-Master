@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Ancient History: source-based extended responses and a fact check)
+
+- **Changed (questions, DATA_VERSION 2.136.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.
+- **Fixed (questions).** The 4-mark revision questions and the 15-mark samples merged in #755 were checked against web sources. Dates, names, sites and text claims that could not be confirmed were removed or hedged, and some were corrected (for example the Han salt and iron monopoly date and the Mawangdui texts). The check used search results and page text where available; some claims rest on general knowledge and are noted in the PR.
+
 ## [Unreleased] - 2026-12-29 (English Standard: exam-length questions for eleven 15+ mark gaps)
 
 - **Added (questions, DATA_VERSION 2.134.0).** Eleven 20-mark English Standard questions for dot points whose only 15+ mark questions were past HSC papers, now hidden: Language, Identity and Culture (5.1, 5.2), Close Study of Text (6.1, 6.2) and Texts and Human Experiences (7.2). Each has a marking ladder, three samples (20, 12 and 5 marks) and a studied-text scenario. Written by Haiku agents and reviewed by a second Haiku agent for facts; direct quotations were removed where they could not be checked.
