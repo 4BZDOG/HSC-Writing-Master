@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 1)
+
+- **Checked (questions, DATA_2.148.0 2.148.0).** The first 50 of the 353 Year 12 questions from #758 that #764 did not replace (25-mark essays and 4-mark revision questions) were checked against web pages opened with WebFetch. Each unconfirmed date, figure, name or attributed view was corrected to what the page says, or removed. 47 of the 50 questions changed.
+- **Not yet checked.** The other batches of the 353 questions, and the Year 11 questions (on hold).
+
 ## [Unreleased] - 2026-12-29 (Modern History: source-based questions for the Core Study and Change options)
 
 - **Changed (questions, DATA_VERSION 2.141.0).** The 91 Year 12 dot points in Democracy and dictatorship 1919–1939 (10) and the six Change in the modern world options (81) had 25-mark essays. The real paper asks source-based questions in these sections, so each of those dot points now has a 12-mark source-based question instead: Sources C and D for the Core Study, Source A for the Change options, each source a labelled "Hypothetical:" invented extract. The 4-mark revision questions are unchanged.

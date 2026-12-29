@@ -244,7 +244,8 @@ import {
 // 2.145.0: English questions reworded where a detail could not be confirmed against a source, and the Commissioner's line in the Things Fall Apart question corrected to the novel's wording.
 // 2.146.0: Re-checked Studies of Religion I and II samples against opened pages: sourced census, migration and Quran wording, removed unconfirmed specifics, and corrected RFDS and NSW Ecumenical Council details.
 // 2.147.0: Modern History Core Study and Change in the Modern World: the 91 visible 25-mark essays are replaced by 12-mark source-based questions with hypothetical sources, to match the real paper's Section I and Section IV forms, and checked against web pages.
-export const DATA_VERSION = '2.147.0';
+// 2.148.0: Modern History Year 12 questions (batch 1 of 7): the 25-mark and 4-mark questions from the first 50 dot points checked against web pages, with unconfirmed facts corrected or removed.
+export const DATA_VERSION = '2.148.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
