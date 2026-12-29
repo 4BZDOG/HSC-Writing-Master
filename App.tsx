@@ -73,12 +73,10 @@ import {
 } from './services/agreementService';
 import { AGREEMENT_VERSION } from './data/legalContent';
 import { fetchRemoteSampleAnswers, isCurriculumRemote } from './services/curriculumService';
-import { savePromptContribution, requestQualityScreen } from './services/contributionService';
 import { visibleCourses } from './utils/courseVisibility';
 import { User, WritingMode } from './types';
 import type { StatePath, SyllabusCrumb } from './types';
 import {
-  canContributeToLibrary,
   canCreateCurriculum,
   canCurateContent,
   canModerate,
@@ -194,7 +192,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     handleSampleAnswerGenerated,
     handleUpdateSampleAnswer,
     handleDeleteSampleAnswer,
-    handleContributeSampleAnswer,
+    scheduleQuestionShare,
     handleImportCourses,
     handleImportTopic,
     handleClearAllData,
@@ -212,6 +210,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     showToast,
     accountId: user.accountId,
     isGuest: user.role === 'guest',
+    libraryRole: user.role,
     deferSamples: !canCurateContent(user.role),
   });
 
@@ -434,61 +433,6 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     setStaffRegistration(null);
     setStaffRegistrationPath(null);
   };
-  const [isSubmittingPrompt, setIsSubmittingPrompt] = useState(false);
-
-  // Shared-library contribution is only meaningful when Supabase is configured
-  // and the role contributes at all (see canContributeToLibrary).
-  const canContribute = isCurriculumRemote() && canContributeToLibrary(user.role);
-
-  const handleSubmitPromptToLibrary = async () => {
-    if (!currentPrompt || !statePath.dotPointId) return;
-    setIsSubmittingPrompt(true);
-    try {
-      // Save FIRST, then ask the server to screen what was saved. The order is
-      // the point: the score triages the review queue, so it is the server's to
-      // decide — it reads the stored question back and reaches its own verdict,
-      // rather than taking a number from here. A screen that cannot run leaves
-      // the row unscored, which puts it at the front of the queue.
-      const { id, scenarioImage } = await savePromptContribution(
-        statePath.dotPointId,
-        currentPrompt,
-        'pending'
-      );
-
-      // Persist a newly-resolved storagePath back onto local state so a
-      // second submission of the same prompt doesn't re-upload unchanged
-      // image bytes. Before the screen below, not after: that is a model call,
-      // and nothing local should wait on it.
-      if (
-        scenarioImage?.storagePath &&
-        scenarioImage.storagePath !== currentPrompt.scenarioImage?.storagePath
-      ) {
-        updateCourses((draft) => {
-          findAndUpdateItem(draft, statePath, (prompt) => {
-            prompt.scenarioImage = scenarioImage;
-          });
-        });
-      }
-
-      const quality = await requestQualityScreen('prompt', id);
-
-      if (quality && quality.score < 50) {
-        showToast(
-          `Submitted for review — AI quality score ${quality.score}/100, so a reviewer will take a close look.`,
-          'info'
-        );
-      } else if (quality) {
-        showToast(`Submitted for review (AI quality score ${quality.score}/100).`, 'success');
-      } else {
-        showToast('Submitted to the shared library for review.', 'success');
-      }
-    } catch (e) {
-      showToast(e instanceof Error ? e.message : 'Submission failed.', 'error');
-    } finally {
-      setIsSubmittingPrompt(false);
-    }
-  };
-
   const {
     activeModals,
     modalProps,
@@ -1215,7 +1159,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       handleSampleAnswerGenerated,
       handleUpdateSampleAnswer,
       handleDeleteSampleAnswer,
-      handleContributeSampleAnswer,
+      scheduleQuestionShare,
       handleImportCourses,
       handleImportTopic,
       handleClearAllData,
@@ -1243,7 +1187,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
       handleSampleAnswerGenerated,
       handleUpdateSampleAnswer,
       handleDeleteSampleAnswer,
-      handleContributeSampleAnswer,
+      scheduleQuestionShare,
       handleImportCourses,
       handleImportTopic,
       handleClearAllData,
@@ -1649,25 +1593,6 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
             currentBandCeiling={currentPrompt?.bandCeiling}
             defaultOpen={!isNavCollapsed}
           />
-        )}
-
-        {currentPrompt && canContribute && !isFocusMode && (
-          // No `-mt-2` here. It pulled this row 8px up into the verb ribbon's
-          // own bottom margin, which is a third place setting the spacing of
-          // one boundary; with the ribbon's outer margin gone and the doubled
-          // gap above it neutralised, the column's own `gap-6` is the only thing
-          // spacing this row and it does not need correcting.
-          <div className="flex justify-end">
-            <button
-              onClick={handleSubmitPromptToLibrary}
-              disabled={isSubmittingPrompt}
-              title="Submit this question to the shared library for reviewer approval"
-              className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-500/10 text-emerald-500 border border-emerald-500/30 hover:bg-emerald-500/20 transition-all text-xs font-bold disabled:opacity-50"
-            >
-              <UploadCloud className={`w-3.5 h-3.5 ${isSubmittingPrompt ? 'animate-pulse' : ''}`} />
-              {isSubmittingPrompt ? 'Submitting…' : 'Submit to shared library'}
-            </button>
-          </div>
         )}
 
         {currentPrompt ? (

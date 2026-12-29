@@ -57,7 +57,7 @@ export type AppSyllabusHandlers = Pick<
   | 'handleSampleAnswerGenerated'
   | 'handleUpdateSampleAnswer'
   | 'handleDeleteSampleAnswer'
-  | 'handleContributeSampleAnswer'
+  | 'scheduleQuestionShare'
   | 'handleImportCourses'
   | 'handleImportTopic'
   | 'handleClearAllData'

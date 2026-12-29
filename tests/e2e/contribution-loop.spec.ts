@@ -343,9 +343,7 @@ test.describe('Shared-library contribution loop (stubbed Supabase)', () => {
     await expect(answer).toHaveValue('My saved guest draft.');
   });
 
-  test('author submits a question to the shared library with an AI quality score', async ({
-    page,
-  }) => {
+  test('sharing is automatic: the question card has no submit control', async ({ page }) => {
     await installSupabaseStub(page, STUDENT);
     // Deep-link to the seeded prompt so the test doesn't depend on tree UI.
     await page.addInitScript(() => {
@@ -366,33 +364,11 @@ test.describe('Shared-library contribution loop (stubbed Supabase)', () => {
     // Curriculum came from the stubbed read path and the deep link resolved.
     await expect(page.getByText(QUESTION_TEXT).first()).toBeVisible({ timeout: 30_000 });
 
-    const submitButton = page.getByRole('button', { name: /submit to shared library/i });
-    await expect(submitButton).toBeVisible();
-
-    const insertRequest = page.waitForRequest(
-      (req) => req.method() === 'POST' && req.url().includes('/rest/v1/prompts'),
-      { timeout: 20_000 }
-    );
-    const screenRequest = page.waitForRequest(
-      (req) => req.method() === 'POST' && req.url().includes('/api/screen-contribution'),
-      { timeout: 20_000 }
-    );
-    await submitButton.click();
-
-    const body = (await insertRequest).postDataJSON() as Record<string, unknown>;
-    expect(body.status).toBe('pending');
-    expect(body.created_by).toBe(STUDENT_ID);
-    expect(body.legacy_id).toBe('prompt-e2e-1');
-    expect(body.question).toBe(QUESTION_TEXT);
-    // The row the author inserts carries no triage score — the database would
-    // drop one anyway, and the queue must not sort on a number they chose.
-    expect('quality_score' in body).toBe(false);
-
-    // It names the saved row and nothing else: not the text, not a score.
-    const screenBody = (await screenRequest).postDataJSON() as Record<string, unknown>;
-    expect(screenBody).toEqual({ kind: 'prompt', id: INSERTED_PROMPT_UUID });
-
-    await expect(page.getByText(/AI quality score 88\/100/)).toBeVisible();
+    // Questions the user writes or generates are sent to the library on save, and
+    // the server publishes them when its screen clears the bar (unit-tested in
+    // tests/unit/screenContribution.test.ts and useSyllabusData tests). There is
+    // no button to press, so none is offered.
+    await expect(page.getByRole('button', { name: /submit to shared library/i })).toHaveCount(0);
   });
 
   test('admin triages the review queue (lowest score first) and approves', async ({ page }) => {

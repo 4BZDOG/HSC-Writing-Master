@@ -419,8 +419,8 @@ Run through this checklist:
 - [ ] **Curriculum loads** — the course/topic tree shows seeded content.
 - [ ] **AI evaluation** — select a question, write a response, submit for
       marking, and get AI feedback back.
-- [ ] **Contribution loop** — as a non-admin user, submit a question to the
-      shared library → log in as admin → open the Review Queue (shield icon)
+- [ ] **Contribution loop** — as a non-admin user, write a question (it is sent
+      to the shared library automatically) → log in as admin → open the Review Queue (shield icon)
       → approve it → confirm it appears for everyone.
 - [ ] **Quota enforcement** — check the admin dashboard's AI usage panel
       shows call counts.
@@ -470,10 +470,11 @@ Or use the admin dashboard → AI usage pill → Daily AI Quotas.
 
 ### From users (organic)
 
-1. Any signed-in user can click **Submit to shared library** on a question or
-   sample answer.
-2. The submission is pre-screened by AI (quality score 0–100) and enters the
-   review queue as `pending`.
+1. A question a signed-in user writes or generates is sent to the library
+   automatically, with no button. So is a sample answer a teacher or admin writes.
+2. The server pre-screens it with AI (quality score 0–100) and checks it for personal
+   details. A copy scoring 75 or more with no personal details is published at once;
+   anything else enters the review queue as `pending`.
 3. An admin opens the **Review Queue** (shield icon in the header), sees
    submissions sorted worst-quality-first, and approves or rejects each one.
 4. Approved content is immediately visible to all users.

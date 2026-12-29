@@ -547,14 +547,17 @@ const Workspace: React.FC<WorkspaceProps> = ({
   // built here, on the question they write to. Each is rebuilt when `statePath` changes and never
   // reads a later one, so an AI result that lands after the student has moved to another question
   // is still filed under the question it was asked for.
-  const { updateCourses } = syllabusHandlers;
+  const { updateCourses, scheduleQuestionShare } = syllabusHandlers;
   const { suggestOutcomesForPrompt, recalibrateSamples, setEnrichError } = geminiHandlers;
   const updateQuestion = useCallback(
-    (edit: (question: any) => void) =>
+    (edit: (question: any) => void) => {
       updateCourses((draft: any) => {
         findAndUpdateItem(draft, statePath, edit);
-      }),
-    [updateCourses, statePath]
+      });
+      // An edit to the user's own question goes to the library once it settles.
+      scheduleQuestionShare(statePath);
+    },
+    [updateCourses, statePath, scheduleQuestionShare]
   );
   const handleUpdatePrompt = useCallback(
     (updates: Partial<Prompt>) => updateQuestion((p) => Object.assign(p, updates)),
@@ -585,12 +588,8 @@ const Workspace: React.FC<WorkspaceProps> = ({
     }),
     [syllabusPlacement]
   );
-  const {
-    handleSampleAnswerGenerated,
-    handleDeleteSampleAnswer,
-    handleUpdateSampleAnswer,
-    handleContributeSampleAnswer,
-  } = syllabusHandlers;
+  const { handleSampleAnswerGenerated, handleDeleteSampleAnswer, handleUpdateSampleAnswer } =
+    syllabusHandlers;
   const sampleAnswerActions = useMemo(
     () => ({
       onSampleAnswerGenerated: (answer: SampleAnswer) =>
@@ -599,10 +598,6 @@ const Workspace: React.FC<WorkspaceProps> = ({
       onUpdateSampleAnswer: (answer: SampleAnswer) => handleUpdateSampleAnswer(statePath, answer),
     }),
     [handleSampleAnswerGenerated, handleDeleteSampleAnswer, handleUpdateSampleAnswer, statePath]
-  );
-  const contributeSampleAnswer = useCallback(
-    (answer: SampleAnswer) => handleContributeSampleAnswer(statePath, answer),
-    [handleContributeSampleAnswer, statePath]
   );
   const recalibrate = useCallback(
     async (ids: string[], onProgress?: (done: number, total: number) => void) => {
@@ -971,9 +966,6 @@ const Workspace: React.FC<WorkspaceProps> = ({
       // "Use" is that same act in one click — the button is not rendered
       // without this handler, and a student's workspace never supplies it.
       onUseSampleAnswer={canCurateContent(panelRole) ? setUserAnswer : undefined}
-      onContributeSampleAnswer={
-        isCurriculumRemote() && panelRole !== 'guest' ? contributeSampleAnswer : undefined
-      }
       userRole={panelRole}
       onRecalibrate={recalibrate}
       fontSize={promptFontSize}

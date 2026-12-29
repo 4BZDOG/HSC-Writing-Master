@@ -67,6 +67,16 @@ const CONTRIBUTES_TO_LIBRARY: Record<UserRole, boolean> = {
 export const canContributeToLibrary = (role: UserRole): boolean =>
   CONTRIBUTES_TO_LIBRARY[role] ?? false;
 
+/**
+ * Whether a sample answer the user writes or generates goes to the shared library
+ * on its own. Only a teacher or admin's sample does: a student's own writing
+ * (typed, marked or AI-improved) waits for the student's consent, which is a
+ * separate step. Questions are not student writing, so `canContributeToLibrary`
+ * governs those. The server applies the same role rule (api/_lib/qualityScreen.ts).
+ */
+export const sharesSampleAutomatically = (role: UserRole): boolean =>
+  role === 'admin' || role === 'teacher';
+
 /** Create and edit curriculum content: questions, samples, rubrics, keywords. */
 export const canCurateContent = (role: UserRole): boolean => role === 'admin' || role === 'teacher';
 

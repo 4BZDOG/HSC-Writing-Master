@@ -39,10 +39,15 @@ const SCREEN_ENDPOINT = `${(import.meta.env.VITE_API_BASE_URL || '').replace(/\/
 
 export type ContributionStatus = 'private' | 'pending';
 
-/** AI pre-screen result attached to a contribution so reviewers can triage. */
+/**
+ * AI pre-screen result attached to a contribution so reviewers can triage.
+ * `published` is true when the screen cleared the bar and the server has already
+ * made the row visible to everyone (see api/screen-contribution.ts).
+ */
 export interface QualityScreen {
   score: number;
   notes: string;
+  published: boolean;
 }
 
 /**
@@ -81,9 +86,18 @@ export const requestQualityScreen = async (
       body: JSON.stringify({ kind, id }),
     });
     if (!res.ok) return undefined;
-    const body = (await res.json()) as { screened?: boolean; score?: number; notes?: string };
+    const body = (await res.json()) as {
+      screened?: boolean;
+      score?: number;
+      notes?: string;
+      published?: boolean;
+    };
     if (!body?.screened || typeof body.score !== 'number') return undefined;
-    return { score: body.score, notes: typeof body.notes === 'string' ? body.notes : '' };
+    return {
+      score: body.score,
+      notes: typeof body.notes === 'string' ? body.notes : '',
+      published: body.published === true,
+    };
   } catch {
     return undefined;
   }
@@ -547,6 +561,36 @@ export const saveSampleAnswerContribution = async (
   const promptId = await resolveRowId('prompts', promptAppId);
   if (!promptId) throw new Error('Could not find the prompt to attach this answer to.');
   return upsertOwned('sample_answers', sampleAnswerToRow(answer, promptId, userId, status));
+};
+
+/**
+ * Send a question the user wrote or generated to the shared library, with no
+ * button: save it as pending, then let the server screen it, which publishes it
+ * when the screen clears the bar. Returns the row's id and the screen's outcome.
+ * Callers decide WHETHER to share (role, and whether the question is the user's
+ * own); this only does the sending.
+ */
+export const shareQuestionAutomatically = async (
+  dotPointAppId: string,
+  prompt: Prompt
+): Promise<{
+  scenarioImage?: ScenarioImageRef;
+  published: boolean;
+  score?: number;
+}> => {
+  const { id, scenarioImage } = await savePromptContribution(dotPointAppId, prompt, 'pending');
+  const screen = await requestQualityScreen('prompt', id);
+  return { scenarioImage, published: screen?.published ?? false, score: screen?.score };
+};
+
+/** Send a sample answer the user wrote or generated to the shared library, as `shareQuestionAutomatically` does for questions. */
+export const shareSampleAnswerAutomatically = async (
+  promptAppId: string,
+  answer: SampleAnswer
+): Promise<{ published: boolean; score?: number }> => {
+  const id = await saveSampleAnswerContribution(promptAppId, answer, 'pending');
+  const screen = await requestQualityScreen('sample_answer', id);
+  return { published: screen?.published ?? false, score: screen?.score };
 };
 
 /** Save a topic the user authored under the given course. Returns its uuid. */

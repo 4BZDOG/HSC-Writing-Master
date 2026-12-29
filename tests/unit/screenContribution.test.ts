@@ -31,7 +31,9 @@ vi.mock('../../api/_lib/quota', () => ({
 }));
 
 const screenContribution = vi.fn();
-vi.mock('../../api/_lib/qualityScreen', () => ({
+vi.mock('../../api/_lib/qualityScreen', async (importOriginal) => ({
+  // The real `shouldAutoPublish` decides publication; only the model call is stubbed.
+  ...(await importOriginal<typeof import('../../api/_lib/qualityScreen')>()),
   screenContribution: (...args: unknown[]) => screenContribution(...args),
 }));
 
@@ -42,25 +44,63 @@ const ROW_ID = '11111111-2222-3333-4444-555555555555';
 
 /** The last `update({...})` payload the handler sent, per table. */
 let updates: Array<{ table: string; patch: Record<string, unknown> }>;
+/** The `.eq(column, value)` filters each update carried, in order. */
+let updateFilters: Array<{ table: string; column: string; value: unknown }>;
+/** The role the author's profile row reports. */
+let authorRole: string | null;
+/** How many rows the publish update matched (0 = the row had moved on). */
+let publishMatches: number;
 
-/** A stand-in for the service-role client, shaped like the two chains used. */
+/** A stand-in for the service-role client, shaped like the chains the handler uses. */
 const adminStub = (row: Record<string, unknown> | null, readError?: string) => ({
-  from: (table: string) => ({
-    select: () => ({
-      eq: () => ({
-        maybeSingle: async () => ({
-          data: row,
-          error: readError ? { message: readError } : null,
+  from: (table: string) => {
+    if (table === 'profiles') {
+      return {
+        select: () => ({
+          eq: () => ({
+            maybeSingle: async () => ({ data: { role: authorRole }, error: null }),
+          }),
+        }),
+      };
+    }
+    return {
+      select: () => ({
+        eq: () => ({
+          maybeSingle: async () => ({
+            data: row,
+            error: readError ? { message: readError } : null,
+          }),
         }),
       }),
-    }),
-    update: (patch: Record<string, unknown>) => ({
-      eq: async () => {
-        updates.push({ table, patch });
-        return { error: null };
+      update: (patch: Record<string, unknown>) => {
+        let recorded = false;
+        const record = () => {
+          if (!recorded) {
+            recorded = true;
+            updates.push({ table, patch });
+          }
+        };
+        const chain = {
+          eq: (column: string, value: unknown) => {
+            updateFilters.push({ table, column, value });
+            return chain;
+          },
+          select: async () => {
+            record();
+            return {
+              data: Array.from({ length: publishMatches }, () => ({ id: ROW_ID })),
+              error: null,
+            };
+          },
+          then: (resolve: (v: unknown) => unknown, reject?: (e: unknown) => unknown) => {
+            record();
+            return Promise.resolve({ error: null }).then(resolve, reject);
+          },
+        };
+        return chain;
       },
-    }),
-  }),
+    };
+  },
 });
 
 interface Sent {
@@ -91,11 +131,18 @@ const post = async (body: unknown, headers: Record<string, string> = {}): Promis
 describe('POST /api/screen-contribution', () => {
   beforeEach(() => {
     updates = [];
+    updateFilters = [];
+    authorRole = 'teacher';
+    publishMatches = 1;
     verifyRequestAuth.mockReset().mockResolvedValue({ ok: true, userId: AUTHOR });
-    getSupabaseAdmin.mockReset().mockReturnValue(adminStub({ created_by: AUTHOR, question: 'Q?' }));
+    getSupabaseAdmin
+      .mockReset()
+      .mockReturnValue(adminStub({ created_by: AUTHOR, status: 'pending', question: 'Q?' }));
     consumeAiQuota.mockReset().mockResolvedValue(null);
     recordAiModelUsage.mockReset().mockResolvedValue(undefined);
-    screenContribution.mockReset().mockResolvedValue({ score: 37, notes: 'Vague wording.' });
+    screenContribution
+      .mockReset()
+      .mockResolvedValue({ score: 37, notes: 'Vague wording.', personalDetails: false });
   });
 
   afterEach(() => vi.restoreAllMocks());
@@ -123,7 +170,12 @@ describe('POST /api/screen-contribution', () => {
     // screened" — the queue and the schema's cleanup both read it.
     expect(updates[0].patch.quality_screened_at).toEqual(expect.any(String));
     expect(result.status).toBe(200);
-    expect(result.body).toEqual({ screened: true, score: 37, notes: 'Vague wording.' });
+    expect(result.body).toEqual({
+      screened: true,
+      score: 37,
+      notes: 'Vague wording.',
+      published: false,
+    });
   });
 
   it('refuses to screen somebody else’s row', async () => {
@@ -191,6 +243,111 @@ describe('POST /api/screen-contribution', () => {
 
       expect(result.status).toBe(200);
       expect(result.body).toEqual({ screened: false, reason: 'unavailable' });
+    });
+  });
+
+  describe('publishes on the screen alone when it clears the bar', () => {
+    const clears = { score: 88, notes: 'Clear and on syllabus.', personalDetails: false };
+
+    it('publishes a teacher’s question that is still pending, and says so', async () => {
+      screenContribution.mockResolvedValue(clears);
+
+      const result = await post({ kind: 'prompt', id: ROW_ID });
+
+      expect(updates.at(-1)).toEqual({
+        table: 'prompts',
+        patch: expect.objectContaining({ status: 'approved', reviewed_at: expect.any(String) }),
+      });
+      // Only a row still in the queue may move, so a reviewer's rejection cannot be undone here.
+      expect(updateFilters).toContainEqual({
+        table: 'prompts',
+        column: 'status',
+        value: 'pending',
+      });
+      expect(result.body).toEqual({
+        screened: true,
+        score: 88,
+        notes: 'Clear and on syllabus.',
+        published: true,
+      });
+    });
+
+    it('publishes a sample answer a teacher or admin wrote, without a reviewer date', async () => {
+      authorRole = 'admin';
+      screenContribution.mockResolvedValue(clears);
+      getSupabaseAdmin.mockReturnValue(
+        adminStub({ created_by: AUTHOR, status: 'pending', answer: 'An answer.' })
+      );
+
+      await post({ kind: 'sample_answer', id: ROW_ID });
+
+      expect(updates.at(-1)).toEqual({
+        table: 'sample_answers',
+        patch: { status: 'approved' },
+      });
+    });
+
+    it('does not publish a student’s sample answer, however well it scores', async () => {
+      authorRole = 'user';
+      screenContribution.mockResolvedValue(clears);
+      getSupabaseAdmin.mockReturnValue(
+        adminStub({ created_by: AUTHOR, status: 'pending', answer: 'My own words.' })
+      );
+
+      const result = await post({ kind: 'sample_answer', id: ROW_ID });
+
+      expect(updates.map((u) => u.patch.status)).not.toContain('approved');
+      expect(result.body).toMatchObject({ screened: true, published: false });
+    });
+
+    it('does not publish below the bar', async () => {
+      screenContribution.mockResolvedValue({ ...clears, score: 74 });
+
+      const result = await post({ kind: 'prompt', id: ROW_ID });
+
+      expect(updates.map((u) => u.patch.status)).not.toContain('approved');
+      expect(result.body).toMatchObject({ published: false });
+    });
+
+    it('keeps a row with possible personal details in the queue, and flags it to the reviewer', async () => {
+      screenContribution.mockResolvedValue({ ...clears, personalDetails: true });
+
+      const result = await post({ kind: 'prompt', id: ROW_ID });
+
+      expect(updates.map((u) => u.patch.status)).not.toContain('approved');
+      expect(updates[0].patch.quality_notes).toMatch(/^Possible personal details/);
+      expect(result.body).toMatchObject({ published: false });
+    });
+
+    it('does not publish when the author’s role is unknown', async () => {
+      authorRole = null;
+      screenContribution.mockResolvedValue(clears);
+
+      const result = await post({ kind: 'prompt', id: ROW_ID });
+
+      expect(updates.map((u) => u.patch.status)).not.toContain('approved');
+      expect(result.body).toMatchObject({ published: false });
+    });
+
+    it('leaves a row a reviewer has moved on from alone', async () => {
+      screenContribution.mockResolvedValue(clears);
+      getSupabaseAdmin.mockReturnValue(
+        adminStub({ created_by: AUTHOR, status: 'rejected', question: 'Q?' })
+      );
+
+      const result = await post({ kind: 'prompt', id: ROW_ID });
+
+      expect(updates.map((u) => u.patch.status)).not.toContain('approved');
+      expect(result.body).toMatchObject({ published: false });
+    });
+
+    it('reports published false when the row had moved on by the time it was published', async () => {
+      screenContribution.mockResolvedValue(clears);
+      publishMatches = 0;
+
+      const result = await post({ kind: 'prompt', id: ROW_ID });
+
+      expect(result.body).toMatchObject({ screened: true, published: false });
     });
   });
 

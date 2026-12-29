@@ -123,7 +123,7 @@ const steady = {
     handleSampleAnswerGenerated: vi.fn(),
     handleDeleteSampleAnswer: vi.fn(),
     handleUpdateSampleAnswer: vi.fn(),
-    handleContributeSampleAnswer: vi.fn(),
+    scheduleQuestionShare: vi.fn(),
   },
 };
 const questionAt = (id: string) =>

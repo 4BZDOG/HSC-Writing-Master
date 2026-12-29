@@ -74,7 +74,6 @@ const renderPanel = (
     markingCriteria?: string;
     keywords?: string[];
     onUseSampleAnswer?: (text: string) => void;
-    onContributeSampleAnswer?: (answer: SampleAnswer) => void;
     onFontSizeChange?: (size: number) => void;
     onRecalibrate?: () => Promise<void>;
   } = {}
@@ -95,7 +94,6 @@ const renderPanel = (
       onDeleteSampleAnswer={vi.fn()}
       onUpdateSampleAnswer={vi.fn()}
       onUseSampleAnswer={options.onUseSampleAnswer}
-      onContributeSampleAnswer={options.onContributeSampleAnswer}
       onRecalibrate={options.onRecalibrate}
       onFontSizeChange={options.onFontSizeChange}
       fontSize={options.onFontSizeChange ? 15 : undefined}
@@ -498,7 +496,6 @@ describe('an open row: the picker, the page, then the actions', () => {
       defaultCollapsed: false,
       userRole: 'teacher',
       onUseSampleAnswer: vi.fn(),
-      onContributeSampleAnswer: vi.fn(),
       sampleAnswers: [sample({ id: 'a', mark: 6, answer: 'Page prose.' })],
     });
     fireEvent.click(disclosureFor(6));
@@ -517,17 +514,16 @@ describe('an open row: the picker, the page, then the actions', () => {
 
   it('keeps the exemplar actions for a curator, and hides Use and the edit actions from a student', () => {
     const onUseSampleAnswer = vi.fn();
-    const onContributeSampleAnswer = vi.fn();
     const { unmount } = renderPanel({
       userRole: 'teacher',
       sampleAnswers: [sample({ id: 'a', mark: 6, feedback: 'Strong link.' })],
       onUseSampleAnswer,
-      onContributeSampleAnswer,
     });
     fireEvent.click(disclosureFor(6));
     expect(screen.getByRole('button', { name: /^Use$/i })).toBeTruthy();
     expect(screen.getByRole('button', { name: /^copy$/i })).toBeTruthy();
-    expect(screen.getByRole('button', { name: /submit/i })).toBeTruthy();
+    // Sharing is automatic now: there is no Submit control to press.
+    expect(screen.queryByRole('button', { name: /submit/i })).toBeNull();
     expect(screen.getByTitle(/Flag it for review/i)).toBeTruthy();
     expect(screen.getByTitle('Revise with AI')).toBeTruthy();
     expect(screen.getByTitle('Edit manually')).toBeTruthy();
