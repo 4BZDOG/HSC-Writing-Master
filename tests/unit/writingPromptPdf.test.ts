@@ -12,6 +12,7 @@ const engine = vi.hoisted(() => {
     saved: string | null;
     rects: Array<{ page: number; y: number; style?: string }>;
     links: Array<{ page: number; url: string }>;
+    images: Array<{ page: number; x: number; y: number; w: number; h: number; data: string }>;
   }> = [];
 
   class FakeJsPdf {
@@ -26,6 +27,7 @@ const engine = vi.hoisted(() => {
     saved: string | null = null;
     rects: Array<{ page: number; y: number; style?: string }> = [];
     links: Array<{ page: number; url: string }> = [];
+    images: Array<{ page: number; x: number; y: number; w: number; h: number; data: string }> = [];
     private colour: number[] = [0, 0, 0];
     private width = 0.2;
 
@@ -39,6 +41,9 @@ const engine = vi.hoisted(() => {
           return () => undefined;
         },
       }) as unknown as FakeJsPdf;
+    }
+    addImage(data: string, _format: string, x: number, y: number, w: number, h: number) {
+      this.images.push({ page: this.current, x, y, w, h, data });
     }
     addPage() {
       this.pages += 1;
@@ -347,6 +352,38 @@ describe('exportWritingPromptPdf', () => {
     expect(texts.indexOf('SCENARIO')).toBeGreaterThanOrEqual(0);
     expect(texts.indexOf('SCENARIO')).toBeLessThan(texts.indexOf('YOUR RESPONSE'));
     expect(result.pages).toBeGreaterThan(1);
+  });
+
+  it('draws a shipped figure under the scenario, centred and in proportion', async () => {
+    const withFigure = {
+      question: 'Describe the trend shown in the graph.',
+      verb: 'DESCRIBE' as const,
+      totalMarks: 3,
+      scenario: 'Hypothetical: A graph shows the concentration over time.',
+    };
+    await exportWritingPromptPdf({
+      prompt: withFigure,
+      figure: { dataUrl: 'data:image/png;base64,AAAA', width: 1000, height: 500, alt: 'A graph' },
+      onToast: vi.fn(),
+      showFields: false,
+    });
+    const [image] = lastDoc().images;
+    expect(image).toBeTruthy();
+    expect(image.data).toBe('data:image/png;base64,AAAA');
+    expect(image.page).toBe(1);
+    expect(image.h / image.w).toBeCloseTo(0.5, 5);
+    expect(image.x + image.w / 2).toBeCloseTo(105, 1); // centred on an A4 page
+    const texts = lastDoc().texts.map((t) => t.text);
+    expect(texts.indexOf('SCENARIO')).toBeLessThan(texts.indexOf('YOUR RESPONSE'));
+  });
+
+  it('prints without a figure when none is given', async () => {
+    await exportWritingPromptPdf({
+      prompt: { question: 'Describe.', verb: 'DESCRIBE' as const, totalMarks: 3 },
+      onToast: vi.fn(),
+      showFields: false,
+    });
+    expect(lastDoc().images).toHaveLength(0);
   });
 
   it('adds the Name / Class / Date fill-ins to the first page only when asked', async () => {

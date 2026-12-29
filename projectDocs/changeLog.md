@@ -2,9 +2,17 @@
 
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
 
-- **Added (Modern History, DATA_VERSION 2.137.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
+- **Added (Modern History, DATA_VERSION 2.138.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
 - **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
 - **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
+
+## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
+
+- **Added (figures).** 57 original HSC-style figures for app-written questions that refer to a graph, spectrum, energy profile, circuit, map, pyramid or diagram: Biology 1, Chemistry 9, Physics 25, Earth and Environmental Science 4, Geography 8, Economics 10. They are black line art on white, drawn in matplotlib (`scripts/figures/`, rules in `STYLE.md`), and attached as `scenarioImage.src` under `public/courseData/images/`. Each is checked against its scenario, and skipped prompts are listed with reasons in each course module.
+- **Changed (question card).** A figure shipped with a question opens first, with the text one tap away. Images from the device keep the text-first order.
+- **Changed (printing).** A shipped figure is drawn on the printed writing prompt, under the scenario, centred and kept on one page (`pdf/exportWritingPrompt.ts`). A figure that cannot be read leaves the sheet as text.
+- **Added (checks).** `scripts/attachFigures.mjs --check` and `tests/unit/shippedFigures.test.ts` hold every manifest figure to its prompt, its file and the size limits.
+- **Changed (DATA_VERSION 2.137.0).** Adds the figures and their attachments to the shipped library.
 
 ## [Unreleased] - 2026-12-29 (English EAL/D: first visible questions on four audited points)
 
@@ -17,7 +25,7 @@
 
 ## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
 
-- **Added (questions, DATA_VERSION 2.135.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+- **Added (questions, DATA_VERSION 2.136.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
 
 ## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
 

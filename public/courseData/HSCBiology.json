@@ -13060,7 +13060,13 @@
                         "feedback": "Identifies one feature of the trees without linking it to either model.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-bio-11-evolution-and-ecosystems-2-7-n0-n1",
+                      "alt": "Phylogenetic tree on a vertical time axis labelled Time (million years) from 0 to 5, with three lineages rising from the base, each splitting into four species tips near the top of the axis.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/bio-fig-11-evolution-and-ecosystems-2-7-n0-n1.png"
+                    }
                   }
                 ]
               },

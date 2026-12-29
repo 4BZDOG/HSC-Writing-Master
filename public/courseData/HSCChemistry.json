@@ -8072,7 +8072,13 @@
                         "feedback": "Meets the 1-mark row with relevant information, but does not say what must be broken in each.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-11-properties-and-structure-of-matter-4-9-n0-n1",
+                      "alt": "Two schematic diagrams labelled A and B: A is a section of a carbon network in which each carbon atom is joined to four others, with dashed bonds running off the edges of the section, and B is six separate O=C=O molecules arranged in rows.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-11-properties-and-structure-of-matter-4-9-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -13928,7 +13934,13 @@
                         "feedback": "Meets the 1-mark row with relevant information about the diagram. It does not say what the levels mean for energy.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-11-chemical-reactions-3-4-n0",
+                      "alt": "Energy profile diagram: a curve rises from a reactant level to an activation energy peak, then falls to a product level, with the two levels at different heights, a double-headed arrow between them labelled ΔH < 0, and axes labelled potential energy and reaction progress.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-11-chemical-reactions-3-4-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-chem-11-chemical-reactions-3-4-n0-n1",
@@ -13983,7 +13995,13 @@
                         "feedback": "Meets the 2-mark row by identifying the relative levels of the products in the two diagrams. It does not link the levels to bond breaking or bond formation.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-11-chemical-reactions-3-4-n0-n1",
+                      "alt": "Two energy profile diagrams, A and B, each with a curve from a reactant level up to an activation energy peak and down to a product level; the levels sit at different heights in A and B, and both axes are labelled potential energy and reaction progress.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-11-chemical-reactions-3-4-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -16694,7 +16712,13 @@
                         "feedback": "Meets the 1-mark row with relevant information about the graphs. It does not describe the relationship.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-12-working-scientifically-5-1-n0-n1",
+                      "alt": "Graph of volume of gas in millilitres against time in seconds, with three curves for low, medium and high acid concentration, each rising and then flattening out.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-12-working-scientifically-5-1-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -18903,7 +18927,13 @@
                         "feedback": "Meets the 1-mark row by identifying a feature of the graph. There is no interpretation of the flat section or of equilibrium.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-12-equilibrium-1-2-n0-n1",
+                      "alt": "Graph of the concentration of hydrogen iodide in mol per litre against time in minutes: a curve that rises steeply at first and then flattens out.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-12-equilibrium-1-2-n0-n1.png"
+                    }
                   },
                   {
                     "id": "prompt-chem-hsc-2023-33a",
@@ -21237,7 +21267,13 @@
                         "feedback": "Meets the 1-mark row by giving one relevant point with no detail.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-12-equilibrium-4-1-n0",
+                      "alt": "Three labelled particle diagrams, A, B and C, in sequence: A is a lattice of alternating Na⁺ and Cl⁻ ions; B shows water molecules gathered at the surface of that lattice; C shows separated Na⁺ and Cl⁻ ions, each surrounded by water molecules.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-12-equilibrium-4-1-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-chem-12-equilibrium-4-1-n0-n1",
@@ -28000,7 +28036,13 @@
                         "feedback": "Meets the 2-mark row by identifying gases at room temperature. The link to boiling point is not made.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-12-organic-chemistry-1-9-n0-n1",
+                      "alt": "Graph of approximate boiling point in degrees Celsius against the number of carbon atoms, from one to eight, for straight-chain hydrocarbons, with the points joined by a line.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-12-organic-chemistry-1-9-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -33254,7 +33296,13 @@
                         "feedback": "Meets the 1-mark row by identifying what a mass spectrum shows. No link to structure is made.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-12-applying-chemical-ideas-1-1-n0",
+                      "alt": "Mass spectrum drawn as a set of vertical lines of relative abundance against m/z, with no numbers on the axes; the line furthest to the right is the highest-mass peak.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-12-applying-chemical-ideas-1-1-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-chem-12-applying-chemical-ideas-1-1-n0-n1",
@@ -34718,7 +34766,13 @@
                         "feedback": "Meets the 1-mark row by identifying what the spectrum shows. No interpretation is given.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-chem-12-applying-chemical-ideas-1-13-n0",
+                      "alt": "Carbon-13 NMR spectrum drawn as three sharp signals at about 20, 50 and 170 ppm on an axis labelled chemical shift in ppm that runs from high to low, with the peak intensities not scaled.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/chem-fig-12-applying-chemical-ideas-1-13-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-chem-12-applying-chemical-ideas-1-13-n0-n1",
