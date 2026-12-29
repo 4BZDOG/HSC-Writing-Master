@@ -12,6 +12,7 @@ const engine = vi.hoisted(() => {
     saved: string | null;
     rects: Array<{ page: number; y: number; style?: string }>;
     links: Array<{ page: number; url: string }>;
+    images: Array<{ page: number; x: number; y: number; w: number; h: number; data: string }>;
   }> = [];
 
   class FakeJsPdf {
