@@ -168,9 +168,11 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
   }
 
   // A reviewer reads the flag, so it is written into the notes they see.
-  const notes = verdict.personalDetails
-    ? `Possible personal details, check before approving. ${verdict.notes}`.trim()
-    : verdict.notes;
+  const flags = [
+    verdict.personalDetails ? 'Possible personal details, check before approving.' : '',
+    verdict.instructionLike ? 'Contains text aimed at the checker, check before approving.' : '',
+  ].filter(Boolean);
+  const notes = [...flags, verdict.notes].filter(Boolean).join(' ');
 
   const { error: writeError } = await admin
     .from(table)

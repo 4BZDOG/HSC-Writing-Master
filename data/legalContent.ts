@@ -393,7 +393,7 @@ const buildTermsOfUse = (): LegalDocument => ({
       body: [
         'Your written responses remain yours. We do not claim ownership of anything you write, and we do not sell it.',
         'You grant us the licence we need to run the service: to store your work, to send it to our AI providers to be marked, and to show it back to you (and, where your school has set this up, to your teacher).',
-        'Questions and sample answers you write or generate in the app are sent to the shared library as you work, for use by other schools using the app. An automated check publishes a copy once it finds the copy clear and free of personal details; otherwise a reviewer checks it first. Only add material you have the right to share. You can ask for a contribution of yours to be withdrawn.',
+        'Questions you write or generate in the app are sent to the shared library as you work, for use by other schools using the app. A sample answer is sent when a teacher or admin writes it. An automated check publishes a copy once it finds the copy clear and free of personal details, and does not publish text written to influence that check; otherwise a reviewer checks it first. Only add material you have the right to share. You can ask for a contribution of yours to be withdrawn.',
         'Curriculum content in the app is either syllabus material used for teaching, or AI-generated, or contributed by teachers. We make no claim over NESA syllabus outcomes, which remain the property of NESA.',
       ],
     },

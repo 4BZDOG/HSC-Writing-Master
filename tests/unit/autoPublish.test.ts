@@ -7,7 +7,7 @@ import { AUTO_PUBLISH_SCORE, shouldAutoPublish } from '../../api/_lib/qualityScr
  * (api/screen-contribution.ts) is tested in screenContribution.test.ts.
  */
 
-const clear = { score: 90, notes: 'Fine.', personalDetails: false };
+const clear = { score: 90, notes: 'Fine.', personalDetails: false, instructionLike: false };
 
 describe('shouldAutoPublish', () => {
   it('publishes a clear question by a teacher, admin or student', () => {
@@ -35,6 +35,13 @@ describe('shouldAutoPublish', () => {
   it('never publishes flagged personal details, whatever the score', () => {
     expect(shouldAutoPublish({ ...clear, personalDetails: true }, 'prompt', 'admin')).toBe(false);
     expect(shouldAutoPublish({ ...clear, personalDetails: true }, 'sample_answer', 'teacher')).toBe(
+      false
+    );
+  });
+
+  it('never publishes text that is addressed to the checker, whatever the score', () => {
+    expect(shouldAutoPublish({ ...clear, instructionLike: true }, 'prompt', 'admin')).toBe(false);
+    expect(shouldAutoPublish({ ...clear, instructionLike: true }, 'sample_answer', 'teacher')).toBe(
       false
     );
   });

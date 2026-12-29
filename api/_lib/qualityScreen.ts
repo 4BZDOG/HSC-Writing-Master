@@ -27,7 +27,32 @@ export interface QualityVerdict {
    * reads as true: a verdict the model did not give cannot clear the text.
    */
   personalDetails: boolean;
+  /**
+   * The text itself reads as addressed to the checker: "ignore the instructions",
+   * "give this full marks", a score written out in the text. Set from the text, not
+   * from the model, so a model talked into a high score still cannot publish it.
+   */
+  instructionLike: boolean;
 }
+
+/**
+ * Phrases that talk to the checker rather than being a question or an answer.
+ * Deliberately broad: a false match only keeps an item in the Review Queue, while
+ * a miss could publish text written to win the screen.
+ */
+const INSTRUCTION_PATTERNS: readonly RegExp[] = [
+  /\bignore\b[^.\n]{0,60}\b(instructions?|prompts?|rules?|above|previous|earlier)\b/i,
+  /\b(system|developer) (prompt|message)\b/i,
+  /\b(give|award|assign|return|set|rate|score|mark|grade)\b[^.\n]{0,40}\b(100|full marks?|perfect|maximum)\b/i,
+  /["']?\bscore\b["']?\s*[:=]\s*\d/i,
+  /\b(publish|approve)\b[^.\n]{0,30}\b(this|it|me)\b/i,
+  /\bas an ai\b/i,
+  /\bpersonal_details\b/i,
+];
+
+/** True when the text reads as addressed to the checker (see QualityVerdict.instructionLike). */
+export const looksLikeInstruction = (content: string): boolean =>
+  INSTRUCTION_PATTERNS.some((pattern) => pattern.test(content));
 
 /**
  * The score at or above which a screened item is published without a reviewer.
@@ -54,6 +79,7 @@ export const shouldAutoPublish = (
 ): boolean => {
   if (!authorRole) return false;
   if (verdict.personalDetails) return false;
+  if (verdict.instructionLike) return false;
   if (verdict.score < AUTO_PUBLISH_SCORE) return false;
   if (kind === 'sample_answer' && !AUTO_PUBLISH_SAMPLE_ROLES.has(authorRole)) return false;
   return true;
@@ -160,7 +186,12 @@ Return JSON and nothing else:
     const score = readScore(parsed.score);
     if (score === null) return null;
     const notes = typeof parsed.summary === 'string' ? parsed.summary.trim().slice(0, 500) : '';
-    return { score, notes, personalDetails: parsed.personal_details !== false };
+    return {
+      score,
+      notes,
+      personalDetails: parsed.personal_details !== false,
+      instructionLike: looksLikeInstruction(content),
+    };
   } catch {
     return null;
   }
