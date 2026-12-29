@@ -1,8 +1,14 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
+
+- **Added (Modern History, DATA_VERSION 2.140.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
+- **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
+- **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
+
 ## [Unreleased] - 2026-12-29 (Ancient History: source-based extended responses and a fact check)
 
-- **Changed (questions, DATA_VERSION 2.140.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.
+- **Changed (questions, DATA_VERSION 2.141.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.
 - **Fixed (questions).** The 4-mark revision questions and the 15-mark samples merged in #755 were checked against web sources. Dates, names, sites and text claims that could not be confirmed were removed or hedged, and some were corrected (for example the Han salt and iron monopoly date and the Mawangdui texts). The check used search results and page text where available; some claims rest on general knowledge and are noted in the PR.
 
 ## [Unreleased] - 2026-12-29 (Text gaps, last round: values added for the remaining visual questions)
