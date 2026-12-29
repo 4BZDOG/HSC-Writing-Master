@@ -239,7 +239,8 @@ import {
 // 2.140.0: 444 AI-written Modern History questions (a 25-mark extended response and a 4-mark revision question) for the Year 12 dot points left without a visible question.
 // 2.141.0: 59 Ancient History 15-mark questions reworked into source-based form (labelled hypothetical stimuli), and 4-mark questions fact-checked.
 // 2.142.0: English Advanced, Standard and EAL/D questions corrected after a web fact-check of their stimuli, quotations and details.
-export const DATA_VERSION = '2.142.0';
+// 2.143.0: Gave Studies of Religion I and II dot points visible questions and corrected a Soto Zen origin sentence after a web fact-check.
+export const DATA_VERSION = '2.143.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
