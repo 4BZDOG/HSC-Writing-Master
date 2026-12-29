@@ -1,8 +1,13 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (English Standard: exam-length questions for eleven 15+ mark gaps)
+
+- **Added (questions, DATA_VERSION 2.134.0).** Eleven 20-mark English Standard questions for dot points whose only 15+ mark questions were past HSC papers, now hidden: Language, Identity and Culture (5.1, 5.2), Close Study of Text (6.1, 6.2) and Texts and Human Experiences (7.2). Each has a marking ladder, three samples (20, 12 and 5 marks) and a studied-text scenario. Written by Haiku agents and reviewed by a second Haiku agent for facts; direct quotations were removed where they could not be checked.
+- **Fixed (questions).** Where a new keyword list used a lone common word, the off-syllabus term rule stripped it; those lists now use phrases from the dot point.
+
 ## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
 
-- **Added (questions, DATA_VERSION 2.134.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+- **Added (questions, DATA_VERSION 2.135.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
 
 ## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
 

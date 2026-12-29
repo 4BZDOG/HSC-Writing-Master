@@ -230,8 +230,9 @@ import {
 // 2.131.0: 36 more AI-written Modern History questions for dot points left empty by hiding past HSC questions.
 // 2.132.0: 38 AI-written Ancient History questions for dot points left empty by hiding past HSC questions.
 // 2.133.0: 7 AI-written English Advanced 20-mark questions for hidden-gap dot points.
-// 2.134.0: 118 AI-written Ancient History questions (a 4-mark revision question and a 15-mark extended response) for the 59 dot points of Minoan Crete, Han China and Athens under Pericles left empty by hiding past HSC questions.
-export const DATA_VERSION = '2.134.0';
+// 2.134.0: 11 AI-written English Standard 20-mark questions for hidden 15+ gap points.
+// 2.135.0: 118 AI-written Ancient History questions (a 4-mark revision question and a 15-mark extended response) for the 59 dot points of Minoan Crete, Han China and Athens under Pericles left empty by hiding past HSC questions.
+export const DATA_VERSION = '2.135.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
