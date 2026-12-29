@@ -251,7 +251,8 @@ import {
 // 2.152.0: Modern History Year 12 questions (batch 2 of 7): the 25-mark questions from the next 50 dot points checked against web pages, with unconfirmed facts corrected or removed.
 // 2.153.0: Modern History Year 12 questions (batch 3 of 7): the 25-mark questions from the next 50 dot points checked against web pages, with unconfirmed facts corrected or removed.
 // 2.154.0: Modern History Year 12 4-mark and 25-mark questions (batch 4 of 7, part): questions checked against web pages, with unconfirmed facts corrected or removed.
-export const DATA_VERSION = '2.154.0';
+// 2.155.0: Modern History Year 12 questions (batch 4 of 7, rest): the 13 questions left over from the last batch checked against web pages, with unconfirmed facts corrected or removed.
+export const DATA_VERSION = '2.155.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
