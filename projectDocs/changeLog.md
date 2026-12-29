@@ -2,7 +2,12 @@
 
 ## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
 
-- **Added (questions, DATA_VERSION 2.133.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+- **Added (questions, DATA_VERSION 2.134.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+
+## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
+
+- **Added (questions, DATA_VERSION 2.133.0).** Seven 20-mark questions for English Advanced dot points whose only 15+ mark questions were past HSC papers, now hidden: two comparative essays for Textual Conversations (the comparative study of two texts, and form and language in a pair of texts), and four essays and tasks for Critical Study of Literature (the context of a text, value by aesthetic qualities, mode and medium, and a composed critical letter). Each has a marking ladder, three samples (20, 12 and 5 marks) and a 'studied text' scenario that names public-domain or widely known texts. Each was written by a Haiku agent and fact-checked by a second Haiku reviewer; the samples avoid direct quotation.
+- **Fixed (questions).** Two of the new keyword lists used a lone common word (`context`, `ideas`), which the off-syllabus term rule strips. They now use phrases from the dot point.
 
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
