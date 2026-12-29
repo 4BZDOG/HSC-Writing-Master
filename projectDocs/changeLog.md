@@ -26,6 +26,11 @@
 - **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
 - **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
 
+## [Unreleased] - 2026-12-29 (Ancient History: questions checked against web pages)
+
+- **Fixed (questions, DATA_VERSION 2.144.0).** The 118 Minoan Crete, Han China and Athens questions were read against web pages (WebFetch) rather than search titles. Dates that sources dispute are now given by reign or as "around" (the Imperial University, the salt and iron monopoly). Claims no fetched page supports were corrected, generalised or removed (117 prompts changed), including Han roads, Minoan palace claims, the horns of consecration and some Thucydides detail. Samples were reread so none falls below the length its mark needs.
+- **Left general.** Mycenae's walls had no claim in these questions to check. The Thucydides wording on his speeches and the Han roads and canals are reduced to what the fetched pages support.
+
 ## [Unreleased] - 2026-12-29 (Ancient History: source-based extended responses and a fact check)
 
 - **Changed (questions, DATA_VERSION 2.141.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.

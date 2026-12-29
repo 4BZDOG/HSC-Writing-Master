@@ -240,8 +240,9 @@ import {
 // 2.141.0: 59 Ancient History 15-mark questions reworked into source-based form (labelled hypothetical stimuli), and 4-mark questions fact-checked.
 // 2.142.0: English Advanced, Standard and EAL/D questions corrected after a web fact-check of their stimuli, quotations and details.
 // 2.143.0: Gave Studies of Religion I and II dot points visible questions and corrected a Soto Zen origin sentence after a web fact-check.
-// 2.144.0: Modern History Core Study and Change in the Modern World: the 91 visible 25-mark essays are replaced by 12-mark source-based questions with hypothetical sources, to match the real paper's Section I and Section IV forms.
-export const DATA_VERSION = '2.144.0';
+// 2.144.0: Ancient History questions checked against web pages: dates that sources dispute reworded by reign, and unsupported claims corrected, generalised or removed in the 118 Minoan Crete, Han China and Athens questions.
+// 2.145.0: Modern History Core Study and Change in the Modern World: the 91 visible 25-mark essays are replaced by 12-mark source-based questions with hypothetical sources, to match the real paper's Section I and Section IV forms, and checked against web pages.
+export const DATA_VERSION = '2.145.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
