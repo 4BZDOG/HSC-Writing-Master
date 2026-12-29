@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Ancient History: Akhenaten and Xerxes personalities)
+
+- **Added (questions, DATA_VERSION 2.162.0).** The 27 dot points for Akhenaten and Xerxes that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response. Before merge, about 280 claims were read against opened web pages. Changes were made where the page differed, and unconfirmed claims were removed, hedged or made general. Some 2-mark samples are short, as lower bands are.
+- **Not yet covered.** Qin Shi Huangdi, Pericles, Alexander, Julius Caesar, Agrippina, the periods, Rome and the case studies.
+
 ## [Unreleased] - 2026-12-29 (Ancient History: Hatshepsut questions)
 
 - **Added (questions, DATA_VERSION 2.161.0).** The 11 Hatshepsut dot points (Historical personalities) that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response. Before merge, 121 claims were read against opened web pages. Unconfirmed claims were removed, hedged or made general, and 23 changed.
