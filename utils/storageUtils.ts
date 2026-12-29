@@ -249,8 +249,9 @@ import {
 // 2.150.0: Modern History Year 12 questions (batch 1 of 7): the 25-mark and 4-mark questions from the first 50 of the remaining dot points checked against web pages, with unconfirmed facts corrected or removed.
 // 2.151.0: 16 Ancient societies (Persia in the time of Darius and Xerxes) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
 // 2.152.0: Modern History Year 12 questions (batch 2 of 7): the 25-mark questions from the next 50 dot points checked against web pages, with unconfirmed facts corrected or removed.
-// 2.153.0: 15 Ancient societies (Sparta to the Battle of Leuctra 371 BCE) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
-export const DATA_VERSION = '2.153.0';
+// 2.153.0: Modern History Year 12 questions (batch 3 of 7): the 25-mark questions from the next 50 dot points checked against web pages, with unconfirmed facts corrected or removed.
+// 2.154.0: 15 Ancient societies (Sparta to the Battle of Leuctra 371 BCE) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
+export const DATA_VERSION = '2.154.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
