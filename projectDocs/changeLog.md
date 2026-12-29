@@ -1,5 +1,12 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Studies of Religion I and II: questions for every dot point)
+
+- **Added (questions, DATA_VERSION 2.133.0).** Studies of Religion I and II had no visible questions. Every dot point now has at least one exam-style question with a marking guide and samples, in two parts: a 3 to 4 mark question for the lower-tier verbs and a 5 to 6 mark question for the higher-tier verbs. The 48 dot points that had only hidden past-paper questions are covered, as are the 215 (SR1) and 275 (SR2) that had none. Each depth study has a 20-mark extended response, and Religion and peace has one (SR2).
+- **Added (questions).** Year 11 items link the P outcomes and Year 12 items the H outcomes, so each year's questions sit with its own outcomes. Question IDs are distinct across the two courses.
+- **Changed (questions, syllabus terms).** The keywords were limited to syllabus terms, and generic words such as "significance" and "model" were dropped where a more specific term is in the question or the dot point.
+- **Notes for review.** NESA's own dot point text has some spellings and punctuation that were kept verbatim, not corrected: "Nargajuna", "Duhkka", "haraam", "Hassidim", "Shamai", "AbuBakar", "Imam Al-Shafi", and a stray "devotion to:;" in SR1 Hinduism 1-1. Several historical dates and named texts were written from general knowledge, not from a NESA source, and need a subject-expert check before the next syllabus revision.
+
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
 - **Added (question standard).** What a question must do is written once (`utils/questionStandard.ts`) and goes into every AI prompt that writes, checks or rewords one. The rules were in four documents and no prompt had them, so the quality check scored a bare question on the model's own taste. It now sees the question's course, dot point, outcomes, scenario and marks, and its score has a stated scale: under 75 breaks at least one rule.
