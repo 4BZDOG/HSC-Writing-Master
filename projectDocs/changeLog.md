@@ -1,8 +1,15 @@
+## [Unreleased] - 2026-12-29 (Modern History: source-based questions for the Core Study and Change options)
+
+- **Changed (questions, DATA_VERSION 2.141.0).** The 91 Year 12 dot points in Democracy and dictatorship 1919–1939 (10) and the six Change in the modern world options (81) had 25-mark essays. The real paper asks source-based questions in these sections, so each of those dot points now has a 12-mark source-based question instead: Sources C and D for the Core Study, Source A for the Change options, each source a labelled "Hypothetical:" invented extract. The 4-mark revision questions are unchanged.
+- **Kept.** Peace and conflict and National studies stay as 25-mark essays, which match the real paper. Historical concepts and skills keeps its 25-mark essays.
+- **Checked.** The 91 new questions were fact-checked against web pages opened with WebFetch: 1,249 claims (dates, figures, names, events, quotations and historians' views in the samples, guides and sources). 779 were confirmed on an opened page, 302 corrected to what the page says, and 168 removed because no page confirmed them. Some sources were Wikipedia or mirrors, and some interpretive reasoning in the samples was left as the sample's own argument, not as sourced fact.
+
+
 # HSC AI Evaluator - Change Log
 
 ## [Unreleased] - 2026-12-29 (Studies of Religion: remaining audit claims checked)
 
-- **Fixed (questions, DATA_VERSION 2.147.0).** Samples on Nagarjuna (no longer called the founder of Madhyamaka), the Eight Garudhammas (attributed to some traditional texts), murti (invoked through pratishtha, not consecrated), Israfil's trumpet role and two Isaiah lines were checked against opened pages and reworded.
+- **Fixed (questions, DATA_VERSION 2.148.0).** Samples on Nagarjuna (no longer called the founder of Madhyamaka), the Eight Garudhammas (attributed to some traditional texts), murti (invoked through pratishtha, not consecrated), Israfil's trumpet role and two Isaiah lines were checked against opened pages and reworded.
 - **Confirmed.** Shahada and salat, the qiyas wine example, the Mishneh Torah's 14 books, Exodus 31:13, Isaiah 1:11 to 17, the Beatitudes in Matthew and Luke, the Akedah, the Eightfold Path grouping, Shankara's non-dual view, dana and israf.
 
 ## [Unreleased] - 2026-12-29 (Studies of Religion follow-up: samples checked against pages)
