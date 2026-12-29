@@ -248,7 +248,8 @@ import {
 // 2.149.0: Rewrote the Isaiah and Amos 4-mark Judaism sample on confirmed Amos 5:21 to 24 and Isaiah 1:11 to 17 content, to bring it into the word band.
 // 2.150.0: Modern History Year 12 questions (batch 1 of 7): the 25-mark and 4-mark questions from the first 50 of the remaining dot points checked against web pages, with unconfirmed facts corrected or removed.
 // 2.151.0: 16 Ancient societies (Persia in the time of Darius and Xerxes) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
-export const DATA_VERSION = '2.151.0';
+// 2.152.0: 15 Ancient societies (Sparta to the Battle of Leuctra 371 BCE) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
+export const DATA_VERSION = '2.152.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

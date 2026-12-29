@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Ancient History: Sparta questions)
+
+- **Added (questions, DATA_VERSION 2.152.0).** The 15 Sparta dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form. Before merge, 98 claims were read against opened web pages; 21 were changed, and unconfirmed claims were removed or made general. Some 2-mark revision samples are short, as lower bands are.
+- **Not yet covered.** Israel, the Egypt personalities and periods, Rome, and the case studies.
+
 ## [Unreleased] - 2026-12-29 (Ancient History: Persia in the time of Darius and Xerxes questions)
 
 - **Added (questions, DATA_VERSION 2.151.0).** The 16 Persia dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form (a labelled hypothetical stimulus, then "Support your answer with reference to the following interpretation and other relevant sources"). Before merge, 186 claims were read against opened web pages: 48 and 38 were confirmed in the two batches, and about 42 changed. Unconfirmed claims were removed or made general.
