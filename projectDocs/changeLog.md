@@ -2,7 +2,7 @@
 
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
 
-- **Added (Modern History, DATA_VERSION 2.135.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
+- **Added (Modern History, DATA_VERSION 2.136.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
 - **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
 - **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
 
@@ -10,6 +10,10 @@
 
 - **Added (questions, DATA_VERSION 2.134.0).** Eleven 20-mark English Standard questions for dot points whose only 15+ mark questions were past HSC papers, now hidden: Language, Identity and Culture (5.1, 5.2), Close Study of Text (6.1, 6.2) and Texts and Human Experiences (7.2). Each has a marking ladder, three samples (20, 12 and 5 marks) and a studied-text scenario. Written by Haiku agents and reviewed by a second Haiku agent for facts; direct quotations were removed where they could not be checked.
 - **Fixed (questions).** Where a new keyword list used a lone common word, the off-syllabus term rule stripped it; those lists now use phrases from the dot point.
+
+## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
+
+- **Added (questions, DATA_VERSION 2.135.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
 
 ## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
 
