@@ -18680,7 +18680,129 @@
               {
                 "id": "dp-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2",
                 "description": "The nature and range of sources for this period",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0",
+                    "question": "Outline the nature and range of the sources available for the history of Israel from Solomon to the fall of Samaria.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Outlines the main types of source for Israel from Solomon to the fall of Samaria, with specific examples and a sound account of what each can show and where it is limited\n3 marks: Outlines at least two types of source for the period, with relevant examples and some account of what they show\n2 marks: Identifies some sources for the period, with basic description of what they show\n1 mark: Makes a general statement about the sources for ancient Israel",
+                    "keywords": [
+                      "nature",
+                      "range",
+                      "sources",
+                      "Israel",
+                      "Solomon",
+                      "Samaria",
+                      "inscriptions",
+                      "archaeology"
+                    ],
+                    "markerNotes": [
+                      "Outline asks for the main types of source and what each shows, so a bare list earns little. Name each category, give a concrete example and say what it can and cannot show.",
+                      "The strongest answers stress that the range is uneven: a continuous narrative from the Hebrew Bible, a few inscriptions from neighbouring states and archaeology that is patchy."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the Hebrew Bible as the only source for the period and ignoring inscriptions and archaeology.",
+                      "Listing source types without saying what each shows about Israel or where it falls short."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Several kinds of source survive for Israel from Solomon to the fall of Samaria. The Hebrew Bible, especially the books of Kings, is the only continuous narrative of the period, covering the division of the kingdom and the reigns of Omri and Ahab. Archaeology, including remains at Samaria, Megiddo and Hazor, shows buildings and settlement but rarely names people. Inscriptions from neighbouring states, such as the Mesha Stele and Assyrian royal inscriptions, name some Israelite kings. The Samaria ostraca are short administrative records. Together, the range of these sources is narrow and uneven, and the nature of each one limits what it can show.",
+                        "feedback": "Four source types are named, each with a specific example and a note of what it shows, and the uneven range is stated. This earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The main sources are the Hebrew Bible and archaeology. The Bible gives a narrative of the kings, while archaeology shows remains at cities such as Samaria. Inscriptions from Assyria and Moab also mention Israel, but only briefly.",
+                        "feedback": "Two source types are identified with examples, but what each shows is described only in general terms. This earns 2 marks.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Bible is one of the sources, along with some inscriptions.",
+                        "feedback": "A general statement with no example or explanation of what the sources show. This earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-n1",
+                    "question": "Assess how far the range of sources available for Israel from Solomon to the fall of Samaria allows historians to reconstruct its society. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “The surviving evidence for Israel between Solomon and the fall of Samaria is lopsided. Most of what we know about its kings comes from a narrative shaped in Judah long after the events, and written to explain the kingdom's fall. Archaeology recovers the material world of cities and palaces, but rarely tells us who lived in them. Inscriptions from neighbouring states fill some gaps, yet they show Israel through the eyes of rival rulers. A reconstruction of Israelite society must be built from fragments that each carry their own bias.”",
+                    "markingCriteria": "13-15 marks: Evaluates how far the range of sources allows Israelite society to be reconstructed, weighing the stimulus against the Hebrew Bible, archaeology and inscriptions, with a sustained and reasoned judgement on their strengths and limits\n10-12 marks: Assesses the range and limits of the sources, with sound use of the stimulus and specific reference to other sources, and reaches a reasoned position\n7-9 marks: Explains some strengths and limits of the sources, with relevant reference to the stimulus and some other evidence\n4-6 marks: Describes the sources for Israel with limited reference to the stimulus and general reference to their limits\n1-3 marks: Makes a general statement about the sources for ancient Israel",
+                    "keywords": [
+                      "sources",
+                      "range",
+                      "Solomon",
+                      "Samaria",
+                      "interpretation",
+                      "archaeology",
+                      "society"
+                    ],
+                    "markerNotes": [
+                      "Assess asks for a judgement about how far the sources allow reconstruction, so the strongest answers state a position early and return to it.",
+                      "Stronger answers test the Hebrew Bible against archaeology and inscriptions rather than treating any one source as decisive.",
+                      "Credit answers that show scholarly disagreement, such as the debate over the united monarchy and the dating of the gates."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the Hebrew Bible as an objective history of the kings without noting its editorial purposes.",
+                      "Describing each source type in turn without judging whether the sources agree or how far they can support a conclusion.",
+                      "Repeating the stimulus as a quotation rather than agreeing with, qualifying or rejecting its claim."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-n1-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "This interpretation is largely persuasive, but it overstates the problem. The evidence for Israel between Solomon and the fall of Samaria is wide in range but thin in coverage, and most of it was produced by people with a stake in the outcome. Read against each other, however, the sources allow some well-supported conclusions, though not a full social history.\n\nThe Hebrew Bible, especially the books of Kings, is the only continuous narrative of the period. It names kings, dates reigns and describes the division of the kingdom after Solomon and the fall of Samaria. Its value is limited, however. It was shaped by later editors with theological purposes, and its account of the united monarchy is contested. Historians disagree about whether the large kingdom it describes existed, or whether it reflects a later memory of an idealised past. The stimulus is right to stress this bias.\n\nArchaeology offers a different kind of evidence and is the strongest check on the text. Excavations at Samaria, Megiddo and Hazor have uncovered fortifications and city gates, a palace at Samaria, and the Samaria ivories, linked to royal ideology, give a sense of elite display. Yet archaeology is patchy and rarely identifies who lived in these buildings or what they believed. Its interpretation is also disputed. The city gates at Hazor, Megiddo and Gezer were once dated to Solomon's time, but some scholars now place the Megiddo gate in the ninth century. Dating one feature can change how much power a king is thought to have held.\n\nInscriptions from neighbouring states give an independent witness. The Mesha Stele, from Moab, refers to Omri, king of Israel, and the Kurkh Monolith of the Assyrian king Shalmaneser III names Ahab of Israel among the coalition at Qarqar in 853 BCE. The Tel Dan inscription is widely read as referring to a House of David, although its reading is disputed. These texts confirm that certain kings existed and were significant, but because they show Israel through the eyes of rivals, they say little about domestic life.\n\nThe Samaria ostraca are the most direct Israelite voice. These inked pottery records of deliveries of wine and oil are usually dated to the eighth century, and they suggest that the northern kingdom had an administration able to record supplies delivered to Samaria. Their usefulness is limited. They are short, cover one kind of transaction and tell us nothing about the wider population or about belief.\n\nWhere the sources converge, the evidence is strongest. The biblical account and Assyrian records both associate the fall of Samaria with an Assyrian conquest in about 722 BCE, so the outline of the end of the kingdom is well supported. Detail about its society, however, rests on the narrative and on the ostraca, and that detail is far less secure.\n\nOverall, the stimulus is accurate about the problem but overstates it. The sources are biased, fragmentary and uneven, but they are not useless. Treating the Bible as a narrative to be tested against archaeology and inscriptions, historians can reconstruct the political outline, the administration and some of the material life of Israelite society. They cannot yet produce a full social history, and they should be explicit about which conclusions rest on which kinds of evidence.",
+                        "feedback": "The answer weighs the Bible, archaeology, inscriptions and the ostraca against the stimulus and reaches a reasoned judgement on how far the sources allow reconstruction. Every keyword is used in context. This earns the full 15 marks.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-n1-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "This interpretation is partly right. The sources for Israel between Solomon and the fall of Samaria are varied but fragmentary, and each carries a strong bias. The Hebrew Bible, especially the books of Kings, gives the only continuous narrative of the period, from the division of the kingdom after Solomon to the fall of Samaria. However, it was shaped by later editors with religious purposes, and its account of the united monarchy is contested, so historians cannot take its details at face value.\n\nArchaeology offers a check on this narrative. Excavations at Samaria, Megiddo and Hazor reveal fortifications and city gates, and a palace at Samaria, which show the material world of the kingdom. Yet archaeology rarely shows who lived in these buildings, and the dating of features such as the city gates is disputed. Some scholars link the gates to Solomon's time, while others place the Megiddo gate in the ninth century, so the material evidence cannot settle the political question alone.\n\nInscriptions from neighbouring states add an independent voice. The Mesha Stele refers to Omri, king of Israel, and the Kurkh Monolith names Ahab in the coalition at Qarqar in 853 BCE. These texts confirm that certain kings existed and were significant, but they show Israel through the eyes of rivals. The Samaria ostraca offer the most direct Israelite evidence, as administrative records of wine and oil usually dated to the eighth century. They show that a royal administration kept records, but they are short and say nothing about belief or the wider population.\n\nThe biblical picture of the united monarchy is central here. If the narrative is read as a late composition, its account of Solomon reflects the concerns of its editors rather than court records of the tenth century. This is why historians test its claims against the other sources rather than accepting them.\n\nOverall, the sources can support a reconstruction of Israel's political outline and administration, but not a full picture of its society. The interpretation overstates the problem, since the sources can be cross-checked against one another, but it is right that every conclusion must be tested against the bias of its source.",
+                        "feedback": "The answer assesses the range of sources with specific examples and reaches a position, though its evaluation of the stimulus is less developed than the top band. This earns 10 marks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The interpretation is partly right. The Hebrew Bible is the main narrative for the period, but its editors had religious purposes, so its account cannot be taken at face value. Inscriptions from neighbouring states, such as the Mesha Stele and the Kurkh Monolith, name Israelite kings, which supports the Bible on the existence of some rulers. Archaeology adds material evidence of cities and palaces, but it rarely names the people who lived in them. The Samaria ostraca are brief records of administration, showing that the northern kingdom kept written accounts. Together, the sources give a partial picture. Historians must test each source against the others before drawing conclusions, so they can support only a limited reconstruction of Israelite society. Historians must check each claim.",
+                        "feedback": "The answer makes several relevant points with some reference to the stimulus, but the sources are described more than weighed and the judgement is brief. This earns 5 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-1-2-n0-n1-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Hebrew Bible is the main source, but its writers had religious aims, so its account needs checking. Archaeology and inscriptions from other states help to test it. Together they give only a partial picture of Israelite society.",
+                        "feedback": "The answer makes two general points about the sources without developing them. This earns 2 marks.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               }
             ]
           },
@@ -18691,12 +18813,250 @@
               {
                 "id": "dp-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1",
                 "description": "Issues of ancient sources in understanding this society",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0",
+                    "question": "Explain one significant issue historians face when using the Hebrew Bible as a source for Israel from Solomon to the fall of Samaria.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains a significant issue with the Hebrew Bible as a source for the period, using specific examples and linking the issue to the reliability of its account\n3 marks: Explains an issue with the Hebrew Bible as a source, with some specific detail\n2 marks: Identifies an issue with the Hebrew Bible as a source, with basic explanation\n1 mark: Makes a general statement about the Hebrew Bible",
+                    "keywords": [
+                      "issue",
+                      "source",
+                      "Hebrew Bible",
+                      "Israel",
+                      "Solomon",
+                      "Samaria",
+                      "bias",
+                      "reliability"
+                    ],
+                    "markerNotes": [
+                      "Explain requires a specific issue, such as the editing of the text or its religious judgement of kings, followed by an account of why that matters for the reliability of the account.",
+                      "Strong answers test the Bible against another source, such as an inscription or archaeology, and say what the comparison shows."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying that the Bible is biased without naming the bias or explaining how it affects the account.",
+                      "Treating the Bible as either wholly reliable or wholly fictional, without explaining the issue."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "One significant issue is that the Hebrew Bible was written and edited long after the events it describes, by people with their own purposes. The books of Kings judge each king by religious standards, especially loyalty to Yahweh and the rejection of rival shrines, so a king who built cities, such as Omri, can be condemned for his worship. Historians therefore check its account of Israel from Solomon to the fall of Samaria against archaeology and inscriptions from neighbouring states, such as the Mesha Stele. Without this check, the bias of the source can pass unnoticed into a historical account and weaken its reliability.",
+                        "feedback": "The answer explains one clear issue, gives specific examples from Kings and links the issue to the reliability of the account. It also names a method of checking the source. This earns the full 4 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Bible is biased because its writers judged kings by religious standards, so a king who made alliances could be condemned for worship. Historians check its claims against other evidence before trusting it.",
+                        "feedback": "The answer identifies a clear issue and gives a basic explanation, but it does not develop the example. This earns 2 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Bible may not be fully reliable because it was written later.",
+                        "feedback": "A general statement that names no example and does not explain the issue. This earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-n1",
+                    "question": "Evaluate how far the problems of ancient sources limit understanding of Israel from Solomon to the fall of Samaria. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “Every account of Israel between Solomon and the fall of Samaria begins with a problem of evidence. The Hebrew Bible is the only continuous narrative, yet it was edited long after the events, and its editors judged kings by religious standards. Assyrian royal inscriptions are closer in time, but they were written to glorify the king who commissioned them. Archaeology cannot name rulers, and the Samaria ostraca are brief. Historians who ignore these issues risk turning one source's propaganda into history.”",
+                    "markingCriteria": "13-15 marks: Evaluates how far the problems of ancient sources limit understanding of Israel, weighing the stimulus against the Hebrew Bible, Assyrian inscriptions and archaeology, and reaches a sustained, reasoned judgement on where the limits fall\n10-12 marks: Evaluates the problems of the sources with sound use of the stimulus and specific reference to other sources, and reaches a reasoned position\n7-9 marks: Explains some problems of the sources and their effect on understanding, with relevant reference to the stimulus and some other evidence\n4-6 marks: Describes problems with the sources with limited reference to the stimulus and general reference to their effect\n1-3 marks: Makes a general statement about the problems of ancient sources",
+                    "keywords": [
+                      "issues",
+                      "sources",
+                      "understanding",
+                      "Israel",
+                      "Solomon",
+                      "Samaria",
+                      "evidence"
+                    ],
+                    "markerNotes": [
+                      "Evaluate requires a judgement about where the limits fall, so the strongest answers separate the periods and topics that the sources can and cannot reach.",
+                      "A strong answer tests the stimulus against the other sources rather than accepting its warning as a conclusion.",
+                      "Credit answers that distinguish the problem of bias from the problem of gaps in coverage."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing the problems of each source without deciding how much they limit understanding.",
+                      "Treating propaganda, editing and gaps as the same kind of problem.",
+                      "Accepting the stimulus as the answer and repeating its claims without other evidence."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-n1-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is persuasive but overstates the case. The problems of ancient sources are serious and they limit understanding in important ways, yet they do not stop historians reaching well-supported conclusions, provided each source is tested against the others.\n\nThe most serious of these issues concerns the Hebrew Bible. It is the only continuous narrative of Israel from Solomon to the fall of Samaria, but it was edited long after the events and judges kings by religious standards, so a king who built cities or made alliances can be condemned for his worship. Its account of the united monarchy is also contested, and historians disagree about whether the large kingdom it describes existed. The stimulus is right that this narrative cannot be used without testing.\n\nAssyrian royal inscriptions are closer in time, and they can be checked against the Bible. The Kurkh Monolith of Shalmaneser III names Ahab of Israel among the coalition at Qarqar in 853 BCE, and the Mesha Stele, from Moab, refers to Omri, king of Israel. However, these inscriptions were written by rivals or by kings who wanted to glorify their own victories. They confirm that certain rulers existed, but they show Israel through the eyes of its enemies and say little about its society.\n\nArchaeology is the strongest independent check, but it cannot name rulers. Excavations at Samaria, Megiddo and Hazor have revealed fortifications and city gates, a palace at Samaria, and the Samaria ivories, linked to royal ideology, give a sense of elite display. Its interpretation is itself disputed. The city gates at Hazor, Megiddo and Gezer were once dated to Solomon's time, but some scholars place the Megiddo gate in the ninth century, so the dating of one feature can change how much power a king is thought to have held.\n\nThe Samaria ostraca are close in time and direct in voice. Usually dated to the eighth century, they record deliveries of wine and oil to the administration, which shows that the northern kingdom kept written records. Their limits are clear, however. They are short, cover one kind of transaction and tell us nothing about belief, literature or the wider population. The stimulus is right that they are brief.\n\nThe two kinds of problem also need separating. The Bible's bias is a problem of purpose, since its editors wrote to explain the fall of the kingdom. The gaps in archaeology are a problem of survival and interpretation, since many sites were never excavated and what survives needs dating. Historians who confuse the two may reject useful evidence, or accept a biased account because it seems to come from the ground.\n\nOverall, the problems of ancient sources limit understanding most in areas the sources do not cover: the lives of ordinary people, religious belief outside the official record and the chronology of the earliest kings. They limit understanding less in the political outline of the period, where the Bible, Assyrian records and archaeology can be checked against one another. A historian who treats each source as a witness with its own purposes can reach a qualified judgement on the evidence. The stimulus is right to insist on the problems, but wrong to suggest that they make reconstruction impossible.",
+                        "feedback": "The answer weighs the problems of each source against the others and says where the limits fall, rather than accepting the stimulus as a conclusion. Every keyword is used in context. This earns the full 15 marks.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-n1-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The issues with ancient sources for Israel are serious, especially for the Hebrew Bible. It is the only continuous narrative of the period, but it was edited long after the events and judges kings by religious standards, so a king who made alliances can be condemned for his worship. Its account of the united monarchy is contested, and historians disagree about whether the kingdom it describes existed.\n\nAssyrian royal inscriptions are closer in time, but they were written to glorify the kings who commissioned them. The Kurkh Monolith names Ahab of Israel at Qarqar in 853 BCE, and the Mesha Stele refers to Omri, king of Israel. These texts were written by rivals or by kings praising their own victories, so they show Israel through the eyes of its enemies and say little about its society. Their dates make them more reliable than the later narrative on some points, but not on the character of the kings.\n\nArchaeology cannot name rulers, but it can test the text. Excavations at Samaria, Megiddo and Hazor have revealed fortifications and city gates, a palace at Samaria, and the Samaria ivories, linked to royal ideology, give a sense of elite display. Interpretation is itself contested, since some scholars date the Megiddo gate to the ninth century rather than to Solomon's time. The Samaria ostraca are brief administrative records, usually dated to the eighth century, and they cover only deliveries of wine and oil.\n\nThe stimulus is persuasive about the first issue, since the Bible's religious judgement affects which kings are praised and blamed. It is less persuasive about the gaps, which archaeology can partly address. Assyrian propaganda and biblical theology are different kinds of bias, and they should be weighed separately.\n\nOverall, the problems limit understanding most in the lives of ordinary people and in belief, where the evidence is thin or one-sided. They limit understanding less in the political outline, where the sources can be cross-checked. The stimulus overstates the case, but its warning about bias and evidence is sound.",
+                        "feedback": "The answer identifies the main issues with the sources and weighs them against one another, with specific examples. Its judgement on where the limits fall is clear but less developed than the top band. This earns 10 marks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The stimulus is partly right. The Hebrew Bible is the main narrative for the period, but its editors judged kings by religious standards, so its account cannot be taken at face value. Assyrian inscriptions are closer in time but were written to glorify kings, so they show the victories a ruler wanted to record. Archaeology adds material evidence but rarely names rulers. The Samaria ostraca are brief records that cover one kind of transaction. The issues of bias and gaps mean that the sources can support only a partial understanding of Israel, but they can still be cross-checked against one another to reach a qualified view. The stimulus is right to stress this, but a balanced reading also notes the cross-checks that are available.",
+                        "feedback": "The answer identifies several issues with the sources and makes a relevant point about each, but the evaluation is brief and the stimulus is described more than tested. This earns 5 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-1-n0-n1-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Bible is biased because its editors judged kings by religion. Other sources help check it, but they give only a partial understanding of Israel, and their own bias must also be considered.",
+                        "feedback": "The answer makes two general points about the sources without developing them. This earns 2 marks.",
+                        "band": 2
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2",
                 "description": "Differing modern interpretations of a feature of this society",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0",
+                    "question": "Describe the main modern interpretations of the centralised monarchy under Solomon.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes the main modern interpretations of the centralised monarchy under Solomon, with specific reference to the evidence each uses\n3 marks: Describes two modern interpretations of the monarchy, with some reference to the evidence used for each\n2 marks: Identifies a modern interpretation of the monarchy with basic description\n1 mark: Makes a general statement about the kingdom of Solomon",
+                    "keywords": [
+                      "interpretation",
+                      "modern",
+                      "Solomon",
+                      "monarchy",
+                      "maximalist",
+                      "minimalist"
+                    ],
+                    "markerNotes": [
+                      "Describe asks for the main positions and the evidence each one relies on, so name both camps and give at least one specific piece of evidence for each.",
+                      "A strong answer shows that the disagreement rests on how the evidence is read, not only on which evidence is chosen."
+                    ],
+                    "commonStudentErrors": [
+                      "Presenting the biblical account of Solomon as settled fact rather than as one interpretation.",
+                      "Describing the positions without naming any evidence on which they rely."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Modern historians divide over the centralised monarchy under Solomon. Maximalist interpretation accepts much of the biblical account of a large, centralised kingdom, pointing to the twelve administrative districts described in 1 Kings 4 and the building work described in 1 Kings 9. Minimalist interpretation argues that the biblical picture was written much later to flatter Judah's kings, and that the tenth-century settlement at Jerusalem was probably small. Many historians take a middle position, accepting that the kingdom of Solomon was real while doubting its size and power. Their disagreement rests on how the evidence is read.",
+                        "feedback": "The answer describes both main positions, names specific evidence for each, and shows that the disagreement is about interpretation. This earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some historians think Solomon had a large kingdom because the Bible describes twelve districts with officers over them (1 Kings 4). Others think the kingdom was smaller, and point to the evidence from Jerusalem.",
+                        "feedback": "A modern interpretation is identified, but the evidence is not described and the second view is not developed. This earns 2 marks.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Solomon's kingdom is discussed by historians.",
+                        "feedback": "A general statement with no interpretation or evidence. This earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-n1",
+                    "question": "Critically analyse the evidence used for modern interpretations of the centralised monarchy under Solomon. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "CRITICALLY ANALYSE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “The kingdom of Solomon is often pictured as a centralised monarchy, with administrative districts, a royal court and a great temple. The picture is attractive but doubtful. The tenth-century settlement at Jerusalem seems to have been small, and the monumental buildings attributed to Solomon may belong to later kings. Yet rejecting the biblical account altogether goes too far, since it may preserve real memories of royal administration. The question is less whether Solomon ruled than how much power he held.”",
+                    "markingCriteria": "13-15 marks: Critically analyses the evidence for each modern interpretation of the monarchy, weighing its assumptions and dating problems against the stimulus and other sources, and reaches a sustained, reasoned judgement on how much power the evidence supports\n10-12 marks: Analyses the evidence behind the main interpretations, with sound use of the stimulus and specific reference to other sources, and reaches a reasoned position\n7-9 marks: Explains some strengths and weaknesses of the evidence for the interpretations, with relevant reference to the stimulus and some other evidence\n4-6 marks: Describes the interpretations with limited reference to the stimulus and general reference to the evidence\n1-3 marks: Makes a general statement about the monarchy under Solomon",
+                    "keywords": [
+                      "modern",
+                      "evidence",
+                      "Solomon",
+                      "monarchy",
+                      "maximalist"
+                    ],
+                    "markerNotes": [
+                      "Critically analyse asks for the assumptions beneath each interpretation, so the strongest answers test how the evidence is dated and read rather than only listing it.",
+                      "Credit answers that show the same evidence can support different conclusions, as with the dating of the gates.",
+                      "A strong answer also states what the evidence can and cannot establish about the scale of royal power."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing the biblical and archaeological evidence without examining the assumptions behind each reading.",
+                      "Assuming that absence of physical remains proves that the biblical account is false.",
+                      "Treating the stimulus as the conclusion rather than as one interpretation to be tested."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-n1-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is right to doubt the picture, but it does not resolve the question. Modern interpretations of the centralised monarchy under Solomon fall into two broad camps, and each rests on a different reading of the evidence. The strength of each case depends on how the evidence is weighed, not only on which sources are chosen.\n\nMaximalist interpretation accepts much of the biblical account. Its main evidence is the list of twelve officers over districts in 1 Kings 4, the building work described in 1 Kings 9, and the picture of a court linked to wider trade. Its strength is that the biblical authors may have drawn on older royal records, so the detail is not easily dismissed. Its weakness is that the text was shaped by its editors, and the lists may describe a later administration projected back onto the kingdom of Solomon.\n\nMinimalist interpretation questions this account. Its main evidence is archaeological: the settlement at Jerusalem in the tenth century is described by some scholars as a small town, though its dating is controversial, and the monumental architecture attributed to Solomon has not been securely dated to his reign. Its strength is that it takes seriously the date of the texts and the ideological purposes of their editors. Its weakness is that absence of remains is not proof of absence, and excavation in Jerusalem is heavily restricted, which makes the argument from silence fragile.\n\nA critical analysis must also examine the assumptions beneath each camp. Both depend on dating, and the city gates at Hazor, Megiddo and Gezer illustrate the problem. Once linked to Solomon, the Megiddo gate is placed by some scholars in the ninth century, which would move a feature of royal building from the tenth century to the Omride period. The same evidence can thus support different kingdoms depending on the date accepted.\n\nThe stimulus is right that the real question is how much power Solomon held rather than whether he ruled. Its middle position is persuasive because it accepts that the biblical description may preserve real administrative memories while doubting its scale. However, it leaves open what centralised means in a small kingdom. A historian should specify whether the evidence shows a royal court, taxation or control over territory, since each feature supports a different conclusion.\n\nThe evidence is also weighed unevenly. Some scholars point out that the building projects attributed to Solomon in the Bible are large compared with what excavation has confirmed, and that the wealth described may be idealised. Historians who accept the biblical account must explain why its details survived centuries of editing without distortion, while historians who reject it must explain why later editors would invent a district system with twelve officers. Neither question can be settled from the text alone.\n\nOverall, this feature of the kingdom is contested because the evidence supports more than one reading. The centralised picture is not secure, but it cannot be dismissed. The most defensible claim is that Solomon ruled a kingdom with some administrative structure, while its scale and degree of centralisation remain open.",
+                        "feedback": "The answer analyses the assumptions behind each interpretation, shows how the same evidence can support different conclusions, and reaches a reasoned judgement. Every keyword is used in context. This earns the full 15 marks.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-n1-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The picture of a centralised monarchy under Solomon rests on the biblical account, which lists districts and describes building work, and on the view that the kingdom was real. Maximalist interpretation accepts this evidence, though the books of Kings were shaped by later editors, so the district lists may reflect a later administration.\n\nMinimalist interpretation questions the same evidence. Archaeology in Jerusalem is described by some scholars as showing a small tenth-century settlement, and the monumental buildings attributed to Solomon are not securely dated to his reign. This argument is strong on dating but weaker where excavation is restricted, so absence of remains cannot prove that the biblical account is false. Both sides also rely on how the evidence is read, rather than on new discoveries.\n\nIts authors wrote with a theological purpose, so the picture of a kingdom with twelve officers may reflect an ideal rather than an administration. Historians who accept the biblical account must explain why its details survived centuries of editing without distortion. Historians who reject it must explain why later editors would invent a district system with twelve officers. Neither question can be settled from the text alone.\n\nThe stimulus also raises a point of method. A critical reader asks not only whether a source is biased but what kind of claim the bias affects. Bias in a narrative of kings may distort the scale of royal power while leaving the existence of a royal court intact, and archaeology may challenge the scale of building without disproving the court.\n\nThe dating of the city gates at Hazor, Megiddo and Gezer shows how the same feature can support different conclusions. Once linked to Solomon, the Megiddo gate is placed by some scholars in the ninth century, which would move the feature out of his reign. A reasonable judgement is that Solomon ruled a kingdom with some administration, while its scale and the degree of centralisation remain uncertain, and the stimulus is right that this is the real question.",
+                        "feedback": "The answer compares the two interpretations and examines how the evidence is dated, with a clear reasoned position. Its analysis of the stimulus is less developed than the top band. This earns 10 marks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The stimulus is partly right. Maximalist interpretation accepts the biblical account of districts and building work, but the text was shaped by later editors, so its lists may describe a later administration. Minimalist interpretation argues that archaeology in Jerusalem suggests a small settlement in the tenth century, which weakens the claim of a great kingdom. Both positions depend on how the evidence is dated and read. The gates once linked to Solomon are a clear example of this problem. The question is how much power the kingdom of Solomon held, and the evidence supports only a limited answer. A historian should also say whether the evidence shows a royal court, taxation or control over territory, since each supports a different conclusion. The evidence also depends on dating, which is debated.",
+                        "feedback": "The answer identifies both interpretations and a dating issue, but the analysis of the evidence is brief and the stimulus is accepted more than tested. This earns 5 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-ancient-societies-israel-from-solomon-to-the-fall-of-samaria-2-2-n0-n1-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some historians think Solomon was powerful because the Bible describes districts and building work. Others think the evidence from Jerusalem is weak, so the two interpretations depend on how the evidence is read.",
+                        "feedback": "The answer names two positions without analysing the evidence behind them. This earns 2 marks.",
+                        "band": 2
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -20644,6 +21004,123 @@
                     "hscQuestionNumber": "7(b)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2025-7b-n3",
+                    "question": "Explain the role of the Jerusalem Temple in the religious life of Israel under Solomon and his successors.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the role of the Jerusalem Temple in religious life, with specific reference to its place in royal worship, and notes that other religious places also mattered\n3 marks: Explains the role of the Jerusalem Temple with some specific detail and a link to religious life\n2 marks: Identifies the Jerusalem Temple as a religious place, with basic description of its role\n1 mark: Makes a general statement about religious places in ancient Israel",
+                    "keywords": [
+                      "role",
+                      "religious places",
+                      "Jerusalem Temple",
+                      "Israel",
+                      "Solomon",
+                      "Bethel"
+                    ],
+                    "markerNotes": [
+                      "Explain requires a link between the Temple and religious life, so describing the building alone earns little.",
+                      "Strong answers show that the Temple's role was religious and political, and that other religious places competed with it."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Temple's architecture without explaining its role in worship.",
+                      "Treating the Temple as the only religious place in Israel, without considering the northern shrines."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n3-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Jerusalem Temple was the central sanctuary of the united monarchy, according to the biblical account of the building work of Solomon in 1 Kings 6 to 8. Its role was religious and political. It housed the ark, hosted sacrifices and festivals, and tied the king's authority to the worship of Yahweh at Jerusalem. Its importance grew in the kingdom of Judah, where a later reform drew on the demand for a single central sanctuary, traditionally linked to King Josiah. Northern kings, however, chose other religious places, such as Bethel and Dan, so the Temple's role within Israel was contested.",
+                        "feedback": "The answer explains the Temple's religious and political role with specific detail, and notes that other religious places competed with it. This earns the full 4 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n3-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Temple in Jerusalem was where the kings of the united monarchy worshipped Yahweh, and it linked religion to royal power. Other shrines, such as Bethel, also mattered.",
+                        "feedback": "The Temple is identified as a religious place with a basic description of its role, but the explanation is general. This earns 2 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n3-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Religious places were important in ancient Israel.",
+                        "feedback": "A general statement with no detail about the Temple or its role. This earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2025-7b-n4",
+                    "question": "Justify the view that the Jerusalem Temple was the most important of the religious places in Israel from Solomon to the fall of Samaria. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “The Jerusalem Temple is usually presented as the heart of Israelite religion. The books of Kings give it a central place and condemn kings who built shrines elsewhere. That view reflects the outlook of editors in Judah. In the northern kingdom, the shrines at Bethel and Dan, and the local high places, were probably important to ordinary worshippers. Religion was practised in many places, and the Temple's importance may have been as much political and literary as devotional.”",
+                    "markingCriteria": "13-15 marks: Justifies a reasoned position on the importance of the Jerusalem Temple, weighing the biblical account and the stimulus against evidence from the northern shrines and inscriptions, and reaches a sustained, well-supported judgement on the role of religious places\n10-12 marks: Justifies a position on the Temple's importance with sound use of the stimulus and specific reference to other sources, and reaches a reasoned conclusion\n7-9 marks: Explains the role of the Temple and some other religious places, with relevant reference to the stimulus and some other evidence\n4-6 marks: Describes the Temple and other religious places, with limited reference to the stimulus and general reference to their importance\n1-3 marks: Makes a general statement about religious places in ancient Israel",
+                    "keywords": [
+                      "role",
+                      "religious places",
+                      "Jerusalem Temple",
+                      "Israel",
+                      "Samaria"
+                    ],
+                    "markerNotes": [
+                      "Justify requires reasons for a position on which religious place was most important, so the strongest answers argue for a qualified claim rather than describing every shrine.",
+                      "A strong answer separates the textual picture of the Temple from the evidence of worship across the kingdoms.",
+                      "Credit answers that test the stimulus's claim that the Temple's importance was political and literary."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Temple and the northern shrines without deciding which was most important.",
+                      "Treating the books of Kings as a neutral record of worship in both kingdoms.",
+                      "Using Deuteronomy or Josiah's reform as evidence of practice without noting that the link is contested."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-04"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n4-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The claim is only partly justified for the period from Solomon to the fall of Samaria. The Jerusalem Temple was the most important religious place in the view presented by the books of Kings and in the royal ideology of Judah, but it was not the only religious place that mattered to Israelites. A justified claim has to separate the textual picture from the lived practice of worship, and this interpretation of the Temple's role is persuasive only in part.\n\nThe strongest case for the Jerusalem Temple rests on the biblical account. First Kings describes its construction under Solomon and its dedication, with the ark placed inside, and it presents the Temple as the place where Yahweh's name would dwell. The role of the Temple was also political, because it tied the king's authority to a single sanctuary. The later reform attributed to King Josiah, which drew on the demand for one central sanctuary, shows how the importance of the Jerusalem Temple could be used for political purposes.\n\nThe case is weaker for the north. First Kings 12 describes Jeroboam establishing shrines at Bethel and Dan, and the books of Kings criticise such shrines, which suggests that they were widely used. Excavations at Tel Dan have identified an Iron Age high place, which supports the view that local religious places were important. Religious life in Israel was therefore spread across several sites, and the Jerusalem Temple was not the centre for every Israelite.\n\nOther evidence shows that worship was not confined to one place. Inscriptions often dated to the eighth century, including those from Kuntillet Ajrud and Khirbet el-Qom, have been read as referring to Yahweh and an asherah. These readings are debated, but they may point to practices that the biblical editors criticised. They show that the picture in Kings reflects an ideal rather than the whole of religious practice.\n\nThe stimulus is right that the biblical picture reflects the outlook of editors in Judah. Historians therefore differ over whether the books of Kings describe a real centralisation of worship or an aspiration. A justified answer must acknowledge that the Temple was the most important religious place in royal and textual terms, and that its importance may have been more political and literary than devotional for ordinary Israelites.\n\nThe political dimension of the Temple also needs weighing. The biblical account links the Temple with the dynasty of David, and it describes royal control over its worship. Whether the Temple was central to devotion among ordinary people is a different question, which the text answers only indirectly through its complaints about high places and other shrines. The stimulus is therefore right to separate political importance from devotional importance.\n\nOverall, the claim is justified only in a limited sense. The Jerusalem Temple was the most important religious place in royal ideology and in the biblical account, and the centre of a Judahite system that later writers idealised. However, evidence from the northern shrines and from inscriptions shows that religious places were numerous. The Temple's role was central but not exclusive, and its importance depends on which religious life is being described.",
+                        "feedback": "The answer separates the biblical picture from evidence of worship across both kingdoms and reaches a qualified judgement on the Temple's importance. Every keyword is used in context. This earns the full 15 marks.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n4-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The Jerusalem Temple has a strong claim to importance in the books of Kings, which give it a central place and condemn kings who built shrines elsewhere. Its role was political as well as religious, since it tied the king's authority to one sanctuary, and a later reform in Judah drew on that idea. The biblical account of its construction under Solomon presents it as the place where Yahweh's name would dwell, which makes it the natural centre for royal worship.\n\nIn the north, the evidence is different. First Kings 12 describes shrines at Bethel and Dan set up by Jeroboam, and Tel Dan has an Iron Age high place that excavation has identified. These suggest that religious places were spread across the kingdom, so the Temple was not the centre for every Israelite. The biblical criticism of high places also suggests that local shrines were widely used, though the text is hostile to them.\n\nThe Temple's political role is clearest in the books of Kings, which link the king's authority with worship at Jerusalem. Kings criticise shrines that were outside royal control, which suggests that the Temple was promoted as the proper place for worship. Whether ordinary people used the Temple in the same way is a different question, which the text answers only indirectly. A balanced judgement therefore separates the claim that the Temple was the most important religious place in royal ideology from the claim that it was the most important place for worshippers.\n\nOverall, the claim is justified in royal and textual terms, but not for all worship. The importance of the Temple may have been as much political and literary as devotional, as the stimulus argues. This interpretation needs the evidence of the northern shrines and of inscriptions to be fully tested before it can be accepted in full.",
+                        "feedback": "The answer argues a qualified position on the Temple's importance, with some reference to the northern shrines. The use of other evidence is less developed than the top band. This earns 10 marks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n4-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The Temple has a strong claim to importance in the books of Kings, which give it a central place. Its role was political as well as religious, because it tied the king's authority to a single sanctuary. However, First Kings 12 describes shrines at Bethel and Dan, and the high places criticised in Kings show that worship took place in many places. The stimulus is right that the Temple's importance may have been political and literary as well as devotional. The claim is therefore justified only in a limited sense, since the religious places of the north also mattered to worshippers. The Temple's role in the books of Kings is clear, but its devotional importance is harder to establish from the text alone.",
+                        "feedback": "The answer gives a relevant reason for the Temple's importance and a counter-example from the north, but the justification is brief and the stimulus is not tested. This earns 5 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-7b-n4-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Temple was important because Solomon built it and kings worshipped there. Other religious places also existed in the north, so the claim needs qualifying.",
+                        "feedback": "The answer makes two general points without linking them to a justification. This earns 2 marks.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -20780,6 +21257,125 @@
                     "hscQuestionNumber": "7(a)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2021-7b-n2",
+                    "question": "Describe the main features of the art and architecture of the royal buildings in Israel from Solomon to the fall of Samaria.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes the main features of art and architecture in royal buildings, with specific examples from the palace and Temple of Solomon and from Samaria, and notes the influences on them\n3 marks: Describes two features of royal art or architecture, with some specific examples\n2 marks: Identifies a feature of royal art or architecture, with basic description\n1 mark: Makes a general statement about art in ancient Israel",
+                    "keywords": [
+                      "art",
+                      "architecture",
+                      "royal",
+                      "Israel",
+                      "Samaria",
+                      "Solomon"
+                    ],
+                    "markerNotes": [
+                      "Describe requires specific features and examples, so name the buildings and the objects, and say what each shows about royal art and architecture.",
+                      "Strong answers note foreign influences on Israelite royal art, such as Phoenician and Egyptian styles."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating all Israelite art as the same, without distinguishing royal buildings from ordinary objects.",
+                      "Describing the biblical Temple and palace as archaeological remains that have been excavated."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n2-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Royal art and architecture in Israel drew heavily on Phoenician and wider Levantine models. The biblical account of the palace and Temple of Solomon in 1 Kings 5 to 7 describes cedar, stone and bronze work, and says that Hiram of Tyre supplied materials and craftsmen. The palace at Samaria, the Omride capital, follows the bit hilani type popular in the northern Levant. The Samaria ivories, carved plaques found near the palace, draw on Late Bronze Age imagery linked to royal ideology, and their origin is debated. Such features show that royal art combined foreign influence with the display of wealth and power.",
+                        "feedback": "The answer describes specific features of royal buildings and objects, with examples from Solomon and Samaria, and notes the foreign influences. This earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n2-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Royal buildings in Israel were made of stone and cedar, according to the biblical account of Solomon. The Samaria ivories were found near the palace and show carved designs.",
+                        "feedback": "Two features are identified with basic description, but there is no explanation of influence or significance. This earns 2 marks.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n2-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Israel had art and buildings like other ancient peoples.",
+                        "feedback": "A general statement with no example or feature. This earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2021-7b-n3",
+                    "question": "Discuss how the art and architecture of the Israelite monarchy reflected its power and identity from Solomon to the fall of Samaria. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “Israelite royal art was largely borrowed. The ivory plaques found near the palace at Samaria, the palace style and the buildings described in Kings all owe much to Phoenician and Egyptian models, and the biblical account of the buildings of Solomon relies on craftsmen from Tyre. It would be a mistake to read this borrowing as weakness. Kings chose foreign styles to display wealth and to claim a place among the rulers of the Levant, and they reshaped those styles for their own subjects.”",
+                    "markingCriteria": "13-15 marks: Discusses how royal art and architecture reflected the power and identity of the monarchy, weighing the stimulus against the palace, Temple and Samarian evidence and the popular objects of everyday religion, and reaches a sustained, reasoned judgement\n10-12 marks: Discusses the power and identity shown by royal art and architecture, with sound use of the stimulus and specific reference to other sources, and reaches a reasoned position\n7-9 marks: Explains some ways that art and architecture reflected power or identity, with relevant reference to the stimulus and some other evidence\n4-6 marks: Describes royal art and architecture with limited reference to the stimulus and general reference to power or identity\n1-3 marks: Makes a general statement about art in ancient Israel",
+                    "keywords": [
+                      "art",
+                      "architecture",
+                      "monarchy",
+                      "power",
+                      "identity",
+                      "Samaria",
+                      "interpretation"
+                    ],
+                    "markerNotes": [
+                      "Discuss requires a view on how far art expressed power and how far it expressed identity, so the strongest answers weigh both rather than describing objects.",
+                      "Credit answers that test the stimulus's claim that borrowing shows deliberate choice, rather than accepting it or rejecting it outright.",
+                      "A strong answer recognises that popular art may reveal religious identity that royal art did not express."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the ivories and palace without linking them to power or identity.",
+                      "Assuming that borrowed styles show weakness, without considering the choices the kings made.",
+                      "Treating royal art as the only evidence for the identity of Israelite society."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-03"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n3-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "This interpretation is largely persuasive. Israelite royal art was shaped by foreign models, but borrowing was not a sign of weakness. Art and architecture reflected the power and identity of the monarchy through choices about materials, styles and display, which show a monarchy that wanted to be seen as wealthy and as part of the wider Levant. The stimulus is right to reject simple dependence, though the evidence needs closer reading.\n\nThe clearest evidence for power is the royal building programme. The biblical account of the palace and Temple of Solomon describes cedar, stone and bronze work, and says that Hiram of Tyre supplied materials and craftsmen. Whether or not every detail is accurate, the description presents the king as a builder on a grand scale. Archaeology at Samaria, the Omride capital, supports the idea of an elite palace built on a northern Levantine plan. The Samaria ivories, carved plaques found near the palace, show that the court had access to luxury materials and carving that drew on older royal imagery.\n\nIdentity is harder to read from art. The Temple, as described in Kings, drew on Phoenician models, yet it was dedicated to Yahweh, which suggests that the monarchy combined a regional style with its own religion. Royal art at Samaria also used foreign motifs, but the northern kings were presenting themselves as Israelite rulers. Historians therefore see identity in the adaptation of foreign styles rather than in purely local forms.\n\nEvidence from ordinary life complicates the picture. Small clay figurines, often called Judean pillar figurines, are found mostly in Judah and in homes, and they seem to show domestic religious practice rather than royal display. Such objects suggest that art was not only a royal matter, and that popular religion used forms the elite did not control. The monarchy's power shows in its monumental buildings and luxury goods, while identity was contested across social levels.\n\nThe stimulus overstates the case in one respect. Borrowing does not show weakness, but it may not show a deliberate statement of rivalry either, since craftsmen and styles moved widely across the Levant. A historian should distinguish the choices made by kings from the habits of the craftsmen they employed. Dating is also a problem, because some palace evidence is assigned to different kings by different scholars.\n\nThe buildings also reflected the power of the monarchy over labour. The biblical account of Solomon describes conscripted labour for royal building (1 Kings 5:27; 9:15-21), which suggests that the construction of royal art rested on the mobilisation of people as well as on wealth. Such labour is hard to see in the objects themselves, but it is part of how power was displayed and sustained.\n\nOverall, art and architecture reflected the power of the monarchy most clearly in its building and display, and its identity in the adaptation of foreign styles to Israelite purposes. The stimulus is right that borrowing was a choice rather than a sign of weakness. However, royal art is an incomplete guide to identity, because popular objects show religious practice that the palace did not control. A judgement about identity must draw on both elite and everyday evidence.",
+                        "feedback": "The answer weighs the stimulus against the palace, Temple and Samarian evidence and against popular objects, and reaches a reasoned judgement on power and identity. Every keyword is used in context. This earns the full 15 marks.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n3-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. Royal art and architecture show power through building and display. The biblical account of the palace and Temple of Solomon describes materials and craftsmen from Tyre, and the Samaria ivories found near the palace show access to luxury goods. Borrowing does not show weakness, since the kings chose foreign styles to appear wealthy and to claim a place among the rulers of the Levant. The biblical account also describes conscripted labour for royal building, which shows that power rested on the mobilisation of people as well as on wealth.\n\nIdentity is harder to read. The Temple was dedicated to Yahweh while drawing on Phoenician models, so the monarchy combined a regional style with its own religion. At Samaria, the palace used foreign motifs while the northern kings presented themselves as Israelite rulers. Popular figurines found mostly in Judah suggest that religious practice was not controlled by the palace, and that identity was shaped at every social level.\n\nThe evidence of power is also visible in labour and in royal control over materials. The biblical account describes timber and stone supplied under royal arrangements, and craftsmen working for the court. Whether the palace evidence reflects a single royal programme or several building phases is debated, which affects how far it can be attributed to one king. A historian therefore needs to date a building before using it as evidence of a particular ruler's power. Identity also appears in the choice of motifs, which mixed foreign models with Israelite religious themes. The stimulus is right that borrowing was a choice, but a choice to borrow still needs to be explained, and the kings' purposes can only be inferred from the objects.\n\nOverall, royal art reflected the power of the monarchy most clearly, and its identity through the adaptation of foreign styles. The interpretation that borrowing was a deliberate choice is persuasive, but it needs to be balanced by the evidence of ordinary objects.",
+                        "feedback": "The answer uses the stimulus and several examples to discuss power and identity, and reaches a reasoned position. Its use of other evidence is less developed than the top band. This earns 10 marks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n3-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The stimulus is partly right. The ivories found near the palace at Samaria show that the court had luxury goods, which reflects the power of the monarchy. The Temple drew on Phoenician models but was dedicated to Yahweh, which suggests a mix of foreign style and Israelite identity. Borrowing does not show weakness, because kings chose foreign styles to display wealth. However, the stimulus does not consider popular art, such as small clay figurines found in homes, which is also evidence of identity. The discussion of power and identity is therefore incomplete without everyday objects. Popular figurines found mostly in Judah help to show that identity was shaped by ordinary people, not only the palace. The palace and the Temple show power, but the everyday evidence is needed to judge identity.",
+                        "feedback": "The answer links the ivories and the Temple to power and identity, with a relevant point about popular art, but the discussion is brief and the stimulus is accepted rather than tested. This earns 5 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-7b-n3-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Samaria ivories show that the court was wealthy and drew on older royal imagery. Popular objects also show identity, which the stimulus does not discuss.",
+                        "feedback": "The answer identifies two points without discussing power or identity. This earns 2 marks.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -20910,6 +21506,125 @@
                     "hscQuestionNumber": "7(c)",
                     "hscSection": "Section II — Ancient Societies",
                     "hscText": "Option C: Society in Israel from Solomon to the fall of Samaria"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2019-6c-n2",
+                    "question": "Clarify the nature of the Samarian ostraca as evidence of writing in Israel in the eighth century BCE.",
+                    "verb": "CLARIFY",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Clarifies the nature of the Samarian ostraca as short administrative records of deliveries, dated to the eighth century, and explains what they show about writing and what they cannot show about literature\n3 marks: Clarifies the nature of the Samarian ostraca and what they show about writing, with some specific detail\n2 marks: Identifies the Samarian ostraca as evidence of writing, with basic description\n1 mark: Makes a general statement about writing in ancient Israel",
+                    "keywords": [
+                      "writing",
+                      "literature",
+                      "Samarian ostraca",
+                      "Biblical narrative",
+                      "evidence",
+                      "Israel"
+                    ],
+                    "markerNotes": [
+                      "Clarify asks for the nature of the source, so name what kind of text the ostraca are, what they record and why that matters as evidence.",
+                      "Strong answers contrast the ostraca with the Biblical narrative, showing that the ostraca show practical writing and the narrative shows literary culture."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the ostraca as literature or as a royal chronicle, which they are not.",
+                      "Omitting the date or the context of the ostraca."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n2-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Samarian ostraca are pottery fragments inscribed in ink, unearthed at Samaria at the beginning of the twentieth century. Most are dated to the first half of the eighth century BCE, possibly to the reign of Jeroboam II. They list shipments of wine and oil to Samaria from outlying villages. They are the clearest evidence of writing used for administration in the northern kingdom of Israel. Unlike the Biblical narrative, they contain no literature, so they show how writing worked in government rather than what Israelites wrote for storytelling or worship. Their evidence is practical rather than literary.",
+                        "feedback": "The answer clarifies the nature of the ostraca, gives their date and content, and contrasts their practical character with the Biblical narrative. This earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n2-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Samarian ostraca are inked pottery records from Samaria. They show that Israelites used writing for palace business, but they are short and do not include stories.",
+                        "feedback": "The answer identifies the ostraca as evidence of writing with basic description, but does not clarify their date or their limits in detail. This earns 2 marks.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n2-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Samarian ostraca are early examples of writing from Israel.",
+                        "feedback": "A general statement with no detail about the nature or date of the ostraca. This earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2019-6c-n3",
+                    "question": "Assess the value of the Biblical narrative and the Samarian ostraca as evidence of writing and literature in Israel from Solomon to the fall of Samaria. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “The Biblical narrative is the richest source for Israelite literature, yet its literary art tells us more about the editors who shaped it than about the kingdom it describes. The Samarian ostraca, by contrast, are mundane: lists of wine and oil delivered to Samaria. Their dull records speak more directly of administration, but they reveal nothing of Israelite poetry, storytelling or belief. Historians must weigh a rich but distant narrative against a thin but close documentary record.”",
+                    "markingCriteria": "13-15 marks: Evaluates the value of the Biblical narrative and the Samarian ostraca as evidence of writing and literature, weighing the stimulus against their dating, purposes and limits, and reaches a sustained, reasoned judgement on the value of each\n10-12 marks: Assesses the value of both sources as evidence of writing and literature, with sound use of the stimulus and specific reference to other sources, and reaches a reasoned position\n7-9 marks: Explains some strengths and limits of the two sources as evidence, with relevant reference to the stimulus and some other evidence\n4-6 marks: Describes the two sources with limited reference to the stimulus and general reference to their value\n1-3 marks: Makes a general statement about writing and literature in ancient Israel",
+                    "keywords": [
+                      "writing",
+                      "literature",
+                      "Biblical narrative",
+                      "Samarian ostraca",
+                      "value",
+                      "evidence",
+                      "interpretation"
+                    ],
+                    "markerNotes": [
+                      "Assess requires a judgement about the value of each source for a different question, so the strongest answers say which source is more useful for which purpose.",
+                      "Credit answers that show the Biblical narrative is valuable for literary culture while the ostraca are valuable for the practice of writing.",
+                      "A strong answer tests the stimulus's contrast between a rich narrative and a thin record rather than accepting it."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the Biblical narrative as a record of events without considering when and why it was written.",
+                      "Claiming that the ostraca show Israelite literature, when they record only deliveries.",
+                      "Writing about both sources without comparing their value for a specific question."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n3-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "This interpretation is largely persuasive, but the two kinds of evidence are more useful together than apart. The Biblical narrative is a rich literary source whose value lies in how it shapes the past, while the Samarian ostraca offer close but narrow evidence of writing in practice. Each has real value for a different question, and neither can carry the whole weight of a history of writing and literature in Israel.\n\nThe Biblical narrative shows that writing and literature were central to how the kings were remembered. The books of Kings are a sophisticated composition that refers to royal chronicles and organises the reigns of kings by a theological standard. Its literary value is high, but its evidential value for the period is limited. It was edited long after the events, and its judgements of kings reflect the outlook of its editors. Its account of the united monarchy is also contested, so its literary art cannot be taken as a record of events.\n\nThe Samarian ostraca offer a closer and more direct source. Written in ink on pottery and usually dated to the eighth century, they record deliveries of wine and oil to the administration at Samaria. They show that writing was used for practical government in the northern kingdom and that the administration kept accounts of supplies. Their value for the history of writing is considerable, since they come from close to the events they record.\n\nTheir limits are equally clear. The ostraca are short, cover a narrow range of transactions and say nothing about poetry, storytelling or religious belief. They cannot support claims about literature, and they never name the king, which limits what they reveal about the people who lived under the kingdom. A historian using them must avoid generalising from administrative accounts to the whole of Israelite society.\n\nThe two sources also answer different questions. The Biblical narrative can suggest how writing was valued by later editors and how kings were remembered, but the ostraca show how writing actually worked. Where they agree, as in the existence of a royal administration that kept records, the claim is stronger. Where the narrative describes events the ostraca cannot confirm, historians must treat the claim as less secure.\n\nThe narrative's references to royal chronicles and the administrative accounts recorded on the ostraca both suggest that writing was closely tied to the monarchy. This is a point on which the two sources can corroborate one another, even though they differ widely in genre, date and purpose. The corroboration is general rather than detailed, so it supports only a broad claim about writing in the state.\n\nOverall, the Biblical narrative is more valuable for literary culture and the memory of Israel, while the Samarian ostraca are more valuable for the practice of writing. The stimulus is right that the narrative is distant and shaped, but it is wrong to dismiss it, because it is the only continuous text. Assessed together, the two sources give a qualified account of writing in Israel, and the evidence supports only a partial picture of its literature.",
+                        "feedback": "The answer compares the value of the two sources for different questions, tests the stimulus rather than accepting it, and reaches a reasoned judgement. Every keyword is used in context. This earns the full 15 marks.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n3-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The Biblical narrative is the richest source for literary culture and for the memory of Israel, but it was edited long after the events and reflects the outlook of its editors. Its account of the united monarchy is contested, so its literary art cannot be taken as a record of events. The narrative also refers to royal chronicles, which suggests that its authors drew on records, although those records do not survive.\n\nThe Samarian ostraca are a closer source. Written in ink on pottery and usually dated to the eighth century, they record deliveries of wine and oil, which shows that writing was used for practical government. They are short and say nothing about poetry, storytelling or belief, so they cannot support claims about literature. Their value is therefore for one question only, the practice of writing in the northern kingdom.\n\nThe distinction between literature and administration is important. The narrative shows how the editors wanted the past to be remembered, with kings judged by their loyalty and their failures. The ostraca show how writing worked in the palace, through lists of deliveries. A historian who compares the two therefore compares a literary memory with an administrative practice, which is not the same kind of evidence. Neither source shows whether writing was widespread beyond the palace and the court, so claims about literacy in the population need a cautious tone. This limit matters for the wider question of how far writing shaped Israelite society as a whole.\n\nOverall, the two sources answer different questions. The narrative is more valuable for literary culture, and the ostraca for the practice of writing. The stimulus is right that the narrative is distant, but it is the only continuous text, so the evidence supports only a qualified account of writing and literature in Israel.",
+                        "feedback": "The answer compares the two sources for different questions and reaches a qualified position. Its use of other evidence is less developed than the top band. This earns 10 marks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n3-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The stimulus is partly right. The Biblical narrative is a rich source for literary culture, but its editors shaped it, so it tells us more about them than about the kingdom. The Samarian ostraca are close in time, but they are brief records of wine and oil deliveries. Together they show writing in government, which the narrative's references to royal records also suggest. However, the ostraca say little about Israelite literature, and the narrative cannot be checked for detail. The evidence is therefore useful for different questions and only partly complete. The narrative's references to royal records and the administrative accounts on the ostraca both suggest that writing was tied to the monarchy. However, this corroboration is general rather than detailed.",
+                        "feedback": "The answer makes a relevant comparison of the two sources with some reference to the stimulus, but the judgement is brief and the stimulus is described more than tested. This earns 5 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2019-6c-n3-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Biblical narrative is a story about the kings and was edited later. The Samarian ostraca are records of wine and oil, so they show writing in government but not literature.",
+                        "feedback": "The answer describes the two sources without assessing their value as evidence. This earns 2 marks.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
