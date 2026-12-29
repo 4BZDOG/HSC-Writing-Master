@@ -1,5 +1,9 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (English fact-check: corrections to 22 AI-written questions)
+
+- **Fixed (questions, DATA_VERSION 2.142.0).** A web fact-check of the English questions merged in PRs 753, 756 and 757 (about 350 claims across 22 question patches) corrected details of the texts, characters, dates and context, and replaced quotations that could not be confirmed with paraphrases. Examples: Achebe's and Orwell's remarks, *Frankenstein*'s Justine and creature details, *Sorrows of Werter* (not *Werther*), the glacier at Montanvert, a child narrator in *To Kill a Mockingbird*, and the Ewells' location. Some details remain unconfirmed and are listed in the pull request.
+- **Unchanged.** Marks, bands, command verbs and syllabus terms are unchanged; only wording in the answers, marker notes and stimuli was corrected.
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
 
 - **Added (Modern History, DATA_VERSION 2.140.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
@@ -13,7 +17,7 @@
 
 ## [Unreleased] - 2026-12-29 (Text gaps, last round: values added for the remaining visual questions)
 
-- **Fixed (questions, DATA_VERSION 2.139.0).** Six more app-written questions referred to a graph, table, flow chart, soil profile or aerial photograph whose values the scenario did not give. The scenarios now give the values in words: the enzyme rate table and its curve (Chemistry); the pendulum periods (Physics); the double-slit intensity values (Physics); the earthquake focal depths (Earth and Environmental Science); the pH readings, the flow description and the soil profile at site B (Earth and Environmental Science); and the household income and new-house counts (Geography, geo-232, which had stated its own answer). Marking criteria and samples were checked, and one sample now says "soil profile description". Past HSC questions and the Ancient History photograph questions are unchanged.
+- **Fixed (questions, DATA_VERSION 2.140.0).** Six more app-written questions referred to a graph, table, flow chart, soil profile or aerial photograph whose values the scenario did not give. The scenarios now give the values in words: the enzyme rate table and its curve (Chemistry); the pendulum periods (Physics); the double-slit intensity values (Physics); the earthquake focal depths (Earth and Environmental Science); the pH readings, the flow description and the soil profile at site B (Earth and Environmental Science); and the household income and new-house counts (Geography, geo-232, which had stated its own answer). Marking criteria and samples were checked, and one sample now says "soil profile description". Past HSC questions and the Ancient History photograph questions are unchanged.
 
 ## [Unreleased] - 2026-12-29 (Text gaps: questions that pointed to a missing table, diagram or data)
 
