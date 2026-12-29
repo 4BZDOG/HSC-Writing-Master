@@ -1,5 +1,9 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Text gaps: questions that pointed to a missing table, diagram or data)
+
+- **Fixed (questions, DATA_VERSION 2.138.0).** 17 app-written questions referred to a table, a diagram, a graph or "the data" that their scenario never gave, or asked for a number it did not supply. The scenarios now give the values in words, or the question now uses only what the scenario gives. Changed: boiling points for the alkanes and enthalpies of combustion for the alcohols (both marked hypothetical); the Biology leaf question (no diagram); the Biology seed-soaking and biodiversity questions; the Economics sector and public-transport questions (the market quantity was dropped, as the figure does not show it); and a Geography nitrate question (three sites, values given). Marking criteria and samples were checked against the changed values. Past HSC questions are unchanged.
+
 ## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
 
 - **Added (figures).** 57 original HSC-style figures for app-written questions that refer to a graph, spectrum, energy profile, circuit, map, pyramid or diagram: Biology 1, Chemistry 9, Physics 25, Earth and Environmental Science 4, Geography 8, Economics 10. They are black line art on white, drawn in matplotlib (`scripts/figures/`, rules in `STYLE.md`), and attached as `scenarioImage.src` under `public/courseData/images/`. Each is checked against its scenario, and skipped prompts are listed with reasons in each course module.
