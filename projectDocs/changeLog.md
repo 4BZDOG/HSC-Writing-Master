@@ -6,7 +6,17 @@
 - **Changed (question card).** A figure shipped with a question opens first, with the text one tap away. Images from the device keep the text-first order.
 - **Changed (printing).** A shipped figure is drawn on the printed writing prompt, under the scenario, centred and kept on one page (`pdf/exportWritingPrompt.ts`). A figure that cannot be read leaves the sheet as text.
 - **Added (checks).** `scripts/attachFigures.mjs --check` and `tests/unit/shippedFigures.test.ts` hold every manifest figure to its prompt, its file and the size limits.
-- **Changed (DATA_VERSION 2.133.0).** Adds the figures and their attachments to the shipped library.
+- **Changed (DATA_VERSION 2.135.0).** Adds the figures and their attachments to the shipped library.
+
+## [Unreleased] - 2026-12-29 (English Standard: exam-length questions for eleven 15+ mark gaps)
+
+- **Added (questions, DATA_VERSION 2.134.0).** Eleven 20-mark English Standard questions for dot points whose only 15+ mark questions were past HSC papers, now hidden: Language, Identity and Culture (5.1, 5.2), Close Study of Text (6.1, 6.2) and Texts and Human Experiences (7.2). Each has a marking ladder, three samples (20, 12 and 5 marks) and a studied-text scenario. Written by Haiku agents and reviewed by a second Haiku agent for facts; direct quotations were removed where they could not be checked.
+- **Fixed (questions).** Where a new keyword list used a lone common word, the off-syllabus term rule stripped it; those lists now use phrases from the dot point.
+
+## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
+
+- **Added (questions, DATA_VERSION 2.133.0).** Seven 20-mark questions for English Advanced dot points whose only 15+ mark questions were past HSC papers, now hidden: two comparative essays for Textual Conversations (the comparative study of two texts, and form and language in a pair of texts), and four essays and tasks for Critical Study of Literature (the context of a text, value by aesthetic qualities, mode and medium, and a composed critical letter). Each has a marking ladder, three samples (20, 12 and 5 marks) and a 'studied text' scenario that names public-domain or widely known texts. Each was written by a Haiku agent and fact-checked by a second Haiku reviewer; the samples avoid direct quotation.
+- **Fixed (questions).** Two of the new keyword lists used a lone common word (`context`, `ideas`), which the off-syllabus term rule strips. They now use phrases from the dot point.
 
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
