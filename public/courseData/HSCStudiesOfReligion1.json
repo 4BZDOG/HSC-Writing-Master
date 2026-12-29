@@ -29726,7 +29726,7 @@
                         "id": "prompt-sr1-12-judaism-1-2-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Rav Kook, Rabbi Isaac Abraham Hacohen Kook, the first Ashkenazi Chief Rabbi of Mandatory Palestine, taught that the rebuilding of the Jewish people in the Land of Israel was part of a divine process of redemption. He argued that Zionist pioneers, although often secular, were serving a sacred purpose by renewing Jewish national life. This idea gave Religious Zionism a theological basis, allowing religiously observant Jews to support settlement and national renewal while keeping Torah and mitzvot central to Judaism. Ideas such as these continue to shape the Religious Zionist movement.",
+                        "answer": "Rav Kook, Rabbi Abraham Isaac HaCohen Kook, the first Ashkenazi Chief Rabbi of Mandatory Palestine, taught that the rebuilding of the Jewish people in the Land of Israel was part of a divine process of redemption. He argued that Zionist pioneers, although often secular, were serving a sacred purpose by renewing Jewish national life. This idea gave Religious Zionism a theological basis, allowing religiously observant Jews to support settlement and national renewal while keeping Torah and mitzvot central to Judaism. Ideas such as these continue to shape the Religious Zionist movement.",
                         "feedback": "Meets the 4-mark row: explains how Rav Kook’s teaching on redemption and the Land of Israel gave Religious Zionism a basis, with accurate terms.",
                         "band": 3
                       },
@@ -30563,12 +30563,12 @@
                 "prompts": [
                   {
                     "id": "prompt-sr1-12-judaism-1-9-n0",
-                    "question": "Describe the main ideas of Rabbi Isaac Abraham Hacohen Kook (Rav Kook) about the Jewish people and the Land of Israel.",
+                    "question": "Describe the main ideas of Rabbi Abraham Isaac HaCohen Kook (Rav Kook) about the Jewish people and the Land of Israel.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "markingCriteria": "3 marks: Describes accurate main ideas of Rabbi Isaac Abraham Hacohen Kook (Rav Kook) about the Jewish people and the Land of Israel, using relevant terms\n2 marks: Identifies an idea of Rav Kook about the Land of Israel, with limited detail\n1 mark: Makes a general statement about the Jewish people or the Land of Israel",
                     "keywords": [
-                      "Rabbi Isaac Abraham Hacohen Kook",
+                      "Rabbi Abraham Isaac HaCohen Kook",
                       "Rav Kook",
                       "Land of Israel",
                       "Jewish people",
@@ -30593,7 +30593,7 @@
                         "id": "prompt-sr1-12-judaism-1-9-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Rabbi Isaac Abraham Hacohen Kook (Rav Kook) was the first Ashkenazi Chief Rabbi of Mandatory Palestine. He saw the return of the Jewish people to the Land of Israel as part of a divine process of redemption. He taught that the renewal of Jewish national life, including the work of secular Zionist pioneers, served a religious purpose. This idea was central to his religious Zionism, which combined Torah observance with support for a Jewish homeland.",
+                        "answer": "Rabbi Abraham Isaac HaCohen Kook (Rav Kook) was the first Ashkenazi Chief Rabbi of Mandatory Palestine. He saw the return of the Jewish people to the Land of Israel as part of a divine process of redemption. He taught that the renewal of Jewish national life, including the work of secular Zionist pioneers, served a religious purpose. This idea was central to his religious Zionism, which combined Torah observance with support for a Jewish homeland.",
                         "feedback": "Describes accurate main ideas and places them in context, using the key terms.",
                         "band": 2
                       },
@@ -30617,12 +30617,12 @@
                   },
                   {
                     "id": "prompt-sr1-12-judaism-1-9-n0-n1",
-                    "question": "Analyse how Rabbi Isaac Abraham Hacohen Kook (Rav Kook) sought to connect Jewish tradition with the modern world.",
+                    "question": "Analyse how Rabbi Abraham Isaac HaCohen Kook (Rav Kook) sought to connect Jewish tradition with the modern world.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
                     "markingCriteria": "5 marks: Analyses in detail how Rav Kook connected Jewish tradition with the modern world, with specific and accurate reasoning about halakhah and modern developments\n4 marks: Analyses how Rav Kook connected Jewish tradition with the modern world, with relevant reasoning\n3 marks: Describes Rav Kook's views on Jewish tradition and modern developments, with some links between them\n2 marks: Makes general statements about Rav Kook without reference to Jewish tradition\n1 mark: Minimal relevant response about Rav Kook",
                     "keywords": [
-                      "Rabbi Isaac Abraham Hacohen Kook",
+                      "Rabbi Abraham Isaac HaCohen Kook",
                       "Rav Kook",
                       "Jewish tradition",
                       "modern world",
@@ -30648,7 +30648,7 @@
                         "id": "prompt-sr1-12-judaism-1-9-n0-n1-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Rabbi Isaac Abraham Hacohen Kook (Rav Kook) sought to connect Jewish tradition with the modern world without abandoning halakhah. He accepted the authority of the Torah and the Talmud while interpreting them in light of contemporary developments. For Rav Kook, the revival of Jewish national life in the Land of Israel, including the work of secular Zionist pioneers, could be understood as part of a divine process of renewal. He also argued that Jewish tradition could be enriched by modern ideas rather than rejected. This approach gave his religious Zionism a distinctive place in Jewish thought. His writings show a commitment to study and observance, combined with openness to the contribution of modern thinkers.",
+                        "answer": "Rabbi Abraham Isaac HaCohen Kook (Rav Kook) sought to connect Jewish tradition with the modern world without abandoning halakhah. He accepted the authority of the Torah and the Talmud while interpreting them in light of contemporary developments. For Rav Kook, the revival of Jewish national life in the Land of Israel, including the work of secular Zionist pioneers, could be understood as part of a divine process of renewal. He also argued that Jewish tradition could be enriched by modern ideas rather than rejected. This approach gave his religious Zionism a distinctive place in Jewish thought. His writings show a commitment to study and observance, combined with openness to the contribution of modern thinkers.",
                         "feedback": "Detailed analysis: it gives the reasoning behind his approach, grounded in halakhah, and shows how it linked tradition and modern developments.",
                         "band": 4
                       },
