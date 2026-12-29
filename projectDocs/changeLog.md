@@ -1,5 +1,9 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
+
+- **Added (questions, DATA_VERSION 2.133.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
 - **Added (question standard).** What a question must do is written once (`utils/questionStandard.ts`) and goes into every AI prompt that writes, checks or rewords one. The rules were in four documents and no prompt had them, so the quality check scored a bare question on the model's own taste. It now sees the question's course, dot point, outcomes, scenario and marks, and its score has a stated scale: under 75 breaks at least one rule.
