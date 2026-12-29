@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 7)
+
+- **Checked (DATA_VERSION 2.160.0).** Forty 4-mark Year 12 questions from #758 across National studies (Indonesia, Iran, Japan, Soviet Union, United States) and Peace and conflict (Vietnam, Cambodia and Laos) were checked against web pages, and unconfirmed details were corrected or removed.
+- **Still to check.** The remaining 4-mark questions from #758 (batches 8 onward).
+
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 6)
 
 - **Checked (questions, DATA_VERSION 2.159.0).** Thirty 4-mark revision questions from the Year 12 questions in #758 (China 1927–1949 and Cuba 1940–1991) were checked against web pages opened with WebFetch, and unconfirmed details were corrected or removed.
