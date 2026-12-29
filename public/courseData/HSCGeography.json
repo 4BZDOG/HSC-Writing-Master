@@ -13768,7 +13768,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: pair of visual representations of the same suburb: an aerial photograph showing a cluster of new housing near a creek, and a choropleth map of household income by block, with the highest-income blocks near the creek."
+                    "scenario": "Hypothetical: An aerial photograph and a choropleth map show the same suburb. The photograph shows the creek running through the suburb and 24 houses built since 2020, shown by their bright roofs. Of these 24 new houses, 19 lie within 300 m of the creek. The choropleth map shows median household income by block. Blocks within 300 m of the creek have median incomes of $140,000 to $160,000, and blocks further away have $80,000 to $95,000."
                   },
                   {
                     "id": "prompt-geo-233",

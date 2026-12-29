@@ -17748,7 +17748,7 @@
                     "question": "Outline how a student could select the qualitative information and the quantitative information from a table and a graph showing the period of a pendulum for different string lengths.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A student has a table of periods for pendulums of different string lengths, a graph of the same data, and a short written description of the set-up, which notes that the bob was released from a small angle.",
+                    "scenario": "Hypothetical: A student has a table of periods for pendulums of different string lengths, a graph of the same data, and a short written description of the set-up, which notes that the bob was released from a small angle. The table gives a period of 1.00 s for a string length of 0.25 m, 1.42 s for 0.50 m and 2.01 s for 1.00 m.",
                     "markingCriteria": "3 marks: Outlines how the quantitative information is taken from the table and graph, and how the qualitative information is taken from the written description, with a reason for selecting both\n2 marks: Outlines how the quantitative information is taken from the table or graph, without the qualitative information\n1 mark: Identifies that the table gives numerical values",
                     "keywords": [
                       "qualitative information",
@@ -32251,7 +32251,7 @@
                     "question": "Describe the features of the theoretical pattern and intensity graph produced by visible light passing through a double slit.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A student is given a printed theoretical intensity graph for visible light passing through a double slit, and is asked to describe its main features.",
+                    "scenario": "Hypothetical: A student is given the values from a theoretical intensity graph for visible light passing through a double slit, and is asked to describe its main features. Intensity (arbitrary units) at each position on the screen, measured in millimetres from the centre, is: 0 mm, 100; 1 mm, 0; 2 mm, 40; 3 mm, 0; 4 mm, 15; 5 mm, 0. The same pattern repeats on the other side of the centre.",
                     "markingCriteria": "3 marks: Describes the theoretical pattern as a central bright maximum with equally spaced bright bands, and the intensity graph as peaks with the central peak highest and near-zero intensity between them\n2 marks: Describes the central peak and smaller peaks on the intensity graph, with some features of the pattern\n1 mark: Identifies bright and dark bands in the pattern",
                     "keywords": [
                       "theoretical pattern",
