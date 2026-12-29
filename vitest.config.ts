@@ -40,6 +40,12 @@ export default defineConfig({
     // rather than per test. Assertions are unchanged.
     testTimeout: 15_000,
     hookTimeout: 30_000,
+    // Each test file runs in its own worker. Node's default heap on CI (about
+    // 2 GB) is not enough for the coverage run once the shipped course files
+    // grew (Modern History is now 8.4 MB, Ancient History 6.7 MB): a worker
+    // ran out of memory and the shard failed with "Worker exited unexpectedly".
+    // Raising the limit fixes the crash without skipping or changing any test.
+    execArgv: ['--max-old-space-size=6144'],
     include: ['tests/unit/**/*.{test,spec}.{ts,tsx}'],
     exclude: ['node_modules/', 'dist/', '.idea', '.git', '.cache', 'tests/e2e/**'],
   },
