@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 9)
+
+- **Checked (DATA_VERSION 2.164.0).** Thirty-three 4-mark Year 12 questions from #758 across Cold War, Israel and Lebanon, the Pacific War, and the Vietnam and Gulf conflicts were checked against web pages. Unconfirmed details were corrected or removed. No ladder rows, marks or verbs changed.
+- **Scope.** The Modern History points that never had a question (209, Year 11 included) are out of scope, per David's decision on 29 December. The fact-check of the existing #758 questions is complete after this batch.
+
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 8)
 
 - **Checked (DATA_VERSION 2.163.0).** Thirty 4-mark Year 12 questions from #758 across Peace and conflict (Vietnam, Cambodia and Laos 1954–1976; Gulf 1980–2017; Pacific 1937–1951) were checked against web pages. Unconfirmed details were corrected or removed. One question was narrowed to Laos because no source supported the Cambodian displacement claim.

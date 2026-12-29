@@ -37713,15 +37713,15 @@
                         "id": "prompt-mh-hsc-2024-13a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Japanese foreign policy led Japan to join the Tripartite Pact in September 1940 for several reasons. Its army had been fighting in China since 1937 without a decisive victory, and Japanese leaders wanted to expand into Southeast Asia while the European powers were weakened by war. Germany had defeated France in June 1940, which left the French and Dutch colonies in Asia vulnerable. The pact was also intended to deter the United States from intervening in Asia. By linking itself to Germany and Italy, Japan hoped that the United States would hesitate to oppose its expansion in the Pacific.",
-                        "feedback": "Explains three linked reasons, the stalled China war, the vulnerable European colonies and the deterrence of the United States, with accurate dates and a clear link to Japanese expansion.",
+                        "answer": "Japanese foreign policy led Japan to join the Tripartite Pact with Germany and Italy in September 1940 for several reasons. Its army had been fighting in China since 1937 and was stuck in a quagmire there. Germany's conquests in Western Europe between April and June 1940 had humbled France and opened new possibilities for empire in Southeast Asia and the Pacific, and Japan moved into northern Indochina that summer. The pact was also designed to force the United States to think twice before entering the war on the Allied side.",
+                        "feedback": "Explains three linked reasons, the stalled China war, the opportunities opened in Southeast Asia and the deterrence of the United States, with accurate dates and a clear link to Japanese expansion.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2024-13a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Japan wanted support against the United States and Britain. The alliance with Germany and Italy was meant to stop the United States from intervening while Japan expanded. It was also meant to strengthen Japan's position in the region.",
+                        "answer": "The alliance with Germany and Italy was meant to make the United States think twice before intervening while Japan expanded.",
                         "feedback": "Identifies one reason, deterring the United States, with a short explanation. It does not develop the reason or mention the China war.",
                         "band": 2
                       },
@@ -37729,7 +37729,7 @@
                         "id": "prompt-mh-hsc-2024-13a-n3-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Japan wanted an alliance that might deter the United States from acting.",
+                        "answer": "The pact was designed to make the United States think twice about acting.",
                         "feedback": "Identifies one reason only, with no detail about the wider expansion or the European context.",
                         "band": 1
                       }
@@ -38199,12 +38199,12 @@
                     ],
                     "markerNotes": [
                       "Explains the reasons for the declaration, not only its date",
-                      "Links the Japanese attack to the scale of American public anger",
+                      "Links the Japanese attack to the scale of American public support for war",
                       "Uses accurate detail about the vote and the President's address"
                     ],
                     "commonStudentErrors": [
                       "States the date of the declaration without explaining why it happened",
-                      "Attributes the declaration to the oil embargo alone, without linking it to the attack",
+                      "Attributes the declaration to the loss of Japan's oil imports alone, without linking it to the attack",
                       "Gets the sequence of events wrong, such as placing the declaration before the attack"
                     ],
                     "sampleAnswers": [
@@ -38212,16 +38212,16 @@
                         "id": "prompt-mh-hsc-2023-14a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Congress declared war on Japan on 8 December 1941, one day after the attack on Pearl Harbor. The Japanese attack killed more than 2,000 Americans and severely damaged the battle fleet at anchor, which produced strong public anger. President Roosevelt addressed Congress that day and described the attack as a day of infamy, asking for a declaration of war. Congress responded almost unanimously, and the public largely supported the decision. Many members of Congress had already expected war with Japan, and the attack removed any remaining doubt about American involvement in the wider conflict.",
-                        "feedback": "Explains three linked reasons, the Japanese attack, public anger and the President's request, with accurate detail about the timing and the vote.",
+                        "answer": "Congress declared war on Japan on 8 December 1941, one day after the attack on Pearl Harbor. The Japanese attack killed or wounded more than 3,500 Americans. President Roosevelt addressed Congress that day and described the attack as a day of infamy, asking for a declaration of war. The Senate approved the declaration 82 to 0, and only one member of the House opposed it. A Gallup poll taken shortly afterwards found that 97% of Americans approved of Congress declaring war on Japan, which shows the scale of public support for the decision.",
+                        "feedback": "Explains three linked points, the Japanese attack, the scale of public support and the President's request, with accurate detail about the timing and the vote.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2023-14a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The attack on Pearl Harbor angered many Americans, so Congress voted quickly for war against Japan. The President had asked for a declaration of war. Congress voted in both houses on the same day.",
-                        "feedback": "Identifies two reasons but gives limited supporting detail, and the explanation of public anger is brief.",
+                        "answer": "The attack on Pearl Harbor led Congress to vote quickly for war against Japan. The President had asked for a declaration of war. The Senate approved it on the same day, 8 December, by 82 votes to none.",
+                        "feedback": "Identifies two reasons but gives limited supporting detail, and the explanation of the attack's effect on Congress is brief.",
                         "band": 2
                       },
                       {
@@ -38399,23 +38399,23 @@
                         "id": "prompt-mh-hsc-2025-14a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Japanese advances were rapid from December 1941. They landed in Malaya and captured Singapore in February 1942, after the British defences had been outflanked from the north. Manila fell in early January 1942, and US and Filipino forces held out on Bataan and Corregidor until May. The Dutch East Indies surrendered in March 1942, and Burma was overrun, including Rangoon in March. By May, Japan controlled most of Southeast Asia. Japanese forces also landed on Borneo and Sumatra in early 1942, which extended their reach across the Dutch East Indies.",
-                        "feedback": "Outlines the advances in sequence with accurate dates across the Philippines, Malaya, the Dutch East Indies and Burma, and it gives a clear conclusion about the extent of Japanese control.",
+                        "answer": "The Japanese advances were rapid from December 1941. Japanese forces landed in Malaya in December 1941 and captured Singapore on 15 February 1942. Japanese forces moved to occupy Manila in early January 1942, and US and Filipino forces held out on Bataan until 9 April and on Corregidor until 6 May. The Netherlands East Indies had been conquered by the end of March 1942. By May 1942, Japan had conquered Malaya, the Netherlands East Indies and the Philippines across Southeast Asia.",
+                        "feedback": "Outlines the advances in sequence with accurate dates across the Philippines, Malaya and the Dutch East Indies, and it gives a clear conclusion about the extent of Japanese control.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-hsc-2025-14a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Japan captured Singapore and the Philippines in early 1942 after landing forces in Malaya. Japan's forces won rapid victories against poorly coordinated Allied defenders. The Dutch East Indies also fell soon after.",
-                        "feedback": "Identifies two advances with some detail, but omits the Dutch East Indies and Burma and gives no dates for the other campaigns.",
+                        "answer": "Japanese forces landed in Malaya in December 1941, captured Singapore in February 1942 and moved to occupy Manila in early January 1942. Japan's forces won rapid victories against Allied defenders. The Dutch East Indies also fell soon after.",
+                        "feedback": "Identifies two advances with some detail, but omits Burma and gives no dates for the other campaigns.",
                         "band": 1
                       },
                       {
                         "id": "prompt-mh-hsc-2025-14a-n2-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Japan captured Singapore and the Philippines in early 1942 with ease.",
+                        "answer": "Japan captured Singapore in February 1942 and moved to occupy Manila in early January 1942.",
                         "feedback": "Identifies two advances with dates, but gives no sequence and covers only two theatres.",
                         "band": 1
                       }
@@ -38572,7 +38572,7 @@
                     ],
                     "markerNotes": [
                       "Explains the effect of losses on the navy's capacity, not only the losses themselves",
-                      "Links the loss of pilots to the difficulty of replacing them",
+                      "Links the loss of carriers to the difficulty of replacing them",
                       "Uses the idea of the turning point to show the wider significance"
                     ],
                     "commonStudentErrors": [
@@ -38585,8 +38585,8 @@
                         "id": "prompt-mh-hsc-2023-14b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Japan lost four aircraft carriers at Midway in June 1942, which removed most of the striking power of its navy. Its experienced pilots were also killed, and they could not be replaced quickly. The US had broken important Japanese naval codes, which allowed it to ambush the Japanese carrier force near Midway Island. The loss left Japan unable to conduct offensive naval operations in the central Pacific. Midway is widely seen as a turning point, because the strategic initiative passed to the United States. Its losses at Midway also had a lasting effect on the navy's operations.",
-                        "feedback": "Explains several effects of the losses, including the capacity of the navy, the pilots and the strategic initiative, with accurate detail and a clear link to Japan's naval strength.",
+                        "answer": "Japan lost four aircraft carriers at Midway in June 1942, which removed most of the striking power of its navy. The battle also cost Japan 110 aircrew lost, 36 on the carriers and 74 in the air. The US had broken important Japanese naval codes, which helped it learn that Midway was the target. The loss of the carriers crippled Japan's offensive naval capacity, and the US Navy describes them as irreplaceable. Midway is described as the turning point in the Pacific theatre, and the great US counteroffensive began at Guadalcanal in August 1942.",
+                        "feedback": "Explains several effects of the losses, including the capacity of the navy, the aircrew and the turning point of the war, with accurate detail and a clear link to Japan's naval strength.",
                         "band": 3
                       },
                       {
@@ -38594,7 +38594,7 @@
                         "source": "AI",
                         "mark": 2,
                         "answer": "Japan lost four aircraft carriers at Midway, which weakened its navy. The loss meant Japan could not sustain offensive operations, making the battle a turning point in the Pacific War overall.",
-                        "feedback": "Identifies the carrier losses and their effect on offensive operations, but does not explain the loss of pilots or the wider shift of initiative.",
+                        "feedback": "Identifies the carrier losses and their effect on offensive operations, but does not explain the loss of aircrew or the wider significance of the battle.",
                         "band": 2
                       },
                       {
@@ -39022,15 +39022,15 @@
                         "id": "prompt-mh-hsc-2025-14b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Nanjing Massacre began after Japanese forces captured the city in December 1937. Soldiers killed large numbers of civilians and surrendered soldiers, and women were raped and property was looted over several weeks. Many survivors were left homeless and traumatised, and the events became a lasting symbol of Japanese brutality in China. The massacre also shaped how Chinese and Japanese governments later remembered the war. Historians continue to debate exact numbers, but the scale of civilian suffering is well documented. The impact on survivors was lasting trauma and the loss of family members.",
-                        "feedback": "Describes the immediate and lasting impact on civilians, including homelessness, trauma and memory, with accurate detail and appropriate caution about the death toll.",
+                        "answer": "The Nanjing Massacre began after Japanese troops entered the city on 13 December 1937. Japanese troops killed large numbers of civilians, and tens of thousands of women and children were sexually assaulted. Japanese forces looted and burned at least one-third of the city's buildings, and killings continued into February. Entire Chinese families were massacred, and the city was left in ruins. There are no official figures for the death toll, and estimates range from 200,000 to 300,000, so its true nature remains disputed. Anger over the events at Nanjing continues to colour relations between China and Japan.",
+                        "feedback": "Describes the immediate and lasting impact on civilians, including killings, sexual assault and looting, with accurate detail and appropriate caution about the death toll.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-hsc-2025-14b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Nanjing Massacre killed many civilians and caused widespread fear in China. It showed the brutality of the Japanese army. Survivors were left homeless and the events shaped later memory of the war.",
+                        "answer": "The Nanjing Massacre killed many civilians in China. It showed the brutality of the Japanese army. Anger over the events at Nanjing continues to colour relations between China and Japan.",
                         "feedback": "Identifies the immediate impact and a lasting effect, but the description of the civilian experience is general and does not develop either impact.",
                         "band": 1
                       },
@@ -39137,16 +39137,16 @@
                         "id": "prompt-mh-practice-20-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Some people in Southeast Asia collaborated because they hoped the Japanese occupation would bring independence from European colonial rule. In Burma, the Burma Independence Army worked with Japan, and Japan established a nominal Burmese government in 1943. Indonesian nationalists, including Sukarno, cooperated with the occupation authorities in the hope of gaining self-government. Others collaborated to protect their families from the violence and slave labour that accompanied the occupation, and some joined resistance movements only after the occupation's brutality became clear. Their choices were shaped by hope, fear and local circumstance.",
-                        "feedback": "Explains several motives, nationalist hopes, anti-colonial grievances and the protection of families, with specific examples from Burma and Indonesia and a note on the link to resistance.",
+                        "answer": "Some people in Southeast Asia collaborated because they hoped the Japanese occupation would bring independence from European colonial rule. In Burma, the Burma Independence Army worked with Japan, and Japan established a nominal Burmese government, the State of Burma, in 1943. Many Burmese came to believe that Japan had no intention of giving real independence. Indonesian nationalists, including Sukarno, cooperated with the occupation authorities in the hope of advancing independence, and Sukarno headed an advisory board under the occupation. Between 4 and 10 million Indonesians were recruited as forced labourers, so the occupation's slave labour was a source of suffering. Collaboration and resistance were not always opposites, and choices were shaped by hope, fear and local circumstance.",
+                        "feedback": "Explains several motives, nationalist hopes and anti-colonial grievances, with specific examples from Burma and Indonesia and a note on the link to resistance.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-practice-20-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Some nationalists collaborated because they hoped Japan would end colonial rule. Japan's promises of independence encouraged cooperation in several countries. Others hoped that cooperation would protect their communities from violence.",
-                        "feedback": "Identifies one reason with a general explanation, but gives no specific example and does not consider other motives.",
+                        "answer": "Some nationalists collaborated because they hoped Japan would end colonial rule. Japan had promised independence, and in Burma the Burma Independence Army worked with it.",
+                        "feedback": "Identifies one reason with a general explanation and a brief example from Burma, but does not consider other motives.",
                         "band": 2
                       },
                       {
@@ -39316,7 +39316,7 @@
                         "id": "prompt-mh-hsc-2022-14b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Rationing and manpower controls changed the daily lives of civilians on the Australian home front during the Second World War. Petrol, clothing and food were rationed, so households had to manage coupons and shortages in their everyday routines. National manpower authorities also directed workers into essential war industries, which moved many people out of their usual jobs. These measures had a clear impact on the home fronts in Australia, although most civilians were never directly threatened and the controls were gradually eased once the war ended.",
+                        "answer": "Rationing and manpower controls changed the daily lives of civilians on the Australian home front during the Second World War. Petrol, clothing and food were rationed, so households had to manage coupons and shortages in their everyday routines. National manpower authorities also directed workers into essential war industries, which moved many people out of their usual jobs. These measures had a clear impact on the home fronts in Australia, and rationing was only gradually lifted after the war, with the last items abolished in 1950.",
                         "feedback": "Describes two named controls and links each to a clear effect on civilians, with accurate use of the home fronts concept and a sound closing point.",
                         "band": 2
                       },
@@ -39505,7 +39505,7 @@
                         "id": "prompt-mh-hsc-2024-13b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The reasons for using the atomic bomb included a military wish to avoid a costly invasion of Japan. American planners expected that an invasion of the home islands would bring very heavy casualties, and the brutal fighting on Okinawa had shown how hard Japan would resist. Japan's government had not accepted the terms of the Potsdam Declaration, so the prospect of a prolonged campaign remained. The atomic bomb was therefore seen as a way to force a quick surrender, and Hiroshima and Nagasaki were bombed in August 1945 as a result.",
+                        "answer": "The reasons for using the atomic bomb included a military wish to avoid a costly invasion of Japan. American commanders warned Truman that an invasion of the home islands could cost up to one million US casualties. The Okinawa campaign, which killed more than 12,000 Americans, had shown how hard Japan would resist. Japan had rejected the Potsdam Declaration in late July 1945, so the prospect of a prolonged campaign remained. The atomic bomb was therefore used to bring about a quicker end to the war, and Hiroshima and Nagasaki were bombed on 6 and 9 August 1945.",
                         "feedback": "Describes the military reasons for the bombing and links the threat of invasion to the decision, with accurate supporting detail on Japan's response and the planned campaign.",
                         "band": 2
                       },
@@ -39513,7 +39513,7 @@
                         "id": "prompt-mh-hsc-2024-13b-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The United States feared a costly invasion of Japan, so it used the atomic bomb to force surrender. Japan had not accepted the Potsdam Declaration, and the bombs were dropped on Hiroshima and Nagasaki.",
+                        "answer": "The United States feared a costly invasion of Japan, so it used the atomic bomb to force surrender. Japan had rejected the Potsdam Declaration, and the bombs were dropped on Hiroshima and Nagasaki in August 1945.",
                         "feedback": "Identifies a military reason and links it to the bombing, but the explanation of why the threat mattered is limited.",
                         "band": 1
                       },
@@ -40312,7 +40312,7 @@
                         "id": "prompt-mh-hsc-2022-16a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Competing beliefs about communism and capitalism turned wartime cooperation into rivalry. Soviet Marxist-Leninist doctrine taught that capitalist states would clash with communism, so Stalin read Western demands in Eastern Europe as hostile. American leaders believed that free enterprise and self-determination were the basis of peace, so they treated Soviet control of Eastern Europe as a breach of the Atlantic Charter. Kennan's Long Telegram of 1946 presented Soviet behaviour as an expression of communist ideology, which made each disagreement seem more dangerous. By 1947, these beliefs had turned disputes between the superpowers into open rivalry.",
+                        "answer": "Competing beliefs about communism and capitalism turned wartime cooperation into rivalry. Soviet Marxist-Leninist doctrine assumed a basic antagonism between capitalism and socialism, which encouraged suspicion of the West. The Atlantic Charter of 1941 had committed both nations to allowing all peoples to choose their own form of government and to liberalising international trade, so Soviet control of Eastern Europe ran against those principles. Kennan's Long Telegram of February 1946 described Soviet ideology as assuming this antagonism, which made each disagreement seem more dangerous. By 1947, these beliefs had turned disputes between the superpowers into open rivalry.",
                         "feedback": "Explains the causal chain from belief to interpretation to rivalry, using accurate evidence and key terms in clear sentences.",
                         "band": 3
                       },
@@ -40561,7 +40561,7 @@
                         "id": "prompt-mh-hsc-2023-16a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The United States helped found the North Atlantic Treaty Organisation in April 1949 as a central part of its strategy of containment. NATO's collective defence clause meant that an attack on one member would be treated as an attack on all, giving Western Europe a security guarantee. Containment had first been applied to Europe through the Truman Doctrine and the Marshall Plan, so NATO completed the military side of that strategy. Washington's belief that losing one state could cause others to fall was later applied to Asia as the domino theory, which shows the same logic at work across both regions.",
+                        "answer": "The United States helped found the North Atlantic Treaty Organisation in April 1949 as a central part of its strategy of containment. NATO's collective defence clause meant that an attack on one member would be treated as an attack on all, giving Western Europe a security guarantee. The Truman Doctrine of March 1947 gave aid to Greece and Turkey, and the Marshall Plan funded European recovery, so NATO completed the military side of that strategy. The idea that losing one state to communism could cause its neighbours to fall was applied to Asia as the domino theory, which Eisenhower set out in April 1954.",
                         "feedback": "Explains why NATO was a logical step in containment, using the collective defence clause and the earlier Truman Doctrine and Marshall Plan as evidence. Key terms are used accurately.",
                         "band": 3
                       },
@@ -40569,7 +40569,7 @@
                         "id": "prompt-mh-hsc-2023-16a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "NATO was formed in 1949 so that the United States and its European allies could defend Western Europe against Soviet pressure. This was a practical application of containment, though it did not address Asia.",
+                        "answer": "NATO was formed in 1949 so that the United States and its European allies could defend Western Europe against Soviet pressure. This was a practical application of containment.",
                         "feedback": "Identifies the defensive purpose of NATO and links it to containment, but the explanation is brief and does not show why the United States joined.",
                         "band": 2
                       },
@@ -40673,7 +40673,7 @@
                         "id": "prompt-mh-practice-21-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Hungary announced its withdrawal from the Warsaw Pact on 1 November 1956, under Imre Nagy. The Soviet Union responded by sending troops into Budapest on 4 November, crushing the uprising. This intervention in Eastern Europe showed that Soviet security required control of the bloc, even though Khrushchev had promoted peaceful coexistence with the West. Moscow installed Janos Kadar as leader and later executed Nagy. The Warsaw Pact, created in 1955 in response to West German rearmament and NATO, therefore served as a framework for Soviet control rather than a voluntary alliance.",
+                        "answer": "Hungary announced its withdrawal from the Warsaw Pact on 1 November 1956, under Imre Nagy. The Soviet Union responded by sending troops into Budapest on 4 November, crushing the uprising. This intervention in Eastern Europe showed that Soviet security required control of the bloc, even though Khrushchev had promoted peaceful coexistence with the United States. Janos Kadar, who had Moscow's backing, took power as leader, and Nagy was later executed. The Warsaw Pact, created in 1955 in response to West German rearmament and NATO, therefore served as a framework for Soviet control rather than a voluntary alliance.",
                         "feedback": "Outlines the military and political Soviet response with accurate dates and names, and links it to Soviet control of the bloc. The contrast with peaceful coexistence adds analysis.",
                         "band": 2
                       },
@@ -40681,7 +40681,7 @@
                         "id": "prompt-mh-practice-21-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Soviet Union sent tanks into Hungary in 1956 after Hungary left the Warsaw Pact. This showed the Soviet Union would use force to keep control of Eastern Europe, rather than relying on the alliance alone.",
+                        "answer": "The Soviet Union sent tanks into Hungary in 1956 after Hungary announced it was leaving the Warsaw Pact. This showed the Soviet Union would use force to keep control of Eastern Europe, rather than relying on the alliance alone.",
                         "feedback": "Identifies the military response and links it to the Warsaw Pact, but the outline is brief and does not explain the wider policy.",
                         "band": 1
                       },
@@ -40689,7 +40689,7 @@
                         "id": "prompt-mh-practice-21-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Soviet Union invaded Hungary in 1956 to stop it leaving the Warsaw Pact.",
+                        "answer": "The Soviet Union invaded Hungary in 1956 to crush the uprising after Hungary announced it was leaving the Warsaw Pact.",
                         "feedback": "Identifies the Soviet action with a relevant reason but offers no further development.",
                         "band": 1
                       }
@@ -40969,7 +40969,7 @@
                     ],
                     "markerNotes": [
                       "Explains the emigration problem as a cause, not just describes the construction",
-                      "Links the Wall to the wider Berlin Crisis and the Cold War crises it ended"
+                      "Links the Wall to the wider Berlin Crisis and the Cold War crises over Berlin"
                     ],
                     "commonStudentErrors": [
                       "Describes the Wall as a symbol without explaining why it was built",
@@ -40980,16 +40980,16 @@
                         "id": "prompt-mh-hsc-2020-16a-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "East Germany built the Berlin Wall on 13 August 1961 to stop the flood of refugees fleeing to West Berlin. Many of those leaving were young and skilled, and their departure threatened the East German economy. Khrushchev had pressed the West over Berlin since November 1958, in the Berlin Crisis, and the Soviet Union approved the barrier as a way to end that pressure without war. The Wall therefore resolved one of the Cold War crises by making the division of Berlin physical, although it also exposed the limits of Western power to prevent it.",
-                        "feedback": "Explains the emigration problem and the link to the Berlin Crisis with accurate dates. The Cold War crises context is used to show why Soviet approval mattered.",
+                        "answer": "East Germany built the Berlin Wall in August 1961 to stop the flood of refugees fleeing to West Berlin. Many of those leaving were skilled and educated workers, and about 1,500 East Germans a day were fleeing in early August. Khrushchev had pressed the West over Berlin since November 1958, in the Berlin Crisis, and Ulbricht convinced Moscow that force was necessary to stop the exodus, with Khrushchev's backing. The Wall therefore made the division of Berlin physical, and the Berlin Crisis that began in 1958 was one of the Cold War crises.",
+                        "feedback": "Explains the emigration problem and the link to the Berlin Crisis with accurate dates. The Cold War crises context is used to show why Soviet backing mattered.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2020-16a-n4-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Berlin Wall was built in 1961 because many East Germans were fleeing to West Berlin. Building it stopped the refugees and was approved by the Soviet Union, which wanted to end the pressure on Berlin.",
-                        "feedback": "Identifies emigration as the reason and notes Soviet approval, but does not connect the Wall to the wider Berlin Crisis.",
+                        "answer": "The Berlin Wall was built in 1961 because many East Germans were fleeing to West Berlin. Building it was meant to stop the refugees and was backed by Khrushchev, who had pressed the West over Berlin since 1958.",
+                        "feedback": "Identifies emigration as the reason and notes Soviet backing, but does not connect the Wall to the wider Berlin Crisis.",
                         "band": 2
                       },
                       {
@@ -41216,14 +41216,14 @@
                     ],
                     "commonStudentErrors": [
                       "Describes Sputnik as a scientific achievement without explaining its political effect",
-                      "Dates NASA to a different year or treats it as a military agency"
+                      "Dates NASA to a different year"
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-mh-hsc-2025-16a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Sputnik, launched by the Soviet Union on 4 October 1957, shocked Americans and changed their approach to the space race. Its launch showed that Soviet rockets could place a satellite in orbit, which suggested the Soviets might be ahead in missile technology and the arms race. In response, Congress created NASA in 1958 and increased funding for science education. Politicians also began to speak of a missile gap, which increased pressure to build more missiles and launch more satellites. Sputnik thus linked the space race directly to the military contest.",
+                        "answer": "Sputnik, launched by the Soviet Union on 4 October 1957, fed American fears and changed the United States' approach to the space race. Its launch showed that Soviet rockets could place a satellite in orbit, which suggested the Soviets might be ahead in missile technology and the arms race. In response, Congress created NASA in 1958, and Eisenhower poured additional funds into the space programme. Politicians also exploited fear of a 'missile gap' between American and Soviet arsenals, which increased pressure to build more missiles and launch more satellites. Sputnik thus linked the space race directly to the military contest.",
                         "feedback": "Explains the chain from Sputnik to American fear to policy, using accurate dates and the missile gap. Terms are used accurately and linked to the question.",
                         "band": 3
                       },
@@ -41231,7 +41231,7 @@
                         "id": "prompt-mh-hsc-2025-16a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Americans were worried after Sputnik because the Soviet Union had launched the first satellite. The United States then created NASA and funded science education to compete with the Soviet Union in space.",
+                        "answer": "Americans were worried after Sputnik because the Soviet Union had launched the first satellite. The United States then created NASA to compete with the Soviet Union in space.",
                         "feedback": "Identifies the American concern and a response, but the explanation of why the response was needed is brief.",
                         "band": 2
                       },
@@ -41533,7 +41533,7 @@
                         "id": "prompt-mh-hsc-2020-16b-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The United States and the Soviet Union pursued détente because both faced strategic and economic reasons to reduce confrontation. By the early 1970s nuclear parity had made a nuclear war unwinnable, so arms control through SALT I offered stability at lower cost. Nixon needed to end American involvement in the Vietnam War, and he hoped that talks with Moscow would help. The Soviet Union wanted American grain and technology, and it feared a rivalry with China, so it also saw value in restraint, which it could present as peaceful coexistence.",
+                        "answer": "The United States and the Soviet Union pursued détente because both faced strategic and economic reasons to reduce confrontation. By the early 1970s, after a late-1960s buildup designed to reach nuclear parity, arms control through SALT I offered stability at lower cost. Nixon needed to end American involvement in the Vietnam War, and he hoped that better relations with Moscow would pressure North Vietnam into a settlement. The Soviet Union was attracted by the prospect of increased trade, and it feared an improving American relationship with China, so it also saw value in restraint, which it could present as peaceful coexistence.",
                         "feedback": "Explains the reasons for détente from both superpowers' positions, using nuclear parity, Vietnam and SALT I as evidence. The link between the reasons and the outcome is clear.",
                         "band": 3
                       },
@@ -41713,7 +41713,7 @@
                         "id": "prompt-mh-hsc-2026-16b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Sino–Soviet split began with ideological disputes over de-Stalinisation and peaceful coexistence, which Mao Zedong rejected. Soviet advisers were withdrawn from China in 1960, and border clashes in 1969 brought the two communist powers close to open conflict. The split weakened Soviet influence in the communist world because states such as North Vietnam could no longer rely on a united bloc. China and the Soviet Union competed for influence in Asia, and their rivalry limited their joint support for North Vietnam during the Vietnam War. The split was therefore a major geopolitical development.",
+                        "answer": "The Sino–Soviet split began with ideological disputes over de-Stalinisation and peaceful coexistence, which the Chinese Communist Party rejected. Soviet advisers were withdrawn from China in 1960, and border clashes in 1969 brought the two communist powers close to open conflict. The split weakened Soviet influence in the communist world because the communist bloc was increasingly divided and North Vietnam had to seek support from both powers. China and the Soviet Union competed for influence in Asia, and during the Vietnam War Soviet supplies to North Vietnam could flow through China only until 1969, when they were cut off. The split was therefore a major geopolitical development.",
                         "feedback": "Describes the split and its effect on Soviet influence with accurate dates and a clear link to the communist world. The Vietnam War example shows the effect in practice.",
                         "band": 2
                       },
@@ -41721,7 +41721,7 @@
                         "id": "prompt-mh-hsc-2026-16b-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The split was a disagreement between China and the Soviet Union. This meant the Soviet Union had less influence over other communist countries, such as those in Asia, as China competed for their loyalty.",
+                        "answer": "The split was a disagreement between China and the Soviet Union. This weakened the idea of a united communist world, as China competed with the Soviet Union for the leadership of communist parties in Asia.",
                         "feedback": "Identifies the split and a general effect on Soviet influence, but does not describe the events or give dated evidence.",
                         "band": 1
                       },
@@ -41828,14 +41828,14 @@
                     ],
                     "commonStudentErrors": [
                       "Describes the invasion without explaining the American response",
-                      "Dates the Carter Doctrine to 1979 or to the Soviet withdrawal"
+                      "Dates the Carter Doctrine to 1979 rather than January 1980"
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-mh-12-peace-and-conflict-the-cold-war-1945-1991-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Soviet invasion of Afghanistan in December 1979 had a major impact on American policy in 1980. President Carter responded with a grain embargo against the Soviet Union and a boycott of the Moscow Olympics. In January 1980 he announced the Carter Doctrine, which declared that the United States would defend the Persian Gulf against outside attack. Carter also withdrew the SALT II treaty from Senate consideration. These steps ended the détente that had shaped superpower relations during the 1970s. Carter's responses were also a signal to voters before the 1980 presidential election, which he lost.",
+                        "answer": "The Soviet invasion of Afghanistan in December 1979 had a major impact on American policy in 1980. President Carter responded with a grain embargo against the Soviet Union and a boycott of the Moscow Olympics. In January 1980 he announced the Carter Doctrine, which warned that outside interference in the Persian Gulf would be met with military force if necessary. Carter also withdrew the SALT II treaty from Senate consideration. These steps ended the détente that had shaped superpower relations during the 1970s. Carter's responses also came in the months before the 1980 presidential election, which he lost.",
                         "feedback": "Explains how the invasion changed American policy in 1980, using accurate dates and names. The link to the end of détente is clear.",
                         "band": 3
                       },
@@ -41941,7 +41941,7 @@
                     ],
                     "markerNotes": [
                       "Outlines the aims as a set of purposes rather than just giving the date",
-                      "Uses Reagan's stated goal of making nuclear missiles obsolete as evidence"
+                      "Uses Reagan's stated goal of rendering nuclear weapons impotent and obsolete as evidence"
                     ],
                     "commonStudentErrors": [
                       "Describes the initiative as a weapons programme without stating its aims",
@@ -41952,7 +41952,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-cold-war-1945-1991-4-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Reagan announced the space-based missile defence plan in March 1983 as part of his wider policies towards the Soviet Union. The initiative aimed to develop a space-based system that could intercept and destroy incoming nuclear missiles, so that nuclear missiles could be made obsolete rather than relying on deterrence alone. Critics called it Star Wars and doubted that the technology was feasible. Its strategies put pressure on the Soviet Union, which had to consider whether it could afford a response. The aims were both military and political, since the initiative sought to make Soviet leaders reconsider the arms race.",
+                        "answer": "Ronald Reagan announced the space-based missile defence plan on 23 March 1983 as part of his wider US policies towards the Soviet Union. The initiative aimed to develop a space-based system that could intercept and destroy incoming nuclear missiles, so that nuclear weapons could be made impotent and obsolete rather than relying on deterrence alone. Critics called it Star Wars. Its strategies put pressure on the Soviet Union, which had to consider whether it could afford a response. The aims were both military and political, since the initiative sought to make Soviet leaders reconsider the arms race.",
                         "feedback": "Outlines the aims of the initiative with accurate dates and a clear statement of its purposes. The link to Reagan's wider policies and the Soviet response is explained.",
                         "band": 2
                       },
@@ -41960,7 +41960,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-cold-war-1945-1991-4-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The space-based missile defence plan was a plan to stop nuclear missiles in space. It was meant to protect the United States from Soviet attack, and it was announced by Reagan in 1983.",
+                        "answer": "The space-based missile defence plan was a plan to intercept and destroy nuclear missiles. It was meant to protect the United States from Soviet attack, and it was announced by Reagan in 1983.",
                         "feedback": "Identifies the purpose of the initiative, but the outline is brief and does not link it to US strategy.",
                         "band": 1
                       },
@@ -42139,7 +42139,7 @@
                         "id": "prompt-mh-hsc-2025-16b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Perestroika was the economic restructuring programme that Mikhail Gorbachev introduced after he became General Secretary in 1985, and it formed part of his wider Soviet policies. The first feature was greater autonomy for state enterprises, which allowed managers to make some decisions about production and prices instead of following central plans in every detail. The second was limited market mechanisms, including cooperatives and some private activity, intended to raise productivity and reduce shortages. Both features aimed to revive the economy within the communist system. In practice, they weakened central planning before any recovery arrived, which shows how difficult the economic strategies of the period were to carry through.",
+                        "answer": "Perestroika was the economic restructuring programme that Mikhail Gorbachev introduced after he became General Secretary in 1985, and it formed part of his wider Soviet policies. The first feature was greater autonomy for state enterprises, which allowed enterprises to decide output levels according to demand instead of following central plans in every detail. The second was limited market mechanisms, including cooperatives and some private activity, intended to make socialism work more efficiently. Both features aimed to revive the economy within the communist system. In practice, they loosened central control but added to existing shortages, which shows how difficult the economic strategies of the period were to carry through.",
                         "feedback": "Two accurate features are outlined, each with its purpose, and both are placed within Gorbachev's wider policies. The answer earns full marks for precise and relevant detail.",
                         "band": 2
                       },
@@ -42147,7 +42147,7 @@
                         "id": "prompt-mh-hsc-2025-16b-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Perestroika allowed state enterprises more independence from central planning, so managers could make some production decisions. It also introduced limited market features, such as cooperatives. However, the economy did not recover quickly, and the answer does not explain why the reforms struggled.",
+                        "answer": "Perestroika allowed state enterprises more independence from central planning, so enterprises could decide their own output levels. It also introduced limited market features, such as cooperatives. However, the economy did not recover quickly, and the answer does not explain why the reforms struggled.",
                         "feedback": "Two features are named, but the detail is general and the final sentence does not answer the task. This earns the middle band.",
                         "band": 1
                       },
@@ -42388,7 +42388,7 @@
                         "id": "prompt-mh-hsc-2019-16b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Two reasons for the end of the Cold War were linked to the costs of the arms race. First, the Soviet Union spent a very large share of its economy on defence and military production, which left less money for consumer goods and for investment in industry. Second, when the United States under Reagan expanded its defence spending, including the proposed space-based missile programme announced in 1983, Moscow faced pressure to match costs it could not sustain. Together these pressures weakened the Soviet economy and made Gorbachev more willing to seek agreement, bringing the end of the Cold War closer.",
+                        "answer": "Two reasons for the end of the Cold War were linked to the costs of the arms race. First, Soviet defence spending was a serious burden on the economy, which contributed to its decline. Second, when Reagan announced the space-based missile programme in 1983, Moscow faced pressure to respond with costly military programmes of its own. Together these pressures weakened the Soviet Union's position in the Cold War. The two pressures were distinct, one internal to the Soviet economy and one from the American response, so together they narrowed Moscow's options.",
                         "feedback": "Two distinct ways are outlined, each with accurate detail, and the answer links them to the end of the Cold War. It earns full marks for relevant and precise content.",
                         "band": 2
                       },
@@ -42396,7 +42396,7 @@
                         "id": "prompt-mh-hsc-2019-16b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The arms race cost the Soviet Union a great deal of money. Spending on defence reduced funds for consumer goods and industry, so the economy grew more slowly and living standards stagnated.",
+                        "answer": "The arms race cost the Soviet Union a great deal of money. Defence spending was a serious burden on the economy, which contributed to economic decline.",
                         "feedback": "Two points are made, but the answer does not link them to the end of the Cold War, and the detail is general. This earns the middle band.",
                         "band": 1
                       },
@@ -42582,7 +42582,7 @@
                         "id": "prompt-mh-hsc-2024-17a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Palestinian Arabs became refugees during the 1948 Arab–Israeli War because the fighting that followed Israel's declaration of independence forced many from their homes. Some were expelled by Israeli military operations in towns such as Lydda and Ramle, while others fled out of fear of violence and the advance of armies. The result was an estimated 700,000 people displaced, and most were not allowed to return after the armistice of 1949. These expulsions and the refugee problem they created became the enduring core of the Palestinian grievance.",
+                        "answer": "Palestinian Arabs became refugees during the 1948 Arab–Israeli War because the fighting that followed Israel's declaration of independence forced many from their homes. Some were expelled by Israeli military operations in towns such as Lydda and Ramle, while others fled out of fear of crossfire and fighting. The result was that hundreds of thousands of people were displaced, and Israel refused mass repatriation after the 1949 armistice agreements. These expulsions and the refugee problem they created became the enduring core of the Palestinian grievance.",
                         "feedback": "The answer explains both forms of displacement with accurate detail and links them to the wider war and the later refugee problem. It is clear and precise throughout.",
                         "band": 3
                       },
@@ -42590,7 +42590,7 @@
                         "id": "prompt-mh-hsc-2024-17a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Many Palestinian Arabs fled during the 1948 war because of fighting near their homes. Others were forced out by Israeli forces in some towns, which created a refugee population that was not allowed to return after the armistice.",
+                        "answer": "Many Palestinian Arabs fled during the 1948 war because of fighting near their homes. Others were forced out by Israeli forces in some towns, which created a refugee population that Israel refused to take back in large numbers after the armistice.",
                         "feedback": "The answer identifies two causes of the refugee problem but explains them only briefly, and it gives no specific example.",
                         "band": 2
                       },
@@ -43001,7 +43001,7 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Explain why Israel regarded the closure as a serious threat, using the port of Eilat or shipping as evidence",
+                      "Explain why Israel regarded the closure as a serious threat, using shipping as evidence",
                       "Show that the closure was a trigger within a wider crisis rather than the only cause"
                     ],
                     "commonStudentErrors": [
@@ -43013,7 +43013,7 @@
                         "id": "prompt-mh-hsc-2022-18a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Egypt's closure of the Straits of Tiran in May 1967 contributed to the Six-Day War because it blocked Israeli shipping to the port of Eilat, which Israel regarded as a serious threat. President Nasser's decision followed the expulsion of United Nations forces from Sinai, and it was taken in a climate of Arab hostility to Israel. Israel's leaders saw the blockade as a threat to their economic and strategic position, and they launched a pre-emptive strike on 5 June 1967. The closure was therefore a key trigger, although the war also reflected wider tensions in the region.",
+                        "answer": "Egypt's closure of the Straits of Tiran in May 1967 contributed to the Six-Day War because it blocked Israeli shipping, which Israel regarded as a serious threat. President Nasser's decision followed the expulsion of United Nations forces from Sinai, and it was taken in a climate of Arab hostility to Israel. Israel had earlier declared that closing the Straits would be an act of war, and it responded with a pre-emptive strike on 5 June 1967. The closure was therefore a key trigger, although the war also reflected wider tensions in the region.",
                         "feedback": "The answer explains why the closure threatened Israel and places it within the wider crisis. It uses accurate detail and a clear causal link to the outbreak of war.",
                         "band": 3
                       },
@@ -43254,7 +43254,7 @@
                         "id": "prompt-mh-hsc-2020-18b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Palestinian Liberation Organisation pursued its aims between 1967 and 1974 through armed struggle, diplomacy and institution building. Fatah's guerrilla attacks from Jordan and later Lebanon kept the Palestinian cause in the news and drew recruits. After the Battle of Karameh in 1968, the PLO gained prestige, and by 1974 Arab states recognised it as the sole legitimate representative of the Palestinian people. The PLO also adopted the Ten-Point Programme in 1974, which accepted a national authority over any liberated territory as a step towards its wider goals.",
+                        "answer": "The Palestinian Liberation Organisation pursued its aims between 1967 and 1974 through armed struggle and diplomacy. Fatah's guerrilla attacks, mounted from Jordan and later Lebanon, kept the Palestinian cause in the news. After the Battle of Karameh in 1968, the PLO gained prestige, and by 1974 Arab states recognised it as the sole legitimate representative of the Palestinian people. The PLO also adopted the Ten-Point Programme in 1974, which accepted a national authority over any liberated territory as a step towards its wider goals.",
                         "feedback": "The answer outlines three strategies with accurate dates and links each to the PLO's aims. It is clear and well organised.",
                         "band": 2
                       },
@@ -43425,7 +43425,7 @@
                     ],
                     "markerNotes": [
                       "Explain the aims of each state separately, then the reason for the timing and surprise",
-                      "Link the attack to the territory lost in 1967 and to Sadat's wish to break the diplomatic stalemate"
+                      "Link the attack to the territory lost in 1967 and to Sadat's wish to recover the Sinai and to press Israel towards peace"
                     ],
                     "commonStudentErrors": [
                       "Describes the battles without explaining why Egypt and Syria attacked",
@@ -43436,7 +43436,7 @@
                         "id": "prompt-mh-hsc-2020-18a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Egypt and Syria launched the Yom Kippur War in October 1973 because both sought to reverse the territorial losses of the Six-Day War of 1967. Israel had occupied the Sinai Peninsula and the Golan Heights, and Egypt's President Sadat judged that a limited attack could break the diplomatic stalemate. Sadat hoped to win back territory and restore Egyptian prestige, while Syria wanted to recover the Golan Heights. Both attacked on Yom Kippur, the Jewish holy day, to achieve surprise. Their coordination also gave the attack a better chance of success, since the two fronts could strain Israeli forces.",
+                        "answer": "Egypt and Syria launched the Yom Kippur War in October 1973 because both sought to reverse the territorial losses of the Six-Day War of 1967. Israel had occupied the Sinai Peninsula and the Golan Heights, and Egypt's President Sadat judged that a daring attack, even if it failed, might convince Israel that peace with Egypt was necessary. Sadat hoped to win back territory and restore Egyptian prestige, while Syria wanted to recover the Golan Heights. Both attacked on Yom Kippur, the Jewish holy day, to achieve surprise. Their coordination also gave the attack a better chance of success, since the two fronts could strain Israeli forces.",
                         "feedback": "The answer explains the separate aims of Egypt and Syria and links them to the land lost in 1967 and to the timing of the attack. It is clear and accurate.",
                         "band": 3
                       },
@@ -43444,7 +43444,7 @@
                         "id": "prompt-mh-hsc-2020-18a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Egypt and Syria wanted to recover land lost to Israel in 1967. They attacked in October 1973 to gain surprise and break the stalemate. Both states had been defeated in 1967, and their leaders believed that a limited war could change the diplomatic position.",
+                        "answer": "Egypt and Syria wanted to recover land lost to Israel in 1967. They attacked in October 1973 to gain surprise. Both states had been defeated in 1967.",
                         "feedback": "The answer gives two reasons but explains them only briefly and does not discuss the aims of each state separately.",
                         "band": 2
                       },
@@ -43623,7 +43623,7 @@
                         "id": "prompt-mh-hsc-2019-18a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The policy of Likud after its 1977 election victory was to expand settlement in the Occupied Territories, especially in the West Bank, which it called Judea and Samaria. Under Menachem Begin, the government supported new settlements in areas Labour had avoided, backed by the Gush Emunim movement. Begin also rejected trading the West Bank for peace. These settlements were presented as a national and historical right, and they made the Occupied Territories harder to return in any future negotiation. The government also extended Israeli law to East Jerusalem in 1980, which underlined its claim to permanent control.",
+                        "answer": "The policy of Likud after its 1977 election victory was to expand settlement in the Occupied Territories, especially in the West Bank, which it called Judea and Samaria. Labour's settlement policy had been based largely on the Allon Plan, which aimed to include as few Arabs as possible. Under Menachem Begin, however, the government appointed Ariel Sharon to expand settlement on a large scale. In 1977 Begin declared that there should be only Israeli sovereignty between the Mediterranean Sea and the Jordan River. Settlers justified the settlements by the Jewish people's right to the Land of Israel. The government also passed the Jerusalem Law in 1980, which the Israeli Supreme Court treated as an effective annexation of East Jerusalem.",
                         "feedback": "The answer outlines the expansion, its ideological basis and its effect on the Occupied Territories, with accurate names and detail. It is clear and well organised.",
                         "band": 2
                       },
@@ -43631,7 +43631,7 @@
                         "id": "prompt-mh-hsc-2019-18a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Likud encouraged Jewish settlement in the West Bank after its 1977 victory. Begin's government also supported the Gush Emunim movement, which saw settlement as a national right. These settlements were built in populated areas that Labour had generally avoided.",
+                        "answer": "Likud encouraged Jewish settlement in the West Bank after its 1977 victory. The Gush Emunim movement campaigned for new settlements, which it saw as a right to the Land of Israel. Begin appointed Ariel Sharon to implement a large-scale expansion of settlements.",
                         "feedback": "The answer identifies two features of the policy but does not explain their effect on the Occupied Territories.",
                         "band": 1
                       },
@@ -43867,7 +43867,7 @@
                         "id": "prompt-mh-hsc-2022-18b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Israel invaded Lebanon in 1982 mainly because the PLO had established a base in southern Lebanon and was firing rockets into northern Israel, particularly the Galilee. The Israeli government under Menachem Begin, with Ariel Sharon as Defence Minister, wanted to destroy the PLO's military infrastructure. The assassination attempt on Israel's ambassador in London in June 1982 gave the government a pretext for the invasion, which was named Operation Peace for Galilee. The invasion therefore had both security and political motives, which explains its scale. The invasion began in June 1982 and reached Beirut within weeks.",
+                        "answer": "Israel invaded Lebanon in 1982 mainly because the PLO had established a base in southern Lebanon and was firing rockets into northern Israel, particularly the Galilee. The Israeli government under Menachem Begin, with Ariel Sharon as Defence Minister, wanted to push the PLO out of artillery range of the Galilee. The assassination attempt on Israel's ambassador in London in June 1982 gave the government a pretext for the invasion, which was named Operation Peace for Galilee. The invasion therefore had both security and political motives, which explains its scale. The invasion began in June 1982 and reached Beirut within weeks.",
                         "feedback": "The answer explains the security threat and the political aim behind the 1982 invasion, with accurate names and detail. It links the reasons clearly to the scale of the operation.",
                         "band": 3
                       },
@@ -43875,7 +43875,7 @@
                         "id": "prompt-mh-hsc-2022-18b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The PLO was firing rockets into northern Israel from southern Lebanon. Israel therefore launched an invasion in June 1982 to push the PLO away from the border and destroy its base.",
+                        "answer": "The PLO was firing rockets into northern Israel from southern Lebanon. Israel therefore launched an invasion in June 1982 to push the PLO out of artillery range of the Galilee.",
                         "feedback": "The answer gives a clear security reason but does not discuss the wider political aims or the pretext.",
                         "band": 2
                       },
@@ -43979,7 +43979,7 @@
                     ],
                     "markerNotes": [
                       "Explain Arafat's motives in terms of the PLO's weakened position and his goals",
-                      "Use one accurate piece of evidence, such as the Gulf War or the loss of Soviet support, to support each motive"
+                      "Use one accurate piece of evidence, such as the Gulf War or the isolation of the PLO afterwards, to support each motive"
                     ],
                     "commonStudentErrors": [
                       "Describes the terms of Oslo without explaining why Arafat accepted them",
@@ -43990,7 +43990,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Yasser Arafat agreed to the Oslo Accords in 1993 because the PLO had lost its main sources of support and needed a negotiated path to a Palestinian state. The Gulf War had weakened its position after the PLO backed Iraq, and the collapse of Soviet support removed a key patron. The First Intifada had shown that the Palestinian population wanted an end to occupation, and Arafat hoped the peace process would deliver a Palestinian authority in Gaza and Jericho. The Oslo Accords were therefore a pragmatic response to a changed regional position.",
+                        "answer": "Yasser Arafat agreed to the Oslo Accords in 1993 because the PLO had been isolated and needed a negotiated path forward. Its support for Iraq in the 1991 Gulf War led several Middle Eastern countries to isolate it, and Saudi Arabia and Kuwait cut off aid to the PLO. The disintegration of the Soviet Union reduced Cold War tensions that had complicated Middle East peacemaking. The First Intifada, which began in Gaza and the West Bank in December 1987, had expressed Palestinian despair under Israeli occupation, and the peace process offered a route to Israeli withdrawal from Gaza and Jericho. The Oslo Accords were signed in Washington on 13 September 1993.",
                         "feedback": "The answer explains the PLO's weakened position and Arafat's aims with accurate detail. It links each motive clearly to the decision to accept Oslo.",
                         "band": 3
                       },
@@ -43998,7 +43998,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Arafat agreed to the Oslo Accords because the PLO was weakened after the Gulf War and lost Soviet support. He hoped the agreement would bring a Palestinian authority in the occupied territories.",
+                        "answer": "Arafat agreed to the Oslo Accords because the PLO was weakened after the Gulf War, when Saudi Arabia and Kuwait cut off its aid. The agreement also offered a route to Israeli withdrawal from Gaza and Jericho.",
                         "feedback": "The answer gives two motives with brief explanation but does not develop the pressures on the PLO.",
                         "band": 2
                       },
@@ -44006,7 +44006,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-1-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Arafat signed the Oslo Accords in 1993 to get Palestinian self-rule.",
+                        "answer": "Arafat agreed to the Oslo Accords in 1993 after the PLO had been isolated.",
                         "feedback": "The answer states one motive without any explanation of the pressures behind it.",
                         "band": 1
                       }
@@ -44103,7 +44103,7 @@
                         "id": "prompt-mh-practice-22-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Hamas emerged during the First Intifada in December 1987 because Islamist activists in Gaza wanted to join the uprising and offer an alternative to the secular PLO. Many of its founders came from the Muslim Brotherhood network, led by Sheikh Ahmed Yassin, and they argued that the struggle against Israel was a religious duty. The movement's 1988 charter rejected negotiation and the recognition of Israel. Hamas thus offered an Islamist challenge to the PLO's leadership, a challenge that grew stronger in the early 1990s. The movement also built a social welfare network in Gaza that gave it support among ordinary Palestinians.",
+                        "answer": "Hamas emerged during the First Intifada in December 1987 because Islamist activists in Gaza wanted to join the uprising and offer an alternative to the PLO. It had roots in the Muslim Brotherhood and was founded by Sheikh Ahmed Yassin, and its founders argued that the struggle against Israel was a religious duty. The movement's 1988 charter called for the destruction of Israel, and Hamas later sought to derail the peace process. Hamas thus offered an Islamist challenge to the PLO's leadership. The movement also built a social welfare network in Gaza that gave it support among ordinary Palestinians.",
                         "feedback": "The answer explains the Islamist origins of Hamas during the First Intifada and its rivalry with the PLO. It uses accurate names, dates and ideology to support the explanation.",
                         "band": 3
                       },
@@ -44111,7 +44111,7 @@
                         "id": "prompt-mh-practice-22-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Hamas formed during the First Intifada in 1987 as an Islamist movement in Gaza. It drew on the Muslim Brotherhood and rejected negotiations with Israel, which set it apart from the PLO.",
+                        "answer": "Hamas formed during the First Intifada in 1987 as an Islamist movement in Gaza. It had roots in the Muslim Brotherhood and refused to recognise Israel, which set it apart from the PLO.",
                         "feedback": "The answer identifies the origins and ideology of Hamas but does not fully explain why it emerged at that point.",
                         "band": 2
                       },
@@ -44350,7 +44350,7 @@
                         "id": "prompt-mh-hsc-2025-18b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "During the First Intifada, which began in the Gaza Strip in December 1987, Palestinians relied mainly on non-violent forms of protest. A general strike closed shops, schools and workplaces across the occupied territories, and boycotts targeted Israeli goods. Protesters also refused to pay some taxes, and local committees ran clinics and classes when Israeli authorities closed schools. Young people threw stones at Israeli soldiers, which became the most visible form of protest and showed the scale of opposition to the occupation. These actions kept the uprising in the news and made the cost of the occupation visible to Israeli and international audiences.",
+                        "answer": "During the First Intifada, which began in the Gaza Strip in December 1987, Palestinians relied mainly on non-violent forms of protest. A general strike closed shops and workplaces across the occupied territories, and boycotts targeted Israeli institutions and work in the settlements. Protesters also refused to pay taxes, and local committees ran underground schools and medical care when the military closed regular schools. Young people threw stones at Israeli soldiers, and rock-throwing spread widely across the territories. These actions kept the uprising in the news and made the cost of the occupation visible to Israeli and international audiences.",
                         "feedback": "Earns 4 marks: describes several distinct forms of protest, places them in the occupied territories and gives specific examples for each.",
                         "band": 2
                       },
@@ -44358,7 +44358,7 @@
                         "id": "prompt-mh-hsc-2025-18b-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Palestinians held a general strike and boycotted Israeli goods during the First Intifada. Young people also threw stones at Israeli soldiers. These were common forms of protest in the occupied territories.",
+                        "answer": "Palestinians held a general strike and boycotted Israeli institutions during the First Intifada. Young people also threw stones at Israeli soldiers. These were common forms of protest in the occupied territories.",
                         "feedback": "Earns 2 marks: identifies two accurate forms of protest but gives little description or context.",
                         "band": 1
                       },
@@ -44665,7 +44665,7 @@
                         "id": "prompt-mh-hsc-2019-18b-n4-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Oslo II split the West Bank into zones. Area A was under Palestinian control, Area B was shared between the two sides, and Area C was under full Israeli control, which limited Palestinian self-rule in much of the territory.",
+                        "answer": "Oslo II split the West Bank into zones. Area A was under Palestinian control, Area B combined Palestinian civil control with shared security, and Area C was under full Israeli control, which limited Palestinian self-rule in much of the territory.",
                         "feedback": "Earns 2 marks: identifies the three zones and two accurate control arrangements, but gives little detail on the shared area.",
                         "band": 1
                       },
@@ -44777,7 +44777,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-5-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "One immediate political consequence of the assassination of Yitzhak Rabin in November 1995 was the succession of Shimon Peres as Prime Minister of Israel. Peres, who had been Rabin's foreign minister and a co-architect of the Oslo Accords, took over the government and continued the peace process. He also called early elections for May 1996 so that he could seek a fresh mandate. The change of leadership meant that the Oslo framework lost its most authoritative Israeli advocate, and this left the peace process more exposed to the security concerns that later led Israeli voters to back Likud.",
+                        "answer": "One immediate political consequence of the assassination of Yitzhak Rabin in November 1995 was the succession of Shimon Peres as Prime Minister of Israel. Peres, Rabin's longtime political rival, took over the government and maintained his commitment to the Oslo process. He called an election three months later, and he narrowly lost it to Likud leader Benjamin Netanyahu. The change of leadership therefore left the Oslo process in the hands of Peres, who was then narrowly defeated in the election he had called.",
                         "feedback": "Earns 4 marks: identifies one immediate consequence, explains why it followed and links it to the Oslo framework with accurate detail.",
                         "band": 3
                       },
@@ -44785,7 +44785,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-5-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Rabin's death meant that Shimon Peres became Prime Minister. Peres then called early elections, which Likud later won, so the change of leader affected the peace process. The change mattered because Peres had to rebuild public support.",
+                        "answer": "Rabin's death meant that Shimon Peres became Prime Minister. Peres then called an early election, which Likud leader Benjamin Netanyahu narrowly won, so the change of leader affected the peace process.",
                         "feedback": "Earns 2 marks: identifies the change of leader and an election, but the explanation of why this mattered is limited.",
                         "band": 2
                       },
@@ -44883,7 +44883,7 @@
                     ],
                     "markerNotes": [
                       "Describes the division of Hebron and the area Israel kept",
-                      "Notes the commitment to further redeployments across the West Bank",
+                      "Notes the commitment to further redeployments of Israeli forces",
                       "Uses the term redeployment accurately"
                     ],
                     "commonStudentErrors": [
@@ -44896,7 +44896,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-6-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Hebron Protocol, signed in January 1997 under Benjamin Netanyahu, divided the city of Hebron into two areas. Israel withdrew from most of the city, which was placed under Palestinian control, but it kept control of the old city, where Jewish settlers lived. The agreement also committed both sides to further redeployments of Israeli forces across the West Bank. It was one of the first significant withdrawals under Netanyahu, and it showed that his government would negotiate on territory, although on terms that protected Israeli security and the settler presence.",
+                        "answer": "The Hebron Protocol, signed in January 1997 under Benjamin Netanyahu, divided the city of Hebron into two areas. Israel withdrew from most of the city, which was placed under Palestinian police control, but it kept control of the smaller area, H-2, with responsibility for internal security. The agreement also set out further redeployments of Israeli forces, with the first phase due in the first week of March. It showed that Netanyahu's government would negotiate on territory, although on terms that protected Israeli security.",
                         "feedback": "Earns 4 marks: describes the division of Hebron, the area Israel retained and the commitment to further redeployments, with accurate detail.",
                         "band": 2
                       },
@@ -44904,7 +44904,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-6-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Hebron Protocol of 1997 divided Hebron into areas under Palestinian and Israeli control. Israel kept the old city where settlers lived, which limited the agreement's value to Palestinians. It was signed under Netanyahu in January 1997.",
+                        "answer": "The Hebron Protocol of 1997 divided Hebron into areas under Palestinian and Israeli control. Israel kept the smaller area, H-2, which limited the agreement's value to Palestinians. It was signed under Netanyahu in January 1997.",
                         "feedback": "Earns 2 marks: describes the division of Hebron and one limitation, but does not set out the wider commitments.",
                         "band": 1
                       },
@@ -45015,7 +45015,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-7-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The main issues dividing Israeli and Palestinian negotiators at the Camp David Summit in July 2000 were Jerusalem, refugees, borders and settlements. Palestinians wanted sovereignty over East Jerusalem, including the Haram al-Sharif, while Israel sought to keep the Western Wall and the Jewish quarter under its control. Palestinians also demanded a right of return for refugees, which Israel rejected as a threat to its Jewish character. Negotiators further disagreed about borders and the future of settlements in the West Bank, with Israel seeking to keep major settlement blocs. Each gap proved difficult to bridge, and the talks ended without agreement.",
+                        "answer": "The main issues dividing Israeli and Palestinian negotiators at the Camp David Summit in July 2000 were Jerusalem, refugees, borders and settlements. Palestinians wanted sovereignty over East Jerusalem, including the Haram al-Sharif, while Israel sought to keep the Western Wall and the Jewish quarter under its control. Palestinians also demanded a right of return for refugees, which Israel did not accept in that form, offering instead up to 100,000 humanitarian returns. Negotiators further disagreed about borders and the future of settlements in the West Bank, with Israel seeking to keep major settlement blocs. Each gap proved difficult to bridge, and the talks ended without agreement.",
                         "feedback": "Earns 4 marks: outlines the main issues with each side's position and explains why the gaps could not be bridged.",
                         "band": 2
                       },
@@ -45023,7 +45023,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-the-arab-israeli-conflict-1948-2000-4-7-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Negotiators disagreed over Jerusalem and refugees at Camp David. Israel wanted to keep settlements under its control, while Palestinians wanted sovereignty over East Jerusalem and a right of return for refugees.",
+                        "answer": "Negotiators disagreed over Jerusalem and refugees at Camp David. Israel wanted to keep large settlement blocs, while Palestinians wanted sovereignty over East Jerusalem and a right of return for refugees.",
                         "feedback": "Earns 2 marks: identifies two issues with limited detail and does not state each side's position on refugees and settlements.",
                         "band": 1
                       },
