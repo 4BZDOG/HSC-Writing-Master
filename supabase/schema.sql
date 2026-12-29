@@ -6549,3 +6549,145 @@ create policy answers_past_hsc on public.sample_answers as restrictive for selec
     or (select public.past_hsc_visible())
     or exists (select 1 from public.prompts p where p.id = sample_answers.prompt_id)
   );
+
+-- =============================================================================
+-- §40 · Anonymised student work in the shared library (opt-out, 29 Dec 2026)
+--
+-- Sharing is ON by default. A student's switch is `profiles.sharing_on`. Each
+-- marked human response, and its AI-improved version, can become one library
+-- sample per question. The sample carries no author (`created_by` is null), and
+-- `student_shares` is the only link back, so withdrawal can find the copies.
+-- The server (api/share-student-work.ts) writes samples and links with the
+-- service role. A student session can only read its own links.
+--
+-- Switching sharing off, or deleting the account, archives every live copy
+-- (withdraw_student_shares). The app works without this section: the endpoint
+-- answers 'unavailable' and nothing is shared.
+--
+-- Safe to re-run: every statement is idempotent.
+-- =============================================================================
+
+alter table public.profiles
+  add column if not exists sharing_on boolean not null default true;
+
+-- True on a library sample that is a rewrite of a student's own response
+-- (source 'AI'); the library badges it as AI-improved student work.
+alter table public.sample_answers
+  add column if not exists derived_from_student boolean not null default false;
+
+create table if not exists public.student_shares (
+  user_id          uuid not null references public.profiles (id) on delete cascade,
+  prompt_id        uuid not null references public.prompts (id) on delete cascade,
+  kind             text not null check (kind in ('response', 'improved')),
+  sample_answer_id uuid references public.sample_answers (id) on delete set null,
+  shared_at        timestamptz not null default now(),
+  revoked_at       timestamptz,
+  primary key (user_id, prompt_id, kind)
+);
+create index if not exists idx_student_shares_sample on public.student_shares (sample_answer_id);
+
+alter table public.student_shares enable row level security;
+revoke all on public.student_shares from anon, authenticated;
+grant select on public.student_shares to authenticated;
+drop policy if exists student_shares_read on public.student_shares;
+create policy student_shares_read on public.student_shares for select
+  using (user_id = auth.uid());
+-- No insert, update or delete policy: only the service role writes these rows.
+
+-- A student may archive a library copy of their own, and only while the link is
+-- live. This exemption is checked BEFORE the demote-on-edit rule below, which
+-- would otherwise send an approved copy back to pending. Nothing else changes:
+-- publishing, approving, rejecting and archiving anyone else's rows stay
+-- reviewer-only, as before.
+create or replace function public.enforce_content_status_authority()
+returns trigger language plpgsql as $$
+begin
+  if tg_table_name = 'sample_answers'
+     and tg_op = 'UPDATE'
+     and new.status = 'archived'
+     and old.status is distinct from 'archived'
+     and auth.uid() is not null
+     and exists (
+       select 1 from public.student_shares s
+        where s.sample_answer_id = new.id
+          and s.user_id = auth.uid()
+          and s.revoked_at is null)
+  then
+    return new;
+  end if;
+
+  -- Demote-on-edit: when a non-reviewer end-user session touches an APPROVED
+  -- row (the owner fixing their published content — RLS already limits
+  -- non-reviewers to their own rows), pull it back into the review queue.
+  -- Without this, an author could get benign content approved and then edit
+  -- its text while it stays published, bypassing review entirely.
+  if tg_op = 'UPDATE'
+     and old.status = 'approved'
+     and auth.uid() is not null
+     and not public.is_reviewer() then
+    new.status := 'pending';
+  end if;
+
+  if new.status in ('approved', 'rejected', 'archived')
+     and (tg_op = 'INSERT' or new.status is distinct from old.status)
+     and auth.uid() is not null
+     and not public.is_reviewer() then
+    raise exception 'Only admins/teachers can publish, reject, or archive content';
+  end if;
+  return new;
+end; $$;
+
+-- Archive every live library copy a student has shared, and close their links.
+-- Returns how many copies were archived. Only the trigger below and the service
+-- role may run it.
+create or replace function public.withdraw_student_shares(p_user uuid)
+returns integer language plpgsql security definer set search_path = public as $$
+declare
+  n integer;
+begin
+  update public.sample_answers sa
+     set status = 'archived'
+   where sa.status <> 'archived'
+     and sa.id in (
+       select s.sample_answer_id
+         from public.student_shares s
+        where s.user_id = p_user
+          and s.revoked_at is null
+          and s.sample_answer_id is not null);
+  get diagnostics n = row_count;
+
+  update public.student_shares
+     set revoked_at = now()
+   where user_id = p_user
+     and revoked_at is null;
+  return n;
+end; $$;
+revoke execute on function public.withdraw_student_shares(uuid) from public, anon, authenticated;
+
+create or replace function public.withdraw_shares_on_switch_off()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if old.sharing_on and not new.sharing_on then
+    perform public.withdraw_student_shares(new.id);
+  end if;
+  return new;
+end; $$;
+revoke execute on function public.withdraw_shares_on_switch_off() from public, anon, authenticated;
+
+drop trigger if exists trg_profiles_withdraw_on_switch_off on public.profiles;
+create trigger trg_profiles_withdraw_on_switch_off
+  after update of sharing_on on public.profiles
+  for each row execute function public.withdraw_shares_on_switch_off();
+
+create or replace function public.withdraw_shares_on_delete()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  perform public.withdraw_student_shares(old.id);
+  return old;
+end; $$;
+revoke execute on function public.withdraw_shares_on_delete() from public, anon, authenticated;
+
+drop trigger if exists trg_profiles_withdraw_on_delete on public.profiles;
+create trigger trg_profiles_withdraw_on_delete
+  before delete on public.profiles
+  for each row execute function public.withdraw_shares_on_delete();

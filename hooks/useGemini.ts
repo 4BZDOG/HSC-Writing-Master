@@ -28,6 +28,7 @@ import {
 } from '../services/entitlements';
 import { useResultSave } from './useResultSave';
 import { saveResponseFeedback } from '../services/responseService';
+import { shareImprovedWork } from '../services/studentSharingService';
 import { authService } from '../services/authService';
 import { applyEvaluation } from '../utils/progression';
 import { announceMilestones, milestonesEarned } from '../utils/achievements';
@@ -420,6 +421,24 @@ export const useGemini = ({
         const verdict = judgeAssistance(answer, aiTexts, ownTexts, takeDraftAdoptedAi(prompt.id));
         const savedAt = Date.now();
 
+        // The AI rewrite this marking produced, if it has one: its text, and the
+        // mark and band it is worth. Worked out here, not inside the state update,
+        // so the same values can be shared once the marked answer is saved.
+        const revisedText =
+          typeof result.revisedAnswer === 'string'
+            ? result.revisedAnswer
+            : (result.revisedAnswer?.text ?? '');
+        const revisedTarget =
+          result.revisedAnswer && revisedText.trim()
+            ? rewriteTarget(
+                result.revisedAnswer,
+                result.overallMark,
+                prompt.totalMarks,
+                getPromptTermInfo(prompt).tier,
+                prompt.markingCriteria
+              )
+            : null;
+
         let applied = false;
         const addSamples = (draft: Course[]) => {
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
@@ -447,23 +466,12 @@ export const useGemini = ({
             // evict a real exemplar through addAndPruneSampleAnswers. The same
             // guard covers a model that returns an empty rewrite because the
             // answer already scored full marks.
-            const revisedText =
-              typeof result.revisedAnswer === 'string'
-                ? result.revisedAnswer
-                : (result.revisedAnswer?.text ?? '');
-
-            if (result.revisedAnswer && revisedText.trim()) {
+            if (revisedTarget) {
               // What the rewrite is worth: the mark the marker was briefed to
               // reach, and its band derived from that mark. Shared with the
               // report and the review header, so the saved exemplar cannot
               // disagree with what the student was shown.
-              const target = rewriteTarget(
-                result.revisedAnswer,
-                result.overallMark,
-                prompt.totalMarks,
-                getPromptTermInfo(prompt).tier,
-                prompt.markingCriteria
-              );
+              const target = revisedTarget;
               const aiSample: SampleAnswer = {
                 id: generateId('sa'),
                 answer: revisedText,
@@ -493,6 +501,16 @@ export const useGemini = ({
           id: user?.accountId ? crypto.randomUUID() : generateId('attempt'),
           owner: user?.accountId ?? '',
           at: new Date().toISOString(),
+          // Students' work (app role 'user', database role 'student') goes to the shared library once it is saved (schema §40).
+          shareAs:
+            user?.role === 'user'
+              ? {
+                  authorship: authorshipOfMarked(verdict),
+                  improved: revisedTarget
+                    ? { text: revisedText, mark: revisedTarget.mark, band: revisedTarget.band }
+                    : undefined,
+                }
+              : undefined,
           promptAppId: prompt.id,
           totalMarks: prompt.totalMarks,
           draft: answer,
@@ -703,6 +721,9 @@ export const useGemini = ({
             if (!applied) updateCourses(addImproved);
           });
         } else updateCourses(addImproved);
+        if (user?.role === 'user') {
+          void shareImprovedWork(prompt.id, { text, mark: targetMark, band: targetBand });
+        }
 
         // As with evaluate: the exemplar is saved to the library either way,
         // but a late result must not surface on a different question.

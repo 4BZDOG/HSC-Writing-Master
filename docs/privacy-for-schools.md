@@ -26,22 +26,28 @@ the Department's Information Security and third-party app assessment process).
   writing is **not** used to train models. One selectable engine — the free
   OpenRouter router — does not carry that guarantee. See
   [Training on student writing](#training-on-student-writing).
+- **Sharing:** anonymised copies of a student's marked responses, and of their
+  AI-improved versions, are shown to other users of the app as sample answers,
+  **on by default**. No name, school, email address or phone number goes with
+  them. A student can switch this off in their profile, and doing so removes
+  their copies. See [Shared copies of student work](#shared-copies-of-student-work).
 - **Deletion:** an account and all its data can be deleted on request.
 
 ---
 
 ## What data is collected
 
-| Data                                        | Why                                         | Where stored                        |
-| ------------------------------------------- | ------------------------------------------- | ----------------------------------- |
-| Email address                               | Login identity                              | Supabase Auth                       |
-| Display name, username                      | Shown in the app UI                         | `profiles` table                    |
-| Practice answers, marks, feedback           | The core product — track progress over time | `responses` table                   |
-| Submission history (marks over time)        | Progress graphs and class analytics         | `response_events` table             |
-| Saved sample answers, contributed questions | Shared teaching content                     | `sample_answers` / `prompts` tables |
-| Streak & XP stats                           | Motivation features                         | `profiles` table                    |
-| Subscription plan (if paid)                 | Entitlements                                | `profiles` table (set by Stripe)    |
-| Invoice request: billing name, email, address, optional ABN and purchase order number | Issuing an invoice to the school's accounts office when it pays by purchase order | `licence_requests` table, and Stripe (customer record and invoice) |
+| Data                                                                                                  | Why                                                                               | Where stored                                                                       |
+| ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Email address                                                                                         | Login identity                                                                    | Supabase Auth                                                                      |
+| Display name, username                                                                                | Shown in the app UI                                                               | `profiles` table                                                                   |
+| Practice answers, marks, feedback                                                                     | The core product — track progress over time                                       | `responses` table                                                                  |
+| Submission history (marks over time)                                                                  | Progress graphs and class analytics                                               | `response_events` table                                                            |
+| Saved sample answers, contributed questions                                                           | Shared teaching content                                                           | `sample_answers` / `prompts` tables                                                |
+| Anonymised copies of marked responses and AI-improved versions (on by default, switch in the profile) | Shared sample answers for other users of the app                                  | `sample_answers` (no author on the row) and `student_shares` (link for withdrawal) |
+| Streak & XP stats                                                                                     | Motivation features                                                               | `profiles` table                                                                   |
+| Subscription plan (if paid)                                                                           | Entitlements                                                                      | `profiles` table (set by Stripe)                                                   |
+| Invoice request: billing name, email, address, optional ABN and purchase order number                 | Issuing an invoice to the school's accounts office when it pays by purchase order | `licence_requests` table, and Stripe (customer record and invoice)                 |
 
 Note that `username` defaults to the local part of the login email, so for an
 `@education.nsw.gov.au` account it is typically the student's name.
@@ -132,6 +138,35 @@ are offered on the basis that prompts may be logged and used by the upstream
 provider, which is part of why they cost nothing. **Do not select it for real
 student work.** It exists for evaluating the app with test content.
 
+## Shared copies of student work
+
+Students' marked responses, and the AI-improved versions of them, are shared
+with other users of the app by default, as anonymised sample answers.
+
+- **What is removed.** The student's name and username, their school, their
+  email address, phone numbers and links are taken out of each copy before it
+  is stored. The copy carries no account identifier.
+- **What is checked.** The AI check reads each copy after that removal. A copy
+  it still finds to contain personal details, or text aimed at the check
+  itself, is kept out of the library until a reviewer approves it. Those copies
+  are the only ones a reviewer sees, and no one else does until then.
+- **Which work.** Only work the student marked after accepting the current
+  terms (version 1.2 or later) is shared. A human response is shared as a
+  student response. An AI-improved version is shared as an AI rewrite of the
+  student's work. Each student has one copy of each kind for each question, and
+  a new marking replaces it.
+- **Switching it off.** A student can switch sharing off in their profile. The
+  copies they shared are then archived straight away, and no new ones are made.
+  Deleting the account does the same. Switching it back on does not re-share
+  anything; the next marking does.
+- **Notice.** The terms and the profile both say that sharing is on by default,
+  and the student has to accept the terms before any of their work is shared.
+
+A school that does not want this can tell its students and parents about the
+switch, and ask the operator to change the default in the database
+(`profiles.sharing_on`). Teachers' and admins' own questions and sample answers
+are shared as they were before.
+
 ## Where data is stored and who can access it
 
 - **Database:** Supabase (managed PostgreSQL). The project region is chosen at
@@ -153,7 +188,9 @@ student work.** It exists for evaluating the app with test content.
 ## Retention and deletion
 
 - Data persists while the account is active so students keep their history.
-- On a deletion request, the account and its associated rows are removed.
+- On a deletion request, the account and its associated rows are removed,
+  including any anonymised copies of the student's work in the shared library.
+- Switching a student's sharing off removes the copies they shared straight away.
 - Guest sessions store data locally in the browser only — nothing leaves the
   device — and clear when the browser data is cleared.
 

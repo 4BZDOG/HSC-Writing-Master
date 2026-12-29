@@ -7,6 +7,7 @@ import {
   shouldAutoPublish,
   type ScreenableKind,
 } from './_lib/qualityScreen.js';
+import { shareStudentWork } from './_lib/shareStudentWork.js';
 
 /**
  * Vercel serverless function: POST /api/screen-contribution
@@ -89,7 +90,16 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     return;
   }
 
-  const body = (req.body ?? {}) as { kind?: unknown; id?: unknown };
+  const body = (req.body ?? {}) as { kind?: unknown; id?: unknown; action?: unknown };
+
+  // Student sharing (schema §40) is served here, with `action: "share"`. Vercel's
+  // Hobby plan allows 12 functions per deployment, so it cannot have a route of
+  // its own. See api/_lib/shareStudentWork.ts.
+  if (body.action === 'share') {
+    const outcome = await shareStudentWork(req.body, headerValue(req.headers?.authorization));
+    res.status(outcome.status).json(outcome.body);
+    return;
+  }
   if (!isScreenableKind(body.kind) || typeof body.id !== 'string' || !UUID.test(body.id)) {
     res.status(400).json({ error: 'Expected { kind: "prompt" | "sample_answer", id: <uuid> }.' });
     return;

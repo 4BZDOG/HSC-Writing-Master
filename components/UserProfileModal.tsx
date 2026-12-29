@@ -69,6 +69,7 @@ import {
 } from './ProfileCharts';
 import { HERO_HEAD_WASH } from '../utils/ladderChrome';
 import StudentGuardianSection, { showGuardianSection } from './guardian/StudentGuardianSection';
+import StudentSharingSwitch from './StudentSharingSwitch';
 import StudentDashboard, { useJournalAttempts } from './StudentDashboard';
 import AchievementsPanel from './AchievementsPanel';
 import { PlusLockChip } from './UpgradeModal';
@@ -1260,6 +1261,8 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                       </p>
                     </div>
 
+                    {user.role === 'user' && <StudentSharingSwitch />}
+
                     <div className="px-5 sm:px-8 py-4 flex flex-wrap gap-3">
                       <button
                         onClick={handleExportData}
@@ -1302,8 +1305,9 @@ const UserProfileModal: React.FC<UserProfileModalProps> = ({
                                 straight away, with no refund for the time left.
                               </p>
                               <p className="mt-2 text-xs leading-relaxed text-secondary">
-                                Anything you contributed to the shared library stays, with your name
-                                removed. Consider downloading your data first.
+                                Copies of your writing that you shared are removed. Questions and
+                                sample answers you contributed stay, with your name removed.
+                                Consider downloading your data first.
                               </p>
                             </>
                           )}
