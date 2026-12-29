@@ -255,7 +255,7 @@ import {
 // 2.156.0: Modern History Year 12 questions (batch 4 of 7, rest): the 13 questions left over from the last batch checked against web pages, with unconfirmed facts corrected or removed.
 // 2.157.0: Modern History Year 12 4-mark questions (batch 5 of 7): questions checked against web pages, with unconfirmed facts corrected or removed.
 // 2.158.0: 6 Ancient societies (Israel from Solomon to the fall of Samaria) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
-// 2.159.0: Modern History Year 12 4-mark questions (batch 6 of 7, part): questions checked against web pages, with unconfirmed facts corrected or removed.
+// 2.159.0: Modern History Year 12 4-mark questions (batch 6, part): questions checked against web pages, with unconfirmed facts corrected or removed.
 export const DATA_VERSION = '2.159.0';
 
 /**
