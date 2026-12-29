@@ -245,7 +245,8 @@ import {
 // 2.146.0: Re-checked Studies of Religion I and II samples against opened pages: sourced census, migration and Quran wording, removed unconfirmed specifics, and corrected RFDS and NSW Ecumenical Council details.
 // 2.147.0: Modern History Core Study and Change in the Modern World: the 91 visible 25-mark essays are replaced by 12-mark source-based questions with hypothetical sources, to match the real paper's Section I and Section IV forms, and checked against web pages.
 // 2.148.0: Checked Studies of Religion samples on Nagarjuna, the Garudhammas, murti, Israfil and two Isaiah lines against opened pages, and reworded the unconfirmed details.
-export const DATA_VERSION = '2.148.0';
+// 2.149.0: Rewrote the Isaiah and Amos 4-mark Judaism sample on confirmed Amos 5:21 to 24 and Isaiah 1:11 to 17 content, to bring it into the word band.
+export const DATA_VERSION = '2.149.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
