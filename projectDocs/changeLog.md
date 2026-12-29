@@ -1,5 +1,10 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
+
+- **Added (questions, DATA_VERSION 2.133.0).** Seven 20-mark questions for English Advanced dot points whose only 15+ mark questions were past HSC papers, now hidden: two comparative essays for Textual Conversations (the comparative study of two texts, and form and language in a pair of texts), and four essays and tasks for Critical Study of Literature (the context of a text, value by aesthetic qualities, mode and medium, and a composed critical letter). Each has a marking ladder, three samples (20, 12 and 5 marks) and a 'studied text' scenario that names public-domain or widely known texts. Each was written by a Haiku agent and fact-checked by a second Haiku reviewer; the samples avoid direct quotation.
+- **Fixed (questions).** Two of the new keyword lists used a lone common word (`context`, `ideas`), which the off-syllabus term rule strips. They now use phrases from the dot point.
+
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
 - **Added (question standard).** What a question must do is written once (`utils/questionStandard.ts`) and goes into every AI prompt that writes, checks or rewords one. The rules were in four documents and no prompt had them, so the quality check scored a bare question on the model's own taste. It now sees the question's course, dot point, outcomes, scenario and marks, and its score has a stated scale: under 75 breaks at least one rule.
