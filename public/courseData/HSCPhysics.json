@@ -4945,7 +4945,13 @@
                         "feedback": "Meets the 1-mark row by identifying the constant velocity. Stating that the acceleration is zero would lift it to the 2-mark row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-fundamentals-of-mechanics-2-2-n0",
+                      "alt": "Velocity-time graph with a horizontal line at a constant positive velocity from 0 to 4 s, then a straight line sloping upward from 4 s to 8 s.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-fundamentals-of-mechanics-2-2-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-11-fundamentals-of-mechanics-2-2-n0-n1",
@@ -8649,7 +8655,13 @@
                         "feedback": "Identifies one feature of one wave type, which meets the bottom row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-1-3-n0-n1",
+                      "alt": "Two diagrams: a sine-shaped wave on a rope about a dashed rest line, labelled (a) Wave on a rope, and a row of particle dots in a tube, labelled (b) Sound wave in a tube.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-1-3-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -8715,7 +8727,13 @@
                         "feedback": "Identifies what the axes show, which meets the bottom row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-1-5-n0",
+                      "alt": "Displacement-time graph of one particle: a smooth repeating curve that rises above and falls below a dashed rest line, with no numerical scale.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-1-5-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-11-waves-1-5-n0-n1",
@@ -8830,7 +8848,13 @@
                         "feedback": "Identifies that both can be read, which meets the bottom row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-1-6-n0",
+                      "alt": "Displacement-distance graph of a transverse wave on a rope: a smooth repeating curve about a dashed rest line, with the axes labelled distance and displacement.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-1-6-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-11-waves-1-6-n0-n1",
@@ -8884,7 +8908,13 @@
                         "feedback": "Identifies one feature, which meets the bottom row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-1-6-n0-n1",
+                      "alt": "Displacement-distance graph of a sound wave in air: a smooth repeating curve, with the axes labelled distance and particle displacement.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-1-6-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -9770,7 +9800,13 @@
                         "feedback": "Meets the 1-mark row by identifying how the spectrum is ordered. It does not describe how frequency, wavelength and energy change, which would lift it to the 2-mark row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-2-7-n0",
+                      "alt": "Electromagnetic spectrum drawn as a row of labelled regions from radio waves to gamma rays, with a frequency arrow beneath pointing from left to right.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-2-7-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-11-waves-2-7-n0-n1",
@@ -9825,7 +9861,13 @@
                         "feedback": "Meets the 1-mark row by giving relevant information about the electromagnetic spectrum. It does not compare frequency or wavelength, and naming the higher frequency of X-rays would lift it to the 2-mark row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-2-7-n0-n1",
+                      "alt": "Electromagnetic spectrum drawn as a row of labelled regions including microwaves and X-rays, with a frequency arrow above pointing right and a plain wavelength scale line with tick marks below.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-2-7-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -10418,7 +10460,13 @@
                         "feedback": "Meets the 1-mark row by giving relevant information about the diagram. It does not say what changes at the boundary, and identifying a change of direction would lift it to the 2-mark row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-waves-3-2-n0-n1",
+                      "alt": "Plane water wavefronts (parallel lines) with incident and refracted ray arrows crossing a horizontal boundary, deep water above and shallow water below, with a dashed normal at the boundary.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-waves-3-2-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -14691,7 +14739,13 @@
                         "feedback": "Meets the 2-mark row by identifying the parallel parts, but without reasoning about the branches.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-electricity-and-magnetism-2-14-n0-n1",
+                      "alt": "Circuit diagram of a cell, a closed switch, an ammeter (A), lamps L1, L2 and L3, and a voltmeter (V) connected across L2 and L3.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-electricity-and-magnetism-2-14-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -15638,7 +15692,13 @@
                         "feedback": "Meets the 1-mark row by identifying that the diagram is incorrect, but it gives no analysis of why. Explaining the spacing error with the field around a loop would lift it to the 3-mark row.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-11-electricity-and-magnetism-3-2-n0-n1",
+                      "alt": "Student's field line diagram: a small circle for one current-carrying loop, surrounded by evenly spaced concentric circles, with no arrows on the lines.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-11-electricity-and-magnetism-3-2-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -18331,7 +18391,13 @@
                         "feedback": "Meets the 1-mark row: identifies the straight-line section of the graph. It does not describe the relationship.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-working-scientifically-5-1-n0",
+                      "alt": "Graph of extension against load: a straight line through the origin that then curves upward, with markers at regular loads on a load axis in newtons.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-working-scientifically-5-1-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-12-working-scientifically-5-1-n0-n1",
@@ -18448,7 +18514,13 @@
                         "feedback": "Meets the 1-mark row: identifies the point that does not fit the pattern. It gives no explanation.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-working-scientifically-5-2-n0",
+                      "alt": "Graph of current against voltage with five plotted points: four lie close to a smooth rising curve and the third lies well below it.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-working-scientifically-5-2-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-12-working-scientifically-5-2-n0-n1",
@@ -18504,7 +18576,13 @@
                         "feedback": "Meets the 1-mark row: gives relevant information about the data. It describes only the general rise.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-working-scientifically-5-2-n0-n1",
+                      "alt": "Graph of current against voltage from 0 to 6 V: a smooth rising curve with pairs of repeated readings at each voltage, the pair at 6 V spread further apart than the others.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-working-scientifically-5-2-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -18977,7 +19055,13 @@
                         "feedback": "Meets the 2-mark row: identifies a weakness in the method. It makes no recommendation.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-working-scientifically-5-6-n0-n1",
+                      "alt": "Graph of pendulum period against length: a smooth curve through five points, with the point at the longest length lying above the curve.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-working-scientifically-5-6-n0-n1.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-hsc-2026-31",
@@ -22426,7 +22510,13 @@
                         "feedback": "Meets the 1-mark row with a relevant general statement.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-advanced-mechanics-2-13-n0",
+                      "alt": "Three stacked graphs of kinetic energy, gravitational potential energy and work done against gravity, each plotted against distance from the planet's centre.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-advanced-mechanics-2-13-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-12-advanced-mechanics-2-13-n0-n1",
@@ -22482,7 +22572,13 @@
                         "feedback": "Meets the 2-mark row by describing the fall in kinetic energy. The link to work done and the shape of the other graphs are missing.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-advanced-mechanics-2-13-n0-n1",
+                      "alt": "Three stacked graphs of kinetic energy, gravitational potential energy and work done against gravity, each plotted against distance from the planet's centre.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-advanced-mechanics-2-13-n0-n1.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-hsc-2021-25a",
@@ -32258,7 +32354,13 @@
                         "feedback": "Identifies the brightest feature of the graph without interpreting it.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-nature-of-light-2-3-n0-n1",
+                      "alt": "Theoretical intensity graph against position on a screen: a central bright peak, smaller peaks on each side, and points where the intensity falls to zero.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-nature-of-light-2-3-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -34877,7 +34979,13 @@
                         "feedback": "Gives one relevant point only.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-practice-13",
+                      "alt": "Two parallel straight lines of stopping voltage against frequency, labelled Metal 1 and Metal 2, with the first meeting the frequency axis at f0.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-practice-13.png"
+                    }
                   }
                 ]
               },
@@ -38600,7 +38708,13 @@
                         "feedback": "Identifies the arrow types only, which meets the 2-mark row.",
                         "band": 2
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-1-14-n0-n1",
+                      "alt": "Energy level diagram with three horizontal levels labelled ground, intermediate and high, and arrows between them: one upward arrow and two downward arrows, on an energy axis.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-1-14-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -41455,7 +41569,13 @@
                         "feedback": "Meets the 1-mark row: a minimal comparison.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-2-10-n0-n1",
+                      "alt": "Two decay curves of amount of radioisotope against time on the same axes, labelled A and B.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-2-10-n0-n1.png"
+                    }
                   }
                 ]
               },
@@ -42610,7 +42730,13 @@
                         "feedback": "Meets the 1-mark row: identifies the component only.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-3-6-n0",
+                      "alt": "Schematic of a thermal fission reactor: a vessel with fuel rods, control rods, moderator and coolant inlet and outlet arrows, with the parts labelled.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-3-6-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-12-matter-energy-and-the-cosmos-3-6-n0-n1",
@@ -43639,7 +43765,13 @@
                         "feedback": "Meets the 1-mark row: identifies a peak without describing where it lies or the shape of the graph.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-3-15-n0",
+                      "alt": "Graph of binding energy per nucleon against atomic number: a single smooth curve, with no numerical scale.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-3-15-n0.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-12-matter-energy-and-the-cosmos-3-15-n0-n1",
@@ -44403,7 +44535,13 @@
                         "feedback": "Meets the 1-mark row: provides relevant information about the spectra without any conclusion.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-4-1-n0-n1",
+                      "alt": "Two stellar spectra as grey bands with black absorption lines, where the lines of Spectrum 2 sit at different positions along the wavelength axis from Spectrum 1.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-4-1-n0-n1.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-hsc-2019-22",
@@ -44811,7 +44949,13 @@
                         "feedback": "Meets the 1-mark row: provides relevant information about galaxies without analysing the redshift.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-4-3-n0-n1",
+                      "alt": "Three galaxy spectra as grey bands with black absorption lines, stacked one above another, with the lines of each at different positions along the wavelength axis.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-4-3-n0-n1.png"
+                    }
                   },
                   {
                     "id": "prompt-phy-hsc-2021-32",
@@ -45961,7 +46105,13 @@
                         "feedback": "Meets the 1-mark row: provides relevant information about the diagram without comparing the paths.",
                         "band": 1
                       }
-                    ]
+                    ],
+                    "scenarioImage": {
+                      "id": "prompt-phy-12-matter-energy-and-the-cosmos-4-9-n0-n1",
+                      "alt": "H-R diagram with a shaded main sequence band and two evolutionary paths drawn with arrows, labelled 1 solar mass and > 3 solar masses.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/phy-fig-12-matter-energy-and-the-cosmos-4-9-n0-n1.png"
+                    }
                   }
                 ]
               },

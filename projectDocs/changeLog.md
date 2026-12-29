@@ -7,6 +7,32 @@
 - **Changed (questions, syllabus terms).** The keywords were limited to syllabus terms, and generic words such as "significance" and "model" were dropped where a more specific term is in the question or the dot point.
 - **Notes for review.** NESA's own dot point text has some spellings and punctuation that were kept verbatim, not corrected: "Nargajuna", "Duhkka", "haraam", "Hassidim", "Shamai", "AbuBakar", "Imam Al-Shafi", and a stray "devotion to:;" in SR1 Hinduism 1-1. Several historical dates and named texts were written from general knowledge, not from a NESA source, and need a subject-expert check before the next syllabus revision.
 
+## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
+
+- **Added (figures).** 57 original HSC-style figures for app-written questions that refer to a graph, spectrum, energy profile, circuit, map, pyramid or diagram: Biology 1, Chemistry 9, Physics 25, Earth and Environmental Science 4, Geography 8, Economics 10. They are black line art on white, drawn in matplotlib (`scripts/figures/`, rules in `STYLE.md`), and attached as `scenarioImage.src` under `public/courseData/images/`. Each is checked against its scenario, and skipped prompts are listed with reasons in each course module.
+- **Changed (question card).** A figure shipped with a question opens first, with the text one tap away. Images from the device keep the text-first order.
+- **Changed (printing).** A shipped figure is drawn on the printed writing prompt, under the scenario, centred and kept on one page (`pdf/exportWritingPrompt.ts`). A figure that cannot be read leaves the sheet as text.
+- **Added (checks).** `scripts/attachFigures.mjs --check` and `tests/unit/shippedFigures.test.ts` hold every manifest figure to its prompt, its file and the size limits.
+- **Changed (DATA_VERSION 2.137.0).** Adds the figures and their attachments to the shipped library.
+
+## [Unreleased] - 2026-12-29 (English EAL/D: first visible questions on four audited points)
+
+- **Added (questions, DATA_VERSION 2.135.0).** Two questions for each of four EAL/D Year 12 dot points that had no visible question: a 20-mark exam-length question and a 5-mark revision question, in Texts and Human Experiences (1.3 and 2.1), Language, Identity and Culture (1.1) and Close Study of Text (1.1). Each is set on a studied text the samples name, written in plain English for EAL/D students. Written by Haiku agents and reviewed for facts by a second Haiku agent.
+
+## [Unreleased] - 2026-12-29 (English Standard: exam-length questions for eleven 15+ mark gaps)
+
+- **Added (questions, DATA_VERSION 2.134.0).** Eleven 20-mark English Standard questions for dot points whose only 15+ mark questions were past HSC papers, now hidden: Language, Identity and Culture (5.1, 5.2), Close Study of Text (6.1, 6.2) and Texts and Human Experiences (7.2). Each has a marking ladder, three samples (20, 12 and 5 marks) and a studied-text scenario. Written by Haiku agents and reviewed by a second Haiku agent for facts; direct quotations were removed where they could not be checked.
+- **Fixed (questions).** Where a new keyword list used a lone common word, the off-syllabus term rule stripped it; those lists now use phrases from the dot point.
+
+## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
+
+- **Added (questions, DATA_VERSION 2.136.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+
+## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
+
+- **Added (questions, DATA_VERSION 2.133.0).** Seven 20-mark questions for English Advanced dot points whose only 15+ mark questions were past HSC papers, now hidden: two comparative essays for Textual Conversations (the comparative study of two texts, and form and language in a pair of texts), and four essays and tasks for Critical Study of Literature (the context of a text, value by aesthetic qualities, mode and medium, and a composed critical letter). Each has a marking ladder, three samples (20, 12 and 5 marks) and a 'studied text' scenario that names public-domain or widely known texts. Each was written by a Haiku agent and fact-checked by a second Haiku reviewer; the samples avoid direct quotation.
+- **Fixed (questions).** Two of the new keyword lists used a lone common word (`context`, `ideas`), which the off-syllabus term rule strips. They now use phrases from the dot point.
+
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
 - **Added (question standard).** What a question must do is written once (`utils/questionStandard.ts`) and goes into every AI prompt that writes, checks or rewords one. The rules were in four documents and no prompt had them, so the quality check scored a bare question on the model's own taste. It now sees the question's course, dot point, outcomes, scenario and marks, and its score has a stated scale: under 75 breaks at least one rule.

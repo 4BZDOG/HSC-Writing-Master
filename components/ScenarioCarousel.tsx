@@ -35,7 +35,12 @@ const ScenarioCarousel: React.FC<ScenarioCarouselProps> = ({
   const hasImage = !!scenarioImage;
   const showToggle = hasText && hasImage;
 
-  const [activeSlide, setActiveSlide] = useState<Slide>(hasText ? 'text' : 'image');
+  // A figure shipped with the question (`src`) is the stimulus the question reads,
+  // so it opens first; the text stays one tap away. Images from the device keep
+  // the text-first order they have always had.
+  const [activeSlide, setActiveSlide] = useState<Slide>(
+    hasImage && scenarioImage?.src ? 'image' : hasText ? 'text' : 'image'
+  );
   const {
     url: imageDataUrl,
     loading: isLoadingImage,
