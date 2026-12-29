@@ -1,5 +1,13 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
+
+- **Added (figures).** 57 original HSC-style figures for app-written questions that refer to a graph, spectrum, energy profile, circuit, map, pyramid or diagram: Biology 1, Chemistry 9, Physics 25, Earth and Environmental Science 4, Geography 8, Economics 10. They are black line art on white, drawn in matplotlib (`scripts/figures/`, rules in `STYLE.md`), and attached as `scenarioImage.src` under `public/courseData/images/`. Each is checked against its scenario, and skipped prompts are listed with reasons in each course module.
+- **Changed (question card).** A figure shipped with a question opens first, with the text one tap away. Images from the device keep the text-first order.
+- **Changed (printing).** A shipped figure is drawn on the printed writing prompt, under the scenario, centred and kept on one page (`pdf/exportWritingPrompt.ts`). A figure that cannot be read leaves the sheet as text.
+- **Added (checks).** `scripts/attachFigures.mjs --check` and `tests/unit/shippedFigures.test.ts` hold every manifest figure to its prompt, its file and the size limits.
+- **Changed (DATA_VERSION 2.137.0).** Adds the figures and their attachments to the shipped library.
+
 ## [Unreleased] - 2026-12-29 (English EAL/D: first visible questions on four audited points)
 
 - **Added (questions, DATA_VERSION 2.135.0).** Two questions for each of four EAL/D Year 12 dot points that had no visible question: a 20-mark exam-length question and a 5-mark revision question, in Texts and Human Experiences (1.3 and 2.1), Language, Identity and Culture (1.1) and Close Study of Text (1.1). Each is set on a studied text the samples name, written in plain English for EAL/D students. Written by Haiku agents and reviewed for facts by a second Haiku agent.
@@ -11,7 +19,7 @@
 
 ## [Unreleased] - 2026-12-29 (Ancient History: questions for the empty dot points, first three options)
 
-- **Added (questions, DATA_VERSION 2.135.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
+- **Added (questions, DATA_VERSION 2.136.0).** 118 AI-written Ancient History questions for the 59 dot points of Minoan Crete, Han China and Athens under Pericles that had no visible question once past HSC questions are hidden. Each dot point has a 4-mark revision question and a 15-mark extended response, with a marking guide and three or four sample answers. Every question is labelled as AI-written in its scenario.
 
 ## [Unreleased] - 2026-12-29 (English Advanced: exam-length questions for the seven hidden-gap points)
 

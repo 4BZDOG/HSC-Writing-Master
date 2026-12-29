@@ -19,6 +19,8 @@ const print = vi.hoisted(() => ({
 }));
 vi.mock('../../pdf/exportWritingPrompt', () => ({
   exportWritingPromptPdf: print.exportWritingPromptPdf,
+  // No shipped figure in these prompts: the sheet prints as text.
+  loadPromptFigure: vi.fn().mockResolvedValue(undefined),
 }));
 vi.mock('../../services/pdfExportQuota', () => ({
   reservePdfExport: print.reservePdfExport,

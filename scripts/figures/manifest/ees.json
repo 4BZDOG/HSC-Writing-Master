@@ -1,0 +1,18 @@
+{
+  "prompt-ees-11-dynamic-earth-3-8-n0": {
+    "file": "ees-fig-11-dynamic-earth-3-8-n0.png",
+    "alt": "Three small diagrams numbered 1 to 3, each showing a fault with two force arrows acting on the rock: in 1 the arrows point away from the fault, in 2 they point towards it, and in 3 two arrows on either side of a horizontal fault, seen from above, point in opposite directions."
+  },
+  "prompt-ees-11-dynamic-earth-3-8-n0-n1": {
+    "file": "ees-fig-11-dynamic-earth-3-8-n0-n1.png",
+    "alt": "Cross-section of crust with a dipping fault, the block above the fault labelled Upper block and the block below labelled Lower block, and a large horizontal arrow on each outer side pointing inwards; not to scale."
+  },
+  "prompt-ees-11-dynamic-earth-3-1-n0": {
+    "file": "ees-fig-11-dynamic-earth-3-1-n0.png",
+    "alt": "Schematic map of a coastal region with the sea on the left of a coastline and land on the right, showing earthquake epicentres marked by depth class (shallow, intermediate and deep) and active volcanoes marked as triangles."
+  },
+  "prompt-ees-11-dynamic-earth-3-2-n0": {
+    "file": "ees-fig-11-dynamic-earth-3-2-n0.png",
+    "alt": "Schematic seafloor map showing two mid-ocean ridge segments joined by a fault zone, with shallow earthquake epicentres marked along the fault zone and a scale bar from 0 to 40 km."
+  }
+}
