@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 6)
+
+- **Checked (questions, DATA_VERSION 2.159.0).** Thirty 4-mark revision questions from the Year 12 questions in #758 (China 1927–1949 and Cuba 1940–1991) were checked against web pages opened with WebFetch, and unconfirmed details were corrected or removed.
+- **Not yet checked.** The remaining 4-mark questions (about 110), and the Year 11 questions (on hold).
+
 ## [Unreleased] - 2026-12-29 (Ancient History: Israel from Solomon to the fall of Samaria questions)
 
 - **Added (questions, DATA_VERSION 2.158.0).** The six Israel dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form. Before merge, 44 claims were read against opened web pages: 14 changed, and 8 were removed or made general.

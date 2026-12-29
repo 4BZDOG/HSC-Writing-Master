@@ -21128,8 +21128,8 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-1-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Two economic problems faced the Chinese Republic in 1927. First, foreign powers controlled much of the customs revenue, which had been pledged to repay foreign loans, so the government had limited income for its own programmes. Second, the unequal treaties restricted China's control over its tariffs and gave foreign powers extra-territorial rights in the treaty ports. Currency was also unstable, with many silver coins and banknotes in circulation. Provincial commanders kept taxes raised in their territories, which further reduced the income of the central government and made economic planning very difficult.",
-                        "feedback": "Two distinct economic problems are outlined accurately, and each is linked to its effect on government income and control. The answer uses precise terms such as customs revenue and extra-territorial rights.",
+                        "answer": "Two economic problems faced the Chinese Republic in 1927. First, foreign powers controlled much of the customs revenue, which had been pledged to repay foreign loans, so the government had limited income for its own programmes. Second, provincial commanders kept taxes raised in their territories, and taxes owed to the central government were often taken by regional authorities. This further reduced the income of the central government in China and made economic planning very difficult. Lijin taxes were often confiscatory and inflicted much economic harm.",
+                        "feedback": "Two distinct economic problems are outlined accurately, and each is linked to its effect on government income and control. The answer uses precise terms such as customs revenue and provincial taxation.",
                         "band": 2
                       },
                       {
@@ -21247,15 +21247,15 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-1-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Northern Expedition changed the relationship between the Guomindang and the Chinese Communist Party by ending their cooperation. The two parties had formed a United Front in 1923, and communists worked within the Guomindang while the expedition advanced. Communist-led workers in Shanghai helped the army take the city in 1927, but in April that year Jiang Jieshi ordered a purge of communists and labour unions. The purge destroyed the alliance and forced the Chinese Communist Party into rural movements and guerrilla warfare, which shaped its development for the next two decades.",
-                        "feedback": "The change is described clearly, with the United Front, the events in Shanghai and the outcome all accurate. The answer shows how the expedition caused the change rather than only naming it.",
+                        "answer": "The Northern Expedition changed the relationship between the Guomindang and the Chinese Communist Party by ending their cooperation. The two parties had formed a United Front in 1923, and communists worked within the Guomindang while the expedition advanced. Union workers led by Zhou Enlai and other Communists staged an uprising in Shanghai in March 1927, before the army entered the city, but in April that year Jiang Jieshi ordered a purge of communists and labour unions. The purge effectively ended the alliance and forced the Chinese Communist Party to shift its base from the cities to the countryside, which shaped its development in the years that followed.",
+                        "feedback": "The change is described clearly, with the United Front, the events in Shanghai and the outcome clearly stated. The answer shows how the expedition caused the change rather than only naming it.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-12-national-studies-china-1927-1949-1-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Northern Expedition led Jiang Jieshi to purge the Chinese Communist Party in Shanghai in 1927, ending the United Front between the two parties. This forced communists into rural areas.",
+                        "answer": "The Northern Expedition led Jiang Jieshi to purge communists in Shanghai in 1927, ending the United Front between the two parties. This forced the party to shift its base to rural areas.",
                         "feedback": "The change is identified correctly, but the description of the events is brief and the outcome is only stated. This earns the middle band.",
                         "band": 1
                       },
@@ -21491,15 +21491,15 @@
                         "id": "prompt-mh-hsc-2025-6a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Nationalist Government achieved real progress after 1928, including the choice of Nanjing as its capital and the establishment of the Central Bank of China in 1928. Its achievements were limited by the challenges it continued to face. Regional warlords kept armies and revenue, so the government could not fully control taxation or infrastructure across the country. Communist forces in rural areas, and Japanese pressure in the north after 1931, drew resources away from reform. Because the Guomindang depended on compromise with powerful groups, its programmes of modernisation often reached only the cities.",
-                        "feedback": "The answer explains the link between specific achievements and named challenges, such as warlord revenue limiting taxation. The explanation is accurate and clearly organised.",
+                        "answer": "The Nationalist Government achieved real progress after 1928, including the choice of Nanjing as its capital and the establishment of the Central Bank of China in 1928. Its achievements were limited by the challenges it continued to face. Warlord armies challenged the government's authority, and nearly half of its revenue went to the military and to warlord allies, leaving it chronically short of cash. Communist forces in rural areas, and Japanese pressure in the north after 1931, drew resources away from reform. Its modernising reforms were concentrated in Guomindang-controlled cities such as Shanghai, with limited change elsewhere.",
+                        "feedback": "The answer explains the link between specific achievements and named challenges, such as warlord armies taking much of the government's revenue. The explanation is accurate and clearly organised.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2025-6a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Nationalist Government built a national bank and made Nanjing its capital. Warlords and Communist forces limited its authority, so its reforms reached only parts of the country. Its authority was also contested in many provinces.",
+                        "answer": "The Nationalist Government built a national bank and made Nanjing its capital. Warlords and Communist forces limited its authority, so its reforms reached only parts of the country. Its authority was also contested in some regions.",
                         "feedback": "An achievement and a challenge are identified, and the link is stated but not explained in detail. This earns the middle band.",
                         "band": 2
                       },
@@ -22091,7 +22091,7 @@
                         "id": "prompt-mh-hsc-2020-6a-n6-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Chinese Communist Party's ideas began with a Marxist focus on the urban working class, as the party was founded in 1921 with Comintern advice. After the failure of urban uprisings in 1927, Mao Zedong argued that the peasantry could be the main revolutionary force. This shift was shown in his Hunan report of 1927 and in the rural base areas developed in Jiangxi. By the 1940s, the party's ideas emphasised the peasantry more fully, with Mao presenting a Chinese route to revolution that departed from orthodox Marxism.",
+                        "answer": "The Chinese Communist Party's ideas began with a Marxist focus on the urban working class, as the party was founded in 1921 with Comintern advice. After the setbacks of 1927, Mao Zedong argued that the peasantry could be the main revolutionary force. This shift was shown in his Hunan report of March 1927 and in the rural base areas developed in Jiangxi. By the war years, the party's focus had moved from the cities to the peasantry, and Mao led a rectification campaign that emphasised Maoism.",
                         "feedback": "The shift is outlined accurately, with the starting point, the Hunan report and the Jiangxi base areas all correctly placed. The explanation shows why the focus changed, not only that it did.",
                         "band": 2
                       },
@@ -22099,7 +22099,7 @@
                         "id": "prompt-mh-hsc-2020-6a-n6-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Early CCP ideas focused on the urban working class, as orthodox Marxism predicted. After 1927 Mao Zedong argued that the peasantry could lead the revolution instead. This change moved the party away from its original model.",
+                        "answer": "Early CCP ideas focused on the urban working class. After 1927 Mao Zedong argued that the peasantry could lead the revolution instead. This change moved the party away from its original model.",
                         "feedback": "The shift is identified correctly, but the supporting detail is limited to one development. This earns the middle band.",
                         "band": 1
                       },
@@ -22459,7 +22459,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-3-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "One social consequence of the Japanese invasions was the displacement of millions of Chinese people as refugees. From 1937, families fled the advancing Japanese armies to the interior or to the countryside, and many lost their homes and property. Schools and universities were moved inland, disrupting education for many young people. Civilians also suffered from Japanese reprisals, most notoriously in the Nanjing Massacre of December 1937, which deeply affected how people viewed the invaders. Many of these refugees were children and the elderly, who had the least capacity to flee.",
+                        "answer": "One social consequence of the Japanese invasions was the displacement of civilians as refugees. From 1937, civilians fled the fighting, and before Japanese troops entered Nanjing in December 1937, much of the city's civilian population had fled out of fear. Universities from the north retreated to Changsha in 1937, and after Japanese bombing of Changsha in February 1938 they fled about 1,000 miles to Kunming, disrupting education for many young people. Civilians also suffered Japanese atrocities, most notoriously in the Nanjing Massacre of December 1937, which deeply affected how people viewed the invaders.",
                         "feedback": "The consequence is described clearly, with accurate detail on who was affected, including refugees, students and civilians. The answer also explains how the displacement and violence affected ordinary people.",
                         "band": 2
                       },
@@ -22467,7 +22467,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-3-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Japanese invasions forced millions of Chinese people to flee their homes as refugees. This displacement disrupted families and communities across China from 1937, and many died from hunger and disease.",
+                        "answer": "The Japanese invasions forced many Chinese civilians to flee their homes as refugees. This displacement disrupted families and communities from 1937.",
                         "feedback": "A social consequence is identified and the effect on civilians is stated, but the detail is limited. This earns the middle band.",
                         "band": 1
                       },
@@ -22814,15 +22814,15 @@
                         "id": "prompt-mh-hsc-2019-6a-n5-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Guomindang and the Chinese Communist Party adopted different strategies against Japan because their priorities differed. Chiang Kai-shek believed that the Guomindang had to destroy the Communist base areas before resisting Japan, and he relied on conventional armies and negotiation. The Chinese Communist Party, by contrast, used guerrilla warfare behind Japanese lines and mobilised peasants in its base areas. This strategy allowed the party to survive occupation and expand its support, while the Guomindang's reliance on set-piece battles brought heavy losses. The difference in priorities shaped their positions in China by 1945.",
-                        "feedback": "The answer explains why the strategies differed by linking each party's priority to its approach towards Japan. The use of specific terms, such as guerrilla warfare and set-piece battles, supports the explanation.",
+                        "answer": "The Guomindang and the Chinese Communist Party adopted different strategies against Japan because their priorities differed. Chiang Kai-shek's slogan was 'first internal pacification, then external resistance', and he argued that the Communists had to be eliminated before the Guomindang could resist Japan. His forces relied on conventional warfare, and after the Japanese occupied Wuhan in 1938 the government withdrew to Chongqing. The Chinese Communist Party, by contrast, waged guerrilla warfare against the Japanese. The difference in priorities therefore shaped how each party approached the war against Japan in China.",
+                        "feedback": "The answer explains why the strategies differed by linking each party's priority to its approach towards Japan. The use of specific terms, such as guerrilla warfare and conventional warfare, supports the explanation.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2019-6a-n5-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Guomindang put destroying communists first, while the Chinese Communist Party focused on resisting Japan. It used guerrilla warfare behind Japanese lines, which allowed the party to expand. Its reliance on set-piece battles also meant heavy losses.",
+                        "answer": "The Guomindang put eliminating the Communists first, while the Chinese Communist Party waged guerrilla warfare against the Japanese. The Guomindang relied on conventional warfare.",
                         "feedback": "The difference in strategies is identified and the guerrilla approach is described, but the reasons behind the priorities are only briefly stated. This earns the middle band.",
                         "band": 2
                       },
@@ -22830,7 +22830,7 @@
                         "id": "prompt-mh-hsc-2019-6a-n5-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Guomindang armies fought set-piece battles, while communists used guerrilla warfare.",
+                        "answer": "Guomindang armies fought conventional battles, while communists used guerrilla warfare.",
                         "feedback": "The answer identifies the two approaches in general terms without explaining why they differed. This earns the lowest band.",
                         "band": 1
                       }
@@ -22934,7 +22934,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-3-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The wartime leadership of Chiang Kai-shek affected the Nationalist war effort by focusing on defending the interior rather than seeking decisive battles. After the Japanese advance, the government retreated to Chongqing in 1938, where it relied on Allied aid. This strategy preserved the government and its armies for a long conflict with Japan, but it left the industrial coast in Japanese hands. Economic problems, including inflation and corruption, weakened the war effort as the conflict continued. His choices were shaped by the difficulty of balancing rival generals.",
+                        "answer": "The wartime leadership of Chiang Kai-shek affected the Nationalist war effort by withdrawing into the interior and pursuing a policy of protracted resistance. After the Japanese advance, the government retreated to Chongqing in 1938, where it relied on Allied aid. This strategy preserved the government for a long conflict with Japan, but it left the industrial coast, where most of China's industry was, in Japanese hands. Inflation was another economic problem during the war, which some historians attribute to corruption and inefficiency in the Kuomintang government.",
                         "feedback": "The answer explains a specific decision, the retreat to Chongqing, and links it to the effect on the war effort. The causal chain is clear and uses accurate terms such as inflation and Allied aid.",
                         "band": 3
                       },
@@ -22942,7 +22942,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-3-3-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Chiang moved the government to Chongqing in 1938, which kept the government safe. This left the coastal industries under Japanese control. The decision reflected his priority on preserving his armies.",
+                        "answer": "Chiang moved the government to Chongqing in 1938, which kept the government safe. This left the coastal industries under Japanese control. The decision reflected his strategy of withdrawing into the interior.",
                         "feedback": "An effect of Chiang's leadership is identified and the loss of the industrial coast is correctly linked to the retreat, but the explanation is brief. This earns the middle band.",
                         "band": 2
                       },
@@ -23239,7 +23239,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The CCP used guerrilla tactics in the early stages of the Civil War because its People's Liberation Army (PLA) was smaller and less well equipped than the Nationalist forces. Rather than defend fixed positions, guerrilla units avoided large battles, withdrew when Nationalist armies advanced and attacked isolated garrisons when the enemy was stretched. These strategies preserved the PLA's strength and kept its forces intact, so the party could keep fighting. Support from peasants in rural areas also supplied food, intelligence and recruits, which made it harder for the Nationalists to hold territory. The tactics therefore helped the CCP survive a stronger opponent.",
+                        "answer": "The CCP used guerrilla tactics in the early stages of the Civil War, aiming to wear out Nationalist forces. These strategies preserved the People's Liberation Army (PLA) and kept its forces intact, so the party could keep fighting. Peasants who had received land through Communist reform joined the PLA in large numbers and supplied grain, which sustained its operations. Land redistribution was a critical factor in the Communists' military success in the Civil War. The tactics therefore helped it survive the early fighting.",
                         "feedback": "Explains the tactics and links each to the survival of the PLA, with accurate detail on peasant support.",
                         "band": 3
                       },
@@ -23247,7 +23247,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-4-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The CCP used guerrilla tactics and avoided large battles with the Nationalist armies. This kept its People's Liberation Army (PLA) intact, because the party could not match Nationalist forces in open fighting.",
+                        "answer": "The CCP used guerrilla tactics and aimed to wear out Nationalist forces. This helped keep its People's Liberation Army (PLA) in the field, so the party could continue fighting.",
                         "feedback": "Identifies the tactic and its effect on the army, but the explanation is limited and gives little detail.",
                         "band": 2
                       },
@@ -23255,7 +23255,7 @@
                         "id": "prompt-mh-12-national-studies-china-1927-1949-4-1-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The CCP used guerrilla tactics to avoid large battles with Nationalist forces.",
+                        "answer": "The CCP used guerrilla tactics to wear out Nationalist forces.",
                         "feedback": "Identifies a relevant tactic but does not explain how it helped the CCP survive.",
                         "band": 1
                       }
@@ -23599,7 +23599,7 @@
                         "id": "prompt-mh-hsc-2021-6b-n5-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Land reform helped the CCP win popular support because it transferred land and income from landlords to poorer peasants in the areas it controlled. This gave rural households a direct material interest in the party's success. During the Civil War, peasants who benefited were more willing to supply grain, soldiers and information to the People's Liberation Army (PLA), which sustained its campaigns against the Nationalists. The reform was sometimes violent and excessive, but for many peasants it made the CCP the party that had delivered tangible gains, one of the reasons for the communist victory.",
+                        "answer": "Land reform helped the CCP win popular support because it transferred land and income from landlords to poorer peasants in the areas it controlled. This gave rural households a direct material interest in the party's success. During the Civil War, peasants who benefited were more willing to supply grain and soldiers to the People's Liberation Army (PLA), which sustained its campaigns against the Nationalists. The reform was sometimes violent and excessive, but for many peasants it made the CCP the party that had delivered tangible gains, one of the reasons for the communist victory.",
                         "feedback": "Explains the material interest that land reform created and links peasant support to the Civil War and to the communist victory.",
                         "band": 3
                       },
@@ -23731,7 +23731,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-1-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Under Batista, the economy of Cuba was dominated by sugar, which was exported mainly to the United States under a quota system. Because cane was harvested only for part of the year, many workers faced a dead season, the tiempo muerto, when they had no paid work for months. Foreign ownership of major sugar mills and utilities meant that much of the profit left the country, while a small elite grew rich through corruption and the gambling and tourism industries centred on Havana. Features such as these left many Cubans with insecure work and low incomes, and this unemployment made the economy a source of discontent.",
+                        "answer": "Under Batista, the economy of Cuba was dominated by sugar, much of which was sold to the United States under a quota system. Because cane was harvested only for part of the year, many workers faced a dead season when they had no paid work for months. American companies dominated the economy, especially the sugar-cane plantations, and controlled most public utilities, while Batista's government was marked by corruption and encouraged large-scale gambling in Havana. The features above are the ones that left many Cubans with insecure work: about 475,000 sugar workers, nearly a quarter of the workforce, found work on average for only about 100 days a year.",
                         "feedback": "Describes two accurate features, the sugar dependence and the dead season, and explains clearly how each left workers without secure income. Foreign ownership is linked to the economy's lack of benefit for Cubans.",
                         "band": 2
                       },
@@ -23739,7 +23739,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-1-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Sugar dominated Cuba's economy, and cane workers were often unemployed during the dead season. Foreign ownership of much of the industry also meant that profits flowed out of Cuba. This made the economy dependent and unstable.",
+                        "answer": "Sugar dominated Cuba's economy, and cane workers were often unemployed during the dead season. Foreign companies also dominated the sugar plantations. This made the economy dependent and unstable.",
                         "feedback": "Names two features with some description, but the link to insecure work is brief and the answer does not explain why foreign ownership mattered for workers.",
                         "band": 1
                       },
@@ -23851,15 +23851,15 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-1-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The sugar trade was the main link between Cuba and the United States before 1959. Cuba grew sugar cane for export, and under the United States sugar quota it sold large amounts to American buyers at prices that were often above world levels. This arrangement made the Cuban economy depend on a single crop and on decisions taken in the United States. American companies also owned many of the sugar mills, so profits frequently flowed out of Cuba. The result was an economy closely tied to the United States and vulnerable to changes in the quota or the sugar price.",
-                        "feedback": "Explains the quota mechanism and American ownership of the mills, and draws out the consequence for an economy built on one crop. The answer uses the terms accurately and stays focused on the link.",
+                        "answer": "The sugar trade was a major link between Cuba and the United States before 1959. Cuba grew sugar cane for export, and under the United States sugar quota it sold large amounts to American buyers at prices that were often above world levels. This arrangement made the Cuban economy depend heavily on sugar and on decisions taken in the United States. American companies also dominated much of the sugar industry. The result was an economy closely tied to the United States and vulnerable to changes in the quota or the sugar price.",
+                        "feedback": "Explains the quota mechanism and American ownership of the sugar industry, and draws out the consequence for an economy built on sugar. The answer uses the terms accurately and stays focused on the link.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-1-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Cuba sold much of its sugar to the United States under a quota. American owners controlled many sugar mills, so the economy depended on the United States. The result was an economy closely tied to the United States.",
+                        "answer": "Cuba sold much of its sugar to the United States under a quota. American owners controlled much of the sugar industry, so the economy depended on the United States. The result was an economy closely tied to the United States.",
                         "feedback": "Identifies sales to the United States and American ownership, but the explanation of how the quota or the ownership shaped the economy is brief.",
                         "band": 2
                       },
@@ -23977,15 +23977,15 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The early ideology of Fidel Castro was rooted in Cuban nationalism and reform. He drew on the ideas of José Martí, who had led Cuba's struggle for independence from Spain and criticised corruption and foreign domination. In his 1953 defence speech, History Will Absolve Me, Castro set out a programme of land reform, constitutional government and social justice. This programme linked his ideology to a demand for the restoration of the 1940 constitution. Such ideas helped the movement attract students, workers and the middle class who opposed Batista.",
-                        "feedback": "Names two specific ideas Castro took from Martí, independence and a critique of corruption and foreign domination, and explains how they shaped the movement's appeal. The answer keeps to the connection the question asks about.",
+                        "answer": "The early ideology of Fidel Castro was rooted in Cuban nationalism and reform. He drew on the ideas of José Martí, who had fought for Cuba's independence from Spain and feared domination by foreign powers, including the United States. In his October 1953 defence speech, History Will Absolve Me, Castro quoted Martí and set out a programme that included the restoration of the 1940 constitution, land reform and industrialisation. This programme linked his ideology to a demand for constitutional government. Such ideas were meant to appeal to Cubans who opposed Batista.",
+                        "feedback": "Names two specific ideas Castro took from Martí, independence and opposition to foreign domination, and explains how they shaped the movement's appeal. The answer keeps to the connection the question asks about.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Fidel Castro was influenced by the nationalist ideas of José Martí, who fought for Cuban independence. Castro wanted to restore the 1940 constitution after Batista's coup and to remove corruption from public life.",
+                        "answer": "Fidel Castro was influenced by the nationalist ideas of José Martí, who fought for Cuban independence. Castro wanted to restore the 1940 constitution.",
                         "feedback": "Identifies that Castro drew on Martí and describes one nationalist idea, but the explanation of how this shaped Castro's programme is limited.",
                         "band": 2
                       },
@@ -24094,15 +24094,15 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The 26th of July Movement was created by Fidel Castro after the attack on the Moncada Barracks on 26 July 1953. The attack failed, and Castro was captured and tried. The movement took its name from this date, which gave it a shared identity and a symbol of resistance. Its founders aimed to remove Batista and restore the 1940 constitution. Over the following years, the creation of the movement provided the organisation needed to launch a guerrilla campaign and an urban underground. The movement's identity was therefore tied to a single act of defiance.",
-                        "feedback": "Outlines the sequence from the failed attack, through Castro's trial and exile, to the naming of the movement. It names the date, the leader and the purpose of the name.",
+                        "answer": "The 26th of July Movement was created under Fidel Castro's leadership after the attack on the Moncada Barracks on 26 July 1953. The attack failed, and Castro was captured and tried. The movement took its name from this date, which gave it a shared identity and a symbol of resistance. Its founders aimed to remove Batista. Over the following years, the movement's leaders launched a guerrilla war from the Sierra Maestra, supported by an urban underground. The movement's identity was therefore tied to a single act of defiance.",
+                        "feedback": "Outlines the sequence from the failed attack, through Castro's capture and trial, to the movement's leadership and name. It names the date, the leader and the purpose of the name.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The 26th of July Movement was named after the failed attack on the Moncada Barracks in 1953. Castro led the group after the attack, and the name kept the memory of the attack alive among his supporters and in exile.",
+                        "answer": "The 26th of July Movement was named after the failed attack on the Moncada Barracks in 1953. Castro led the movement after the attack, and the name kept the memory of the attack alive among his supporters.",
                         "feedback": "Names the Moncada attack and the link to Castro, but the outline of the creation is brief and does not show how the movement was formed.",
                         "band": 1
                       },
@@ -24212,15 +24212,15 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Guerrilla warfare in the Sierra Maestra involved small, mobile units that avoided large set-piece battles and relied on the support of the local rural population. Castro's forces moved through difficult mountain terrain, raided army posts and withdrew before reinforcements arrived. The guerrillas recruited peasants and sympathisers, and they set up local services in the areas they controlled. This form of warfare allowed a small force to survive and gradually weaken the government's control of the countryside. The campaign was sustained by peasant support, which gave the guerrillas food, information and shelter.",
-                        "feedback": "Describes the small mobile units, the use of terrain, the avoidance of set-piece battles and the local peasant support, and links them to the rural setting. The terms are used precisely.",
+                        "answer": "Guerrilla warfare in the Sierra Maestra involved small mobile columns that covered ground mostly at night and attacked army barracks and garrisons. Castro's forces used the rugged mountain terrain to avoid destruction by Batista's troops, and they relied on the backing of the local rural population, who acted as runners, guides and volunteers. The guerrillas recruited new members wherever they went and set up schools in the areas they held. This form of warfare allowed a small force to survive and gradually weaken the government's control of the countryside. Local peasant support was therefore central to the campaign.",
+                        "feedback": "Describes the small mobile columns, the use of mountain terrain, the raids on army posts and the local peasant support, and links them to the rural setting. The terms are used precisely.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-3-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Castro's guerrillas used small, mobile units to fight in the Sierra Maestra, where the terrain protected them from the army. They relied on support from local peasants for food and information.",
+                        "answer": "Castro's guerrillas used small mobile columns to fight in the Sierra Maestra, where the mountain terrain helped them avoid destruction by the army. They relied on support from local peasants, who acted as runners and guides.",
                         "feedback": "Identifies small units and local support with brief description, but does not explain how the methods suited the terrain or the campaign.",
                         "band": 1
                       },
@@ -24299,7 +24299,7 @@
                   },
                   {
                     "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-4-n0-n1",
-                    "question": "Explain how the 1958 United States arms embargo on Batista's government affected the revolution.",
+                    "question": "Explain how the 1958 United States suspension of arms shipments to Batista's government affected the revolution.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
                     "scenario": "",
@@ -24315,9 +24315,9 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Explain asks how the embargo affected the revolution, so name its practical effect on the government and link it to the rebels' success",
-                      "Use the date of the embargo accurately as March 1958",
-                      "A sentence on the embargo's signal to officers or the wider world lifts an answer into the upper bands"
+                      "Explain asks how the suspension affected the revolution, so name its practical effect on the government and link it to the rebels' success",
+                      "Use the date of the suspension accurately as March 1958",
+                      "A sentence on the suspension's signal to the wider world lifts an answer into the upper bands"
                     ],
                     "commonStudentErrors": [
                       "Describes the embargo without explaining how it affected the revolution",
@@ -24329,23 +24329,23 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-4-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The United States announced an arms embargo on the Batista government in March 1958. The decision meant that Cuba's government could no longer legally buy weapons and ammunition from the United States, its principal source of weapons. The embargo reduced the regime's capacity to replace equipment lost in battle and signalled that Batista had lost international backing. Combined with the army's defeats, this made it harder for the government to resist the rebels, and it contributed to the success of the revolution by early 1959. Batista's government had lost the means to resist.",
-                        "feedback": "Explains the practical effect of the embargo on the government's ability to replace weapons, the signal it sent to officers, and the contribution to the revolution's success. The answer stays focused on the effect.",
+                        "answer": "The United States suspended arms shipments to Batista's government in March 1958. The decision meant that Cuba's government could no longer obtain the weapons it had been buying from the United States, and it reduced the regime's access to new weapons. The suspension signalled that Batista had lost international backing. Combined with the collapse of the armed forces, this affected the government's ability to resist the rebels, and it contributed to the revolution's success when Batista fled on 1 January 1959. Batista's government had lost the means to resist.",
+                        "feedback": "Explains the practical effect of the suspension on the government's ability to replace weapons, the signal it sent about Batista's international backing, and the contribution to the revolution's success. The answer stays focused on the effect.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-4-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The United States stopped selling arms to Batista in 1958. This made it harder for the government to fight the rebels. The decision reduced the regime's ability to replace weapons lost in battle.",
-                        "feedback": "Describes the embargo and its effect on the government's weapons, but does not explain how this contributed to the revolution's success.",
+                        "answer": "The United States suspended arms shipments to Batista's government in March 1958. This made it harder for the government to fight the rebels. The decision reduced the regime's access to new weapons.",
+                        "feedback": "Describes the suspension and its effect on the government's weapons, but does not explain how this contributed to the revolution's success.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-2-4-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The United States stopped arms sales to Batista in 1958.",
+                        "answer": "The United States suspended arms shipments to Batista in March 1958.",
                         "feedback": "Makes a single accurate statement with no explanation of the effect.",
                         "band": 1
                       }
@@ -24571,7 +24571,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-3-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The political changes introduced after 1959 prompted opposition from exiles who left Cuba for the United States. Many had lost property through nationalisation, and some resented the repression that followed the revolution. Exile groups organised political campaigns and supported the Bay of Pigs invasion in April 1961, which failed. From abroad, they criticised the regime and presented Castro's government as a repressive one, which kept the question of its legitimacy alive. The Bay of Pigs invasion was presented by the government as proof that the revolution faced foreign enemies.",
+                        "answer": "The political changes introduced after 1959 prompted opposition from Cubans who fled to the United States. Many had left after Castro took power, and the government had nationalised American-owned industries. The repression that followed included the arrest of hundreds of counter-revolutionaries, many of whom were executed. About 1,400 American-trained exiles living in Miami joined the Bay of Pigs invasion, which the CIA launched on 17 April 1961. The exiles were led by José Miró Cardona, and they surrendered after less than a day of fighting.",
                         "feedback": "Outlines exile opposition, identifies who was involved, why they opposed the political changes and the repression, and an accurate example. The answer is focused on one form of opposition.",
                         "band": 2
                       },
@@ -24579,7 +24579,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-3-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Exiles in the United States opposed Castro's government after 1959. Many had lost property through nationalisation, which gave them a clear reason to oppose the regime. Some supported the Bay of Pigs invasion.",
+                        "answer": "Exiles in the United States opposed Castro's government after 1959. Many had left after Castro took power, and the government had nationalised American-owned industries. Some supported the Bay of Pigs invasion.",
                         "feedback": "Identifies exile opposition and one example, but does not explain fully why exiles opposed the regime or how their actions affected it.",
                         "band": 1
                       },
@@ -24691,7 +24691,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-3-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The 1959 agrarian reform law changed land ownership in Cuba by limiting the size of private estates. Land above the permitted limit was taken by the state and redistributed to peasants or organised into state farms. The land reforms were part of the wider economic changes that followed the revolution, which also included nationalisation of foreign-owned businesses. The reform reduced the power of large landowners and gave many rural families access to land and a more secure income, although it also weakened private farming. This reduced the power of the old landowning class.",
+                        "answer": "The 1959 agrarian reform law changed land ownership in Cuba by limiting the size of private estates. Land above the permitted limit was taken by the state and redistributed to peasants or organised into state farms. The land reforms were part of the wider economic changes that followed the revolution, which also included nationalisation of foreign-owned businesses. The reform reduced the power of large landowners and gave many rural families access to land. This reduced the power of the old landowning class.",
                         "feedback": "Explains the limit on holdings, the redistribution of excess land and the effect on large owners and rural families, and places the law within the wider economic changes and nationalisation.",
                         "band": 3
                       },
@@ -24699,7 +24699,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-3-3-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The 1959 agrarian reform law limited large landholdings in Cuba. Land was given to peasants, which gave some rural families a secure income. Land reforms were part of the economic changes after 1959.",
+                        "answer": "The 1959 agrarian reform law limited large landholdings in Cuba. Land was given to peasants, which gave some rural families land of their own. Land reforms were part of the economic changes after 1959.",
                         "feedback": "Identifies the limit on landholdings and one effect on peasants, but does not explain the change in ownership clearly.",
                         "band": 2
                       },
@@ -24811,7 +24811,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-3-4-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The 1961 Literacy Campaign was a national programme in which volunteers, many of them students, were sent to teach people to read and write. Teachers worked in rural areas and urban districts where many adults had received little schooling before 1959. The government declared that illiteracy had been largely eliminated within about a year. The campaign changed education in Cuba by making basic literacy a national goal and by showing that schooling could reach people who had previously been excluded from it. It was followed by the expansion of schools that made education free and widely available.",
+                        "answer": "The 1961 Literacy Campaign was a national programme in which volunteers, many of them students, were sent to teach people to read and write. Urban teachers were placed in rural environments. Many of the volunteers were aged between 10 and 19 and left school to work in the countryside. By 22 December 1961 about 707,000 Cubans had become literate, and the campaign made basic literacy a national goal. It showed that schooling could reach people who had previously been excluded from it. Education became accessible to a much larger segment of the population after 1959.",
                         "feedback": "Outlines the aims and features of the campaign accurately and explains its change to education in Cuba.",
                         "band": 2
                       },
@@ -24937,7 +24937,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Cuba used several strategies to support revolutionary movements after 1959. One was to train and arm guerrilla fighters, as in Bolivia in 1967, when Ernesto Che Guevara led a campaign that ended in failure. A second was to send Cuban personnel abroad, most notably combat troops to Angola from late 1975, where they supported the MPLA in its struggle for power. These strategies show that Cuba's foreign policy combined encouragement of insurgency with direct military involvement. Both reflected the aim of spreading revolution, although each carried costs for a small island state that was also dependent on Soviet support.",
+                        "answer": "Cuba used several strategies to support revolutionary movements after 1959. One was to back armed insurgency abroad, as in Bolivia in 1967, when Ernesto Che Guevara, who had trained in Cuba, led a guerrilla group that was defeated and captured that October. A second was to send Cuban personnel abroad, most notably combat troops to Angola from November 1975, where they helped the MPLA keep hold of Luanda. These strategies show that Cuba's foreign policy combined encouragement of insurgency with direct military involvement. Both reflected the aim of spreading revolution, although each carried costs for a small island state.",
                         "feedback": "Outlines two strategies with accurate examples and explains what they show about Cuba's foreign policy.",
                         "band": 2
                       },
@@ -24945,7 +24945,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-4-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Cuba trained guerrilla fighters, as in Bolivia in 1967. It also sent combat troops to Angola to support a revolutionary government, which extended its influence in Africa. Both actions were part of its wider foreign policy.",
+                        "answer": "Cuba backed a guerrilla group in Bolivia in 1967, led by Ernesto Che Guevara. It also sent combat troops to Angola to support the MPLA government. Both actions were part of its wider foreign policy.",
                         "feedback": "Identifies two strategies with examples but does not explain their purpose.",
                         "band": 1
                       },
@@ -24953,7 +24953,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-4-1-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Cuba sent guerrilla trainers and troops to support revolution in other countries.",
+                        "answer": "Cuba sent guerrilla leaders and troops to support revolution in other countries.",
                         "feedback": "Makes a general statement about Cuban support for revolution.",
                         "band": 1
                       }
@@ -25045,7 +25045,7 @@
                     ],
                     "markerNotes": [
                       "Explains the effect on Cuba's relationship with the Soviet Union, not only what happened in the crisis",
-                      "Uses Cuba's exclusion from the negotiations as evidence of dependence",
+                      "Uses the settlement between Moscow and Washington as evidence of Cuba's dependence",
                       "Links the crisis to the wider Cold War context"
                     ],
                     "commonStudentErrors": [
@@ -25058,7 +25058,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-4-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Cuban Missile Crisis of October 1962 showed Cuba how dependent its foreign policy was on the Soviet Union. Soviet missiles placed in Cuba brought the superpowers close to nuclear war, and when Moscow agreed with Washington to remove them, Cuba was not part of the negotiations. Havana's leaders resented this, because Cuba's security had become subject to a deal between the two superpowers. The crisis therefore strained the relationship, although Cuba remained dependent on Soviet support for the rest of the Cold War. The episode also made Cuba's leaders more aware of their dependence on Moscow.",
+                        "answer": "The Cuban Missile Crisis of October 1962 showed Cuba how dependent its foreign policy was on the Soviet Union. Soviet missiles placed in Cuba brought the superpowers close to nuclear war. When Moscow announced that the missiles would be removed, the settlement was reached at the level of the White House and the Kremlin, and the United States gave a guarantee that it would not attack Cuba. Cuba's security was therefore addressed in a deal between the two superpowers, which strained the relationship with Moscow. The crisis showed the limits of Cuba's position within the Cold War.",
                         "feedback": "Explains how the crisis exposed Cuba's dependence and strained its relationship with Moscow, with accurate detail.",
                         "band": 3
                       },
@@ -25066,7 +25066,7 @@
                         "id": "prompt-mh-12-national-studies-cuba-1940-1991-4-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Cuban Missile Crisis showed Cuba's dependence on the Soviet Union. Cuba was left out when Moscow and Washington settled the dispute over the missiles, which caused resentment in Havana and weakened trust between the two allies.",
+                        "answer": "The Cuban Missile Crisis showed Cuba's dependence on the Soviet Union. The dispute over the missiles was settled between Moscow and Washington, and the United States gave a guarantee that it would not attack Cuba.",
                         "feedback": "Identifies the crisis and one effect on Cuba, but explains the effect only briefly.",
                         "band": 2
                       },
@@ -56168,7 +56168,7 @@
                         "id": "prompt-mh-hsc-2023-19a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Aung San's negotiations with Britain in 1947 were a major step towards independence for Burma. In January 1947 he reached the Aung San-Attlee Agreement with the British Labour government. This agreement accepted that Burma would become independent and set up a transitional executive council in which Aung San was the leading Burmese figure. In February 1947 he also reached the Panglong Agreement with Shan, Kachin and Chin leaders, which promised autonomy to these peoples within a union. Although Aung San was assassinated in July 1947, the settlements he negotiated shaped the independent state that was created in January 1948.",
+                        "answer": "Aung San's negotiations with Britain in 1947 were a major step towards independence for Burma. In January 1947 he reached the Aung San-Attlee Agreement with Clement Attlee. This agreement accepted the terms of Burmese independence and provided for Aung San to become counsellor for defence on the Executive Council. In February 1947 he also reached the Panglong Agreement with Shan, Kachin and Chin leaders, which promised full autonomy to these peoples within a united independent Burma. Although Aung San was assassinated in July 1947, the settlements he negotiated shaped the independent state that was created in January 1948.",
                         "feedback": "Explains the content accurately with specific evidence and clear links between points. Uses keywords correctly, so it earns full marks.",
                         "band": 3
                       },
@@ -56176,7 +56176,7 @@
                         "id": "prompt-mh-hsc-2023-19a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Aung San negotiated with Britain in 1947, and the Aung San-Attlee Agreement accepted that Burma would become independent. This was a key step towards independence, but the answer gives little detail on how the agreement was reached or what it required of either side.",
+                        "answer": "Aung San negotiated with Britain in 1947, and the Aung San-Attlee Agreement accepted the terms of Burmese independence. This was a key step towards independence, but the answer gives little detail on how the agreement was reached or what it required of either side.",
                         "feedback": "Gives an accurate point with a basic explanation and limited evidence. This earns partial credit for understanding.",
                         "band": 2
                       },
@@ -56473,7 +56473,7 @@
                         "id": "prompt-mh-hsc-2025-19a-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "U Nu's government faced an armed challenge from the Communist Party of Burma, which launched a rebellion in March 1948, only months after independence. The communists sought to overthrow the new state by force. A second challenge came from ethnic minorities. In January 1949 the Karen National Union took up arms, because many minority groups believed that the promises of autonomy made at Panglong were not being kept. The insurgency meant that the government had to commit large resources to security, and its ability to pursue reconstruction and stable government was weakened. Both challenges show how quickly the new state faced armed opposition.",
+                        "answer": "U Nu's government faced an armed challenge from the Communist Party of Burma, which launched a rebellion in April 1948, only months after independence. A second challenge came from ethnic minorities. In January 1949 the Karen National Union rebelled after Smith Dun, an ethnic Karen army chief of staff, was replaced by Ne Win. The insurgency meant that the government had to commit large resources to security, and its ability to pursue reconstruction and stable government was weakened. Both challenges show how quickly the new state faced armed opposition.",
                         "feedback": "Explains the content accurately with specific evidence and clear links between points. Uses keywords correctly, so it earns full marks.",
                         "band": 2
                       },
@@ -57189,7 +57189,7 @@
                         "id": "prompt-mh-hsc-2020-19c-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "After 1962 the Tatmadaw controlled government institutions, which limited civilian political life. Army officers held key positions in the administration, and the military state merged party and government under the Burma Socialist Programme Party. As the only legal party, it dominated elections and public institutions, so civilians could not organise independent political opposition. Critics, students and opposition figures faced arrest and censorship, which discouraged public debate. The result was a political system in which military rule was maintained and civilian participation was narrowly restricted. This pattern showed that the army, rather than elected representatives, held the key levers of state.",
+                        "answer": "After 1962 the Tatmadaw controlled government institutions, which limited civilian political life. The Revolutionary Council, formed by Ne Win and senior officers, made all remaining institutions dependent on the council and imposed direct government control over legal, cultural and educational institutions as well as all publishing. The Burma Socialist Programme Party became the only legal party, as all other parties were banned by law, so civilians could not organise independent political opposition. Control of publishing restricted public debate. The result was a political system in which military rule was maintained and civilian participation was narrowly restricted. This pattern showed that the army, rather than elected representatives, held the key levers of state.",
                         "feedback": "Explains the content accurately with specific evidence and clear links between points. Uses keywords correctly, so it earns full marks.",
                         "band": 3
                       },
@@ -57197,7 +57197,7 @@
                         "id": "prompt-mh-hsc-2020-19c-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Tatmadaw controlled government after 1962, which limited the role of civilians in politics. Its control over the Burma Socialist Programme Party restricted political opposition. This made it hard for civilian leaders to take part freely, although the answer does not name specific restrictions.",
+                        "answer": "The Tatmadaw controlled government after 1962, which limited the role of civilians in politics. The Burma Socialist Programme Party became the only legal party, which restricted political opposition. This made it hard for civilian leaders to take part freely, although the answer does not name specific restrictions.",
                         "feedback": "Gives an accurate point with a basic explanation and limited evidence. This earns partial credit for understanding.",
                         "band": 2
                       },
@@ -57484,7 +57484,7 @@
                         "id": "prompt-mh-hsc-2020-19b-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Economic hardship was a major grievance behind the 8888 Uprising. Living standards had fallen under state control of the economy, and the sudden withdrawal of large banknote denominations in 1987 wiped out many people's savings. A second grievance was the one-party rule of the Burma Socialist Programme Party, which had suppressed dissent for decades. Students were among the most active participants, because they wanted political freedom and better opportunities. Together, these grievances turned local protests into a national uprising in 1988. These grievances were widely felt across the country.",
+                        "answer": "Economic mismanagement was a major grievance behind the 8888 Uprising. The demonetisation of the 25, 35 and 75 kyat notes, announced by Ne Win, wiped out many people's savings. A second grievance was the one-party rule of the Burma Socialist Programme Party, which had governed as a totalitarian one-party state since the 1962 military coup. Students were among the most active participants, because they demanded multi-party democracy. Together, these grievances fuelled nationwide protests that peaked in August 1988. These grievances were widely felt across the country.",
                         "feedback": "Explains the content accurately with specific evidence and clear links between points. Uses keywords correctly, so it earns full marks.",
                         "band": 2
                       },
@@ -57492,7 +57492,7 @@
                         "id": "prompt-mh-hsc-2020-19b-n4-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Economic hardship made many people angry with the government in 1988. Students also protested against the government's control of political life. The answer names these grievances without explaining how they led to the 8888 Uprising or how widely they were felt across the country.",
+                        "answer": "Economic mismanagement made many people angry with the government in 1988. Students also protested against the government's control of political life. The answer names these grievances without explaining how they led to the 8888 Uprising or how widely they were felt across the country.",
                         "feedback": "Gives an accurate point with a basic explanation and limited evidence. This earns partial credit for understanding.",
                         "band": 1
                       },
@@ -57660,7 +57660,7 @@
                         "id": "prompt-mh-hsc-2022-19a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The State Law and Order Restoration Council took control of Burma after the army seized power in a coup on 18 September 1988. The army used the disorder of the 8888 Uprising as its justification for intervening. Saw Maung led the council, which dissolved the existing structures of government and declared that it would restore order. Troops suppressed the protests violently, and the Tatmadaw's control over the state was re-established. SLORC then governed as the direct instrument of the army. Its formation also ended the authority of the Burma Socialist Programme Party, although the army kept control of the state.",
+                        "answer": "The State Law and Order Restoration Council took control of Burma after the army seized power in a coup on 18 September 1988. Its formation signalled its aim of restoring order. Saw Maung led the council, which abolished all organs of state power formed under the 1974 constitution. Soldiers shot hundreds of protesters and killed an estimated 3,000 people in the following weeks, and direct military rule was established. It also terminated the government of the Burma Socialist Programme Party that it replaced.",
                         "feedback": "Explains the content accurately with specific evidence and clear links between points. Uses keywords correctly, so it earns full marks.",
                         "band": 3
                       },
@@ -58022,7 +58022,7 @@
                         "id": "prompt-mh-hsc-2025-19c-n5-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The 1990 general election gave the National League for Democracy a decisive majority of seats, which was a clear rejection of military rule. The party had been founded in 1988 under the leadership of Aung San Suu Kyi, who was already under house arrest when the campaign took place. The result showed that the NLD had broad support across much of the country. Despite this, SLORC refused to transfer power to the elected representatives. Instead, the council insisted that a new constitution must be drafted first. As a result, the NLD was denied the government it had won, and the military kept control of the state.",
+                        "answer": "The 1990 general election gave the National League for Democracy 392 of the 492 seats, a decisive majority and a clear rejection of military rule. The party was led by Aung San Suu Kyi, who had been under house arrest since 20 July 1989 when the campaign took place. Despite this, SLORC refused to recognise the result and kept ruling the country. As a result, the NLD was denied the government it had won, and the military kept control of the state.",
                         "feedback": "Explains the content accurately with specific evidence and clear links between points. Uses keywords correctly, so it earns full marks.",
                         "band": 2
                       },
@@ -58030,7 +58030,7 @@
                         "id": "prompt-mh-hsc-2025-19c-n5-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The National League for Democracy won the 1990 general election by a large margin. However, the military refused to hand over power to the party. This meant the election did not lead to democratic government, although the answer does not describe the military's reasons.",
+                        "answer": "The National League for Democracy won the 1990 general election by a large margin. However, the military refused to recognise the result. This meant the election did not lead to democratic government, although the answer does not describe the military's reasons.",
                         "feedback": "Gives an accurate point with a basic explanation and limited evidence. This earns partial credit for understanding.",
                         "band": 1
                       },
@@ -58209,7 +58209,7 @@
                         "id": "prompt-mh-hsc-2021-19c-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Khin Nyunt's roles as head of military intelligence and as prime minister gave him control over both security and public policy. As military intelligence chief he negotiated ceasefires with several ethnic armed organisations, which reduced armed opposition and gave the government room to act on political reform. As prime minister he announced the seven-step roadmap in 2003, committing the government to a National Convention, a new constitution and elections. This showed a more flexible style of army leadership than under Than Shwe. However, the roadmap still kept the military at the centre of the process, so Khin Nyunt changed the method of reform without ending the army's dominance.",
+                        "answer": "Khin Nyunt's roles as head of military intelligence and as prime minister gave him control over both security and public policy. As military intelligence chief he negotiated peace agreements with several ethnic rebel movements, which reduced armed opposition and gave the government room to act on political reform. As prime minister he announced the seven-point roadmap in 2003, committing the government to reconvening the National Convention, which approved a new constitution in 2008. This showed how army leadership chose to manage reform. However, the roadmap still kept the military at the centre of the process, so Khin Nyunt changed the method of reform without ending the army's dominance.",
                         "feedback": "Explains both roles and links each to a specific effect on political reform, with accurate examples and appropriate terms. The final sentence adds a qualification that earns the full mark.",
                         "band": 3
                       },
@@ -58217,7 +58217,7 @@
                         "id": "prompt-mh-hsc-2021-19c-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Khin Nyunt led military intelligence and served as prime minister. He announced a roadmap to democracy in 2003, which kept the army central to political reform, although it also promised a National Convention and elections.",
+                        "answer": "Khin Nyunt led military intelligence and served as prime minister. He announced a roadmap to democracy in 2003, which kept the army central to political reform, although it also recalled the suspended National Convention.",
                         "feedback": "Identifies the roles and one example, but does not explain how the roles shaped the approach to reform beyond listing them.",
                         "band": 2
                       },
@@ -58452,7 +58452,7 @@
                         "id": "prompt-mh-hsc-2024-18a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Karen National Union had fought for autonomy since 1949 and rejected a central state that it saw as controlled by the majority Burman population. After 1990 its leaders refused offers of partial recognition, because the government would not accept federal arrangements that protected Karen territory and rights. Military offensives, forced labour and the displacement of villagers deepened grievances and kept ethnic tensions high. Some groups regarded the ceasefire agreements as temporary, so they continued their armed struggle to press for autonomy and to protect their communities. These separatist uprisings were sustained by both historical grievance and present threats.",
+                        "answer": "The Karen National Union launched its armed campaign in early 1949 and at first aimed for independence. From 1976 it called for a federal system instead. After 1990 a breakaway group, the Democratic Karen Buddhist Army, agreed a ceasefire with the government, but the Karen National Union kept fighting, so ceasefire agreements did not end the armed struggle for some groups. Ethnic tensions remained high, and the Karen National Union continued its armed struggle to press for autonomy and to protect their communities. These separatist uprisings were sustained by both historical grievance and present threats.",
                         "feedback": "Gives several linked reasons, each explained in terms of the demand for autonomy, and uses a specific example with accurate terms. The final sentence draws the reasons together.",
                         "band": 3
                       },
@@ -58460,7 +58460,7 @@
                         "id": "prompt-mh-hsc-2024-18a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Karen National Union wanted autonomy and opposed central government control. Military attacks and unmet demands kept its armed struggle going after 1990, so ethnic tensions remained unresolved, and the government would not offer a federal settlement.",
+                        "answer": "The Karen National Union wanted autonomy and a federal system. Unmet demands for autonomy kept its armed struggle going after 1990, so ethnic tensions remained unresolved.",
                         "feedback": "Identifies one reason and a basic example, but the link between the reason and the continuation of the struggle is not fully explained.",
                         "band": 2
                       },
@@ -58468,7 +58468,7 @@
                         "id": "prompt-mh-hsc-2024-18a-n3-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Karen National Union wanted autonomy from the central government.",
+                        "answer": "The Karen National Union fought an armed campaign from 1949 and later called for a federal system.",
                         "feedback": "Identifies a group and its aim but does not explain why it continued the armed struggle after 1990.",
                         "band": 1
                       }
@@ -58634,7 +58634,7 @@
                         "id": "prompt-mh-hsc-2025-19b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "In August and September 2007, Buddhist monks led protests against rising fuel prices and the economic failures of the military government, forming the Saffron Revolution. Buddhism remained central to ordinary life, and monks drew on the moral authority of the Sangha, which gave ordinary people confidence to join the demonstrations and made the protests large and visible. The government responded with arrests, beatings and raids on monasteries, which showed that the state would act against religious leaders who challenged it. This episode shows that religion in the Burmese state was both a source of legitimacy for the regime and a potential threat to its authority.",
+                        "answer": "In August 2007 the government removed fuel subsidies, causing a sudden rise in fuel prices. From September, thousands of Buddhist monks led protests against the military government, which became known as the Saffron Revolution. Buddhism remained central to ordinary life, and monks drew on the moral authority of the Sangha, which gave ordinary people confidence to join the demonstrations and made the protests large and visible. The government responded with arrests, beatings and raids on monasteries, which showed that the state would act against religious leaders who challenged it. This episode shows that religion in the Burmese state was both a source of legitimacy for the regime and a potential threat to its authority.",
                         "feedback": "Explains how monks challenged the government through their moral authority, supported by the government's response. The terms are used accurately and the final sentence draws the point together.",
                         "band": 3
                       },
