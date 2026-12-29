@@ -1,3 +1,10 @@
+## [Unreleased] - 2026-12-29 (Modern History: source-based questions for the Core Study and Change options)
+
+- **Changed (questions, DATA_VERSION 2.141.0).** The 91 Year 12 dot points in Democracy and dictatorship 1919–1939 (10) and the six Change in the modern world options (81) had 25-mark essays. The real paper asks source-based questions in these sections, so each of those dot points now has a 12-mark source-based question instead: Sources C and D for the Core Study, Source A for the Change options, each source a labelled "Hypothetical:" invented extract. The 4-mark revision questions are unchanged.
+- **Kept.** Peace and conflict and National studies stay as 25-mark essays, which match the real paper. Historical concepts and skills keeps its 25-mark essays.
+- **Not yet checked.** The facts in the new samples and guides have not yet been checked against web sources; that is the next step.
+
+
 # HSC AI Evaluator - Change Log
 
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
