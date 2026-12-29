@@ -37836,7 +37836,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-the-pacific-1937-1951-1-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The US imposed an oil embargo in August 1941 mainly because Japan had occupied southern Indochina in July. The occupation gave Japan bases to threaten Malaya and the Dutch East Indies, and it alarmed Washington, which had already protested Japanese expansion in the Pacific for years. In response, the US and British governments froze Japanese assets, and the US then cut off oil exports. Japan imported most of its oil from the US, so the embargo threatened the navy's fuel reserves and Japan's war in China. The US hoped the embargo would force Japan to withdraw from Indochina and China.",
+                        "answer": "The US imposed an oil embargo in August 1941 mainly because Japan had occupied southern Indochina in July. The occupation gave Japan air and naval bases in Indochina, and it alarmed Washington. In response, the US and British governments froze Japanese assets, and the US then cut off oil exports. The embargo cut off nearly 90 percent of Japan's imported oil, which threatened the navy's fuel reserves and Japan's war in China. The US hoped the embargo would force Japan to withdraw its occupation troops from Southeast Asia.",
                         "feedback": "Explains the cause clearly by linking the Indochina occupation and the freezing of assets to the embargo, and it gives the purpose of the measure with accurate detail.",
                         "band": 3
                       },
@@ -37844,7 +37844,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-the-pacific-1937-1951-1-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The US wanted to pressure Japan after it occupied southern Indochina. An oil embargo was intended to weaken Japan's navy and its war in China, though it also increased tension in the Pacific.",
+                        "answer": "The US wanted to pressure Japan after it occupied southern Indochina. An oil embargo was intended to pressure Japan to withdraw its troops from Southeast Asia, though it also increased tension in the Pacific.",
                         "feedback": "Identifies the Indochina occupation as the cause and gives one purpose for the embargo, but the explanation is brief and does not link the freezing of assets to the decision.",
                         "band": 2
                       },
@@ -38027,7 +38027,7 @@
                         "id": "prompt-mh-hsc-2021-14a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Co-Prosperity Sphere was Japan's plan for a self-sufficient economic bloc in East Asia. It presented the war as liberating Asia from Western colonialism, which helped justify the conquest of territories held by Britain, France and the Netherlands. In practice, it was designed to secure resources such as oil, rubber and tin for Japan's industry and war effort. Japan's leaders hoped that the Sphere would win the support of colonised peoples, though local populations often experienced Japanese rule as harsh. It also justified the seizure of resources that Japanese planners considered essential to Japan's war aims.",
+                        "answer": "The Co-Prosperity Sphere was Japan's plan for a self-sufficient bloc in Asia governed by Japanese leadership. It presented the war as liberating Asia from Western colonialism, which helped justify the conquest of territories held by Western colonial powers, such as the Dutch East Indies and Malaya. In practice, it was designed to secure resources such as oil, rubber and tin for Japan's war effort. Japan's leaders hoped that the Sphere would win the support of colonised peoples, though local populations often experienced Japanese rule as harsh. It also justified the seizure of resources that Japanese planners considered essential to Japan's war aims.",
                         "feedback": "Explains both the ideological and the economic purposes of the Sphere, and it ties them to Japan's war aims with accurate detail and a clear view of how it was received.",
                         "band": 3
                       },
@@ -38768,7 +38768,7 @@
                         "id": "prompt-mh-hsc-2020-14a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Island hopping was the Allied strategy of capturing selected Pacific islands while bypassing heavily defended ones. Its purpose was to move steadily closer to Japan, cut Japanese supply lines and establish airfields from which bombers could reach Japanese cities. Forces under MacArthur and Nimitz advanced along two routes, which kept pressure on Japan across the Pacific. Bypassed garrisons were left isolated and could not be resupplied, so they posed little threat to the Allied advance. It also reduced the number of costly assaults that would otherwise have been needed.",
+                        "answer": "Island hopping was the Allied strategy of capturing selected Pacific islands while bypassing heavily defended ones. Its purpose was to move steadily closer to Japan, isolate Japanese strongholds and establish airfields from which bombers could reach the Japanese mainland. MacArthur and Nimitz pushed for an assault on the Philippines, and the US pursued a two-pronged offensive across the central and southwest Pacific to roll back the Japanese advance. As Japanese strongholds were isolated, their defenders were left to weaken from starvation and disease.",
                         "feedback": "Explains several purposes, including bypassing, cutting supply lines and establishing bases for bombing, with accurate detail about the two commands and a clear link to the Allied advance.",
                         "band": 3
                       },
@@ -38776,7 +38776,7 @@
                         "id": "prompt-mh-hsc-2020-14a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Island hopping meant capturing key Pacific islands and bypassing others. It allowed the Allies to move closer to Japan and reach its cities with bombers. The strategy also isolated Japanese garrisons on the islands that were bypassed.",
+                        "answer": "Island hopping meant capturing key Pacific islands and bypassing others. It allowed the Allies to move closer to Japan and reach the Japanese mainland with bombers. The strategy also isolated Japanese garrisons on the islands that were bypassed.",
                         "feedback": "Identifies bypassing and the reach towards Japan, with some supporting detail, but does not explain the purpose of establishing bases in full or name the commands.",
                         "band": 2
                       },
@@ -39785,7 +39785,7 @@
                     "question": "Describe how the loss of merchant shipping weakened Japan's war effort by 1945.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student's notes on the Pacific war record that Allied submarines sank many Japanese cargo ships in 1944 and 1945.",
+                    "scenario": "Hypothetical: A student's notes on the Pacific war record that Allied submarines sank many Japanese cargo ships during the Pacific war.",
                     "markingCriteria": "4 marks: Describes clearly how the loss of merchant shipping weakened Japan's war production and fighting capacity, with accurate detail on the Allied campaign at sea\n3 marks: Describes how the loss of shipping affected Japan's war effort, with some relevant detail\n2 marks: Identifies the loss of shipping and describes one effect on Japan\n1 mark: Makes a general statement about Japan's naval position",
                     "keywords": [
                       "Japanese defeat",
@@ -39800,7 +39800,7 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Describe asks for accurate detail on cause and effect, so the strongest answers explain how lost shipping reduced oil and materials",
+                      "Describe asks for accurate detail on cause and effect, so the strongest answers explain how lost shipping reduced Japan's oil supply",
                       "Linking the Allied campaign at sea to Japan's wider war effort separates a clear answer from a general one"
                     ],
                     "commonStudentErrors": [
@@ -39812,15 +39812,15 @@
                         "id": "prompt-mh-hsc-2019-14b-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Losses of merchant shipping were one of the reasons for the Japanese defeat. Allied submarines sank a large share of Japanese cargo ships, which cut the flow of oil and raw materials from Southeast Asia to Japan's factories. Without enough shipping, Japan could not supply its army and navy or keep war production at the levels needed. The effects were felt most sharply in fuel supplies for ships and aircraft. Shortages of fuel and materials weakened the Japanese war effort by 1945, and the Allied advantage at sea made defeat more likely.",
-                        "feedback": "Describes the mechanism by which shipping losses cut oil and materials and weakened the war effort, linked to the Japanese defeat with accurate detail on Allied submarines.",
+                        "answer": "Losses of merchant shipping were one of the reasons for the Japanese defeat. American submarines sank more than a thousand Japanese merchant ships, which halted Japan's oil imports. Over the conflict, American submarines attacked 4,112 merchant ships. Without enough shipping, Japan could not supply its army and navy or keep war production at the levels needed. Japan was forced to park many of its carriers and battleships. Shortages of fuel weakened the Japanese war effort by 1945, and the Allied advantage at sea made defeat more likely.",
+                        "feedback": "Describes the mechanism by which shipping losses halted oil imports and weakened the war effort, linked to the Japanese defeat with accurate detail on Allied submarines.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-hsc-2019-14b-n4-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Allied submarines sank many Japanese cargo ships, which cut Japan's supply of oil and raw materials. This made it harder for the army and navy to keep fighting, and it weakened Japan's war production.",
+                        "answer": "American submarines sank many Japanese merchant ships, which halted Japan's oil imports. This made it harder for the army and navy to keep fighting, and it weakened Japan's war production.",
                         "feedback": "Identifies the cause and one effect, but does not extend the explanation to the Japanese defeat as a whole.",
                         "band": 1
                       },
@@ -40057,8 +40057,8 @@
                         "id": "prompt-mh-hsc-2020-14b-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Allied occupation of Japan produced a post-war constitution that changed the Emperor's role in government. It described the Emperor as a symbol of the State and of the unity of the people, while sovereignty was placed with the people rather than with the Emperor. The Emperor no longer held the political authority he had exercised before 1945, and his acts in matters of state were limited to those the constitution specified. Drafted under MacArthur's direction, the constitution kept the institution in place, so the change was mainly one of legal power rather than of the Emperor's presence.",
-                        "feedback": "Describes the constitutional change to the Emperor's role and links it to the occupation, with accurate detail on sovereignty and the limits on his acts.",
+                        "answer": "The Allied occupation of Japan produced a post-war constitution that changed the Emperor's role in government. It described the Emperor as a symbol of the State, while sovereignty was placed with the people rather than with the Emperor. The surrender terms required that the Emperor hold no real governmental authority, and the Matsumoto draft that kept his political supremacy was rejected. Drafted under MacArthur's direction, the constitution kept the institution in place, so the change was mainly one of legal power rather than of the Emperor's presence.",
+                        "feedback": "Describes the constitutional change to the Emperor's role and links it to the occupation, with accurate detail on sovereignty and the limits on his power.",
                         "band": 2
                       },
                       {
@@ -45382,7 +45382,7 @@
                     ],
                     "markerNotes": [
                       "Explains the reasons for support using containment and the domino theory",
-                      "Notes Diem's authoritarian methods as a tension within the policy"
+                      "Notes Diem's inflexible conduct as a tension within the policy"
                     ],
                     "commonStudentErrors": [
                       "Describes the Diem government without explaining why the United States backed it",
@@ -45393,7 +45393,7 @@
                         "id": "prompt-mh-hsc-2020-13a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "US policy towards South Vietnam before 1964 rested on containment, the idea that communism had to be checked in Asia. Eisenhower's domino theory suggested that losing Vietnam would threaten its neighbours, so Washington saw the non-communist government of Ngo Dinh Diem as essential. The United States gave Diem substantial aid and military training after 1954, and SEATO offered a regional framework of protection. Diem's authoritarian methods caused concern, but his anti-communist credentials led Washington to continue its support. The relationship was therefore based on fear of communist expansion rather than on confidence in Diem himself.",
+                        "answer": "US policy towards South Vietnam before 1964 rested on containment, the strategy of blocking the expansion of Soviet influence. Eisenhower's domino theory suggested that losing Vietnam would threaten its neighbours, so Washington saw the non-communist government of Ngo Dinh Diem as essential. The United States gave Diem economic and military aid after 1954, and SEATO offered a regional framework of protection. Diem's inflexible conduct caused concern in Washington, but his anti-communist credentials led Washington to continue its support. The United States therefore supported Diem out of fear of communist expansion rather than confidence in him.",
                         "feedback": "Explains the reasons for support with accurate, linked evidence of containment, the domino theory and SEATO, and notes the tension created by Diem's methods. This earns full marks.",
                         "band": 3
                       },
@@ -45825,7 +45825,7 @@
                         "id": "prompt-mh-hsc-2021-13a-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The National Liberation Front combined nationalism and communism to mobilise support in South Vietnam. Its programme called for national independence and reunification, which appealed to people who opposed foreign domination and the Saigon government. Communist organisation, however, gave the NLF its leadership and discipline, and its links with Hanoi, under Ho Chi Minh, provided direction and supplies. Communist ideology also shaped its political and land policies in the areas it controlled. The NLF therefore drew strength from popular nationalism, while communism provided the structure that allowed this nationalism to be sustained in war.",
+                        "answer": "The National Liberation Front combined nationalism and communism to motivate support in South Vietnam. Its programme called for national independence and reunification, which appealed to people who opposed foreign domination and the Saigon government. Communist organisation, however, gave the NLF its leadership and discipline, and its links with the North Vietnamese Lao Dong Party provided direction. Its programme also called for the abolition of the system of American military advisers and all foreign military bases. The NLF therefore drew strength from popular nationalism, while communism provided the structure that allowed this nationalism to be sustained in war.",
                         "feedback": "Explains how the two forces combined to motivate the NLF, with specific evidence from its programme and its links with Hanoi. This earns full marks.",
                         "band": 3
                       },
@@ -45943,7 +45943,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-vietnam-cambodia-and-laos-2-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Gulf of Tonkin Resolution of August 1964 gave President Lyndon Johnson broad authority to use force in Southeast Asia, without a formal declaration of war. This authority marked a turning point in US policy in Vietnam. It allowed a rapid escalation of the conflict, including Operation Rolling Thunder, a sustained bombing campaign against North Vietnam that began in 1965. US combat troops followed in the same year. The resolution therefore did not create the commitment to South Vietnam, but it provided the legal and political basis for a far larger American role in the war.",
+                        "answer": "The Gulf of Tonkin Resolution of August 1964 gave President Lyndon Johnson broad authority to use force in Southeast Asia, without a formal declaration of war. This authority marked a turning point in US policy in Vietnam. It allowed a rapid escalation of the conflict, including Operation Rolling Thunder, a sustained bombing campaign against North Vietnam that began in 1965. US combat troops followed in the same year. The resolution therefore did not create the commitment to South Vietnam, but it provided the legal and political basis for expanded United States involvement in the war.",
                         "feedback": "Explains the resolution as the basis for escalation, with accurate links to Rolling Thunder and the 1965 troop deployments. This earns full marks.",
                         "band": 3
                       },
@@ -46060,7 +46060,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-vietnam-cambodia-and-laos-2-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "North Vietnam's relations with China and the USSR were central to the supply of weapons to its forces. China provided aid, engineers and anti-aircraft units after the bombing began in 1965, while the USSR supplied more advanced air defence systems and modern fighter aircraft. The Sino-Soviet split meant that the two powers competed for influence in Hanoi, which allowed North Vietnam to draw aid from both. However, the rivalry also limited its freedom, because each patron had strategic interests of its own. North Vietnam therefore gained vital support while trying to protect its independence.",
+                        "answer": "North Vietnam's relations with China and the USSR affected the supply of weapons to its forces. China provided aid and engineering troops after the sustained American bombing began in 1965, while the USSR supplied air defence missiles. The Sino-Soviet split meant that the two powers competed for influence in Hanoi, which allowed North Vietnam to draw aid from both. However, the split also forced Hanoi to choose between Beijing and Moscow. North Vietnam therefore gained vital support while trying to protect its independence.",
                         "feedback": "Explains how the Sino-Soviet split shaped the flow of aid and the limits it placed on independence, with specific evidence from both patrons. This earns full marks.",
                         "band": 3
                       },
@@ -46240,7 +46240,7 @@
                         "id": "prompt-mh-hsc-2021-13b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The National Liberation Front relied on guerrilla warfare to fight both American and South Vietnamese forces. Its tactics included ambushes, sabotage and the assassination of local officials, which weakened government control of rural areas. Local units drew on village networks to hide and resupply, and the tunnels at Cu Chi allowed fighters to survive intense American operations. Supplies and reinforcements arrived through the Ho Chi Minh Trail, which crossed Laos and Cambodia. These tactics allowed the NLF to sustain the insurgency despite heavy losses in battle.",
+                        "answer": "The main tactics used by the National Liberation Front against both American and South Vietnamese forces were guerrilla warfare. Its tactics included ambushes and raids on depots and airfields, which made government control of rural areas harder. Many of its weapons, including booby traps and mines, were homemade in villages, and the tunnels at Cu Chi allowed fighters to survive intense American operations. Supplies and reinforcements arrived through the Ho Chi Minh Trail, which ran through Laos. These tactics allowed the NLF to sustain the insurgency over many years.",
                         "feedback": "Outlines several specific tactics and links them to the logistics and bases that sustained them. This earns full marks.",
                         "band": 2
                       },
@@ -46248,7 +46248,7 @@
                         "id": "prompt-mh-hsc-2021-13b-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The NLF used guerrilla tactics such as ambushes and sabotage. It also relied on the Ho Chi Minh Trail for supplies. This outlines the tactics but does not explain why they were effective.",
+                        "answer": "The NLF used guerrilla tactics such as ambushes and raids. It also relied on the Ho Chi Minh Trail for supplies. This outlines the tactics but does not explain why they were effective.",
                         "feedback": "Identifies two relevant tactics with limited detail, so it earns a middle band.",
                         "band": 1
                       },
@@ -46409,7 +46409,7 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Explains the link between the offensive, the credibility gap and public opinion",
+                      "Explains the link between the offensive and public opinion",
                       "Uses Johnson's response as evidence of the effect on policy"
                     ],
                     "commonStudentErrors": [
@@ -46421,8 +46421,8 @@
                         "id": "prompt-mh-hsc-2023-13a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Tet Offensive of January 1968 changed American public opinion by showing that communist forces could attack cities across South Vietnam. Television images of fighting in Saigon and Hue contradicted official statements that the war was being won. This widened the credibility gap between the government and the public. Although the Viet Cong suffered heavy losses, the attacks made many Americans doubt the war effort. The resulting decline in support contributed to Lyndon Johnson's decision not to seek re-election and to his partial halt of the bombing.",
-                        "feedback": "Explains the effect of Tet on opinion through the credibility gap and links it to Johnson's decisions, with accurate evidence. This earns full marks.",
+                        "answer": "The Tet Offensive of January 1968 affected American public opinion by showing that communist forces could attack cities across South Vietnam. Reports and images of fighting in Saigon and Hue shocked Americans, after officials had claimed that the end of the war was in sight. This eroded support for the war effort. Although the Viet Cong suffered heavy losses, the attacks made many Americans doubt the war effort. Lyndon Johnson then limited the bombing of North Vietnam and announced that he would not seek re-election.",
+                        "feedback": "Explains the effect of Tet on opinion and links it to Johnson's decisions, with accurate evidence. This earns full marks.",
                         "band": 3
                       },
                       {
@@ -46591,7 +46591,7 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Explains the purpose of defoliation and the lasting effects of dioxin",
+                      "Explains the purpose of defoliation and the presence of dioxin",
                       "Links the spraying to a deliberate military policy"
                     ],
                     "commonStudentErrors": [
@@ -46603,15 +46603,15 @@
                         "id": "prompt-mh-hsc-2025-13b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Agent Orange was a herbicide sprayed during Operation Ranch Hand from 1962. Its purpose was defoliation, removing forest and crop cover so that insurgents had less concealment and food. The spraying destroyed large areas of forest and mangroves and damaged soil and waterways. Agent Orange also contained dioxin, a toxic by-product that contaminated the land and water over many years. The effect on the environment was therefore a direct result of a deliberate military policy, and its consequences lasted long after the war ended in 1973.",
-                        "feedback": "Explains the purpose of defoliation and the lasting effect of dioxin, and links both to a deliberate policy. This earns full marks.",
+                        "answer": "Agent Orange was a blend of tactical herbicides sprayed by the US military in Vietnam during Operation Ranch Hand from 1962. Its purpose was defoliation, removing trees and dense tropical foliage that provided enemy cover. The heaviest spraying hit forests and mangroves, including forests near the demarcation zone. Agent Orange also contained traces of dioxin, an unwanted by-product of herbicide production. Agent Orange therefore affected the environment as a direct result of a deliberate military policy, and the spraying ended in 1971.",
+                        "feedback": "Explains the purpose of defoliation and the presence of dioxin, and links both to a deliberate policy. This earns full marks.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2025-13b-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Agent Orange was sprayed to destroy forests and crops. This damaged the environment in many areas of Vietnam and affected local people. It does not explain the role of dioxin or of Operation Ranch Hand.",
+                        "answer": "Agent Orange was sprayed to remove forest cover. This damaged the environment in many areas of Vietnam. It does not explain the role of dioxin or of Operation Ranch Hand.",
                         "feedback": "Identifies the purpose and one effect with limited explanation, so it earns a middle band.",
                         "band": 2
                       },
@@ -46619,7 +46619,7 @@
                         "id": "prompt-mh-hsc-2025-13b-n2-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Agent Orange was a herbicide that destroyed forests in Vietnam.",
+                        "answer": "Agent Orange was a herbicide that removed forest cover in Vietnam.",
                         "feedback": "States one accurate point with no explanation, which earns the lowest mark.",
                         "band": 1
                       }
@@ -46819,10 +46819,10 @@
                   },
                   {
                     "id": "prompt-mh-hsc-2025-13a-n3",
-                    "question": "Explain why the bombing of Cambodia and Laos forced many civilians from their homes.",
+                    "question": "Explain why the bombing of Laos forced many civilians from their homes.",
                     "verb": "EXPLAIN",
                     "totalMarks": 4,
-                    "scenario": "The Ho Chi Minh Trail ran through Laos and Cambodia, and the United States bombed routes and villages in both countries.",
+                    "scenario": "The Ho Chi Minh Trail ran through Laos, and the United States bombed supply routes in Laos and North Vietnamese sanctuary bases in Cambodia.",
                     "markingCriteria": "4 marks: Explains clearly how bombing in Cambodia and Laos displaced civilians, with a specific example and a link to the spread of the war\n3 marks: Explains how bombing displaced civilians in Cambodia or Laos with relevant detail\n2 marks: Identifies bombing in Cambodia or Laos and describes one effect on civilians\n1 mark: Makes a general statement about the war and civilians",
                     "keywords": [
                       "spread of the war",
@@ -46849,7 +46849,7 @@
                         "id": "prompt-mh-hsc-2025-13a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The bombing of Cambodia and Laos was part of the spread of the war, and it forced many civilians from their homes. In Laos, a secret American air war from the mid-1960s destroyed villages and fields across the countryside. Families who lost their homes and crops fled to towns or refugee camps, where they depended on aid. In Cambodia, the bombing that began in 1969 targeted North Vietnamese base areas, but its effects spread across the rural population, many of whom joined the growing number of refugees around Phnom Penh. Bombing therefore made displacement a direct consequence of the war.",
+                        "answer": "The bombing of Laos was part of the spread of the war, and it forced many civilians from their homes. In Laos, a secret American air war that began in 1964 and lasted until 1973 dropped bombs on villages across the countryside. Around 750,000 people, a full quarter of the population, had become refugees. In Cambodia, bombing from March 1969 targeted North Vietnamese sanctuary bases, and B-52s flew 3,875 missions there between March 1969 and May 1970. Bombing therefore made displacement a direct consequence of the war.",
                         "feedback": "The answer gives a clear causal explanation, names Laos and Cambodia with specific detail, and links the bombing to the spread of the war.",
                         "band": 3
                       },
@@ -46857,7 +46857,7 @@
                         "id": "prompt-mh-hsc-2025-13a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Bombing in Cambodia and Laos destroyed villages and farmland as the spread of the war reached rural areas. This forced many civilians to leave their homes, and some became refugees in nearby towns.",
+                        "answer": "Bombing in Laos hit villages as the spread of the war reached rural areas. This forced many civilians to leave their homes, and many became refugees.",
                         "feedback": "The answer identifies bombing and one effect on civilians, but the explanation is brief and does not give specific detail.",
                         "band": 2
                       },
@@ -47090,7 +47090,7 @@
                         "id": "prompt-mh-hsc-2019-13a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The teach-in movement helped the anti-war movements in the United States grow by giving opposition to the war a public and academic platform. The first teach-in was held at the University of Michigan in March 1965, and it brought faculty and students together to debate American policy in Vietnam. Teach-ins spread quickly across campuses, which allowed activists in the Students for a Democratic Society and other groups to reach students who had not yet joined protests. The significance of this development was that opposition became respectable and moved beyond a small radical minority, which laid the foundation for the mass marches of 1969.",
+                        "answer": "The teach-in movement helped the anti-war movements in the United States grow by giving opposition to the war a public and academic platform. The first teach-in was held at the University of Michigan in March 1965, and it brought faculty and students together to debate American policy in Vietnam. Teach-ins spread quickly across campuses, and anti-war faculty worked with student activists, including the Students for a Democratic Society (SDS). The significance of this development was that opposition became respectable and moved beyond a small radical minority, which laid the foundation for the mass marches of 1969.",
                         "feedback": "The answer explains the causal link between teach-ins and growth, uses a specific example and identifies the significance of the development.",
                         "band": 3
                       },
@@ -47098,7 +47098,7 @@
                         "id": "prompt-mh-hsc-2019-13a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Teach-ins were held on campuses from 1965, and they helped anti-war movements reach students. This gave the protests wider support across the United States, although many people still backed the war and its supporters.",
+                        "answer": "Teach-ins were held on campuses from 1965, and they helped anti-war movements reach students. This gave the protests wider support across the United States.",
                         "feedback": "The answer identifies teach-ins and one effect on support, but the explanation is brief and does not show how the growth happened.",
                         "band": 2
                       },
@@ -47269,7 +47269,7 @@
                         "id": "prompt-mh-hsc-2022-13a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The United States began withdrawing troops after 1969 because the policy of Vietnamisation, introduced by Nixon, aimed to transfer the fighting to South Vietnamese forces. Domestic opinion had turned against the war after the large Moratorium protests of 1969 and the Kent State shootings of 1970. Negotiations in Paris also made withdrawal a condition of any settlement, and the Paris Peace Accords of 1973 confirmed this. These reasons show that US withdrawal was driven by both government policy and public pressure, and the process was gradual rather than sudden.",
+                        "answer": "The United States began withdrawing troops after 1969 because the policy of Vietnamisation, introduced by Nixon, aimed to transfer the fighting to South Vietnamese forces. Domestic protest grew after the large Moratorium demonstrations of 1969 and the Kent State shootings of 1970. Negotiations in Paris also produced a peace agreement, signed in January 1973, that enabled the United States to withdraw from the war. These reasons show that US withdrawal was driven by both government policy and public pressure, and the process was gradual rather than sudden.",
                         "feedback": "The answer gives a clear explanation of the reasons, links Vietnamisation and domestic pressure to withdrawal, and notes the gradual nature of the process.",
                         "band": 3
                       },
@@ -47277,7 +47277,7 @@
                         "id": "prompt-mh-hsc-2022-13a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Nixon's policy of Vietnamisation aimed to hand combat to South Vietnamese forces. This allowed US troops to leave Vietnam gradually from 1969 as public opposition grew, and the policy was presented as a way to achieve peace with honour.",
+                        "answer": "Nixon's policy of Vietnamisation aimed to hand combat to South Vietnamese forces. This allowed US troops to leave Vietnam gradually from 1969 as public opposition grew.",
                         "feedback": "The answer identifies Vietnamisation and public opposition and links them to troop withdrawal, but does not explain the reasons in detail.",
                         "band": 2
                       },
@@ -47456,7 +47456,7 @@
                         "id": "prompt-mh-hsc-2026-13b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Tet Offensive of 1968 was one of the reasons for the Communist victory because it shifted American public opinion against the war. Although North Vietnamese and Viet Cong forces suffered heavy losses and failed to spark a general uprising, the scale of the attacks, including fighting in Saigon and Hue, undermined official claims that the enemy was close to defeat. This reduced political support for the war in the United States and encouraged Johnson's decision to seek talks and limit bombing. North Vietnam's leaders could then pursue a longer strategy, and this was a major factor in the Communist victory in 1975.",
+                        "answer": "The Tet Offensive of 1968 was one of the reasons for the Communist victory because it shifted American public opinion against the war. Although North Vietnamese and Viet Cong forces suffered heavy losses and failed to spark a general uprising, fighting reached Saigon and Hue. Johnson's approval rating fell into the mid-30s, and on 31 March 1968 he announced a partial halt to bombing and offered talks. North Vietnam's leaders could then pursue a longer strategy, and this was a major factor in the Communist victory in 1975.",
                         "feedback": "The answer explains the causal link between Tet and American opinion, uses specific evidence and connects the effect to the Communist victory.",
                         "band": 3
                       },
@@ -47567,8 +47567,8 @@
                         "id": "prompt-mh-practice-23-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Former South Vietnamese soldiers and officials faced harsh treatment because the new communist government regarded them as enemies of the revolution. Many were sent to re-education camps, where they were held for years and forced to undergo political study, with severe hardship and some deaths. The impact of the Communist victory also included the loss of jobs and status for those who had served the Saigon government, and some families were stripped of property. Many people who could not accept this situation fled in small boats, becoming known as boat people, which shows the scale of the impact on South Vietnam and its people.",
-                        "feedback": "The answer explains why the new government targeted former officials, uses re-education camps and property loss as specific evidence, and links these to the impact on people.",
+                        "answer": "Former South Vietnamese soldiers and officials faced harsh treatment because the new communist government labelled them traitors. Many were sent to re-education camps, where they were held for years and forced to undergo political study, with severe hardship. The impact of the Communist victory also included the loss of jobs and status for those who had served the Saigon government, and former officers had to report to police. Many people fled in small boats, a flight later known as the boat people, which shows the scale of the impact on South Vietnam and its people.",
+                        "feedback": "The answer explains why the new government targeted former officials, uses re-education camps and loss of status as specific evidence, and links these to the impact on people.",
                         "band": 3
                       },
                       {
@@ -47826,7 +47826,7 @@
                         "id": "prompt-mh-hsc-2024-16a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "After becoming president in July 1979, Saddam Hussein consolidated control of the Iraqi state through a series of deliberate steps. He used the Ba'ath Party's structures to identify rivals, and a meeting of party leaders in July 1979 was followed by the arrest and execution of members accused of plotting against him. Loyal officials were placed in key positions, and the security services monitored the population and the officer corps. Over time the Ba'ath Party became an instrument of his personal rule rather than an independent centre of power, so the purge of 1979 marked the decisive turning point in his control.",
+                        "answer": "After becoming president in July 1979, Saddam Hussein consolidated control of the Iraqi state through a series of deliberate steps. In July 1979, members of the Revolutionary Command Council accused of plotting against him were tried, and twenty-two people were executed. A cousin of Hussein was given the Directorate of Intelligence. Over time the Ba'ath Party and the state were no longer distinct, and anyone who did not rally around his personal rule risked becoming suspect, so the purge of 1979 marked the decisive turning point in his control.",
                         "feedback": "Explains a clear sequence of steps with accurate evidence, and links the purge to the wider concentration of power. Uses the terms personal rule and purge accurately.",
                         "band": 3
                       },
@@ -47834,7 +47834,7 @@
                         "id": "prompt-mh-hsc-2024-16a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Saddam Hussein used the Ba'ath Party to remove rivals. Party members accused of plotting were arrested and executed in 1979, giving him control over the state. This showed that he could use formal institutions to strengthen his own authority over Iraq.",
+                        "answer": "Saddam Hussein removed rivals in 1979. Members of the Revolutionary Command Council accused of plotting were tried, and twenty-two people were executed, giving him control over the state. This showed that he could use formal institutions to strengthen his own authority over Iraq.",
                         "feedback": "Identifies one accurate method but does not explain how it extended control across the state or refer to the security services.",
                         "band": 2
                       },
@@ -47996,13 +47996,13 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Strong answers show the chain of cause: war debt, falling oil revenue, pressure on Kuwait and the decision to invade",
+                      "Strong answers show the chain of cause: war debt, Iraq's accusations that Kuwait overproduced oil, and the decision to invade",
                       "Credit accurate links between the Iran–Iraq War and the debts owed to Kuwait and other Gulf states",
                       "A response that only states that Iraq was in debt does not explain how the debt caused the invasion"
                     ],
                     "commonStudentErrors": [
                       "States that Iraq was in debt without explaining how the debt led to the invasion",
-                      "Omits the link between falling oil prices and Iraq's ability to repay its loans",
+                      "Omits the link between oil prices and Iraq's ability to repay its loans",
                       "Describes the invasion without linking it to the economic pressures"
                     ],
                     "sampleAnswers": [
@@ -48010,15 +48010,15 @@
                         "id": "prompt-mh-hsc-2021-17b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Iraq borrowed heavily to fund the Iran–Iraq War from 1980 to 1988, and much of this Iraqi debt was owed to Kuwait and other Gulf states. After the war, oil prices fell, which reduced the revenue Iraq needed to repay these loans. Iraqi leaders blamed Kuwait for overproducing oil and driving prices down. Invading Kuwait offered a way to escape the debt and gain control of Kuwait's oil wealth, which contributed directly to the decision to invade in August 1990. Its leaders therefore saw the invasion as a way to resolve an economic crisis that diplomacy had not solved.",
-                        "feedback": "Explains a clear chain of cause from war debt to falling oil revenue to the invasion. Links the Gulf states' loans and oil prices accurately.",
+                        "answer": "Iraq borrowed heavily to fund the Iran–Iraq War, and much of this Iraqi debt was owed to Kuwait and other Gulf states. In 1990 Saddam Hussein accused Kuwait and the UAE of overproducing oil, which depressed prices. Kuwait and the UAE refused to cancel the debts, and invading Kuwait offered a way to escape them, which contributed directly to the invasion in August 1990. On 2 August 1990 Iraq invaded Kuwait with one hundred thousand troops. Its greatest debts had been to Saudi Arabia and Kuwait.",
+                        "feedback": "Explains a clear chain of cause from war debt to Iraq's complaints about Kuwaiti oil production to the invasion. Links the Gulf states' loans and oil prices accurately.",
                         "band": 3
                       },
                       {
                         "id": "prompt-mh-hsc-2021-17b-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Iraq owed money to Kuwait from the Iran–Iraq War. Low oil prices made repayment hard, so Iraq invaded Kuwait in August 1990 to avoid these debts. This shows economic pressure was a clear cause, but it does not explain the wider context.",
+                        "answer": "Iraq owed money to Kuwait from the Iran–Iraq War. Iraq blamed Kuwaiti oil production for low prices, so it invaded Kuwait in August 1990 to avoid these debts. This shows economic pressure was a clear cause, but it does not explain the wider context.",
                         "feedback": "Identifies a relevant link between debt and the invasion, but the explanation is brief and does not develop how oil prices or the Gulf states' loans shaped the decision.",
                         "band": 2
                       },
@@ -48325,23 +48325,23 @@
                         "id": "prompt-mh-hsc-2019-17b-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Saudi Arabia, as a neighbouring state of Kuwait, feared an Iraqi advance and invited United States forces to defend its territory. It then hosted coalition forces and provided bases and funding. The Kuwaiti government went into exile in Saudi Arabia, and the Gulf Cooperation Council, which Gulf states had formed in 1981, condemned the invasion. The Arab League also opposed Iraq, although its members were divided. The response was not uniform among the Gulf states, but the region as a whole turned against Iraq and supported the coalition. Gulf states therefore played a central role in the regional response.",
-                        "feedback": "Outlines the responses of Saudi Arabia, the Kuwaiti government and regional bodies with accurate examples. Uses appropriate terms and notes that the response was not uniform.",
+                        "answer": "Saudi Arabia, a Gulf state, agreed to the deployment of United States forces to defend its territory. It then hosted US forces, including a command headquarters. The Kuwaiti government-in-exile called for a popular conference in Jeddah, Saudi Arabia. The Arab League condemned Iraq's invasion of Kuwait at its Cairo summit in August 1990, reaffirmed full support for Saudi Arabia and other Gulf states, and approved an Arab force for deployment between Iraq and Kuwait. The neighbouring Gulf states therefore played a central role in the regional response.",
+                        "feedback": "Outlines the responses of Saudi Arabia, the Kuwaiti government and regional bodies with accurate examples. Uses appropriate terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-mh-hsc-2019-17b-n4-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Saudi Arabia asked for United States help after the invasion. Gulf states and the Arab League condemned Iraq, which isolated Saddam Hussein in the region. However, the reaction was not united, which weakened the regional response.",
-                        "feedback": "Identifies accurate responses but gives little outline of what the Gulf states actually did, and the final sentence is not developed.",
+                        "answer": "Saudi Arabia agreed to a deployment of United States forces. The Arab League condemned Iraq, which isolated Saddam Hussein in the region.",
+                        "feedback": "Identifies accurate responses but gives little outline of what the Gulf states actually did, .",
                         "band": 1
                       },
                       {
                         "id": "prompt-mh-hsc-2019-17b-n4-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Gulf states condemned the invasion and Saudi Arabia accepted foreign troops.",
+                        "answer": "The Arab League condemned the invasion and Saudi Arabia agreed to a deployment of US forces.",
                         "feedback": "Makes a general statement with one accurate example but does not outline the responses in any detail.",
                         "band": 1
                       }
@@ -48446,7 +48446,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-the-gulf-1980-2017-2-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "In Operation Desert Storm, coalition air power began on 17 January 1991 and was used to weaken Iraqi forces before the ground offensive. Aircraft attacked air defences, command and control centres, supply lines and missile launchers, reducing the Iraqi army's ability to communicate and resupply. Bombing of Iraqi troops in Kuwait lowered morale and damaged equipment. Operation Desert Shield had already built the coalition's forces in Saudi Arabia, and this air campaign formed the foundation of the coalition's tactics for the ground offensive that began on 24 February 1991.",
+                        "answer": "In Operation Desert Storm, coalition air power began on 17 January 1991 and was used to weaken Iraqi forces before the ground offensive. Aircraft attacked air defences, command and control centres, supply lines and missile launchers, reducing the Iraqi army's ability to communicate and resupply. Bombing of Iraqi troops in Kuwait lowered morale and damaged equipment. Operation Desert Shield had already deployed US forces to Saudi Arabia, and this air campaign formed the foundation of the coalition's tactics for the ground offensive that began on 24 February 1991.",
                         "feedback": "Explains the link between specific air attacks and the weakening of Iraqi forces before the ground offensive. Uses accurate dates and distinguishes Operation Desert Shield from Operation Desert Storm.",
                         "band": 3
                       },
@@ -48681,7 +48681,7 @@
                     ],
                     "markerNotes": [
                       "Strong answers explain the balance of military force and the absence of direct coalition support for the rebels",
-                      "Credit accurate reference to the Republican Guard and the use of helicopters against the rebels",
+                      "Credit accurate reference to the Republican Guard and the use of helicopters during the uprising",
                       "A response that only says the uprisings failed does not explain why the government was able to suppress them"
                     ],
                     "commonStudentErrors": [
@@ -48694,7 +48694,7 @@
                         "id": "prompt-mh-hsc-2025-17a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Iraqi government suppressed the 1991 uprisings because the Republican Guard remained loyal and was equipped with heavy armour and helicopters. Government forces moved against rebel towns in southern Iraq and in Iraqi Kurdistan, while the rebels lacked heavy weapons and organisation. Coalition forces did not give the rebels direct military support after the Gulf War ceasefire, so the Kurds and the Shia rebels had little outside protection. As a result, the uprisings were crushed within weeks, and many Kurds fled towards the borders.",
+                        "answer": "The Iraqi government suppressed the 1991 uprisings because the Republican Guard fought the rebels with heavy armour and helicopters. Government forces moved against rebel towns in southern Iraq and in Iraqi Kurdistan. Coalition forces did not give the rebels direct military support, so the Kurds and the Shia rebels had little outside protection. As a result, the uprisings were crushed within weeks, and many Kurds fled towards the borders. Basra fell after just a week, and the rebels had asked the allied forces for support, but they were rebuffed.",
                         "feedback": "Explains the military balance and the lack of outside support with accurate references to the Republican Guard and to both regions. Uses appropriate terms and explains the outcome.",
                         "band": 3
                       },
@@ -48702,7 +48702,7 @@
                         "id": "prompt-mh-hsc-2025-17a-n3-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Republican Guard stayed loyal and used helicopters against rebels. Coalition forces did not intervene directly, so the uprisings failed. This shows that the regime's military strength outweighed the rebels' weak organisation.",
+                        "answer": "The Republican Guard fought the rebels, and army helicopters attacked those fleeing. Coalition forces did not intervene directly, so the uprisings failed. This shows that the regime's military strength outweighed that of the rebels.",
                         "feedback": "Identifies accurate reasons but does not develop the explanation or refer to the regions affected.",
                         "band": 2
                       },
@@ -48808,8 +48808,8 @@
                         "id": "prompt-mh-practice-24-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The United Nations linked the lifting of sanctions against Iraq to Iraq's disarmament because the Security Council wanted Iraq to give up weapons of mass destruction. Resolution 687, adopted in April 1991, required Iraq to destroy its chemical, biological and nuclear capabilities and its missiles, and inspections were established to monitor compliance. Sanctions remained in place until Iraq complied. Later, the Oil-for-Food programme allowed limited oil sales to fund humanitarian needs, but the sanctions regime itself remained in place. The aim was to prevent Iraq from threatening the region again, although the lengthy sanctions also caused serious humanitarian hardship.",
-                        "feedback": "Explains the purpose of the link between sanctions and disarmament, with accurate reference to Resolution 687 and the monitoring of compliance. Notes the humanitarian cost, which strengthens the explanation.",
+                        "answer": "The United Nations linked the lifting of sanctions against Iraq to Iraq's disarmament because the Security Council wanted Iraq to give up weapons of mass destruction. Resolution 687, adopted in April 1991, required Iraq to give up weapons of mass destruction and ballistic missiles with a range over 150 km, and a special commission was established to inspect and monitor compliance. Sanctions remained in place until Iraq complied. Later, the Oil-for-Food programme allowed Iraq to sell oil to fund humanitarian goods, but the sanctions regime itself remained in place. The link meant that the prohibitions would end only once Iraq had complied with its disarmament obligations.",
+                        "feedback": "Explains the purpose of the link between sanctions and disarmament, with accurate reference to Resolution 687 and the monitoring of compliance. Notes the Oil-for-Food programme, which operated within the sanctions regime.",
                         "band": 3
                       },
                       {
@@ -48998,8 +48998,8 @@
                         "id": "prompt-mh-hsc-2023-17b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The 9/11 attacks in 2001 changed the outlook of the Bush administration, making it more willing to use force against states it regarded as threats. The administration connected Iraq to the wider war on terror, although no link between Iraq and the attacks was established. The doctrine of pre-emptive action allowed the United States to act before threats fully emerged. Concerns about weapons of mass destruction then supported the decision to confront Iraq militarily in 2003. Together, these factors explain why the administration treated Iraq as a priority.",
-                        "feedback": "Explains how the attacks changed the administration's approach and links this to pre-emptive action and the case against Iraq. Accurately notes that no direct link to the attacks was established.",
+                        "answer": "The 9/11 attacks in 2001 changed the outlook of the Bush administration, making it more willing to use force against states it regarded as threats. The administration connected Iraq to the wider war on terror, although the 9/11 Commission found no evidence of a cooperative relationship between Iraq and al-Qaeda. The doctrine of pre-emptive action allowed the United States to act before threats fully emerged. Concerns about weapons of mass destruction then supported the decision to confront Iraq militarily in 2003. Together, these factors explain why the administration treated Iraq as a priority.",
+                        "feedback": "Explains how the attacks changed the administration's approach and links this to pre-emptive action and the case against Iraq. Accurately notes that the 9/11 Commission found no cooperative relationship between Iraq and al-Qaeda.",
                         "band": 3
                       },
                       {
@@ -49105,8 +49105,8 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Strong answers outline a range of arguments, such as weapons, the alliance and non-compliance, and attribute each to its source",
-                      "Credit accurate reference to the Howard government's emphasis on the ANZUS alliance",
+                      "Strong answers outline a range of arguments, such as weapons, the alliance and earlier Security Council resolutions, and attribute each to its source",
+                      "Credit accurate reference to the Howard government's emphasis on the alliance with the United States",
                       "A response that lists only the government's name without outlining the arguments does not meet the question"
                     ],
                     "commonStudentErrors": [
@@ -49119,7 +49119,7 @@
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-the-gulf-1980-2017-3-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Supporters of the war argued that Iraq possessed weapons of mass destruction and posed a threat that needed to be removed. The Howard government also emphasised the ANZUS alliance with the United States, arguing that Australia had a duty to support its ally. Some supporters claimed that the removal of Saddam Hussein would benefit the Iraqi people and the wider region. Supporters also argued that Iraq had failed to comply with United Nations resolutions, which made military action legitimate. These arguments were used to justify the commitment of Australian forces to the war in Iraq in March 2003.",
+                        "answer": "Supporters of the war argued that Iraq possessed weapons of mass destruction and posed a threat that needed to be removed. The Howard government also emphasised the alliance with the United States as a reason to support the war. Supporters also argued that earlier Security Council resolutions authorised the use of force. The government's stated aim was the disarmament of Iraq's weapons of mass destruction. These arguments were used to justify the commitment of Australian forces to the war in Iraq in March 2003.",
                         "feedback": "Outlines four distinct arguments used by supporters, including the Howard government's emphasis on the alliance. Uses accurate terms and links the arguments to the commitment of forces.",
                         "band": 2
                       },
@@ -49128,14 +49128,14 @@
                         "source": "AI",
                         "mark": 2,
                         "answer": "Supporters argued Iraq had weapons of mass destruction. The Howard government also backed the alliance with the United States. This argument linked Australian security to the United States and to the broader alliance.",
-                        "feedback": "Identifies two accurate arguments but does not outline them in detail or refer to the non-compliance argument.",
+                        "feedback": "Identifies two accurate arguments but does not outline them in detail or refer to the argument that earlier Security Council resolutions authorised force.",
                         "band": 1
                       },
                       {
                         "id": "prompt-mh-12-peace-and-conflict-conflict-in-the-gulf-1980-2017-3-2-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The government supported the war to help the United States.",
+                        "answer": "The government supported the war because of its alliance with the United States.",
                         "feedback": "Makes a general statement about support for the war without outlining the arguments used.",
                         "band": 1
                       }
@@ -49295,7 +49295,7 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Strong answers explain the CPA's executive authority and link specific orders to the government and security of Iraq",
+                      "Strong answers explain the CPA's authority and link specific orders to the government and security of Iraq",
                       "Credit accurate reference to Paul Bremer's leadership and the relationship with the Iraqi Governing Council",
                       "A response that lists the CPA's name without explaining its function does not answer the question"
                     ],
@@ -49309,8 +49309,8 @@
                         "id": "prompt-mh-hsc-2026-17b-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Coalition Provisional Authority governed Iraq after Operation Iraqi Freedom ended major combat in 2003. Led by Paul Bremer, it issued orders on the government and security forces, including the de-Baathification of public institutions and the dissolution of the Iraqi army. It also worked with the Iraqi Governing Council, which was appointed in July 2003 to advise on the transition. The CPA therefore held executive authority during the occupation, and its decisions were later criticised for contributing to instability. Its orders on Iraq's institutions shaped the transition for years to come.",
-                        "feedback": "Explains the CPA's executive role, its leadership and its key orders, and accurately distinguishes the Iraqi Governing Council as an advisory body. Notes the later criticism of its decisions.",
+                        "answer": "The Coalition Provisional Authority governed Iraq after Operation Iraqi Freedom ended major combat in 2003. Led by Paul Bremer, it issued orders on the government and security forces, including the de-Baathification of Iraqi society and the dismantling of the Iraqi army. It also worked with the Iraqi Governing Council, which was formed under a CPA regulation dated 13 July 2003. The CPA therefore governed Iraq during the occupation until it ceased operations in June 2004. Its orders on Iraq's institutions shaped the transition for years to come.",
+                        "feedback": "Explains the CPA's role, its leadership and its key orders, and distinguishes the Iraqi Governing Council from the CPA itself.",
                         "band": 3
                       },
                       {
@@ -49403,7 +49403,7 @@
                     "question": "Describe two ways that Operation Iraqi Freedom affected civilians in Iraq.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student's notes state that a Baghdad clinic closed in 2006 after staff were threatened, and that families in the district were leaving their homes.",
+                    "scenario": "Hypothetical: A student's notes state that families in one Baghdad district were leaving their homes.",
                     "markingCriteria": "4 marks: Describes two distinct effects of Operation Iraqi Freedom on Iraqi civilians, each accurate and supported by specific evidence\n3 marks: Describes two effects of the invasion on civilians with accurate detail, though one may be general or underdeveloped\n2 marks: Identifies one effect of the invasion on civilians, or two effects described only in general terms\n1 mark: Identifies a feature of the invasion or of civilian life without linking it to effects on civilians",
                     "keywords": [
                       "Operation Iraqi Freedom",
@@ -49712,7 +49712,7 @@
                     "question": "Describe how sectarianism affected nation-building in Iraq after 2003.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A teacher's handout states that a Baghdad neighbourhood had been divided between Sunni and Shia families by 2007, and that council seats in the district were shared out by sect.",
+                    "scenario": "Hypothetical: A teacher's handout states that a Baghdad neighbourhood had been divided between Sunni and Shia families.",
                     "markingCriteria": "4 marks: Describes how sectarianism shaped nation-building with accurate, specific evidence, and links regionalism and tribalism to the difficulty of a unified state\n3 marks: Describes the effect of sectarianism on nation-building with accurate detail, but with little reference to regionalism or tribalism\n2 marks: Identifies sectarian divisions and their effect on nation-building in general terms, without specific examples\n1 mark: Identifies a feature of Iraqi politics or society without linking it to nation-building",
                     "keywords": [
                       "regionalism",
@@ -49728,7 +49728,7 @@
                       "MH-12-07"
                     ],
                     "markerNotes": [
-                      "Describe the effect of sectarianism on nation-building with a specific example, such as the 2005 constitution or the sectarian violence of 2006 and 2007.",
+                      "Describe the effect of sectarianism on nation-building with a specific example, such as the 2005 constitution or the sectarian violence of 2006.",
                       "Link regionalism and tribalism to the difficulty of building a unified state."
                     ],
                     "commonStudentErrors": [
@@ -49741,8 +49741,8 @@
                         "id": "prompt-mh-hsc-2020-17a-n4-s1",
                         "source": "AI",
                         "mark": 4,
-                        "feedback": "Describes how sectarianism shaped nation-building through the political system and the violence of 2006 and 2007, and links regionalism and tribalism to the difficulty of a unified state, which earns full marks.",
-                        "answer": "Sectarianism shaped nation-building in Iraq after 2003 because the political system allocated power by sect and ethnicity. The Governing Council formed in 2003 divided seats between Shia, Sunni and Kurdish groups, and parties drew their support from particular communities. The violence of 2006 and 2007 showed how sectarianism had replaced national loyalty, as Sunni and Shia militias fought for control of Baghdad districts. Regionalism and tribalism added further strain, since Kurdistan sought autonomy and tribal networks in Anbar shaped local politics, so a unified national identity remained difficult to build.",
+                        "feedback": "Describes how sectarianism shaped nation-building through the political system and the violence of 2006, and links regionalism and tribalism to the difficulty of a unified state, which earns full marks.",
+                        "answer": "Sectarianism shaped nation-building in Iraq after 2003 because the political system allocated power by sect and ethnicity. The Governing Council formed in 2003 divided seats between Shia, Sunni and Kurdish groups, and parties drew their support from particular communities. The violence of 2006 showed how sectarianism had replaced national loyalty, as sectarian militias fought for control of neighbourhoods. Regionalism and tribalism added further strain, since Kurdistan already had an autonomous region and tribal leaders remained a potent force in Iraqi society, so a unified national identity remained difficult to build.",
                         "band": 2
                       },
                       {
@@ -49986,8 +49986,8 @@
                         "id": "prompt-mh-hsc-2022-17a-n3-s1",
                         "source": "AI",
                         "mark": 4,
-                        "feedback": "Outlines the shift from combat to advising and training, links it to the Status of Forces Agreement timetable, and notes the continuing insurgency and Iraqi sovereignty, which earns full marks.",
-                        "answer": "Operation New Dawn replaced Operation Iraqi Freedom on 1 September 2010 and changed the role of US forces in Iraq. Combat operations ended, and American troops shifted to advising, training and assisting Iraqi security forces. The change followed the Status of Forces Agreement of 2008, which set a timetable for the US troop withdrawal and gave Iraq authority over foreign forces. The new role also reflected the wish of the Iraqi government to assert sovereignty, while the insurgency and sectarian tensions continued to threaten security. Full withdrawal was completed in December 2011.",
+                        "feedback": "Outlines the shift from combat to advising and training, links it to the Status of Forces Agreement timetable, and gives the end date for withdrawal, which earns full marks.",
+                        "answer": "Operation New Dawn replaced Operation Iraqi Freedom on 1 September 2010 and changed the role of US forces in Iraq. Combat operations ended, and American troops shifted to advising, training and assisting Iraqi security forces. The change followed the Status of Forces Agreement of 2008, which set a timetable for the US troop withdrawal and required US forces to coordinate their missions with the Iraqi government. The agreement required all US service members to leave Iraq by 31 December 2011.",
                         "band": 2
                       },
                       {
@@ -50079,7 +50079,7 @@
                     "question": "Describe how ISIS gained control of Mosul in 2014.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student's notes record that Iraqi army units in Mosul withdrew in June 2014 and that the city's civil administration had largely stopped functioning.",
+                    "scenario": "Hypothetical: A student's notes record that Iraqi army units in Mosul withdrew in June 2014.",
                     "markingCriteria": "4 marks: Describes how ISIS seized Mosul, with accurate detail on the collapse of Iraqi forces and the link to sectarianism and the caliphate\n3 marks: Describes how ISIS took Mosul with accurate detail, but with limited reference to sectarianism or the caliphate\n2 marks: Identifies that ISIS took Mosul in 2014, with a general reason and no specific detail\n1 mark: Identifies ISIS or Mosul without describing how the city came under its control",
                     "keywords": [
                       "Islamic State of Iraq and Syria",
@@ -50108,7 +50108,7 @@
                         "source": "AI",
                         "mark": 4,
                         "feedback": "Describes the collapse of Iraqi army units and the seizure of Mosul, and links them to sectarianism and the caliphate that followed, which earns full marks.",
-                        "answer": "ISIS gained control of Mosul in June 2014 after Iraqi army units in the city collapsed. The Islamic State of Iraq and Syria had grown from al-Qaeda in Iraq and gained strength from sectarianism and Sunni grievances against the Maliki government. Its fighters advanced into Mosul and took control quickly, and within weeks the group declared a caliphate. The insurgency had long been present in northern Iraq, and the army's weakness, which had its roots in political exclusion, allowed ISIS to take the city with limited resistance.",
+                        "answer": "ISIS gained control of Mosul in June 2014 after Iraqi army units in the city collapsed. The Islamic State of Iraq and Syria had grown from an al-Qaeda splinter faction and gained strength from sectarianism and Sunni grievances against the Maliki government. Its fighters advanced into Mosul and took control quickly, and within weeks the group declared a caliphate. The collapse of the army allowed ISIS to take the city. Sunni discontent with the Maliki government had been brewing for a long time.",
                         "band": 2
                       },
                       {
@@ -50116,7 +50116,7 @@
                         "source": "AI",
                         "mark": 2,
                         "feedback": "Identifies a general reason for the seizure of Mosul but gives no specific detail on how it happened, so it earns the middle band rather than full marks.",
-                        "answer": "ISIS took Mosul in 2014 because Iraqi forces in the city were weak and poorly led. The group then declared a caliphate, which attracted supporters from other countries and gave it wider appeal.",
+                        "answer": "ISIS took Mosul in 2014 because Iraqi forces in the city collapsed. The group then declared a caliphate, which gave it wider appeal.",
                         "band": 1
                       },
                       {

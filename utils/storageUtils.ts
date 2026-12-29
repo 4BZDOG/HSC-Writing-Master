@@ -259,7 +259,8 @@ import {
 // 2.160.0: Modern History Year 12 4-mark questions checked against web pages (Indonesia, Iran, Japan, Soviet Union, United States, Vietnam and Cambodia), with unconfirmed details corrected.
 // 2.161.0: 11 Historical personalities (Egypt – Hatshepsut) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
 // 2.162.0: 27 Historical personalities dot points (Egypt – Akhenaten; The Near East – Xerxes) with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
-export const DATA_VERSION = '2.162.0';
+// 2.163.0: Modern History Year 12 4-mark questions checked against web pages (Peace and conflict: Vietnam, Cambodia and Laos; Gulf; Pacific; Soviet Union; Iran), with unconfirmed details corrected or removed.
+export const DATA_VERSION = '2.163.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 8)
+
+- **Checked (DATA_VERSION 2.163.0).** Thirty 4-mark Year 12 questions from #758 across Peace and conflict (Vietnam, Cambodia and Laos 1954–1976; Gulf 1980–2017; Pacific 1937–1951) were checked against web pages. Unconfirmed details were corrected or removed. One question was narrowed to Laos because no source supported the Cambodian displacement claim.
+- **Still to check.** About 40 more 4-mark questions from #758 (batch 9 onward).
+
 ## [Unreleased] - 2026-12-29 (Ancient History: Akhenaten and Xerxes personalities)
 
 - **Added (questions, DATA_VERSION 2.162.0).** The 27 dot points for Akhenaten and Xerxes that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response. Before merge, about 280 claims were read against opened web pages. Changes were made where the page differed, and unconfirmed claims were removed, hedged or made general. Some 2-mark samples are short, as lower bands are.
