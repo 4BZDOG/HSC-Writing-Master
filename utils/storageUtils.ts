@@ -256,8 +256,9 @@ import {
 // 2.157.0: Modern History Year 12 4-mark questions (batch 5 of 7): questions checked against web pages, with unconfirmed facts corrected or removed.
 // 2.158.0: 6 Ancient societies (Israel from Solomon to the fall of Samaria) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
 // 2.159.0: Modern History Year 12 4-mark questions (batch 6, part): questions checked against web pages, with unconfirmed facts corrected or removed.
-// 2.160.0: 11 Historical personalities (Egypt – Hatshepsut) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
-export const DATA_VERSION = '2.160.0';
+// 2.160.0: Modern History Year 12 4-mark questions checked against web pages (Indonesia, Iran, Japan, Soviet Union, United States, Vietnam and Cambodia), with unconfirmed details corrected.
+// 2.161.0: 11 Historical personalities (Egypt – Hatshepsut) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
+export const DATA_VERSION = '2.161.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
