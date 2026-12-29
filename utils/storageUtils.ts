@@ -237,7 +237,8 @@ import {
 // 2.138.0: Corrected app-written questions that pointed to a table, diagram or data the scenario did not give (17 prompts in Biology, Chemistry, Economics and Geography).
 // 2.139.0: Gave the values or reworded the last app-written questions that pointed to a table, graph, flow chart, soil profile or aerial photograph the scenario did not give (Chemistry, Physics, Earth and Environmental Science, Geography).
 // 2.140.0: 444 AI-written Modern History questions (a 25-mark extended response and a 4-mark revision question) for the Year 12 dot points left without a visible question.
-export const DATA_VERSION = '2.140.0';
+// 2.141.0: 59 Ancient History 15-mark questions reworked into source-based form (labelled hypothetical stimuli), and 4-mark questions fact-checked.
+export const DATA_VERSION = '2.141.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
