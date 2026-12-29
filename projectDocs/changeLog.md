@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Ancient History: Israel from Solomon to the fall of Samaria questions)
+
+- **Added (questions, DATA_VERSION 2.157.0).** The six Israel dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form. Before merge, 44 claims were read against opened web pages: 14 changed, and 8 were removed or made general.
+- **Not yet covered.** The Egypt personalities and periods, Rome, and the case studies.
+
 ## [Unreleased] - 2026-12-29 (Ancient History: Sparta questions)
 
 - **Added (questions, DATA_VERSION 2.155.0).** The 15 Sparta dot points that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response, in the paper's Ancient societies form. Before merge, 98 claims were read against opened web pages; 21 were changed, and unconfirmed claims were removed or made general. Some 2-mark revision samples are short, as lower bands are.
